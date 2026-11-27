@@ -7,6 +7,24 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="Cómo se contaban los meses y los años en la Biblia, qué nombres tenían en cada época y cómo los pone la línea de tiempo de biblical-atlas. Cada dato enlaza a su fuente.">
+<script>
+  // Antes del primer pintado: si quien lee viene en otro idioma, la página no se enseña en español ni un instante:
+  // se oculta hasta que js/language.js aplica el idioma (o 6 s, lo que llegue antes). La resolución del idioma es
+  // la misma que en language.js: ?lang=, luego lo guardado, luego español.
+  (() => {
+    try {
+      const q = new URLSearchParams(location.search).get('lang');
+      let s = null;
+      try { s = localStorage.getItem('biblical-atlas:pref:idioma'); } catch { /* sin almacenamiento */ }
+      const l = (q === 'es' || q === 'en' || q === 'zh') ? q : (s === 'es' || s === 'en' || s === 'zh' ? s : 'es');
+      if (l !== 'es') {
+        document.documentElement.classList.add('i18n-pending');
+        setTimeout(() => document.documentElement.classList.remove('i18n-pending'), 6000);
+      }
+    } catch { /* sin idioma: se enseña en español */ }
+  })();
+</script>
+<style>html.i18n-pending body { visibility: hidden; }</style>
 <link rel="stylesheet" href="kit/tokens.css">
 <link rel="stylesheet" href="kit/components.css">
 <link rel="stylesheet" href="css/calendario.css">

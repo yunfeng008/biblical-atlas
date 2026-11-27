@@ -123,6 +123,34 @@ function traducirBarra() {
 // ---------------------------------------------------------------------------
 // Data layer
 // ---------------------------------------------------------------------------
+/** Quita la ocultación del primer pintado (la pone el script en línea de <head> cuando el idioma no es español). */
+function showPage() { document.documentElement.classList.remove('i18n-pending'); }
+
+// Los textos fijos (la barra, la portada, la ayuda de la búsqueda) se traducen en cuanto llega i18n/<idioma>.js,
+// sin esperar a los datos: así quien lee en chino no ve la página en español ni un instante. apply() repite estas
+// llamadas cuando llegan los datos; son idempotentes. La traducción espera a DOMContentLoaded, cuando ya han corrido
+// todos los scripts con defer (portada.js, buscar.js).
+if (current !== BASE) {
+  const stringsP = loadScript(`i18n/${current}.js`).then(() => {
+    strings = window.BE_I18N?.[current] || {};
+    return Object.keys(strings).length > 0;
+  });
+  const paintTranslated = () => {
+    stringsP.then((ok) => {
+      if (ok) {
+        try {
+          traducirBarra();
+          BE.portada?.traducir?.();
+          BE.reponerAyuda?.();
+        } catch { /* apply() lo reintenta con los datos */ }
+      }
+      showPage();
+    });
+  };
+  if (document.readyState === 'complete') paintTranslated();
+  else document.addEventListener('DOMContentLoaded', paintTranslated, { once: true });
+}
+
 function loadScript(src) {
   return new Promise((ok) => {
     const s = document.createElement('script');
@@ -192,7 +220,7 @@ let painted = false;
     again by a loader of chunks after each chunk it merges into BE.D: a second call downloads nothing and changes only
     what the new chunk brought. */
 async function apply(D) {
-  if (current === BASE) return;
+  if (current === BASE) { showPage(); return; }
   try {
     layerP ||= Promise.all([loadLayer(current), loadScript(`i18n/${current}.js`)]).then(([layer]) => layer);
     const layer = await layerP;
@@ -215,7 +243,9 @@ async function apply(D) {
     BE.portada?.traducir?.();
     BE.reponerAyuda?.();
     traducirBarra();
+    showPage();
   } catch (err) {
+    showPage();
     // Without the layer the site stays usable in Spanish and says why, once.
     if (BE.idioma.failure) return;
     BE.idioma.failure = err;

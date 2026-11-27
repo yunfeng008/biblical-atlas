@@ -50,6 +50,24 @@
   })();
 </script>
 <script>
+  // Antes del primer pintado: si quien lee viene en otro idioma, la página no se enseña en español ni un instante:
+  // se oculta hasta que js/language.js aplica el idioma (o 6 s, lo que llegue antes). La resolución del idioma es
+  // la misma que en language.js: ?lang=, luego lo guardado, luego español.
+  (() => {
+    try {
+      const q = new URLSearchParams(location.search).get('lang');
+      let s = null;
+      try { s = localStorage.getItem('biblical-atlas:pref:idioma'); } catch { /* sin almacenamiento */ }
+      const l = (q === 'es' || q === 'en' || q === 'zh') ? q : (s === 'es' || s === 'en' || s === 'zh' ? s : 'es');
+      if (l !== 'es') {
+        document.documentElement.classList.add('i18n-pending');
+        setTimeout(() => document.documentElement.classList.remove('i18n-pending'), 6000);
+      }
+    } catch { /* sin idioma: se enseña en español */ }
+  })();
+</script>
+<style>html.i18n-pending body { visibility: hidden; }</style>
+<script>
   // Desde file:// el navegador no deja crear el worker de MapLibre a partir de un blob; lo cargamos con una URL data:.
   if (location.protocol === 'file:') {
     const W = window.Worker;
