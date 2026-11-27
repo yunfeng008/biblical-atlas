@@ -622,7 +622,7 @@ function buscarTexto(texto) {
 const historia = (() => {
   const H = BE.visitHistory;
   const CLAVE_VISITAS = 'biblical-atlas:visitas';
-  const TITULO = document.title;   // el de la portada
+  const TITULO = document.title;   // el de la portada, en español: la clave que BE.t traduce al idioma de quien lee
   // La entrada en la que estamos: { visit, step, name }.
   let actual = null;
   // La lista también vive en memoria: con el almacenamiento bloqueado o lleno, o con un valor ilegible o de otra visita,
@@ -638,7 +638,7 @@ const historia = (() => {
   const guardarVisitas = (v) => { memoria = v; try { sessionStorage.setItem(CLAVE_VISITAS, JSON.stringify(v)); } catch { /* sin almacenamiento */ } };
   const nuevaVisita = () => `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
   const enPortada = () => !location.hash || location.hash === '#' || /[#&]portada=1(&|$)/.test(location.hash);
-  const ponerTitulo = (nombre, portada = enPortada()) => { document.title = H.pageTitle(nombre, { landing: portada, base: TITULO }); };
+  const ponerTitulo = (nombre, portada = enPortada()) => { document.title = H.pageTitle(nombre, { landing: portada, base: BE.t(TITULO) }); };
   // Dónde está la entrada en la lista del navegador (Navigation API, donde la hay).
   const indice = () => { const i = window.navigation?.currentEntry?.index; return Number.isInteger(i) && i >= 0 ? i : null; };
   const deEstaPagina = (en) => {
