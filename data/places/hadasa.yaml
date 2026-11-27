@@ -3,6 +3,8 @@ id: hadasa
 name: Hadasá
 names:
 - name: Hadasá
+  zh:
+    name: '哈大沙'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,9 @@ candidates:
   reason: El texto la pone en la Sefelá; OpenBible solo la sitúa en la región entre Lakís y Gat. Radio nuestro.
   coord_source: openbible:a785680
   coord_url: https://www.openbible.info/geo/ancient/a785680/hadashah
+  zh:
+    name: '在拉吉和迦特之间'
+    reason: '经文把它放在示非拉；OpenBible 只把它放在拉吉和迦特之间的地区。我们划的半径。'
 summary: Ciudad de la Sefelá de Judá cuyo nombre significa «nueva». Hoy no se sabe dónde estaba.
 reason: Perspicacia «Hadasá»; Jos 15:37. OpenBible solo la sitúa entre Lakís y Gat.
 sources:
@@ -34,5 +39,14 @@ links:
 - title: 'Perspicacia: «Hadasá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hadas%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈大沙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%A4%A7%E6%B2%99/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈大沙'
+  summary: '犹大示非拉的一座城，名字的意思是“新的”。今天不知道它在哪里。'
+  reason: '《洞悉圣经》“哈大沙”；书15:37。OpenBible 只把它放在拉吉和迦特之间。'
+  checked_on: '2026-11-25'
+  status: pending

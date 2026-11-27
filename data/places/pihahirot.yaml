@@ -3,6 +3,8 @@ id: pihahirot
 name: Pihahirot
 names:
 - name: Pihahirot
+  zh:
+    name: '比哈希录'
 type: plain
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
   note: 'Centro: punto de Jebel ʽAtaqah en OpenBible; la llanura está en su ladera sureste. Radio nuestro.'
   coord_source: openbible:ababfd2
   coord_url: https://www.openbible.info/geo/ancient/ababfd2/pi-hahiroth
+  zh:
+    name: '位于杰贝勒阿塔卡东南、苏伊士湾旁的平原'
+    reason: '《洞悉圣经》把它定在那条狭窄平原上，距苏伊士西南约20公里，因为这与记载吻合；并提醒这只是推测（第5、7段）。'
+    note: '中心：OpenBible中杰贝勒阿塔卡点；平原位于其东南坡。半径是我们定的。'
 - name: Región de los lagos Amargos
   geometry:
     type: zone
@@ -41,6 +47,10 @@ candidates:
   note: 'Centro: punto de OpenBible al oeste de los lagos. Radio nuestro.'
   coord_source: openbible:ababfd2
   coord_url: https://www.openbible.info/geo/ancient/ababfd2/pi-hahiroth
+  zh:
+    name: '苦湖地区'
+    reason: '许多学者倾向于这个地点，但《洞悉圣经》说海湾以北没有足够深的水，而且其水位从古代以来几乎没有变化（第4段）。'
+    note: '中心：OpenBible中湖泊以西的点。半径是我们定的。'
 summary: Último campamento de Israel antes de cruzar el mar Rojo, entre Migdol y el mar, frente a Baal-zefón. Como tampoco
   se sabe dónde estaban Migdol ni Baal-zefón, su sitio se deduce del relato.
 reason: Perspicacia «Pihahirot» (párr. 3-7), Éx 14:1-3 y Nú 33:7-8. El mapa B3 lo dibuja junto al golfo de Suez.
@@ -54,8 +64,20 @@ links:
 - title: 'Perspicacia: «Pihahirot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pihahirot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比哈希录”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%93%88%E5%B8%8C%E5%BD%95/'
 - title: Éxodo 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/14/
   type: bible
+  zh:
+    title: '出埃及记 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/14/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '比哈希录'
+  summary: '以色列人过红海前的最后一处营地，在密夺和海之间，与巴力洗分相对。密夺和巴力洗分的位置也不知道，它的位置是从记载推断出来的。'
+  reason: '《洞悉圣经》“比哈希录”（第4、5段），出14:1-3和民33:7-8。地图B3将其画在苏伊士湾旁。'
+  checked_on: '2026-11-27'
+  status: pending

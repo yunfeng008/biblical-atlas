@@ -3,8 +3,13 @@ id: arodi
 name: Arodí
 names:
 - name: Arodí
+  zh:
+    name: 亚罗底
 - name: Arod
   note: Nombre que le da Números 26, según Perspicacia.
+  zh:
+    name: 亚罗
+    note: 民数记26章给他起的名字，据《洞悉圣经》。
 perspicacia: '1200000381'
 summary: Sexto hijo de Gad. Está entre los que llegaron a Egipto en 1728 a.e.c.; encabezó la familia de los aroditas.
 reason: Perspicacia «Arod, Arodí, aroditas»; Gé 46:16.
@@ -16,9 +21,15 @@ links:
 - title: 'Perspicacia: «Arod, Arodí, aroditas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arod-Arod%C3%AD-aroditas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚律”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%BE%8B/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: gad-hijo-de-jacob
@@ -31,6 +42,8 @@ relations:
   reason: 'Gé 46:16: aparece entre los hijos de Gad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:16：他列在迦得的儿子当中。
 - type: lived_in
   place: egipto
   inferred: false
@@ -39,5 +52,14 @@ relations:
   reason: 'Gé 46:8, 26, 27: figura en la lista de la casa de Jacob que se instaló en Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他列在到埃及定居的雅各家的名单上。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 亚罗底
+  reason: 《洞悉圣经》“亚罗、亚罗底、亚罗底人”；创46:16。
+  summary: 迦得的第六个儿子。他是公元前1728年到埃及去的人之一，是亚罗底人的首领。
+  checked_on: '2026-11-27'
+  status: pending

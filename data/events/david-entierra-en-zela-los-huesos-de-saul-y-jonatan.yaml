@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: últimos sucesos del reinado de David)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：大卫统治末期的事件）'
 narrative_order:
   series: 2-samuel
   order: 21012
@@ -41,5 +43,15 @@ links:
 - title: 2 Samuel 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/21/
   type: bible
+  zh:
+    title: '撒母耳记下 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/21/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫把扫罗和约拿单的骸骨葬在洗拉'
+  summary: '大卫从基列雅比取回扫罗和约拿单的骸骨，收殓七个被处死的人，把他们葬在洗拉基士的墓里。此后上帝垂听了为这地的祈求。'
+  reason: '撒下21:12–14；《洞悉圣经》“约拿单”第2条和“洗拉”。没有说谁参加；没有把任何人定位。日期：统治末期的事件，那时已在耶路撒冷（公元前1070年），根据《洞悉圣经》“撒母耳记”上下；撒母耳记下约写成于公元前1040年。'
+  checked_on: '2026-11-25'
+  status: 'pending'

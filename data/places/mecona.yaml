@@ -3,6 +3,8 @@ id: mecona
 name: Meconá
 names:
 - name: Meconá
+  zh:
+    name: 米哥拿
 type: city
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
     el texto.'
   coord_source: calculation
   note: 'Centro: el punto de ziclag. Radio nuestro, para los alrededores que el texto no precisa.'
+  zh:
+    name: 在洗革拉附近
+    note: 中心：洗革拉的点。半径是我们定的，指经文没有说清的周围地方。
+    reason: 《洞悉圣经》“米哥拿”：看来在洗革拉附近，但不能认定；提议的地点改动了经文。
 summary: Población del sur de Judá con pueblos dependientes, donde vivió gente de Judá tras el destierro. Parece que estaba
   cerca de Ziclag; no se sabe el sitio.
 reason: Perspicacia «Meconá»; Ne 11:25, 28. Zona calculada alrededor de Ziclag.
@@ -35,5 +41,14 @@ links:
 - title: 'Perspicacia: «Meconá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mecon%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米哥拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%93%A5%E6%8B%BF/
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: 米哥拿
+  reason: 《洞悉圣经》“米哥拿”；尼11:25、28。在洗革拉周围算出的区域。
+  summary: 犹大南部有附属村子的居民点，被掳之后有犹大人在那里住。看来在洗革拉附近；不知道地点。
+  checked_on: '2026-11-25'
+  status: pending

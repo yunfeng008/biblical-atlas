@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: tras la conquista general y antes de la muerte de Josué)'
+  zh:
+    text: '公元前1467年至约公元前1450年之间（叙事时间：全面征服之后、约书亚去世之前）'
 places:
 - silo
 people:
@@ -30,11 +32,24 @@ links:
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 narrative_order:
   series: josue
   order: 18010
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约书亚在示罗抽签分地给七个支派'
+  summary: '在耶和华面前，在会幕门口，约书亚、祭司以利亚撒和首领们抽签，把剩下的地分给便雅悯、西缅、西布伦、以萨迦、亚设、拿弗他利和但。'
+  reason: '研究3把全面征服结束定在公元前1467年，把约书亚去世定在约公元前1450年；在示罗的分地就在两者之间（《洞悉圣经》“示罗”第3段）。书18:10；19:51。'
+  checked_on: '2026-11-25'
+  status: pending

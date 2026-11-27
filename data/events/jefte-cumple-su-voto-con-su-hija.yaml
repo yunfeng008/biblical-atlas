@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1173 a.e.c. (tras la victoria sobre Ammón)
+  zh:
+    text: '约公元前1173年（战胜亚扪人之后）'
 narrative_order:
   series: jueces
   order: 11034
@@ -30,5 +32,15 @@ links:
 - title: Jueces 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/11/
   type: bible
+  zh:
+    title: '士师记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/11/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶弗他向女儿履行誓言'
+  summary: '回到米斯巴，独生女儿跳着舞出来迎接他。耶弗他撕裂衣服；女儿请他履行誓言，在山上为自己的童贞哀哭两个月，然后终身在耶和华面前服侍，没有结婚。'
+  reason: '《洞悉圣经》“耶弗他”第13至16段：他把女儿献给圣所服侍，当时圣所在示罗；这不是人祭。年轻女子每年四天称赞她。约公元前1173年。'
+  checked_on: '2026-11-25'
+  status: pending

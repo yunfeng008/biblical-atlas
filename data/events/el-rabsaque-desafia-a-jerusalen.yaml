@@ -52,16 +52,34 @@ links:
 - title: Isaías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/36/
   type: bible
+  zh:
+    title: '以赛亚书 36（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/36/'
 - title: 'Perspicacia: «Rabsaqué»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rabsaqu%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“御前总长”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BE%A1%E5%89%8D%E6%80%BB%E9%95%BF/'
 - title: 2 Reyes 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/18/
   type: bible
+  zh:
+    title: '列王纪下 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/18/'
 history:
 - date: '2026-09-30'
   change: 'Se funde con el suceso de 2 Reyes, dueño del relato: toma su título, su resumen con el tartán y el rabsarís, su
     orden y 2Cr 32:9-19. Sitio y presentes siguen: la escena es junto al canal.'
   source: 2-reyes-18
+  zh:
+    change: '与列王纪下那件事合并，由列王纪下那件主导叙述：采用它的标题、包括他珥探和拉伯撒利的概述、它的次序和代下32:9-19。地点和出席者不变：场景在水沟旁边。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '拉伯沙基要耶路撒冷投降'
+  summary: '西拿基立从拉吉派他珥探、拉伯撒利和拉伯沙基率领大军前来。在上池旁边，拉伯沙基在城墙前用希伯来话大声嘲笑希西家和耶和华。'
+  reason: '希西家第14年，公元前732年，在围攻拉吉期间（赛36:1、2；研究3；《洞悉圣经》“御前总长”）。拉伯沙基是个没有名字的头衔，所以没有人担任角色。希西家没有到水沟那里去：他仍在城里。'
+  checked_on: '2026-11-25'
+  status: pending

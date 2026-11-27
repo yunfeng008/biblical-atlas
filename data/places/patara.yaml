@@ -3,9 +3,14 @@ id: patara
 name: Pátara
 names:
 - name: Pátara
+  zh:
+    name: '帕大拉'
 - name: Gelemis
   modern: true
   note: Aldea actual con cuyas ruinas se identifica.
+  zh:
+    name: '盖莱米斯'
+    note: '今天的村庄，遗址认定为该地。'
 type: port
 lat: 36.26028
 lon: 29.31417
@@ -23,8 +28,20 @@ links:
 - title: 'Perspicacia: «Pátara»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/P%C3%A1tara/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“帕大拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%95%E5%A4%A7%E6%8B%89/'
 - title: Hechos 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/21/
   type: bible
+  zh:
+    title: '使徒行传 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/21/'
 checked_on: '2026-09-27'
 status: verified
+zh:
+  name: '帕大拉'
+  summary: '吕基亚的港口，保罗在那里乘船前往腓尼基，可能在公元56年。'
+  reason: '《洞悉圣经》“帕大拉”描述此地；见徒21:1、2。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: guideoni
 name: Guideoní
 names:
 - name: Guideoní
+  zh:
+    name: 基多尼
 perspicacia: '1200001686'
 summary: Benjaminita, padre de Abidán, jefe de Benjamín en tiempos de Moisés.
 reason: Perspicacia «Guideoní»; Nú 1:11; 2:22.
@@ -16,5 +18,15 @@ links:
 - title: 'Perspicacia: «Guideoní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guideon%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基多尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%A4%9A%E5%B0%BC/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 基多尼
+  reason: 《洞悉圣经》“基多尼”；民1:11；2:22。
+  summary: 便雅悯人，亚比但的父亲；亚比但是摩西时代便雅悯的首领。
+  checked_on: '2026-11-27'
+  status: pending

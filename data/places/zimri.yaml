@@ -3,6 +3,8 @@ id: zimri
 name: Zimrí
 names:
 - name: Zimrí
+  zh:
+    name: '心利'
 type: region
 lat: null
 lon: null
@@ -23,5 +25,17 @@ links:
 - title: 'Perspicacia: «Zimrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zimr%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“心利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BF%83%E5%88%A9/'
 checked_on: '2026-10-12'
 status: pending
+zh:
+  name: '心利'
+  summary: '也许是一个地方，位置不明。它的诸王和以拦、玛代的诸王一起，列在要喝耶和华愤怒之杯的人之中。'
+  reason: '《洞悉圣经》“心利”第5条；耶25:25。jw.org和经文都没有给它定位，所以我们不给点也不给区域。'
+  not_claimed:
+  - '它和亚伯拉罕的儿子心兰有关：《洞悉圣经》“心利”第5条说没有足够的根据。'
+  - '它肯定是一个地方：《洞悉圣经》“心利”第5条说“可能”。'
+  checked_on: '2026-11-25'
+  status: pending

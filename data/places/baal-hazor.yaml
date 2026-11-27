@@ -3,11 +3,19 @@ id: baal-hazor
 name: Baal-Hazor
 names:
 - name: Baal-Hazor
+  zh:
+    name: '巴力夏琐'
 - name: Baal-hazor
   note: Grafía de Perspicacia.
+  zh:
+    name: '巴力夏琐'
+    note: '《洞悉圣经》的拼写。'
 - name: Jebel ʽAsur (Baʽal Hazor)
   modern: true
   note: Nombre actual del monte, según Perspicacia «Baal-hazor», unos 8 km al noreste de Betel.
+  zh:
+    name: '阿苏尔山（巴力夏琐）'
+    note: '据《洞悉圣经》“巴力夏琐”，该山的现今名称，在伯特利东北约8公里。'
 type: mountain
 lat: 31.978611
 lon: 35.286111
@@ -26,8 +34,21 @@ links:
 - title: 'Perspicacia: «Baal-hazor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal-hazor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴力夏琐”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8A%9B%E5%A4%8F%E7%90%90/'
 - title: 2 Samuel 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/13/
   type: bible
+  zh:
+    title: '撒母耳记下 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/13/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '巴力夏琐'
+  summary: '以法莲附近的一处地方，押沙龙在那里剪羊毛，并设宴派人杀死暗嫩。鉴定为杰贝尔阿苏尔山，高约1030米，在伯特利东北约8公里。'
+  reason: '《洞悉圣经》“巴力夏琐”；撒下13:23、28。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible的第一个鉴定，杰贝尔阿苏尔，即《洞悉圣经》所提同一座山。'
+  checked_on: '2026-11-25'
+  status: pending

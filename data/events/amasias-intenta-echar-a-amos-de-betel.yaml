@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 829 y 804 a.e.c. (tiempo narrativo: mientras Amós profetizaba, con Jeroboán II en el trono)'
+  zh:
+    text: '公元前829至804年间（叙事时间：阿摩司说预言期间，耶罗波安二世在位）'
 narrative_order:
   series: amos
   order: 7010
@@ -39,11 +41,27 @@ links:
 - title: Amós 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/7/
   type: bible
+  zh:
+    title: '阿摩司书 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/7/'
 - title: 'Perspicacia: «Amasías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amas%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚玛谢”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E8%B0%A2/'
 - title: 'Perspicacia: «Betel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Betel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯特利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E7%89%B9%E5%88%A9/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚玛谢要把阿摩司赶出伯特利'
+  summary: '祭司亚玛谢向耶罗波安二世告发阿摩司谋反，叫他回犹大去，不要再在伯特利说预言。阿摩司回答说，耶和华把他从羊群中领出来，又宣布亚玛谢要遭祸。'
+  reason: '摩7:10-17。《洞悉圣经》“伯特利”说，阿摩司就在那城里讲过话。没有人给出年份：落在他说预言的年份，公元前829-804年（《洞悉圣经》“阿摩司”第1条），那时耶罗波安二世仍在作王。'
+  checked_on: '2026-11-25'
+  status: pending

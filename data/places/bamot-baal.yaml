@@ -3,10 +3,18 @@ id: bamot-baal
 name: Bamot-Baal
 names:
 - name: Bamot-Baal
+  zh:
+    name: '巴末巴力'
 - name: Bamot
   note: Etapa del viaje de Israel. Perspicacia la cree, probablemente, una forma breve de Bamot-Baal.
+  zh:
+    name: '巴末'
+    note: '以色列旅程中的一站。《洞悉圣经》认为它很可能是巴末巴力的简称。'
 - name: Bet-Bamot
   note: Nombre de la Piedra Moabita. Perspicacia ve probable que sea el mismo lugar.
+  zh:
+    name: '伯巴末'
+    note: '米沙石碑上的名称。《洞悉圣经》认为很可能是同一地方。'
 type: city
 lat: 31.731791
 lon: 35.740891
@@ -30,17 +38,39 @@ links:
 - title: 'Perspicacia: «Bamot-baal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bamot-baal/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴末巴力”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%9C%AB%E5%B7%B4%E5%8A%9B/'
 - title: 'Perspicacia: «Bamot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bamot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴末”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%9C%AB/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 - title: Números 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/22/
   type: bible
+  zh:
+    title: '民数记 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/22/'
 - title: Números 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/23/
   type: bible
+  zh:
+    title: '民数记 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/23/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '巴末巴力'
+  summary: '死海东北高原高处的一座摩押城镇。以色列在到达毗斯迦之前安营在巴末；后来巴勒把巴兰带到那里咒诅以色列，巴兰却祝福了以色列。'
+  reason: '《洞悉圣经》“巴末巴力”和“巴末”；民21:19、20；22:41；23:1-10。OpenBible：仅取该点。'
+  coord_note: 'OpenBible的地点，与给巴末的相同。《洞悉圣经》只把尼波山附近的基尔贝特奎韦吉亚列为尝试性认定。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: joa-hijo-de-asaf
 name: Joá
 names:
 - name: Joá
+  zh:
+    name: 约亚
 - name: Joah
   note: Grafía de Perspicacia.
+  zh:
+    name: 约亚
+    note: 《洞悉圣经》的拼法。
 perspicacia: 1200002470#3
 disambiguation: Joá hijo de Asaf, funcionario de Ezequías; no el portero hijo de Obed-Edom, ni el levita hijo de Zimá, ni
   el registrador de Josías, hijo de Joacaz.
@@ -20,12 +25,21 @@ links:
 - title: 'Perspicacia: «Joah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E4%BA%9A/
 - title: 2 Reyes 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/18/
   type: bible
+  zh:
+    title: 列王纪下 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/18/
 - title: Isaías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/36/
   type: bible
+  zh:
+    title: 以赛亚书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/36/
 relations:
 - type: kin
   person: asaf-padre-de-joa
@@ -38,6 +52,8 @@ relations:
   reason: Is 36:3, 22 lo llaman Joá hijo de Asaf.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛36:3、22称他为亚萨的儿子约亚。
 - type: tie
   person: ezequias
   word: master
@@ -49,6 +65,8 @@ relations:
   reason: 'Is 36:21, 22: calla por orden del rey y le informa; Perspicacia lo pone en el grupo que envió Ezequías.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛36:21、22：他按王的命令保持沉默，向王报告；《洞悉圣经》把他算在希西家派去的那群人里。
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -59,6 +77,8 @@ relations:
     salieron fuera de las murallas.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛36:2、3、22：他出耶路撒冷去听拉伯沙基，又回到王面前；《以赛亚的预言》第一册说他们出了城墙。
 checked_on: '2026-10-13'
 status: verified
 not_claimed:
@@ -68,3 +88,13 @@ distinct_from:
 - joa-hijo-de-obed-edom
 - joa-levita-de-ezequias
 - joa-hijo-de-joacaz
+
+zh:
+  name: 约亚
+  disambiguation: 亚萨的儿子约亚，希西家的官员；不是俄别·以东的儿子、那个守门人，也不是示米的儿子、那个利未人，也不是约西亚的史官、约哈斯的儿子。
+  summary: 希西家的官员，亚萨的儿子，很可能是他的史官。他和以利亚敬、舍伯那一起去听拉伯沙基的话，按王的命令保持沉默，撕裂衣服向王报告。
+  reason: 《洞悉圣经》“约亚”第3条；赛36:3、11、21、22；王下18:18、26、37。
+  not_claimed:
+  - 史官的职位肯定是他的、不是他父亲的：经文没有说清楚，《洞悉圣经》只认为更可能是他。
+  checked_on: '2026-11-27'
+  status: pending

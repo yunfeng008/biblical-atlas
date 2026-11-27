@@ -3,11 +3,19 @@ id: puteoli
 name: Puteoli
 names:
 - name: Puteoli
+  zh:
+    name: '部丢利'
 - name: Pozzuoli
   modern: true
   note: Ciudad moderna con la que se identifica.
+  zh:
+    name: '波佐利'
+    note: '认定为该地的现代城市。'
 - name: Dicearquía
   note: Nombre antiguo que le da Josefo, según Perspicacia «Puteoli» y la nota de estudio de Hch 28:13.
+  zh:
+    name: '狄凯阿基亚'
+    note: '据《洞悉圣经》“普特奥利”和徒28:13的学习注释，约瑟夫给它的古名。'
 type: port
 lat: 40.82611
 lon: 14.12056
@@ -25,8 +33,20 @@ links:
 - title: 'Perspicacia: «Puteoli»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Puteoli/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“部丢利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%83%A8%E4%B8%A2%E5%88%A9/'
 - title: Hechos 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/28/
   type: bible
+  zh:
+    title: '使徒行传 28（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/28/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '部丢利'
+  summary: '罗马东南的重要港口；那里的弟兄接待保罗住了一周。'
+  reason: '《洞悉圣经》“部丢利”描述此地；见徒28:13、14。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,9 +3,14 @@ id: guezer
 name: Guézer
 names:
 - name: Guézer
+  zh:
+    name: '基瑟'
 - name: Tell Jezer (Tel Gezer)
   modern: true
   note: Montículo que los eruditos tienen por la antigua Guézer, según Perspicacia; también se lo llama Abu Shusheh.
+  zh:
+    name: '耶谢废丘（基色遗址）'
+    note: '《洞悉圣经》说，学者们认为这座土丘就是古基瑟；它也叫阿布舒舍。'
 type: city
 lat: 31.859167
 lon: 34.919167
@@ -34,17 +39,39 @@ links:
 - title: 'Perspicacia: «Guézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gu%C3%A9zer/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基瑟”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%91%9F/'
 - title: Josué 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/10/
   type: bible
+  zh:
+    title: '约书亚记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/10/'
 - title: Josué 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/12/
   type: bible
+  zh:
+    title: '约书亚记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/12/'
 - title: Josué 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/16/
   type: bible
+  zh:
+    title: '约书亚记 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/16/'
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: '约书亚记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基瑟'
+  summary: '示非拉高地上的王城，在耶路撒冷到约帕的大道边。它的王何兰去支援拉吉时战死。它在以法莲的边界上，是利未人的城市。'
+  reason: '《洞悉圣经》“基瑟”第1、4段；书10:33；16:3；21:21。OpenBible：只有一个点。'
+  coord_note: '耶谢废丘（基色遗址），《洞悉圣经》说学者们接受的那个遗址。'
+  checked_on: '2026-11-25'
+  status: pending

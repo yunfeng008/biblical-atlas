@@ -3,6 +3,8 @@ id: piram
 name: Piram
 names:
 - name: Piram
+  zh:
+    name: '毗兰'
 perspicacia: '1200003495'
 summary: Rey amorreo de Jarmut. Conspiró con otros cuatro reyes contra Gabaón; vencido, se escondió con ellos en Maquedá,
   en la cueva que después fue la tumba de todos.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Piram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Piram/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“毗兰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%85%B0/'
 - title: Josué 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/10/
   type: bible
+  zh:
+    title: '约书亚记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/约书亚记/10/'
 relations:
 - type: lived_in
   place: jarmut
@@ -27,6 +35,8 @@ relations:
   reason: Jos 10:3 lo llama rey de Jarmut.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '书10:3称他为耶末王。'
 - type: tie
   person: adoni-zedec
   word: ally
@@ -37,6 +47,8 @@ relations:
   reason: 'Jos 10:3-5: respondió a la llamada de Adoni-Zédec y se alió con él contra Gabaón.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '书10:3-5：他响应亚多尼洗德的号召，与他结盟攻打基遍。'
 - type: died_in
   place: maqueda
   inferred: false
@@ -47,5 +59,13 @@ relations:
   reason: 'Jos 10:16-27: sacado de la cueva de Maquedá, junto al campamento, Josué lo mató y lo echó en ella.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '书10:16-27：他被从玛基大的洞里带出来，约书亚在营旁杀了他，把他扔在洞里。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '毗兰'
+  summary: '耶末的亚摩利王。他与另外四王合谋攻打基遍；战败后与他们一同藏在玛基大的洞里，那洞后来成了他们众人的坟墓。'
+  reason: '《洞悉圣经》“毗兰”；书10:3-5、16-27。'
+  checked_on: '2026-11-27'
+  status: pending

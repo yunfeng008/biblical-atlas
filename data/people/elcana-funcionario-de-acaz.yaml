@@ -3,8 +3,13 @@ id: elcana-funcionario-de-acaz
 name: Elcaná
 names:
 - name: Elcaná
+  zh:
+    name: 以利加拿
 - name: Elqaná
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 以利加拿
+    note: 《洞悉圣经》标题的拼法。
 perspicacia: 1200001326#8
 disambiguation: El segundo después del rey Acaz, al que mató Zicrí; no el hijo de Coré, ni el padre de Samuel, ni los demás
   Elcaná levitas.
@@ -25,6 +30,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 760 a.e.c.
+  zh:
+    text: 约公元前760年
 summary: Funcionario de Judá que era el segundo después del rey Acaz. Lo mató Zicrí, guerrero de Efraín, cuando Pécah invadió
   Judá.
 reason: Perspicacia «Elqaná», núm. 8; 2Cr 28:6, 7. Fecha de la invasión según Perspicacia «Zicrí», núm. 10.
@@ -36,9 +43,15 @@ links:
 - title: 'Perspicacia: «Elqaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elqan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利加拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E5%8A%A0%E6%8B%BF/
 - title: 2 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: 历代志下 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/28/
 relations:
 - type: tie
   person: acaz
@@ -50,6 +63,8 @@ relations:
   reason: 2Cr 28:7 lo llama el segundo después del rey; Perspicacia «Elqaná», núm. 8, lo hace funcionario cercano a Acaz.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:7说他是王之下第二位人物；《洞悉圣经》“以利加拿”第8条说他是亚哈斯身边亲近的官员。
 - type: died_in
   place: juda
   inferred: true
@@ -59,5 +74,15 @@ relations:
   reason: '2Cr 28:6, 7: lo mataron en la invasión de Judá; el texto no dice en qué sitio.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:6、7：他在犹大被侵略时被杀；经文没有说在什么地方。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 亚哈斯王之下第二位人物，被细基利杀死；不是可拉的儿子、撒母耳的父亲，也不是其他利未人以利加拿。
+  name: 以利加拿
+  reason: 《洞悉圣经》“以利加拿”第8条；代下28:6、7。侵略的日期按《洞悉圣经》“细基利”第10条。
+  summary: 犹大官员，是亚哈斯王之下第二位重要人物。比加侵略犹大时，以法莲战士细基利把他杀了。
+  checked_on: '2026-11-27'
+  status: pending

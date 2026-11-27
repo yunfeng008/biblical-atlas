@@ -82,19 +82,19 @@ function calcularAristas(id) {
     // Un acompañante puede ir solo en un tramo (pregunta 3 de viajes-modelo): viajan juntos los que comparten una parada.
     const paradas = (x) => (v.paradas || []).filter((p) => x === v.persona || BE.acompanantes(v, p.orden).includes(x)).map((p) => p.orden);
     const mias = paradas(id);
-    poner({ sel: `viaje:${v.id}`, grupo: 'Hechos', verbo: v.persona === id ? 'su viaje' : 'va en este viaje', fecha: v.fecha, ref: v.referencia, fuentes: v.fuentes, razon: v.razon, estado: v.estado, origen: 'viaje' });
-    for (const g of gente) if (g !== id && BE.PERS[g] && paradas(g).some((k) => mias.includes(k))) poner({ sel: `persona:${g}`, grupo: 'Personas', verbo: `viajan juntos · ${v.nombre}`, fecha: v.fecha, ref: v.referencia, fuentes: v.fuentes, razon: v.razon, estado: v.estado, origen: 'viaje' });
+    poner({ sel: `viaje:${v.id}`, grupo: 'Hechos', verbo: BE.t(v.persona === id ? 'su viaje' : 'va en este viaje'), fecha: v.fecha, ref: v.referencia, fuentes: v.fuentes, razon: v.razon, estado: v.estado, origen: 'viaje' });
+    for (const g of gente) if (g !== id && BE.PERS[g] && paradas(g).some((k) => mias.includes(k))) poner({ sel: `persona:${g}`, grupo: 'Personas', verbo: BE.t('viajan juntos · {viaje}', { viaje: v.nombre }), fecha: v.fecha, ref: v.referencia, fuentes: v.fuentes, razon: v.razon, estado: v.estado, origen: 'viaje' });
   }
   // Los lugares de sus paradas, cada uno en el tramo en que estuvo allí (hoy solo Pablo tiene paradas).
   for (const s of BE.P || []) {
     if (s.viaje?.persona !== id) continue;
-    poner({ sel: `lugar:${s.lugar.id}`, grupo: 'Lugares', verbo: s.b - s.a > 0.4 ? 'se queda aquí' : 'pasa por aquí', tr: [s.a, s.b], textoFecha: s.p.fecha?.texto || fechaCorta(s.p.fecha), ref: s.p.referencia, fuentes: s.p.fuentes || s.viaje.fuentes, razon: s.p.razon, estado: s.p.estado, origen: 'parada', incierto: !!s.narrativa, fuerte: s.b - s.a > 0.4 });
+    poner({ sel: `lugar:${s.lugar.id}`, grupo: 'Lugares', verbo: BE.t(s.b - s.a > 0.4 ? 'se queda aquí' : 'pasa por aquí'), tr: [s.a, s.b], textoFecha: s.p.fecha?.texto || fechaCorta(s.p.fecha), ref: s.p.referencia, fuentes: s.p.fuentes || s.viaje.fuentes, razon: s.p.razon, estado: s.p.estado, origen: 'parada', incierto: !!s.narrativa, fuerte: s.b - s.a > 0.4 });
   }
   for (const e of BE.D.eventos || []) {
     if (!(e.personas || []).includes(id)) continue;
     const ref = (e.pasajes || []).join('; ');
     const base = { fecha: e.fecha, ref, fuentes: e.fuentes, razon: e.razon, estado: e.estado, origen: 'evento', incierto: e.fecha?.tipo === 'narrativa' || e.fecha?.tipo === 'derivada' };
-    poner({ ...base, sel: `evento:${e.id}`, grupo: 'Hechos', verbo: 'está en este suceso' });
+    poner({ ...base, sel: `evento:${e.id}`, grupo: 'Hechos', verbo: BE.t('está en este suceso') });
     // Con `presentes`, quien no está en la lista solo se nombra: los lugares del suceso no son lugares de su vida.
     const estuvo = !e.presentes || e.presentes.includes(id);
     // Solo el primer lugar: es donde ocurre lo principal y el único donde el suceso sitúa a sus personas (docs/investigacion/README.md).
@@ -104,28 +104,28 @@ function calcularAristas(id) {
     for (const g of e.personas) {
       if (g === id || !BE.PERS[g]) continue;
       const juntos = !e.presentes || (e.presentes.includes(id) && e.presentes.includes(g));
-      poner({ ...base, sel: `persona:${g}`, grupo: 'Personas', verbo: `${juntos ? 'juntos' : 'en el mismo suceso'}: ${e.titulo}` });
+      poner({ ...base, sel: `persona:${g}`, grupo: 'Personas', verbo: BE.t('{juntos}: {titulo}', { juntos: BE.t(juntos ? 'juntos' : 'en el mismo suceso'), titulo: e.titulo }) });
     }
   }
   for (const c of BE.D.cartas || []) {
     const roles = [];
-    if (c.escritor === id) roles.push('la escribe');
-    if ((c.destinatarios?.personas || []).includes(id)) roles.push('la recibe');
-    if ((c.portadores || []).includes(id)) roles.push('la lleva');
+    if (c.escritor === id) roles.push(BE.t('la escribe'));
+    if ((c.destinatarios?.personas || []).includes(id)) roles.push(BE.t('la recibe'));
+    if ((c.portadores || []).includes(id)) roles.push(BE.t('la lleva'));
     if (!roles.length) continue;
     poner({ sel: `carta:${c.id}`, grupo: 'Cartas', verbo: roles.join(' y '), fecha: c.fecha, ref: c.referencia, fuentes: c.fuentes, razon: c.razon, estado: c.estado, origen: 'carta', incierto: (c.escrita_en || []).length > 1 });
   }
   for (const pe of BE.D.periodos || []) {
     if (pe.persona !== id) continue;
-    poner({ sel: `periodo:${pe.id}`, grupo: 'Hechos', verbo: pe.tipo === 'rey' ? 'reina' : 'su periodo', fecha: pe.fecha, ref: refsDe(pe.razon), fuentes: pe.fuentes, razon: pe.razon, estado: pe.estado, origen: 'periodo' });
+    poner({ sel: `periodo:${pe.id}`, grupo: 'Hechos', verbo: BE.t(pe.tipo === 'rey' ? 'reina' : 'su periodo'), fecha: pe.fecha, ref: refsDe(pe.razon), fuentes: pe.fuentes, razon: pe.razon, estado: pe.estado, origen: 'periodo' });
   }
   for (const h of BE.D.hallazgos || []) {
     if (!(h.relaciona || []).includes(`persona:${id}`)) continue;
-    poner({ sel: `hallazgo:${h.id}`, grupo: 'Hechos', verbo: 'lo menciona un hallazgo', fecha: h.fecha_objeto, ref: refsDe(h.razon), fuentes: h.fuentes, razon: h.razon, estado: h.estado, origen: 'hallazgo', nivel2: true });
+    poner({ sel: `hallazgo:${h.id}`, grupo: 'Hechos', verbo: BE.t('lo menciona un hallazgo'), fecha: h.fecha_objeto, ref: refsDe(h.razon), fuentes: h.fuentes, razon: h.razon, estado: h.estado, origen: 'hallazgo', nivel2: true });
   }
   return out.filter((a) => BE.parseSel(a.sel));
 }
-const textoFecha = (a) => a.textoFecha || a.fecha?.texto || (a.fecha ? fechaCorta(a.fecha) : 'sin fecha');
+const textoFecha = (a) => a.textoFecha || a.fecha?.texto || (a.fecha ? fechaCorta(a.fecha) : BE.t('sin fecha'));
 
 // ---------------------------------------------------------------------------
 // Ficha
@@ -137,7 +137,7 @@ function barraVida(p) {
   const abierto = (x) => x == null;
   return `<div class="vida" title="${esc(f.texto || fechaCorta(f))}">
     <span class="vida-barra${abierto(f.desde) || f.aprox ? ' vida-barra--ini' : ''}${abierto(f.hasta) || f.aprox ? ' vida-barra--fin' : ''}"></span>
-    <span class="vida-texto"><span class="be-chrono be-chrono--tnm">${esc(f.texto || fechaCorta(f))}</span>${f.aprox ? ' <span class="be-muted">sin fecha exacta de principio ni de fin</span>' : ''}</span></div>`;
+    <span class="vida-texto"><span class="be-chrono be-chrono--tnm">${esc(f.texto || fechaCorta(f))}</span>${f.aprox ? ` <span class="be-muted">${BE.t('sin fecha exacta de principio ni de fin')}</span>` : ''}</span></div>`;
 }
 // Familia: padres, cónyuges, hijos y hermanos. build.py dice en qué grupo sale cada relación, visto desde cada lado
 // (family e inverse_family, de data/vocabulary.yaml): un padre de X hace a X su hijo; cónyuges y hermanos se repiten.
@@ -187,7 +187,7 @@ function oficioEs(codigo, ids) {
 }
 // Hermanos: con más de estos van aparte, plegados entre las relaciones, para que el bloque siga siendo corto.
 const MAX_HERMANOS = 6;
-const etiquetaDeducido = '<span class="be-chip etiqueta-deducido" title="Lo deduce la fuente; el texto bíblico no lo dice">deducido</span>';
+const etiquetaDeducido = () => `<span class="be-chip etiqueta-deducido" title="${esc(BE.t('Lo deduce la fuente; el texto bíblico no lo dice'))}">${BE.t('deducido')}</span>`;
 
 /** «Familia y cargo», bajo el resumen: padres, cónyuges, hijos, hermanos si son pocos, predecesor y sucesor en un
     cargo y los cargos con su periodo. Cada persona es un botón que la elige. Solo salen las filas que tienen a alguien;
@@ -205,32 +205,32 @@ function familiaCargoHtml(id) {
     const fecha = q?.fecha ? (q.fecha.texto || fechaCorta(q.fecha)) : '';
     const matiz = matizCargo || (varios && /\s/.test((a.palabra || '').trim()) ? a.palabra : '');
     const titulo = [enFila ? fecha : '', a.razon].filter(Boolean).join(' · ');
-    return `<li><button type="button" class="enlace-texto" data-sel="${esc(a.sel)}"${titulo ? ` title="${esc(titulo)}"` : ''}>${esc(q?.nombre || nombreDe(a.sel))}</button>${matiz ? ` <span class="be-muted">(${esc(matiz)})</span>` : ''}${a.deducido ? ` ${etiquetaDeducido}` : ''}${fecha && !enFila ? `<span class="fam-fecha">${esc(fecha)}</span>` : ''}${chipsRef(a) ? `<span class="fam-refs">${chipsRef(a)}</span>` : ''}</li>`;
+    return `<li><button type="button" class="enlace-texto" data-sel="${esc(a.sel)}"${titulo ? ` title="${esc(titulo)}"` : ''}>${esc(q?.nombre || nombreDe(a.sel))}</button>${matiz ? ` <span class="be-muted">(${esc(matiz)})</span>` : ''}${a.deducido ? ` ${etiquetaDeducido()}` : ''}${fecha && !enFila ? `<span class="fam-fecha">${esc(fecha)}</span>` : ''}${chipsRef(a) ? `<span class="fam-refs">${chipsRef(a)}</span>` : ''}</li>`;
   };
   const lista = (xs, f) => `<ul${xs.length > 3 ? ' class="fam-fila"' : ''}>${xs.map((a) => f(a, xs.length > 3)).join('')}</ul>`;
   // Con una sola persona el título es su vínculo («Padre», «Esposo», «Padre adoptivo»); con varias, el plural.
-  const titulo = (k, plural) => (g[k].length === 1 && g[k][0].palabra ? mayuscula(g[k][0].palabra) : plural);
+  const titulo = (k, plural) => (g[k].length === 1 && g[k][0].palabra ? mayuscula(g[k][0].palabra) : BE.t(plural));
   for (const [k, plural] of GRUPOS_FAMILIA) {
     if (!g[k].length || (k === 'siblings' && g[k].length > MAX_HERMANOS)) continue;
     filas.push([titulo(k, plural), lista(g[k], (a, enFila) => miembro(a, g[k].length > 1, enFila))]);
   }
   const hayFamilia = filas.length > 0;
-  const conCargo = (a) => { const es = oficioEs(a.oficio, [id, a.sel.slice(8)]); return es ? `como ${es}` : ''; };
-  if (s.antes.length) filas.push([s.antes.length > 1 ? 'Predecesores' : 'Predecesor', lista(s.antes, (a, enFila) => miembro(a, true, enFila, conCargo(a)))]);
-  if (s.despues.length) filas.push([s.despues.length > 1 ? 'Sucesores' : 'Sucesor', lista(s.despues, (a, enFila) => miembro(a, true, enFila, conCargo(a)))]);
+  const conCargo = (a) => { const es = oficioEs(a.oficio, [id, a.sel.slice(8)]); return es ? BE.t('como {cargo}', { cargo: es }) : ''; };
+  if (s.antes.length) filas.push([BE.t(s.antes.length > 1 ? 'Predecesores' : 'Predecesor'), lista(s.antes, (a, enFila) => miembro(a, true, enFila, conCargo(a)))]);
+  if (s.despues.length) filas.push([BE.t(s.despues.length > 1 ? 'Sucesores' : 'Sucesor'), lista(s.despues, (a, enFila) => miembro(a, true, enFila, conCargo(a)))]);
   // Un cargo que sale de un periodo (origin «period:<id>») enlaza ese periodo; el resto es su nombre y, si lo tiene, su lugar.
   const cargo = (o) => {
     const pe = String(o.origin || '').startsWith('period:') ? (BE.D.periodos || []).find((x) => x.id === o.origin.slice(7)) : null;
     const fecha = o.date ? (o.date.texto || fechaCorta(o.date)) : '';
-    const lugar = o.place && BE.L[o.place] ? ` en <button type="button" class="enlace-texto" data-sel="lugar:${esc(o.place)}">${esc(nombreDe(`lugar:${o.place}`))}</button>` : '';
+    const lugar = o.place && BE.L[o.place] ? BE.t(' en {lugar}', { lugar: `<button type="button" class="enlace-texto" data-sel="lugar:${esc(o.place)}">${esc(nombreDe(`lugar:${o.place}`))}</button>` }) : '';
     const que = pe ? `<button type="button" class="enlace-texto" data-sel="periodo:${esc(pe.id)}"${o.reason ? ` title="${esc(o.reason)}"` : ''}>${esc(pe.nombre)}</button>`
       : `<span${o.reason ? ` title="${esc(o.reason)}"` : ''}>${esc(o.es || o.office)}</span>${lugar}`;
-    return `<li>${que}${o.inferred ? ` ${etiquetaDeducido}` : ''}${fecha ? `<span class="fam-fecha">${esc(fecha)}</span>` : ''}</li>`;
+    return `<li>${que}${o.inferred ? ` ${etiquetaDeducido()}` : ''}${fecha ? `<span class="fam-fecha">${esc(fecha)}</span>` : ''}</li>`;
   };
-  if (cargos.length) filas.push([cargos.length > 1 ? 'Cargos' : 'Cargo', `<ul>${cargos.map(cargo).join('')}</ul>`]);
+  if (cargos.length) filas.push([BE.t(cargos.length > 1 ? 'Cargos' : 'Cargo'), `<ul>${cargos.map(cargo).join('')}</ul>`]);
   if (!filas.length) return '';
   const hayCargo = s.antes.length || s.despues.length || cargos.length;
-  const cabecera = hayFamilia && hayCargo ? 'Familia y cargo' : hayFamilia ? 'Familia' : 'Cargo';
+  const cabecera = BE.t(hayFamilia && hayCargo ? 'Familia y cargo' : hayFamilia ? 'Familia' : 'Cargo');
   return `<div class="familia-cargo"><h3 class="be-card__eyebrow">${cabecera}</h3>
     <dl class="familia-lista">${filas.map(([t, dd]) => `<dt>${esc(t)}</dt><dd>${dd}</dd>`).join('')}</dl></div>`;
 }
@@ -272,10 +272,10 @@ const ABIERTOS = new Map();
 function grupoRelacionHtml(id, gr, li) {
   const n = gr.items.length;
   const cuerpo = gr.items.map(li).join('');
-  if (n <= ABIERTA_HASTA) return `<div class="rel-grupo"><h4 class="rel-grupo__titulo">${esc(gr.titulo)} <b class="cuenta">${n}</b></h4><ul class="relaciones">${cuerpo}</ul></div>`;
+  if (n <= ABIERTA_HASTA) return `<div class="rel-grupo"><h4 class="rel-grupo__titulo">${esc(BE.t(gr.titulo))} <b class="cuenta">${n}</b></h4><ul class="relaciones">${cuerpo}</ul></div>`;
   const abierto = !!ABIERTOS.get(id)?.has(gr.k);
   const lid = `rel-grupo-${id}-${gr.k}`;
-  return `<div class="rel-grupo rel-grupo--plegable"><h4 class="rel-grupo__titulo"><button type="button" class="rel-grupo__boton" aria-expanded="${abierto}" aria-controls="${esc(lid)}" data-rel-grupo="${esc(gr.k)}" data-persona="${esc(id)}"><span>${esc(gr.titulo)}</span> <b class="cuenta">${n}</b></button></h4>
+  return `<div class="rel-grupo rel-grupo--plegable"><h4 class="rel-grupo__titulo"><button type="button" class="rel-grupo__boton" aria-expanded="${abierto}" aria-controls="${esc(lid)}" data-rel-grupo="${esc(gr.k)}" data-persona="${esc(id)}"><span>${esc(BE.t(gr.titulo))}</span> <b class="cuenta">${n}</b></button></h4>
     <ul class="relaciones" id="${esc(lid)}"${abierto ? '' : ' hidden'}>${cuerpo}</ul></div>`;
 }
 document.addEventListener('click', (e) => {
@@ -348,7 +348,7 @@ function fichaPersona(id) {
   const p = BE.PERS[id];
   const as = aristas(id);
   const nSinPasaje = sinPasaje(id);
-  const avisoSinPasaje = nSinPasaje ? `<p class="be-muted">${nSinPasaje === 1 ? 'Una relación no se muestra: todavía no cita un pasaje ni una fuente que lo diga.' : `${nSinPasaje} relaciones no se muestran: todavía no citan un pasaje ni una fuente que lo diga.`}</p>` : '';
+  const avisoSinPasaje = nSinPasaje ? `<p class="be-muted">${nSinPasaje === 1 ? BE.t('Una relación no se muestra: todavía no cita un pasaje ni una fuente que lo diga.') : BE.t('{n} relaciones no se muestran: todavía no citan un pasaje ni una fuente que lo diga.', { n: nSinPasaje })}</p>` : '';
   cargarVideosPersonas();
   // Lo que ya sale en «Familia y cargo» no se repite abajo; los hermanos, si son muchos, sí van abajo, plegados.
   const muchosHermanos = familia(id).siblings.length > MAX_HERMANOS;
@@ -362,7 +362,7 @@ function fichaPersona(id) {
   const viajes = as.filter((a) => a.origen === 'viaje' && a.sel.startsWith('viaje:'));
   const cartas = as.filter((a) => a.origen === 'carta');
   const recorridos = (BE.D.recorridos || []).filter((r) => (r.paradas || []).some((x) => x.sel === `persona:${id}`));
-  const tag = (a) => (a.deducido ? etiquetaDeducido : '');
+  const tag = (a) => (a.deducido ? etiquetaDeducido() : '');
   const relacionLi = (a) => `<li>${verboConBoton(a)}${tag(a)}
         <span class="rel-meta">${a.fecha ? esc(textoFecha(a)) : ''}${a.fecha && chipsRef(a) ? ' · ' : ''}${chipsRef(a)}</span>${a.razon ? `<span class="rel-razon">${esc(a.razon)}</span>` : ''}</li>`;
   return `${BE.migas(BE.t('Personas'), p.nombre)}${BE.cerrarHtml()}
@@ -376,21 +376,21 @@ function fichaPersona(id) {
       ${BE.enlacesHtml(p.enlaces)}
       <div class="acciones-persona"><button type="button" class="be-btn be-btn--sm" data-grafo="${esc(id)}">${BE.t('Ver en el grafo')}</button><button type="button" class="be-btn be-btn--sm" data-relacionar="persona:${esc(id)}">${BE.t('Relacionar con…')}</button></div>
     </div><div class="be-card__foot">${BE.estadoHtml(p.estado)}</div></section>
-    ${recorridos.length ? `<div class="be-note be-note--uncertain aviso-recorrido"><span aria-hidden="true">◎</span><span>Esta ficha forma parte de un recorrido: ${recorridos.map((r) => `<button type="button" class="enlace-texto" data-sel="recorrido:${esc(r.id)}">${esc(r.titulo)}</button>`).join(', ')}.</span></div>` : ''}
+    ${recorridos.length ? `<div class="be-note be-note--uncertain aviso-recorrido"><span aria-hidden="true">◎</span><span>${BE.t('Esta ficha forma parte de un recorrido: {recorridos}.', { recorridos: recorridos.map((r) => `<button type="button" class="enlace-texto" data-sel="recorrido:${esc(r.id)}">${esc(r.titulo)}</button>`).join(', ') })}</span></div>` : ''}
     ${rels.length || avisoSinPasaje ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Relaciones')} <b class="cuenta">${rels.length}</b></h3>
       ${gruposRelacion(rels).map((gr) => grupoRelacionHtml(id, gr, relacionLi)).join('')}${avisoSinPasaje}</div></section>` : ''}
     ${lugares.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Lugares de su vida')} <b class="cuenta">${lugares.length}</b></h3>
       <div class="be-list">${lugares.slice(0, 14).map((a) => BE.botonSel(a.sel, nombreDe(a.sel), esc([a.tr ? textoFecha(a) : '', a.verbo].filter(Boolean).join(' · ')))).join('')}</div>
-      ${lugares.length > 14 ? `<p class="be-muted">Y ${lugares.length - 14} más: están todos en el grafo.</p>` : ''}</div></section>` : ''}
+      ${lugares.length > 14 ? `<p class="be-muted">${BE.t('Y {n} más: están todos en el grafo.', { n: lugares.length - 14 })}</p>` : ''}</div></section>` : ''}
     ${eventos.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Sucesos')} <b class="cuenta">${eventos.length}</b></h3>
       <div class="be-list">${eventos.map((a) => BE.botonSel(a.sel, nombreDe(a.sel), esc([textoFecha(a), a.ref].filter(Boolean).join(' · ')))).join('')}</div></div></section>` : ''}
-    ${viajes.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${viajes.some((a) => a.verbo === 'su viaje') ? 'Sus viajes' : 'Viajes'}</h3>
+    ${viajes.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t(viajes.some((a) => a.verbo === BE.t('su viaje')) ? 'Sus viajes' : 'Viajes')}</h3>
       <div class="be-list">${viajes.map((a) => BE.botonSel(a.sel, nombreDe(a.sel), `${esc(a.ref || '')} · ${esc(textoFecha(a))}`)).join('')}</div></div></section>` : ''}
-    ${cartas.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Cartas <b class="cuenta">${cartas.length}</b></h3>
+    ${cartas.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Cartas')} <b class="cuenta">${cartas.length}</b></h3>
       <div class="be-list">${cartas.sort((x, y) => (x.tr?.[0] ?? 1e9) - (y.tr?.[0] ?? 1e9)).map((a) => BE.botonSel(a.sel, nombreDe(a.sel), esc(`${a.verbo} · ${textoFecha(a)}`))).join('')}</div></div></section>` : ''}
-    ${(p.no_afirmamos || []).length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Lo que no afirmamos</h3>
-      <ul class="no-afirmamos">${p.no_afirmamos.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p class="be-muted">Ni la Biblia ni las fuentes enlazadas lo dicen; por eso no sale en el mapa ni en la línea.</p></div></section>` : ''}
-    ${(p.no_confundir_con || []).filter((x) => BE.PERS[x]).length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">No confundir con</h3>
+    ${(p.no_afirmamos || []).length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Lo que no afirmamos')}</h3>
+      <ul class="no-afirmamos">${p.no_afirmamos.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p class="be-muted">${BE.t('Ni la Biblia ni las fuentes enlazadas lo dicen; por eso no sale en el mapa ni en la línea.')}</p></div></section>` : ''}
+    ${(p.no_confundir_con || []).filter((x) => BE.PERS[x]).length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('No confundir con')}</h3>
       <div class="be-list">${p.no_confundir_con.filter((x) => BE.PERS[x]).map((x) => BE.botonSel(`persona:${x}`, BE.PERS[x].nombre, esc(BE.PERS[x].desambiguacion || BE.PERS[x].resumen || ''))).join('')}</div></div></section>` : ''}
     ${BE.videosHtml(id, VIDEOS_PERSONAS || {}, true)}
     ${BE.porQueHtml(p)}`;
@@ -452,7 +452,7 @@ BE.tipo('persona', {
       const pp = puntuar([p.nombre, ...(p.nombres || []).map((n) => n.nombre), ...(p._es || [])]);
       if (!pp) continue;
       const n = mismos[BE.norm(p.nombre)];
-      out.push({ grupo: 'Personas', sel: { tipo: 'persona', id: p.id }, titulo: p.nombre, meta: p.desambiguacion || p.resumen || '', puntos: pp, etiqueta: n > 1 ? `${n} con este nombre` : '' });
+      out.push({ grupo: 'Personas', sel: { tipo: 'persona', id: p.id }, titulo: p.nombre, meta: p.desambiguacion || p.resumen || '', puntos: pp, etiqueta: n > 1 ? BE.t('{n} con este nombre', { n }) : '' });
     }
     return out;
   },

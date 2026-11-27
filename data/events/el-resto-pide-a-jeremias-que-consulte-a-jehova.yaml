@@ -39,13 +39,28 @@ links:
 - title: Jeremías 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/42/
   type: bible
+  zh:
+    title: '耶利米书 42（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/42/'
 - title: 'Perspicacia: «Johanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Johan%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约哈南”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%93%88%E5%8D%97/'
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 42001 a 942001: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: '叙事次序从42001改为942001：系列按事件的日期排列，因为这卷书是按主题、不是按事情发生的顺序编排的。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '剩下的人求耶利米求问耶和华'
+  summary: '约哈难、何沙雅的儿子耶撒尼雅、其他首领和全体百姓恳求耶利米求问耶和华该怎么做。他答应了，他们起誓无论答案是好是坏都要顺从。'
+  reason: '耶42:1-6。经文没有重复地点：他们仍停在去埃及的路上，金罕的客店那里。《洞悉圣经》“约哈南”第5条和“雅撒尼雅”第4条；研究3第6段。按日期排序。'
+  checked_on: '2026-11-25'
+  status: pending

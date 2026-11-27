@@ -4,7 +4,12 @@ name: Elimas
 names:
 - name: Elimas
   note: Nombre o título de oficio; Perspicacia lo traduce «Hechicero».
+  zh:
+    name: '以吕马'
+    note: '名字或职衔；《洞悉圣经》译作“术士”。'
 - name: Bar-Jesús
+  zh:
+    name: '巴耶稣'
 date:
   from: 47
   to: 47
@@ -13,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 47 e.c.
+  zh:
+    text: '约公元47年'
 summary: 'Hechicero y falso profeta judío de Pafos, consejero del procónsul. Se opuso a Pablo y quedó ciego por
   un tiempo: es el primer milagro de Pablo que registra la Biblia.'
 reason: Perspicacia «Bar-Jesús» (párr. 1 a 3); Hch 13:6-12.
@@ -24,12 +31,21 @@ links:
 - title: 'Perspicacia: «Bar-Jesús»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bar-Jes%C3%BAs/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴耶稣”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E8%80%B6%E7%A8%A3/'
 - title: Hechos 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/13/
   type: bible
+  zh:
+    title: '使徒行传 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/13/'
 - title: 'Perspicacia: «Elimas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elimas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以吕马”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%90%95%E9%A9%AC/'
 perspicacia: '1200000563'
 checked_on: '2026-09-29'
 status: verified
@@ -43,3 +59,11 @@ relations:
   reason: Perspicacia lo llama «judío de Pafos».
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》称他为“帕弗的犹太人”。'
+zh:
+  name: '以吕马'
+  summary: '帕弗的犹太术士和假先知，是方伯的谋士。他反对保罗，暂时瞎了眼：这是圣经记载的保罗行的第一个神迹。'
+  reason: '《洞悉圣经》“巴耶稣”（第1到3段）；徒13:6-12。'
+  checked_on: '2026-11-25'
+  status: pending

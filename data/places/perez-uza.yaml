@@ -4,10 +4,19 @@ name: Pérez-Uzá
 names:
 - name: Pérez-Uzá
   note: Significa «brecha de Uzá» (nota de 2Sa 6:8). Nombre que recibió la era tras la muerte de Uzá.
+  zh:
+    name: '毗列斯乌撒'
+    note: '意思是“乌撒的裂口”（撒下6:8的注释）。乌撒死后，那禾场得了这个名字。'
 - name: Era de Nacón
   note: Nombre de la era en 2Sa 6:6.
+  zh:
+    name: '拿昆的禾场'
+    note: '撒下6:6中打谷场的名称。'
 - name: Era de Kidón
   note: Así la llama 1Cr 13:9. Perspicacia «Nacón» ve probable que un nombre sea el del sitio y el otro el de su dueño.
+  zh:
+    name: '基顿的禾场'
+    note: '代上13:9如此称它。《洞悉圣经》“拿艮”认为很可能一个名称是地名，另一个是其主人的名字。'
 type: region
 lat: null
 lon: null
@@ -30,6 +39,10 @@ candidates:
   reason: Perspicacia no conoce el sitio. 2Sa 6:2-8 pone la era en el camino del Arca hacia Jerusalén, antes de llegar.
   coord_source: calculation
   note: 'Centro: punto medio entre los puntos de OpenBible de Quiryat-Jearim y Jerusalén. Radio nuestro, la mitad de esa distancia.'
+  zh:
+    name: '在从基列耶琳到耶路撒冷的路上'
+    reason: '《洞悉圣经》不知道该地点。撒下6:2-8把禾场放在约柜前往耶路撒冷的路上，尚未到达之前。'
+    note: '中心：OpenBible中基列耶琳与耶路撒冷两点之间的中点。半径是我们定的，为该距离的一半。'
 summary: Era en el camino del Arca de Quiryat-Jearim a Jerusalén, donde Jehová mató a Uzá por sujetar el Arca. David la llamó
   Pérez-Uzá. Hoy no se sabe dónde estaba.
 reason: 'Perspicacia «Pérez-uzah» y «Nacón»; 2Sa 6:6-8; 1Cr 13:9-11. Perspicacia no sitúa la era: sin punto, con una zona
@@ -45,14 +58,32 @@ links:
 - title: 'Perspicacia: «Pérez-uzah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/P%C3%A9rez-uzah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“法勒斯乌撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%95%E5%8B%92%E6%96%AF%E4%B9%8C%E6%92%92/'
 - title: 'Perspicacia: «Nacón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nac%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拿康”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%BA%B7/'
 - title: 2 Samuel 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/6/
   type: bible
+  zh:
+    title: '撒母耳记下 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/6/'
 - title: 'Perspicacia: «Kidón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kid%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基顿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E9%A1%BF/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '毗列斯乌撒'
+  summary: '在约柜从基列耶琳运往耶路撒冷的路上，耶和华因乌撒扶约柜而击杀他。大卫称那地为毗列斯乌撒。今日不知其所在。'
+  reason: '《洞悉圣经》“毗列斯乌撒”和“拿艮”；撒下6:6-8；代上13:9-11。《洞悉圣经》没有确定具体地点：不设点，只给出估算区域。'
+  checked_on: '2026-11-27'
+  status: pending

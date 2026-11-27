@@ -3,6 +3,8 @@ id: dison
 name: Disón
 names:
 - name: Disón
+  zh:
+    name: 底顺
 perspicacia: '1200001195'
 summary: Jeque horeo de Seír, padre de Hemdán, Esbán, Itrán y Kerán. Perspicacia deja abierto si es el Disón hijo de Aná o
   un sobrino suyo con el mismo nombre.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Disón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dis%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底顺”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E9%A1%BA/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: seir
@@ -30,6 +38,8 @@ relations:
   checked_on: '2026-10-12'
   word: ancestor
   status: verified
+  zh:
+    reason: 创36:21把他算在西珥的儿子当中；《洞悉圣经》“底顺”没有定论他是儿子还是后代。
 - type: kin
   person: ana-hijo-de-zibeon
   word: father
@@ -41,6 +51,8 @@ relations:
   reason: Gé 36:25 da un Disón hijo de Aná; Perspicacia no decide si es este jeque o un sobrino suyo.
   checked_on: '2026-10-12'
   status: pending
+  zh:
+    reason: 创36:25提到一个亚拿的儿子底顺；《洞悉圣经》没有决定他是不是这位族长或他的侄子。
 - type: lived_in
   place: seir
   inferred: false
@@ -50,5 +62,14 @@ relations:
   reason: 'Gé 36:21, 30: jeque horeo en la tierra de Seír.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:21、30：西珥地的何利人族长。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 底顺
+  reason: 《洞悉圣经》“底顺”第1—3段；创36:21、25、26、30。
+  summary: 西珥的何利人族长，欣但、伊是班、益兰和基兰的父亲。《洞悉圣经》没有定论他是亚拿的儿子底顺，还是同名的一个侄子。
+  checked_on: '2026-11-27'
+  status: pending

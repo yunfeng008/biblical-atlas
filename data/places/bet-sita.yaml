@@ -3,6 +3,8 @@ id: bet-sita
 name: Bet-Sitá
 names:
 - name: Bet-Sitá
+  zh:
+    name: '伯示他'
 type: city
 lat: 32.55158
 lon: 35.42624
@@ -23,8 +25,21 @@ links:
 - title: 'Perspicacia: «Bet-sitá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-sit%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯示他”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E7%A4%BA%E4%BB%96/'
 - title: Jueces 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/7/
   type: bible
+  zh:
+    title: '士师记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/7/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伯示他'
+  summary: '基甸击败的米甸人逃往约旦河途中的城市。它一定在摩利山和哈律泉以东或东南。'
+  reason: '《洞悉圣经》“伯示他”；士7:22。有人将其定在沙塔（贝特哈希塔），隐哈律东南东4.5公里；另有人认为离战场太近。OpenBible：仅取这些点。'
+  coord_note: 'OpenBible中沙塔的点（其第三个认定），据《洞悉圣经》是有人提议的地点；另有人寻找更东南的地方。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 748 y 742 a.e.c. (tiempo narrativo: desde que Hosea reina del todo hasta el sitio de Samaria)'
+  zh:
+    text: 公元前748–742年（叙事时间：从何细亚完全作王到撒玛利亚被围）
 narrative_order:
   series: 2-reyes
   order: 17003
@@ -37,5 +39,15 @@ links:
 - title: 2 Reyes 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/17/
   type: bible
+  zh:
+    title: 列王纪下 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/17/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 何细亚投靠埃及王索，撒缦以色把他囚禁
+  summary: 撒缦以色使何细亚成为他的臣属，向他征收贡物。何细亚停止进贡，派使者去见埃及王索；亚述王发现后，把他囚禁起来。
+  reason: 附表A6-B说何细亚约在公元前748年完全作王；围攻在公元前742年开始（《洞悉圣经》“希西家”）。“何细亚”第4条把囚禁放在围攻之前。经文没有说地点：这件事没有把任何人定位到具体地点。
+  checked_on: '2026-11-25'
+  status: pending

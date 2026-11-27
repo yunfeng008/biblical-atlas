@@ -3,6 +3,8 @@ id: rio-pison
 name: Río Pisón
 names:
 - name: Río Pisón
+  zh:
+    name: '皮孙河'
 type: river
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
     Su curso se desconoce.
   note: 'Centro y radio: los del candidato favorecido de nuestra ficha de Edén, calculados por nosotros.'
   coord_source: calculation
+  zh:
+    name: '在其发源处，即伊甸地区'
+    reason: '《洞悉圣经》“比逊”把伊甸定在这条河流分支的发源处，可能在今土耳其东部。其河道不明。'
+    note: '圆心和半径：我们伊甸条目中首选候选地点的圆心和半径，由我们计算。'
 summary: 'Primero de los cuatro brazos del río de Edén. Rodeaba la tierra de Havilá. Hoy no se sabe qué río era: el Diluvio
   y los terremotos pudieron borrar su rastro.'
 reason: Perspicacia «Pisón», párr. 2 y 3; Gé 2:10-12. Las identificaciones propuestas, del este de Turquía al Ganges, son conjeturas.
@@ -36,8 +42,20 @@ links:
 - title: 'Perspicacia: «Pisón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pis%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比逊”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E9%80%8A/'
 - title: Génesis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/2/
   type: bible
+  zh:
+    title: '创世记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/2/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '皮孙河'
+  summary: '伊甸河四条支流中的第一条，环绕哈腓拉地。今天已不知道是哪条河：洪水和大能地震可能抹去了它的痕迹。'
+  reason: '《洞悉圣经》“比逊”第2、3段；创2:10-12。所提出的各种认定，从土耳其东部到恒河，都属推测。'
+  checked_on: '2026-11-27'
+  status: pending

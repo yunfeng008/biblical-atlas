@@ -3,6 +3,8 @@ id: jezreel-de-juda
 name: Jezreel
 names:
 - name: Jezreel
+  zh:
+    name: '耶斯列'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,9 @@ candidates:
   reason: El texto la nombra con Jutá en la montaña de Judá; OpenBible da este radio alrededor de Yatta.
   coord_source: openbible:ad94cc9
   coord_url: https://www.openbible.info/geo/ancient/ad94cc9/jezreel-1
+  zh:
+    name: '距犹他不到7公里'
+    reason: '经文将其与犹大山地的犹他并列；OpenBible给出亚塔周围的这一半径。'
 summary: Ciudad de la montaña de Judá, sin identificar. Probablemente era la tierra de Ahinoam, una de las esposas de David.
   No es la Jezreel de Isacar.
 reason: Perspicacia «Jezreel», núm. 3; Jos 15:56; 1Sa 25:43. OpenBible solo la pone a menos de 7 km de Yatta, la antigua Jutá.
@@ -36,5 +41,14 @@ links:
 - title: 'Perspicacia: «Jezreel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jezreel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶斯列”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%96%AF%E5%88%97/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '耶斯列'
+  summary: '犹大山地的一座城，未能确定位置。它可能是大卫其中一个妻子亚希暖的家乡。它不是以萨迦的耶斯列。'
+  reason: '《洞悉圣经》“耶斯列”，第3条；书15:56；撒上25:43。OpenBible仅将其置于距亚塔（古犹大）不到7公里处。'
+  checked_on: '2026-11-27'
+  status: pending

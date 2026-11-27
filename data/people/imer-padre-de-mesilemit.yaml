@@ -3,6 +3,8 @@ id: imer-padre-de-mesilemit
 name: Imer
 names:
 - name: Imer
+  zh:
+    name: 音麦
 perspicacia: 1200002153#2
 summary: Sacerdote, padre de Mesilemit, de cuya casa salieron sacerdotes que vivieron en Jerusalén tras el destierro. Perspicacia
   ve posible que sea el jefe del turno 16 de David.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Imer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Imer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“音麦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9F%B3%E9%BA%A6/
 relations: []
 checked_on: '2026-10-14'
 status: verified
@@ -23,3 +28,11 @@ distinct_from:
 - imer-padre-de-sadoc
 disambiguation: El padre de Mesilemit en la lista de sacerdotes de 1Cr 9:12; no el padre del Pasjur que puso a Jeremías en
   el cepo. Perspicacia ve posible que sea el jefe del turno 16 de David.
+
+zh:
+  disambiguation: 代上9:12祭司名单里米施利密的父亲；不是把耶利米关进枷里的巴施户的父亲。《洞悉圣经》认为他有可能是大卫时代第16班次的首领。
+  name: 音麦
+  reason: 《洞悉圣经》“音麦”第2条；代上9:12。
+  summary: 祭司，是米施利密的父亲；米施利密的家族出了住在耶路撒冷的祭司（被掳归回后）。《洞悉圣经》认为他有可能是大卫时代第16班次的首领。
+  checked_on: '2026-11-27'
+  status: pending

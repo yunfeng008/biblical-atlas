@@ -4,10 +4,19 @@ name: Sisac
 names:
 - name: Sisac
   note: Forma de la TNM (1Re 11:40; 14:25).
+  zh:
+    name: 示撒
+    note: 新世界译本的形式（王上11:40；14:25）。
 - name: Sisaq
   note: Forma de Perspicacia.
+  zh:
+    name: 示撒
+    note: 《洞悉圣经》的形式。
 - name: Sesonq I
   note: Nombre en los registros egipcios.
+  zh:
+    name: 舍松克一世
+    note: 埃及记录里的名字。
 summary: Rey de Egipto que acogió a Jeroboán. En el quinto año de Rehoboam invadió Judá y se llevó los tesoros del templo.
   Un relieve de Karnak enumera ciudades que conquistó.
 reason: Perspicacia «Sisaq», párr. 1-3; 1Re 11:40 y 14:25-26.
@@ -21,17 +30,27 @@ links:
 - title: 'Perspicacia: «Sisaq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sisaq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%92%92/
 - title: 1 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/14/
   type: bible
+  zh:
+    title: 列王纪上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/14/
 perspicacia: '1200004069'
 history:
 - date: '2026-09-30'
   change: La TNM escribe Sisac (1Re 11:40; 14:25; 2Cr 12:2); Sisaq, la forma de Perspicacia, queda en los nombres.
   source: 1-reyes-11
+  zh:
+    change: 新世界译本写作示撒（王上11:40；14:25；代下12:2）；《洞悉圣经》的拼法也译作示撒，留在别名里。
 - date: '2026-09-30'
   change: Sisac, la grafía de la TNM, pasa a ser el primer nombre; Sisaq se conserva como la de Perspicacia.
   source: 1-reyes-11
+  zh:
+    change: 新世界译本的拼法示撒成为第一名称；示撒保留为《洞悉圣经》的拼法。
 checked_on: '2026-10-13'
 status: verified
 relations:
@@ -47,3 +66,12 @@ relations:
   reason: 1Re 11:40 lo llama Sisac, el rey de Egipto.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上11:40称他为埃及王示撒。
+
+zh:
+  name: 示撒
+  reason: 《洞悉圣经》“示撒”第1到3段；王上11:40和14:25-26。
+  summary: 埃及王，曾收留耶罗波安。罗波安第五年，他入侵犹大，夺走了圣殿的宝物。卡纳克的一幅浮雕列出了他攻取的城市。
+  checked_on: '2026-11-27'
+  status: pending

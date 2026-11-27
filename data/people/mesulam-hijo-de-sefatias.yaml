@@ -3,6 +3,8 @@ id: mesulam-hijo-de-sefatias
 name: Mesulam
 names:
 - name: Mesulam
+  zh:
+    name: 米书兰
 perspicacia: 1200003014#8
 summary: Benjamita, cabeza de familia en Jerusalén después del destierro. Su linaje sube por Sefatías y Reuel hasta Ibniya.
 reason: Perspicacia «Mesulam», núm. 8; 1Cr 9:3, 8, 9.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Mesulam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesulam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米书兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E4%B9%A6%E5%85%B0/
 relations:
 - type: kin
   person: sefatias-hijo-de-reuel
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 9:8: Mesulam, hijo de Sefatías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:8：米书兰是示法提雅的儿子。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -32,6 +39,8 @@ relations:
   reason: '1Cr 9:3, 8, 9: jefe de casa paterna de los benjamitas que vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:3、8、9：住在耶路撒冷的便雅悯父家长老。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -57,3 +66,11 @@ distinct_from:
 - mesulam-portero
 disambiguation: 'Mesulam núm. 8 de Perspicacia: benjamita hijo de Sefatías que vivió en Jerusalén tras el destierro. No el
   padre de Salú ni los Mesulam sacerdotes.'
+
+zh:
+  disambiguation: 《洞悉圣经》第8条的米书兰：示法提雅的儿子、被掳归回后住在耶路撒冷的便雅悯人。不是撒路的父亲，也不是祭司米书兰。
+  name: 米书兰
+  reason: 《洞悉圣经》“米书兰”第8条；代上9:3、8、9。
+  summary: 便雅悯人，被掳归回后在耶路撒冷是一家之长。他的谱系经示法提雅和流珥上溯到益尼雅。
+  checked_on: '2026-11-27'
+  status: pending

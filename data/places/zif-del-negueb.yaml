@@ -3,6 +3,8 @@ id: zif-del-negueb
 name: Zif
 names:
 - name: Zif
+  zh:
+    name: '西弗'
 type: city
 lat: 30.99677
 lon: 34.98188
@@ -20,5 +22,15 @@ links:
 - title: 'Perspicacia: «Zif»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zif/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西弗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%BC%97/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '西弗'
+  summary: '犹大南部的一座城，没有认定。不是山区那座西弗，在希伯仑东南，大卫在那里躲藏。'
+  reason: '《洞悉圣经》“西弗”第2条；书15:24。OpenBible：只取这个点。'
+  coord_note: '泽菲废墟，OpenBible 的第一个认定；《洞悉圣经》没有认定它。'
+  checked_on: '2026-11-25'
+  status: pending

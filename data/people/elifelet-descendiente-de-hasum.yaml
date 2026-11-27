@@ -3,6 +3,8 @@ id: elifelet-descendiente-de-hasum
 name: Elifélet
 names:
 - name: Elifélet
+  zh:
+    name: 以利法列
 perspicacia: 1200001315#6
 summary: Israelita de los hijos de Hasum. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Elifélet»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elif%C3%A9let/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利法列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%B3%95%E5%88%97/
 relations:
 - type: kin
   person: hasum
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:33把他列在哈顺的儿子当中；《洞悉圣经》“以利法列”第6条。
 checked_on: '2026-10-13'
 status: verified
 disambiguation: El de los hijos de Hasum de Esd 10:33; no los demás Elifélet que registra Perspicacia.
@@ -34,3 +41,11 @@ distinct_from:
 - elifelet-hijo-de-david
 - elifelet-hijo-de-eshec
 - elpelet
+
+zh:
+  disambiguation: 拉10:33哈顺后代中的以利法列；不是《洞悉圣经》记录的其他以利法列。
+  name: 以利法列
+  reason: 《洞悉圣经》“以利法列”第6条；拉10:33、44。
+  summary: 哈顺后代中的以色列人。他娶了外邦女子，以斯拉纠正这些婚姻时（公元前468-467年），他和儿子们一起把妻子打发走了。
+  checked_on: '2026-11-27'
+  status: pending

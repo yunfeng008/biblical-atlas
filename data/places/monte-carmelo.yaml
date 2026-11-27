@@ -3,9 +3,14 @@ id: monte-carmelo
 name: Monte Carmelo
 names:
 - name: Carmelo
+  zh:
+    name: 迦密
 - name: Jebel el-Karmal (Har Karmel)
   modern: true
   note: Nombres árabe y hebreo con que hoy se designa, según Perspicacia, la serranía noroccidental de la cordillera.
+  zh:
+    name: 杰贝勒·卡尔迈勒（哈·卡梅尔）
+    note: 按《洞悉圣经》，今天用阿拉伯语和希伯来语这样称呼这条山脉西北段的山岭。
 type: mountain
 lat: 32.6725
 lon: 35.023333
@@ -30,13 +35,27 @@ links:
 - title: 'Perspicacia: «Carmelo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Carmelo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦密”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%AF%86/
 - title: 1 Reyes 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/18/
   type: bible
+  zh:
+    title: 列王纪上 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/18/
 history:
 - date: '2026-09-30'
   change: El resumen añade a Eliseo, a quien la sunamita buscó en el Carmelo cuando murió su hijo (2Re 4:25; Perspicacia «Carmelo»,
     núm. 1).
   source: 2-reyes-4
+  zh:
+    change: 摘要加上以利沙，书念妇人在儿子死后到迦密去找他（王下4:25；《洞悉圣经》“迦密”第1条）。
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: 迦密山
+  reason: 《洞悉圣经》“迦密”第1条第2-4段；王上18:19-40。OpenBible：只取这个点。
+  summary: 约50公里长的山脉，一直延伸到地中海，从西南边封闭耶斯列谷。以利亚在那里跟巴力的先知对峙，书念妇人到那里去找以利沙。
+  checked_on: '2026-11-25'
+  status: pending

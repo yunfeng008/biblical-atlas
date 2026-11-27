@@ -3,6 +3,8 @@ id: salma-hijo-de-hur
 name: Salmá
 names:
 - name: Salmá
+  zh:
+    name: '撒玛'
 perspicacia: 1200003804#2
 summary: 'Hijo de Hur, de la rama de Caleb en Judá. Fue «padre» de Belén: de él venían los que se asentaron allí, en Netofá
   y en Atrot-Bet-Joab.'
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Salmá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salm%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%8E%9B/'
 relations:
 - type: kin
   person: hur-hijo-de-caleb
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 2:50, 51: hijo de Hur, el primer hijo de Efrata.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上2:50、51：户珥的儿子，以法他的长子。'
 - type: kin
   person: haref
   word: brother
@@ -33,8 +40,17 @@ relations:
   reason: '1Cr 2:51: Salmá y Haref, hijos de Hur.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上2:51：撒玛和哈勒，户珥的儿子。'
 disambiguation: Salmá hijo de Hur, padre de Belén; no Salmón, al que 1Cr 2:11 llama Salmá, el padre de Boaz.
 distinct_from:
 - salmon
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '撒玛'
+  disambiguation: '户珥的儿子撒玛，伯利恒之父；不是撒门，代上2:11称撒门为撒玛，即波阿斯的父亲。'
+  summary: '户珥的儿子，属犹大迦勒的支系。他是伯利恒的“父亲”：定居在伯利恒、尼陀法和亚他绿伯约押的人都出自他。'
+  reason: '《洞悉圣经》“撒玛”第2项；代上2:51、54。'
+  checked_on: '2026-11-27'
+  status: pending

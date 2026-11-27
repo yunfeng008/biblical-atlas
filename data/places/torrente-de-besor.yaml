@@ -3,6 +3,8 @@ id: torrente-de-besor
 name: Torrente de Besor
 names:
 - name: Torrente de Besor
+  zh:
+    name: '比梭溪'
 type: river
 lat: 31.46423
 lon: 34.37568
@@ -22,8 +24,21 @@ links:
 - title: 'Perspicacia: «Besor, Valle torrencial de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Besor-Valle-torrencial-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比梭溪谷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%A2%AD%E6%BA%AA%E8%B0%B7/'
 - title: 1 Samuel 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/30/
   type: bible
+  zh:
+    title: '撒母耳记上 30（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/30/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '比梭溪'
+  summary: '南方的一条干河谷，大卫追赶亚玛力人时渡过它。他的二百人因疲乏留在那里看守辎重，大卫把战利品分给他们同样的份。'
+  reason: '《洞悉圣经》“比梭溪谷”；撒上30:9、10、21-25。OpenBible：只取这个点。'
+  coord_note: '纳哈尔比梭的点，OpenBible 的第一个认定。《洞悉圣经》认为可能是加扎干河谷（纳哈尔比梭），在洗革拉西南，但没有肯定。'
+  checked_on: '2026-11-25'
+  status: pending

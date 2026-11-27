@@ -3,6 +3,8 @@ id: janes
 name: Janes
 names:
 - name: Janes
+  zh:
+    name: '佯尼'
 perspicacia: '1200002321'
 date:
   from: -1513
@@ -12,6 +14,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: ante el faraón, antes de la Pascua)'
+  zh:
+    text: '公元前1514至1513年间（叙事时间：在法老面前，逾越节之前）'
 summary: Opositor de Moisés al que Pablo pone de ejemplo de quien resiste la verdad. Las Escrituras Hebreas no lo nombran;
   sería un personaje de la corte del faraón, quizá al frente de sus magos.
 reason: 2Ti 3:8, 9 y su nota de estudio; Perspicacia «Janes». La fecha es la de los magos ante el faraón, antes de la Pascua
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Janes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Janes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“佯尼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%AF%E5%B0%BC/'
 - title: 2 Timoteo 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-timoteo/3/
   type: bible
+  zh:
+    title: '提摩太后书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%90%8E%E4%B9%A6/3/'
 relations:
 - type: tie
   person: moises
@@ -38,6 +48,8 @@ relations:
   reason: '2Ti 3:8: Janes y Jambres se opusieron a Moisés.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '提后3:8：佯尼和扬尼反对摩西。'
 - type: lived_in
   place: egipto
   inferred: true
@@ -48,5 +60,13 @@ relations:
     de 2Ti 3:8 lo ve probable.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“佯尼”按通常的看法，把他算在法老宫廷的重要人物当中；提后3:8的学习注释认为这很可能。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '佯尼'
+  summary: '保罗用来举例说明抗拒真理的人，他反对摩西。希伯来圣经没有提到他的名字；他应该是法老宫廷中的人物，可能领头管着法老的术士。'
+  reason: '提后3:8、9及学习注释；《洞悉圣经》“佯尼”。日期是术士在法老面前的日期，即公元前1513年逾越节之前（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -4,6 +4,9 @@ name: Hakilá
 names:
 - name: Hakilá
   note: La TNM la llama «la colina de Hakilá».
+  zh:
+    name: '哈基拉'
+    note: '新世界译本叫它“哈基拉山”。'
 type: mountain
 lat: null
 lon: null
@@ -24,6 +27,10 @@ candidates:
   reason: 'Perspicacia «Hakilá»: colina del desierto de Zif cuyo emplazamiento exacto hoy se desconoce.'
   note: Centro nuestro en el punto de la ciudad de Zif. Radio nuestro.
   coord_source: calculation
+  zh:
+    name: '在洗弗旷野'
+    reason: '《洞悉圣经》“哈基拉山”：洗弗旷野的一座山，今天不知道它的确切位置。'
+    note: '我们以洗弗城的点为中心。我们划的半径。'
 coord_note: 'Sin punto: Perspicacia no nombra ningún sitio; solo la pone en el desierto de Zif.'
 summary: Colina del desierto de Zif, al sur de Jesimón, donde David y sus hombres se escondieron de Saúl. Hoy no se sabe dónde
   estaba.
@@ -37,12 +44,21 @@ links:
 - title: 'Perspicacia: «Hakilá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hakil%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈基拉山”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%9F%BA%E6%8B%89%E5%B1%B1/'
 - title: 1 Samuel 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/23/
   type: bible
+  zh:
+    title: '撒母耳记上 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/23/'
 - title: 1 Samuel 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/26/
   type: bible
+  zh:
+    title: '撒母耳记上 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/26/'
 checked_on: '2026-10-02'
 status: verified
 history:
@@ -50,3 +66,12 @@ history:
   change: 'Pierde el punto de OpenBible (31.4703, 35.2228): jw.org dice que no se sabe dónde estaba y no nombra ese sitio.
     Queda como candidato lo que sí dice jw.org.'
   source: it-hakila
+  zh:
+    change: '去掉 OpenBible 的点（31.4703, 35.2228）：jw.org 说不知道它在哪里，也没有提到那个地点。只保留 jw.org 说的候选地点。'
+zh:
+  name: '哈基拉'
+  summary: '洗弗旷野的一座山，在耶希门以南，大卫和他的人在那里躲避扫罗。今天不知道它在哪里。'
+  reason: '《洞悉圣经》“哈基拉山”；撒上23:19。OpenBible：只有一个点。'
+  coord_note: '没有点：《洞悉圣经》没有提到任何地点；只说它在洗弗旷野。'
+  checked_on: '2026-11-25'
+  status: pending

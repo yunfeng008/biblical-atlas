@@ -3,6 +3,8 @@ id: miriam-hermana-de-moises
 name: Míriam
 names:
 - name: Míriam
+  zh:
+    name: 米利暗
 disambiguation: Míriam hija de Amram, hermana de Moisés y Aarón; no la descendiente de Judá de 1 Crónicas 4.
 date:
   from: -1592
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1593-1474 a.e.c. (de cuando vigila a Moisés en el Nilo a su muerte en Cadés)
+  zh:
+    text: 公元前1593—1474年（从她在尼罗河边看顾摩西到她死在加低斯）
 summary: Hermana mayor de Moisés y Aarón, y profetisa. Todo indica que vigiló a Moisés en el Nilo. Tras el mar Rojo dirigió
   el canto de las mujeres. Por murmurar contra Moisés sufrió lepra. Murió en Cadés.
 reason: 'Perspicacia «Míriam», núm. 1, párr. 2 a 6, y «Moisés», párr. 2; Éx 15:20, 21, Nú 12 y 20:1. Años: el mar Rojo en
@@ -34,9 +38,15 @@ links:
 - title: 'Perspicacia: «Míriam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/M%C3%ADriam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米利暗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%88%A9%E6%9A%97/
 - title: Éxodo 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/15/
   type: bible
+  zh:
+    title: 出埃及记 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/15/
 relations:
 - type: kin
   person: moises
@@ -51,6 +61,8 @@ relations:
   reason: 'Perspicacia «Míriam», párr. 2 (Nú 26:59); «Moisés», párr. 2: era unos años mayor que él.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米利暗”第2段（民26:59）；“摩西”第2段：她比摩西大几岁。
 - type: kin
   person: aaron
   word: brother
@@ -63,6 +75,8 @@ relations:
   reason: 'Perspicacia «Míriam», párr. 2: hija de Amram y Jokébed, hermana de Aarón (Nú 26:59).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米利暗”第2段：暗兰和约基别的女儿，亚伦的姐姐（民26:59）。
 - type: died_in
   place: cades
   inferred: false
@@ -72,6 +86,8 @@ relations:
   reason: 'Nú 20:1: murió y fue enterrada en Cadés; Perspicacia «Míriam», párr. 6.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民20:1：她死在加低斯，葬在那里；《洞悉圣经》“米利暗”第6段。
 - type: kin
   person: amram-hijo-de-cohat
   word: father
@@ -84,6 +100,8 @@ relations:
   reason: 'Éx 2:1-4: es la hermana del niño nacido de aquel levita; Perspicacia «Míriam», núm. 1, la da como hija de Amram.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出2:1-4：她是那位利未人所生的孩子的姐姐；《洞悉圣经》“米利暗”第1条说她是暗兰的女儿。
 - type: kin
   person: jokebed
   word: mother
@@ -95,16 +113,30 @@ relations:
   reason: 'Éx 2:1-4: es la hermana del niño que dio a luz esta levita; Perspicacia «Míriam», núm. 1, la da como hija de Jokébed.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出2:1-4：她是这位利未妇人所生的孩子的姐姐；《洞悉圣经》“米利暗”第1条说她是约基别的女儿。
 perspicacia: 1200003074#1
 history:
 - date: '2026-09-29'
   change: Su actividad empezaba en el mar Rojo; Perspicacia «Míriam», núm. 1, la ve como la hermana que vigiló a Moisés, nacido
     en 1593 a.e.c. (Éx 2:4-8; estudio 3).
   source: exodo-2
+  zh:
+    change: 她的事迹从红海开始；《洞悉圣经》“米利暗”第1条认为，她就是看顾摩西的姐姐，摩西生于公元前1593年（出2:4-8；研究3）。
 - date: '2026-09-29'
   change: Se añade lo que cuenta Éx 2:4-8, que Perspicacia «Míriam», núm. 1, atribuye a ella.
   source: exodo-2
+  zh:
+    change: 补充出2:4-8所记载的事，《洞悉圣经》“米利暗”第1条把这些事归于她。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - miriam-hija-de-mered
+
+zh:
+  disambiguation: 暗兰的女儿米利暗，摩西和亚伦的姐姐；不是代上4章犹大的后代米利暗。
+  name: 米利暗
+  reason: 《洞悉圣经》“米利暗”第1条，第2-6段，和“摩西”第2段；出15:20、21，民12和20:1。年份：红海在公元前1513年（研究3）；她死在亚伦之前不久，在公元前1474年。
+  summary: 摩西和亚伦的姐姐，是女先知。种种迹象表明，她在尼罗河边看顾摩西。过了红海后，她带领妇女们唱歌。因为埋怨摩西，她患了麻风病。她死在加低斯。
+  checked_on: '2026-11-27'
+  status: pending

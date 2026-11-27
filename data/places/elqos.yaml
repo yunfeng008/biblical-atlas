@@ -4,6 +4,9 @@ name: Elqós
 names:
 - name: Elqós
   note: Grafía de Perspicacia «Elqosita». La TNM solo trae el gentilicio, «elcosita» (Na 1:1), que dice que Nahúm era de allí.
+  zh:
+    name: 伊勒歌斯
+    note: 《洞悉圣经》“伊勒歌斯人”的拼法。新世界译本只有族名“伊勒歌斯人”（鸿1:1），说那鸿来自那里。
 type: city
 lat: null
 lon: null
@@ -26,6 +29,10 @@ candidates:
     el mismo punto que usa maresa.
   coord_source: openbible:a221d82
   coord_url: https://www.openbible.info/geo/ancient/a221d82/elkosh
+  zh:
+    name: 伯吉布林（伯古弗林），在拉吉东北约6公里
+    reason: 《洞悉圣经》“伊勒歌斯人”：如果那鸿在犹大写书（鸿1:15），伯吉布林就是最可能的地方。
+    note: 特尔玛利沙的点，就是 OpenBible 在伯吉布林旁边的定点，伯吉布林在它的条目里没有自己的点。和玛利沙用同一个点。
 - name: Galilea (El Kauzeh)
   geometry:
     type: point
@@ -41,6 +48,10 @@ candidates:
     dice Galilea.
   coord_source: openbible:a221d82
   coord_url: https://www.openbible.info/geo/ancient/a221d82/elkosh
+  zh:
+    name: 加利利（考泽）
+    reason: 《洞悉圣经》“伊勒歌斯人”收录了有些学者把它放在加利利的看法，没有提到地点，更倾向于犹大。
+    note: OpenBible 给伊勒歌斯的第一个定点，考泽，在上加利利。《洞悉圣经》没有提到那个地点；只说加利利。
 summary: Ciudad o aldea de la que era el profeta Nahúm, llamado elcosita. Su ubicación no se conoce; si era de Judá, Perspicacia
   la pondría en Beit Jibrin.
 reason: Perspicacia «Elqosita» y «Nahúm», núm. 1; «Toda Escritura», libro 34, párr. 3; Na 1:1, 15. El mapa solo muestra los
@@ -58,8 +69,23 @@ links:
 - title: 'Perspicacia: «Elqosita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elqosita/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊勒歌斯人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%8B%92%E6%AD%8C%E6%96%AF%E4%BA%BA/
 - title: Nahúm 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nah%C3%BAm/1/
   type: bible
+  zh:
+    title: 那鸿书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%82%A3%E9%B8%BF%E4%B9%A6/1/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 伊勒歌斯
+  summary: 先知那鸿的家乡城市或村子，他被称为伊勒歌斯人。不知道它的位置；如果他属于犹大，《洞悉圣经》会把它放在伯吉布林。
+  reason: 《洞悉圣经》“伊勒歌斯人”和“那鸿”第1条；《全本圣经》第34册第3段；鸿1:1、15。地图只显示候选地点。
+  not_claimed:
+  - 肯定伊勒歌斯在伯吉布林：《洞悉圣经》只认为可能，前提是那鸿在犹大写书，并说它的确切地点仍然不知道。
+  checked_on: '2026-11-25'
+  status: pending

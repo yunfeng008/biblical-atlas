@@ -3,9 +3,14 @@ id: saleca
 name: Salecá
 names:
 - name: Salecá
+  zh:
+    name: '撒迦'
 - name: Salkhad
   modern: true
   note: Población con la que Perspicacia suele identificar la ciudad, en el sur del Jebel Hauran.
+  zh:
+    name: '撒勒迦'
+    note: '《洞悉圣经》通常将该城认定为豪兰山南部的这座城镇。'
 type: city
 lat: 32.4939
 lon: 36.7105
@@ -25,8 +30,20 @@ links:
 - title: 'Perspicacia: «Salecá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salec%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒勒迦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E5%8B%92%E8%BF%A6/'
 - title: Deuteronomio 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/3/
   type: bible
+  zh:
+    title: '申命记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/3/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '撒迦'
+  summary: '巴珊东端的一座城，在噩的王国境内。以色列在摩西时代攻取了它，后来迦得人住在那里。'
+  reason: '《洞悉圣经》“撒迦”：通常认为即萨勒哈德，在豪兰山南部；申3:10。OpenBible：仅取该点。'
+  checked_on: '2026-11-27'
+  status: pending

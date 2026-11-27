@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Después de la Dedicación de 32 e.c. y antes de la Pascua de 33
+  zh:
+    text: '公元32年修殿节之后、公元33年逾越节之前'
 places:
 - betania-del-otro-lado-del-jordan
 people:
@@ -34,5 +36,15 @@ history:
   change: 'Juan el Bautista solo se nombra: había muerto a comienzos de 32 (muerte-de-juan-el-bautista) y la gente habla de
     él en pasado. Solo Jesús estaba allí.'
   source: juan-10
+  zh:
+    change: '施洗约翰只是被提到：他在32年初已经死了（muerte-de-juan-el-bautista），人们说起他用的是过去时。只有耶稣在那里。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '去约翰施洗的地方；许多人信了他'
+  summary: '耶稣留在约旦河东，约翰起初在那里施洗。许多人信了他，承认约翰论到他所说的话都是真的。'
+  reason: '附录A7-F的表格给出了时间和地点。约10:40-42；《耶稣》第81章。'
+  search: '去约翰施洗的地方'
+  checked_on: '2026-11-25'
+  status: pending

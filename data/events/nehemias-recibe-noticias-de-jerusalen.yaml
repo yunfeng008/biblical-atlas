@@ -2,6 +2,8 @@
 id: nehemias-recibe-noticias-de-jerusalen
 title: Nehemías sabe en Susa que Jerusalén sigue en ruinas
 date:
+  zh:
+    text: '公元前456年基斯流月'
   from: -455
   to: -455
   precision: month
@@ -32,16 +34,31 @@ links:
 - title: 'Perspicacia: «Nehemías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nehem%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼希米”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%8C%E7%B1%B3/'
 - title: Nehemías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/1/
   type: bible
+  zh:
+    title: '尼希米记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/1/'
 history:
 - date: '2026-10-14'
   change: La razón cita ahora «Nehemías, Libro de», que fecha el kislev en 456 con su cuenta, en vez de solo la Tabla de los
     libros.
   source: it-nehemias-libro
+  zh:
+    change: '理由现在引用「尼希米记」，按其计算将基斯流月定在公元前456年，而不仅仅引用书卷表。'
 narrative_order:
   series: nehemias
   order: 101001
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '尼希米在书珊得知耶路撒冷仍荒凉'
+  summary: '在书珊城堡，尼希米从兄弟哈拿尼得知耶路撒冷的城墙和城门仍荒凉。他哭泣、禁食、祷告多日，然后才去对王说话。'
+  reason: '《洞悉圣经》「尼希米」第3条（尼1:1、2：基斯流月，哈拿尼和几个犹大人）。「尼希米记」：那个基斯流月早于公元前455年的尼散月，因此落在公元前456年。开启尼希米系列。'
+  checked_on: '2026-11-25'
+  status: pending

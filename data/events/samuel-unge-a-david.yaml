@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David ya ha nacido y Saúl aún reina)'
+  zh:
+    text: 公元前1107–1078年之间（叙事时间：大卫已经出生，扫罗仍在位）
 narrative_order:
   series: 1-samuel
   order: 16001
@@ -47,8 +49,21 @@ links:
 - title: 1 Samuel 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/16/
   type: bible
+  zh:
+    title: 撒母耳记上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/16/
 - title: 'Perspicacia: «David»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/David/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“大卫”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E5%8D%AB/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 撒母耳在伯利恒膏立大卫
+  summary: 耶和华差撒母耳到伯利恒耶西的家。七个儿子一一经过，都不是蒙拣选的。撒母耳膏立最小的儿子大卫，那时他正在牧羊，耶和华的灵临到他身上。
+  reason: jw.org 没有给出年份。研究3把大卫的出生定在1107年，《洞悉圣经》“亚西加”第3段把扫罗在位结束定在1078年。《洞悉圣经》“撒母耳”第13段和“大卫”第5段。徒13:22提到这事。
+  checked_on: '2026-11-25'
+  status: pending

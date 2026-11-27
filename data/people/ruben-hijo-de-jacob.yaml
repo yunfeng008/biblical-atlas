@@ -3,6 +3,8 @@ id: ruben-hijo-de-jacob
 name: Rubén
 names:
 - name: Rubén
+  zh:
+    name: '流便'
 disambiguation: Rubén hijo de Jacob; no la tribu ni el territorio que llevan su nombre.
 summary: Primogénito de Jacob y Lea. Convenció a sus hermanos de no matar a José. Por acostarse con Bilhá, concubina de
   su padre, perdió los derechos de primogénito.
@@ -24,9 +26,15 @@ links:
 - title: 'Perspicacia: «Rubén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rub%C3%A9n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“流便”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%95%E4%BE%BF/'
 - title: Génesis 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/29/
   type: bible
+  zh:
+    title: '创世记 29（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/29/'
 relations:
 - type: kin
   person: jacob
@@ -43,6 +51,8 @@ relations:
   reason: 'Perspicacia «Rubén», párr. 2: primogénito de Jacob; su madre fue Lea (Gé 29:32).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“流便”第2段：雅各的长子；母亲是利亚（创29:32）。'
 - type: kin
   person: lea
   word: mother
@@ -55,6 +65,8 @@ relations:
   reason: 'Perspicacia «Rubén», párr. 2: primogénito de Jacob; su madre fue Lea (Gé 29:32).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“流便”第2段：雅各的长子；母亲是利亚（创29:32）。'
 - type: born_in
   place: haran
   inferred: true
@@ -67,6 +79,8 @@ relations:
     junto a Harán (Gé 29:32; 35:26).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“便雅悯”第2段：雅各除便雅悯以外的儿子都生在巴旦亚兰，雅各住在哈兰附近（创29:32；35:26）。'
 - type: lived_in
   place: egipto
   inferred: false
@@ -75,6 +89,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: entra en Egipto con la casa de Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创46:8、26、27：随雅各家进入埃及。'
 - type: lived_in
   place: gosen
   inferred: false
@@ -85,6 +101,8 @@ relations:
     con su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创47:4-6、11：法老让约瑟的兄弟住在歌珊，即兰塞地，约瑟把他们和父亲安置在那里。'
 - type: died_in
   place: egipto
   inferred: false
@@ -93,10 +111,21 @@ relations:
   reason: 'Éx 1:1, 6: llegó a Egipto con Jacob y allí murió, como sus hermanos y toda aquella generación.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '出1:1、6：他与雅各一同到埃及，并死在那里，像他的兄弟和那一代人一样。'
 perspicacia: '1200003713'
 history:
 - date: '2026-09-29'
   change: La razón de dónde nació cita Gé 29:32, donde nace, en lugar de Gé 29:4 y 31:41, que no lo nombran.
   source: genesis-29
+  zh:
+    change: '关于出生地的理由引用创29:32（他出生之处），而非没有提到他的创29:4和31:41。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '流便'
+  disambiguation: '雅各的儿子流便；不是以他为名的支派或领地。'
+  summary: '雅各和利亚的长子。他说服兄弟们不要杀约瑟。因与父亲的妾辟拉同寝，失去了长子的权利。'
+  reason: '《洞悉圣经》“流便”第1项，第2、3、6、7段；创29:32，37:21、22和49:3、4。'
+  checked_on: '2026-11-27'
+  status: pending

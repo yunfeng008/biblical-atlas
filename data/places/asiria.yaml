@@ -3,9 +3,14 @@ id: asiria
 name: Asiria
 names:
 - name: Asiria
+  zh:
+    name: '亚述'
 - name: Tierra de Nemrod
   note: Así llama Miq 5:6 a Asiria (La Atalaya de 1976). Perspicacia «Nemrod» y «Asiria» lo comparan con las ciudades que
     Nemrod construyó allí (Gé 10:11, 12).
+  zh:
+    name: '宁录地'
+    note: '弥5:6如此称呼亚述（《守望台》1976年）。《洞悉圣经》“宁录”和“亚述”将其与宁录在那里所建的城相比较（创10:11、12）。'
 type: country
 lat: 36.3594
 lon: 43.1528
@@ -51,11 +56,27 @@ links:
 - title: 'Perspicacia: «Asiria»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asiria/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚述”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%BF%B0/'
 - title: Génesis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/2/
   type: bible
+  zh:
+    title: '创世记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/2/'
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: '创世记 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '亚述'
+  summary: '美索不达米亚北部的国家，位于底格里斯河、小扎卜河、亚美尼亚和米底群山之间。得名于闪的儿子亚述，主要首都为尼尼微。'
+  reason: '《洞悉圣经》“亚述”第2段及“圣经与世俗历史”一节：创2:14从摩西时代说起。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible为整个国家设定的代表点。'
+  checked_on: '2026-11-25'
+  status: pending

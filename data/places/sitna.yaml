@@ -4,6 +4,9 @@ name: Sitná
 names:
 - name: Sitná
   note: Significa «acusación».
+  zh:
+    name: '西提拿'
+    note: '意思是“控告”。'
 type: well
 lat: null
 lon: null
@@ -25,6 +28,9 @@ candidates:
   - it-sitna
   - openbible-geo
   reason: 'Perspicacia «Sitná»: posiblemente en ese wadi; no se sabe con exactitud.'
+  zh:
+    name: '鲁海贝干河谷（舒内拉溪）'
+    reason: '《洞悉圣经》“西提拿”：可能在那条干河谷；确切位置不明。'
 summary: Segundo pozo que cavaron los siervos de Isaac cerca de Guerar; lo llamó así por otra disputa con los pastores del
   lugar.
 reason: 'Perspicacia «Sitná»: posiblemente en Wadi Ruheibe, unos 30 km al suroeste de Beer-Seba; Gé 26:21.'
@@ -36,8 +42,20 @@ links:
 - title: 'Perspicacia: «Sitná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sitn%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西提拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%8F%90%E6%8B%BF/'
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: '创世记 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '西提拿'
+  summary: '以撒的仆人在基拉耳附近挖的第二口井；又和当地的牧人争执，他就这样给井起名。'
+  reason: '《洞悉圣经》“西提拿”：可能在鲁海贝干河谷，距离别是巴西南偏西约30公里；创26:21。'
+  checked_on: '2026-11-25'
+  status: pending

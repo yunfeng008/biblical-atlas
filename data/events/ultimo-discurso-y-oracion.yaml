@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元33年尼散月14日'
 places:
 - jerusalen
 people:
@@ -47,9 +49,21 @@ history:
   change: La razón citaba la tabla A7-G, pero la fila está en A7-H, la que ya lleva en fuentes. Añade que jy lo sitúa en la
     habitación de arriba y que Tadeo pregunta en Jn 14:22.
   source: tnm-a7-h
+  zh:
+    change: '原因原来引用附录A7-G的表格，但这一行在附录A7-H，来源里已经有了。加上《耶稣》把它定在楼上的房间，以及达太在约14:22提问。'
 - date: '2026-09-29'
   change: 'El resumen añade lo que cuentan Jn 16 y 17: el aviso de persecución y la oración por los apóstoles y por quienes
     crean gracias a ellos.'
   source: juan-16
+  zh:
+    change: '概述加上约16、17章的内容：逼迫的警告和为使徒以及将来因他们信的人的祷告。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '应许赐下帮助者；真葡萄树；和使徒最后的祷告'
+  summary: '耶稣应许赐下帮助者圣灵，讲到真葡萄树的比喻。吩咐他们彼此相爱，警告他们会被恨恶、赶出会堂，又为他们和将来的信徒祷告。'
+  reason: '附录A7-H的表格给出了日期和地点；《耶稣》第121、122章把它定在楼上的房间。约14:1-17:26；多马、腓力和犹大（不是加略人犹大）在约14:5、8、22提问。'
+  search: '应许赐下帮助者'
+  checked_on: '2026-11-25'
+  status: pending

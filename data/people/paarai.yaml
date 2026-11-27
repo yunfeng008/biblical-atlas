@@ -3,8 +3,13 @@ id: paarai
 name: Paarái
 names:
 - name: Paarái
+  zh:
+    name: 巴莱
 - name: Paarai
   note: Grafía de Perspicacia.
+  zh:
+    name: 巴莱
+    note: 《洞悉圣经》的拼法。
 perspicacia: '1200003356'
 summary: Arbita, uno de los treinta guerreros de David. Perspicacia ve posible que sea el Naarai de 1Cr 11:37.
 reason: Perspicacia «Paarai» y «Arab»; 2Sa 23:35.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Paarai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Paarai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“帕莱”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%95%E8%8E%B1/
 relations:
 - type: lived_in
   place: arab
@@ -26,6 +34,8 @@ relations:
   reason: '2Sa 23:35: Paarái el arbita; Perspicacia «Arab» dice que de allí era probablemente.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下23:35：亚巴人巴莱；《洞悉圣经》“亚拉”说他很可能来自那里。
 - type: tie
   person: david
   word: master
@@ -35,5 +45,14 @@ relations:
   reason: '2Sa 23:35: uno de los treinta guerreros de David.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下23:35：大卫三十勇士之一。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 巴莱
+  reason: 《洞悉圣经》“巴莱”和“亚拉”；撒下23:35。
+  summary: 亚巴人，大卫三十勇士之一。《洞悉圣经》认为他可能就是代上11:37的拿莱。
+  checked_on: '2026-11-27'
+  status: pending

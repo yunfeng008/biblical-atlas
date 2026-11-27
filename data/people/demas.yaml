@@ -3,6 +3,8 @@ id: demas
 name: Demas
 names:
 - name: Demas
+  zh:
+    name: '底马'
 date:
   from: 60
   to: 65
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 60-65 e.c.
+  zh:
+    text: '约公元60–65年'
 summary: Colaborador de Pablo en su primer encierro en Roma. En el segundo lo abandonó y se fue a Tesalónica, por
   amor al mundo de entonces.
 reason: Perspicacia «Demas»; Col 4:14; Flm 24; 2Ti 4:10. La Tabla de los libros fecha Colosenses y Filemón hacia 60-61 y 2
@@ -25,15 +29,23 @@ links:
 - title: 'Perspicacia: «Demas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Demas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“底马”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E9%A9%AC/'
 - title: 2 Timoteo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-timoteo/4/
   type: bible
+  zh:
+    title: '提摩太后书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%90%8E%E4%B9%A6/4/'
 perspicacia: '1200001151'
 history:
 - date: '2026-10-14'
   change: La relación con Pablo de 60-61 pasa a decir colaborador, como lo llama Flm 24 (Perspicacia «Demas»); el resto de
     la lista no cambia.
   source: filemon-1
+  zh:
+    change: '与保罗60–61年的关系现在按门24称他为同工（《洞悉圣经》“底马”）；其余不变。'
 checked_on: '2026-10-14'
 status: verified
 relations:
@@ -48,6 +60,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 60-61 e.c.
+    zh:
+      text: '约公元60–61年'
   inferred: false
   sources:
   - it-demas
@@ -58,6 +72,8 @@ relations:
     dos cartas hacia 60-61.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '他和保罗一起从罗马问候，保罗称他为同工（西4:14；门24）。圣经卷目把这两封信定在约60–61年。'
 - type: lived_in
   place: tesalonica
   inferred: true
@@ -67,3 +83,11 @@ relations:
   reason: Se va a Tesalónica (2Ti 4:10); Perspicacia cree que quizás era su ciudad.
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: '他去了帖撒罗尼迦（提后4:10）；《洞悉圣经》认为那也许是他的家乡。'
+zh:
+  name: '底马'
+  summary: '保罗第一次在罗马被囚时的同工。第二次被囚时他离弃保罗，去了帖撒罗尼迦，因为贪爱现今的世界。'
+  reason: '《洞悉圣经》“底马”；西4:14；门24；提后4:10。圣经卷目把歌罗西书和腓利门书定在约60–61年，提摩太后书定在约65年。'
+  checked_on: '2026-11-25'
+  status: pending

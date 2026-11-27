@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1173 a.e.c. (antes de la batalla contra Ammón)
+  zh:
+    text: '约公元前1173年（与亚扪人交战之前）'
 narrative_order:
   series: jueces
   order: 11012
@@ -34,5 +36,15 @@ links:
 - title: Jueces 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/11/
   type: bible
+  zh:
+    title: '士师记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/11/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶弗他驳回亚扪王的要求'
+  summary: '亚扪王要求归还从亚嫩河到雅博河的土地。耶弗他回答说，以色列没有夺取摩押和亚扪的土地：耶和华把西宏的土地给了他们，他们在那里已经住了三百年。亚扪王不听。'
+  reason: '《洞悉圣经》“耶弗他”第8、9段。经文没有说他从哪里派使者：地点没有指明人物；那些地方是争执的土地。日期：约公元前1173年（《洞悉圣经》“耶弗他”第1段）。'
+  checked_on: '2026-11-25'
+  status: pending

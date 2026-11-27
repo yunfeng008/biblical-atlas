@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 69-79 e.c.
+  zh:
+    text: '公元69–79年'
 places:
 - roma
 summary: 'En su reinado termina la revuelta judía empezada en 66: el general Tito destruye Jerusalén en el año 70.'
@@ -21,3 +23,10 @@ sources:
 search: Vespasiano
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '韦斯帕先，罗马皇帝'
+  summary: '在他统治期间，66年开始的犹太人反叛结束了：将军提多在70年毁灭了耶路撒冷。'
+  reason: '《洞悉圣经》“凯撒”（附框和关于尼禄的部分）和“罗马”给他公元69–79年，把耶路撒冷的毁灭定在他的统治期间。'
+  search: '韦斯帕先'
+  checked_on: '2026-11-25'
+  status: pending

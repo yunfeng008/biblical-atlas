@@ -3,6 +3,8 @@ id: safat-padre-de-eliseo
 name: Safat
 names:
 - name: Safat
+  zh:
+    name: '沙法'
 perspicacia: 1200003950#3
 disambiguation: Padre del profeta Eliseo; no es Safat hijo de Horí, el espía de Simeón, ni los otros tres hombres de ese nombre
   que registra Perspicacia.
@@ -23,9 +25,15 @@ links:
 - title: 'Perspicacia: «Safat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Safat/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙法”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E6%B3%95/'
 - title: 1 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/19/
   type: bible
+  zh:
+    title: '列王纪上 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/列王纪上/19/'
 relations:
 - type: lived_in
   place: abel-mehola
@@ -37,5 +45,14 @@ relations:
     a Eliseo como sucesor», la llama ciudad natal de Eliseo.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王上19:16、20：他的儿子来自亚伯米何拉，在那里与父母告别；《洞悉圣经》“以利亚”中“指定以利沙为继承人”一节称该城为以利沙的家乡。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '沙法'
+  disambiguation: '先知以利沙的父亲；不是何利的儿子沙法，即西缅支派的探子，也不是《洞悉圣经》所载其他三个同名者。'
+  summary: '先知以利沙的父亲，来自亚伯米何拉。以利亚呼召他儿子时，以利沙请求先与他和母亲告别，然后才跟随先知。'
+  reason: '《洞悉圣经》“沙法”第3项；王上19:16、19、20；王下3:11；6:31。'
+  checked_on: '2026-11-27'
+  status: pending

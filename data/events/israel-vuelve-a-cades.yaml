@@ -11,6 +11,8 @@ date:
   text: nisán de 1474 a.e.c. (primer mes del año cuadragésimo)
   detail:
     month: nisan
+  zh:
+    text: '公元前1474年尼散月（第四十年的第一个月）'
 narrative_order:
   series: numeros
   order: 20001
@@ -37,5 +39,15 @@ links:
 - title: Números 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/20/
   type: bible
+  zh:
+    title: '民数记 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/20/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人回到加低斯，米利暗死在那里'
+  summary: '在出埃及后第四十年的第一个月，全以色列人来到寻的旷野，住在加低斯。米利暗死在那里，被葬在那里。'
+  reason: '《洞悉圣经》“加低斯”第10段：他们似乎在第四十年的第一个月回来了；出埃及在公元前1513年（研究3）。“米利暗”：她死在亚伦之前不久。'
+  checked_on: '2026-11-25'
+  status: pending

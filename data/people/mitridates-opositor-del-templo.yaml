@@ -3,6 +3,8 @@ id: mitridates-opositor-del-templo
 name: Mitrídates
 names:
 - name: Mitrídates
+  zh:
+    name: 米特利达
 perspicacia: 1200003090#2
 disambiguation: El que firmó la carta contra los judíos (Perspicacia «Mitrídates», núm. 2); no el tesorero de Ciro que devolvió
   los utensilios del templo.
@@ -14,6 +16,8 @@ date:
   type: anchored
   chronology: tnm
   text: 522 a.e.c.
+  zh:
+    text: 公元前522年
 summary: Opositor a la reconstrucción del templo. Con Bislam, Tabeel y otros firmó la carta al rey Artajerjes que acusaba
   en falso a los judíos.
 reason: Perspicacia «Mitrídates», núm. 2, y «Artajerjes», núm. 1; Esd 4:7. Fecha del reinado de ese Artajerjes (estudio 3).
@@ -26,6 +30,9 @@ links:
 - title: 'Perspicacia: «Mitrídates»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mitr%C3%ADdates/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米提利达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%8F%90%E5%88%A9%E8%BE%BE/
 relations:
 - type: lived_in
   place: region-de-samaria
@@ -37,6 +44,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 522 a.e.c.
+    zh:
+      text: 公元前522年
   inferred: true
   sources:
   - it-artajerjes
@@ -46,7 +55,17 @@ relations:
     del estudio 3.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚达薛西”第1条说，拉4:7的信出自撒马利亚各城的人。年份按研究3。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - mitridates-tesorero-de-ciro
+
+zh:
+  disambiguation: 签署诬告犹大人信件的那位（《洞悉圣经》“米特利达”第2条）；不是把圣殿器皿还回来的古列王的司库。
+  name: 米特利达
+  reason: 《洞悉圣经》“米特利达”第2条和“亚达薛西”第1条；拉4:7。那位亚达薛西在位的时间（研究3）。
+  summary: 反对重建圣殿的人。他和比施兰、他别和别人一起签署了给亚达薛西王的信，诬告犹大人。
+  checked_on: '2026-11-27'
+  status: pending

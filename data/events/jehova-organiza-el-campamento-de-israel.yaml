@@ -2,6 +2,9 @@
 id: jehova-organiza-el-campamento-de-israel
 title: Jehová asigna a cada división de tres tribus su lugar en el campamento
 date:
+  zh:
+    text: '公元前1512年西弗月（以珥月）'
+    note: '在西弗月1日的人口调查（民1:1、18）之后，那次调查的数字在这里重复出现；在西弗月20日之前，那时营按这个次序离开西奈（民10:11-28）。'
   from: -1511
   to: -1511
   precision: month
@@ -47,8 +50,21 @@ links:
 - title: Números 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/2/
   type: bible
+  zh:
+    title: '民数记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/2/'
 - title: 'Perspicacia: «Campamento»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Campamento/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“营”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%90%A5/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华给每三个支派的队伍指定营地的位置'
+  summary: '各支派在会幕周围分成四组，每组三个支派安营：犹大在东边，流便在南边，以法莲在西边，但北边，利未人在中间。行进时也是这个次序。'
+  reason: '民2:1-34。《洞悉圣经》“营”把这种分布的开始定在公元前1512年，描述了四边。月份是按书卷的次序推断的。'
+  checked_on: '2026-11-25'
+  status: pending

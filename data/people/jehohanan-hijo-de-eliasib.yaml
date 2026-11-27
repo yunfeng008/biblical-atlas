@@ -3,6 +3,8 @@ id: jehohanan-hijo-de-eliasib
 name: Jehohanán
 names:
 - name: Jehohanán
+  zh:
+    name: 耶何哈南
 perspicacia: 1200002374#6
 summary: Hijo de Eliasib. Tenía en el templo un cuarto, o comedor, donde Esdras pasó el duelo sin comer ni beber por la infidelidad
   de los repatriados.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jehohanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehohan%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶何哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E5%93%88%E5%8D%97/
 relations:
 - type: kin
   person: eliasib-padre-de-jehohanan
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:6称他为以利亚实的儿子耶何哈南。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El dueño del cuarto del templo de Esd 10:6; no los demás Jehohanán que registra Perspicacia.
@@ -37,3 +44,11 @@ distinct_from:
 - jehohanan-hijo-de-tobias
 - jehohanan-de-la-casa-de-amarias
 - jehohanan-sacerdote-de-la-inauguracion
+
+zh:
+  name: 耶何哈南
+  disambiguation: 拉10:6圣殿那间屋子的主人；不是《洞悉圣经》记载的其他耶何哈南。
+  summary: 以利亚实的儿子。他在圣殿里有一间屋子（或饭厅），以斯拉在那里为归回之民的不忠哀伤，禁食禁水。
+  reason: 《洞悉圣经》“耶何哈南”第6条；拉10:6。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1078 a.e.c.
+  zh:
+    text: '约公元前1078年'
 companions: []
 summary: Con los filisteos acampados en Sunem y sin respuesta de Jehová, Saúl se disfraza y va de noche desde Guilboa a En-Dor
   con dos de sus hombres. La médium le anuncia su muerte y él vuelve esa misma noche.
@@ -41,6 +43,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1078 a.e.c.
+    zh:
+      text: '约公元前1078年'
   note: Frente al campamento filisteo de Sunem.
   reason: '1Sa 28:4: Saúl reúne a Israel y acampa en Guilboa. Fecha: la del suceso saul-acampa-en-guilboa-frente-a-los-filisteos.'
   sources:
@@ -50,6 +54,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '正对着非利士人在书念的营地。'
+    reason: '撒上28:4：扫罗集合以色列人，在基利波安营。日期：“扫罗在基利波安营，面对非利士人”事件的日期。'
 - order: 2
   place: en-dor
   reference: 1Sa 28:7-25
@@ -61,6 +68,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1078 a.e.c.
+    zh:
+      text: '约公元前1078年'
   note: Va disfrazado, con dos hombres sin nombre.
   reason: '1Sa 28:7, 8: sus siervos le hablan de una médium en En-Dor y él va a verla de noche. Fecha: la del suceso saul-consulta-a-la-medium-de-en-dor.'
   sources:
@@ -71,6 +80,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他乔装改扮，带着两个没有名字的人同去。'
+    reason: '撒上28:7、8：仆人告诉他隐·多珥有一个交鬼的妇人，他夜间去见她。日期：“扫罗求问隐·多珥交鬼的妇人”事件的日期。'
 - order: 3
   place: monte-guilboa
   reference: 1Sa 28:25; 31:1-6
@@ -82,6 +94,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1078 a.e.c.
+    zh:
+      text: '约公元前1078年'
   note: Se van esa noche; al día siguiente muere en el monte Guilboa.
   reason: '1Sa 28:25 dice que se marchan de noche, y 31:1-6 pone la batalla y su muerte en el monte Guilboa. Fecha: la del
     suceso muerte-de-saul.'
@@ -93,3 +107,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们当夜离开；第二天他死在基利波山上。'
+    reason: '撒上28:25说他们夜间离开，31:1-6说战斗和他的死都在基利波山上。日期：“扫罗之死”事件的日期。'
+zh:
+  name: '扫罗求问隐·多珥交鬼的妇人'
+  summary: '非利士人在书念安营，耶和华又不回答扫罗，扫罗就乔装改扮，带着两个人夜间从基利波去隐·多珥。交鬼的妇人预告他会死，他当夜就回去了。'
+  reason: '撒上28:4-25；回基利波出自31:1-6。《洞悉圣经》“扫罗”条第15段和“隐·多珥”条。都发生在1078年，他去世的那一年（《洞悉圣经》“约拿单”条第2条；研究3）。'
+  checked_on: '2026-11-27'
+  status: pending

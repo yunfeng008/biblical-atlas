@@ -2,6 +2,9 @@
 id: apedrean-al-hijo-de-selomit
 title: Apedrean al hijo de Selomit por blasfemar
 date:
+  zh:
+    text: '公元前1512年亚笔月（尼散月）'
+    note: '月份是约数，是最可能的一个。利未记涵盖的时间介于尼散月1日（出40:17）与西弗月1日（民1:1）之间；只有利8-10章有确切的日子。'
   from: -1511
   to: -1511
   precision: month
@@ -36,8 +39,21 @@ links:
 - title: Levítico 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Lev%C3%ADtico/24/
   type: bible
+  zh:
+    title: '利未记 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%A9%E6%9C%AA%E8%AE%B0/24/'
 - title: 'Perspicacia: «Levítico, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lev%C3%ADtico-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利未记”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%9C%AA%E8%AE%B0/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '人们用石头打死示罗密的儿子，因他亵渎上帝'
+  summary: '在营里，一个但支派女子和一个埃及人所生的儿子与一个以色列人争吵，咒骂上帝的名。他们把他带到摩西面前，关起来等耶和华裁决，百姓就在营外用石头打死他。'
+  reason: '利24:10-23。《洞悉圣经》“利未记”：营地在西奈旷野，那本书从支搭圣幕算起最多涵盖一个月；书卷表给出的年份是公元前1512年。'
+  checked_on: '2026-11-25'
+  status: pending

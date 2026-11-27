@@ -51,6 +51,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文没有提到他攻取的设防城的名字。'
+    reason: '王下18:13和代下32:1：他上来攻打犹大的设防城。“希西家向西拿基立进贡”事件，732年。'
 - order: 2
   place: lakis
   reference: 2Re 18:14-17; 2Cr 32:9; Is 36:2
@@ -73,6 +76,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他从那里派他珥探、拉伯撒利和拉伯沙基去耶路撒冷。'
+    reason: '王下18:14、17和代下32:9说他在拉吉。“希西家向西拿基立进贡”和“拉伯沙基向耶路撒冷叫阵”事件，732年。'
 - order: 3
   place: libna
   reference: 2Re 19:8-13; Is 37:8-13
@@ -93,6 +99,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他听说埃塞俄比亚的特哈加出来攻打他，又写信给希西家。'
+    reason: '王下19:8：他离开拉吉，攻打立拿。“西拿基立写信给希西家”事件，732年。'
 - order: 4
   place: ninive
   reference: 2Re 19:36; 2Cr 32:21; Is 37:37
@@ -115,3 +124,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他蒙羞回去，留在那里。'
+    reason: '王下19:36：十八万五千亚述人死后，他回到尼尼微。“耶和华的天使杀了十八万五千亚述人”事件，732年。'
+zh:
+  name: '西拿基立攻打犹大的战役'
+  summary: '希西家十四年，西拿基立攻取犹大的设防城，从拉吉收贡，又攻打立拿，同时威胁耶路撒冷。天使杀了十八万五千士兵后，他回到尼尼微。'
+  reason: '王下18、19章、代下32章和赛36、37章按顺序给出各站。所有事件都定在公元前732年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

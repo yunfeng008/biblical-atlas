@@ -2,6 +2,8 @@
 id: nehemias-arma-a-los-que-reconstruyen-la-muralla
 title: Nehemías arma a los que reconstruyen la muralla
 date:
+  zh:
+    text: '公元前455年（阿布月4日至以禄月25日之间）'
   from: -454
   to: -454
   precision: year
@@ -36,5 +38,15 @@ links:
 - title: Nehemías 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/4/
   type: bible
+  zh:
+    title: '尼希米记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/4/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '尼希米武装重建城墙的人'
+  summary: '参巴拉、多比雅和周围的民族密谋攻击耶路撒冷。尼希米祷告，按家族设立守卫，并鼓励百姓；从此一半人做工，一半人持械警戒，并备有号角报警。'
+  reason: '《洞悉圣经》「尼希米」第3条和「多比雅」第2条：阴谋发生时城墙已建到一半高度，在455年的52天内。接续尼希米系列中的尼4:1-6。'
+  checked_on: '2026-11-25'
+  status: pending

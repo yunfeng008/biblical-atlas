@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 647 y 607 a.e.c. (tiempo narrativo: durante la obra de Jeremías en Judá, antes de caer Jerusalén)'
+  zh:
+    text: '公元前647–607年之间（叙事时间：在耶利米在犹大传道期间，耶路撒冷陷落之前）'
 places:
 - anatot
 people:
@@ -30,13 +32,28 @@ links:
 - title: Jeremías 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/11/
   type: bible
+  zh:
+    title: '耶利米书 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/11/'
 - title: 'Perspicacia: «Anatot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Anatot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚拿突”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%BF%E7%AA%81/'
 history:
 - date: '2026-10-13'
   change: 'Sale de la serie jeremias (orden 11018): el capítulo no nombra rey ni da año, y el libro va por temas, así que
     nada lo sitúa antes o después de los demás.'
   source: it-jeremias-libro
+  zh:
+    change: '从耶利米系列中移出（顺序11018）：这一章没有提到王，也没有给年份，而且这卷书是按主题编排的，所以没有什么能把它排在其他事件之前或之后。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '亚拿突人威胁要杀死耶利米'
+  summary: '耶和华向耶利米启示，他的亚拿突同乡密谋杀他，如果他继续奉耶和华的名传道。他把自己的案件交在耶和华手中，耶和华宣告刀剑和饥荒要临到那城。'
+  reason: '耶11:21-23；《洞悉圣经》“亚拿突”第3条讲了这次威胁，认为巴比伦入侵那地时惩罚就应验了。这一段的日期（《圣经全部是受上帝感示的，都是有益的》第24卷第13段）。经文没有说耶利米当时在哪里：没有人列入在场人物。'
+  checked_on: '2026-11-25'
+  status: pending

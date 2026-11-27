@@ -3,6 +3,8 @@ id: ira-el-itrita
 name: Irá
 names:
 - name: Irá
+  zh:
+    name: 以拉
 perspicacia: 1200002193#3
 disambiguation: Irá el itrita, guerrero de David; no Irá hijo de Iqués ni el jairita sacerdote de David.
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Irá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ir%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%8B%89/
 relations:
 - type: tie
   person: david
@@ -30,5 +35,15 @@ relations:
   reason: '2Sa 23:38: uno de los treinta guerreros de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:38：大卫三十勇士之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 益帖人以拉，大卫的勇士；不是以吉的儿子以拉，也不是大卫的官员、睚珥人以拉。
+  name: 以拉
+  reason: 《洞悉圣经》“以拉”第3条和“益帖人”；撒下23:38。
+  summary: 益帖人，出自和基列耶琳有关的犹大家族，是大卫三十勇士之一。
+  checked_on: '2026-11-27'
+  status: pending

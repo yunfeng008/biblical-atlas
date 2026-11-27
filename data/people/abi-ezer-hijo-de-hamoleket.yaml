@@ -3,6 +3,8 @@ id: abi-ezer-hijo-de-hamoleket
 name: Abí-Ézer
 names:
 - name: Abí-Ézer
+  zh:
+    name: 亚比以谢
 perspicacia: 1200000035#2
 disambiguation: Abí-Ézer hijo de Hamoléket; no Abí-Ézer hijo de Galaad, cabeza de los yezeritas, ni el guerrero de Anatot
   del ejército de David.
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Abí-ézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ab%C3%AD-%C3%A9zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E4%BB%A5%E8%B0%A2/
 relations:
 - type: kin
   person: hamoleket
@@ -28,5 +33,15 @@ relations:
   reason: '1Cr 7:18: su madre fue Hamoléket.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:18：他的母亲是哈摩利吉。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 哈摩利吉的儿子亚比以谢；不是基列的儿子、耶设人的首领亚比以谢，也不是大卫军中亚拿突的勇士。
+  name: 亚比以谢
+  reason: 《洞悉圣经》“亚比以谢”第2条；代上7:18。
+  summary: 玛拿西人，哈摩利吉的儿子；哈摩利吉是玛拿西的孙子基列的姐妹。
+  checked_on: '2026-11-27'
+  status: pending

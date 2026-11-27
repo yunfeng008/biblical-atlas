@@ -11,6 +11,9 @@ date:
   text: 'c. 1077-1075 a.e.c. (tiempo narrativo: al final de los dos años de reinado de Is-Bóset)'
   note: «David», párr. 20, e «Is-bóset», párr. 3, ponen la muerte de Is-Bóset unos dos años después de 1077; «Hebrón», núm.
     3, párr. 5, pone el paso de Abner a David hacia el final del reinado en Hebrón (1070).
+  zh:
+    text: '约公元前1077–1075年（叙事时间：伊施波设作王的两年快结束的时候）'
+    note: '“大卫”第20段和“伊施波设”第3段说，伊施波设死于公元前1077年之后约两年；“希伯仑”第3条第5段说，押尼珥投奔大卫是在他在希伯仑作王快结束的时候（公元前1070年）。'
 narrative_order:
   series: 2-samuel
   order: 3022
@@ -50,5 +53,15 @@ links:
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: '撒母耳记下 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/3/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '约押在希伯仑杀了押尼珥'
+  summary: '约押从一次出征回来，指责押尼珥是来窥探的，叫他从西拉井回来。在希伯仑的城门口，他刺死了押尼珥，为亚撒黑报仇。大卫声明自己无罪，咒诅约押的家。'
+  reason: '撒下3:22-30；《洞悉圣经》“押尼珥”和“约押”第2条。亚比筛是同谋（3:30），但只有约押在城门口。日期：《洞悉圣经》“大卫”和“伊施波设”；“希伯仑”会把日期推迟到约公元前1070年。'
+  checked_on: '2026-11-25'
+  status: pending

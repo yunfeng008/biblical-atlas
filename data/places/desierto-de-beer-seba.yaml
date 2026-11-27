@@ -3,6 +3,8 @@ id: desierto-de-beer-seba
 name: Desierto de Beer-Seba
 names:
 - name: Desierto de Beer-Seba
+  zh:
+    name: 别是巴旷野
 type: desert
 lat: 31.244722
 lon: 34.840833
@@ -23,8 +25,22 @@ links:
 - title: 'Perspicacia: «Beer-seba»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beer-seba/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“别示巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%AB%E7%A4%BA%E5%B7%B4/
 - title: Génesis 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/21/
   type: bible
+  zh:
+    title: 创世记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/21/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 别是巴旷野
+  summary: 别是巴周围的干旱之地，在尼革夫。亚伯拉罕打发夏甲和以实玛利走后，他们在那里迷路，直到上帝让她看见一口井。
+  reason: 《洞悉圣经》“别示巴”第4段和“以实玛利”第1条；创21:14-19。OpenBible 的城点：我们只取这个点。
+  coord_note: OpenBible 的别是巴点，和那座城的条目同一个；旷野环绕着它，没有自己的点。
+  checked_on: '2026-11-25'
+  status: pending

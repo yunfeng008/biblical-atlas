@@ -3,6 +3,8 @@ id: kislon
 name: Kislón
 names:
 - name: Kislón
+  zh:
+    name: 基斯伦
 perspicacia: '1200000961'
 summary: Benjamita de los días de Moisés, padre de Elidad, que ayudó a repartir la Tierra Prometida.
 reason: Perspicacia «Kislón»; Nú 34:21.
@@ -13,9 +15,15 @@ links:
 - title: 'Perspicacia: «Kislón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kisl%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基斯伦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E6%96%AF%E4%BC%A6/
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: 民数记 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/
 relations:
 - type: kin
   person: benjamin-hijo-de-jacob
@@ -27,5 +35,14 @@ relations:
   reason: Perspicacia «Kislón» lo llama benjamita; su hijo era el jefe de esa tribu (Nú 34:21).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“基斯伦”称他为便雅悯人；他的儿子是那个支派的首领（民34:21）。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 基斯伦
+  summary: 摩西时代的便雅悯人，以利达的父亲；以利达帮助分应许之地。
+  reason: 《洞悉圣经》“基斯伦”；民34:21。
+  checked_on: '2026-11-27'
+  status: pending

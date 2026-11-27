@@ -3,13 +3,21 @@ id: maon
 name: Maón
 names:
 - name: Maón
+  zh:
+    name: 玛安
 - name: Tell Maʽin (Horvat Maʽon [Bi-Yehuda])
   modern: true
   note: Sitio con el que Perspicacia suele identificar la ciudad, en un cerro unos 13 km al SSE de Hebrón.
+  zh:
+    name: 特尔·玛因（霍尔瓦特·玛安［在犹大］）
+    note: 《洞悉圣经》一般认为这座城就是这个地方，在一座山丘上，在希伯仑东南偏南约13公里。
 parts:
 - name: Desierto de Maón
   near: true
   note: Zona desierta alrededor de la ciudad, donde Saúl persiguió a David (Perspicacia «Maón», núm. 2).
+  zh:
+    name: 玛安的旷野
+    note: 城市周围的旷野地带，扫罗在那里追赶大卫（《洞悉圣经》“玛安”第2条）。
 type: city
 lat: 31.409448
 lon: 35.133839
@@ -29,5 +37,14 @@ links:
 - title: 'Perspicacia: «Maón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ma%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛安”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%AE%89/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 玛安
+  reason: 《洞悉圣经》“玛安”第2条；书15:55；撒上23:24-28；25:2。OpenBible：只取这个点。
+  summary: 犹大山区的一座城，在特尔·玛因，在希伯仑东南偏南约13公里。扫罗在玛安的旷野追赶大卫，拿八看来就住在那里。
+  checked_on: '2026-11-25'
+  status: pending

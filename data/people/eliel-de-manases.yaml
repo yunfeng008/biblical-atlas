@@ -3,6 +3,8 @@ id: eliel-de-manases
 name: Eliel
 names:
 - name: Eliel
+  zh:
+    name: 以利业
 perspicacia: 1200001302#1
 disambiguation: Eliel el manasita del este del Jordán (1Cr 5:24); no es ninguno de los otros Eliel que numera Perspicacia
   «Eliel».
@@ -24,6 +26,9 @@ links:
 - title: 'Perspicacia: «Eliel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%B8%9A/
 relations:
 - type: lived_in
   place: basan
@@ -33,6 +38,8 @@ relations:
   reason: '1Cr 5:23: los manasitas del este ocupaban la tierra de Basán a Baal-Hermón y el Hermón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:23：约旦河东的玛拿西人住在巴珊到巴力黑门和黑门一带。
 - type: kin
   person: manases-hijo-de-jose
   word: ancestor
@@ -42,5 +49,15 @@ relations:
   reason: '1Cr 5:23, 24: jefe de una familia manasita del este del Jordán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:23、24：他是约旦河东玛拿西家族的首领。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 约旦河东的玛拿西人以利业（代上5:24）；不是《洞悉圣经》“以利业”条下编号的其他以利业。
+  name: 以利业
+  reason: 《洞悉圣经》“以利业”第1条；代上5:24。
+  summary: 约旦河东玛拿西家族的首领，是英勇的战士、有名望的人，和另外六人一样。
+  checked_on: '2026-11-27'
+  status: pending

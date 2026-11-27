@@ -3,6 +3,8 @@ id: azarias-padre-de-joel
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#16
 summary: Levita cohatita. Su hijo Joel trabajó en la purificación del templo que mandó Ezequías al empezar a reinar.
 reason: Perspicacia «Azarías», núm. 16; 2Cr 29:12.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 disambiguation: El cohatita padre del Joel de los días de Ezequías (Perspicacia «Azarías», núm. 16); no Azarías hijo de Sofonías,
   padre de otro Joel (núm. 2).
 distinct_from:
@@ -45,3 +50,11 @@ distinct_from:
 - azarias-de-la-procesion-del-muro
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 哥辖人、希西家时代约珥的父亲（《洞悉圣经》“亚撒利雅”第16条）；不是西番雅的儿子、另一个约珥的父亲（第2条）。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第16条；代下29:12。
+  summary: 哥辖的利未人。他的儿子约珥参与了希西家一登基就下令的圣殿洁净工作。
+  checked_on: '2026-11-27'
+  status: pending

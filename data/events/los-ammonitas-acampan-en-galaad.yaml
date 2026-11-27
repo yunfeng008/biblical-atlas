@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1173 a.e.c. (antes de la guerra de Jefté con Ammón)
+  zh:
+    text: '约公元前1173年（耶弗他与亚扪人开战之前）'
 narrative_order:
   series: jueces
   order: 10017
@@ -30,5 +32,15 @@ links:
 - title: Jueces 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/10/
   type: bible
+  zh:
+    title: '士师记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/10/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚扪人在基列安营，以色列人在米斯巴安营'
+  summary: '亚扪人聚集，在基列安营；以色列人聚集在米斯巴。基列的百姓和首领要找一个人率领他们攻打亚扪人，答应立他为首领。'
+  reason: '《洞悉圣经》“耶弗他”第5、6段：在米斯巴的聚集先于对耶弗他的召唤。《洞悉圣经》“耶弗他”第1条：根据士11:26的300年，他作士师的六年大约从公元前1173年开始，即他战胜亚扪人的时候。'
+  checked_on: '2026-11-25'
+  status: pending

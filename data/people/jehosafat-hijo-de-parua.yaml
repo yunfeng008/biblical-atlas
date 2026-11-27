@@ -3,6 +3,8 @@ id: jehosafat-hijo-de-parua
 name: Jehosafat
 names:
 - name: Jehosafat
+  zh:
+    name: 约沙法
 perspicacia: 1200002383#2
 disambiguation: Jehosafat hijo de Parúah, comisario de Salomón; no el registrador hijo de Ahilud, ni el rey de Judá, ni el
   padre de Jehú.
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Jehosafat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehosafat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约沙法”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%B2%99%E6%B3%95/
 relations:
 - type: kin
   person: parua
@@ -31,6 +36,8 @@ relations:
   reason: '1Re 4:17: Jehosafat hijo de Parúah.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:17：巴路亚的儿子约沙法。
 - type: tie
   person: salomon
   word: master
@@ -40,5 +47,15 @@ relations:
   reason: '1Re 4:7, 17: uno de los doce comisarios del rey Salomón.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:7、17：所罗门王的十二督办之一。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 约沙法
+  disambiguation: 所罗门的督办，巴路亚的儿子约沙法；不是史官亚希律的儿子，也不是犹大王，也不是耶户的父亲。
+  summary: 巴路亚的儿子。所罗门在以萨迦地的督办，每月轮流供给王室食物。
+  reason: 《洞悉圣经》“约沙法”第2条；王上4:7、17。
+  checked_on: '2026-11-27'
+  status: pending

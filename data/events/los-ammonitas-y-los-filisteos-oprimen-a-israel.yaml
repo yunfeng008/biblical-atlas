@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1450 y 1173 a.e.c. (tiempo narrativo: tras la muerte de Jaír; los 18 años acaban con la victoria de Jefté)'
+  zh:
+    text: '公元前1450年至公元前1173年之间（叙事时间：睚珥去世之后；这18年随着耶弗他的胜利结束）'
 narrative_order:
   series: jueces
   order: 10006
@@ -32,5 +34,15 @@ links:
 - title: Jueces 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/10/
   type: bible
+  zh:
+    title: '士师记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/10/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚扪人和非利士人压迫以色列18年'
+  summary: '以色列又去侍奉巴力和别的神。耶和华把他们交在非利士人和亚扪人手里，亚扪人压迫基列人18年，又渡过约旦河攻打犹大、便雅悯和以法莲。'
+  reason: '《洞悉圣经》“基列”第4条：睚珥死后，来了偶像崇拜和18年的亚扪人压迫；“耶弗他”：在他开始作士师的时候，约公元前1173年，压迫结束。'
+  checked_on: '2026-11-25'
+  status: pending

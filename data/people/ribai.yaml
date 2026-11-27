@@ -3,8 +3,13 @@ id: ribai
 name: Ribái
 names:
 - name: Ribái
+  zh:
+    name: '利拜'
 - name: Ribai
   note: Grafía de Perspicacia.
+  zh:
+    name: '利拜'
+    note: '《洞悉圣经》的写法。'
 perspicacia: '1200003728'
 summary: Benjaminita de Guibeá, padre de Ittái, uno de los treinta de David.
 reason: Perspicacia «Ribai»; 2Sa 23:29.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Ribai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ribai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利拜”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%8B%9C/'
 relations:
 - type: lived_in
   place: guibea-de-benjamin
@@ -27,5 +35,13 @@ relations:
   reason: '2Sa 23:29: Ribái de Guibeá de los benjaminitas; Perspicacia «Ribai».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '撒下23:29：便雅悯人基比亚人利拜；《洞悉圣经》“利拜”。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '利拜'
+  summary: '基比亚的便雅悯人，以太的父亲，以太是大卫三十勇士之一。'
+  reason: '《洞悉圣经》“利拜”；撒下23:29。'
+  checked_on: '2026-11-27'
+  status: pending

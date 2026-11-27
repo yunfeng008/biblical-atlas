@@ -3,6 +3,8 @@ id: ahitub-padre-de-merayot
 name: Ahitub
 names:
 - name: Ahitub
+  zh:
+    name: 亚希突
 perspicacia: 1200000170#3
 disambiguation: Ahitub padre de Merayot (1Cr 6:11, 12); no es ninguno de los otros Ahitub que numera Perspicacia «Ahitub».
 distinct_from:
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Ahitub»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahitub/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希突”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E7%AA%81/
 relations:
 - type: kin
   person: amarias-hijo-de-azarias
@@ -32,6 +37,8 @@ relations:
   reason: 1Cr 6:11 lo da como hijo de Amarías.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代上6:11说他是亚玛利雅的儿子。
 - type: kin
   person: ahitub-hijo-de-amarias
   word: ancestor
@@ -42,6 +49,8 @@ relations:
   reason: Perspicacia «Ahitub», núm. 3, lo hace descendiente de Ahitub núm. 2; 1Cr 9:11 da su linaje.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚希突”第3条说他是第2条亚希突的后代；代上9:11给出他的世系。
 - type: holds_office
   office: leader
   inferred: true
@@ -52,6 +61,8 @@ relations:
   reason: '1Cr 9:11: líder de la casa del Dios verdadero; Perspicacia «Ahitub», núm. 3, refiere la frase a él.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:11：真神殿的首领；《洞悉圣经》“亚希突”第3条把这句话指向他。
 - type: holds_office
   office: priest
   inferred: true
@@ -61,5 +72,15 @@ relations:
   reason: Perspicacia «Ahitub», núm. 3, lo llama sacerdote; 1Cr 9:11.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚希突”第3条称他为祭司；代上9:11。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 米拉约的父亲亚希突（代上6:11、12）；不是《洞悉圣经》“亚希突”编号的其他亚希突。
+  name: 亚希突
+  reason: 《洞悉圣经》“亚希突”第3条；代上6:11、12。
+  summary: 祭司，是撒督的父亲亚希突的后代。他是亚玛利雅的儿子、米拉约的父亲；《洞悉圣经》推断他是另一位撒督的祖父，并管理上帝的殿。
+  checked_on: '2026-11-27'
+  status: pending

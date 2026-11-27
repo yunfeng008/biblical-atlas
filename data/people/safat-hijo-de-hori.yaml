@@ -3,6 +3,8 @@ id: safat-hijo-de-hori
 name: Safat
 names:
 - name: Safat
+  zh:
+    name: '沙法'
 perspicacia: 1200003950#1
 date:
   from: -1511
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1512 a.e.c.
+  zh:
+    text: '公元前1512年'
 disambiguation: Safat hijo de Horí, espía de Simeón; no Safat, el padre de Eliseo, ni sus otros homónimos.
 summary: Uno de los jefes de la tribu de Simeón, hijo de Horí, elegido entre los doce espías que Moisés mandó a Canaán. Fue de los diez
   que desanimaron al pueblo con su informe. Jehová decretó que murieran por ello.
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Safat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Safat/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙法”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E6%B3%95/'
 - title: Números 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/13/
   type: bible
+  zh:
+    title: '民数记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/民数记/13/'
 relations:
 - type: kin
   person: hori-padre-de-safat
@@ -39,6 +49,8 @@ relations:
   reason: Nú 13:5 lo llama hijo de Horí.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '民13:5称他为何利的儿子。'
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -46,3 +58,10 @@ distinct_from:
 - safat-hijo-de-semaya
 - safat-el-gadita
 - safat-hijo-de-adlai
+zh:
+  name: '沙法'
+  disambiguation: '何利的儿子沙法，西缅支派的探子；不是以利沙的父亲沙法，也不是其他同名者。'
+  summary: '西缅支派的首领之一，何利的儿子，被选为摩西派往迦南的十二个探子之一。他是十个用报告使民众灰心的人之一。耶和华因此判定他们死亡。'
+  reason: '《洞悉圣经》“沙法”第1项；民13:5、31-33；14:36-38（只有约书亚和迦勒得救）。'
+  checked_on: '2026-11-27'
+  status: pending

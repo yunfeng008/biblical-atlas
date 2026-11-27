@@ -3,8 +3,13 @@ id: desierto-de-jeruel
 name: Desierto de Jeruel
 names:
 - name: Desierto de Jeruel
+  zh:
+    name: 耶鲁伊勒旷野
 - name: Jeruel
   note: Título del artículo de Perspicacia.
+  zh:
+    name: 耶鲁伊勒
+    note: 《洞悉圣经》文章的标题。
 type: desert
 lat: 31.579722
 lon: 35.309167
@@ -24,5 +29,16 @@ links:
 - title: 'Perspicacia: «Jeruel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeruel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶鲁伊勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E9%B2%81%E4%BC%8A%E5%8B%92/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶鲁伊勒旷野
+  summary: 犹大的旷野，似乎在提哥亚和隐基底之间。雅哈悉预告，犹大要在它面前、山谷尽头遇见亚扪和摩押的入侵者。
+  reason: 《洞悉圣经》“耶鲁伊勒”；代下20:16。OpenBible 的坐标：我们只取这个点。
+  coord_note: OpenBible 给这个地区的点。《洞悉圣经》只说，它似乎在提哥亚和隐基底之间，没有已知的范围和地点。
+  checked_on: '2026-11-25'
+  status: pending

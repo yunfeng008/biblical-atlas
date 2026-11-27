@@ -3,6 +3,8 @@ id: amiel-padre-de-makir
 name: Amiel
 names:
 - name: Amiel
+  zh:
+    name: 亚米利
 perspicacia: 1200000233#2
 disambiguation: El padre de Makir de Lo-Debar (Perspicacia, núm. 2); no el espía de Dan ni el padre de Bat-Seba.
 distinct_from:
@@ -19,12 +21,29 @@ links:
 - title: 'Perspicacia: «Amiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚米利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%B1%B3%E5%88%A9/
 - title: 2 Samuel 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/9/
   type: bible
+  zh:
+    title: 撒母耳记下 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/9/
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记下 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/17/
 checked_on: '2026-10-12'
 status: verified
 relations: []
+
+zh:
+  disambiguation: 罗底巴人玛吉的父亲（《洞悉圣经》第2条）；不是但的探子，也不是拔示巴的父亲。
+  name: 亚米利
+  reason: 《洞悉圣经》“亚米利”第2条；撒下9:4、5。
+  summary: 玛吉的父亲，玛吉是罗底巴人，曾收留米非波设在家中，直到大卫派人把他接来。
+  checked_on: '2026-11-27'
+  status: pending

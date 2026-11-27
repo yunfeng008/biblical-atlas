@@ -3,6 +3,8 @@ id: salu-hijo-de-mesulam
 name: Salú
 names:
 - name: Salú
+  zh:
+    name: 沙龙
 perspicacia: 1200003803#1
 summary: Benjamita que, después del destierro, era cabeza de familia en Jerusalén. Su linaje sube por Mesulam y Hodavías hasta
   Hasenuá.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Salú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sal%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒路”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%B7%AF/
 relations:
 - type: kin
   person: mesulam-hijo-de-hodavias
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 9:7: Salú, hijo de Mesulam.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:7：米书兰的儿子沙龙。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -36,6 +43,8 @@ relations:
   reason: '1Cr 9:3, 7, 9: de los benjamitas, jefes de casas paternas, que se establecieron en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:3、7、9：他属于定居耶路撒冷的便雅悯族长。
 - type: kin
   person: joed
   word: ancestor
@@ -47,8 +56,18 @@ relations:
     da otro padre a Mesulam.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:7从米书兰往上追溯他的家谱到约益；《洞悉圣经》“约益”称他为约益的后代。历代志的名单给米书兰记了另一个父亲。
 disambiguation: 'Salú núm. 1 de Perspicacia: el benjamita hijo de Mesulam (1Cr 9:7); no el sacerdote que volvió con Zorobabel.'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - salu-sacerdote-de-zorobabel
+
+zh:
+  disambiguation: 《洞悉圣经》“沙龙”第1条：便雅悯人米书兰的儿子沙龙（代上9:7）；不是和所罗巴伯一起回来的祭司。
+  name: 沙龙
+  reason: 《洞悉圣经》“沙龙”第1条；代上9:3、7。
+  summary: 便雅悯人，被掳归回后在耶路撒冷作族长。他的家谱往上经过米书兰、何大威雅，直到哈西努亚。
+  checked_on: '2026-11-27'
+  status: pending

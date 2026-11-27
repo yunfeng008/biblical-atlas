@@ -3,6 +3,8 @@ id: barac
 name: Barac
 names:
 - name: Barac
+  zh:
+    name: 巴拉
 summary: Hijo de Abinoam, de Quedes de Neftalí. Animado por la profetisa Débora, reunió diez mil hombres en el monte Tabor
   y derrotó a Sísara, jefe del ejército de Jabín.
 reason: Perspicacia «Barac», párr. 2 a 4; Jue 4:6-16.
@@ -14,12 +16,21 @@ links:
 - title: 'Perspicacia: «Barac»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Barac/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%8B%89/
 - title: Jueces 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/4/
   type: bible
+  zh:
+    title: 士师记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/4/
 - title: Jueces 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/5/
   type: bible
+  zh:
+    title: 士师记 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/5/
 relations:
 - type: accompanies
   person: debora-profetisa
@@ -32,6 +43,8 @@ relations:
   checked_on: '2026-09-29'
   word: female_companion
   status: verified
+  zh:
+    reason: 《洞悉圣经》“巴拉”第3段：如果底波拉同去，他就接受指挥作战（士4:8、9）。
 - type: kin
   person: abinoam
   word: father
@@ -43,6 +56,8 @@ relations:
   reason: 'Jue 4:6, 12: Barac hijo de Abinoam.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士4:6、12：亚比挪庵的儿子巴拉。
 - type: lived_in
   place: quedes-de-neftali
   inferred: true
@@ -54,6 +69,8 @@ relations:
     allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士4:6：底波拉从拿弗他利的基低斯召他来；《洞悉圣经》“巴拉”和“基低斯”第2条说他住在那里。
 - type: same_as
   person: bedan-libertador
   certainty: possible
@@ -66,6 +83,15 @@ relations:
     recuerda la opresión de Sísara.
   checked_on: '2026-09-29'
   status: pending
+  zh:
+    reason: 《洞悉圣经》“巴拉”说他可能是撒上12:11的比但，“比但”第1条说有人这样认为；背景是西西拉的压迫。
 perspicacia: '1200000559'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 巴拉
+  reason: 《洞悉圣经》“巴拉”第2—4段；士4:6—16。
+  summary: 亚比挪庵的儿子，拿弗他利的基低斯人。在女先知底波拉的鼓励下，他在塔泊山集合一万人，打败了耶宾的军长西西拉。
+  checked_on: '2026-11-27'
+  status: pending

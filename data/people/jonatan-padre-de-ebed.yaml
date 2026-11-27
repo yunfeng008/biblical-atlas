@@ -3,6 +3,8 @@ id: jonatan-padre-de-ebed
 name: Jonatán
 names:
 - name: Jonatán
+  zh:
+    name: 约拿单
 perspicacia: 1200002506#10
 disambiguation: El padre de Ébed, de la familia de Adín (Esd 8:6), núm. 10 de Perspicacia; no los otros Jonatán que numera.
 distinct_from:
@@ -28,6 +30,9 @@ links:
 - title: 'Perspicacia: «Jonatán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jonat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8B%BF%E5%8D%95/
 relations:
 - type: kin
   person: adin
@@ -39,5 +44,15 @@ relations:
   reason: Esd 8:6 pone a su hijo entre los hijos de Adín; Perspicacia «Jonatán», núm. 10, lo da como de esa familia.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:6把他儿子列在亚丁的子孙当中；《洞悉圣经》“约拿单”第10条认为他属于那个家族。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约拿单
+  disambiguation: 亚丁家的以别之父（拉8:6），《洞悉圣经》第10条；不是其他约拿单。
+  summary: 亚丁家的以色列人，以别的父亲，公元前468年参加了以斯拉的旅程。
+  reason: 《洞悉圣经》“约拿单”第10条；拉8:6。
+  checked_on: '2026-11-27'
+  status: pending

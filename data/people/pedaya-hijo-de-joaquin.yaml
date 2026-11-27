@@ -3,6 +3,8 @@ id: pedaya-hijo-de-joaquin
 name: Pedaya
 names:
 - name: Pedaya
+  zh:
+    name: 毗大雅
 perspicacia: 1200003414#3
 disambiguation: Pedaya hijo de Jeconías y padre de Zorobabel (núm. 3 de Perspicacia); no Pedaya de Rumá, abuelo materno de
   Jehoiaquim.
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Pedaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pedaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比大雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%A4%A7%E9%9B%85/
 relations:
 - type: kin
   person: joaquin
@@ -27,6 +32,8 @@ relations:
   reason: '1Cr 3:17, 18: uno de los hijos de Jeconías el prisionero.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:17、18：被囚的耶哥尼雅的儿子之一。
 - type: born_in
   place: babilonia
   inferred: true
@@ -36,6 +43,8 @@ relations:
   reason: 1Cr 3:17, 18 lo cuenta entre los hijos de Jeconías el prisionero; Perspicacia «Pedaya» dice que nació en el destierro.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:17、18把他算在被囚的耶哥尼雅的儿子当中；《洞悉圣经》“毗大雅”说他生在被掳之地。
 distinct_from:
 - pedaya-padre-de-zebida
 - pedaya-padre-de-joel
@@ -45,3 +54,11 @@ distinct_from:
 - pedaya-encargado-de-los-almacenes
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 耶哥尼雅的儿子、所罗巴伯的父亲毗大雅（《洞悉圣经》第3条）；不是鲁玛的毗大雅，约雅敬的外祖父。
+  name: 毗大雅
+  reason: 《洞悉圣经》“毗大雅”；代上3:17、18。
+  summary: 耶哥尼雅的儿子，生在被掳之地，所罗巴伯的父亲。所罗巴伯几乎总被称为撒拉铁的儿子，撒拉铁是毗大雅的兄弟：也许撒拉铁抚养了他，或者有弟娶嫂的婚姻。
+  checked_on: '2026-11-27'
+  status: pending

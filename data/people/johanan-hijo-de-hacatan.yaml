@@ -3,6 +3,8 @@ id: johanan-hijo-de-hacatan
 name: Johanán
 names:
 - name: Johanán
+  zh:
+    name: 约哈难
 perspicacia: 1200002488#6
 disambiguation: El hijo de Hacatán que volvió con Esdras (Esd 8:12), núm. 6 de Perspicacia; no los otros Johanán que numera.
 distinct_from:
@@ -24,6 +26,9 @@ links:
 - title: 'Perspicacia: «Johanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Johan%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%93%88%E5%8D%97/
 relations:
 - type: kin
   person: hacatan
@@ -36,6 +41,8 @@ relations:
   reason: 'Esd 8:12: Johanán hijo de Hacatán.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:12：哈加坦的儿子约哈难。
 - type: kin
   person: azgad
   word: ancestor
@@ -47,6 +54,8 @@ relations:
   reason: 'Esd 8:12: de los hijos de Azgad.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:12：阿斯干的子孙。
 - type: accompanies
   person: esdras
   date:
@@ -57,6 +66,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -64,5 +75,15 @@ relations:
   reason: 'Esd 8:1, 12: subió con Esdras con 110 varones.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:1、12：他和以斯拉一起上来，带了一百一十个男丁。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约哈难
+  disambiguation: 和以斯拉一起回来的哈加坦的儿子（拉8:12），《洞悉圣经》第6条；不是其他约哈难。
+  summary: 哈加坦的儿子。公元前468年以斯拉的旅程中，他带领阿斯干家的一百一十个男丁。
+  reason: 《洞悉圣经》“约哈难”第6条；拉8:1、12。
+  checked_on: '2026-11-27'
+  status: pending

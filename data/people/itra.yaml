@@ -3,8 +3,13 @@ id: itra
 name: Itrá
 names:
 - name: Itrá
+  zh:
+    name: 以特拉
 - name: Jéter
   note: Nombre que le dan 1Re 2:5, 32 y 1Cr 2:17, donde se le llama ismaelita (Perspicacia «Jéter», núm. 6).
+  zh:
+    name: 益帖
+    note: 王上2:5、32和代上2:17给他这个名字，在那里他被称为以实玛利人（《洞悉圣经》“益帖”第6条）。
 perspicacia: '1200002241'
 disambiguation: El padre de Amasá; no Jéter, el primogénito de Gedeón, ni los demás Jéter que numera Perspicacia.
 distinct_from:
@@ -26,12 +31,21 @@ links:
 - title: 'Perspicacia: «Itrá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Itr%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以特拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E7%89%B9%E6%8B%89/
 - title: 'Perspicacia: «Jéter»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/J%C3%A9ter/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“益帖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%8A%E5%B8%96/
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记下 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/17/
 relations:
 - type: kin
   person: abigail-hija-de-nahas
@@ -44,5 +58,15 @@ relations:
   reason: 2Sa 17:25 dice que tuvo relaciones con Abigaíl; Perspicacia «Abigail», núm. 2, lo llama su esposo.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下17:25说他和亚比该有了关系；《洞悉圣经》“亚比该”第2条称他为亚比该的丈夫。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚玛撒的父亲；不是基甸的长子益帖，也不是《洞悉圣经》编号的其他益帖。
+  name: 以特拉
+  reason: 《洞悉圣经》“以特拉”和“益帖”第6条；撒下17:25；代上2:17。
+  summary: 以色列人，是亚玛撒的父亲，亚玛撒的母亲是大卫的姐妹亚比该。历代志称他为以实玛利人益帖，也许是因为他曾在以实玛利人中间住过一段时间。
+  checked_on: '2026-11-27'
+  status: pending

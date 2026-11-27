@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 79-81 e.c.
+  zh:
+    text: '公元79–81年'
 places:
 - roma
 summary: Antes de ser emperador mandó como general el asedio que acabó con Jerusalén en 70 e.c. No hay que confundirlo con
@@ -23,3 +25,10 @@ sources:
 search: Tito emperador
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '提多，罗马皇帝'
+  summary: '他做皇帝之前担任将军，指挥了70年攻陷耶路撒冷的围攻。这位提多是公元79–81年在位的罗马皇帝，不要把他和保罗的同伴、另一位同名的提多混淆。'
+  reason: '《洞悉圣经》“罗马”给他公元79–81年，说他之前指挥了进攻耶路撒冷的军队；“耶路撒冷”条描述他70年的围攻。'
+  search: '提多 皇帝'
+  checked_on: '2026-11-25'
+  status: pending

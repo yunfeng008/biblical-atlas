@@ -3,6 +3,8 @@ id: selemias-hijo-de-hananias
 name: Selemías
 names:
 - name: Selemías
+  zh:
+    name: 示利米雅
 perspicacia: 1200003990#4
 disambiguation: El padre de Iriya, hijo de Hananías; no es el padre de Jehucal, ni el abuelo de Jehudí, ni el hijo de Abdeel.
 distinct_from:
@@ -23,9 +25,15 @@ links:
 - title: 'Perspicacia: «Selemías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Selem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示利米雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%88%A9%E7%B1%B3%E9%9B%85/
 - title: Jeremías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/37/
   type: bible
+  zh:
+    title: 耶利米书 37（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/37/
 relations:
 - type: kin
   person: hananias-abuelo-de-iriya
@@ -37,5 +45,15 @@ relations:
   reason: 'Jer 37:13: Iriya era hijo de Selemías, hijo de Hananías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶37:13：以利雅是示利米雅的儿子，示利米雅是哈拿尼雅的儿子。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以利雅的父亲，哈拿尼雅的儿子；不是耶甲的父亲，也不是耶胡底的祖父，也不是亚伯叠的儿子。
+  name: 示利米雅
+  reason: 《洞悉圣经》“示利米雅”第4条；耶37:13。
+  summary: 哈拿尼雅的儿子，以利雅的父亲，以利雅就是在便雅悯门逮捕耶利米的官员。
+  checked_on: '2026-11-27'
+  status: pending

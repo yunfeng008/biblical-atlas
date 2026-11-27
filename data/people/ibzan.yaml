@@ -3,6 +3,8 @@ id: ibzan
 name: Ibzán
 names:
 - name: Ibzán
+  zh:
+    name: 以比赞
 perspicacia: '1200002129'
 date:
   from: -1172
@@ -12,6 +14,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: juez después de Jefté)'
+  zh:
+    text: 约公元前1173至1117年之间（叙事时间：耶弗他之后的士师）
 summary: Juez de Israel después de Jefté, durante siete años. Tuvo 30 hijos y 30 hijas; casó a ellas con hombres de otros
   clanes y buscó 30 esposas para ellos. Lo enterraron en Belén.
 reason: 'Perspicacia «Ibzán»: por tantos hijos, al parecer tenía varias esposas y buena posición; Jue 12:8-10. Fecha: tras
@@ -27,9 +31,15 @@ links:
 - title: 'Perspicacia: «Ibzán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ibz%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以比赞”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%AF%94%E8%B5%9E/
 - title: Jueces 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/12/
   type: bible
+  zh:
+    title: 士师记 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/12/
 relations:
 - type: succeeds
   person: jefte
@@ -41,6 +51,8 @@ relations:
   reason: 'Jue 12:8: juzgó a Israel después de Jefté.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 士12:8：他在耶弗他之后作了以色列的士师。
 - type: lived_in
   place: belen-de-zabulon
   inferred: true
@@ -52,6 +64,8 @@ relations:
     relato no nombra Judá ni Efrata.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士12:8称他为伯利恒的以比赞。《洞悉圣经》“以比赞”和“伯利恒”第2条：很可能是西布伦的伯利恒，因为经文没有提到犹大或以法他。
 - type: died_in
   place: belen-de-zabulon
   inferred: true
@@ -62,6 +76,8 @@ relations:
   reason: 'Jue 12:10: murió y lo enterraron en Belén, probablemente la de Zabulón según Perspicacia «Ibzán».'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士12:10：他死了，葬在伯利恒；《洞悉圣经》“以比赞”认为很可能是西布伦的伯利恒。
 - type: born_in
   place: belen-de-zabulon
   inferred: true
@@ -73,5 +89,14 @@ relations:
     núm. 2.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以比赞”：埋葬他的伯利恒是他的故乡；《洞悉圣经》“伯利恒”第2条认为很可能是西布伦的伯利恒。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 以比赞
+  reason: 《洞悉圣经》“以比赞”：因为有这么多儿女，看来他有好几个妻子，地位也不错；士12:8-10。日期：耶弗他之后（约公元前1173年，见“耶弗他”），因为士师记差不多是按顺序写的（见“士师记”），又在扫罗之前（公元前1117年，研究3）。
+  summary: 耶弗他之后的以色列士师，作士师七年。他有三十个儿子和三十个女儿；女儿嫁给外族的男子，又为儿子们娶了三十个妻子。他葬在伯利恒。
+  checked_on: '2026-11-27'
+  status: pending

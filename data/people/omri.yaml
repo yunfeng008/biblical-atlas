@@ -3,6 +3,8 @@ id: omri
 name: Omrí
 names:
 - name: Omrí
+  zh:
+    name: 暗利
 date:
   from: -950
   to: -939
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 951-940 a.e.c.
+  zh:
+    text: 约公元前951-940年
 summary: Jefe del ejército, proclamado rey en el campamento. Tras cuatro años de lucha con Tibní reinó solo; compró el monte
   de Sémer y fundó Samaria. Hizo peor que todos los anteriores.
 reason: Perspicacia «Omrí», núm. 3, párr. 3-7; 1Re 16:16-28.
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Omrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Omr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“暗利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9A%97%E5%88%A9/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 relations:
 - type: succeeds
   person: zimri-de-israel
@@ -38,6 +48,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 军队听说心利杀了以拉，就立他为王（王上16:16）。
 - type: lived_in
   place: samaria
   inferred: false
@@ -47,6 +59,8 @@ relations:
   reason: Edificó Samaria y trasladó allí la capital (1Re 16:24).
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: 他建造撒马利亚，把京城迁到那里（王上16:24）。
 - type: lived_in
   place: tirza
   inferred: false
@@ -56,6 +70,8 @@ relations:
   reason: '1Re 16:23: reinó seis años en Tirzá antes de fundar Samaria.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:23：他在得撒作王六年，然后才建立撒马利亚。
 - type: died_in
   place: samaria
   inferred: true
@@ -64,6 +80,8 @@ relations:
   reason: 1Re 16:28 da su sepultura en Samaria, no el sitio de su muerte; tomamos el del entierro, la ciudad donde reinaba.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:28只说他葬在撒马利亚，没有说他死在哪里；我们采用安葬地，也就是他作王的那座城。
 perspicacia: 1200003324#3
 disambiguation: Omrí, el rey de Israel que fundó Samaria; no Omrí de Benjamín, de la casa de Béker, ni el príncipe de Isacar
   hijo de Miguel, en días de David.
@@ -73,3 +91,11 @@ distinct_from:
 - omri-de-benjamin
 - omri-hijo-de-imri
 - omri-hijo-de-miguel
+
+zh:
+  disambiguation: 以色列王暗利，建立撒马利亚的那位；不是便雅悯人暗利（出自比结家），也不是大卫时代米迦勒的儿子、以萨迦的首领暗利。
+  name: 暗利
+  reason: 《洞悉圣经》“暗利”第3条第3-7段；王上16:16-28。
+  summary: 军队的首领，在军营里被拥立为王。他和提比尼争战四年后独自作王；买下示麦的山，建立撒马利亚。他比以前所有的王作恶更甚。
+  checked_on: '2026-11-27'
+  status: pending

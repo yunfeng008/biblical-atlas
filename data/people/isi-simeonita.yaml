@@ -3,6 +3,8 @@ id: isi-simeonita
 name: Isí
 names:
 - name: Isí
+  zh:
+    name: 以示
 perspicacia: 1200002213#4
 disambiguation: Isí simeonita, padre de Pelatías (núm. 4 de Perspicacia); no el judaíta padre de Zóhet ni el jefe de Manasés.
 summary: Simeonita cuyos cuatro hijos guiaron a 500 hombres de su tribu contra los amalequitas del monte Seír.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Isí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Is%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%96%BD/
 relations: []
 distinct_from:
 - isi-padre-de-zohet
@@ -21,3 +26,11 @@ distinct_from:
 - isi-hijo-de-apaim
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 西缅人以示，毗拉提雅的父亲（《洞悉圣经》第4条）；不是犹大人琐黑的父亲，也不是玛拿西的首领。
+  name: 以示
+  reason: 《洞悉圣经》“以示”；代上4:42。
+  summary: 西缅人，他的四个儿子带领本支派500人攻打西珥山的亚玛力人。
+  checked_on: '2026-11-27'
+  status: pending

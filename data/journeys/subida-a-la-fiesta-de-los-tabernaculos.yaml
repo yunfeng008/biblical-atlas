@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: septiembre u octubre de 32 e.c.
+  zh:
+    text: '公元32年9月或10月'
   detail:
     month: tisri
 narrative_order:
@@ -44,6 +46,8 @@ stops:
     type: anchored
     chronology: tnm
     text: septiembre u octubre de 32 e.c.
+    zh:
+      text: '公元32年9月或10月'
   note: Sus hermanos le dicen que vaya a Judea.
   reason: Jn 7:1, 9 lo deja en Galilea antes de la fiesta. Fecha del suceso sus-hermanos-lo-animan-a-ir-a-judea.
   sources:
@@ -51,6 +55,9 @@ stops:
   - tnm-a7-e
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他的弟兄叫他去犹太。'
+    reason: '约7:1、9：节期前他还留在加利利。日期见“弟兄劝他去犹太”事件。'
 - order: 2
   place: region-de-samaria
   reference: Lu 9:52-56
@@ -62,6 +69,8 @@ stops:
     type: anchored
     chronology: tnm
     text: septiembre u octubre de 32 e.c.
+    zh:
+      text: '公元32年9月或10月'
   note: Aldeas de samaritanos sin nombre; la primera no lo recibe.
   reason: 'Lu 9:51-56: decidido a ir a Jerusalén, manda mensajeros a una aldea samaritana y siguen a otra. Fecha del suceso
     dejarlo-todo-por-el-reino, que lo sitúa en Galilea y Samaria.'
@@ -70,6 +79,9 @@ stops:
   - tnm-a7-e
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '没有名字的撒马利亚村庄；第一个不接待他。'
+    reason: '路9:51-56：他决心去耶路撒冷，派使者到一个撒马利亚村庄，又去了另一个。日期见“为王国舍弃一切”事件，地点在加利利和撒马利亚。'
 - order: 3
   place: jerusalen
   reference: Jn 7:10–10:21
@@ -81,6 +93,8 @@ stops:
     type: anchored
     chronology: tnm
     text: Fiesta de los Tabernáculos de 32 e.c.
+    zh:
+      text: '公元32年住棚节'
     detail:
       month: tisri
   note: Enseña en el templo y cura a un ciego de nacimiento.
@@ -92,3 +106,12 @@ stops:
   - jy-cap-66
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在圣殿里教导，治好一个生来瞎眼的人。'
+    reason: '约7:10、14：他上去过节，节期过半在圣殿里教导。日期见“32年住棚节”和“治好生来瞎眼的人”事件。'
+zh:
+  name: '上去过32年住棚节'
+  summary: '他的弟兄劝他去犹太，他后来悄悄上去。一个撒马利亚村庄不接待他，他们去了另一个村庄；在耶路撒冷，他在圣殿里教导，治好一个生来瞎眼的人。'
+  reason: '约7章和路9:51-56给出路程。日期见“弟兄劝他去犹太”“为王国舍弃一切”“32年住棚节”“请口渴的人来喝”和“治好生来瞎眼的人”事件（表A7-E）。'
+  checked_on: '2026-11-25'
+  status: pending

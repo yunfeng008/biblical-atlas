@@ -3,9 +3,14 @@ id: bet-gamul
 name: Bet-Gamul
 names:
 - name: Bet-Gamul
+  zh:
+    name: '伯迦末'
 - name: Jumaiyil
   modern: true
   note: Lugar con el que, según Perspicacia, se suele identificar la ciudad, en la meseta de Moab al este de Dibón.
+  zh:
+    name: '朱迈伊勒'
+    note: '据《洞悉圣经》，通常认定该城为此地，位于底本以东的摩押高原。'
 type: city
 lat: 31.483496
 lon: 35.899907
@@ -24,5 +29,14 @@ links:
 - title: 'Perspicacia: «Bet-gamul»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-gamul/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯迦末”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E8%BF%A6%E6%9C%AB/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '伯迦末'
+  summary: '摩押高原的一座城，位于亚嫩河以北，在耶48:23的审判中提及。通常认定为朱迈伊勒，底本以东约13公里；今仅存废墟。'
+  reason: '《洞悉圣经》“伯迦末”和“摩押、摩押人”，最后一段；耶48:21、23。OpenBible：仅取该点。'
+  checked_on: '2026-11-25'
+  status: pending

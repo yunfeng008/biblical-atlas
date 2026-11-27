@@ -3,6 +3,8 @@ id: azriel-padre-de-seraya
 name: Azriel
 names:
 - name: Azriel
+  zh:
+    name: 亚斯列
 perspicacia: 1200000500#3
 summary: Padre de Seraya, uno de los tres hombres que Jehoiaquim mandó a detener a Baruc y a Jeremías.
 reason: Perspicacia «Azriel», núm. 3; Jer 36:26.
@@ -13,9 +15,15 @@ links:
 - title: 'Perspicacia: «Azriel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azriel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚斯列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E5%88%97/
 - title: Jeremías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/36/
   type: bible
+  zh:
+    title: 耶利米书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/36/
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -23,3 +31,11 @@ distinct_from:
 - azriel-padre-de-jerimot
 disambiguation: El padre de Seraya, uno de los enviados de Jehoiaquim contra Baruc y Jeremías (Jer 36:26); no el jefe de Manasés
   ni el padre de Jerimot de 1 Crónicas.
+
+zh:
+  disambiguation: 西莱雅的父亲，约雅敬派去对付巴录和耶利米的人之一（耶36:26）；不是玛拿西的族长，也不是代上记载的耶利摩的父亲。
+  name: 亚斯列
+  reason: 《洞悉圣经》“亚斯列”第3条；耶36:26。
+  summary: 西莱雅的父亲；约雅敬派去捉拿巴录和耶利米的三个人之一就是西莱雅。
+  checked_on: '2026-11-27'
+  status: pending

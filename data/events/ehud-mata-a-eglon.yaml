@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：约书亚死后、耶弗他开始作士师之前）'
 narrative_order:
   series: jueces
   order: 3015
@@ -39,5 +41,15 @@ links:
 - title: Jueces 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/3/
   type: bible
+  zh:
+    title: '士师记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/3/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以笏杀死摩押王伊矶伦'
+  summary: '左撇子以笏带着进贡，把一把短剑绑在右腿上。他从吉甲回来，说有密事禀报，单独与伊矶伦留在凉爽的房间里，把他杀了。出来后把门关上。'
+  reason: '《守望台》1997年3月15日号把王宫定在耶利哥，离吉甲的采石场两公里；《洞悉圣经》“吉甲”第1条也这样说。界限：约书亚去世，约公元前1450年（研究3），耶弗他，约公元前1173年（《洞悉圣经》“耶弗他”）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

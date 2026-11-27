@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: cerca del final de los 20 años de Sansón como juez)'
+  zh:
+    text: '约公元前1173年至公元前1117年之间（叙事时间：参孙作士师20年快结束时）'
 narrative_order:
   series: jueces
   order: 16004
@@ -35,12 +37,29 @@ links:
 - title: Jueces 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/16/
   type: bible
+  zh:
+    title: '士师记 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/16/'
 - title: 'Perspicacia: «Dalila»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dalila/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“大利拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E5%88%A9%E6%8B%89/'
 - title: 'Perspicacia: «Soreq, Valle torrencial de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Soreq-Valle-torrencial-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“梭烈溪谷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A2%AD%E7%83%88%E6%BA%AA%E8%B0%B7/'
 search: Dalila traiciona a Sansón valle de Sorec
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大利拉把参孙交给非利士人'
+  summary: '非利士人的首领给大利拉银子，她再三追问，参孙三次说了假话后，告诉她自己是拿细耳人。她趁他睡觉，叫人剃掉他的七条发绺；他失去力气，非利士人抓住他，剜了他的眼睛。'
+  reason: '“大利拉”和“梭烈溪谷”：在她梭烈谷的家里，在参孙20年快结束时。日期：耶弗他之后，耶弗他约从公元前1173年开始作士师（“耶弗他”；士师记几乎按次序记载），扫罗之前，公元前1117年（研究3）。'
+  search: '大利拉 出卖 参孙 梭烈谷'
+  checked_on: '2026-11-25'
+  status: 'pending'

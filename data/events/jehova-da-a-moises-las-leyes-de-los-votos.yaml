@@ -2,6 +2,9 @@
 id: jehova-da-a-moises-las-leyes-de-los-votos
 title: Jehová da a Moisés las leyes de los votos y los diezmos
 date:
+  zh:
+    text: '公元前1512年亚笔月（尼散月）'
+    note: '月份是约数，是最可能的一个。利未记涵盖的时间介于尼散月1日（出40:17）与西弗月1日（民1:1）之间；只有利8-10章有确切的日子。'
   from: -1511
   to: -1511
   precision: month
@@ -35,8 +38,21 @@ links:
 - title: Levítico 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Lev%C3%ADtico/27/
   type: bible
+  zh:
+    title: '利未记 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%A9%E6%9C%AA%E8%AE%B0/27/'
 - title: 'Perspicacia: «Levítico, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lev%C3%ADtico-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利未记”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%9C%AA%E8%AE%B0/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华把许愿和十分之一的律法给摩西'
+  summary: '耶和华向摩西说明如何估价和赎回许愿献上的人、牲畜、房屋和田地，什么不可赎回，以及如何献十分之一。'
+  reason: '利27:34说这些诫命是在西奈山上颁布的，当时营地在西奈旷野。利未记从支搭圣幕算起最多涵盖一个月（《洞悉圣经》“利未记”）；书卷表给出的年份是公元前1512年。'
+  checked_on: '2026-11-25'
+  status: pending

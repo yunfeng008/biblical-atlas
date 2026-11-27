@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 16 de nisán de 33 e.c.
+  zh:
+    text: '公元33年尼散月16日'
   detail: &id001
     month: nisan
     day: 16
@@ -39,6 +41,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 16 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月16日'
     detail: *id001
   note: El otro discípulo no se nombra.
   reason: Lu 24:13 dice que Emaús estaba a unos 11 km de Jerusalén, de donde salen. Fecha del suceso camino-de-emaus.
@@ -47,6 +51,9 @@ stops:
   - tnm-a7-h
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '另一位门徒没有写名字。'
+    reason: '路24:13说以马忤斯离耶路撒冷约11公里，他们从那里出发。日期见“以马忤斯路上”事件。'
 - order: 2
   place: emaus
   reference: Lu 24:13-31
@@ -58,6 +65,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 16 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月16日'
     detail: *id001
   note: Lo reconocen al partir el pan. El lugar no tiene punto en el mapa.
   reason: 'Lu 24:13, 28-31: llegan a la aldea de Emaús y Jesús se sienta a la mesa con ellos. Lugar y fecha del suceso camino-de-emaus.'
@@ -67,6 +76,9 @@ stops:
   - it-emaus
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们在擘饼的时候认出他来。那个地方在地图上没有点。'
+    reason: '路24:13、28-31：他们到了以马忤斯村，耶稣和他们一起坐席。地点和日期见“以马忤斯路上”事件。'
 - order: 3
   place: jerusalen
   reference: Lu 24:33-35
@@ -78,6 +90,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 16 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月16日'
     detail: *id001
   note: Encuentran reunidos a los once.
   reason: 'Lu 24:33: en ese mismo momento vuelven a Jerusalén. Fecha del suceso camino-de-emaus.'
@@ -86,3 +100,12 @@ stops:
   - tnm-a7-h
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们看见十一个人聚在一起。'
+    reason: '路24:33：就在那时，他们回耶路撒冷去。日期见“以马忤斯路上”事件。'
+zh:
+  name: '革流巴去以马忤斯的路上'
+  summary: '复活那天，革流巴和另一位门徒步行去以马忤斯。耶稣和他们同行，他们却没有认出他；擘饼的时候认出了他，当夜他们就回耶路撒冷去。'
+  reason: '路24:13、18和33给出出发、到达和同一天返回。日期见“以马忤斯路上”事件（表A7-H）。'
+  checked_on: '2026-11-25'
+  status: pending

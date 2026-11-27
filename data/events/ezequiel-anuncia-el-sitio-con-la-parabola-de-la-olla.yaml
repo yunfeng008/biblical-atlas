@@ -13,6 +13,8 @@ date:
   detail:
     month: tebet
     day: 10
+  zh:
+    text: '公元前609年提别月10日'
 narrative_order:
   series: ezequiel
   order: 24001
@@ -43,8 +45,21 @@ links:
 - title: 'Perspicacia: «Ezequiel, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以西结书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/'
 - title: Ezequiel 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/24/
   type: bible
+  zh:
+    title: '以西结书 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/24/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '以西结用锅的比喻宣布围城'
+  summary: '在巴比伦王开始攻打耶路撒冷那天，耶和华吩咐以西结记下日期，讲一个比喻：这城是一口生锈的锅，放在火上，肉在里面。'
+  reason: '结24:1、2：约雅斤被掳第九年，第十个月（提别月）十日，围城开始：按研究3和《全部圣经都是受上帝感示而有益的》第26册第20段是公元前609年。以西结住在提勒亚毕（《洞悉圣经》“以西结”）。'
+  checked_on: '2026-11-25'
+  status: pending

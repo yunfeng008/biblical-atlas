@@ -3,6 +3,8 @@ id: jose-padre-de-igal
 name: José
 names:
 - name: José
+  zh:
+    name: 约瑟
 perspicacia: 1200002515#2
 disambiguation: José de la tribu de Isacar, padre del espía Igal; no José hijo de Jacob ni ninguno de los José posteriores.
 distinct_from:
@@ -26,5 +28,16 @@ links:
 - title: 'Perspicacia: «José»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jos%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约瑟”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%91%9F/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约瑟
+  disambiguation: 以萨迦支派的约瑟，探子益甲的父亲；不是雅各的儿子约瑟，也不是后来任何一个约瑟。
+  summary: 以萨迦人，益甲的父亲；益甲是代表本支派去迦南的十二个探子之一的首领。
+  reason: 《洞悉圣经》“约瑟”第2条；民13:7。
+  checked_on: '2026-11-27'
+  status: pending

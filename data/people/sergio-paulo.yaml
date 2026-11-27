@@ -3,6 +3,8 @@ id: sergio-paulo
 name: Sergio Paulo
 names:
 - name: Sergio Paulo
+  zh:
+    name: '士求保罗'
 date:
   from: 47
   to: 47
@@ -21,9 +23,15 @@ links:
 - title: 'Perspicacia: «Paulo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Paulo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“士求保罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A3%AB%E6%B1%82%E4%BF%9D%E7%BD%97/'
 - title: Hechos 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/13/
   type: bible
+  zh:
+    title: '使徒行传 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/13/'
 perspicacia: '1200003407'
 checked_on: '2026-09-29'
 status: verified
@@ -37,6 +45,8 @@ relations:
   reason: Perspicacia dice que vivía en Pafos, en la costa oeste de Chipre.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》说他住在塞浦路斯西岸的帕弗。'
 - type: tie
   person: elimas
   word: adviser
@@ -48,3 +58,11 @@ relations:
     cree que era su consejero.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒13:6-8：术士以吕马和总督在一起，想使他离弃信仰。《洞悉圣经》“巴耶稣”认为他是总督的谋士。'
+zh:
+  name: '士求保罗'
+  summary: '塞浦路斯的总督，住在帕弗。他想听巴拿巴和扫罗讲道，看见以吕马眼瞎，就在约47年成为信徒。'
+  reason: '《洞悉圣经》“保罗”（第1、3段）；徒13:6-12。路加称他为总督没有错：塞浦路斯是元老院行省。'
+  checked_on: '2026-11-25'
+  status: pending

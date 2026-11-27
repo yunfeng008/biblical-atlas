@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: después de 1070 a.e.c.
+  zh:
+    text: '公元前1070年之后'
 narrative_order:
   series: 1-cronicas
   order: 16004
@@ -63,5 +65,15 @@ links:
 - title: 1 Crónicas 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/16/
   type: bible
+  zh:
+    title: '历代志上 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/16/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '大卫派亚萨和利未人在约柜前事奉'
+  summary: '约柜已经放在帐幕里，大卫挑选利未人在约柜前赞美耶和华，由亚萨带头，两个祭司吹号。那天他把第一首感恩歌交给他们，留下守门的人。'
+  reason: '与约柜到达同一天（代上16:7），研究3把那天定在公元前1070年之后。《洞悉圣经》“大卫”提到，他在约柜的新地方安排了守门的人和乐师（代上16:1–6、37–43）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

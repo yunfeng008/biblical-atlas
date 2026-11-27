@@ -3,11 +3,19 @@ id: sihor
 name: Sihor
 names:
 - name: Sihor
+  zh:
+    name: '西曷'
 - name: Brazo del Nilo
   note: Así lo traduce Jos 13:3; la nota da Sihor.
+  zh:
+    name: '尼罗河支流'
+    note: '书13:3这样翻译；脚注作西曷。'
 - name: Río de Egipto
   note: Así lo traduce 1Cr 13:5, con Sihor en la nota; Perspicacia «Sihor» lo entiende como este brazo del Nilo, el límite
     de la región que gobernaba David.
+  zh:
+    name: '埃及河'
+    note: '代上13:5这样翻译，脚注作西曷；《洞悉圣经》“西曷”认为这是尼罗河的这一支流，即大卫所统治地区的边界。'
 type: river
 lat: 31.042512
 lon: 32.546139
@@ -30,12 +38,27 @@ links:
 - title: 'Perspicacia: «Sihor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sihor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西曷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%9B%B7/'
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: '约书亚记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/'
 history:
 - date: '2026-10-13'
   change: La nota dice que el punto es también el de Sin (Pelusio), creada desde Eze 30, para que no parezca un error.
   source: openbible-geo
+  zh:
+    change: '注释说，该点也是辛（佩鲁西姆）的点，后者是根据以西结书30章创建的，以免看起来像个错误。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '西曷'
+  summary: '看来是尼罗河三角洲最东边的支流。书13:3把它作为埃及边界上的点，即被视为迦南地的土地所延伸到的地方。'
+  reason: '《洞悉圣经》“西曷”，第1、2段；书13:3及其注释。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在佩鲁西亚支流——尼罗河最东边的支流——的点，《洞悉圣经》就是这样理解西曷的。OpenBible把同一个点给了佩鲁西乌姆，也就是辛的点。'
+  checked_on: '2026-11-27'
+  status: pending

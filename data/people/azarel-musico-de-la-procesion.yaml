@@ -3,6 +3,8 @@ id: azarel-musico-de-la-procesion
 name: Azarel
 names:
 - name: Azarel
+  zh:
+    name: 亚撒勒
 perspicacia: 1200000485#6
 summary: Músico de la procesión que, con Esdras delante, recorrió el muro reconstruido el día de su inauguración. Quizá es
   el Azarel de la casa de Imer de Ne 11:13.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Azarel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azarel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒列”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒列/
 relations: []
 checked_on: '2026-10-14'
 status: verified
@@ -24,3 +29,11 @@ distinct_from:
 - uziel-hijo-de-heman
 disambiguation: 'Azarel núm. 6 de Perspicacia: el músico de la procesión del muro (Ne 12:36); no los demás Azarel que registra
   Perspicacia «Azarel».'
+
+zh:
+  disambiguation: 《洞悉圣经》第6条亚撒勒：城墙游行的乐师（尼12:36）；不是《洞悉圣经》“亚撒勒”记载的其他亚撒勒。
+  name: 亚撒勒
+  reason: 《洞悉圣经》“亚撒勒”第6条；尼12:31、36。
+  summary: 城墙游行的乐师；城墙重建落成那天，他跟在以斯拉前面走过城墙。也许就是尼11:13提到的音麦家的亚撒勒。
+  checked_on: '2026-11-27'
+  status: pending

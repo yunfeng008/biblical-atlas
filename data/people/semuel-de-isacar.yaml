@@ -3,6 +3,8 @@ id: semuel-de-isacar
 name: Semuel
 names:
 - name: Semuel
+  zh:
+    name: 示母耳
 perspicacia: 1200004009#1
 disambiguation: Semuel de Isacar, de la familia de Tolá; no Semuel hijo de Amihud, el jefe simeonita que ayudó a repartir
   la tierra.
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Semuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semuel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“舍穆理”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%88%8D%E7%A9%86%E7%90%86/
 relations:
 - type: kin
   person: tola-hijo-de-isacar
@@ -28,5 +33,15 @@ relations:
   reason: 1Cr 7:2 lo pone entre los hijos de Tolá; Perspicacia «Semuel» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:2把他列在陀拉的儿子当中；《洞悉圣经》“示母耳”没有说清他是儿子还是后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 以萨迦人示母耳，陀拉家的；不是亚米忽的儿子、西缅首领、协助分地的那位示母耳。
+  name: 示母耳
+  reason: 《洞悉圣经》“示母耳”第1条；代上7:1、2。
+  summary: 以萨迦人，陀拉家的一家之长。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: betel-consulta-sobre-el-ayuno
 title: Betel consulta sobre el ayuno y Zacarías responde
 type: speech
 date:
+  zh:
+    text: '公元前518年基斯流月4日（约12月1日）'
   from: -517
   to: -517
   precision: day
@@ -48,8 +50,21 @@ links:
 - title: 'Perspicacia: «Zacarías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒迦利亚书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/'
 - title: Zacarías 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Zacar%C3%ADas/7/
   type: bible
+  zh:
+    title: '撒迦利亚书 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/7/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '伯特利询问禁食之事，撒迦利亚作答'
+  summary: '伯特利派沙利色和利坚米勒去问圣殿的祭司，他们是否仍应在五月哭泣。耶和华借撒迦利亚要求公正和真理，并应许把这些禁食变为节庆。'
+  reason: '亚7:1：大利乌第四年基斯流月4日，据《洞悉圣经》“撒迦利亚书”，是公元前518年12月初，其纲要把7:1-8:23作为一个单元。《圣经全部是受上帝感示的，都是有益的》把这次询问放在第一个信息两年之后。'
+  checked_on: '2026-11-25'
+  status: pending

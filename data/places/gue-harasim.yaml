@@ -4,8 +4,14 @@ name: Gue-Harasim
 names:
 - name: Gue-Harasim
   note: La nota de 1Cr 4:14 lo traduce «valle de los artesanos».
+  zh:
+    name: '革夏纳欣'
+    note: '代上4:14的注释把它译作“工匠谷”。'
 - name: Valle de los Artesanos
   note: Así lo traduce la TNM en Ne 11:35, junto a Onó.
+  zh:
+    name: '工匠谷'
+    note: '新世界译本在尼11:35这样翻译它，和阿挪并列。'
 type: valley
 lat: null
 lon: null
@@ -26,6 +32,9 @@ candidates:
   checked_on: '2026-10-12'
   coord_source: openbible:abf0690
   coord_url: https://www.openbible.info/geo/ancient/abf0690/ge-harashim
+  zh:
+    name: '谢拉勒河谷，在特拉维夫东南'
+    reason: '《洞悉圣经》“革夏纳欣”：一些地理学家建议这个地方。OpenBible 的点。'
 - name: Sarafand el-Kharab, al suroeste de Tel Aviv
   geometry:
     type: point
@@ -39,6 +48,9 @@ candidates:
   checked_on: '2026-10-12'
   coord_source: openbible:abf0690
   coord_url: https://www.openbible.info/geo/ancient/abf0690/ge-harashim
+  zh:
+    name: '萨拉凡德·哈拉卜，在特拉维夫西南'
+    reason: '《洞悉圣经》“革夏纳欣”：另一些人更倾向于这里。OpenBible 的点。'
 summary: Valle llamado así por los artesanos que vivían en él; Joab hijo de Seraya fundó su comunidad. Tras el destierro se
   asentaron allí benjaminitas. No se sabe dónde estaba.
 reason: Perspicacia «Gue-harasim»; 1Cr 4:14. Dos propuestas de ubicación, sin elegir ninguna.
@@ -51,5 +63,14 @@ links:
 - title: 'Perspicacia: «Gue-harasim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gue-harasim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“革夏纳欣”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%A9%E5%A4%8F%E7%BA%B3%E6%AC%A3/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '革夏纳欣'
+  summary: '因住在那里的工匠得名的山谷；西莱雅的儿子约押建立了那里的社群。被掳归回后，便雅悯人住在那里。不知道它在哪里。'
+  reason: '《洞悉圣经》“革夏纳欣”；代上4:14。有两个选址建议，没有选定哪一个。'
+  checked_on: '2026-11-25'
+  status: pending

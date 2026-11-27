@@ -3,10 +3,18 @@ id: estanque-de-betzata
 name: Estanque de Betzata
 names:
 - name: Estanque de Betzata
+  zh:
+    name: '毕士大池'
 - name: Betzata
   note: Nombre hebreo; la nota de Jn 5:2 lo traduce como «casa del olivo» o «de los olivos».
+  zh:
+    name: '毕士大'
+    note: '希伯来语名字；约5:2的学习注释把它翻译为“橄榄之家”或“橄榄树之家”。'
 - name: Betesda
   note: Forma de algunos manuscritos, según la nota de Jn 5:2 y Perspicacia.
+  zh:
+    name: '贝特斯达'
+    note: '一些抄本的形式，据约5:2的学习注释和《洞悉圣经》。'
 type: lake
 lat: 31.781389
 lon: 35.235833
@@ -25,9 +33,22 @@ links:
 - title: 'Perspicacia: «Betzata»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Betzata/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“毕士特”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%95%E5%A3%AB%E7%89%B9/'
 - title: Juan 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/5/
   type: bible
+  zh:
+    title: '约翰福音 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/5/'
 search: Estanque de Betzata
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '毕士大池'
+  summary: '耶路撒冷的池子，有五个廊子，在羊门旁、圣殿范围以北。耶稣在安息日那里治好了一个病了38年的人。'
+  reason: '约5:2-9和《洞悉圣经》“毕士特”（第1–3段），它按羊门和1888年发掘的双池定位。坐标来自 OpenBible：我们只取这个点。'
+  search: '毕士大池'
+  checked_on: '2026-11-25'
+  status: pending

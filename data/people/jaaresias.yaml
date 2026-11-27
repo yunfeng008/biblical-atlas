@@ -3,6 +3,8 @@ id: jaaresias
 name: Jaaresías
 names:
 - name: Jaaresías
+  zh:
+    name: 雅利西雅
 perspicacia: '1200002261'
 summary: Benjamita, hijo o descendiente de Jeroham; con su familia vivió en Jerusalén.
 reason: Perspicacia «Jaaresías»; 1Cr 8:27, 28.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jaaresías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jaares%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅利西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%88%A9%E8%A5%BF/
 relations:
 - type: kin
   person: jeroham-padre-de-samserai
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 8:27 lo pone entre los hijos de Jeroham; Perspicacia «Jaaresías» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:27把他列在耶罗罕的儿子之中；《洞悉圣经》“雅利西雅”没有说明他是儿子还是后裔。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单里的父家首领都住在耶路撒冷。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅利西雅
+  reason: 《洞悉圣经》“雅利西雅”；代上8:27、28。
+  summary: 便雅悯人，是耶罗罕的儿子或后裔；他和家人住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

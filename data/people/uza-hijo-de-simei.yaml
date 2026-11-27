@@ -3,8 +3,13 @@ id: uza-hijo-de-simei
 name: Uzá
 names:
 - name: Uzá
+  zh:
+    name: 乌撒
 - name: Uzah
   note: Otra forma que da la nota de 1Cr 6:29; es la del artículo de Perspicacia.
+  zh:
+    name: 乌撒
+    note: 代上6:29的注释给出的另一种形式；也是《洞悉圣经》那篇文章的写法。
 perspicacia: 1200004531#1
 disambiguation: Uzá hijo de Simeí, levita merarita (1Cr 6:29); no es Uzá hijo de Abinadab ni los otros Uzá de Perspicacia
   «Uzá» y «Uzah».
@@ -21,6 +26,9 @@ links:
 - title: 'Perspicacia: «Uzah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uzah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E6%92%92/
 relations:
 - type: kin
   person: simei-hijo-de-libni
@@ -31,5 +39,15 @@ relations:
   reason: '1Cr 6:29, 30: «su hijo Uzá», tras Simeí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:29、30：示每之后说“他的儿子乌撒”。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 示每的儿子乌撒，米拉利族利未人（代上6:29），不是亚比拿达的儿子乌撒，也不是《洞悉圣经》“乌撒”和“乌撒”中的其他乌撒。
+  name: 乌撒
+  reason: 《洞悉圣经》“乌撒”第1条；代上6:29。
+  summary: 米拉利族利未人，示每的儿子、示米亚的父亲。
+  checked_on: '2026-11-27'
+  status: pending

@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: 'entre 1919 y 1513 a.e.c. (tiempo narrativo: después de la destrucción de Sodoma y antes de que Moisés terminara
     Génesis)'
+  zh:
+    text: '公元前1919至1513年（叙事时间：所多玛毁灭之后、摩西写完创世记之前）'
 narrative_order:
   series: genesis
   order: 19030
@@ -41,5 +43,15 @@ links:
 - title: Génesis 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/19/
   type: bible
+  zh:
+    title: '创世记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '罗得和女儿们在山洞里；摩押和便·亚米出生'
+  summary: '罗得害怕，就离开琐珥，带着两个女儿住在山里的洞中。女儿们连续两夜灌醉他，好从他得孩子，于是摩押和便·亚米出生。'
+  reason: '接在公元前1919年的毁灭之后（研究3）。创19:37、38说，摩西于公元前1513年写完创世记时（各卷年表），摩押人和亚扪人已是成形的民族。山洞没有名字。'
+  checked_on: '2026-11-25'
+  status: pending

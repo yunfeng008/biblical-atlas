@@ -11,6 +11,9 @@ date:
   text: 'c. 54-56 e.c. (cálculo nuestro: empieza un año antes de 2 Corintios)'
   note: '2Co 8:10 y 9:2: Acaya empezó un año antes de la carta, que Perspicacia fecha a finales del verano u otoño de 55;
     eso da 54. Ro 15:26, de c. 56, la da por reunida.'
+  zh:
+    text: '约公元54–56年（我们的推算：从哥林多后书往前推一年开始）'
+    note: '林后8:10和9:2说，亚该亚在写信的一年前就开始了，《洞悉圣经》把那封信定在55年夏末或秋天；这样推算就是54年。罗15:26约写于56年，说捐款已经募齐。'
 places:
 - macedonia
 - acaya
@@ -47,26 +50,49 @@ links:
 - title: Romanos 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/15/
   type: bible
+  zh:
+    title: '罗马书 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/15/'
 - title: 'Perspicacia: «Colecta»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Colecta/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“捐献”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8D%90%E7%8C%AE/'
 history:
 - date: '2026-09-29'
   change: '1Co 16:1 dice que Pablo dio las mismas instrucciones a las congregaciones de Galacia, y Perspicacia «Colecta» lo
     recoge: Galacia entra en el resumen y en lugares.'
   source: 1-corintios-16
+  zh:
+    change: '林前16:1说，保罗也给加拉太的会众下过同样的指示，《洞悉圣经》“募捐”也收录了这一点：摘要和地点中加入了加拉太。'
 - date: '2026-09-29'
   change: 1Co 16:1 añade Galacia a sus lugares; la razón pasa de dos regiones a tres.
   source: 1-corintios-16
+  zh:
+    change: '林前16:1把加拉太加进地点；原因从两个地区改为三个地区。'
 - date: '2026-09-29'
   change: 'La fecha empezaba en 55, pero 2Co 8:10 y 9:2 dicen que los corintios llevaban un año con la colecta al escribirse
     la carta, en 55: pasa a 54-56, derivada.'
   source: 2-corintios-8
+  zh:
+    change: '日期原来从55年开始，但林后8:10和9:2说，写信时哥林多人参与募捐已有一年，那封信写于55年：改为54-56年，是推导出的日期。'
 - date: '2026-09-29'
   change: Con una fecha derivada, cálculo nuestro, el suceso queda pendiente de revisión.
   source: 2-corintios-8
+  zh:
+    change: '日期是推导出来的，是我们自己算的，这件事仍待复核。'
 - date: '2026-09-29'
   change: La razón cita 2Co 8:10 y 9:2, que adelantan el comienzo de la colecta a 54.
   source: 2-corintios-9
+  zh:
+    change: '原因引用林后8:10和9:2，这两处把募捐的开始提前到54年。'
 checked_on: '2026-09-29'
 status: pending
+
+zh:
+  title: '马其顿和亚该亚为耶路撒冷募捐'
+  summary: '马其顿和亚该亚的会众，还有加拉太的会众，都乐意捐钱帮助耶路撒冷贫穷的基督徒。保罗负责组织这次募捐，打算在去罗马之前亲自把捐款送去。'
+  reason: '保罗主持募捐（《洞悉圣经》“募捐”）。林后8:10和9:2说，募捐在写那封信的一年前就开始了，那封信写于55年秋天（《洞悉圣经》“哥林多书信”）。罗15:26说，约56年捐款已经募齐；林前16:1还提到加拉太。本事件不定位任何人物。'
+  checked_on: '2026-11-25'
+  status: pending

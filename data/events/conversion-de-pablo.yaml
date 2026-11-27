@@ -46,17 +46,35 @@ history:
   change: 'Se ciñe al camino (Hch 9:3-9; 22:6-11): lo de Ananías, tres días después en la calle Recta, es un suceso propio,
     y Gál 1:18 es la visita a Cefas.'
   source: hch-9
+  zh:
+    change: '只讲路上的事（徒9:3-9；22:6-11）：亚拿尼亚的事是三天后在直街发生的，有自己的事件；加1:18讲的是拜访矶法。'
 - date: '2026-09-29'
   change: Ananías pasa al suceso de la calle Recta.
   source: hch-9
+  zh:
+    change: '亚拿尼亚的事归到直街的事件。'
 - date: '2026-09-29'
   change: 'La aparición pasa en el camino, en un sitio que el texto no nombra: el suceso no sitúa a nadie en Damasco.'
   source: hch-9
+  zh:
+    change: '显现在路上发生，具体地点经文没有提到：这件事不把任何人定位在大马士革。'
 - date: '2026-09-29'
   change: El resumen contaba también la escena de Ananías, que pasa a su propio suceso.
   source: hch-9
+  zh:
+    change: '摘要原来还讲了亚拿尼亚的场景，改归自己的事件。'
 - date: '2026-09-29'
   change: La razón explica ahora por qué el suceso no sitúa a nadie.
   source: hch-9
+  zh:
+    change: '原因现在解释了这件事为什么不定位任何人物。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗归信：耶稣在大马士革路上向他显现'
+  summary: '扫罗前往大马士革，要逮捕门徒。快到那城时，天上的光笼罩了他，耶稣对他说话。扫罗眼瞎了，被人牵着手领进大马士革，在那里三天不吃不喝。'
+  reason: '研究3第22段：加1:18的“三年”是从34年到36年，所以归信发生在34年。《洞悉圣经》“保罗”第5段。这事发生在路上，没有提到具体地点，也不定位任何人物。'
+  search: '保罗归信'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 913-c. 906 a.e.c.
+  zh:
+    text: '公元前913年–约公元前906年'
 places:
 - jerusalen
 summary: Ocho años, contados desde 913; parece que antes compartió el trono con su padre.
@@ -24,3 +26,10 @@ sources:
 search: Jehoram rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '约兰在犹大作王'
+  summary: '作王八年，从公元前913年算起；看来他之前与父亲共治。'
+  reason: '附表A6-A把他的开始放在公元前913年，把亚哈谢的开始放在约公元前906年。《洞悉圣经》“年表”条（第108段）认为这里是唯一需要共治的地方。'
+  search: '约兰 王'
+  checked_on: '2026-11-27'
+  status: pending

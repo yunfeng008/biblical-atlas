@@ -11,6 +11,9 @@ date:
   text: 'c. 1070 a.e.c. (tiempo narrativo: tras tomar Sion y antes de subir el Arca)'
   note: 'Límites: Perspicacia «Baal-perazim» lo pone algún tiempo después de tomar Sion, en 1070 (estudio 3), y «David», párr.
     22-23, antes de subir el Arca, después de 1070.'
+  zh:
+    text: '约公元前1070年（叙事时间：攻取锡安之后、约柜上运之前）'
+    note: '界限：《洞悉圣经》“巴力毗拉心”把这事放在攻取锡安之后一段时间，在公元前1070年（研究3）；“大卫”第22–23段放在约柜上运之前，在公元前1070年之后。'
 narrative_order:
   series: 2-samuel
   order: 5022
@@ -40,13 +43,28 @@ links:
 - title: 'Perspicacia: «David»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/David/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“大卫”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E5%8D%AB/'
 - title: 2 Samuel 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/5/
   type: bible
+  zh:
+    title: '撒母耳记下 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/5/'
 history:
 - date: '2026-10-12'
   change: 1Cr 14:16 pone el comienzo de la persecución en Gabaón, donde 2Sa 5:25 dice Gueba; Perspicacia «Baal-perazim» y
     «Gabaón» leen la huida hacia Gabaón. Se añade Gabaón a los lugares.
   source: 1-cronicas-14
+  zh:
+    change: '代上14:16把追击的起点放在基遍，而撒下5:25说的是迦巴；《洞悉圣经》“巴力比拉辛”和“基遍”认为逃向基遍。地点中加入基遍。'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '大卫再次在利乏音谷打败非利士人'
+  summary: '非利士人回到利乏音谷。耶和华吩咐大卫绕到他们后面，在桑树林旁，听到树梢上有脚步声时进攻。大卫从迦巴（代上14:16作基遍）一路打败他们，直到基色。'
+  reason: '《洞悉圣经》“大卫”第22段：这次交战在巴力毗拉心之后，用了不同的策略；“基色”：大卫从迦巴到基色打败非利士人。'
+  checked_on: '2026-11-25'
+  status: 'pending'

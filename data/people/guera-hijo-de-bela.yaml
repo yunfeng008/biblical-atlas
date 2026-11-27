@@ -3,6 +3,8 @@ id: guera-hijo-de-bela
 name: Guerá
 names:
 - name: Guerá
+  zh:
+    name: 基拉
 perspicacia: 1200001656#1
 disambiguation: Guerá hijo de Bela; no el padre de Ehúd ni el padre de Simeí.
 summary: Hijo de Bela y nieto de Benjamín. Génesis lo cuenta entre los hijos de Benjamín porque esa palabra incluye a los
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Guerá, I»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guer%C3%A1-I/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“格拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A0%BC%E6%8B%89/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: bela-hijo-de-benjamin
@@ -31,6 +39,8 @@ relations:
   reason: 'Perspicacia «Guerá, I», núm. 1: era hijo de Bela; Gé 46:21 lo cuenta entre los hijos de Benjamín.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“基拉（一）”第1条：他是比拉的儿子；创46:21把他算在便雅悯的儿子当中。
 - type: kin
   person: benjamin-hijo-de-jacob
   word: grandfather
@@ -41,6 +51,8 @@ relations:
   reason: Gé 46:21 lo pone entre los hijos de Benjamín, término que aquí abarca a los nietos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:21把他列在便雅悯的儿子当中，这里的“儿子”也包括孙子。
 - type: lived_in
   place: egipto
   inferred: false
@@ -50,6 +62,8 @@ relations:
     allí antes de morir Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:21、26：他列在雅各家在埃及的名单里。《洞悉圣经》“便雅悯”第1条认为他可能生在埃及，是雅各去世之前。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -57,3 +71,11 @@ distinct_from:
 - guera-padre-de-simei
 - guera-de-gueba
 - guera-descendiente-de-bela
+
+zh:
+  disambiguation: 比拉的儿子基拉；不是以笏的父亲，也不是示每的父亲。
+  name: 基拉
+  reason: 《洞悉圣经》“基拉（一）”第1条；创46:21。
+  summary: 比拉的儿子、便雅悯的孙子。创世记把他算在便雅悯的儿子当中，因为“儿子”这个词也包括孙子。
+  checked_on: '2026-11-27'
+  status: pending

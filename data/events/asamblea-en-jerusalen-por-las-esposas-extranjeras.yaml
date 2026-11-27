@@ -2,6 +2,8 @@
 id: asamblea-en-jerusalen-por-las-esposas-extranjeras
 title: Asamblea en Jerusalén por las esposas extranjeras
 date:
+  zh:
+    text: '公元前468年基斯流月20日'
   from: -467
   to: -467
   precision: day
@@ -37,3 +39,10 @@ sources:
 - it-jahzeya
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '因外族妻子在耶路撒冷召开大会'
+  summary: '犹大和便雅悯的男子被以逐出为罚召集，第三天在圣殿的一个院子里冒着大雨聚集。以斯拉吩咐他们与外族妻子分离，会众请求逐城解决此事。'
+  reason: '拉10:9给出九月二十日，即基斯流月；年份是以斯拉到达之年，公元前468年（研究3；《洞悉圣经》「以斯拉」）。'
+  checked_on: '2026-11-25'
+  status: pending

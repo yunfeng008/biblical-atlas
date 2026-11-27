@@ -3,6 +3,8 @@ id: jeziel
 name: Jeziel
 names:
 - name: Jeziel
+  zh:
+    name: 耶薛
 perspicacia: '1200002466'
 summary: Benjaminita, hijo de Azmávet. Apoyó a David cuando Saúl lo tenía proscrito.
 reason: Perspicacia «Jeziel»; 1Cr 12:3.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jeziel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeziel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E8%96%9B/
 relations:
 - type: kin
   person: azmavet-padre-de-jeziel
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 12:3: Jeziel y Pélet, hijos de Azmávet.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:3：耶薛和比勒，都是亚斯玛弗的儿子。
 - type: kin
   person: pelet-hijo-de-azmavet
   word: brother
@@ -32,6 +39,8 @@ relations:
   reason: '1Cr 12:3: los dos eran hijos de Azmávet.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:3：他们两个都是亚斯玛弗的儿子。
 - type: tie
   person: david
   word: master
@@ -41,5 +50,14 @@ relations:
   reason: '1Cr 12:3: se unió a David y lo apoyó en la guerra.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:3：他归顺大卫，在战争中支持大卫。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶薛
+  summary: 便雅悯人，亚斯玛弗的儿子。扫罗放逐大卫的时候，他支持大卫。
+  reason: 《洞悉圣经》“耶薛”；代上12:3。
+  checked_on: '2026-11-27'
+  status: pending

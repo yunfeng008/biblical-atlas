@@ -2,6 +2,8 @@
 id: hamor-pide-a-dina-para-siquem
 title: Hamor pide a Dina para su hijo y los siquemitas se circuncidan
 date:
+  zh:
+    text: '公元前1761年至1751年之间（叙事时间：雅各回到迦南之后、便雅悯出生之前）'
   from: -1760
   to: -1750
   precision: range
@@ -35,5 +37,15 @@ links:
 - title: Génesis 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/34/
   type: bible
+  zh:
+    title: '创世记 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/34/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '哈抹为儿子求娶底拿，示剑人受了割礼'
+  summary: '哈抹向雅各和他的儿子们提议通婚和土地。他们用计谋要求所有男丁都受割礼。哈抹和示剑在城门口说服了全城的人。'
+  reason: '研究3：雅各在公元前1761年回到迦南。便雅悯在叙述中后来出生，他在雅各公元前1711年去世时是40到50岁（《洞悉圣经》“便雅悯”第1条）。《洞悉圣经》“底拿”：她那时已不是小孩子。'
+  checked_on: '2026-11-25'
+  status: pending

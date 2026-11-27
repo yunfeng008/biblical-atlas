@@ -3,6 +3,8 @@ id: ater-cabeza-de-familia
 name: Ater
 names:
 - name: Ater
+  zh:
+    name: 亚特
 perspicacia: 1200000454#1
 summary: Israelita cuyos 98 hijos o descendientes volvieron de Babilonia con Zorobabel. El texto los une a la familia de Ezequías.
 reason: Perspicacia «Ater», núm. 1; Esd 2:16.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Ater»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ater/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚特”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%89%B9/
 relations:
 - type: kin
   person: ezequias-cabeza-de-familia
@@ -27,8 +32,18 @@ relations:
   reason: 'Esd 2:16: los hijos de Ater son de la familia de Ezequías. Perspicacia «Ater» no sabe de qué grado.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 拉2:16：亚特的子孙属于希西家的家族。《洞悉圣经》“亚特”不知道是几代。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - ater-portero
 disambiguation: 'Ater núm. 1 de Perspicacia: el de la familia de Ezequías (Esd 2:16), no el portero levita de Esd 2:42.'
+
+zh:
+  disambiguation: 《洞悉圣经》第1条的亚特：希西家家族的那位（拉2:16），不是拉2:42的利未守门人。
+  name: 亚特
+  reason: 《洞悉圣经》“亚特”第1条；拉2:16。
+  summary: 以色列人，他的98个儿子或后代和所罗巴伯一起从巴比伦回来。经文把他们归到希西家的家族。
+  checked_on: '2026-11-27'
+  status: pending

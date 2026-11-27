@@ -3,6 +3,8 @@ id: baana-el-netofatita
 name: Baaná
 names:
 - name: Baaná
+  zh:
+    name: 巴拿
 perspicacia: 1200000525#2
 disambiguation: Baaná el netofatita, padre de Héleb; no el hijo de Rimón que mató a Is-Bóset ni los comisarios de Salomón.
 summary: Netofatita, padre de Héleb, uno de los guerreros de David.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Baanah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baanah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴阿拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E9%98%BF%E6%8B%BF/
 relations:
 - type: lived_in
   place: netofa
@@ -25,6 +30,8 @@ relations:
   reason: '2Sa 23:29: Baaná el netofatita.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:29：尼陀法人巴拿。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -34,3 +41,11 @@ distinct_from:
 - baana-repatriado
 - baana-padre-de-sadoc
 - baana-cabeza-del-pueblo
+
+zh:
+  disambiguation: 尼陀法人巴拿，希立的父亲；不是杀死伊施波设的临门之子，也不是所罗门的督办官。
+  name: 巴拿
+  reason: 《洞悉圣经》“巴拿”第2条；撒下23:29。
+  summary: 尼陀法人，希立的父亲；希立是大卫的勇士之一。
+  checked_on: '2026-11-27'
+  status: pending

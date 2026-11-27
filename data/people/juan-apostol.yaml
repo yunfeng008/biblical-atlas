@@ -3,14 +3,27 @@ id: juan-apostol
 name: Juan, el apóstol
 names:
 - name: Juan
+  zh:
+    name: '约翰'
 - name: Juan, el apóstol
+  zh:
+    name: '约翰，使徒'
 - name: Boanerges
   note: 'Sobrenombre que Jesús dio a él y a Santiago: «hijos del trueno» (Mr 3:17).'
+  zh:
+    name: '半尼其'
+    note: '耶稣给他和雅各起的绰号：“雷子”（可3:17）。'
 - name: el discípulo al que Jesús amaba
   note: Así se nombra a sí mismo en su Evangelio.
+  zh:
+    name: '耶稣所爱的门徒'
+    note: '他在自己的福音书里这样自称。'
 - name: el anciano
   note: Así se presenta en 2Jn 1 y 3Jn 1. «Toda Escritura», libro 63, párr. 2, lo explica por su edad y porque, como columna y último
     apóstol vivo, era anciano de la congregación.
+  zh:
+    name: '长老'
+    note: '他在约二1和约三1这样自称。《圣经全部是受上帝感示的，都是有益的》第63卷第2段按他的年纪解释，因为他是柱石，又是最后一位活着的使徒，是会众的长老。'
 disambiguation: El apóstol, hijo de Zebedeo. No es Juan el Bautista, ni Juan Marcos, ni el gobernante Juan de Hch
   4:6, ni Juan el padre de Pedro.
 date:
@@ -22,6 +35,8 @@ date:
   chronology: tnm
   text: c. 29-100 e.c.
   note: Desde que conoce a Jesús en 29 hasta su muerte, hacia 100, según el estudio 3.
+  zh:
+    note: '从29年认识耶稣，到约100年去世，按研究3。'
 summary: Apóstol, hijo de Zebedeo y hermano de Santiago. Compañero de Pedro en Jerusalén y Samaria, sobrevivió a
   los demás apóstoles; exiliado en Patmos escribió Apocalipsis hacia 96 y después su Evangelio y tres cartas.
 reason: Perspicacia «Juan» (apartado 3, párr. 21 y 29 a 32) y el recuadro del capítulo 4 del libro «Testimonio completo»;
@@ -118,6 +133,8 @@ relations:
   reason: Mt 4:21 los llama hijos de Zebedeo; Perspicacia «Juan», párr. 21.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太4:21称他们为西庇太的儿子；《洞悉圣经》“约翰”第21段。'
 - type: lived_in
   place: patmos
   date:
@@ -136,6 +153,8 @@ relations:
   reason: 'Ap 1:9: estaba en Patmos por dar testimonio de Jesús. Perspicacia «Juan», párr. 31, lo sitúa hacia 96.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '启1:9：他为耶稣作见证而在拔摩。《洞悉圣经》“约翰”第31段把这事定在约96年。'
 - type: lived_in
   place: efeso
   date:
@@ -160,6 +179,8 @@ relations:
     al salir libre.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '圣经卷目把他的书信放在“以弗所或附近”，《为上帝的王国作彻底的见证》说，据信他获释后去了那里。'
 - type: died_in
   place: efeso
   date:
@@ -178,6 +199,8 @@ relations:
     32) lo atribuye a la tradición.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《为上帝的王国作彻底的见证》第4章的专栏说，他看来在约100年死在那里；《洞悉圣经》（第32段）把这归于传统。'
 - type: disciple_of
   person: jesus
   inferred: false
@@ -209,6 +232,8 @@ relations:
   reason: 'Mt 4:21, 22: deja la barca y a su padre para seguir a Jesús.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太4:21、22：他撇下船和父亲跟从耶稣。'
 - type: kin
   person: salome-discipula
   word: mother
@@ -221,6 +246,8 @@ relations:
   reason: Mt 27:56 cita a su madre sin dar su nombre; Perspicacia «Juan», núm. 3, y la nota de Mr 15:40 creen que era Salomé.
   checked_on: '2026-09-29'
   status: pending
+  zh:
+    reason: '太27:56提到他的母亲，没有给出名字；《洞悉圣经》“约翰”第3条和可15:40的注释认为那是撒罗米。'
 - type: disciple_of
   person: juan-el-bautista
   date:
@@ -239,6 +266,8 @@ relations:
     núm. 3 (párr. 23), creen que era él.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约1:35-40没有给出跟从耶稣的约翰的另一位门徒的名字；第40节的注释和《洞悉圣经》“约翰”第3条（第23段）认为那就是他。'
 - type: lived_in
   place: jerusalen
   date:
@@ -258,6 +287,8 @@ relations:
     siguen en Jerusalén; hacia 49 es una de las columnas de aquella congregación (Gál 2:9).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“约翰”第30段：司提反死后门徒分散，他和使徒仍留在耶路撒冷；约在49年，他是那个会众的柱石之一（加2:9）。'
 - type: tie
   person: gayo-de-3-juan
   word: friend
@@ -278,6 +309,8 @@ relations:
     Escritura», libro 64, párr. 1, amigo especial de Juan.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '约三1：约翰称该犹为“亲爱的”，说真心爱他。2008年的《守望台》称他为约翰的密友，《圣经全部是受上帝感示的，都是有益的》第64卷第1段称他为约翰的特别朋友。'
 - type: holds_office
   office: elder
   inferred: false
@@ -292,18 +325,37 @@ relations:
     ancianos.
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: '他自称“长老”（约二1；约三1）。《圣经全部是受上帝感示的，都是有益的》第63卷第2段按他的年纪解释，因为他是柱石，又是最后一位活着的使徒，是会众的长老。《洞悉圣经》“长老”把他列在监督长老的人当中。'
 links:
 - title: 'Perspicacia: «Juan»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Juan/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约翰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%BF%B0/'
 - title: Apocalipsis 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/apocalipsis/1/
   type: bible
+  zh:
+    title: '启示录 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/启示录/1/'
 perspicacia: 1200002489#3
 history:
 - date: '2026-10-15'
   change: El nombre «el anciano» cita también 3Jn 1, donde Juan se presenta igual; «Toda Escritura», libro 64, párr. 2,
     lo usa para identificar al escritor.
+  zh:
+    change: '“长老”这个名字也引用约三1，约翰在那里同样自称；《圣经全部是受上帝感示的，都是有益的》第64卷第2段用这点认定作者。'
   source: 3-juan-1
 checked_on: '2026-10-15'
 status: verified
+zh:
+  name: '使徒约翰'
+  disambiguation: '使徒，西庇太的儿子。不是施洗者约翰，不是约翰马可，不是徒4:6的犹太官长约翰，也不是彼得的父亲约翰。'
+  summary: '使徒，西庇太的儿子，雅各的兄弟。他在耶路撒冷和撒玛利亚是彼得的同伴，比其他使徒活得久；被流放到拔摩，约在96年写了启示录，之后写了福音书和三封信。'
+  reason: '《洞悉圣经》“约翰”（第3部分第21段和第29–32段）和《为上帝的王国作彻底的见证》第4章的专栏；研究3把启示录定在约96年，把他的书信定在约98年。'
+  not_claimed:
+  - '流放他的皇帝是图密善、释放他的是涅尔瓦：《洞悉圣经》把这当作普遍的看法，不是圣经资料。'
+  checked_on: '2026-11-25'
+  status: pending

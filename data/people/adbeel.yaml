@@ -3,6 +3,8 @@ id: adbeel
 name: Adbeel
 names:
 - name: Adbeel
+  zh:
+    name: 亚比利
 perspicacia: '1200000093'
 summary: Tercero de los doce hijos de Ismael, nieto de Abrahán, y principal de la tribu que llevó su nombre.
 reason: Perspicacia «Adbeel»; Gé 25:13, 16.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Adbeel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adbeel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚德别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%BE%B7%E5%88%AB/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: ismael-hijo-de-abrahan
@@ -29,5 +37,14 @@ relations:
   reason: 'Gé 25:13-16: uno de los doce hijos de Ismael.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:13-16：以实玛利的十二个儿子之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚比利
+  reason: 《洞悉圣经》“亚比利”；创25:13、16。
+  summary: 以实玛利的十二个儿子中的第三个，亚伯拉罕的孙子，是以他名字命名的部落的首领。
+  checked_on: '2026-11-27'
+  status: pending

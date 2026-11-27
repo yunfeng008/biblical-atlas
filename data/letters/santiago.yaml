@@ -13,18 +13,26 @@ date:
   type: anchored
   chronology: tnm
   text: antes de 62 e.c.
+  zh:
+    text: '公元62年之前'
 recipients:
   text: '«Las doce tribus esparcidas»: los cristianos, sobre todo los que vivían fuera de Palestina.'
+  zh:
+    text: '“散住十二个支派”：基督徒，主要是住在巴勒斯坦以外的基督徒。'
 context_origin:
   summary: Santiago vivía en Jerusalén y dirigía allí. La carta no habla de la caída de Jerusalén en 70; si Josefo
     acierta, Santiago murió hacia 62.
   sources:
   - it-santiago-carta
+  zh:
+    summary: '雅各住在耶路撒冷，在那里带领会众。这封信没有提到70年耶路撒冷的陷落；如果约瑟夫说得对，雅各约在62年去世。'
 context_destination:
   summary: 'Cristianos en pruebas: algunos favorecían a los ricos, hablaban mal y buscaban la amistad del mundo.
     Santiago les pide una fe que se vea en obras.'
   sources:
   - it-santiago-carta
+  zh:
+    summary: '处在考验中的基督徒：有人偏袒富人，说人坏话，追求与世界为友。雅各请他们凭行为显出信心。'
 reason: La Tabla y el estudio 3 dan Jerusalén y antes de 62; Perspicacia «Santiago, Carta de» (párr. 2, 3 y 5 a 9)
   explica por qué el escritor es el hermano de Jesús.
 sources:
@@ -36,8 +44,19 @@ links:
 - title: 'Perspicacia: «Santiago, Carta de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Santiago-Carta-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅各书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%90%84%E4%B9%A6/'
 - title: Santiago 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/santiago/1/
   type: bible
+  zh:
+    title: '雅各书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%9B%85%E5%90%84%E4%B9%A6/1/'
 checked_on: '2026-09-28'
 status: verified
+zh:
+  book: '雅各书'
+  reason: '圣经卷目和研究3给出耶路撒冷和62年之前；《洞悉圣经》“雅各书”（第2、3、5至9段）解释了作者为什么是耶稣的兄弟。'
+  checked_on: '2026-11-25'
+  status: pending

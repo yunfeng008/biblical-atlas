@@ -11,6 +11,8 @@ date:
   text: Primavera de 33 e.c., antes del 8 de nisán
   detail:
     season: spring
+  zh:
+    text: '公元33年春天，尼散月8日之前'
 places:
 - jerico
 people:
@@ -43,3 +45,11 @@ narrative_order:
 search: En Jericó
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在耶利哥：两个瞎子、撒该和弥拿的比喻'
+  summary: '经过耶利哥，耶稣医治了两个瞎子，其中一个是巴底买。他住在撒该家里，讲了十个弥拿的比喻。'
+  reason: '附录A7-F的表格给出了时间和地点。《洞悉圣经》“撒该”（第3段）把这次探望定在33年春天；太20:29的学习注释解释了两个耶利哥。'
+  search: '耶利哥'
+  checked_on: '2026-11-25'
+  status: pending

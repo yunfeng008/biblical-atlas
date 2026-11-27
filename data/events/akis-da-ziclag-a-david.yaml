@@ -11,6 +11,8 @@ date:
   text: c. 1080-1078 a.e.c.
   note: 'Cuenta nuestra: un año y cuatro meses entre los filisteos (1Sa 27:7), hasta subir a Hebrón poco después de morir Saúl
     en 1078 (Perspicacia «Jonatán», núm. 2; 2Sa 2:1-4). Contando hacia atrás, llegó a finales de 1080 o en 1079.'
+  zh:
+    note: '我们的推算：在非利士人中间一年零四个月（撒上27:7），直到扫罗死于公元前1078年（《洞悉圣经》“约拿单”第2条；撒下2:1–4）后不久上希伯仑。往回推算，他在公元前1080年底或1079年到达。'
 narrative_order:
   series: 1-samuel
   order: 27005
@@ -38,5 +40,15 @@ links:
 - title: 1 Samuel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/27/
   type: bible
+  zh:
+    title: '撒母耳记上 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/27/'
 checked_on: '2026-10-01'
 status: pending
+
+zh:
+  title: '亚吉把洗革拉给大卫'
+  summary: '大卫求亚吉在乡间给他一座城住，不住在王城，亚吉就把洗革拉给他，从此那城属于犹大的王。大卫在非利士的乡间住了一年零四个月。'
+  reason: '《洞悉圣经》“洗革拉”和“亚吉”第2段。日期：我们的推算，十六个月（撒上27:7），直到扫罗死于公元前1078年（研究3；《洞悉圣经》“约拿单”第2条）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

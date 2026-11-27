@@ -3,6 +3,8 @@ id: ageo
 name: Ageo
 names:
 - name: Ageo
+  zh:
+    name: 哈该
 date:
   from: -519
   to: -514
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: de 520 a 515 a.e.c.
+  zh:
+    text: 公元前520至515年
 summary: Primer profeta después del destierro. En 520 a.e.c., segundo año de Darío I, dio cuatro mensajes en unos cuatro
   meses que movieron a reanudar el templo, y siguió animando hasta terminarlo.
 reason: 'Perspicacia «Ageo»: profetizó en Jerusalén mientras gobernaba Zorobabel y reinaba Darío Histaspes; mensajes de 520
@@ -28,9 +32,15 @@ links:
 - title: 'Perspicacia: «Ageo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ageo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈该”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%AF%A5/
 - title: Ageo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ageo/1/
   type: bible
+  zh:
+    title: 哈该书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%88%E8%AF%A5%E4%B9%A6/1/
 not_claimed:
 - 'Que Ageo fuera sacerdote o miembro de la Gran Sinagoga: son opiniones que Perspicacia recoge sin confirmarlas.'
 - 'Que Ageo volviera con Zorobabel en 537 a.e.c.: Perspicacia lo ve probable, no seguro.'
@@ -45,6 +55,8 @@ relations:
     type: anchored
     chronology: tnm
     text: de 520 a 515 a.e.c.
+    zh:
+      text: 公元前520至515年
   inferred: false
   sources:
   - it-ageo
@@ -52,6 +64,8 @@ relations:
   reason: 'Perspicacia «Ageo»: profetizó en Jerusalén mientras Zorobabel era gobernador.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哈该”：他在所罗巴伯任总督时在耶路撒冷说预言。
 - type: accompanies
   person: zacarias-profeta
   date:
@@ -62,6 +76,8 @@ relations:
     type: anchored
     chronology: tnm
     text: de 520 a 515 a.e.c.
+    zh:
+      text: 公元前520至515年
   inferred: false
   sources:
   - it-ageo
@@ -71,6 +87,8 @@ relations:
   reason: 'Esd 5:1 y Perspicacia «Ageo»: Zacarías se unió a él unos dos meses después.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉5:1和《洞悉圣经》“哈该”：撒迦利亚约两个月后加入了他。
 - type: holds_office
   office: prophet
   date:
@@ -81,6 +99,8 @@ relations:
     type: anchored
     chronology: tnm
     text: de 520 a 515 a.e.c.
+    zh:
+      text: 公元前520至515年
   sources:
   - esdras-5
   - esdras-6
@@ -90,6 +110,18 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉5:1和6:14称他为先知。《洞悉圣经》“哈该”：他在公元前520年说预言，一直鼓励工程到大利乌第六年（515年）。
 perspicacia: '1200001812'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 哈该
+  not_claimed:
+  - 哈该是祭司或大议会的成员：这些是《洞悉圣经》收录而未证实的说法。
+  - 哈该于公元前537年随所罗巴伯回来：《洞悉圣经》认为很可能，但不确定。
+  reason: 《洞悉圣经》“哈该”：他在所罗巴伯任总督、大利乌·许斯塔斯普作王时在耶路撒冷说预言；信息出自520年，鼓励的话一直持续到大利乌第六年年底（515年）。该1:1。
+  summary: 流亡后的第一位先知。公元前520年，大利乌一世第二年，他在约四个月里传讲了四篇信息，推动圣殿重建，并一直鼓励百姓直到圣殿完工。
+  checked_on: '2026-11-27'
+  status: pending

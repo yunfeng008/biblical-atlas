@@ -3,6 +3,8 @@ id: uza-de-benjamin
 name: Uzá
 names:
 - name: Uzá
+  zh:
+    name: 乌撒
 perspicacia: 1200004530#1
 disambiguation: Uzá el benjamita de 1Cr 8:7; no Uzá hijo de Abinadab, que murió al tocar el Arca.
 distinct_from:
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Uzá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%90%A8/
 relations:
 - type: kin
   person: ahihud-hermano-de-uza
@@ -28,5 +33,15 @@ relations:
   reason: '1Cr 8:7: Uzá y Ahihud eran hijos del mismo padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:7：乌撒和亚希忽是同一个父亲的儿子。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 代上8:7的便雅悯人乌撒，不是亚比拿达的儿子乌撒（摸约柜而死）。
+  name: 乌撒
+  reason: 《洞悉圣经》“乌撒”第1条；代上8:1、7。
+  summary: 便雅悯人，亚希忽的兄弟，列在从迦巴被掳走的人当中。
+  checked_on: '2026-11-27'
+  status: pending

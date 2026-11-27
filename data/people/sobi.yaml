@@ -3,6 +3,8 @@ id: sobi
 name: Sobí
 names:
 - name: Sobí
+  zh:
+    name: 朔比
 perspicacia: '1200004079'
 summary: Hijo de Nahás, de Rabá, la ciudad de los ammonitas. Con Makir y Barzilái llevó a David y a su gente, en Mahanaim,
   camas, vasijas y comida mientras huían de Absalón.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Sobí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sob%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“朔比”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%94%E6%AF%94/
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记下 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/17/
 relations:
 - type: kin
   person: nahas-de-raba
@@ -28,6 +36,8 @@ relations:
   reason: 2Sa 17:27 lo llama hijo de Nahás.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下17:27称他为拿辖的儿子。
 - type: lived_in
   place: raba
   inferred: false
@@ -37,5 +47,14 @@ relations:
   reason: '2Sa 17:27: Sobí era de Rabá de los ammonitas.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下17:27：朔比是亚扪人拉巴城的人。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 朔比
+  reason: 《洞悉圣经》“朔比”；撒下17:27-29。
+  summary: 拿辖的儿子，亚扪人拉巴城的人。他和玛吉、巴西莱一起，在玛哈念给逃避押沙龙的大卫一行送去床、器皿和食物。
+  checked_on: '2026-11-27'
+  status: pending

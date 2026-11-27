@@ -4,8 +4,14 @@ name: Haurán
 names:
 - name: Haurán
   note: Perspicacia le da el sentido de «que palideció».
+  zh:
+    name: '浩兰'
+    note: '《洞悉圣经》解释它的意思是“变得苍白”。'
 - name: Auranítide
   note: Región más reducida de época griega y romana que, al parecer, corresponde a Haurán (Perspicacia).
+  zh:
+    name: '奥兰尼提'
+    note: '希腊罗马时代更小的一个地区，看来就是浩兰（《洞悉圣经》）。'
 type: region
 lat: 32.73009
 lon: 36.36812
@@ -26,8 +32,23 @@ links:
 - title: 'Perspicacia: «Haurán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Haur%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“浩兰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B5%A9%E5%85%B0/'
 - title: Ezequiel 47 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/47/
   type: bible
+  zh:
+    title: '以西结书 47（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/47/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '浩兰'
+  summary: '在以西结的异象里标志着以色列产业东界的地区。好几位学者把它几乎等同于古巴珊；今天是大马士革和雅穆克河之间红土地的肥沃平原。'
+  reason: '《洞悉圣经》“浩兰”；结47:16、18。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 给今天浩兰地区的代表点，就是大马士革和雅穆克河之间的草原。'
+  not_claimed:
+  - '浩兰和巴珊是同一片领土：这是《洞悉圣经》提到的好几位学者的看法。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: zacur-hijo-de-asaf
 name: Zacur
 names:
 - name: Zacur
+  zh:
+    name: 撒刻
 perspicacia: 1200004651#4
 disambiguation: El hijo de Asaf del tercer grupo de músicos (1Cr 25:2, 10); no Zacur el rubenita, padre de Samúa (Perspicacia
   «Zacur», núm. 1 y 4).
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Zacur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒刻”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E5%88%BB/
 relations:
 - type: kin
   person: asaf-hijo-de-berekias
@@ -30,6 +35,8 @@ relations:
   reason: 1Cr 25:2, 10 lo cuenta entre los hijos de Asaf.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上25:2、10把他列在亚萨的儿子们当中。
 - type: same_as
   person: zicri-hijo-de-asaf
   certainty: possible
@@ -42,6 +49,8 @@ relations:
     5, dice que parece.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒刻”第4条认为，代上25:2亚萨的儿子可能也叫细基利；“细基利”第5条说似乎如此。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -51,3 +60,11 @@ distinct_from:
 - zacur-hijo-de-imri
 - zacur-levita-firmante
 - zacur-hijo-de-matanias
+
+zh:
+  disambiguation: 亚萨的儿子撒刻，第三班乐师的首领（代上25:2、10），不是流便人撒刻（沙母亚的父亲，《洞悉圣经》“撒刻”第1和第4条）。
+  name: 撒刻
+  reason: 《洞悉圣经》“撒刻”第4条；代上25:2、10。
+  summary: 革顺族利未人，亚萨的儿子。他带领圣所乐师的第三班。《洞悉圣经》认为他可能也叫撒底和细基利。
+  checked_on: '2026-11-27'
+  status: pending

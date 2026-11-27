@@ -3,6 +3,8 @@ id: azarias-hijo-de-jehu
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#9
 summary: Hijo de Jehú y padre de Hélez, de la tribu de Judá; séptima generación desde su antepasado egipcio Jarhá.
 reason: Perspicacia «Azarías», núm. 9; 1Cr 2:38, 39.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: kin
   person: jehu-hijo-de-obed
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:38: Jehú fue su padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:38：耶户是他的父亲。
 disambiguation: Azarías hijo de Jehú, de la línea de Jarhá en Judá; no Azarías hijo de Etán ni los demás Azarías.
 distinct_from:
 - azarias-hijo-de-etan
@@ -54,3 +61,11 @@ distinct_from:
 - azarias-de-la-procesion-del-muro
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 耶户的儿子亚撒利雅，犹大支派耶哈一系的人；不是以坦的儿子亚撒利雅，也不是其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第9条；代上2:38、39。
+  summary: 耶户的儿子、希利斯的父亲，犹大支派的人；从他的埃及祖先耶哈算起是第七代。
+  checked_on: '2026-11-27'
+  status: pending

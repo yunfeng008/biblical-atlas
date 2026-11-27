@@ -3,12 +3,19 @@ id: mizpa-de-benjamin
 name: Mizpá
 names:
 - name: Mizpá
+  zh:
+    name: 米斯巴
 - name: Mizpé
+  zh:
+    name: 米斯巴
 parts:
 - name: Piedra Ebenézer
   near: true
   note: Piedra que Samuel levantó entre Mizpá y Jesaná tras vencer a los filisteos; significa «piedra de ayuda». No es el
     Ebenézer de 1Sa 4:1.
+  zh:
+    name: 以便以谢石
+    note: 撒母耳打败非利士人后，在米斯巴和耶沙拿之间立的石头；意思是“帮助之石”。不是撒上4:1的以便以谢。
 type: city
 lat: null
 lon: null
@@ -29,6 +36,9 @@ candidates:
   reason: Perspicacia (núm. 3, párr. 3) dice que por lo general se prefiere, unos 12 km al N de Jerusalén. Punto de OpenBible.
   coord_source: openbible:a736f6c
   coord_url: https://www.openbible.info/geo/ancient/a736f6c/mizpah-3
+  zh:
+    name: 特尔·纳斯贝
+    reason: 《洞悉圣经》（第3条第3段）说一般更倾向这个，在耶路撒冷以北约12公里。OpenBible 的点。
 - name: Nebi Samwil
   geometry:
     type: point
@@ -42,6 +52,9 @@ candidates:
   reason: Perspicacia la menciona como posible, unos 8 km al NO de Jerusalén. Punto de OpenBible.
   coord_source: openbible:a736f6c
   coord_url: https://www.openbible.info/geo/ancient/a736f6c/mizpah-3
+  zh:
+    name: 尼比·撒母耳
+    reason: 《洞悉圣经》提到它有可能，在耶路撒冷西北约8公里。OpenBible 的点。
 summary: Ciudad de Benjamín. En tiempos de los jueces las tribus se juntaron allí contra Guibeá; luego Samuel reunió en ella
   a Israel, Asá la fortificó y, tras 607 a.e.c., Guedalías gobernó desde ella.
 reason: Perspicacia «Mizpá, Mizpé», núm. 3, párr. 3-6; 1Sa 7:5-6, 1Re 15:22 y Jer 40:6. Dos candidatos, sin identificación
@@ -64,13 +77,27 @@ links:
 - title: 'Perspicacia: «Mizpá, Mizpé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mizp%C3%A1-Mizp%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米斯巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%96%AF%E5%B7%B4/
 - title: Jeremías 40 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/40/
   type: bible
+  zh:
+    title: 耶利米书 40（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/40/
 history:
 - date: '2026-09-29'
   change: El resumen añade la asamblea contra Guibeá (Jue 20:1-11; 21:1), el primer suceso de la ciudad según Perspicacia
     «Mizpá, Mizpé», núm. 3, y acorta lo de Guedalías.
   source: jueces-20
+  zh:
+    change: 摘要加上对抗基比亚的集会（士20:1-11；21:1），按《洞悉圣经》“米斯巴”第3条，这是这座城的第一件事，并缩短了基大利的部分。
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: 米斯巴
+  reason: 《洞悉圣经》“米斯巴”第3条第3-6段；撒上7:5-6，王上15:22和耶40:6。两个候选地点，没有确定的认定。
+  summary: 便雅悯的城。士师时代，各支派在那里聚集对抗基比亚；后来撒母耳在那里招聚以色列，亚撒坚固了它，公元前607年之后，基大利从那里治理。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: amashai
 name: Amashái
 names:
 - name: Amashái
+  zh:
+    name: 亚玛筛
 - name: Amashai
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 亚玛筛
+    note: 《洞悉圣经》标题的拼写。
 perspicacia: '1200000222'
 summary: Sacerdote, hijo de Azarel, que vivía en Jerusalén en tiempos de Nehemías. Su linaje sube por la casa de Imer.
 reason: Perspicacia «Amashai»; Ne 11:13.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Amashai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amashai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛筛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E7%AD%9B/
 relations:
 - type: kin
   person: azarel-hijo-de-ahzai
@@ -27,6 +35,8 @@ relations:
   reason: 'Ne 11:13: Amashái, hijo de Azarel; Perspicacia «Azarel», núm. 5, lo da como padre o antepasado.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:13：亚玛筛是亚萨烈的儿子；《洞悉圣经》“亚萨烈”第5条说他是父亲或先祖。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -35,6 +45,8 @@ relations:
   reason: 'Ne 11:10, 13: de los sacerdotes que vivían en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:10、13：住在耶路撒冷的祭司之一。
 - type: holds_office
   office: priest
   inferred: false
@@ -44,5 +56,14 @@ relations:
   reason: Ne 11:10, 13 lo cuenta con los sacerdotes; Perspicacia «Amashai» lo llama sacerdote.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:10、13把他列在祭司当中；《洞悉圣经》“亚玛筛”称他为祭司。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 亚玛筛
+  reason: 《洞悉圣经》“亚玛筛”；尼11:13。
+  summary: 祭司，亚萨烈的儿子，尼希米时代住在耶路撒冷。他的世系上溯到音麦家族。
+  checked_on: '2026-11-27'
+  status: pending

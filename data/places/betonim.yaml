@@ -3,9 +3,14 @@ id: betonim
 name: Betonim
 names:
 - name: Betonim
+  zh:
+    name: 伯多宁
 - name: Khirbet Batneh
   modern: true
   note: Sitio con el que se suele identificar la ciudad, según Perspicacia «Betonim».
+  zh:
+    name: 巴特内废墟
+    note: 《洞悉圣经》“比多宁”说人们通常把这座城定在这里。
 type: city
 lat: 32.010571
 lon: 35.710739
@@ -24,8 +29,22 @@ links:
 - title: 'Perspicacia: «Betonim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Betonim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比多宁”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%A4%9A%E5%AE%81/
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: 约书亚记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 伯多宁
+  summary: 约旦河东迦得的一座城，在它领土的边界上。通常把它放在巴特内废墟，在山区，拉巴以西约21公里。
+  reason: 《洞悉圣经》“比多宁”；书13:26。OpenBible：只取这个点。
+  coord_note: OpenBible 在巴特内废墟的点，《洞悉圣经》把它放在那里。
+  checked_on: '2026-11-25'
+  status: pending

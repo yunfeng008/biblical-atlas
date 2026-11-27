@@ -3,8 +3,13 @@ id: noemi
 name: Noemí
 names:
 - name: Noemí
+  zh:
+    name: 拿俄米
 - name: Mara
   note: Nombre que ella pidió que le dieran al volver, por su amargura (Rut 1:20).
+  zh:
+    name: 玛拉
+    note: 她回乡时因心里愁苦，要求别人这样叫她（得1:20）。
 perspicacia: '1200003178'
 summary: Esposa de Elimélec, de Belén. Enviudó en Moab y perdió a sus dos hijos; volvió a Belén con su nuera Rut y la animó
   a pedir a Boaz que actuara como recomprador.
@@ -19,6 +24,9 @@ links:
 - title: 'Perspicacia: «Noemí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Noem%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿俄米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E4%BF%84%E7%B1%B3/
 relations:
 - type: lived_in
   place: moab
@@ -28,6 +36,8 @@ relations:
   reason: 'Rut 1:1-5: vivió en Moab con su familia unos diez años.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得1:1-5：她和家人在摩押住了大约十年。
 - type: lived_in
   place: belen
   inferred: false
@@ -36,5 +46,14 @@ relations:
   reason: 'Rut 1:1 y 19-22: salió de Belén y volvió a Belén.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得1:1、19-22：她离开伯利恒，后来又回到伯利恒。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 拿俄米
+  reason: 《洞悉圣经》“拿俄米”第2-4段；得1:1-22、2:19-3:18、4:14-17。
+  summary: 以利米勒的妻子，伯利恒人。她在摩押守寡，又失去了两个儿子；后来和儿媳路得回到伯利恒，并鼓励路得求波阿斯尽至近亲属的本分。
+  checked_on: '2026-11-27'
+  status: pending

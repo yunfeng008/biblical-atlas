@@ -3,6 +3,8 @@ id: abinadab-de-quiryat-jearim
 name: Abinadab
 names:
 - name: Abinadab
+  zh:
+    name: 亚比拿达
 perspicacia: 1200000046#1
 disambiguation: 'El vecino de Quiryat-Jearim que tuvo el Arca en su casa; Perspicacia distingue a otros tres Abinadab: un
   hijo de Jesé, un hijo de Saúl y el padre de un comisario de Salomón.'
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Abinadab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abinadab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比拿达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E6%8B%BF%E8%BE%BE/
 - title: 1 Samuel 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/7/
   type: bible
+  zh:
+    title: 撒母耳记上 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/7/
 relations:
 - type: lived_in
   place: quiryat-jearim
@@ -33,9 +41,19 @@ relations:
   reason: '1Sa 7:1: el Arca llegó a su casa, en Quiryat-Jearim.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上7:1：约柜到了他在基列耶琳的家。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - abinadab-hijo-de-jese
 - abinadab-hijo-de-saul
 - abinadab-padre-de-ben-abinadab
+
+zh:
+  disambiguation: 基列耶琳的居民，约柜曾放在他家里；《洞悉圣经》区分了另外三位亚比拿达：耶西的儿子、扫罗的儿子和所罗门一位官员的父亲。
+  name: 亚比拿达
+  reason: 《洞悉圣经》“亚比拿达”第1条；撒上7:1、2。
+  summary: 基列耶琳的居民。约柜从非利士地回来后，被抬到他山上的家里，在那里放了很多年，直到大卫把它搬走。
+  checked_on: '2026-11-27'
+  status: pending

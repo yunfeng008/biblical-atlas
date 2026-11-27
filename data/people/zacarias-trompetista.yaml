@@ -3,6 +3,8 @@ id: zacarias-trompetista
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#5
 disambiguation: El sacerdote trompetista del traslado del Arca; no el músico levita de la misma procesión (núm. 4) ni los
   demás Zacarías de Perspicacia «Zacarías».
@@ -46,6 +48,9 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 relations:
 - type: holds_office
   office: priest
@@ -55,5 +60,15 @@ relations:
   reason: 1Cr 15:24 lo cuenta entre los sacerdotes que tocaban las trompetas delante del Arca.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上15:24把他列在约柜前吹号的祭司当中。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 抬约柜时吹号的祭司撒迦利亚，不是同一队伍中的利未乐师撒迦利亚（第4条），也不是《洞悉圣经》“撒迦利亚”列出的其他撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第5条；代上15:24。
+  summary: 在约柜被抬上耶路撒冷的队伍中，在约柜前面吹号的祭司。
+  checked_on: '2026-11-27'
+  status: pending

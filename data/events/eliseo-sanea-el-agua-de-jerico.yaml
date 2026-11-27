@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 917 y 905 a.e.c. (tiempo narrativo: tras la partida de Elías, en el reinado de Jehoram de Israel)'
+  zh:
+    text: '公元前917至905年间（叙事时间：以利亚离去之后，以色列王约兰在位期间）'
 narrative_order:
   series: 2-reyes
   order: 2019
@@ -33,5 +35,15 @@ links:
 - title: 2 Reyes 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/2/
   type: bible
+  zh:
+    title: '列王纪下 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/2/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '以利沙治好耶利哥的水'
+  summary: '耶利哥人抱怨他们的水不好，土地不结果子。以利沙把新碗里的盐撒进泉源，奉耶和华的名宣布水已经治好了。'
+  reason: '王下2:19-22；《洞悉圣经》“耶利哥”收录了那是苏丹泉的传统，“以利沙”第9段。发生在以利亚离去（约公元前917年）之后，那时约兰在以色列作王（约公元前917-905年，按附录A6-A）。'
+  checked_on: '2026-11-25'
+  status: pending

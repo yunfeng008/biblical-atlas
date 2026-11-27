@@ -3,6 +3,8 @@ id: adaya-hijo-de-jeroham
 name: Adaya
 names:
 - name: Adaya
+  zh:
+    name: 亚大雅
 perspicacia: 1200000087#6
 summary: Sacerdote, hijo de Jeroham, que vivió en Jerusalén después del destierro en Babilonia.
 reason: Perspicacia «Adaya», núm. 6; 1Cr 9:12.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Adaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚大雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A4%A7%E9%9B%85/
 relations:
 - type: kin
   person: jeroham-hijo-de-pasjur
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 9:12: Adaya, hijo de Jeroham. Perspicacia «Jeroham», núm. 7, deja abierto si era su padre o un antepasado.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:12：亚大雅是耶罗罕的儿子。《洞悉圣经》“耶罗罕”第7条没有定论，说他可能是父亲，也可能是先祖。
 - type: holds_office
   office: priest
   inferred: false
@@ -34,6 +41,8 @@ relations:
   reason: 1Cr 9:10, 12 lo pone entre los sacerdotes.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:10、12把他列在祭司当中。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -44,6 +53,8 @@ relations:
   reason: '1Cr 9:2, 3, 12: de los sacerdotes que vivían en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:2、3、12：住在耶路撒冷的祭司之一。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -55,3 +66,11 @@ distinct_from:
 - adaya-descendiente-de-binui
 - adaya-hijo-de-joiarib
 disambiguation: 'Adaya núm. 6 de Perspicacia: sacerdote, hijo de Jeroham. No el abuelo materno de Josías.'
+
+zh:
+  disambiguation: 《洞悉圣经》第6条的亚大雅：祭司，耶罗罕的儿子。不是约西亚的外祖父。
+  name: 亚大雅
+  reason: 《洞悉圣经》“亚大雅”第6条；代上9:12。
+  summary: 祭司，耶罗罕的儿子，巴比伦流亡后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

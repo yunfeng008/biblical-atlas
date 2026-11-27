@@ -3,8 +3,13 @@ id: acan-hijo-de-carmi
 name: Acán
 names:
 - name: Acán
+  zh:
+    name: 亚干
 - name: Acar
   note: 'Así lo llama 1Cr 2:7. Perspicacia une los dos nombres por un juego de palabras: Acar evoca al que trae problemas.'
+  zh:
+    name: 亚甲
+    note: 代上2:7这样称呼他。《洞悉圣经》用双关语把两个名字连起来：“亚甲”让人想到惹麻烦的人。
 perspicacia: '1200000074'
 date:
   from: -1472
@@ -14,6 +19,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1473 a.e.c.
+  zh:
+    text: 公元前1473年
 disambiguation: Acán de Judá, hijo de Carmí, que robó del botín de Jericó; no Acán hijo de Ézer, el jeque horeo de Seír.
 distinct_from:
 - acan-hijo-de-ezer
@@ -30,12 +37,21 @@ links:
 - title: 'Perspicacia: «Acán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ac%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚干”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B9%B2/
 - title: Josué 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/7/
   type: bible
+  zh:
+    title: 约书亚记 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/7/
 - title: Josué 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/22/
   type: bible
+  zh:
+    title: 约书亚记 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/22/
 relations:
 - type: kin
   person: carmi-hijo-de-zabdi
@@ -48,6 +64,8 @@ relations:
   reason: 'Jos 7:1, 18: Acán, hijo de Carmí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 书7:1、18：亚干是迦米的儿子。
 - type: kin
   person: zabdi-abuelo-de-acan
   word: grandfather
@@ -58,6 +76,8 @@ relations:
   reason: Jos 7:1, 18 da la línea Acán, Carmí, Zabdí; Perspicacia «Zabdí», núm. 1, lo llama abuelo de Acán.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书7:1、18给出世系：亚干、迦米、撒底；《洞悉圣经》“撒底”第1条称撒底为亚干的祖父。
 - type: kin
   person: zerah-hijo-de-juda
   word: ancestor
@@ -71,6 +91,8 @@ relations:
     de esa familia.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书7:1、24称他为谢拉的儿子，意思是后代；《洞悉圣经》“谢拉”第3条把他算在这个家族当中。
 - type: died_in
   place: valle-de-acor
   inferred: false
@@ -80,5 +102,15 @@ relations:
   reason: 'Jos 7:24-26: allí lo mataron a pedradas y quemaron lo suyo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书7:24-26：人们在那里用石头打死他，烧了他的东西。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 犹大人亚干，迦米的儿子，在耶利哥抢了战利品；不是以谢的儿子、西珥的何利人亚干。
+  name: 亚干
+  reason: 《洞悉圣经》“亚干”；书7:1、16-26。《洞悉圣经》“艾”第1条把他偷盗造成的败仗定在公元前1473年。
+  summary: 谢拉家族的犹大人。耶利哥陷落后，他私藏了一件示拿衣服、银子和一块属于耶和华的金条。抽签查出他后，他和全家在亚割谷被石头打死。
+  checked_on: '2026-11-27'
+  status: pending

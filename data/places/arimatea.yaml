@@ -4,6 +4,9 @@ name: Arimatea
 names:
 - name: Arimatea
   note: El nombre viene de una palabra hebrea que significa «altura».
+  zh:
+    name: '亚利马太'
+    note: '名字来自希伯来语，意思是“高处”。'
 type: city
 lat: null
 lon: null
@@ -25,6 +28,9 @@ candidates:
     de OpenBible.
   coord_source: openbible:af3d9fc
   coord_url: https://www.openbible.info/geo/ancient/af3d9fc/arimathea
+  zh:
+    name: '兰提斯（拉恩提斯）'
+    reason: '《洞悉圣经》认为一般看法是，它就在今天的兰提斯，在耶路撒冷西北约35公里。OpenBible 的点。'
 summary: Ciudad de Judea en tiempos de Jesús. De allí era José, el discípulo rico que pidió a Pilato el cuerpo de Jesús y
   lo puso en su propia tumba.
 reason: Perspicacia «Arimatea» y la nota de Mt 27:57, que la llama ciudad de Judea.
@@ -39,8 +45,20 @@ links:
 - title: 'Perspicacia: «Arimatea»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arimatea/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚利马太”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%88%A9%E9%A9%AC%E5%A4%AA/'
 - title: Mateo 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/27/
   type: bible
+  zh:
+    title: '马太福音 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/27/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚利马太'
+  summary: '耶稣时代犹太的一座城。约瑟就来自那里，他是个富有的门徒，向彼拉多求了耶稣的身体，安放在自己的坟墓里。'
+  reason: '《洞悉圣经》“亚利马太”和太27:57的学习注释，那里称它为犹太的一座城。'
+  checked_on: '2026-11-25'
+  status: pending

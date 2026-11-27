@@ -3,6 +3,8 @@ id: maloti
 name: Malotí
 names:
 - name: Malotí
+  zh:
+    name: 玛罗提
 perspicacia: '1200002871'
 summary: Uno de los 14 hijos de Hemán. La suerte 19 lo puso al frente de un grupo de doce músicos.
 reason: Perspicacia «Malotí»; 1Cr 25:4, 26.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Malotí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Malot%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛罗提”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E7%BD%97%E6%8F%90/
 relations:
 - type: kin
   person: heman-hijo-de-joel
@@ -24,5 +29,14 @@ relations:
   reason: 1Cr 25:4, 26 lo cuenta entre los hijos de Hemán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:4、26把他列在希幔的儿子中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛罗提
+  reason: 《洞悉圣经》“玛罗提”；代上25:4、26。
+  summary: 希幔的十四个儿子之一。第二十九签让他负责一队十二名乐师。
+  checked_on: '2026-11-27'
+  status: pending

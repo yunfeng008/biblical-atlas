@@ -3,6 +3,8 @@ id: sifra
 name: Sifrá
 names:
 - name: Sifrá
+  zh:
+    name: 施弗拉
 perspicacia: '1200004066'
 summary: Partera hebrea en Egipto. Con Pua se negó a matar a los varones recién nacidos, como le mandaba el rey, porque temía
   a Dios. Él la premió con una familia propia.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Sifrá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sifr%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“施非拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%96%BD%E9%9D%9E%E6%8B%89/
 - title: Éxodo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/1/
   type: bible
+  zh:
+    title: 出埃及记 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/1/
 relations:
 - type: lived_in
   place: egipto
@@ -29,5 +37,14 @@ relations:
   reason: 'Éx 1:15: partera de las hebreas en Egipto, en tiempos de la esclavitud.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出1:15：埃及为奴时期的希伯来接生婆。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 施弗拉
+  reason: 《洞悉圣经》“施弗拉”和“接生婆”：她们很可能是主要的接生婆，负责把命令传给其他接生婆。出1:15-21。
+  summary: 埃及的希伯来接生婆。她和普阿拒绝按王的命令杀死新生的男婴，因为她们敬畏神。王就赐给她们自己的家。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: campo-del-lavandero
 name: Campo del lavandero
 names:
 - name: Campo del lavandero
+  zh:
+    name: 漂布地
 type: region
 lat: 31.767198
 lon: 35.235985
@@ -23,5 +25,16 @@ links:
 - title: 'Perspicacia: «Campo del lavandero»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Campo-del-lavandero/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“漂洗场”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%BC%82%E6%B4%97%E5%9C%BA/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 漂布地
+  summary: 耶路撒冷城外的一片地区，漂布的人似乎在那里工作，靠近一条大路和上池的渠道。以赛亚在那里出来迎接亚哈斯；后来西拿基立的使者也是从那里喊话。
+  reason: 《洞悉圣经》“漂洗场”；赛7:3；36:2；王下18:17。OpenBible：我们只取这个点。
+  coord_note: OpenBible 的第一个定点：在隐罗结的比尔阿尤布不到500米处，靠近《洞悉圣经》认为它可能在的地方。这是一片地区的大概点。
+  checked_on: '2026-11-25'
+  status: pending

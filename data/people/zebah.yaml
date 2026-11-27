@@ -3,6 +3,8 @@ id: zebah
 name: Zébah
 names:
 - name: Zébah
+  zh:
+    name: 西巴
 perspicacia: '1200004671'
 summary: Rey de Madián que, con Zalmuná, oprimió a Israel los siete años de saqueos madianitas y mató en el Tabor a hermanos
   de Gedeón. Gedeón cayó sobre su campamento en Carcor, lo alcanzó cuando huía y lo ejecutó.
@@ -15,13 +17,28 @@ links:
 - title: 'Perspicacia: «Zébah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Z%C3%A9bah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“萨巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%90%A8%E5%B7%B4/
 - title: Salmo 83 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/83/
   type: bible
+  zh:
+    title: 诗篇 83（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/83/
 history:
 - date: '2026-09-29'
   change: Carcor, con la grafía de la TNM, sustituye a Qarqor; y no lo capturaron en Carcor, sino al huir de allí (Jue 8:10-12;
     Perspicacia «Gedeón»).
   source: jueces-8
+  zh:
+    change: 迦各（新世界译本的拼法）取代了加各；他们不是在迦各被俘，而是在逃离那里时被俘（士8:10-12；《洞悉圣经》“基甸”）。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 西巴
+  reason: 《洞悉圣经》“西巴”；士6:1-6；8:4-21；诗83:11、12。
+  summary: 米甸王，和撒慕拿一起压迫以色列七年，米甸人连年劫掠，并在他泊杀了基甸的兄弟们。基甸袭击了他们在迦各的营地，追上逃跑的西巴，把他处死了。
+  checked_on: '2026-11-27'
+  status: pending

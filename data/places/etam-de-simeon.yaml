@@ -3,6 +3,8 @@ id: etam-de-simeon
 name: Etam
 names:
 - name: Etam
+  zh:
+    name: 以坦
 type: city
 lat: 31.491813
 lon: 34.928055
@@ -22,5 +24,16 @@ links:
 - title: 'Perspicacia: «Etam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Etam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以坦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%9D%A6/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以坦
+  summary: 西缅在犹大境内的一处村子。不知道它确切在哪里；有人把它和特尔伊顿联系起来，在犹大中部。
+  reason: 《洞悉圣经》“以坦”第1条；代上4:32。OpenBible 的坐标（以坦2）：我们只取这个点。
+  coord_note: 特尔伊顿，OpenBible 的第二个定点，就是《洞悉圣经》提到的地点。第一个把它等同于伯利恒的以坦，《洞悉圣经》把两者分开。
+  checked_on: '2026-11-25'
+  status: pending

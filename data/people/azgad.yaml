@@ -3,6 +3,8 @@ id: azgad
 name: Azgad
 names:
 - name: Azgad
+  zh:
+    name: 押迦得
 perspicacia: '1200000493'
 summary: Cabeza de una casa paterna; 1.222 de sus miembros según Esd 2, 2.322 según Ne 7, formaron parte del regreso guiado
   por Zorobabel (537 a.e.c.).
@@ -18,10 +20,22 @@ links:
 - title: 'Perspicacia: «Azgad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azgad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“押迦得”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E8%BF%A6%E5%BE%97/
 history:
 - date: '2026-10-14'
   change: El resumen daba como hecho la cifra de Esd 2; Ne 7 da otra. Perspicacia «Nehemías, Libro de» ve posible que las
     dos listas salgan de registros distintos.
   source: nehemias-7
+  zh:
+    change: 摘要原先把拉2的数字当作事实；尼7给出另一个数字。《洞悉圣经》“尼希米记”认为两份名单可能出自不同的记录。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 押迦得
+  reason: 《洞悉圣经》“押迦得”；拉2:12。
+  summary: 一个父家的首领；按拉2有1222名成员，按尼7有2322名，参加了所罗巴伯带领的归回（公元前537年）。
+  checked_on: '2026-11-27'
+  status: pending

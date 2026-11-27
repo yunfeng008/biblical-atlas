@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: de c. abril de 29 e.c. a 30 e.c.
+  zh:
+    text: '约公元29年4月到30年'
 companions: []
 summary: Juan crece en el desierto y en 29 empieza a predicar por la región del Jordán. Bautiza en Betania, al otro lado del
   río, y después en Enón, hasta que Herodes Antipas lo manda encarcelar.
@@ -47,6 +49,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. abril de 29 e.c.
+    zh:
+      text: '约公元29年4月'
     detail:
       season: spring
   note: Allí se crio y allí recibe el mensaje de Dios.
@@ -58,6 +62,9 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在那里长大，在那里领受上帝的信息。'
+    reason: '路1:80和3:2把他定在旷野，太3:1称之为犹太的旷野。日期见“约翰开始传道”事件。'
 - order: 2
   place: rio-jordan
   reference: Lu 3:3; Mt 3:5, 6; Mr 1:5
@@ -69,6 +76,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 29 e.c.
+    zh:
+      text: '公元29年'
   note: Recorre toda la región del Jordán.
   reason: Lu 3:3 lo lleva por la región del Jordán, y Mt 3:6 y Mr 1:5 dicen que bautizaba en el río. Año de los sucesos juan-comienza-su-ministerio
     y bautismo-de-jesus.
@@ -79,6 +88,9 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他走遍约旦河一带。'
+    reason: '路3:3带他走遍约旦河一带，太3:6和可1:5说他在河里施浸。年份见“约翰开始传道”和“耶稣受浸”事件。'
 - order: 3
   place: betania-del-otro-lado-del-jordan
   reference: Jn 1:28; 10:40
@@ -90,6 +102,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 29 e.c.
+    zh:
+      text: '公元29年秋天'
     detail:
       season: autumn
   note: Al este del río. La nota de Jn 1:28 dice que no se sabe dónde estaba.
@@ -101,6 +115,9 @@ stops:
   - tnm-a7-b
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在河东边。约1:28的注释说不知道他当时在哪里。'
+    reason: '约1:28写他在那里回答从耶路撒冷来的人，约10:40称之为他起初施浸的地方。日期见“约翰否认自己是基督”事件。'
 - order: 4
   place: enon
   reference: Jn 3:23, 24
@@ -112,6 +129,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 30 e.c., tras la Pascua
+    zh:
+      text: '公元30年，逾越节之后'
   note: Cerca de Salim, porque allí había mucha agua.
   reason: 'Jn 3:23, 24: bautiza en Enón cuando todavía no lo han encarcelado. Fecha del suceso ultimo-testimonio-de-juan.'
   sources:
@@ -120,6 +139,9 @@ stops:
   - it-enon
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '靠近撒冷，因为那里水多。'
+    reason: '约3:23、24：他还在哀嫩施浸，那时还没有被囚。日期见“约翰最后的见证”事件。'
 - order: 5
   place: tiberiades
   reference: Lu 3:19, 20; Mt 14:3
@@ -131,6 +153,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 30 e.c.
+    zh:
+      text: '公元30年'
   note: La Biblia no dice dónde lo encierran.
   reason: Lu 3:19, 20 y Mt 14:3 cuentan que Herodes Antipas lo encarcela. El lugar sale de la tabla A7-B, igual que en el
     suceso encarcelamiento-de-juan, del que toma la fecha.
@@ -139,4 +163,13 @@ stops:
   - mateo-14
   - tnm-a7-b
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '圣经没有说把他囚在哪里。'
+    reason: '路3:19、20和太14:3讲到希律·安提帕囚禁他。地点出自表A7-B，和“约翰被囚”事件一样，日期也取自那个事件。'
+zh:
+  name: '从旷野到约旦河和哀嫩'
+  summary: '约翰在旷野长大，29年开始在约旦河一带传道。他在河对岸的伯大尼施浸，后来在哀嫩施浸，直到希律·安提帕下令把他囚禁。'
+  reason: '福音书给出地点；次序和日期见“约翰开始传道”“耶稣受浸”“约翰否认自己是基督”“约翰最后的见证”和“约翰被囚”事件（表A7-A和A7-B）。'
+  checked_on: '2026-11-25'
   status: pending

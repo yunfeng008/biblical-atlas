@@ -3,8 +3,13 @@ id: rio-guihon
 name: Río Guihon
 names:
 - name: Río Guihon
+  zh:
+    name: '基训河'
 - name: Guihón
   note: Grafía de Perspicacia. No es el manantial de Guihón, junto a Jerusalén.
+  zh:
+    name: '基训'
+    note: '《洞悉圣经》的拼写。不是耶路撒冷旁边的基训泉。'
 type: river
 lat: null
 lon: null
@@ -26,6 +31,10 @@ candidates:
   reason: Perspicacia «Cus», núm. 2, recuerda que el Guihon, el Éufrates y el Tigris salían de un mismo nacimiento.
   note: 'Centro y radio: los del candidato favorecido de nuestra ficha de Edén, calculados por nosotros.'
   coord_source: calculation
+  zh:
+    name: '在其发源处，即伊甸地区'
+    reason: '《洞悉圣经》“古实”第2条提到基训、幼发拉底河和底格里斯河出自同一源头。'
+    note: '圆心和半径：我们伊甸条目中首选候选地点的圆心和半径，由我们计算。'
 - name: El Nilo, según Josefo
   geometry:
     type: point
@@ -42,6 +51,10 @@ candidates:
   note: Punto de OpenBible para el Nilo, la primera identificación de su ficha del Guihon.
   coord_source: openbible:a71d79b
   coord_url: https://www.openbible.info/geo/ancient/a71d79b/gihon-1
+  zh:
+    name: '尼罗河，据约瑟夫'
+    reason: '约瑟夫依照《七十子译本》，把它当作尼罗河。《洞悉圣经》认为这很难成立，除非洪水大大改变了地理。'
+    note: 'OpenBible为尼罗河的点，是其基训条目中的第一个认定。'
 summary: Segundo brazo del río de Edén, que rodeaba la tierra de Cus. No se puede identificar con certeza; hay quien propone
   el Araxes, que nace al noroeste del lago Van.
 reason: Perspicacia «Guihón», núm. 1, y «Cus», núm. 2; Gé 2:13. Los cambios del Diluvio impiden una conclusión firme.
@@ -55,8 +68,20 @@ links:
 - title: 'Perspicacia: «Guihón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guih%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基训”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E8%AE%AD/'
 - title: Génesis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/2/
   type: bible
+  zh:
+    title: '创世记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/2/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '基训河'
+  summary: '伊甸园那条河的第二条支流，环绕古实全地。不能确定是哪条河；有人认为是阿拉斯河，发源于凡湖西北。'
+  reason: '《洞悉圣经》“基训”，第1条，以及“古实”，第2条；创2:13。洪水带来的变化使人无法得出确定结论。'
+  checked_on: '2026-11-27'
+  status: pending

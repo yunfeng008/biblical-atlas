@@ -3,6 +3,8 @@ id: ahi-hijo-de-abdiel
 name: Ahí
 names:
 - name: Ahí
+  zh:
+    name: 亚希
 perspicacia: 1200000148#1
 disambiguation: Ahí hijo de Abdiel (1Cr 5:15); no es ninguno de los otros Ahí que numera Perspicacia «Ahí».
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Ahí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ah%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C/
 relations:
 - type: kin
   person: abdiel
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 5:15: Ahí, «hijo de Abdiel».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:15：亚希是“押迭的儿子”。
 - type: lived_in
   place: galaad
   inferred: false
@@ -34,6 +41,8 @@ relations:
   reason: 1Cr 5:16 los sitúa en Galaad, en Basán con sus pueblos y en los pastos de Sarón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:16把他们放在基列、巴珊及其城镇和沙仑的草场。
 - type: lived_in
   place: basan
   inferred: false
@@ -42,6 +51,8 @@ relations:
   reason: 1Cr 5:16 los sitúa en Galaad, en Basán con sus pueblos y en los pastos de Sarón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:16把他们放在基列、巴珊及其城镇和沙仑的草场。
 - type: lived_in
   place: saron-de-gad
   inferred: false
@@ -50,5 +61,15 @@ relations:
   reason: 1Cr 5:16 los sitúa en Galaad, en Basán con sus pueblos y en los pastos de Sarón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:16把他们放在基列、巴珊及其城镇和沙仑的草场。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 押迭的儿子亚希（代上5:15）；不是《洞悉圣经》“亚希”编号的其他亚希。
+  name: 亚希
+  reason: 《洞悉圣经》“亚希”第1条；代上5:15。
+  summary: 迦得人，押迭的儿子，巴珊迦得人父系家族的首领。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: eli
 name: Elí
 names:
 - name: Elí
+  zh:
+    name: 以利
 disambiguation: Elí, sumo sacerdote en Siló en la niñez de Samuel; no las palabras «Elí, Elí» que dijo Jesús en el madero.
 summary: Sumo sacerdote que juzgó a Israel cuarenta años en Siló. Reprendió con blandura a sus hijos Hofní y Finehás, pero
   los dejó en el cargo. Al saber que el Arca estaba en manos filisteas, cayó y murió con 98 años.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Elí, I»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/El%C3%AD-I/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利1”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A91/
 - title: 1 Samuel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/4/
   type: bible
+  zh:
+    title: 撒母耳记上 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/4/
 relations:
 - type: lived_in
   place: silo
@@ -32,6 +40,8 @@ relations:
   reason: 'Perspicacia «Siló», párr. 8, y «Elí, I», párr. 3 y 6: el tabernáculo estaba en Siló y allí servía Elí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“示罗”第8段和“以利（一）”第3、6段：会幕在示罗，以利就在那里供职。
 - type: died_in
   place: silo
   inferred: false
@@ -42,6 +52,8 @@ relations:
     «Elí, I», párr. 6.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上4:12-18：报信的人到了示罗，以利正在路边等候，听到消息后死在那里。《洞悉圣经》“以利（一）”第6段。
 - type: kin
   person: aaron
   word: ancestor
@@ -53,6 +65,8 @@ relations:
     remiten a Aarón. Perspicacia «Elí, I» lo tiene por sumo sacerdote de su línea.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上2:27、28讲到以利的一位祖先在以色列还在埃及时蒙选做祭司，各处出处都指向亚伦。《洞悉圣经》“以利（一）”认为他是这一脉的大祭司。
 - type: holds_office
   place: silo
   office: high_priest
@@ -64,6 +78,8 @@ relations:
     sacerdote.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 经文称他为祭司以利，坐在示罗圣殿旁边（撒上1:3、9）；《洞悉圣经》“以利”称他为大祭司。
 - type: holds_office
   office: judge
   inferred: false
@@ -73,18 +89,34 @@ relations:
   reason: Había juzgado a Israel cuarenta años cuando murió (1Sa 4:18); Perspicacia «Elí» dice que lo hizo como sumo sacerdote.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 他死时已经做了以色列的士师四十年（撒上4:18）；《洞悉圣经》“以利”说他是以大祭司的身份做士师。
 perspicacia: '1200001290'
 history:
 - date: '2026-09-29'
   change: Decía que no corrigió a sus hijos, pero 1Sa 2:23-25 muestra que los reprendió; Perspicacia «Elí, I» precisa que
     fue con suavidad y sin quitarlos del cargo.
   source: 1-samuel-2
+  zh:
+    change: 原来写他没有纠正儿子，但撒上2:23-25表明他责备过他们；《洞悉圣经》“以利（一）”明确说责备是温和的，而且没有撤掉他们的职位。
 - date: '2026-09-29'
   change: La razón cita los párrafos y versículos del nuevo resumen.
   source: 1-samuel-2
+  zh:
+    change: 理由引用新摘要的段落和经文。
 - date: '2026-09-29'
   change: 'Sale accompanies samuel: el trato va en la ficha de Samuel, como tie con la palabra custodian. died_in silo pasa
     a inferred: false (1Sa 4:12-18). Entran Aarón como ancestor y 1Sa 1 y 3 en lived_in silo.'
   source: 1-samuel-3
+  zh:
+    change: '删除 accompanies samuel：这段关系放到撒母耳的档案里，作为 tie，关系词用 custodian。died_in silo 改为 inferred: false（撒上4:12-18）。亚伦作为 ancestor 加入，撒上1章和3章加入 lived_in silo。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 在撒母耳年幼时于示罗做大祭司的以利；不是耶稣在木头上说的“以利，以利”。
+  name: 以利
+  reason: 《洞悉圣经》“以利（一）”第1到4段和第6段；撒上1:9-17；2:22-36；4:12-18。
+  summary: 在示罗做了以色列士师四十年的大祭司。他温和地责备过儿子何弗尼和非尼哈，却没有撤掉他们的职位。听说约柜落在非利士人手里后，他摔倒死去，享年98岁。
+  checked_on: '2026-11-27'
+  status: pending

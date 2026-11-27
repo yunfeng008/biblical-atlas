@@ -3,6 +3,8 @@ id: sesbazar
 name: Sesbazar
 names:
 - name: Sesbazar
+  zh:
+    name: 设巴萨
 disambiguation: Nombre que Esd 1 y 5 dan a quien llevó los utensilios del templo, junto al edicto de Ciro y a una carta oficial.
 date:
   from: -536
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 537-536 a.e.c.
+  zh:
+    text: 公元前537-536年
 summary: Jefe al que Ciro confió los utensilios del templo para llevarlos a Jerusalén, donde puso los cimientos. Quizá sea
   Zorobabel con su nombre oficial babilonio.
 reason: 'Perspicacia «Sesbazar»: Esd 1:8, 11 y 5:14-16 le atribuyen lo que el resto atribuye a Zorobabel. Años: según
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Sesbazar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sesbazar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“设巴萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%AE%BE%E5%B7%B4%E8%90%A8/
 - title: Esdras 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/1/
   type: bible
+  zh:
+    title: 以斯拉记 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/1/
 not_claimed:
 - 'Que Sesbazar y Zorobabel sean con seguridad la misma persona: la nota de Esd 1:8 lo ve posible y Perspicacia lo daba por
   lo más probable.'
@@ -45,6 +55,8 @@ relations:
     Lo que Esd 1:8-11 y 5:14-16 dicen de Sesbazar se dice de Zorobabel en otros pasajes.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉1:8的注释（最新的出版物）认为可能；《洞悉圣经》“设巴萨”认为最可能。拉1:8-11和5:14-16说设巴萨的事，在其他经文里说的是所罗巴伯。
 - type: holds_office
   office: leader
   inferred: false
@@ -53,6 +65,8 @@ relations:
   reason: 'Esd 1:8: el texto lo llama jefe de la tribu de Judá.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉1:8：经文称他为犹大支派的首领。
 - type: holds_office
   office: governor
   date:
@@ -63,6 +77,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 537 a.e.c.
+    zh:
+      text: 公元前537年
   sources:
   - esdras-5
   - it-sesbazar
@@ -72,21 +88,41 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉5:14：居鲁士把器皿交给他时，任命他作省长。《洞悉圣经》“所罗巴伯”把这个任命放在公元前537年回归的时候。
 perspicacia: '1200004025'
 history:
 - date: '2026-10-13'
   change: Decía que el edicto de Ciro usa el nombre; en Esd 1 el nombre sale en el relato que sigue al edicto (Esd 1:8, 11),
     no en el edicto.
   source: esdras-1
+  zh:
+    change: 原来以为居鲁士的诏书用了这个名字；实际上在拉1章，这个名字出现在诏书之后的那段叙述里（拉1:8、11），不在诏书里。
 - date: '2026-10-13'
   change: 'same_as con zorobabel baja de probable a posible: la nota de Esd 1:8 dice «posiblemente» y manda sobre Perspicacia
     «Sesbazar», que lo daba por lo más probable.'
   source: esdras-1
+  zh:
+    change: same_as与所罗巴伯的关系从“很可能”降为“可能”：拉1:8的注释说“可能”，比《洞悉圣经》“设巴萨”（认为最可能）更有权威。
 - date: '2026-10-13'
   change: 'El resumen ya no lo da por probable: la nota de Esd 1:8 lo ve solo posible.'
   source: esdras-1
+  zh:
+    change: 摘要不再说很可能：拉1:8的注释只认为可能。
 - date: '2026-10-13'
   change: Recoge la nota de Esd 1:8, más reciente que Perspicacia.
   source: esdras-1
+  zh:
+    change: 采纳了拉1:8的注释，比《洞悉圣经》更新。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 拉1章和5章用这个名字称呼带圣殿器皿回来的人，伴随着居鲁士的诏书和一封官方信函。
+  name: 设巴萨
+  not_claimed:
+  - 设巴萨和所罗巴伯肯定是同一个人：拉1:8的注释认为可能，《洞悉圣经》认为最可能。
+  reason: 《洞悉圣经》“设巴萨”：拉1:8、11和5:14-16把其他经文归于所罗巴伯的事归于他。年代：按“所罗巴伯”条，回归在公元前537年，立圣殿根基在公元前536年。
+  summary: 首领，居鲁士把圣殿的器皿交给他带回耶路撒冷，他在那里立了根基。也许他就是所罗巴伯，用的是他的巴比伦官方名字。
+  checked_on: '2026-11-27'
+  status: pending

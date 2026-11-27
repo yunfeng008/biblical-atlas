@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1173 a.e.c. (antes de la guerra con Ammón)
+  zh:
+    text: '约公元前1173年（与亚扪人开战之前）'
 narrative_order:
   series: jueces
   order: 11004
@@ -32,5 +34,15 @@ links:
 - title: Jueces 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/11/
   type: bible
+  zh:
+    title: '士师记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/11/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '基列的长老立耶弗他为首领'
+  summary: '亚扪人正在打仗，基列的长老去托伯找耶弗他。他责备他们把他赶出去，答应如果得胜后仍立他为首领；在米斯巴，他在耶和华面前重复了约定。'
+  reason: '《洞悉圣经》“耶弗他”第6、7段：约是在耶和华面前在米斯巴立的。《洞悉圣经》“耶弗他”第1条：根据士11:26的300年，他作士师的六年大约从公元前1173年开始，即他战胜亚扪人的时候。'
+  checked_on: '2026-11-25'
+  status: pending

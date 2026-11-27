@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+  zh:
+    text: '约公元47–48年之间（叙事时间：次序确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 1419
@@ -32,3 +34,11 @@ sources:
 search: Pablo apedreado Listra
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '保罗在路司得被人用石头打'
+  summary: '安提阿和以哥念来的犹太人煽动众人反对保罗，保罗被人用石头打，拖到城外。保罗站起来，第二天往特庇去。'
+  reason: '《洞悉圣经》“保罗”（第12段）讲述了他被人用石头打和前往特庇的事。'
+  search: '保罗 被石头打 路司得'
+  checked_on: '2026-11-25'
+  status: pending

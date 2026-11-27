@@ -3,11 +3,19 @@ id: ecbatana
 name: Ecbátana
 names:
 - name: Ecbátana
+  zh:
+    name: 埃克巴坦那
 - name: Acmeta
   note: Forma del texto masorético en Esd 6:2.
+  zh:
+    name: 亚马他
+    note: 马索拉文本在拉6:2用的形式。
 - name: Hamadán
   modern: true
   note: Ciudad iraní actual que, según Perspicacia, ocupa el lugar de Ecbátana, al pie del monte Elvend.
+  zh:
+    name: 哈马丹
+    note: 今天的伊朗城市，按《洞悉圣经》的说法它占据了埃克巴坦那的位置，在埃尔文德山脚下。
 type: city
 lat: 34.8065
 lon: 48.516247
@@ -26,8 +34,21 @@ links:
 - title: 'Perspicacia: «Ecbátana»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ecb%C3%A1tana/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“埃克巴坦那”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%83%E5%85%8B%E5%B7%B4%E5%9D%A6%E9%82%A3/
 - title: Esdras 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/6/
   type: bible
+  zh:
+    title: 以斯拉记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/6/
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  name: 埃克巴坦那
+  summary: 米底亚的首都，今天是哈马丹，在埃尔文德山脚下。居鲁士从亚斯提阿格手里夺取了它；大利乌一世时，居鲁士关于圣殿的备忘录在它的档案里被找到。
+  reason: 《洞悉圣经》“埃克巴坦那”：约公元前700年起是米底亚首都，被定为哈马丹；拉6:1、2。OpenBible 的坐标：我们只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

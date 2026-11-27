@@ -45,12 +45,27 @@ links:
 - title: Números 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/13/
   type: bible
+  zh:
+    title: '民数记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/13/'
 - title: 'Perspicacia: «Espías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esp%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“探子”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8E%A2%E5%AD%90/'
 history:
 - date: '2026-09-29'
   change: El resumen dice ahora que la idea salió del pueblo y que Jehová la autorizó (Dt 1:22, 23; Perspicacia «Espías»).
+  zh:
+    change: '摘要现在说这个主意是百姓提出来的，耶和华批准了（申1:22、23；《洞悉圣经》“探子”）。'
   source: deuteronomio-1
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西派十二个探子去迦南'
+  summary: '百姓要求派人去侦察，耶和华批准了。摩西从各支派（利未除外）中各选一个首领，从巴兰旷野派他们去侦察迦南。他给何西阿改名叫约书亚。'
+  reason: '《洞悉圣经》“探子”把派出探子的时间定在公元前1512年。民13:20说那时是初熟葡萄的季节，图表B15把这时定在搭模斯月（六七月）。营地在加低斯（民13:26）。'
+  checked_on: '2026-11-25'
+  status: pending

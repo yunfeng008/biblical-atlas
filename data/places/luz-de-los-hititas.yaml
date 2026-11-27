@@ -5,6 +5,9 @@ names:
 - name: Luz
   note: La ciudad que fundó el hombre de Betel (Perspicacia «Luz, II», núm. 2); no el nombre antiguo de Betel, que está en
     su ficha.
+  zh:
+    name: 路斯
+    note: 伯特利人建立的城（《洞悉圣经》“路斯，第二”第2条）；不是伯特利的古名，伯特利的古名在伯特利的条目里。
 type: city
 lat: 33.46028
 lon: 35.53556
@@ -24,8 +27,21 @@ links:
 - title: 'Perspicacia: «Luz, II»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Luz-II/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“路斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B7%AF%E6%96%AF/
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: 士师记 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 在卢韦泽的点，就是《洞悉圣经》说有人认为名字出自那里的卢艾泽，在西顿东南偏东约20公里。
+  name: 路斯
+  reason: 《洞悉圣经》“路斯，第二”第2条；士1:23-26。OpenBible：只取这个点。
+  summary: 伯特利人在赫人之地建立的城，他把约瑟家的探子带进伯特利的入口告诉了他们。他用自己家乡的古名给它命名。可能在西顿附近。
+  checked_on: '2026-11-25'
+  status: pending

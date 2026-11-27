@@ -12,6 +12,8 @@ date:
   detail:
     month: elul
     day: 5
+  zh:
+    text: 公元前612年以禄月5日
 narrative_order:
   series: ezequiel
   order: 8001
@@ -52,13 +54,29 @@ links:
 - title: Ezequiel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/8/
   type: bible
+  zh:
+    title: 以西结书 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/8/
 - title: 'Perspicacia: «Ezequiel, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以西结书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/
 - title: Ezequiel 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/9/
   type: bible
+  zh:
+    title: 以西结书 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/9/
 roles:
   pelatias-hijo-de-benaya: died
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: 以西结在异象中看见耶路撒冷的背道
+  summary: 在家里，被掳的长老面前，以西结在异象中来到耶路撒冷的圣殿：偶像、香、为搭模斯哀哭、拜日头。之后他看见没有记号的人被杀、荣耀离开，就把这一切讲出来。
+  reason: 结8:1：被掳第六年六月（以禄月）五日；公元前612年见《圣经全部是受上帝感示的，都是有益的》第26卷第12段和《洞悉圣经》“雅撒尼亚”第2条。结尾在结11:24、25。提拉比的家：《纯洁崇拜》第5章。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: mismana
 name: Mismaná
 names:
 - name: Mismaná
+  zh:
+    name: 密斯玛拿
 perspicacia: '1200003082'
 summary: Gadita, el cuarto de los once guerreros de Gad que cruzaron el Jordán crecido para unirse a David en el desierto,
   cuando Saúl lo perseguía.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mismaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Misman%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“弥施玛拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BC%A5%E6%96%BD%E7%8E%9B%E6%8B%BF/
 relations:
 - type: tie
   person: david
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 12:8, 10, 14: gadita que se pasó a David y llegó a ser jefe de su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:8、10、14：迦得人，投奔大卫，后来成为他军中的首领。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 密斯玛拿
+  reason: 《洞悉圣经》“密斯玛拿”；代上12:8-15。
+  summary: 迦得人，是十一名迦得勇士中的第四位；他们在约旦河涨水时渡河，到旷野投奔大卫，当时扫罗正在追赶大卫。
+  checked_on: '2026-11-27'
+  status: pending

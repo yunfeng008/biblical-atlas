@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1711 y 1710 a.e.c. (tiempo narrativo: al volver del entierro de Jacob, muerto en 1711)'
+  zh:
+    text: '公元前1711至1710年（叙事时间：从安葬雅各回来时，雅各死于公元前1711年）'
 narrative_order:
   series: genesis
   order: 50015
@@ -40,5 +42,15 @@ links:
 - title: Génesis 50 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/50/
   type: bible
+  zh:
+    title: '创世记 50（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/50/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '雅各死后，约瑟饶恕哥哥们'
+  summary: '雅各死后，儿子们怕约瑟报复，就奉父亲的名求他饶恕。约瑟哭了，告诉他们上帝把他们的恶意变成了好事，并应许继续供养他们。'
+  reason: '《洞悉圣经》“约瑟”第39段：这事发生在安葬雅各回来之后，雅各按研究3死于公元前1711年。'
+  checked_on: '2026-11-25'
+  status: pending

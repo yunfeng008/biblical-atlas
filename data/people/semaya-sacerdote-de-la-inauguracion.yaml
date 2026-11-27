@@ -3,6 +3,8 @@ id: semaya-sacerdote-de-la-inauguracion
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#25
 summary: Sacerdote que, según parece, tocó la trompeta al juntarse ante la casa de Jehová los dos coros de la inauguración
   de la muralla.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -24,6 +29,8 @@ relations:
   reason: Perspicacia «Semaya», núm. 25, lo llama sacerdote (Ne 12:42).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“示玛雅”第25条称他为祭司（尼12:42）。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -54,3 +61,11 @@ distinct_from:
 - semaya-sacerdote-descendiente-de-harim
 - semaya-simeonita
 disambiguation: 'Semaya núm. 25 de Perspicacia: el de Ne 12:42; no los demás Semaya que registra Perspicacia «Semaya».'
+
+zh:
+  disambiguation: 《洞悉圣经》“示玛雅”第25条：尼12:42的那位；不是《洞悉圣经》“示玛雅”记载的其他示玛雅。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第25条；尼12:40-42。
+  summary: 祭司，看样子在城墙落成的两班歌咏队在耶和华殿前会合时吹号。
+  checked_on: '2026-11-27'
+  status: pending

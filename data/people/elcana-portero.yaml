@@ -3,6 +3,8 @@ id: elcana-portero
 name: Elcaná
 names:
 - name: Elcaná
+  zh:
+    name: 以利加拿
 perspicacia: 1200001326#7
 disambiguation: El portero del Arca; no Elcaná hijo de Jeroham, padre de Samuel, ni Elcaná hijo de Coré (Perspicacia «Elqaná»,
   núm. 4 y 1).
@@ -24,5 +26,16 @@ links:
 - title: 'Perspicacia: «Elqaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elqan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利加拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E5%8A%A0%E6%8B%BF/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 约柜的守门人；不是耶罗罕的儿子以利加拿、撒母耳的父亲，也不是可拉的儿子以利加拿（《洞悉圣经》“以利加拿”第4条和第1条）。
+  name: 以利加拿
+  reason: 《洞悉圣经》“以利加拿”第7条；代上15:23。《洞悉圣经》认为他可能就是在洗革拉归顺大卫的可拉后裔（第6条）。
+  summary: 利未人，和比利家一起在大卫把约柜抬上耶路撒冷的队伍中做约柜的守门人。
+  checked_on: '2026-11-27'
+  status: pending

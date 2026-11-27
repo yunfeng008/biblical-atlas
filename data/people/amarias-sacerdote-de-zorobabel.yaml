@@ -3,6 +3,8 @@ id: amarias-sacerdote-de-zorobabel
 name: Amarías
 names:
 - name: Amarías
+  zh:
+    name: 亚玛利雅
 perspicacia: 1200000219#7
 summary: Uno de los sacerdotes principales del regreso con Zorobabel en 537 a.e.c. En tiempos de Joiaquim y del gobernador
   Nehemías, una casa paterna de sacerdotes llevaba su nombre.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Amarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E5%88%A9%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 12:1, 7: va entre los jefes de los sacerdotes que subieron con Zorobabel y Jesúa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:1、7：他属于随所罗巴伯和耶书亚上去的祭司首领。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -37,3 +44,11 @@ distinct_from:
 - amarias-sacerdote-principal
 disambiguation: 'Amarías núm. 7 de Perspicacia: el sacerdote del regreso con Zorobabel (Ne 12:2); no los demás Amarías que
   registra Perspicacia «Amarías».'
+
+zh:
+  disambiguation: 《洞悉圣经》第7条的亚玛利雅：随所罗巴伯回归的祭司（尼12:2）；不是《洞悉圣经》“亚玛利雅”记载的其他亚玛利雅。
+  name: 亚玛利雅
+  reason: 《洞悉圣经》“亚玛利雅”第7条；尼12:1、2、13。
+  summary: 公元前537年随所罗巴伯回来的主要祭司之一。约雅金和总督尼希米时代，一个祭司父系家族以他的名字命名。
+  checked_on: '2026-11-27'
+  status: pending

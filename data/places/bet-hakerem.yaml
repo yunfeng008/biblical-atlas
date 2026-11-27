@@ -4,6 +4,9 @@ name: Bet-Hakerem
 names:
 - name: Bet-Hakerem
   note: Grafía de la TNM; Perspicacia escribe Bet-hakerem y da al nombre el sentido de «Casa de la Viña».
+  zh:
+    name: '伯哈基琳'
+    note: '《新世界译本》的拼写；《洞悉圣经》写作伯哈基琳，并将该名解释为“葡萄园之家”。'
 type: city
 lat: null
 lon: null
@@ -25,6 +28,10 @@ candidates:
   coord_source: openbible:a30f9a0
   coord_url: https://www.openbible.info/geo/ancient/a30f9a0/beth-haccherem
   note: Primera identificación de la ficha «Beth-haccherem» de OpenBible.
+  zh:
+    name: '拉末拉结（基尔贝特萨利赫），圣殿山南南西约4.5公里'
+    reason: '《洞悉圣经》提到，将其定在耶路撒冷与提哥亚之间的人（如耶罗米）提出此地点。OpenBible的点。'
+    note: 'OpenBible“伯哈基琳”条目的第一个认定。'
 - name: ʽAin Karim (ʽEn Kerem), unos 7,5 km al OSO del monte del templo
   geometry:
     type: point
@@ -40,6 +47,10 @@ candidates:
   coord_source: openbible:a30f9a0
   coord_url: https://www.openbible.info/geo/ancient/a30f9a0/beth-haccherem
   note: Segunda identificación de la misma ficha de OpenBible; es también el punto de bet-car.
+  zh:
+    name: '隐凯里姆（隐基林），圣殿山西南西约7.5公里'
+    reason: '据《洞悉圣经》，另一些人认为提哥亚的提及不能证明邻近，而倾向于这个有葡萄园和橄榄园的地方。OpenBible的点。'
+    note: '同一OpenBible条目的第二个认定；也是伯甲的点。'
 summary: Lugar próximo a Jerusalén cuyo nombre quiere decir «Casa de la Viña». Jer 6:1 manda encender allí una señal de fuego
   ante el enemigo que llega del norte. Tras el destierro dio nombre a un distrito de Judá.
 reason: 'Perspicacia «Bet-hakerem»; Jer 6:1; Ne 3:14. Perspicacia duda entre dos sitios, así que van los dos como candidatos.
@@ -54,8 +65,22 @@ links:
 - title: 'Perspicacia: «Bet-hakerem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-hakerem/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯哈基琳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%93%88%E5%9F%BA%E7%90%B3/'
 - title: Jeremías 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/6/
   type: bible
+  zh:
+    title: '耶利米书 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/6/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '伯哈基琳'
+  summary: '耶路撒冷附近的一个地方，其名意为“葡萄园之家”。耶6:1吩咐在那里点火为号，防备从北方来的敌人。被掳归来后成为犹大的一个区。'
+  reason: '《洞悉圣经》“伯哈基琳”；耶6:1；尼3:14。《洞悉圣经》在两个地点之间存疑，故均作为候选地点。OpenBible：仅取该点。'
+  not_claimed:
+  - '是否就是撒上7:11中的伯甲：《洞悉圣经》称许多人将二者联系，但未视为确定。'
+  checked_on: '2026-11-25'
+  status: pending

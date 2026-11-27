@@ -3,6 +3,8 @@ id: lasea
 name: Lasea
 names:
 - name: Lasea
+  zh:
+    name: 拉西亚
 type: city
 lat: 34.940556
 lon: 24.811111
@@ -22,13 +24,28 @@ links:
 - title: 'Perspicacia: «Lasea»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lasea/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉西亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E8%A5%BF%E4%BA%9A/
 - title: Hechos 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/27/
   type: bible
+  zh:
+    title: 使徒行传 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/27/
 history:
 - date: '2026-09-29'
   change: 'La nota de la coordenada decía que el punto eran las ruinas a 8 km al este; el de OpenBible está a 1,6 km de
     Bellos Puertos.'
   source: openbible-geo
+  zh:
+    change: 坐标注释说，这个点就是以东8公里的废墟；OpenBible 的点在美港1.6公里处。
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 的点在美港东北1.6公里，不在《洞悉圣经》提到的以东约8公里的废墟。这不是一个确定的地点。
+  name: 拉西亚
+  reason: 《洞悉圣经》“拉西亚”；徒27:8。OpenBible 的坐标：我们只取这个点。
+  summary: 克里特南海岸的城市，在美港海湾边，载着囚犯保罗的船在那里停泊。一般认为它在那个海湾以东约8公里的废墟。
+  checked_on: '2026-11-25'
+  status: pending

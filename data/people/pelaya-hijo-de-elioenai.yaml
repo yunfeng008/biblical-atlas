@@ -3,6 +3,8 @@ id: pelaya-hijo-de-elioenai
 name: Pelayá
 names:
 - name: Pelayá
+  zh:
+    name: 毗莱雅
 perspicacia: 1200003418#2
 summary: Hijo de Elioenái, de la última generación de la casa de David que nombran las Escrituras Hebreas.
 reason: Perspicacia «Pelayá»; 1Cr 3:24.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Pelayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pelay%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比莱雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E8%8E%B1%E9%9B%85/
 relations:
 - type: kin
   person: elioenai-hijo-de-nearias
@@ -24,8 +29,18 @@ relations:
   reason: '1Cr 3:24: uno de los siete hijos de Elioenái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:24：以利约乃的七个儿子之一。
 disambiguation: Pelayá hijo de Elioenái, de la casa de David; no el levita Pelayá que ayudó a Esdras a explicar la Ley.
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - pelaya-levita-que-explico-la-ley
+
+zh:
+  disambiguation: 以利约乃的儿子毗莱雅，属大卫家；不是协助以斯拉讲解律法的利未人毗莱雅。
+  name: 毗莱雅
+  reason: 《洞悉圣经》“毗莱雅”；代上3:24。
+  summary: 以利约乃的儿子，属于希伯来圣经提到的大卫家的最后一代。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: omri-hijo-de-miguel
 name: Omrí
 names:
 - name: Omrí
+  zh:
+    name: 暗利
 perspicacia: 1200003324#2
 disambiguation: Omrí hijo de Miguel, príncipe de Isacar con David; no el rey de Israel que fundó Samaria.
 distinct_from:
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Omrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Omr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“暗利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9A%97%E5%88%A9/
 relations:
 - type: kin
   person: miguel-padre-de-omri
@@ -28,6 +33,8 @@ relations:
   reason: '1Cr 27:18: Omrí hijo de Miguel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:18：米迦勒的儿子暗利。
 - type: holds_office
   office: leader
   inferred: false
@@ -36,5 +43,15 @@ relations:
   reason: '1Cr 27:18, 22: era el líder de Isacar, uno de los príncipes de las tribus de Israel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:18、22：他是以萨迦的首领，是以色列各支派的首领之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 米迦勒的儿子暗利，大卫时代以萨迦的首领；不是建立撒马利亚的以色列王。
+  name: 暗利
+  reason: 《洞悉圣经》“暗利”第2条；代上27:18。
+  summary: 米迦勒的儿子。大卫作王时，他是以萨迦人的首领。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jecameam
 name: Jecameam
 names:
 - name: Jecameam
+  zh:
+    name: 耶加面
 perspicacia: '1200002408'
 summary: Levita cohatita, cuarto hijo de Hebrón. Fundó una casa paterna que aún existía cuando David organizó a los levitas.
 reason: Perspicacia «Jeqameam»; 1Cr 23:19; 24:23.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jeqameam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeqameam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶加面”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%8A%A0%E9%9D%A2/
 relations:
 - type: kin
   person: hebron-hijo-de-cohat
@@ -26,5 +31,14 @@ relations:
   reason: 1Cr 23:19 y 24:23 lo nombran cuarto de los hijos de Hebrón; Perspicacia «Jeqameam» lo llama cuarto hijo de Hebrón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:19和24:23把他列为希伯仑众子中的第四个；《洞悉圣经》“耶加面”称他为希伯仑的第四个儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶加面
+  reason: 《洞悉圣经》“耶加面”；代上23:19；24:23。
+  summary: 哥辖的利未人，是希伯仑的第四个儿子。他建立了一个父家，大卫组织利未人时，这个父家还在。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: mar-de-adria
 name: Mar de Adria
 names:
 - name: Mar de Adria
+  zh:
+    name: '亚得里亚海'
 - name: Adria
   note: Según Estrabón, citado por Perspicacia, el nombre viene de Atria, ciudad junto a la desembocadura del Po.
+  zh:
+    name: '亚得里亚'
+    note: '据《洞悉圣经》引用的斯特拉博，这个名字源自波河河口附近的城市阿特里亚。'
 type: sea
 lat: 38.0
 lon: 19.0
@@ -24,8 +29,21 @@ links:
 - title: 'Perspicacia: «Adria»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adria/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚得里亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%BE%97%E9%87%8C%E4%BA%9A/'
 - title: Hechos 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/27/
   type: bible
+  zh:
+    title: '使徒行传 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/27/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚得里亚海'
+  summary: '在保罗时代，这个名字涵盖今天的亚得里亚海、爱奥尼亚海，以及西边西西里和马耳他之间、东边革哩底附近的水域。保罗的船在海上漂流了十四个夜晚。'
+  reason: '《洞悉圣经》“亚得里亚”和徒27:27、28:1的学习注释。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: 'OpenBible 给出的亚得里亚海和爱奥尼亚海的点；公元1世纪，这个名字也包括更南面的海域。'
+  checked_on: '2026-11-25'
+  status: pending

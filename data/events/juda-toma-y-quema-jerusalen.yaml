@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1473 y 1117 a.e.c. (tiempo narrativo: quizá durante la conquista; Jueces lo cuenta tras la muerte de Josué)'
+  zh:
+    text: '公元前1473年至公元前1117年之间（叙事时间：也许在征服期间；士师记把它记在约书亚去世之后）'
 narrative_order:
   series: jueces
   order: 1008
@@ -31,5 +33,15 @@ links:
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: '士师记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '犹大攻取耶路撒冷，放火烧了它'
+  summary: '犹大人攻打耶路撒冷，用刀夺取了它，放火烧城。后来耶布斯人留下或回来，形成犹大和便雅悯都无法消除的据点。'
+  reason: '《洞悉圣经》“耶路撒冷”（最初的征服是犹大做的）和“耶布斯”：也许是在约书亚在基遍得胜之后，在公元前1473年至1467年之间。士1:8把它记在约书亚去世之后。界限：公元前1117年。'
+  checked_on: '2026-11-25'
+  status: pending

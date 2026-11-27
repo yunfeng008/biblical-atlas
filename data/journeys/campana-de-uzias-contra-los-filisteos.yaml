@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 829 y 777 a.e.c. (tiempo narrativo: reinando Uzías, antes de que lo hiriera la lepra)'
+  zh:
+    text: '公元前829年到777年之间（叙事时间：乌西雅在位期间，在他长大麻风之前）'
 companions: []
 summary: Uzías sale contra los filisteos y rompe la muralla de Gat, la de Jabné y la de Asdod; luego levanta ciudades en el
   territorio de Asdod.
@@ -35,6 +37,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 829 y 777 a.e.c. (tiempo narrativo: reinando Uzías, antes de que lo hiriera la lepra)'
+    zh:
+      text: '公元前829年到777年之间（叙事时间：乌西雅在位期间，在他长大麻风之前）'
   note: null
   reason: '2Cr 26:6: abre brecha en la muralla de Gat. Mismo suceso ancla.'
   sources:
@@ -42,6 +46,8 @@ stops:
   - it-uzias
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '代下26:6：他在迦特的城墙上打开缺口。同一锚定事件。'
 - order: 2
   place: jabneel
   reference: 2Cr 26:6
@@ -53,6 +59,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 829 y 777 a.e.c. (tiempo narrativo: reinando Uzías, antes de que lo hiriera la lepra)'
+    zh:
+      text: '公元前829年到777年之间（叙事时间：乌西雅在位期间，在他长大麻风之前）'
   note: La Jabné del texto; Perspicacia la da por probablemente la misma.
   reason: '2Cr 26:6: abre brecha en la muralla de Jabné; Perspicacia «Jabné». Mismo suceso ancla.'
   sources:
@@ -60,6 +68,9 @@ stops:
   - it-jabne
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    note: '就是经文中的雅比聂；《洞悉圣经》认为很可能就是同一个地方。'
+    reason: '代下26:6：他在雅比聂的城墙上打开缺口；《洞悉圣经》“雅比聂”条。同一锚定事件。'
 - order: 3
   place: asdod
   reference: 2Cr 26:6
@@ -71,6 +82,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 829 y 777 a.e.c. (tiempo narrativo: reinando Uzías, antes de que lo hiriera la lepra)'
+    zh:
+      text: '公元前829年到777年之间（叙事时间：乌西雅在位期间，在他长大麻风之前）'
   note: Construye ciudades en su territorio. Los árabes de Gurbaal y los meunim quedan sin parada.
   reason: '2Cr 26:6: abre brecha en la muralla de Asdod y edifica ciudades en su territorio. Mismo suceso ancla.'
   sources:
@@ -78,3 +91,12 @@ stops:
   - it-uzias
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    note: '他在亚实突的领土上建造城市。姑珥巴力的阿拉伯人和米乌尼人没有站点。'
+    reason: '代下26:6：他在亚实突的城墙上打开缺口，在它的领土上建造城市。同一锚定事件。'
+zh:
+  name: '乌西雅攻打非利士人'
+  summary: '乌西雅出兵攻打非利士人，攻破迦特、雅比聂和亚实突的城墙；之后在亚实突的领土上建造城市。'
+  reason: '代下26:6按这个次序提到三座城；经文没有给出路线。日期见“乌西雅击败非利士人、阿拉伯人和米乌尼人”事件。'
+  checked_on: '2026-11-25'
+  status: pending

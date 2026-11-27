@@ -3,6 +3,8 @@ id: aziza
 name: Azizá
 names:
 - name: Azizá
+  zh:
+    name: 亚西撒
 perspicacia: '1200000495'
 summary: Israelita de los hijos de Zatú. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Azizá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aziz%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚西撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%A5%BF%E6%92%92/
 relations:
 - type: kin
   person: zatu
@@ -25,5 +30,14 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:27把他列在萨土的子孙中；《洞悉圣经》“亚西撒”。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 亚西撒
+  reason: 《洞悉圣经》“亚西撒”；拉10:27、44。
+  summary: 萨土的子孙中的以色列人。他娶了外邦女子为妻；以斯拉纠正这些婚姻时（公元前468—467年），他把她们连同儿女都打发走了。
+  checked_on: '2026-11-27'
+  status: pending

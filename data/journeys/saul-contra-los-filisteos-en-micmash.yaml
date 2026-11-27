@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+  zh:
+    text: '公元前1117年到1078年之间（叙事时间：扫罗在位之初）'
 companions:
 - jonatan-hijo-de-saul
 summary: Tras el golpe de Jonatán en Gueba, Saúl baja a Guilgal y sacrifica sin esperar a Samuel. Vuelve a Gueba, aguarda
@@ -46,6 +48,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位之初）'
   note: Salida. Tiene consigo 2.000 hombres, repartidos entre Micmash y los montes de Betel.
   reason: '1Sa 13:2 lo sitúa en Micmash mientras Jonatán está en Guibeá. Suceso ancla: jonatan-derrota-a-la-guarnicion-filistea-de-gueba
     (reinado de Saúl, 1117-1078, estudio 3).'
@@ -56,6 +60,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发。他带着2000人，分在密抹和伯特利山区。'
+    reason: '撒上13:2说他在密抹，约拿单在基比亚。锚定事件：“约拿单击败迦巴的非利士驻军”（扫罗在位期间，1117-1078年，研究3）。'
 - order: 2
   place: guilgal
   reference: 1Sa 13:4-15
@@ -67,6 +74,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位之初）'
   note: Espera siete días a Samuel y ofrece él mismo el sacrificio.
   reason: '1Sa 13:4, 7-12 lo ponen en Guilgal; Perspicacia «Saúl» dice que se retiró allí desde Micmash. Suceso ancla: saul-ofrece-el-sacrificio-sin-esperar-a-samuel
     (reinado de Saúl, 1117-1078, estudio 3).'
@@ -77,6 +86,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他等了撒母耳七天，自己献了祭。'
+    reason: '撒上13:4、7-12说他在吉甲；《洞悉圣经》“扫罗”条说他从密抹退到那里。锚定事件：“扫罗不等撒母耳就献祭”（扫罗在位期间，1117-1078年，研究3）。'
 - order: 3
   place: gueba
   reference: 1Sa 13:16
@@ -88,6 +100,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位之初）'
   note: Gueba de Benjamín, con unos 600 hombres, frente al campamento filisteo.
   reason: '1Sa 13:15, 16: Saúl cuenta a los que le quedan y se queda en Gueba con Jonatán. Suceso ancla: los-filisteos-salen-a-saquear-desde-micmash
     (reinado de Saúl, 1117-1078, estudio 3).'
@@ -97,6 +111,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '便雅悯的迦巴，带着约600人，正对着非利士人的营地。'
+    reason: '撒上13:15、16：扫罗数点剩下的人，和约拿单留在迦巴。锚定事件：“非利士人从密抹出来抢掠”（扫罗在位期间，1117-1078年，研究3）。'
 - order: 4
   place: migron
   reference: 1Sa 14:2
@@ -108,6 +125,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位之初）'
   note: A las afueras de Guibeá, bajo un granado.
   reason: '1Sa 14:2 lo sitúa en Migrón mientras Jonatán cruza al puesto filisteo. Suceso ancla: israel-derrota-a-los-filisteos-en-micmash
     (reinado de Saúl, 1117-1078, estudio 3).'
@@ -117,6 +136,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在基比亚郊外，一棵石榴树下。'
+    reason: '撒上14:2说他在米矶仑，约拿单去攻打非利士人的哨所。锚定事件：“以色列人在密抹击败非利士人”（扫罗在位期间，1117-1078年，研究3）。'
 - order: 5
   place: micmash
   reference: 1Sa 14:15-23
@@ -128,6 +150,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位之初）'
   note: Ataca el campamento, donde los filisteos se matan entre sí.
   reason: '1Sa 14:20 dice que Saúl y los suyos van a la batalla contra el campamento de Micmash. Suceso ancla: israel-derrota-a-los-filisteos-en-micmash
     (reinado de Saúl, 1117-1078, estudio 3).'
@@ -137,6 +161,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他攻打营地，非利士人自相残杀。'
+    reason: '撒上14:20说扫罗和他的人去攻打密抹的营地。锚定事件：“以色列人在密抹击败非利士人”（扫罗在位期间，1117-1078年，研究3）。'
 - order: 6
   place: bet-aven
   reference: 1Sa 14:23
@@ -148,6 +175,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位之初）'
   note: La lucha se extiende hasta aquí.
   reason: '1Sa 14:23 lleva la batalla hasta Bet-Aven; Perspicacia «Bet-aven», núm. 1, la pone al este de Betel y al oeste
     de Micmash. Suceso ancla: israel-derrota-a-los-filisteos-en-micmash (reinado de Saúl, 1117-1078, estudio 3).'
@@ -157,6 +186,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '战斗一直打到那里。'
+    reason: '撒上14:23说战斗打到伯·亚文；《洞悉圣经》“伯·亚文”条第1条把它放在伯特利以东、密抹以西。锚定事件：“以色列人在密抹击败非利士人”（扫罗在位期间，1117-1078年，研究3）。'
 - order: 7
   place: ayalon
   reference: 1Sa 14:31-46
@@ -168,6 +200,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位之初）'
   note: Llegada. El pueblo come carne con sangre; Saúl hace su primer altar y la suerte señala a Jonatán.
   reason: '1Sa 14:31 dice que persiguen a los filisteos de Micmash a Ayalón; lo que sigue ocurre al final de esa jornada.
     Suceso ancla: saul-construye-su-primer-altar (reinado de Saúl, 1117-1078, estudio 3).'
@@ -177,3 +211,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达。百姓吃带血的肉；扫罗筑了第一座坛，抽签指出约拿单。'
+    reason: '撒上14:31说他们从密抹追赶非利士人到亚雅仑；后面的事发生在那天结束时。锚定事件：“扫罗筑第一座坛”（扫罗在位期间，1117-1078年，研究3）。'
+zh:
+  name: '扫罗在密抹攻打非利士人'
+  summary: '约拿单在迦巴打了非利士人一仗后，扫罗下到吉甲，不等撒母耳就献了祭。他回到迦巴，在米矶仑等候，约拿单立功后，他从密抹追赶非利士人到亚雅仑。'
+  reason: '撒上13章和14章按次序给出各站。jw.org 上没有年份：在扫罗在位之初，研究3把他的在位定在公元前1117年到1078年。'
+  checked_on: '2026-11-27'
+  status: pending

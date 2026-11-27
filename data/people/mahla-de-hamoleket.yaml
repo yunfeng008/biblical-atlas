@@ -3,6 +3,8 @@ id: mahla-de-hamoleket
 name: Mahlá
 names:
 - name: Mahlá
+  zh:
+    name: 抹拉
 perspicacia: 1200002849#2
 disambiguation: Mahlá de Hamoléket, de Manasés; no Mahlá la hija de Zelofehad que pidió la herencia de su padre.
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Mahlá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mahl%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛何拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E4%BD%95%E6%8B%89/
 relations:
 - type: kin
   person: hamoleket
@@ -26,5 +31,15 @@ relations:
   reason: '1Cr 7:18: su madre fue Hamoléket.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:18：他的母亲是哈摩利吉。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 哈摩利吉的抹拉，属玛拿西；不是向父亲求产业的西罗非哈的女儿抹拉。
+  name: 抹拉
+  reason: 《洞悉圣经》“抹拉”第2条；代上7:17、18。
+  summary: 玛拿西人，是哈摩利吉的儿子或女儿。经文没有说他是男是女。
+  checked_on: '2026-11-27'
+  status: pending

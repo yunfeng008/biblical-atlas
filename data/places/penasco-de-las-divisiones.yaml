@@ -3,6 +3,8 @@ id: penasco-de-las-divisiones
 name: Peñasco de las Divisiones
 names:
 - name: Peñasco de las Divisiones
+  zh:
+    name: '西拉哈玛希罗'
 type: mountain
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
     ciudad.
   note: Centro nuestro en el punto de maon. Radio nuestro.
   coord_source: calculation
+  zh:
+    name: '在玛云旷野'
+    reason: '撒上23:25-28把它定在玛云旷野；《洞悉圣经》“玛云”第2条说那片旷野环绕着该城。'
+    note: '我们定的圆心位于玛云之点。半径是我们定的。'
 coord_note: 'Sin punto: jw.org no lo sitúa; solo se sabe que estaba en el desierto de Maón.'
 summary: Peñasco del desierto de Maón donde Saúl estaba a punto de atrapar a David cuando un aviso de ataque filisteo lo hizo
   volver. Por eso recibió ese nombre.
@@ -38,9 +44,15 @@ links:
 - title: 1 Samuel 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/23/
   type: bible
+  zh:
+    title: '撒母耳记上 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/23/'
 - title: 'Perspicacia: «Maón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ma%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“玛安”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%AE%89/'
 checked_on: '2026-10-02'
 status: verified
 history:
@@ -48,3 +60,12 @@ history:
   change: 'Pierde el punto de OpenBible (31.451513, 35.232889): jw.org no nombra ese sitio. Queda como candidato lo que sí
     dicen el texto y jw.org.'
   source: 1-samuel-23
+  zh:
+    change: 'OpenBible坐标（31.451513, 35.232889）：jw.org没有提到该地点。候选方案是文本和jw.org确实提到的内容。'
+zh:
+  name: '西拉哈玛希罗'
+  summary: '玛云旷野的磐石，扫罗快要抓住大卫时，有非利士人来攻的消息使他返回。因此得了这个名字。'
+  reason: '撒上23:25-28。《洞悉圣经》没有为它设条目；“玛云”第2条把迫害定在该城旷野。OpenBible：仅取该点。'
+  coord_note: '无地点：jw.org没有为它定位；只知道它在玛云旷野。'
+  checked_on: '2026-11-27'
+  status: pending

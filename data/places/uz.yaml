@@ -3,8 +3,13 @@ id: uz
 name: Uz
 names:
 - name: Uz
+  zh:
+    name: '乌斯'
 - name: Tierra de Uz
   note: Así la llama Job 1:1.
+  zh:
+    name: '乌斯地'
+    note: '伯1:1这样称呼它。'
 type: region
 lat: 30.745843
 lon: 35.603919
@@ -27,13 +32,28 @@ links:
 - title: 'Perspicacia: «Uz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“乌斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E6%96%AF/'
 - title: Job 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/1/
   type: bible
+  zh:
+    title: '约伯记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/1/'
 history:
 - date: '2026-10-13'
   change: 'El resumen añade que Lam 4:21 pone a Edom en la tierra de Uz, con la duda de Perspicacia «Uz», núm. 4, y «Edom»:
     dominio edomita o edomitas allí, sin igualar las dos tierras.'
   source: lamentaciones-4
+  zh:
+    change: '摘要补充了哀4:21把以东放在乌斯地的话，带着《洞悉圣经》“乌斯”第4条和“以东”的疑问：是以东的统治还是以东人住在那里，没有把这两片土地等同起来。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '乌斯'
+  summary: '约伯住的地方，位置不明；看来在应许之地以东、阿拉伯北部的以东附近。哀4:21把以东放在那里：也许以东的统治到了乌斯，或有以东人住在那里。'
+  reason: '《洞悉圣经》“乌斯”第4条：确切位置不明。伯1:1。可能是亚兰的儿子乌斯或拿鹤的儿子乌斯住在那里；不知道是哪一个。'
+  coord_note: 'OpenBible 用的代表点，也是给以东和提幔的点。《洞悉圣经》没有定出位置：只把它放在以东附近、阿拉伯北部。'
+  checked_on: '2026-11-25'
+  status: pending

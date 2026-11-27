@@ -3,6 +3,8 @@ id: dibon-de-juda
 name: Dibón
 names:
 - name: Dibón
+  zh:
+    name: 底本
 type: city
 lat: 31.29606
 lon: 35.1562
@@ -22,5 +24,16 @@ links:
 - title: 'Perspicacia: «Dibón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dib%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底本”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E6%9C%AC/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 底本
+  summary: 犹大的一处地方，被掳之后犹大人带着附属村庄在那里定居。不是摩押的底本；有人把它和底摩拿联系起来。
+  reason: 《洞悉圣经》“底本”第2条；尼11:25。OpenBible：只取这个点。
+  coord_note: OpenBible 的第一个定点，把它等同于底摩拿：和底摩拿同一个点。《洞悉圣经》只说有人把它们联系起来。
+  checked_on: '2026-11-25'
+  status: pending

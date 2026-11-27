@@ -3,6 +3,8 @@ id: sadoc-abuelo-de-jotan
 name: Sadoc
 names:
 - name: Sadoc
+  zh:
+    name: '撒督'
 perspicacia: 1200004652#2
 disambiguation: Padre de Jerusá y abuelo materno del rey Jotán; no es el sacerdote de David ni el antepasado de José que nombra
   Mateo.
@@ -23,8 +25,21 @@ links:
 - title: 'Perspicacia: «Sadoc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sadoc/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒督”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%9D%A3/'
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: '列王纪下 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/列王纪下/15/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '撒督'
+  disambiguation: '耶路沙的父亲、约坦王的外祖父；不是大卫的祭司，也不是马太所记约瑟的祖先。'
+  summary: '耶路沙的父亲，耶路沙是乌西雅王的妻子；因此他是犹大王约坦的外祖父。'
+  reason: '《洞悉圣经》“撒督”第2条；王下15:33。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 607 y 593 a.e.c. (tiempo narrativo: tras la noticia de la caída de Jerusalén y antes de la visión del templo)'
+  zh:
+    text: 公元前607–593年（叙事时间：耶路撒冷陷落的消息传来之后，圣殿异象之前）
 narrative_order:
   series: ezequiel
   order: 237001
@@ -34,8 +36,21 @@ links:
 - title: Ezequiel 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/37/
   type: bible
+  zh:
+    title: 以西结书 37（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/37/
 - title: 'Perspicacia: «Ezequiel, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以西结书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: 以西结看见枯骨复活
+  summary: 在异象中，以西结向满是枯骨的平原说预言，枯骨聚在一起、长了肉、有了气息。耶和华向他解释，这些骨头就是毫无希望的以色列人，耶和华要使他们活过来，回到自己的土地。
+  reason: 在耶路撒冷陷落的消息（公元前607年）之后、圣殿异象（公元前593年）之前，见《圣经全部是受上帝感示的，都是有益的》第26卷第24和27段。《纯洁崇拜》第10章第2和3段：就在消息传来之后。
+  checked_on: '2026-11-25'
+  status: pending

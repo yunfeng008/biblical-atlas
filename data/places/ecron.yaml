@@ -3,11 +3,19 @@ id: ecron
 name: Ecrón
 names:
 - name: Ecrón
+  zh:
+    name: 以革伦
 - name: Eqrón
   note: Grafía de Perspicacia.
+  zh:
+    name: 以革伦
+    note: 《洞悉圣经》的拼法。
 - name: Khirbet el-Muqannaʽ (Tel Miqne)
   modern: true
   note: Sitio con el que Perspicacia suele identificar Eqrón, unos 18 km al este de Asdod, aunque reconoce que no es seguro.
+  zh:
+    name: 穆甘纳废墟（特尔密克尼）
+    note: 《洞悉圣经》通常把以革伦定在这里，在亚实突以东约18公里，不过它承认并不确定。
 type: city
 lat: 31.7775
 lon: 34.851944
@@ -36,18 +44,40 @@ links:
 - title: 'Perspicacia: «Eqrón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eqr%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以革伦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E9%9D%A9%E4%BC%A6/
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: 约书亚记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 - title: Amós 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/1/
   type: bible
+  zh:
+    title: 阿摩司书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/1/
 history:
 - date: '2026-09-29'
   change: La razón repetía dos frases al juntar Josué y Amós; se dejan en una y se añade Sof 2:4.
   source: sofonias-2
+  zh:
+    change: 理由在连起约书亚记和阿摩司书时重复了两句话；合成一句，加上番2:4。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 以革伦
+  summary: 非利士的一座城，是最北边那位非利士领主的驻地。约书亚没有夺取它；在分地时它落在犹大和但的边界上，在犹大境内，多次易手。
+  reason: 《洞悉圣经》“以革伦”第1、2段；书13:2、3，摩1:8和番2:4。OpenBible：只取这个点。
+  coord_note: OpenBible 在特尔密克尼的点，就是《洞悉圣经》通常把它定为的地方，不过它说并不确定。
+  checked_on: '2026-11-25'
+  status: pending

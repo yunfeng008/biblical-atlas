@@ -3,9 +3,14 @@ id: bezer
 name: Bézer
 names:
 - name: Bézer
+  zh:
+    name: 比悉
 - name: Umm el-ʽAmad
   modern: true
   note: Sitio con el que se suele identificar la ciudad, según Perspicacia «Bézer», núm. 2.
+  zh:
+    name: 乌姆埃勒阿马德
+    note: 《洞悉圣经》“比悉”第2条说人们通常把这座城定在这里。
 type: city
 lat: 31.78603
 lon: 35.90168
@@ -27,8 +32,21 @@ links:
 - title: 'Perspicacia: «Bézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/B%C3%A9zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比悉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%82%89/
 - title: Deuteronomio 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/4/
   type: bible
+  zh:
+    title: 申命记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/4/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 比悉
+  summary: 约旦河东高原上流便的一座逃城，是摩西分出来的三座逃城之一。它是利未人的城；几个世纪后，摩押王米沙夺取并坚固了它。
+  reason: 《洞悉圣经》“比悉”第2条：人们通常把它定在乌姆埃勒阿马德，在拉巴以南19公里；申4:41-43。OpenBible：只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

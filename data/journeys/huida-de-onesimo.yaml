@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 59 y 61 e.c. (tiempo narrativo: dentro del primer encierro de Pablo en Roma)'
+  zh:
+    text: '公元59–61年之间（叙事时间：保罗第一次在罗马坐监期间）'
 companions: []
 summary: Onésimo, esclavo del cristiano Filemón, se escapa de Colosas y acaba en Roma. Allí trata a Pablo, que está preso,
   y se hace cristiano.
@@ -34,6 +36,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 59 y 61 e.c. (tiempo narrativo: dentro del primer encierro de Pablo en Roma)'
+    zh:
+      text: '公元59–61年之间（叙事时间：保罗第一次在罗马坐监期间）'
   note: Perspicacia cree posible que robara a su amo para pagarse el viaje (Flm 18).
   reason: Col 4:9 lo cuenta entre los de Colosas y Perspicacia dice que huyó de allí. Tiempo narrativo entre los sucesos llegada-a-roma
     y pablo-queda-libre.
@@ -42,6 +46,9 @@ stops:
   - it-onesimo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '《洞悉圣经》认为他可能偷了主人的东西作路费（门18）。'
+    reason: '西4:9把他算作歌罗西人，《洞悉圣经》说他从那里逃走。叙事时间在“到达罗马”和“保罗获释”两个事件之间。'
 - order: 2
   place: roma
   reference: Flm 10-16
@@ -53,6 +60,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 59 y 61 e.c. (tiempo narrativo: dentro del primer encierro de Pablo en Roma)'
+    zh:
+      text: '公元59–61年之间（叙事时间：保罗第一次在罗马坐监期间）'
   note: 'Pablo lo llama hijo suyo: se hizo cristiano estando con él.'
   reason: Flm 10 no nombra la ciudad; Perspicacia «Onésimo» dice que viajó a Roma y conoció allí a Pablo (regla 2a). Tiempo
     narrativo del primer encierro.
@@ -60,4 +69,13 @@ stops:
   - filemon-1
   - it-onesimo
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '保罗称他为自己的儿子：他和保罗在一起时成了基督徒。'
+    reason: '门10没有写明城市；《洞悉圣经》“阿尼西母”说他去了罗马，在那里认识了保罗（规则2a）。叙事时间在第一次坐监期间。'
+zh:
+  name: '阿尼西母从歌罗西逃到罗马'
+  summary: '阿尼西母是基督徒腓利门的奴隶，从歌罗西逃走，最后到了罗马。他在那里接触到坐监的保罗，成了基督徒。'
+  reason: '《洞悉圣经》“阿尼西母”讲述他从歌罗西逃到罗马。事发在保罗第一次坐监期间：在“到达罗马”（59年）和“保罗获释”（61年）两个事件之间。'
+  checked_on: '2026-11-25'
   status: pending

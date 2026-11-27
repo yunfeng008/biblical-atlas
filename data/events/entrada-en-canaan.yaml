@@ -53,6 +53,9 @@ links:
 - title: 'Perspicacia: «Canaán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cana%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦南”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%8D%97/'
 search: entrada en Canaán Josué
 narrative_order:
   series: numeros
@@ -62,5 +65,15 @@ history:
   change: 'El resumen cuenta ahora cómo se cruzó: el Arca en el río crecido, el agua represada en Adán y el paso frente a
     Jericó (Jos 3:14-17). La llegada a Guilgal tiene su propio suceso.'
   source: josue-3
+  zh:
+    change: '摘要现在讲了他们是怎么渡河的：约柜在涨水的河里，河水在亚当被拦住，他们在耶利哥对面走过去（书3:14-17）。到达吉甲有单独的事件。'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '以色列人进入迦南'
+  summary: '出埃及四十年后，抬着约柜的祭司走进涨水的约旦河。河水在上游的亚当停住，全民族在耶利哥对面走干地过去。征服开始了。'
+  reason: '研究3的图表把进入的时间定在公元前1473年；书4:19给出第一天——从出埃及起，第一月就是尼散月（研究3第8段）。'
+  search: '进入迦南 约书亚'
+  checked_on: '2026-11-25'
+  status: pending

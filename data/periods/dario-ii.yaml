@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 423-405 a.e.c.
+  zh:
+    text: '公元前423–405年'
 places:
 - persia
 summary: Sucesor de Artajerjes I tras dos reinados muy breves. Perspicacia cree probable que sea el Darío el persa de Ne
@@ -23,3 +25,10 @@ search: Darío
 person: dario-ii
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '大利乌二世（俄库斯），波斯王'
+  summary: '亚达薛西一世之后，两位在位很短的王之后继位。《洞悉圣经》认为他很可能就是尼12:22的波斯人大利乌。'
+  reason: '《洞悉圣经》“大流士”第3条和“波斯、波斯人”条论最后几位波斯王的一节。'
+  search: '大利乌'
+  checked_on: '2026-11-27'
+  status: pending

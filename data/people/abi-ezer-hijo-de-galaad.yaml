@@ -3,10 +3,18 @@ id: abi-ezer-hijo-de-galaad
 name: Abí-Ézer
 names:
 - name: Abí-Ézer
+  zh:
+    name: 亚比以谢
 - name: Abí-ézer
   note: Grafía de Perspicacia.
+  zh:
+    name: 亚比以谢
+    note: 《洞悉圣经》的拼写。
 - name: Yézer
   note: Forma corta del nombre, sin el «Ab» inicial, que usa Nú 26:30; Perspicacia lo ve comparando con Josué 17.
+  zh:
+    name: 耶设
+    note: 民26:30用的简称，去掉了开头的“亚比”；《洞悉圣经》对照书17章，认为就是同一个人。
 perspicacia: 1200000035#1
 disambiguation: Abí-ézer (Yézer) hijo de Galaad, antepasado de Gedeón; no el valiente de Anatot del ejército de David.
 summary: Manasita, hijo de Galaad y cabeza de la familia de los yezeritas. Perspicacia lo tiene por antepasado del juez Gedeón.
@@ -20,12 +28,21 @@ links:
 - title: 'Perspicacia: «Abí-ézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ab%C3%AD-%C3%A9zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E4%BB%A5%E8%B0%A2/
 - title: 'Perspicacia: «Yézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Y%C3%A9zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E4%BB%A5%E8%B0%A2/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 relations:
 - type: kin
   person: galaad-hijo-de-makir
@@ -37,6 +54,8 @@ relations:
   reason: Nú 26:30-32 lo cuenta entre los hijos de Galaad.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:30-32把他列在基列的儿子当中。
 - type: kin
   person: helec
   word: brother
@@ -46,6 +65,8 @@ relations:
   reason: 'Nú 26:30: Hélec es otro hijo de Galaad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:30：希勒是基列的另一个儿子。
 - type: kin
   person: asriel
   word: brother
@@ -55,6 +76,8 @@ relations:
   reason: 'Nú 26:31: Asriel es otro hijo de Galaad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:31：亚斯列是基列的另一个儿子。
 - type: kin
   person: siquem-hijo-de-galaad
   word: brother
@@ -64,6 +87,8 @@ relations:
   reason: 'Nú 26:31: Siquem es otro hijo de Galaad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:31：示剑是基列的另一个儿子。
 - type: kin
   person: semida
   word: brother
@@ -73,6 +98,8 @@ relations:
   reason: 'Nú 26:32: Semidá es otro hijo de Galaad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:32：示米大是基列的另一个儿子。
 - type: kin
   person: hefer-hijo-de-galaad
   word: brother
@@ -82,6 +109,8 @@ relations:
   reason: 'Nú 26:32: Héfer es otro hijo de Galaad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:32：希弗是基列的另一个儿子。
 - type: kin
   person: manases-hijo-de-jose
   word: ancestor
@@ -91,15 +120,29 @@ relations:
   reason: Jos 17:2 cuenta a sus hijos entre los descendientes de Manasés hijo de José.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书17:2把他的子孙列在约瑟的儿子玛拿西的后代当中。
 history:
 - date: '2026-09-29'
   change: El nombre pasa a la grafía de la TNM, Abí-Ézer (Jos 17:2); Abí-ézer queda como grafía de Perspicacia.
   source: josue-17
+  zh:
+    change: 名字改用新世界译本的拼法 Abí-Ézer（书17:2）；Abí-ézer 保留为《洞悉圣经》的拼法。
 - date: '2026-09-29'
   change: Se añade Abí-Ézer, la grafía de la TNM en Jos 17:2, como nombre principal.
   source: josue-17
+  zh:
+    change: 把新世界译本在书17:2的拼法 Abí-Ézer 加为主名。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - abi-ezer-el-anatotita
 - abi-ezer-hijo-de-hamoleket
+
+zh:
+  disambiguation: 基列的儿子亚比以谢（耶设），基甸的先祖；不是大卫军中亚拿突的勇士。
+  name: 亚比以谢
+  reason: 《洞悉圣经》“亚比以谢”第1条和“耶设”；民26:30。
+  summary: 玛拿西人，基列的儿子、耶设人家族的首领。《洞悉圣经》认为他是士师基甸的先祖。
+  checked_on: '2026-11-27'
+  status: pending

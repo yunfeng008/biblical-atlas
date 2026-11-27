@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: primavera de 56
+  zh:
+    text: '56年春天'
 narrative_order:
   series: hechos
   order: 2103
@@ -31,11 +33,24 @@ links:
 - title: Hechos 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/21/
   type: bible
+  zh:
+    title: '使徒行传 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/21/'
 search: Pablo Tiro discípulos playa
 history:
 - date: '2026-09-29'
   change: 'La fecha pasa de narrativa a anclada en la primavera de 56, como la parada de Tiro: el viaje va de la Pascua
     al Pentecostés de 56 (estudio 3, párr. 26).'
   source: si-3
+  zh:
+    change: '日期从叙事时间改为56年春天的锚定年份，和推罗一站一样：行程从56年的逾越节到五旬节（研究3，第26段）。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在推罗与门徒共度七天'
+  summary: '船在推罗卸货，一行人在那里和门徒住了七天。门徒受圣灵感动，劝保罗不要去耶路撒冷。众人连同妻子儿女，一起在海滩上祷告送别。'
+  reason: '研究3（第26段）说，保罗56年逾越节在腓立比，五旬节到耶路撒冷；推罗一站（徒21:3-6）正好在两者之间。'
+  search: '保罗 推罗 门徒 海滩'
+  checked_on: '2026-11-25'
+  status: pending

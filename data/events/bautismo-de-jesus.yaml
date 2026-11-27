@@ -11,6 +11,8 @@ date:
   text: c. octubre de 29 e.c.
   detail:
     month: tisri
+  zh:
+    text: '约公元29年10月'
 narrative_order:
   series: a7
   order: 11
@@ -50,8 +52,21 @@ links:
 - title: 'Perspicacia: «Bautismo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bautismo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“浸礼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B5%B8%E7%A4%BC/'
 - title: Mateo 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/3/
   type: bible
+  zh:
+    title: '马太福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/3/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶稣受洗'
+  summary: '耶稣大约30岁，请约翰在约旦河给他施洗，地点可能在河对岸的伯大尼附近。他从水里上来，圣灵降在他身上，上帝认他为儿子。'
+  reason: '附录A7-B第1行：约公元29年10月。《洞悉圣经》“耶稣基督”把它定在29年以他念月，即33年逾越节的三年半之前；研究3说是29年秋天。'
+  checked_on: '2026-11-25'
+  status: pending

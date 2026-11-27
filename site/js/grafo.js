@@ -78,13 +78,18 @@ function stopName(key) {
   if (!x?.viaje) return '';
   const who = traveller(x.viaje), f = journeyPhrase(x.viaje), ref = x.p?.referencia ? ` · ${x.p.referencia}` : '';
   const place = x.lugar?.id && centro() !== `lugar:${x.lugar.id}` ? BE.L[x.lugar.id]?.nombre || x.lugar.nombre || '' : '';
+  if (BE.idioma?.current === 'zh') {
+    const at = place ? `在${place}` : '';
+    const named = who && x.viaje.nombre.includes(who);
+    return `停靠${at}（${x.viaje.nombre}${who && !named ? `，${who}` : ''}）${ref}`;
+  }
   const at = place ? ` en ${place}` : '';
   if (f) return `Parada${at} ${f}${who ? ` ${deWho(who)}` : ''}${ref}`;
   const named = who && x.viaje.nombre.includes(who);
   return `Parada${who && !named ? ` ${deWho(who)}` : ''}${at} (${x.viaje.nombre})${ref}`;
 }
 /** The word of the line from a place to a stop: «parada del segundo viaje misional», or «parada de Pablo». */
-const stopWord = (v) => { const f = journeyPhrase(v), who = traveller(v); return f ? `parada ${f}` : `parada${who ? ` ${deWho(who)}` : ''}`; };
+const stopWord = (v) => { const f = journeyPhrase(v), who = traveller(v); if (BE.idioma?.current === 'zh') return `${v.nombre}中的一站`; return f ? `parada ${f}` : `parada${who ? ` ${deWho(who)}` : ''}`; };
 /** The verb of each role of a person in an event: the words of data/vocabulary.yaml (event_roles). site/data.json does
     not carry them yet; a verb that the data gives in the role (roles[id].verb) wins over this table. */
 const ROLE_VERB = { born: 'nació', died: 'murió', wrote: 'escribió', spoke: 'habló', raised: 'volvió a la vida' };
@@ -92,28 +97,29 @@ const ROLE_VERB = { born: 'nació', died: 'murió', wrote: 'escribió', spoke: '
     the data cannot tell one only named (Augusto at the birth of Jesús) from one who acts where the text names no
     place (Noé in the Flood), so the word claims neither presence nor absence. */
 const IN_EVENT = 'en este suceso';
-const roleVerb = (e, id) => { const r = e?.roles?.[id]; return (r && (r.verb || ROLE_VERB[r.role])) || ''; };
+const inEvent = () => BE.t(IN_EVENT);
+const roleVerb = (e, id) => { const r = e?.roles?.[id]; return (r && (r.verb || (ROLE_VERB[r.role] ? BE.t(ROLE_VERB[r.role]) : ''))) || ''; };
 /** What a person does in an event, in a word: the verb of the role the data gives, or «en este suceso». */
-const roleWord = (e, id) => roleVerb(e, id) || IN_EVENT;
+const roleWord = (e, id) => roleVerb(e, id) || inEvent();
 /** Whether an event places the person at its first place (docs/investigacion/README.md, `present`). */
 const placedBy = (e, id) => !e?.presentes || e.presentes.includes(id);
 /** «3 días», «2 semanas», «5 meses», «4 años», «unos 3 siglos»: a distance in years, in words. */
 function spanWords(d) {
   const days = d * 365.25;
-  if (days < 1) return 'menos de un día';
-  if (days < 1.5) return '1 día';
-  if (days < 14) return `${Math.round(days)} días`;
-  if (days < 61) { const w = Math.round(days / 7); return `${w} semanas`; }
-  if (d < 1) { const m = Math.round(d * 12); return m >= 12 ? '1 año' : `${m} meses`; }
-  if (d < 100) { const y = Math.round(d); return `${y} ${y === 1 ? 'año' : 'años'}`; }
+  if (days < 1) return BE.t('menos de un día');
+  if (days < 1.5) return BE.t('1 día');
+  if (days < 14) return BE.t('{n} días', { n: Math.round(days) });
+  if (days < 61) { const w = Math.round(days / 7); return BE.t('{n} semanas', { n: w }); }
+  if (d < 1) { const m = Math.round(d * 12); return m >= 12 ? BE.t('1 año') : BE.t('{n} meses', { n: m }); }
+  if (d < 100) { const y = Math.round(d); return BE.t('{n} {anios}', { n: y, anios: BE.t(y === 1 ? 'año' : 'años') }); }
   const s = Math.round(d / 100);
-  return s === 1 ? 'un siglo' : `unos ${s} siglos`;
+  return s === 1 ? BE.t('un siglo') : BE.t('unos {n} siglos', { n: s });
 }
 /** When an event is against the cursor, in words: «ocurre ahora», «3 meses antes», «2 años después». */
 function whenWords(w, t) {
   if (!w) return '';
-  if (t >= w[0] && t < w[1]) return 'ocurre ahora';
-  return t >= w[1] ? `${spanWords(t - w[1])} antes` : `${spanWords(w[0] - t)} después`;
+  if (t >= w[0] && t < w[1]) return BE.t('ocurre ahora');
+  return t >= w[1] ? BE.t('{span} antes', { span: spanWords(t - w[1]) }) : BE.t('{span} después', { span: spanWords(w[0] - t) });
 }
 /** The events that go on the canvas: the one happening at the cursor (the narrowest, up to NOW_MAX), the nearest that
     ended before it and the nearest that starts after it, and then the closest of those within STEPS_NEAR arrow steps
@@ -153,7 +159,7 @@ function placeLine(a, fromPerson, personId) {
   if (a.origen !== 'evento') return null;
   const e = eventOfEdge(a);
   if (!e) return null;
-  const word = fromPerson ? 'estuvo aquí' : roleVerb(e, personId) || (placedBy(e, personId) ? 'presente' : IN_EVENT);
+  const word = fromPerson ? BE.t('estuvo aquí') : roleVerb(e, personId) || (placedBy(e, personId) ? BE.t('presente') : inEvent());
   return { word, eventWindow: BE.ventanaEvento?.(e) || null };
 }
 /** The events of each series of the account (orden_relato), in their order. */
@@ -270,55 +276,55 @@ function aristasSel(sel) {
   const refDe = (x) => x?.referencia || (x?.pasajes || []).filter(Boolean).join('; ') || '';
   const base = { fecha: o.fecha, ref: refDe(o), fuentes: o.fuentes, razon: o.razon, estado: o.estado, origen: s.tipo };
   if (s.tipo === 'lugar') {
-    const VERBO = { evento: 'ocurre aquí', periodo: 'abarca este lugar', parada: 'parada aquí', hallazgo: 'se halló aquí' };
+    const VERBO = { evento: BE.t('ocurre aquí'), periodo: BE.t('abarca este lugar'), parada: BE.t('parada aquí'), hallazgo: BE.t('se halló aquí') };
     for (const h of BE.hechosDe?.(s.id) || []) {
       if (h.tipo === 'persona') continue;   // las personas ya llegan por sus propias aristas
       const parada = h.tipo === 'parada' && h.sel.startsWith('parada:') ? stopByKey(h.sel.slice(7)) : null;
-      const verbo = h.tipo === 'carta' ? h.titulo.split(', ').pop() : parada?.viaje ? stopWord(parada.viaje) : VERBO[h.tipo] || 'pasa aquí';
+      const verbo = h.tipo === 'carta' ? h.titulo.split(', ').pop() : parada?.viaje ? stopWord(parada.viaje) : VERBO[h.tipo] || BE.t('pasa aquí');
       poner({ sel: h.sel, verbo, tr: h.tr || null, fecha: h.fecha, ref: (h.pasajes || []).filter(Boolean).join('; '), fuentes: h.fuentes, estado: h.estado, deducido: !!h.deducido, origen: h.tipo });
     }
   } else if (s.tipo === 'evento') {
     const tr = BE.ventanaEvento?.(o) || undefined;
     // The first place is where the main thing happens; the others the data lists without saying what they are to the
     // event (a place it passes through, or one it only names), so their word claims no more than that.
-    (o.lugares || []).forEach((l, i) => { if (BE.L[l]) poner({ ...base, tr, sel: `lugar:${l}`, verbo: i ? 'se nombra' : 'ocurre aquí' }); });
+    (o.lugares || []).forEach((l, i) => { if (BE.L[l]) poner({ ...base, tr, sel: `lugar:${l}`, verbo: BE.t(i ? 'se nombra' : 'ocurre aquí') }); });
     // The event before and after it in its series of the account, when the data gives the order: each with its own
     // passages and sources.
     const xs = seriesOf(o), i = xs ? xs.indexOf(o) : -1;
     if (i >= 0) {
-      for (const [x, verbo] of [[xs[i - 1], 'anterior en el relato'], [xs[i + 1], 'siguiente en el relato']]) {
+      for (const [x, verbo] of [[xs[i - 1], BE.t('anterior en el relato')], [xs[i + 1], BE.t('siguiente en el relato')]]) {
         if (x) poner({ sel: `evento:${x.id}`, verbo, tr: BE.ventanaEvento?.(x) || BE.tramoAbierto(x.fecha), fecha: x.fecha, ref: (x.pasajes || []).filter(Boolean).join('; '), fuentes: x.fuentes, razon: x.razon, estado: x.estado, origen: 'serie', incierto: x.fecha?.tipo === 'narrativa' || x.fecha?.tipo === 'derivada' });
       }
     }
   } else if (s.tipo === 'carta') {
     const os = BE.origenesCarta?.(o) || [], ds = BE.destinosCarta?.(o) || [];
-    os.forEach((l) => poner({ ...base, sel: `lugar:${l}`, verbo: os.length > 1 ? 'quizá escrita aquí' : 'escrita aquí', deducido: os.length > 1 }));
-    ds.forEach((l) => poner({ ...base, sel: `lugar:${l}`, verbo: 'enviada aquí' }));
+    os.forEach((l) => poner({ ...base, sel: `lugar:${l}`, verbo: BE.t(os.length > 1 ? 'quizá escrita aquí' : 'escrita aquí'), deducido: os.length > 1 }));
+    ds.forEach((l) => poner({ ...base, sel: `lugar:${l}`, verbo: BE.t('enviada aquí') }));
   } else if (s.tipo === 'periodo') {
-    (o.lugares || []).forEach((l) => { if (BE.L[l]) poner({ ...base, sel: `lugar:${l}`, verbo: 'su territorio' }); });
+    (o.lugares || []).forEach((l) => { if (BE.L[l]) poner({ ...base, sel: `lugar:${l}`, verbo: BE.t('su territorio') }); });
   } else if (s.tipo === 'viaje') {
-    for (const x of BE.P || []) if (x.viaje === o) poner({ sel: `lugar:${x.lugar.id}`, verbo: x.b - x.a > 0.4 ? 'se queda aquí' : 'pasa por aquí', tr: [x.a, x.b], fecha: x.p.fecha, ref: x.p.referencia, fuentes: x.p.fuentes || o.fuentes, estado: x.p.estado, incierto: !!x.narrativa, origen: 'parada' });
-    if (BE.duenoViaje(o) !== 'pablo') for (const p of o.paradas || []) if (BE.L[p.lugar]) poner({ ...base, sel: `lugar:${p.lugar}`, verbo: 'parada del viaje', fecha: p.fecha || o.fecha, ref: p.referencia || base.ref, fuentes: p.fuentes || o.fuentes });
+    for (const x of BE.P || []) if (x.viaje === o) poner({ sel: `lugar:${x.lugar.id}`, verbo: BE.t(x.b - x.a > 0.4 ? 'se queda aquí' : 'pasa por aquí'), tr: [x.a, x.b], fecha: x.p.fecha, ref: x.p.referencia, fuentes: x.p.fuentes || o.fuentes, estado: x.p.estado, incierto: !!x.narrativa, origen: 'parada' });
+    if (BE.duenoViaje(o) !== 'pablo') for (const p of o.paradas || []) if (BE.L[p.lugar]) poner({ ...base, sel: `lugar:${p.lugar}`, verbo: BE.t('parada del viaje'), fecha: p.fecha || o.fecha, ref: p.referencia || base.ref, fuentes: p.fuentes || o.fuentes });
   } else if (s.tipo === 'parada') {
     const x = (BE.P || []).find((y) => y.key === s.id);
     if (x) {
       const b = { tr: [x.a, x.b], fecha: x.p.fecha, ref: x.p.referencia, fuentes: x.p.fuentes || x.viaje.fuentes, estado: x.p.estado, incierto: !!x.narrativa, origen: 'parada' };
-      poner({ ...b, sel: `lugar:${x.lugar.id}`, verbo: 'aquí' });
-      if (BE.PERS[BE.duenoViaje(x.viaje)]) poner({ ...b, sel: `persona:${BE.duenoViaje(x.viaje)}`, verbo: 'de viaje' });
-      poner({ ...b, sel: `viaje:${x.viaje.id}`, verbo: 'parte de este viaje' });
+      poner({ ...b, sel: `lugar:${x.lugar.id}`, verbo: BE.t('aquí') });
+      if (BE.PERS[BE.duenoViaje(x.viaje)]) poner({ ...b, sel: `persona:${BE.duenoViaje(x.viaje)}`, verbo: BE.t('de viaje') });
+      poner({ ...b, sel: `viaje:${x.viaje.id}`, verbo: BE.t('parte de este viaje') });
     }
   } else if (s.tipo === 'hallazgo') {
-    for (const r of o.relaciona || []) poner({ ...base, fecha: o.fecha_objeto, sel: r, verbo: 'lo menciona' });
-    if (o.lugar_hallazgo) poner({ ...base, fecha: o.fecha_objeto, sel: `lugar:${o.lugar_hallazgo}`, verbo: 'se halló aquí' });
+    for (const r of o.relaciona || []) poner({ ...base, fecha: o.fecha_objeto, sel: r, verbo: BE.t('lo menciona') });
+    if (o.lugar_hallazgo) poner({ ...base, fecha: o.fecha_objeto, sel: `lugar:${o.lugar_hallazgo}`, verbo: BE.t('se halló aquí') });
   }
   if (!out.length) {   // capítulos, libros y recorridos: lo que implican, con la fecha de cada cosa
     const imp = BE.implicados(s);
     for (const k of imp.claves) {
       const ks = BE.parseSel(k);
       const ok = ks && BE.objetoSel?.(ks);
-      if (ok) poner({ sel: k, verbo: s.tipo === 'recorrido' ? 'en el recorrido' : 'en este texto', fecha: ok.fecha, ref: refDe(ok) || nombreDe(sel), fuentes: ok.fuentes, estado: ok.estado, origen: s.tipo });
+      if (ok) poner({ sel: k, verbo: BE.t(s.tipo === 'recorrido' ? 'en el recorrido' : 'en este texto'), fecha: ok.fecha, ref: refDe(ok) || nombreDe(sel), fuentes: ok.fuentes, estado: ok.estado, origen: s.tipo });
     }
-    for (const l of imp.lugares) poner({ sel: `lugar:${l}`, verbo: s.tipo === 'recorrido' ? 'en el recorrido' : 'se nombra aquí', tr: null, ref: base.ref || nombreDe(sel), fuentes: o.fuentes, origen: s.tipo });
+    for (const l of imp.lugares) poner({ sel: `lugar:${l}`, verbo: BE.t(s.tipo === 'recorrido' ? 'en el recorrido' : 'se nombra aquí'), tr: null, ref: base.ref || nombreDe(sel), fuentes: o.fuentes, origen: s.tipo });
   }
   MEMO_SEL.set(sel, out);
   return out;
@@ -343,7 +349,7 @@ function aquiAhora(id, t) {
     : null;
   const ref = pasaje(s.p?.referencia) || pasaje(s.referencia) || pasaje(o?.referencia) || pasaje((o?.pasajes || []).filter(Boolean).join('; ')) || rel?.ref || '';
   if (!ref) return null;
-  return { sel: `lugar:${lugar}`, grupo: 'Lugares', verbo: w.parada !== false ? 'está aquí ahora' : 'de camino desde aquí', parada: w.parada !== false,
+  return { sel: `lugar:${lugar}`, grupo: 'Lugares', verbo: BE.t(w.parada !== false ? 'está aquí ahora' : 'de camino desde aquí'), parada: w.parada !== false,
     tr: [t - 0.01, t + 0.01], estadoT: 'ahora', fuerte: true, incierto: !!w.estimada, origen: 'donde',
     fecha: s.p?.fecha || s.fecha || o?.fecha || rel?.fecha, ref, fuentes: s.p?.fuentes || s.viaje?.fuentes || o?.fuentes || rel?.fuentes || [], razon: s.p?.razon || rel?.razon, estado: s.p?.estado || o?.estado || rel?.estado };
 }
@@ -406,25 +412,25 @@ const refCorta = (a) => BE.citas(a.ref || '')[0]?.texto || (a.ref || '').split('
     palabra de la línea y cuándo es frente al cursor) y la referencia. */
 function metaNodo(n) {
   const a = n.principal;
-  const cuando = n.when || (n.estado === 'pasado' ? 'antes' : n.estado === 'futuro' ? 'aún no' : '');
+  const cuando = n.when || (n.estado === 'pasado' ? BE.t('antes') : n.estado === 'futuro' ? BE.t('aún no') : '');
   return [a.word || a.verbo, cuando, refCorta(a)].filter(Boolean).join(' · ');
 }
 
 /** Una arista con fuentes pero sin pasaje que citar lo dice: la regla pide referencia en cada arista y el pasaje llegará
     de la cobertura (propuesta 7). */
-const sinPasaje = (a) => (BE.citas(a.ref || '').length ? '' : '<span class="be-chip etiqueta-sinpasaje">sin pasaje</span>');
+const sinPasaje = (a) => (BE.citas(a.ref || '').length ? '' : `<span class="be-chip etiqueta-sinpasaje">${BE.t('sin pasaje')}</span>`);
 /** La tarjeta de un nodo. Fijada lleva `acciones`, que van justo bajo la cabecera: al final quedaban fuera de la vista,
     detrás de la razón, las citas y las fuentes de cada arista. Fijada enseña dos aristas; la de paso, cuatro. */
 function htmlTarjeta(n, acciones = '') {
   const max = acciones ? 2 : 4;
   // Un suceso dice, junto a su fecha con su precisión, cuándo es frente al cursor («3 meses antes»).
   const filas = n.aristas.slice(0, max).map((a, k) => `<div class="tarjeta-arista">
-    <div class="tarjeta-verbo"><b>${esc(a.word || a.verbo)}</b>${a.word && a.word !== a.verbo ? ` <span class="tarjeta-suceso">${esc(a.verbo)}</span>` : ''}${a.deducido ? ' <span class="etiqueta-deducido be-chip">deducido</span>' : ''}${a.incierto ? ' <span class="etiqueta-incierto be-chip">fecha o lugar inciertos</span>' : ''}</div>
-    <div class="fila-chips"><span class="be-chrono ${a.tr ? 'be-chrono--tnm' : 'be-chrono--approx'}">${esc(a.tr ? BE.textoFechaArista(a) : 'sin fecha')}</span>${!k && n.when ? `<span class="tarjeta-cuando">${esc(n.when)}</span>` : ''}${BE.chipsCitas(a.ref || '')}${sinPasaje(a)}</div>
+    <div class="tarjeta-verbo"><b>${esc(a.word || a.verbo)}</b>${a.word && a.word !== a.verbo ? ` <span class="tarjeta-suceso">${esc(a.verbo)}</span>` : ''}${a.deducido ? ` <span class="etiqueta-deducido be-chip">${BE.t('deducido')}</span>` : ''}${a.incierto ? ` <span class="etiqueta-incierto be-chip">${BE.t('fecha o lugar inciertos')}</span>` : ''}</div>
+    <div class="fila-chips"><span class="be-chrono ${a.tr ? 'be-chrono--tnm' : 'be-chrono--approx'}">${esc(a.tr ? BE.textoFechaArista(a) : BE.t('sin fecha'))}</span>${!k && n.when ? `<span class="tarjeta-cuando">${esc(n.when)}</span>` : ''}${BE.chipsCitas(a.ref || '')}${sinPasaje(a)}</div>
     ${a.razon ? `<p class="tarjeta-razon">${esc(a.razon)}</p>` : ''}
     ${(a.fuentes || []).slice(0, 2).map((f) => BE.D.fuentes?.[f]).filter(Boolean).map((f) => `<span class="be-tier be-tier--${f.nivel === 1 ? 1 : 2}" data-n="${f.nivel}">${esc(f.titulo)}</span>`).join(' ')}
   </div>`).join('');
-  return `<div class="be-card__pad"><div class="be-card__eyebrow">${esc(nombreDe(centro()))} · ${esc(nombreDe(n.sel))}</div>${acciones}${filas}${n.aristas.length > max ? `<p class="be-muted">Y ${n.aristas.length - max} conexiones más en la lista.</p>` : ''}</div>`;
+  return `<div class="be-card__pad"><div class="be-card__eyebrow">${esc(nombreDe(centro()))} · ${esc(nombreDe(n.sel))}</div>${acciones}${filas}${n.aristas.length > max ? `<p class="be-muted">${BE.t('Y {n} conexiones más en la lista.', { n: n.aristas.length - max })}</p>` : ''}</div>`;
 }
 
 /** Lo que el interruptor oculta en esta fecha: lo que dura (vivió en, reina, un viaje) y es de otra fecha, en los
@@ -442,17 +448,17 @@ function cabeceraGrafo(nodos, visibles) {
   const sectores = SECTORES.filter((s) => cuenta[s.grupo] || G.ocultos.has(s.grupo));
   const cuando = fmtCursor(E.t);
   return `<header class="vista-cab">
-    <nav class="be-crumbs migas-grafo" aria-label="Saltos en el grafo">${G.ruta.map((sel, i) => `${i ? '<span class="be-sep" aria-hidden="true">›</span>' : ''}<button type="button" class="miga${i === G.ruta.length - 1 ? ' miga--actual' : ''}" data-grafo-miga="${i}"${i === G.ruta.length - 1 ? ' aria-current="true"' : ` title="${esc(nombreDe(sel))}"`}><span class="be-node be-node--${claseNodo(sel)} be-node--sm" aria-hidden="true">${esc(inicial(sel))}</span><span class="miga-nombre">${esc(nombreDe(sel))}</span></button>`).join('')}</nav>
-    <div class="be-seg grafo-modo" role="radiogroup" aria-label="Forma de ver las conexiones">
-      <button type="button" role="radio" class="be-seg__opt${G.modoVisto === 'grafo' ? ' be-seg__opt--on' : ''}" aria-checked="${G.modoVisto === 'grafo'}" data-grafo-modo="grafo">Grafo</button>
-      <button type="button" role="radio" class="be-seg__opt${G.modoVisto === 'lista' ? ' be-seg__opt--on' : ''}" aria-checked="${G.modoVisto === 'lista'}" data-grafo-modo="lista">Lista</button></div>
-    <button type="button" class="be-btn be-btn--sm be-btn--ghost vista-cerrar" data-grafo-cerrar aria-label="Cerrar el grafo">Cerrar <span aria-hidden="true">×</span></button>
+    <nav class="be-crumbs migas-grafo" aria-label="${BE.t('Saltos en el grafo')}">${G.ruta.map((sel, i) => `${i ? '<span class="be-sep" aria-hidden="true">›</span>' : ''}<button type="button" class="miga${i === G.ruta.length - 1 ? ' miga--actual' : ''}" data-grafo-miga="${i}"${i === G.ruta.length - 1 ? ' aria-current="true"' : ` title="${esc(nombreDe(sel))}"`}><span class="be-node be-node--${claseNodo(sel)} be-node--sm" aria-hidden="true">${esc(inicial(sel))}</span><span class="miga-nombre">${esc(nombreDe(sel))}</span></button>`).join('')}</nav>
+    <div class="be-seg grafo-modo" role="radiogroup" aria-label="${BE.t('Forma de ver las conexiones')}">
+      <button type="button" role="radio" class="be-seg__opt${G.modoVisto === 'grafo' ? ' be-seg__opt--on' : ''}" aria-checked="${G.modoVisto === 'grafo'}" data-grafo-modo="grafo">${BE.t('Grafo')}</button>
+      <button type="button" role="radio" class="be-seg__opt${G.modoVisto === 'lista' ? ' be-seg__opt--on' : ''}" aria-checked="${G.modoVisto === 'lista'}" data-grafo-modo="lista">${BE.t('Lista')}</button></div>
+    <button type="button" class="be-btn be-btn--sm be-btn--ghost vista-cerrar" data-grafo-cerrar aria-label="${BE.t('Cerrar el grafo')}">${BE.t('Cerrar')} <span aria-hidden="true">×</span></button>
   </header>
-  <div class="grafo-filtros" role="group" aria-label="Filtros del grafo">
-    ${sectores.map((s) => `<button type="button" class="be-chip${G.ocultos.has(s.grupo) ? '' : ' be-chip--active'}" aria-pressed="${!G.ocultos.has(s.grupo)}" data-grafo-sector="${s.grupo}" title="${G.ocultos.has(s.grupo) ? 'Oculto: pulsa para enseñarlo' : 'Pulsa para ocultarlo'}"><span class="be-chip__dot sector-punto sector-punto--${s.grupo.toLowerCase()}"></span>${s.rotulo}${cuenta[s.grupo] ? ` ${cuenta[s.grupo]}` : ''}</button>`).join('')}
+  <div class="grafo-filtros" role="group" aria-label="${BE.t('Filtros del grafo')}">
+    ${sectores.map((s) => `<button type="button" class="be-chip${G.ocultos.has(s.grupo) ? '' : ' be-chip--active'}" aria-pressed="${!G.ocultos.has(s.grupo)}" data-grafo-sector="${s.grupo}" title="${G.ocultos.has(s.grupo) ? BE.t('Oculto: pulsa para enseñarlo') : BE.t('Pulsa para ocultarlo')}"><span class="be-chip__dot sector-punto sector-punto--${s.grupo.toLowerCase()}"></span>${BE.t(s.rotulo)}${cuenta[s.grupo] ? ` ${cuenta[s.grupo]}` : ''}</button>`).join('')}
     ${switchHtml(nodos, cuando)}
   </div>
-  <p class="sr-only">${esc(nombreDe(centro()))} en ${esc(cuando)}: ${visibles.length} conexiones.</p>`;
+  <p class="sr-only">${BE.t('{nombre} en {fecha}: {n} conexiones.', { nombre: esc(nombreDe(centro())), fecha: esc(cuando), n: visibles.length })}</p>`;
 }
 
 /** «Lo que dura: solo lo vigente en 50 e.c.». Lo que gobierna va en el rótulo, no solo en el «title», que el dedo no
@@ -460,13 +466,13 @@ function cabeceraGrafo(nodos, visibles) {
 function switchHtml(nodos, cuando) {
   const k = hiddenByDate(nodos).length;
   const inerte = !k;
-  const explica = inerte ? 'En esta fecha no hay nada que dure (vivió en, reina, un viaje) de otras fechas: el interruptor no cambia nada. Los sucesos salen por su distancia a la fecha: los más cercanos en el grafo y el resto en «+N»'
-    : G.vigente ? 'Encendido: de lo que dura (vivió en, reina, un viaje) solo se ve lo de esta fecha. Apágalo para ver lo de otras fechas, atenuado. Los sucesos no dependen de él: salen los más cercanos a la fecha y el resto en «+N»'
-      : 'Apagado: se ve también lo que dura en otras fechas, atenuado. Los sucesos salen igual: los más cercanos a la fecha y el resto en «+N»';
+  const explica = inerte ? BE.t('En esta fecha no hay nada que dure (vivió en, reina, un viaje) de otras fechas: el interruptor no cambia nada. Los sucesos salen por su distancia a la fecha: los más cercanos en el grafo y el resto en «+N»')
+    : G.vigente ? BE.t('Encendido: de lo que dura (vivió en, reina, un viaje) solo se ve lo de esta fecha. Apágalo para ver lo de otras fechas, atenuado. Los sucesos no dependen de él: salen los más cercanos a la fecha y el resto en «+N»')
+      : BE.t('Apagado: se ve también lo que dura en otras fechas, atenuado. Los sucesos salen igual: los más cercanos a la fecha y el resto en «+N»');
   // Inerte, lo dice en su propio botón («nada que ocultar» en vez de «Sí»): una línea más de cabecera le quitaba alto
   // al círculo en el móvil.
-  const nota = !inerte && G.vigente ? `${k} ${k === 1 ? 'relación' : 'relaciones'} de otras fechas ${k === 1 ? 'oculta' : 'ocultas'}` : '';
-  return `<button type="button" role="switch" class="interruptor-grafo${inerte ? ' interruptor-grafo--inerte' : ''}" aria-checked="${G.vigente}"${inerte ? ' aria-disabled="true"' : ''} aria-describedby="grafo-oculto" data-grafo-vigente title="${explica}"><span class="interruptor-pista" aria-hidden="true"><span class="interruptor-bola"></span></span><span>Lo que dura: solo lo vigente en ${esc(cuando)}</span>${inerte ? '<span class="interruptor-estado">· nada que ocultar</span>' : `<span class="interruptor-estado" aria-hidden="true">${G.vigente ? 'Sí' : 'No'}</span>`}</button>
+  const nota = !inerte && G.vigente ? BE.t('{k} {relaciones} de otras fechas {ocultas}', { k, relaciones: BE.t(k === 1 ? 'relación' : 'relaciones'), ocultas: BE.t(k === 1 ? 'oculta' : 'ocultas') }) : '';
+  return `<button type="button" role="switch" class="interruptor-grafo${inerte ? ' interruptor-grafo--inerte' : ''}" aria-checked="${G.vigente}"${inerte ? ' aria-disabled="true"' : ''} aria-describedby="grafo-oculto" data-grafo-vigente title="${explica}"><span class="interruptor-pista" aria-hidden="true"><span class="interruptor-bola"></span></span><span>${BE.t('Lo que dura: solo lo vigente en {cuando}', { cuando: esc(cuando) })}</span>${inerte ? `<span class="interruptor-estado">${BE.t('· nada que ocultar')}</span>` : `<span class="interruptor-estado" aria-hidden="true">${G.vigente ? BE.t('Sí') : BE.t('No')}</span>`}</button>
     <span class="grafo-oculto be-muted" id="grafo-oculto">${nota}</span>`;
 }
 /** Lo que se ve: sin los sectores ocultos (salvo con sinSectores) y, con «Solo lo vigente», sin lo de otras fechas. Los
@@ -482,14 +488,14 @@ const leyendaAbierta = () => { const vg = $('#vista-grafo'); return G.leyenda ??
 function leyendaHtml(visibles) {
   const clases = new Set([claseNodo(centro()), ...visibles.map((n) => claseNodo(n.sel))]);
   const colores = Object.entries(COLOR_TEXTO).filter(([k]) => clases.has(k))
-    .map(([k, t]) => `<span><i class="be-node be-node--${k} leyenda-nodo" aria-hidden="true"></i>${t}</span>`).join('');
+    .map(([k, t]) => `<span><i class="be-node be-node--${k} leyenda-nodo" aria-hidden="true"></i>${BE.t(t)}</span>`).join('');
   // Abierta si cabe; en una vista estrecha (tableta, móvil) se pliega en «Leyenda» para no tapar la lista. Lo que
   // elija la persona se respeta hasta cerrar el grafo.
   const abierta = leyendaAbierta();
-  return `<details class="grafo-leyenda" data-grafo-leyenda${abierta ? ' open' : ''}><summary>Leyenda: formas y líneas</summary>
+  return `<details class="grafo-leyenda" data-grafo-leyenda${abierta ? ' open' : ''}><summary>${BE.t('Leyenda: formas y líneas')}</summary>
       <div class="grafo-leyenda__filas">
-      <div class="grafo-leyenda__fila"><span class="be-caps">Formas</span>${colores}</div>
-      <div class="grafo-leyenda__fila"><span class="be-caps">Líneas</span><span><i class="lin lin--texto"></i>lo dice el texto</span><span><i class="lin lin--deducida"></i>deducido</span><span><i class="lin lin--incierta"></i>fecha o lugar inciertos</span><span><i class="lin lin--pasado"></i>ya pasó</span><span><i class="lin lin--futuro"></i>aún no ocurre</span></div></div></details>`;
+      <div class="grafo-leyenda__fila"><span class="be-caps">${BE.t('Formas')}</span>${colores}</div>
+      <div class="grafo-leyenda__fila"><span class="be-caps">${BE.t('Líneas')}</span><span><i class="lin lin--texto"></i>${BE.t('lo dice el texto')}</span><span><i class="lin lin--deducida"></i>${BE.t('deducido')}</span><span><i class="lin lin--incierta"></i>${BE.t('fecha o lugar inciertos')}</span><span><i class="lin lin--pasado"></i>${BE.t('ya pasó')}</span><span><i class="lin lin--futuro"></i>${BE.t('aún no ocurre')}</span></div></div></details>`;
 }
 
 const repintarGrafo = () => pintarGrafo(true);
@@ -553,9 +559,9 @@ function pintarGrafo(forzar) {
   if (foco && !v.contains(document.activeElement)) v.querySelector('.miga--actual')?.focus({ preventScroll: true });
 }
 /** Lo que dice un nodo bajo su palabra: cuándo es frente al cursor («3 meses antes»), o «ya pasó» / «aún no». */
-const whenText = (n) => n.when || (n.estado === 'pasado' ? 'ya pasó' : n.estado === 'futuro' ? 'aún no' : '');
+const whenText = (n) => n.when || (n.estado === 'pasado' ? BE.t('ya pasó') : n.estado === 'futuro' ? BE.t('aún no') : '');
 /** El nombre accesible de un nodo del lienzo: lo mismo que se ve. */
-const nodeAria = (n) => `${nombreDe(n.sel)}${PALABRA_TIPO[tipoDe(n.sel)] ? `, ${PALABRA_TIPO[tipoDe(n.sel)]}` : ''}: ${metaNodo(n)}. Pulsa para ver la relación; pulsa otra vez para ponerlo en el centro`;
+const nodeAria = (n) => `${nombreDe(n.sel)}${PALABRA_TIPO[tipoDe(n.sel)] ? `, ${BE.t(PALABRA_TIPO[tipoDe(n.sel)])}` : ''}: ${metaNodo(n)}. ${BE.t('Pulsa para ver la relación; pulsa otra vez para ponerlo en el centro')}`;
 /** Con la misma clave (los mismos nodos en el mismo sitio), solo cambian las palabras de tiempo: se escriben en los
     nodos, en su nombre accesible, en las filas de la lista, de «+N» y en la tarjeta abierta, y los nodos del último
     pintado pasan a ser los de ahora. Devuelve false si un nodo cambia de alto o crece: entonces hay que volver a
@@ -636,9 +642,9 @@ function ajustarLienzo(v) {
 const PLEGADOS = { Personas: ['persona', 'personas'], Lugares: ['lugar', 'lugares'], Hechos: ['hecho', 'hechos'], Cartas: ['carta', 'cartas'], Sucesos: ['suceso', 'sucesos'] };
 /** Lo plegado de Hechos se llama «sucesos» si todo lo que pliega son sucesos o paradas. */
 const palabraResto = (grupo) => (grupo === 'Hechos' && (G.restos[grupo] || []).length && G.restos[grupo].every((n) => n.event) ? 'Sucesos' : grupo);
-const textoResto = (grupo, n) => { const k = palabraResto(grupo); return PLEGADOS[k] ? `${n} ${PLEGADOS[k][n === 1 ? 0 : 1]} más` : `${n} más`; };
+const textoResto = (grupo, n) => { const k = palabraResto(grupo); return PLEGADOS[k] ? BE.t('{n} {palabra} más', { n, palabra: BE.t(PLEGADOS[k][n === 1 ? 0 : 1]) }) : BE.t('{n} más', { n }); };
 /** El rótulo de la burbuja. En un lienzo estrecho solo se ve la palabra («lugares»): el número ya va en el círculo. */
-const restoHtml = (grupo, n) => { const k = palabraResto(grupo); return PLEGADOS[k] ? `<span class="resto-num">${n} </span>${PLEGADOS[k][n === 1 ? 0 : 1]}<span class="resto-mas"> más</span>` : `${n} más`; };
+const restoHtml = (grupo, n) => { const k = palabraResto(grupo); return PLEGADOS[k] ? `<span class="resto-num">${n} </span>${BE.t(PLEGADOS[k][n === 1 ? 0 : 1])}<span class="resto-mas">${BE.t(' más')}</span>` : BE.t('{n} más', { n }); };
 const fuerteAhora = (n) => n.estado === 'ahora' && !!n.principal.fuerte;
 /** Lo que no se pliega mientras quepa en algún sitio: lo fuerte y vigente («está aquí ahora») y los sucesos más cercanos
     al cursor, que son los que dicen qué pasa ahora y qué pasó y pasará justo antes y después. */
@@ -665,10 +671,10 @@ function splitFar(todos) {
 function foldGroups(ns) {
   const tramo = (n) => n.window || n.principal.tr;
   const g = [
-    ['Ahora', ns.filter((n) => n.estado === 'ahora')],
-    ['Sin fecha', ns.filter((n) => n.estado === 'siempre' || ((n.estado === 'pasado' || n.estado === 'futuro') && !tramo(n)))],
-    ['Antes', ns.filter((n) => n.estado === 'pasado' && tramo(n)).sort((a, b) => tramo(b)[1] - tramo(a)[1] || tramo(b)[0] - tramo(a)[0])],
-    ['Después', ns.filter((n) => n.estado === 'futuro' && tramo(n)).sort((a, b) => tramo(a)[0] - tramo(b)[0] || tramo(a)[1] - tramo(b)[1])],
+    [BE.t('Ahora'), ns.filter((n) => n.estado === 'ahora')],
+    [BE.t('Sin fecha'), ns.filter((n) => n.estado === 'siempre' || ((n.estado === 'pasado' || n.estado === 'futuro') && !tramo(n)))],
+    [BE.t('Antes'), ns.filter((n) => n.estado === 'pasado' && tramo(n)).sort((a, b) => tramo(b)[1] - tramo(a)[1] || tramo(b)[0] - tramo(a)[0])],
+    [BE.t('Después'), ns.filter((n) => n.estado === 'futuro' && tramo(n)).sort((a, b) => tramo(a)[0] - tramo(b)[0] || tramo(a)[1] - tramo(b)[1])],
   ];
   return g.filter(([, xs]) => xs.length);
 }
@@ -690,7 +696,7 @@ function metaHtml(n) {
     const ref = refCorta(n.principal);
     return `<span class="be-gnode__meta">${esc(n.principal.verbo)}${ref ? `<span class="gnodo-ref"><span class="gnodo-sep"> · </span>${esc(ref)}</span>` : ''}</span>`;
   }
-  const otra = n.estado === 'pasado' ? 'ya pasó' : n.estado === 'futuro' ? 'aún no' : '';
+  const otra = n.estado === 'pasado' ? BE.t('ya pasó') : n.estado === 'futuro' ? BE.t('aún no') : '';
   // Con un suceso en el centro, o si la línea sale de un suceso o de una parada, dice en una palabra qué es
   // («presente», «habló», «estuvo aquí», «pasa por aquí»); debajo, cuándo es ese suceso frente al cursor, o si es de
   // otra fecha.
@@ -720,7 +726,7 @@ function lienzoHtml(id, visibles, todos) {
     if (!todos.length) continue;
     // Los sucesos lejanos del cursor van directos a «+N»; los cercanos, al lienzo como los demás (splitFar).
     const { ns, lejos } = splitFar(todos);
-    rotulos += `<span class="sector-rotulo be-caps" data-sector="${s.grupo}">${s.rotulo}</span>`;
+    rotulos += `<span class="sector-rotulo be-caps" data-sector="${s.grupo}">${BE.t(s.rotulo)}</span>`;
     G.restos[s.grupo] = [...ns.slice(MAX_SECTOR), ...lejos];
     for (const n of ns.slice(0, MAX_SECTOR)) {
       const i = G.enLienzo.push(n) - 1;
@@ -735,7 +741,7 @@ function lienzoHtml(id, visibles, todos) {
   const vacio = !visibles.length ? vacioHtml(id, todos) : '';
   return `<div class="be-graph grafo-lienzo" style="height:${alto}px;--ancho-suceso:${anchoSuceso}px">
     <svg aria-hidden="true"></svg>${rotulos}
-    <div class="be-gnode be-gnode--center gnodo-centro${isEvent(id) ? ' gnodo-centro--suceso' : ''}"><span class="be-node be-node--${claseNodo(id)} be-node--lg" aria-hidden="true">${esc(inicial(id))}</span><span class="be-gnode__label">${esc(nombreDe(id))}</span><span class="be-gnode__meta">${aqui ? `${aqui.parada ? 'en' : 'saliendo de'} ${esc(nombreDe(aqui.sel))}` : esc(fmtCursor(E.t))}</span></div>
+    <div class="be-gnode be-gnode--center gnodo-centro${isEvent(id) ? ' gnodo-centro--suceso' : ''}"><span class="be-node be-node--${claseNodo(id)} be-node--lg" aria-hidden="true">${esc(inicial(id))}</span><span class="be-gnode__label">${esc(nombreDe(id))}</span><span class="be-gnode__meta">${aqui ? BE.t(aqui.parada ? 'en {lugar}' : 'saliendo de {lugar}', { lugar: esc(nombreDe(aqui.sel)) }) : esc(fmtCursor(E.t))}</span></div>
     ${nodosHtml}${burbujas}${vacio}</div>`;
 }
 /** Coloca el radial sin solapes (propuesta 11). Una pasada mide la caja de cada nodo (círculo, nombre y meta) y los
@@ -892,7 +898,7 @@ function colocarLienzo(v) {
     const n = G.restos[g].length;
     b.querySelector('.burbuja').textContent = `+${n}`;
     b.querySelector('.be-gnode__label').innerHTML = restoHtml(g, n);
-    b.setAttribute('aria-label', `${textoResto(g, n)}: pulsa para ver la lista`);
+    b.setAttribute('aria-label', BE.t('{textoResto}: pulsa para ver la lista', { textoResto: textoResto(g, n) }));
     // Se midió con el número más alto posible; con el de verdad solo encoge, en su sitio.
     soltar(sitio);
     tam.set(b, medida(b));
@@ -932,7 +938,7 @@ function colocarLienzo(v) {
       const n = G.restos[g].length;
       b.el.querySelector('.burbuja').textContent = `+${n}`;
       b.el.querySelector('.be-gnode__label').innerHTML = restoHtml(g, n);
-      b.el.setAttribute('aria-label', `${textoResto(g, n)}: pulsa para ver la lista`);
+      b.el.setAttribute('aria-label', BE.t('{textoResto}: pulsa para ver la lista', { textoResto: textoResto(g, n) }));
       const k0 = (anguloDe(x, u.px, u.py) - x.a0) / (x.arco || 1);
       puesto = ponerRotulo(x, r, [k0, ...K, ...K_MAS], 0.2);
     }
@@ -957,8 +963,8 @@ function vacioHtml(id, todos) {
   const tramo = (n) => n.window || n.principal.tr;
   const antes = todos.filter((n) => n.estado === 'pasado' && tramo(n)).map((n) => tramo(n)[1]).sort((a, b) => b - a)[0];
   const despues = todos.filter((n) => n.estado === 'futuro' && tramo(n)).map((n) => tramo(n)[0]).sort((a, b) => a - b)[0];
-  return `<div class="grafo-vacio be-card"><div class="be-card__pad"><p><b>En ${esc(fmtCursor(E.t))} no sabemos nada de ${esc(nombreDe(id))}.</b></p>
-    <div class="fila-chips">${antes != null && Number.isFinite(antes) ? `<button type="button" class="be-chip" data-grafo-ir="${antes - 0.05}">‹ Lo anterior (${esc(fmtAnio(Math.floor(antes - 0.05)))})</button>` : ''}${despues != null && Number.isFinite(despues) ? `<button type="button" class="be-chip" data-grafo-ir="${despues + 0.01}">Lo siguiente (${esc(fmtAnio(Math.floor(despues)))}) ›</button>` : ''}${!G.vigente ? '' : '<button type="button" class="be-chip" data-grafo-vigente>Ver todas las fechas</button>'}</div></div></div>`;
+  return `<div class="grafo-vacio be-card"><div class="be-card__pad"><p><b>${BE.t('En {fecha} no sabemos nada de {nombre}.', { fecha: esc(fmtCursor(E.t)), nombre: esc(nombreDe(id)) })}</b></p>
+    <div class="fila-chips">${antes != null && Number.isFinite(antes) ? `<button type="button" class="be-chip" data-grafo-ir="${antes - 0.05}">${BE.t('‹ Lo anterior ({fecha})', { fecha: esc(fmtAnio(Math.floor(antes - 0.05))) })}</button>` : ''}${despues != null && Number.isFinite(despues) ? `<button type="button" class="be-chip" data-grafo-ir="${despues + 0.01}">${BE.t('Lo siguiente ({fecha}) ›', { fecha: esc(fmtAnio(Math.floor(despues))) })}</button>` : ''}${!G.vigente ? '' : `<button type="button" class="be-chip" data-grafo-vigente>${BE.t('Ver todas las fechas')}</button>`}</div></div></div>`;
 }
 function listaHtml(visibles, todos) {
   if (!visibles.length) return `<div class="grafo-lista">${vacioHtml(centro(), todos)}</div>`;
@@ -971,11 +977,11 @@ function listaHtml(visibles, todos) {
     const { ns, lejos } = splitFar(todos);
     const fila = (n) => {
       const cuando = whenText(n);
-      return `<li class="lista-fila lista-fila--${n.estado}${n.event ? ' lista-fila--suceso' : ''}"><button type="button" class="enlace-texto lista-nombre" data-grafo-centro="${esc(n.sel)}" title="Ponerlo en el centro">${esc(nombreDe(n.sel))}</button>${cuando ? `<span class="lista-cuando">${esc(cuando)}</span>` : ''}
-          ${n.aristas.slice(0, 3).map((a) => `<span class="lista-arista ${claseArista(a, a.estadoT)}"><span class="lista-que"><span class="lista-verbo">${esc(a.word || a.verbo)}</span>${a.word && a.word !== a.verbo ? `&nbsp;· <span class="lista-suceso">${esc(a.verbo)}</span>` : ''}&nbsp;· <span class="lista-fecha">${esc(a.tr ? BE.textoFechaArista(a) : 'sin fecha')}</span>${a.deducido ? '&nbsp;· <span class="etiqueta-deducido">deducido</span>' : ''}</span> ${BE.chipsCitas(a.ref || '')}${sinPasaje(a)}</span>`).join('')}</li>`;
+      return `<li class="lista-fila lista-fila--${n.estado}${n.event ? ' lista-fila--suceso' : ''}"><button type="button" class="enlace-texto lista-nombre" data-grafo-centro="${esc(n.sel)}" title="${BE.t('Ponerlo en el centro')}">${esc(nombreDe(n.sel))}</button>${cuando ? `<span class="lista-cuando">${esc(cuando)}</span>` : ''}
+          ${n.aristas.slice(0, 3).map((a) => `<span class="lista-arista ${claseArista(a, a.estadoT)}"><span class="lista-que"><span class="lista-verbo">${esc(a.word || a.verbo)}</span>${a.word && a.word !== a.verbo ? `&nbsp;· <span class="lista-suceso">${esc(a.verbo)}</span>` : ''}&nbsp;· <span class="lista-fecha">${esc(a.tr ? BE.textoFechaArista(a) : BE.t('sin fecha'))}</span>${a.deducido ? `&nbsp;· <span class="etiqueta-deducido">${BE.t('deducido')}</span>` : ''}</span> ${BE.chipsCitas(a.ref || '')}${sinPasaje(a)}</span>`).join('')}</li>`;
     };
-    const mas = lejos.length ? `<details class="lista-mas" data-grafo-lista-mas="${s.grupo}"${G.openFolds.has(s.grupo) ? ' open' : ''}><summary>${lejos.length} ${lejos.length === 1 ? 'suceso' : 'sucesos'} más, de otras fechas</summary>${foldGroupsHtml(lejos, fila, 'lista-mas__filas')}</details>` : '';
-    return `<section class="grafo-lista__sec"><h3 class="be-card__eyebrow"><span class="sector-punto sector-punto--${s.grupo.toLowerCase()}"></span>${s.rotulo} <b class="cuenta">${todos.length}</b></h3>
+    const mas = lejos.length ? `<details class="lista-mas" data-grafo-lista-mas="${s.grupo}"${G.openFolds.has(s.grupo) ? ' open' : ''}><summary>${BE.t('{n} {sucesos} más, de otras fechas', { n: lejos.length, sucesos: BE.t(lejos.length === 1 ? 'suceso' : 'sucesos') })}</summary>${foldGroupsHtml(lejos, fila, 'lista-mas__filas')}</details>` : '';
+    return `<section class="grafo-lista__sec"><h3 class="be-card__eyebrow"><span class="sector-punto sector-punto--${s.grupo.toLowerCase()}"></span>${BE.t(s.rotulo)} <b class="cuenta">${todos.length}</b></h3>
       <ul>${ns.map(fila).join('')}</ul>${mas}</section>`;
   }).join('')}</div></div>`;
 }
@@ -997,7 +1003,7 @@ function ponerTarjeta(html, ancla, fija) {
   t.innerHTML = html;
   t.hidden = false;
   t.classList.toggle('grafo-tarjeta--fija', !!fija);
-  if (fija) { t.setAttribute('role', 'group'); t.setAttribute('aria-label', `Detalle: ${ancla.querySelector('.be-gnode__label')?.textContent || ''}`); ancla.after(t); }
+  if (fija) { t.setAttribute('role', 'group'); t.setAttribute('aria-label', BE.t('Detalle: {texto}', { texto: ancla.querySelector('.be-gnode__label')?.textContent || '' })); ancla.after(t); }
   else { t.setAttribute('role', 'tooltip'); t.removeAttribute('aria-label'); }
   const vg = $('#vista-grafo'), v = vg.getBoundingClientRect(), a = ancla.getBoundingClientRect();
   const w = Math.min(320, v.width - 20);
@@ -1035,8 +1041,8 @@ function fijarNodo(i, ancla) {
   G.fija = null;
   const relacionar = CONECTABLES.has(tipoDe(centro())) && CONECTABLES.has(tipoDe(n.sel));
   $('#grafo-tarjeta')?.setAttribute('data-sel', n.sel);
-  const acciones = `<div class="grafo-tarjeta__acciones"><button type="button" class="be-btn be-btn--sm be-btn--primary" data-grafo-centro="${esc(n.sel)}">Poner en el centro</button>${relacionar ? `<button type="button" class="be-btn be-btn--sm" data-grafo-relacionar="${esc(n.sel)}">¿Cómo se relaciona con ${esc(nombreDe(n.sel))}?</button>` : ''}</div>`;
-  ponerTarjeta(htmlTarjeta(n, `${acciones}<p class="grafo-tarjeta__pista">Otro toque o Intro en el nodo lo pone en el centro.</p>`), ancla, true);
+  const acciones = `<div class="grafo-tarjeta__acciones"><button type="button" class="be-btn be-btn--sm be-btn--primary" data-grafo-centro="${esc(n.sel)}">${BE.t('Poner en el centro')}</button>${relacionar ? `<button type="button" class="be-btn be-btn--sm" data-grafo-relacionar="${esc(n.sel)}">${BE.t('¿Cómo se relaciona con {nombre}?', { nombre: esc(nombreDe(n.sel)) })}</button>` : ''}</div>`;
+  ponerTarjeta(htmlTarjeta(n, `${acciones}<p class="grafo-tarjeta__pista">${BE.t('Otro toque o Intro en el nodo lo pone en el centro.')}</p>`), ancla, true);
   marcarFija(`n${i}`, ancla);
   resaltarNodo(n);
 }
@@ -1140,7 +1146,7 @@ function red() {
       const tipo = a.sel.slice(0, a.sel.indexOf(':'));
       if (!['persona', 'lugar', 'carta'].includes(tipo)) continue;
       const x = `persona:${p.id}`;
-      const arista = { verbo: a.verbo, tr: a.tr, textoFecha: a.tr ? BE.textoFechaArista(a) : 'sin fecha', ref: a.ref, fuentes: a.fuentes, razon: a.razon, deducido: !!a.deducido || a.estado === 'pendiente', lugar: tipo === 'lugar', origen: a.origen, tipoRel: a.tipoRel };
+      const arista = { verbo: a.verbo, tr: a.tr, textoFecha: a.tr ? BE.textoFechaArista(a) : BE.t('sin fecha'), ref: a.ref, fuentes: a.fuentes, razon: a.razon, deducido: !!a.deducido || a.estado === 'pendiente', lugar: tipo === 'lugar', origen: a.origen, tipoRel: a.tipoRel };
       poner(x, a.sel, arista);
       if (tipo !== 'persona') poner(a.sel, x, { ...arista, inversa: true });
     }
@@ -1149,9 +1155,9 @@ function red() {
     const origenes = BE.origenesCarta ? BE.origenesCarta(c) : (c.escrita_en || []);
     for (const l of origenes) {
       if (!BE.L[l]) continue;
-      const a = { verbo: origenes.length > 1 ? 'quizá escrita en' : 'escrita en', tr: BE.tramoAbierto(c.fecha), textoFecha: c.fecha?.texto || BE.fechaCorta(c.fecha), ref: c.referencia, fuentes: c.fuentes, razon: c.razon, deducido: origenes.length > 1, lugar: false, origen: 'carta' };
+      const a = { verbo: BE.t(origenes.length > 1 ? 'quizá escrita en' : 'escrita en'), tr: BE.tramoAbierto(c.fecha), textoFecha: c.fecha?.texto || BE.fechaCorta(c.fecha), ref: c.referencia, fuentes: c.fuentes, razon: c.razon, deducido: origenes.length > 1, lugar: false, origen: 'carta' };
       poner(`carta:${c.id}`, `lugar:${l}`, a);
-      poner(`lugar:${l}`, `carta:${c.id}`, { ...a, verbo: 'allí se escribió', inversa: true });
+      poner(`lugar:${l}`, `carta:${c.id}`, { ...a, verbo: BE.t('allí se escribió'), inversa: true });
     }
   }
   RED = ady;
@@ -1248,11 +1254,11 @@ function caminos(a, b) {
   return HECHO.res;
 }
 function nombreCamino(c, i, todos) {
-  if (c.porLugar) return `Por un lugar · ${c.pasos.length} pasos · débil`;
+  if (c.porLugar) return BE.t('Por un lugar · {n} pasos · débil', { n: c.pasos.length });
   const corto = Math.min(...todos.map((x) => x.pasos.length));
   const fam = c.pasos.filter((p) => p.e.tipoRel === 'pariente').length >= Math.min(2, c.pasos.length);
-  const base = fam ? 'Por la familia' : c.pasos.length === corto ? 'El más corto' : `Camino ${i + 1}`;
-  return `${base} · ${c.pasos.length} ${c.pasos.length === 1 ? 'paso' : 'pasos'}${c.deducidos ? ` · ${c.deducidos} deducido${c.deducidos > 1 ? 's' : ''}` : ''}`;
+  const base = fam ? BE.t('Por la familia') : c.pasos.length === corto ? BE.t('El más corto') : BE.t('Camino {i}', { i: i + 1 });
+  return BE.t('{base} · {n} {pasos}{deducidos}', { base, n: c.pasos.length, pasos: BE.t(c.pasos.length === 1 ? 'paso' : 'pasos'), deducidos: c.deducidos ? BE.t(' · {n} {palabra}', { n: c.deducidos, palabra: BE.t(c.deducidos === 1 ? 'deducido' : 'deducidos') }) : '' });
 }
 /** Un paso en palabras. «discípulo de», «apóstol de» se leen enteros («Pablo, discípulo de Gamaliel»), no
     «Pablo → Gamaliel: discípulo de». */
@@ -1307,27 +1313,27 @@ function pintarConexion() {
   const vistos = C.caminos;
   if (C.camino >= vistos.length) C.camino = 0;
   const cam = vistos[C.camino];
-  const casilla = (lado, sel) => `<input class="casilla" id="conexion-${lado}" list="conexion-opciones" value="${esc(textoDeSel(sel))}" placeholder="persona o lugar" aria-label="${lado === 'a' ? 'Primer extremo' : 'Segundo extremo'}" autocomplete="off">`;
+  const casilla = (lado, sel) => `<input class="casilla" id="conexion-${lado}" list="conexion-opciones" value="${esc(textoDeSel(sel))}" placeholder="${BE.t('persona o lugar')}" aria-label="${lado === 'a' ? BE.t('Primer extremo') : BE.t('Segundo extremo')}" autocomplete="off">`;
   let cuerpo = '';
-  if (!listos) cuerpo = '<p class="be-muted conexion-pista">Escribe dos nombres: una persona y otra persona o un lugar. Prueba con «Loida» y «Pablo», o «Pedro» y «Babilonia».</p>';
+  if (!listos) cuerpo = `<p class="be-muted conexion-pista">${BE.t('Escribe dos nombres: una persona y otra persona o un lugar. Prueba con «Loida» y «Pablo», o «Pedro» y «Babilonia».')}</p>`;
   else if (!cam) cuerpo = sinCaminoHtml();
   else cuerpo = caminoHtml(cam, vistos);
   v.innerHTML = `<header class="vista-cab conexion-cab">
-      <div class="pregunta-fija"><span>¿Cómo se relaciona</span>${casilla('a', C.a)}<button type="button" class="be-btn be-btn--icon be-btn--sm be-btn--ghost" data-conexion-cambiar aria-label="Intercambiar los extremos" title="Intercambiar">⇄</button><span>con</span>${casilla('b', C.b)}<span>?</span></div>
-      <button type="button" class="be-btn be-btn--sm be-btn--ghost vista-cerrar" data-conexion-cerrar aria-label="Cerrar la conexión">Cerrar <span aria-hidden="true">×</span></button>
+      <div class="pregunta-fija"><span>${BE.t('¿Cómo se relaciona')}</span>${casilla('a', C.a)}<button type="button" class="be-btn be-btn--icon be-btn--sm be-btn--ghost" data-conexion-cambiar aria-label="${BE.t('Intercambiar los extremos')}" title="${BE.t('Intercambiar')}">⇄</button><span>${BE.t('con')}</span>${casilla('b', C.b)}<span>?</span></div>
+      <button type="button" class="be-btn be-btn--sm be-btn--ghost vista-cerrar" data-conexion-cerrar aria-label="${BE.t('Cerrar la conexión')}">${BE.t('Cerrar')} <span aria-hidden="true">×</span></button>
     </header>
     <div class="grafo-filtros">
-      <label class="interruptor"><input type="checkbox" data-conexion-opcion="deducciones" ${C.deducciones ? 'checked' : ''}> Incluir deducciones</label>
-      <label class="interruptor"><input type="checkbox" data-conexion-opcion="lugares" ${C.lugares ? 'checked' : ''}> Incluir lugares compartidos</label>
+      <label class="interruptor"><input type="checkbox" data-conexion-opcion="deducciones" ${C.deducciones ? 'checked' : ''}> ${BE.t('Incluir deducciones')}</label>
+      <label class="interruptor"><input type="checkbox" data-conexion-opcion="lugares" ${C.lugares ? 'checked' : ''}> ${BE.t('Incluir lugares compartidos')}</label>
       ${listos ? `<span class="be-muted">${cuentaCaminos(hallado)}</span>` : ''}
     </div>
     <div class="conexion-cuerpo">${cuerpo}</div>`;
 }
 /** Cuántos caminos hay, sin inventar: pasado el tope, «más de 300». */
 function cuentaCaminos({ total, cortado }) {
-  if (!total) return 'Ningún camino';
-  if (total === 1) return '1 camino';
-  return `${cortado ? `Más de ${TOPE}` : total} caminos${total > VISTOS ? `, los ${VISTOS} más sólidos a la vista` : ''}`;
+  if (!total) return BE.t('Ningún camino');
+  if (total === 1) return BE.t('1 camino');
+  return BE.t('{total} caminos{vistos}', { total: cortado ? BE.t('Más de {n}', { n: TOPE }) : total, vistos: total > VISTOS ? BE.t(', los {n} más sólidos a la vista', { n: VISTOS }) : '' });
 }
 function sinCaminoHtml() {
   const pa = BE.objetoSel(BE.parseSel(C.a)), pb = BE.objetoSel(BE.parseSel(C.b));
@@ -1335,10 +1341,10 @@ function sinCaminoHtml() {
   if (pa?.fecha && pb?.fecha) {
     const ta = BE.tramoAbierto(pa.fecha), tb = BE.tramoAbierto(pb.fecha);
     const hueco = Math.max(tb[0] - ta[1], ta[0] - tb[1]);
-    if (Number.isFinite(hueco) && hueco > 1) lejos = `<p>${esc(pa.nombre)} y ${esc(pb.nombre)} vivieron con unos ${Math.round(hueco)} años de diferencia.</p>`;
+    if (Number.isFinite(hueco) && hueco > 1) lejos = `<p>${BE.t('{a} y {b} vivieron con unos {n} años de diferencia.', { a: esc(pa.nombre), b: esc(pb.nombre), n: Math.round(hueco) })}</p>`;
   }
-  return `<div class="be-card"><div class="be-card__pad"><p><b>No encontramos relación entre ${esc(nombreDe(C.a))} y ${esc(nombreDe(C.b))}${C.deducciones ? '' : ' en lo que dice el texto'}.</b></p>${lejos}
-    <div class="fila-chips">${!C.deducciones ? '<button type="button" class="be-chip" data-conexion-activar="deducciones">Incluir deducciones</button>' : ''}${!C.lugares ? '<button type="button" class="be-chip" data-conexion-activar="lugares">Incluir lugares compartidos</button>' : ''}</div></div></div>`;
+  return `<div class="be-card"><div class="be-card__pad"><p><b>${BE.t('No encontramos relación entre {a} y {b}{enTexto}.', { a: esc(nombreDe(C.a)), b: esc(nombreDe(C.b)), enTexto: C.deducciones ? '' : BE.t(' en lo que dice el texto') })}</b></p>${lejos}
+    <div class="fila-chips">${!C.deducciones ? `<button type="button" class="be-chip" data-conexion-activar="deducciones">${BE.t('Incluir deducciones')}</button>` : ''}${!C.lugares ? `<button type="button" class="be-chip" data-conexion-activar="lugares">${BE.t('Incluir lugares compartidos')}</button>` : ''}</div></div></div>`;
 }
 function caminoHtml(cam, vistos) {
   const soloDeducido = cam.pasos.every((p) => p.e.deducido);
@@ -1354,17 +1360,17 @@ function caminoHtml(cam, vistos) {
     return `<button type="button" class="cadena-arista ${clase}${oculto ? ' cadena--plegada' : ''}" data-conexion-paso="${i - 1}"><span class="cadena-num">${i}</span><span class="cadena-verbo">${esc(p.e.verbo)}</span><span class="cadena-fecha">${esc(p.e.textoFecha)}</span></button>${oculto ? '' : nodo}`;
   }).join('');
   const tarjetas = cam.pasos.map((p, i) => `<article class="be-card paso-tarjeta" id="paso-${i}"><div class="be-card__pad">
-      <div class="be-card__eyebrow">Paso ${i + 1} · ${p.e.deducido ? '<span class="etiqueta-deducido">deducido</span>' : p.e.lugar ? '<span class="etiqueta-incierto">lugar compartido</span>' : '<span class="etiqueta-texto">lo dice el texto</span>'}</div>
+      <div class="be-card__eyebrow">${BE.t('Paso {i}', { i: i + 1 })} · ${p.e.deducido ? `<span class="etiqueta-deducido">${BE.t('deducido')}</span>` : p.e.lugar ? `<span class="etiqueta-incierto">${BE.t('lugar compartido')}</span>` : `<span class="etiqueta-texto">${BE.t('lo dice el texto')}</span>`}</div>
       <h3 class="paso-titulo">${esc(textoPaso(p))}</h3>
       ${p.e.razon ? `<p class="be-card__body">${esc(p.e.razon)}</p>` : ''}
       <div class="fila-chips"><span class="be-chrono ${p.e.tr ? 'be-chrono--tnm' : 'be-chrono--approx'}">${esc(p.e.textoFecha)}</span>${BE.chipsCitas(p.e.ref || '')}</div>
-      ${p.otras > 0 ? `<p class="be-muted">Hay ${p.otras} ${p.otras === 1 ? 'otra conexión' : 'otras conexiones'} entre los dos: están en el grafo.</p>` : ''}
+      ${p.otras > 0 ? `<p class="be-muted">${BE.t('Hay {n} {otra} entre los dos: están en el grafo.', { n: p.otras, otra: BE.t(p.otras === 1 ? 'otra conexión' : 'otras conexiones') })}</p>` : ''}
     </div><div class="be-card__foot">${BE.fuentesHtml ? BE.fuentesHtml(p.e.fuentes) : ''}</div></article>`).join('');
-  return `${soloDeducido ? '<div class="be-note be-note--warn">Este camino depende de una deducción: ninguna fuente lo dice de forma directa.</div>' : ''}
+  return `${soloDeducido ? `<div class="be-note be-note--warn">${BE.t('Este camino depende de una deducción: ninguna fuente lo dice de forma directa.')}</div>` : ''}
     <div class="be-tabs pestanas-camino" role="tablist">${pestanas}</div>
-    <div class="cadena" aria-label="Camino">${cadena}${largo ? '<button type="button" class="be-chip cadena-desplegar" data-conexion-desplegar>… ver todos los pasos …</button>' : ''}</div>
-    <div class="be-note en-una-frase"><b>En una frase.</b> ${esc(fraseCamino(cam))}</div>
-    <div class="fila-chips acciones-camino"><button type="button" class="be-btn be-btn--sm" data-conexion-recorrer>Recorrer el camino en la línea de tiempo</button><button type="button" class="be-btn be-btn--sm be-btn--ghost" data-conexion-grafo>Abrir en el grafo</button><button type="button" class="be-btn be-btn--sm be-btn--ghost" data-conexion-copiar>Copiar enlace</button></div>
+    <div class="cadena" aria-label="${BE.t('Camino')}">${cadena}${largo ? `<button type="button" class="be-chip cadena-desplegar" data-conexion-desplegar>${BE.t('… ver todos los pasos …')}</button>` : ''}</div>
+    <div class="be-note en-una-frase"><b>${BE.t('En una frase.')}</b> ${esc(fraseCamino(cam))}</div>
+    <div class="fila-chips acciones-camino"><button type="button" class="be-btn be-btn--sm" data-conexion-recorrer>${BE.t('Recorrer el camino en la línea de tiempo')}</button><button type="button" class="be-btn be-btn--sm be-btn--ghost" data-conexion-grafo>${BE.t('Abrir en el grafo')}</button><button type="button" class="be-btn be-btn--sm be-btn--ghost" data-conexion-copiar>${BE.t('Copiar enlace')}</button></div>
     <div class="pasos">${tarjetas}</div>`;
 }
 function abrirConexion(a, b, { desdeHash = false } = {}) {
@@ -1383,7 +1389,7 @@ function abrirConexion(a, b, { desdeHash = false } = {}) {
 function rellenarConexion(sel) {
   if (!conAbierta() || !sel || sel === C.a || sel === C.b) return false;
   if (!['persona', 'lugar', 'carta'].includes(tipoDe(sel))) {
-    BE.avisar('«¿Cómo se relaciona?» une personas, lugares y cartas: elige uno de ellos para cambiar la pregunta.');
+    BE.avisar(BE.t('«¿Cómo se relaciona?» une personas, lugares y cartas: elige uno de ellos para cambiar la pregunta.'));
     return false;
   }
   const lado = !C.a ? 'a' : !C.b ? 'b' : C.ultima;
@@ -1405,7 +1411,7 @@ function recorrerCamino() {
   if (!cam) return;
   clearTimeout(C.recorrer);
   const pasos = cam.pasos.map((p, i) => ({ p, i })).filter(({ p }) => p.e.tr && Number.isFinite(p.e.tr[0]));
-  if (!pasos.length) { BE.avisar('Ningún paso de este camino tiene fecha.'); return; }
+  if (!pasos.length) { BE.avisar(BE.t('Ningún paso de este camino tiene fecha.')); return; }
   pasos.sort((x, y) => x.p.e.tr[0] - y.p.e.tr[0]);
   let k = 0;
   const uno = () => {
@@ -1513,7 +1519,7 @@ function iniciar() {
     }
     if (t.closest('[data-conexion-copiar]')) {
       BE.guardarHash();
-      setTimeout(async () => { try { await navigator.clipboard.writeText(location.href); BE.avisar('Enlace copiado: abre esta misma conexión.'); } catch { BE.avisar('Copia la dirección de la barra del navegador.'); } }, 300);
+      setTimeout(async () => { try { await navigator.clipboard.writeText(location.href); BE.avisar(BE.t('Enlace copiado: abre esta misma conexión.')); } catch { BE.avisar(BE.t('Copia la dirección de la barra del navegador.')); } }, 300);
     }
   });
   vc.addEventListener('change', (e) => {
@@ -1521,7 +1527,7 @@ function iniciar() {
     if (t.matches('[data-conexion-opcion]')) { C[t.dataset.conexionOpcion] = t.checked; C.camino = 0; pintarConexion(); return; }
     if (t.matches('.casilla')) {
       const sel = selDeTexto(t.value);
-      if (!sel) { if (t.value.trim()) BE.avisar(`No sé a quién te refieres con «${t.value.trim()}»: elige un nombre de la lista.`); return; }
+      if (!sel) { if (t.value.trim()) BE.avisar(BE.t('No sé a quién te refieres con «{texto}»: elige un nombre de la lista.', { texto: t.value.trim() })); return; }
       if (t.id === 'conexion-a') C.a = sel; else C.b = sel;
       C.camino = 0; pintarConexion(); BE.guardarHash();
       if (!C.b) $('#conexion-b')?.focus();

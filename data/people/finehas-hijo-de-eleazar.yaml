@@ -3,6 +3,8 @@ id: finehas-hijo-de-eleazar
 name: Finehás
 names:
 - name: Finehás
+  zh:
+    name: 非尼哈
 perspicacia: 1200003472#1
 summary: Sacerdote, hijo de Eleazar y nieto de Aarón. En las llanuras de Moab paró el azote que castigaba el culto a Baal
   de Peor, y Dios pactó que el sacerdocio seguiría en su linaje. Más tarde fue sumo sacerdote.
@@ -24,12 +26,21 @@ links:
 - title: 'Perspicacia: «Finehás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Fineh%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“非尼哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%9E%E5%B0%BC%E5%93%88/
 - title: Salmo 106 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/106/
   type: bible
+  zh:
+    title: 诗篇 106（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/106/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: aaron
@@ -43,6 +54,8 @@ relations:
   reason: 'Perspicacia «Finehás», núm. 1: era hijo de Eleazar y, por él, nieto de Aarón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“非尼哈”第1条：他是以利亚撒的儿子，因此是亚伦的孙子。
 - type: kin
   person: eleazar-hijo-de-aaron
   word: father
@@ -61,6 +74,8 @@ relations:
   reason: 'Éx 6:25: hijo de Eleazar.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 出6:25：他是以利亚撒的儿子。
 - type: kin
   person: putiel
   word: grandfather
@@ -71,6 +86,8 @@ relations:
   reason: 'Éx 6:25: su madre era una de las hijas de Putiel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:25：他的母亲是普铁的女儿之一。
 - type: succeeds
   person: eleazar-hijo-de-aaron
   office: high_priest
@@ -84,6 +101,8 @@ relations:
     20:27, 28 lo muestra en el cargo.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以利亚撒”第1条和“非尼哈”第1条：埋葬父亲后（书24:33），他做了大祭司；士20:27、28说他在任上。
 - type: holds_office
   office: leader
   inferred: false
@@ -92,8 +111,18 @@ relations:
   reason: '1Cr 9:20: en el pasado fue el líder de los porteros coreítas, y Jehová estuvo con él.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:20：他以前是可拉后裔守门人的首领，耶和华与他同在。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - finehas-hijo-de-eli
 - finehas-levita
+
+zh:
+  disambiguation: 亚伦的孙子非尼哈；不是祭司以利的儿子，也不是利未人非尼哈（他的儿子以利亚撒在以斯拉时代供职）。
+  name: 非尼哈
+  reason: 《洞悉圣经》“非尼哈”第1条，第1、2段；诗106:30、31说他的行动算为他的义。
+  summary: 祭司，以利亚撒的儿子、亚伦的孙子。在摩押平原，他制止了因拜毗珥的巴力而来的瘟疫，上帝应许祭司职分留在他的后代中。后来他做了大祭司。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: hogla
 name: Hoglá
 names:
 - name: Hoglá
+  zh:
+    name: 曷拉
 perspicacia: '1200002053'
 summary: Tercera en la lista de las hijas de Zelofehad, manasita. Heredó con sus hermanas la parte de su padre y debía casarse
   dentro de su tribu.
@@ -17,15 +19,27 @@ links:
 - title: 'Perspicacia: «Hoglá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hogl%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“荷拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8D%B7%E6%8B%89/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 - title: Números 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/27/
   type: bible
+  zh:
+    title: 民数记 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/27/
 - title: Números 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/36/
   type: bible
+  zh:
+    title: 民数记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/36/
 relations:
 - type: kin
   person: zelofehad
@@ -40,5 +54,14 @@ relations:
   reason: Nú 26:33 la nombra entre las hijas de Zelofehad.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:33把她列在西罗非哈的女儿之中。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 曷拉
+  reason: 《洞悉圣经》“曷拉”；民26:33。
+  summary: 西罗非哈的女儿中名单里的第三个，属玛拿西。她和姐妹们一起继承了父亲的产业，必须在本支派内出嫁。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: eliezer-descendiente-de-harim
 name: Eliezer
 names:
 - name: Eliezer
+  zh:
+    name: 以利以谢
 perspicacia: 1200001304#10
 summary: Israelita de los hijos de Harim. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Eliezer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliezer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BB%A5%E8%B0%A2/
 relations:
 - type: kin
   person: harim-cabeza-de-familia
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:31把他列在哈琳的儿子当中；《洞悉圣经》“以利以谢”第10条。
 checked_on: '2026-10-13'
 status: verified
 disambiguation: El de los hijos de Harim de Esd 10:31; no los demás Eliezer que registra Perspicacia.
@@ -39,3 +46,11 @@ distinct_from:
 - eliezer-hijo-de-zicri
 - eliezer-levita-de-tiempos-de-esdras
 - eliezer-trompetista
+
+zh:
+  disambiguation: 拉10:31哈琳后代中的以利以谢；不是《洞悉圣经》记录的其他以利以谢。
+  name: 以利以谢
+  reason: 《洞悉圣经》“以利以谢”第10条；拉10:31、44。
+  summary: 哈琳后代中的以色列人。他娶了外邦女子，以斯拉纠正这些婚姻时（公元前468-467年），他和儿子们一起把妻子打发走了。
+  checked_on: '2026-11-27'
+  status: pending

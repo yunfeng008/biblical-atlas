@@ -3,6 +3,8 @@ id: hanan-segundo-cabeza-del-pueblo
 name: Hanán
 names:
 - name: Hanán
+  zh:
+    name: 哈难
 perspicacia: 1200001850#9
 summary: El segundo jefe del pueblo llamado Hanán en la lista de la promesa de 455 a.e.c.; la selló él o un descendiente.
 reason: Perspicacia «Hanán», núm. 9; Ne 10:26.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Hanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Han%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%8D%97/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -26,3 +31,11 @@ distinct_from:
 - hanan-levita-que-explico-la-ley
 - hanan-netineo
 disambiguation: Hanán, segundo de los dos jefes del pueblo Hanán de Ne 10 (v. 26) (Perspicacia «Hanán», núm. 9).
+
+zh:
+  disambiguation: 哈难，尼10章两位百姓首领哈难中的第二位（第26节）（《洞悉圣经》“哈难”第9条）。
+  name: 哈难
+  reason: 《洞悉圣经》“哈难”第9条；尼10:26。
+  summary: 公元前455年约定名单上第二位叫哈难的百姓首领；是他本人或一位后代签了约。
+  checked_on: '2026-11-27'
+  status: pending

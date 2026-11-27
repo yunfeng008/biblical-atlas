@@ -2,6 +2,9 @@
 id: jehova-reparte-el-servicio-de-los-levitas
 title: Jehová reparte entre los levitas el transporte del tabernáculo
 date:
+  zh:
+    text: '公元前1512年西弗月（以珥月）'
+    note: '《民数记》从出埃及后第二年西弗月1日开始（民1:1），营在20日出发（民10:11）。《洞悉圣经》只认为民7:1-88和9:1-15不在叙述次序里；日子不知道。'
   from: -1511
   to: -1511
   precision: month
@@ -43,8 +46,21 @@ links:
 - title: Números 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/4/
   type: bible
+  zh:
+    title: '民数记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/4/'
 - title: 'Perspicacia: «Levitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Levitas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利未人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%9C%AA%E4%BA%BA/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华把搬运圣幕的工作分给利未人'
+  summary: '耶和华告诉摩西和亚伦，祭司要包好什么，哥辖人、革顺人和米拉利人在营起行时要搬什么。以利亚撒看管圣所；以他玛管理革顺人和米拉利人。'
+  reason: '民4:1-33。《洞悉圣经》“利未人”总结了搬运的分工；“以利亚撒”第1条和“以他玛”解释各自的监督。月份是按书卷的次序推断的。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,9 +3,14 @@ id: silo
 name: Siló
 names:
 - name: Siló
+  zh:
+    name: '示罗'
 - name: Khirbet Seilun (Shillo)
   modern: true
   note: Ruinas con las que Perspicacia suele identificar la ciudad, unos 15 km al norte-nordeste de Betel.
+  zh:
+    name: '基尔贝特塞伦（示罗）'
+    note: '《洞悉圣经》通常用来指认该城的废墟，在伯特利北面偏东约15公里。'
 type: city
 lat: 32.055703
 lon: 35.289536
@@ -36,16 +41,32 @@ links:
 - title: 'Perspicacia: «Siló»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sil%C3%B3/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“示罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%BD%97/'
 - title: 1 Samuel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/4/
   type: bible
+  zh:
+    title: '撒母耳记上 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/4/'
 history:
 - date: '2026-10-12'
   change: El resumen añade que Jehová dejó Siló cuando el Arca no volvió, y que Jeremías usó ese abandono como aviso para
     el templo de Jerusalén (Jer 7:12, 14; Perspicacia «Siló», núm. 2, párr. 8).
   source: jeremias-7
+  zh:
+    change: '摘要补充说，耶和华在约柜未归回时离弃了示罗，耶利米以这离弃作为对耶路撒冷圣殿的警告（耶7:12, 14；《洞悉圣经》“示罗”第2条，第8段）。'
 - date: '2026-10-12'
   change: La razón cita Jer 7:12, 14, de donde sale el aviso del resumen.
   source: jeremias-7
+  zh:
+    change: '理由引用了耶利米书7:12、14，摘要中的警告即出自那里。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '示罗'
+  summary: '以法莲的一座城，在伯特利以北。从约书亚的日子起，会幕设在那里，分地也是在那里完成的。约柜落入非利士人手中后，耶和华离开了那里，没有再回来；耶利米以此城作为对圣殿的警告。'
+  reason: '《洞悉圣经》“示罗”，第2条，第5、6、8段；书18:1，撒上4:3、4，耶7:12、14。OpenBible：仅取该点。'
+  checked_on: '2026-11-27'
+  status: pending

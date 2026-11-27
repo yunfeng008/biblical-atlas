@@ -3,6 +3,8 @@ id: naham
 name: Náham
 names:
 - name: Náham
+  zh:
+    name: 拿哈
 perspicacia: '1200003164'
 summary: 'Judaíta, cuñado de Hodías: la esposa de Hodías era su hermana.'
 reason: Perspicacia «Náham»; 1Cr 4:19.
@@ -13,6 +15,16 @@ links:
 - title: 'Perspicacia: «Náham»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%A1ham/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿含”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%90%AB/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 拿哈
+  reason: 《洞悉圣经》“拿哈”；代上4:19。
+  summary: 犹大人，是何第雅的姐夫：何第雅的妻子是他的姐妹。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: besodeya
 name: Besodeya
 names:
 - name: Besodeya
+  zh:
+    name: 比所玳
 perspicacia: '1200000662'
 summary: Su hijo Mesulam trabajó con Joiadá en la Puerta de la Ciudad Vieja, en la obra de la muralla de 455 a.e.c.
 reason: Perspicacia «Besodeya»; Ne 3:6.
@@ -13,5 +15,15 @@ links:
 - title: 'Perspicacia: «Besodeya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Besodeya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比所玳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%89%80%E7%8E%B3/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 比所玳
+  reason: 《洞悉圣经》“比所玳”；尼3:6。
+  summary: 他的儿子米书兰和耶何耶大一起修补古城门，时值公元前455年修城墙的工程。
+  checked_on: '2026-11-27'
+  status: pending

@@ -36,13 +36,28 @@ links:
 - title: Números 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/14/
   type: bible
+  zh:
+    title: '民数记 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/14/'
 - title: 'Perspicacia: «Hormá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Horm%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“何珥玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E7%8F%A5%E7%8E%9B/'
 history:
 - date: '2026-09-29'
   change: Dt 1:44 llama amorreos a los atacantes y dice que dispersaron a Israel en Seír; Perspicacia «Amorreo» y «Hormá»
     lo explican. Se añade Seír a los lugares.
   source: deuteronomio-1
+  zh:
+    change: '申1:44称进攻者为亚摩利人，说他们把以色列人赶散到西珥；《洞悉圣经》“亚摩利人”和“何珥玛”对此有解释。把西珥加到地点里。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人擅自进攻，被打败到何珥玛'
+  summary: '违背耶和华的命令，以色列人清早上了山，没有约柜也没有摩西。亚玛力人和迦南人，就是申1:44所说的亚摩利人，打败他们，把他们赶散到西珥，直到何珥玛。'
+  reason: '《洞悉圣经》“何珥玛”：这事发生在探子回来后不久，被打败的人回到加低斯（申1:45、46）。仗是在山上打的，经文没有提到山名，所以这件事没有把任何人定位在那里。'
+  checked_on: '2026-11-25'
+  status: pending

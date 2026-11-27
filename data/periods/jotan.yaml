@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 777-762 a.e.c.
+  zh:
+    text: '公元前777–762年'
 places:
 - jerusalen
 summary: Dieciséis años en Jerusalén; profetizaban Isaías, Oseas y Miqueas.
@@ -23,3 +25,10 @@ sources:
 search: Jotán rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '约坦在犹大作王'
+  summary: '在耶路撒冷作王十六年；以赛亚、何西阿和弥迦传道。'
+  reason: '日期出自附表A6-B；本王在位到继任者登基为止。在位年数见王下15章。'
+  search: '约坦 王'
+  checked_on: '2026-11-27'
+  status: pending

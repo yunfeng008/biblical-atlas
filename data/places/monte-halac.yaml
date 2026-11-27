@@ -3,8 +3,13 @@ id: monte-halac
 name: Monte Halac
 names:
 - name: Monte Halac
+  zh:
+    name: 哈拉克山
 - name: Halaq
   note: Grafía de Perspicacia.
+  zh:
+    name: 哈拉克
+    note: 《洞悉圣经》的拼法。
 type: mountain
 lat: 30.9144
 lon: 34.8287
@@ -24,8 +29,20 @@ links:
 - title: 'Perspicacia: «Halaq, Monte»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Halaq-Monte/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拉克山”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%89%E5%85%8B%E5%B1%B1/
 - title: Josué 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/11/
   type: bible
+  zh:
+    title: 约书亚记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/11/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 哈拉克山
+  reason: 《洞悉圣经》“哈拉克山”：一般认为就是杰贝勒·哈拉克，在从别是巴下到亚拉巴的路边；书11:17；12:7。OpenBible：只取这个点。
+  summary: 南方的一座山，标明约书亚征服之地的南界，朝着西珥。巴力·迦得标明北界。
+  checked_on: '2026-11-25'
+  status: pending

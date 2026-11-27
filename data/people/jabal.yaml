@@ -3,6 +3,8 @@ id: jabal
 name: Jabal
 names:
 - name: Jabal
+  zh:
+    name: 雅八
 perspicacia: '1200002267'
 summary: Hijo de Lamec y Adá, de la línea de Caín. Empezó el modo de vida de quienes crían ganado y viven en tiendas que trasladan;
   no fue el primer pastor, porque antes lo había sido Abel.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Jabal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jabal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅伯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E4%BC%AF/
 - title: Génesis 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/4/
   type: bible
+  zh:
+    title: 创世记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/4/
 relations:
 - type: kin
   person: lamec-hijo-de-metusael
@@ -27,6 +35,8 @@ relations:
   reason: 'Gé 4:19, 20: hijo de Lamec y de su esposa Adá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创4:19、20：他是拉麦和妻子亚大的儿子。
 - type: kin
   person: ada-esposa-de-lamec
   word: mother
@@ -36,6 +46,8 @@ relations:
   reason: 'Gé 4:20: Adá dio a luz a Jabal.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创4:20：亚大生了雅八。
 - type: kin
   person: jubal
   word: brother
@@ -45,5 +57,14 @@ relations:
   reason: 'Gé 4:21: Jubal era su hermano.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创4:21：犹八是他的兄弟。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 雅八
+  reason: 《洞悉圣经》“雅八”；创4:20。
+  summary: 拉麦和亚大的儿子，出自该隐一系。他开创了养牲畜、住在可迁移的帐篷里的生活方式；他不是第一个牧人，因为亚伯在他之前就是牧人。
+  checked_on: '2026-11-27'
+  status: pending

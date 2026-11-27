@@ -3,6 +3,8 @@ id: juda-hijo-de-hasenua
 name: Judá
 names:
 - name: Judá
+  zh:
+    name: 犹大
 perspicacia: 1200002538#7
 summary: Benjamita, hijo de Hasenuá, que trabajaba en Jerusalén después del destierro como segundo al mando de la ciudad.
 reason: Perspicacia «Judá», núm. 7; Ne 11:9.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Judá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jud%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“犹大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7/
 relations:
 - type: kin
   person: hasenua-padre-de-juda
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 11:9: Judá, hijo de Hasenuá. Perspicacia «Hasenuá», núm. 2, lo da como padre o antecesor.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:9：犹大，哈西努的儿子。《洞悉圣经》“哈西努”第2条说他是父亲或先祖。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -32,6 +39,8 @@ relations:
   reason: 'Ne 11:9: era el segundo al mando en la ciudad.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:9：他是城里的第二把手。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -42,3 +51,11 @@ distinct_from:
 - juda-levita-de-zorobabel
 - juda-musico-de-la-procesion
 disambiguation: Judá, benjamita, segundo al mando en Jerusalén (Ne 11:9) (Perspicacia «Judá», núm. 7).
+
+zh:
+  name: 犹大
+  disambiguation: 犹大，便雅悯人，耶路撒冷的副长官（尼11:9）（《洞悉圣经》“犹大”第7条）。
+  summary: 便雅悯人，哈西努的儿子，被掳归回后在耶路撒冷作城的副长官。
+  reason: 《洞悉圣经》“犹大”第7条；尼11:9。
+  checked_on: '2026-11-27'
+  status: pending

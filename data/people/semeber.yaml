@@ -3,6 +3,8 @@ id: semeber
 name: Seméber
 names:
 - name: Seméber
+  zh:
+    name: 示米伯
 perspicacia: '1200004002'
 summary: Rey de Zeboyim que se unió a los reyes de Sodoma, Gomorra, Admá y Bela contra Kedorlaomer y fue derrotado con ellos
   en el valle de Sidim.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Seméber»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sem%C3%A9ber/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“善以别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%96%84%E4%BB%A5%E5%88%AB/
 relations:
 - type: lived_in
   place: zeboyim
@@ -24,6 +29,8 @@ relations:
   reason: Gé 14:2 lo llama rey de Zeboyim.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:2称他为西遍王。
 - type: tie
   person: bera
   word: ally
@@ -33,5 +40,14 @@ relations:
   reason: 'Gé 14:3, 8: unió sus fuerzas a las del rey de Sodoma y los demás rebeldes.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:3、8：他和所多玛王及其他叛王联合。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 示米伯
+  reason: 《洞悉圣经》“示米伯”和“西遍”；创14:2、8-10。
+  summary: 西遍王，他和所多玛、蛾摩拉、押玛、比拉的王联合起来反抗基大老玛，在西订谷和他们一起被打败。
+  checked_on: '2026-11-27'
+  status: pending

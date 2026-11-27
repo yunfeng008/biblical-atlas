@@ -11,6 +11,8 @@ date:
   text: otoño de 29 e.c.
   detail:
     season: autumn
+  zh:
+    text: '公元29年秋天'
 narrative_order:
   series: a7
   order: 13
@@ -34,8 +36,21 @@ links:
 - title: Juan 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/1/
   type: bible
+  zh:
+    title: '约翰福音 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/1/'
 - title: 'Perspicacia: «Juan»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Juan/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约翰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%BF%B0/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '约翰在耶路撒冷来的人面前否认自己是基督'
+  summary: '法利赛人从耶路撒冷派祭司和利未人来，要约翰说出自己是谁。他回答说，他不是基督，不是以利亚，也不是那先知，只是赛40:3所说的声音，并预告有一位比他更大的要来。'
+  reason: '附录A7-B第3行：约旦河对岸的伯大尼，约1:15、19-51。《洞悉圣经》“约翰”第1条（第9段）把问话定在那里；发生在约1:29的前一天，那时耶稣从旷野回来（第12段）。'
+  checked_on: '2026-11-25'
+  status: pending

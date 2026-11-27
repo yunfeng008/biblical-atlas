@@ -2,6 +2,8 @@
 id: caida-de-babilonia
 title: Caída de Babilonia
 date:
+  zh:
+    text: '公元前539年，提斯利月16日（公历10月5日）'
   from: -538
   to: -538
   precision: day
@@ -43,18 +45,28 @@ links:
 - title: 'Perspicacia: «Belsasar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Belsasar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯沙撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E6%B2%99%E6%92%92/'
 - title: Daniel 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/5/
   type: bible
+  zh:
+    title: '但以理书 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/5/'
 history:
 - date: '2026-10-14'
   change: El banquete y la escritura en la pared (Da 5:1-29) pasan a su propio suceso, daniel-lee-la-escritura-en-la-pared;
     la caída se queda con Da 5:30, 31.
   source: daniel-5
+  zh:
+    change: '宴席和墙上的字（但5:1-29）归入其自己的事件 daniel-lee-la-escritura-en-la-pared；陷落保留但5:30、31。'
 - date: '2026-10-14'
   change: 'Entran Ciro y Darío el medo en people, sin estar en present: Ciro llegó a la ciudad 17 días después (Perspicacia
     «Ciro») y Da 5:31 solo dice que Darío recibió el reino.'
   source: it-ciro
+  zh:
+    change: '居鲁士和玛代人大利乌加进人物，但不在在场人物中：居鲁士17天后到达该城（《洞悉圣经》“居鲁士”），但5:31只说大利乌得了国。'
 present:
 - belsasar
 - daniel
@@ -63,3 +75,10 @@ narrative_order:
   order: 105030
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '巴比伦的陷落'
+  summary: '当伯沙撒设宴时，居鲁士的军队不战而取巴比伦。当夜但以理读了墙上的字，伯沙撒死了，玛代人大利乌得了国。'
+  reason: '《洞悉圣经》「伯沙撒」和「巴比伦」将其定在公历10月5日；「拿波尼度」和「居鲁士」定为提斯利月16日。研究3，第5段。居鲁士17天后进入，经文没有安排大利乌的位置：二者都不在在场人物中。'
+  checked_on: '2026-11-25'
+  status: pending

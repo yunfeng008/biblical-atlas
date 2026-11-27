@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: en el reinado de Saúl, antes de la unción de David)'
+  zh:
+    text: '公元前1117年至公元前1078年之间（叙事时间：扫罗作王期间，大卫受膏之前）'
 narrative_order:
   series: 1-samuel
   order: 15010
@@ -34,8 +36,21 @@ links:
 - title: 'Perspicacia: «Saúl»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sa%C3%BAl/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“扫罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%AB%E7%BD%97/'
 - title: 1 Samuel 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/15/
   type: bible
+  zh:
+    title: '撒母耳记上 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/15/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华拒绝扫罗作王'
+  summary: '耶和华告诉撒母耳，扫罗违背了他。在吉甲，扫罗把责任推给百姓；撒母耳告诉他，听从比献祭更好，耶和华拒绝了他。撕裂的外袍预示他要失去王国。'
+  reason: '《洞悉圣经》“吉甲”第1条说，拒绝就发生在那里（撒上15:12-28），“撒母耳”说这是他第二次责备扫罗。日期：扫罗从公元前1117年到公元前1078年作王（《洞悉圣经》“亚甲”）。'
+  checked_on: '2026-11-25'
+  status: pending

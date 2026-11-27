@@ -54,6 +54,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '三位天使在这里拜访他。'
+    reason: '创18:1说天使在幔利拜访他，创19:27说毁灭那天早上他还在那一带。日期见“三位天使在幔利拜访亚伯拉罕”事件。'
 - order: 2
   place: negueb
   reference: Gé 20:1
@@ -74,6 +77,9 @@ stops:
   - it-abimelec
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他住在加低斯和书珥之间。'
+    reason: '创20:1说他把营地搬到了南地。日期见“亚比米勒在基拉耳带走撒拉，又把她还给亚伯拉罕”事件。'
 - order: 3
   place: guerar
   reference: Gé 20:1-18
@@ -93,3 +99,12 @@ stops:
   - it-abimelec
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '基拉耳有两个候选地点，地图上没有标出。'
+    reason: '创20:1、2说他住在基拉耳，王在那里带走了撒拉。与上一站日期相同。'
+zh:
+  name: '亚伯拉罕迁到南地，住在基拉耳'
+  summary: '所多玛毁灭那年，亚伯拉罕离开幔利，住到南地，在加低斯和书珥之间。在基拉耳，他又说撒拉是他的妹妹，亚比米勒王把撒拉还给了他。'
+  reason: '创18:1和19:27说他还在幔利，创20:1说他搬到南地和基拉耳。《洞悉圣经》“亚比米勒”条把他在基拉耳的居住定在约公元前1919年。'
+  checked_on: '2026-11-25'
+  status: pending

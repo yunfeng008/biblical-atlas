@@ -3,19 +3,36 @@ id: jesus
 name: Jesús
 names:
 - name: Jesús
+  zh:
+    name: '耶稣'
 - name: Jesucristo
   note: Nombre con el título Cristo, «Ungido», que le corresponde desde su bautismo (Perspicacia).
+  zh:
+    name: '耶稣基督'
+    note: '名字加上基督这个称号，即“受膏者”，从他受浸起就属于他（《洞悉圣经》）。'
 - name: la Palabra
   note: Título que Juan da a Jesús (Jn 1:1, 14; Ap 19:13). Según la nota de estudio, lo llevó como portavoz de Dios en el
     cielo, en la tierra y tras volver al cielo.
+  zh:
+    name: '道'
+    note: '约翰给耶稣的称号（约1:1、14；启19:13）。按学习注释，他在天上、在地上和回到天上之后，都作上帝的代言人。'
 - name: Emmanuel
   note: Título profético de Is 7:14 y 8:8, «con nosotros está Dios», que Mt 1:23 aplica a Jesús (Perspicacia «Emmanuel»).
+  zh:
+    name: '以马内利'
+    note: '赛7:14和8:8的预言性称号，“上帝与我们同在”，太1:23把这称号用在耶稣身上（《洞悉圣经》“以马内利”）。'
 - name: Agente Principal
   note: 'Título que le dan Hch 3:15, 5:31 y Heb 2:10: según la nota de estudio, quien inicia la salvación y conduce a otros
     por ese camino.'
+  zh:
+    name: '生命的主'
+    note: '徒3:15、5:31和来2:10给他的称号：按学习注释，他是开创救恩、带领别人走这条路的人。'
 - name: Miguel
   note: Nombre del Hijo de Dios como arcángel, antes de nacer en la tierra y desde que volvió al cielo (Perspicacia «Miguel»,
     núm. 1; Da 10:13; 12:1; Jud 9).
+  zh:
+    name: '米迦勒'
+    note: '上帝的儿子作天使长时的名字，在地出生之前和回到天上之后都是如此（《洞悉圣经》“米迦勒”第1条；但10:13；12:1；犹9）。'
 date:
   from: 29
   to: 33
@@ -158,6 +175,8 @@ relations:
   reason: Lu 2:4-7; Perspicacia «Jesucristo» («Primeros años»).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路2:4-7；《洞悉圣经》“耶稣基督”（“早年”）。'
 - type: lived_in
   place: nazaret
   inferred: false
@@ -181,6 +200,8 @@ relations:
   reason: Mt 2:23 y Lu 2:51; Perspicacia «Nazaret» (párr. 2).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太2:23和路2:51；《洞悉圣经》“拿撒勒”（第2段）。'
 - type: lived_in
   place: capernaum
   inferred: false
@@ -193,6 +214,8 @@ relations:
   reason: Mt 4:13 dice que se fue a vivir allí y Mt 9:1 la llama «su ciudad»; Perspicacia «Capernaum» (párr. 5 y 7).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太4:13说他去住在那里，太9:1称那里为“他的城”；《洞悉圣经》“迦百农”（第5、7段）。'
 - type: kin
   person: maria-madre-de-jesus
   word: mother
@@ -212,6 +235,8 @@ relations:
   reason: 'Lu 2:7: María da a luz a su primer hijo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路2:7：玛利亚生下头胎儿子。'
 - type: kin
   person: jose-esposo-de-maria
   word: adoptive_father
@@ -229,6 +254,8 @@ relations:
     el hijo del carpintero (Mt 13:55).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“约瑟”第8条称他为养父。人们以为耶稣是约瑟的儿子（路3:23），称他为木匠的儿子（太13:55）。'
 - type: kin
   person: santiago-hermano-de-jesus
   word: half_brother
@@ -245,6 +272,8 @@ relations:
     hijo de José y María, medio hermano de Jesús.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:55把雅各列在他的兄弟当中，加1:19称雅各为主的兄弟。《洞悉圣经》“雅各”说他是约瑟和玛利亚的儿子，是耶稣同母异父的兄弟。'
 - type: kin
   person: juan-el-bautista
   word: relative
@@ -255,6 +284,8 @@ relations:
   reason: Lu 1:36 hace a Elisabet pariente de María; Perspicacia «Jesucristo» llama a Juan pariente de Jesús.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路1:36说以利沙伯是玛利亚的亲属；《洞悉圣经》“耶稣基督”称约翰为耶稣的亲属。'
 - type: appears_to
   person: pablo
   caption: se le aparece camino de Damasco
@@ -279,6 +310,10 @@ relations:
     a quienes se apareció. Perspicacia «Pablo» (párr. 5) lo narra.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    caption: '在大马士革路上向他显现'
+    inverse_caption: '在大马士革路上看见复活的他'
+    reason: '徒9:3-6和22:6-10记载路上的光和耶稣的声音；林前15:8，保罗把自己列在耶稣向其显现的人当中，是最后一位。《洞悉圣经》“保罗”（第5段）讲述这件事。'
 - type: appears_to
   person: ananias-de-damasco
   caption: le habla en una visión
@@ -299,6 +334,10 @@ relations:
     Jesús, el que se le apareció a Saulo en el camino.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    caption: '在异象中对他说话'
+    inverse_caption: '耶稣在异象中对他说话'
+    reason: '徒9:10-16，主在异象中对他说话，派他去找扫罗；9:17，亚拿尼亚说这位主就是耶稣，就是在路上向扫罗显现的那一位。'
 - type: appears_to
   person: santiago-hermano-de-jesus
   caption: se le aparece resucitado
@@ -311,6 +350,8 @@ relations:
     type: anchored
     chronology: tnm
     text: Entre el 17 de nisán y el 25 de iyar de 33 e.c.
+    zh:
+      text: '公元33年尼散月17日到以珥月25日之间'
   inferred: true
   sources:
   - 1-corintios-15
@@ -319,6 +360,10 @@ relations:
     que antes no creía en él.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    caption: '复活后向他显现'
+    inverse_caption: '看见复活的他'
+    reason: '林前15:7只说“雅各”；《洞悉圣经》“雅各”（第4部分第3段）认为就是这位同母异父的兄弟，他从前不信耶稣。'
 - type: appears_to
   person: esteban
   caption: se le muestra en una visión, de pie a la derecha de Dios
@@ -331,6 +376,10 @@ relations:
     en una visión, poco antes de que lo mataran.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    caption: '在异象中向他显现，站在上帝的右边'
+    inverse_caption: '在异象中看见他在天上'
+    reason: '徒7:55、56；《洞悉圣经》“司提反”说他是第一个说自己在异象中看见复活的耶稣在天上的人，那时他快被打死了。'
 - type: kin
   person: david
   word: ancestor
@@ -354,6 +403,8 @@ relations:
   reason: Mt 1:1 lo llama hijo de David; la nota explica que aquí hijo puede ser un descendiente.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '太1:1称他为大卫的子孙；注释解释说这里的儿子可以指后代。'
 - type: kin
   person: abrahan
   word: ancestor
@@ -365,6 +416,8 @@ relations:
   reason: 'Mt 1:1, 2 y 17: la genealogía empieza en Abrahán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太1:1、2、17：家谱从亚伯拉罕开始。'
 - type: lived_in
   place: belen
   inferred: true
@@ -375,6 +428,8 @@ relations:
     allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太2:11：占星家在伯利恒的一所房子里找到他；《洞悉圣经》“约瑟”第8条说那家人住在那里。'
 - type: lived_in
   place: egipto
   inferred: false
@@ -383,6 +438,8 @@ relations:
   reason: 'Mt 2:14, 15: vivió en Egipto con sus padres hasta la muerte de Herodes.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太2:14、15：他和父母住在埃及，直到希律去世。'
 - type: kin
   person: jose-hijo-de-jose
   word: half_brother
@@ -396,6 +453,8 @@ relations:
   reason: Mt 13:55 nombra a José entre sus hermanos; Perspicacia «José», núm. 9, lo llama medio hermano.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:55把约瑟列在他的兄弟当中；《洞悉圣经》“约瑟”第9条称他为同母异父的兄弟。'
 - type: kin
   person: simon-hijo-de-jose
   word: half_brother
@@ -409,6 +468,8 @@ relations:
   reason: Mt 13:55 nombra a Simón entre sus hermanos; Perspicacia «Simón», núm. 4, lo llama medio hermano menor.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:55把西门列在他的兄弟当中；《洞悉圣经》“西门”第4条称他为年幼的同母异父兄弟。'
 - type: kin
   person: judas-hermano-de-jesus
   word: half_brother
@@ -423,6 +484,8 @@ relations:
     Judas.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:55把犹大列在他的兄弟当中；《洞悉圣经》“犹大”第5条认为这位兄弟写了犹大书。'
 - type: died_in
   place: golgota
   inferred: false
@@ -435,6 +498,8 @@ relations:
   reason: 'Mt 27:33-50: lo clavaron en un madero en el Gólgota y allí murió.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太27:33-50：他们在各各他把他钉在木头上，他在那里死了。'
 - type: lived_in
   place: galilea
   inferred: false
@@ -444,6 +509,8 @@ relations:
   reason: 'Lu 23:5-7: lo acusan de haber empezado en Galilea; Pilato pregunta si es galileo y, al saberlo, lo manda a Herodes.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路23:5-7：他们控告他从加利利开始传道；彼拉多问他是不是加利利人，知道后把他送到希律那里。'
 - type: kin
   person: jese
   word: ancestor
@@ -456,6 +523,8 @@ relations:
     lo ven cumplido en Jesús, que mantiene viva esa línea.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '赛11:1、10预言耶西的枝条和根。《洞悉圣经》“耶西”和《圣经全部是受上帝感示的，都是有益的》第23卷第35段认为这在耶稣身上应验了，他使这条血脉延续下来。'
 - type: holds_office
   office: high_priest
   inferred: false
@@ -475,6 +544,8 @@ relations:
     al bautizarse, en 29; Perspicacia «Sumo sacerdote» lo pone a servir desde que entró en el cielo.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '来2:17；3:1；4:14；5:10；6:20；7:26；8:1；9:11和10:21称他为大祭司。1:9和5:5的注释说他在29年受浸时就被任命；《洞悉圣经》“大祭司”说他从进入天上起开始任职。'
 - type: kin
   person: juda-hijo-de-jacob
   word: ancestor
@@ -484,6 +555,8 @@ relations:
   reason: 'Heb 7:14: nuestro Señor desciende de Judá, una tribu de la que Moisés no habló para el sacerdocio.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '来7:14：我们的主出自犹大支派，摩西论到这个支派没有提祭司的事。'
 - type: appears_to
   person: juan-apostol
   caption: le habla en una visión
@@ -508,21 +581,35 @@ relations:
     En 22:16 dice «Yo, Jesús». El ángel del rollo pequeño, Jesús solo según el libro Apocalipsis, queda fuera.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    caption: '在异象中对他说话'
+    inverse_caption: '耶稣在异象中对他说话'
+    reason: '启1:10-20：在拔摩，约翰看见他在七个灯台中间得了荣耀，听见他说自己曾死过，现在活着。22:16说“我，耶稣”。小书卷的天使，只有《启示录》书认为那是耶稣，不包括在内。'
 links:
 - title: 'Perspicacia: «Jesucristo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jesucristo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶稣基督”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%A8%A3%E5%9F%BA%E7%9D%A3/'
 - title: Lucas 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/2/
   type: bible
+  zh:
+    title: '路加福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/路加福音/2/'
 perspicacia: '1200002451'
 history:
 - date: '2026-09-29'
   change: La razón de vivio_en capernaum citaba Mt 9:1 como «su propia ciudad»; la TNM de estudio dice «su ciudad».
+  zh:
+    change: '住在迦百农的 reason 原来引用太9:1说“他自己的城”；精读本说“他的城”。'
   source: mateo-9
 - date: '2026-10-14'
   change: Con el nombre Miguel (Perspicacia «Miguel», núm. 1) comparte nombre con los demás Miguel; la desambiguación los
     nombra, y también a Jesús Justo, que ya estaba en distinct_from.
+  zh:
+    change: '加上米迦勒这个名字（《洞悉圣经》“米迦勒”第1条），他就和其他米迦勒同名；辨析里提到他们，也提到早已列在排除名单里的耶稣·犹士都。'
   source: it-miguel
 disambiguation: Jesucristo, llamado Miguel en el cielo; no Jesús hijo de Eliezer, antepasado suyo en la genealogía de Lucas,
   ni Jesús Justo, ni ninguno de los demás Miguel.
@@ -541,3 +628,13 @@ distinct_from:
 - miguel-padre-de-setur
 - miguel-hijo-de-jehosafat
 - miguel-padre-de-zebadias
+zh:
+  name: '耶稣'
+  disambiguation: '耶稣基督，在天上称为米迦勒；不是路加家谱中他的祖先以利以谢的儿子耶稣，不是耶稣·犹士都，也不是其他的米迦勒。'
+  summary: '上帝的儿子，约在公元前2年10月生于伯利恒的玛利亚，在拿撒勒长大。公元29年秋天受浸，传道约三年半，主要在加利利，直到33年的逾越节。'
+  reason: '《洞悉圣经》“耶稣基督”（“他何时出生、传道多久”“早年”和“他受浸”几节）给出日期和地点；卡片的日期是他传道的时期。'
+  not_claimed:
+  - '耶稣生于12月25日：《洞悉圣经》排除这种说法，因为牧羊人夜里露宿在野地。'
+  - '确切的出生日期：资料说约在10月1日。'
+  checked_on: '2026-11-25'
+  status: pending

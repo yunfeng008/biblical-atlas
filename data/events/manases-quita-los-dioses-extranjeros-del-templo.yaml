@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 716 y 661 a.e.c. (tiempo narrativo: después de volver de Babilonia y antes de morir Manasés)'
+  zh:
+    text: '公元前716–661年之间（叙事时间：在从巴比伦回来之后、玛拿西去世之前）'
 narrative_order:
   series: 2-cronicas
   order: 33015
@@ -32,5 +34,15 @@ links:
 - title: 'Perspicacia: «Manasés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Manas%C3%A9s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“玛拿西”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8B%BF%E8%A5%BF/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '玛拿西除去圣殿里的外邦神像，重新事奉耶和华'
+  summary: '玛拿西把外邦的神像和偶像从圣殿里除去，把祭坛扔到城外，又在耶和华的坛上献祭。百姓虽然事奉耶和华，却仍在邱坛献祭。'
+  reason: '代下33:15-17；《洞悉圣经》“玛拿西”第4条第3段。祭坛在圣殿山和城里（33:15）。日期：在他从巴比伦回来之后、玛拿西在世时（附录A6-B表）。'
+  checked_on: '2026-11-25'
+  status: pending

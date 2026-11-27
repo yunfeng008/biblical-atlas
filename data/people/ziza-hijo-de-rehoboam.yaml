@@ -3,6 +3,8 @@ id: ziza-hijo-de-rehoboam
 name: Zizá
 names:
 - name: Zizá
+  zh:
+    name: 细撒
 perspicacia: 1200004752#1
 disambiguation: Zizá hijo de Rehoboam y Maacá (2Cr 11:20); no el simeonita hijo de Sifí ni el levita Ziná, al que también
   se llama Zizá.
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Zizá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ziz%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“齐撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BD%90%E6%92%92/
 relations:
 - type: kin
   person: rehoboam
@@ -30,6 +35,8 @@ relations:
   reason: '2Cr 11:20: hijo de Rehoboam.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:20：罗波安的儿子。
 - type: kin
   person: maaca-hija-de-uriel
   word: mother
@@ -40,6 +47,8 @@ relations:
   reason: '2Cr 11:20: Maacá tuvo con Rehoboam a Abías, Atái, Zizá y Selomit.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:20：玛迦给罗波安生了亚比雅、亚太、细撒和示罗密。
 - type: kin
   person: selomit-hijo-de-rehoboam
   word: brother
@@ -49,5 +58,15 @@ relations:
   reason: '2Cr 11:20: los dos están entre los hijos que Maacá dio a Rehoboam.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:20：两人都列在玛迦给罗波安生的儿子们当中。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 罗波安和玛迦的儿子细撒（代下11:20），不是示非的儿子西缅人细撒，也不是利未人西拿（也叫细撒）。
+  name: 细撒
+  reason: 《洞悉圣经》“细撒”第1条；代下11:20、22、23。
+  summary: 罗波安和玛迦的儿子。兄弟亚比雅成为继承人后，王按《洞悉圣经》的说法给了他城市、给养和妻子。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: Pascua de 12 e.c.
+  zh:
+    text: '公元12年逾越节'
   detail: &id001
     month: nisan
 narrative_order:
@@ -42,6 +44,8 @@ stops:
     type: anchored
     chronology: tnm
     text: Pascua de 12 e.c.
+    zh:
+      text: '公元12年逾越节'
     detail: *id001
   note: Viaje que hacían todos los años. La nota de Lu 2:41 habla de unos 300 km entre ida y vuelta.
   reason: Lu 2:39 y 41 dejan a la familia en Nazaret y dicen que subía a la Pascua cada año. Fecha del suceso jesus-en-el-templo-a-los-12.
@@ -50,6 +54,9 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '每年都去的旅程。路2:41的注释说往返约300公里。'
+    reason: '路2:39和41让一家人留在拿撒勒，说他们每年都上去过逾越节。日期见“耶稣十二岁在圣殿”事件。'
 - order: 2
   place: jerusalen
   reference: Lu 2:42-50
@@ -61,6 +68,8 @@ stops:
     type: anchored
     chronology: tnm
     text: Pascua de 12 e.c.
+    zh:
+      text: '公元12年逾越节'
     detail: *id001
   note: 'Un día de camino de regreso y la vuelta a buscarlo van aquí: el texto no nombra el lugar.'
   reason: 'Lu 2:42-46: acabada la fiesta vuelven a Jerusalén y lo encuentran en el templo con los maestros. Fecha del suceso
@@ -71,6 +80,9 @@ stops:
   - jy-cap-10
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '回程走了一天和回去找他的经过都在这里：经文没有写明地点。'
+    reason: '路2:42-46：节期完了，他们回耶路撒冷，在圣殿里和老师们在一起找到了他。日期见“耶稣十二岁在圣殿”事件。'
 - order: 3
   place: nazaret
   reference: Lu 2:51, 52
@@ -82,6 +94,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 12 e.c., tras la Pascua
+    zh:
+      text: '公元12年，逾越节之后'
   note: null
   reason: Lu 2:51 dice que bajó con ellos a Nazaret. Año del suceso jesus-en-el-templo-a-los-12; empieza jesus-crece-en-nazaret.
   sources:
@@ -89,3 +103,11 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '路2:51说他和他们一起下到拿撒勒。年份见“耶稣十二岁在圣殿”事件；“耶稣在拿撒勒长大”事件从这里开始。'
+zh:
+  name: '耶稣十二岁时过逾越节'
+  summary: '和往年一样，一家人上去耶路撒冷过逾越节。回去的路上，约瑟和马利亚走了一天才发现耶稣不在，回去找他，第三天在圣殿里找到他，一起下到拿撒勒。'
+  reason: '路2:41-51给出往返和停留；路2:41和它的学习注释说一家人每年都上去。日期见“耶稣十二岁在圣殿”事件；回程开启“耶稣在拿撒勒长大”事件。表A7-A。'
+  checked_on: '2026-11-25'
+  status: pending

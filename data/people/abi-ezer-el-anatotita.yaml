@@ -3,6 +3,8 @@ id: abi-ezer-el-anatotita
 name: Abí-Ézer
 names:
 - name: Abí-Ézer
+  zh:
+    name: 亚比以谢
 perspicacia: 1200000035#3
 disambiguation: Abí-Ézer de Anatot, guerrero de David; no Abí-Ézer hijo de Galaad, antepasado de Gedeón.
 distinct_from:
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Abí-ézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ab%C3%AD-%C3%A9zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E4%BB%A5%E8%B0%A2/
 relations:
 - type: lived_in
   place: anatot
@@ -32,6 +37,8 @@ relations:
   reason: '2Sa 23:27: Abí-Ézer el anatotita; Perspicacia «Abí-ézer», núm. 3, da Anatot como su ciudad.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:27：亚拿突人亚比以谢；《洞悉圣经》“亚比以谢”第3条以亚拿突为他的城市。
 - type: tie
   person: david
   word: master
@@ -43,5 +50,15 @@ relations:
   reason: '2Sa 23:27: uno de los treinta guerreros de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:27：大卫的三十位战士之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚拿突人亚比以谢，大卫的战士；不是基列的儿子、基甸的先祖亚比以谢。
+  name: 亚比以谢
+  reason: 《洞悉圣经》“亚比以谢”第3条；撒下23:27。
+  summary: 亚拿突的便雅悯人，大卫手下三十七位最勇猛的战士之一。他负责第九个月服侍王的班次。
+  checked_on: '2026-11-27'
+  status: pending

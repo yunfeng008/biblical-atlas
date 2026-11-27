@@ -3,6 +3,8 @@ id: petor
 name: Petor
 names:
 - name: Petor
+  zh:
+    name: '毗夺'
 type: city
 lat: 36.7014
 lon: 38.0865
@@ -24,8 +26,21 @@ links:
 - title: 'Perspicacia: «Petor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Petor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比夺”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%A4%BA/'
 - title: Números 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/22/
   type: bible
+  zh:
+    title: '民数记 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/22/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '毗夺'
+  summary: '先知巴兰的城，位于幼发拉底河畔，在亚兰纳哈莲，即美索不达米亚北部。巴勒曾两次派使者到那里，要巴兰去摩押。'
+  reason: '《洞悉圣经》“毗夺”和“巴兰”第1段；民22:5；申23:4。OpenBible：仅取该点。'
+  coord_note: 'OpenBible将其定位于皮特鲁，靠近萨尤尔河，在卡尔凯米什以南。《洞悉圣经》采纳了这一惯常的考证，但对是否位于幼发拉底河那一侧有所保留。'
+  checked_on: '2026-11-27'
+  status: pending

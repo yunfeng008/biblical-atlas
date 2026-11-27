@@ -3,14 +3,25 @@ id: susa
 name: Susa
 names:
 - name: Susa
+  zh:
+    name: '书珊'
 - name: Susán
   note: Otra forma del nombre, en la nota de Da 8:2; Perspicacia «Elam» la escribe Shushan.
+  zh:
+    name: '书珊'
+    note: '名字的另一种形式，见但8:2的注释；《洞悉圣经》“以拦”写作 Shushan。'
 - name: Castillo de Susa
   note: Susa o su parte fortificada (Da 8:2; Ne 1:1), según Perspicacia «Susa». La nota de Da 8:2 da también «el palacio»
     o «la fortaleza».
+  zh:
+    name: '书珊城堡'
+    note: '按《洞悉圣经》“书珊”，指书珊或它设防的部分（但8:2；尼1:1）。但8:2的注释也给出“王宫”或“堡垒”。'
 - name: Shush
   modern: true
   note: Poblado actual en la ladera de la acrópolis de las ruinas de Susa, según Perspicacia.
+  zh:
+    name: '舒什'
+    note: '按《洞悉圣经》，今天在书珊废墟卫城山坡上的村庄。'
 type: city
 lat: 32.18922
 lon: 48.25778
@@ -40,8 +51,20 @@ links:
 - title: 'Perspicacia: «Susa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Susa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“书珊”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%A6%E7%8F%8A/'
 - title: Nehemías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/1/
   type: bible
+  zh:
+    title: '尼希米记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/1/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '书珊'
+  summary: '波斯帝国的王城，在巴比伦以东约350公里，古以拦境内。以斯帖记的故事发生在那里，尼希米在那里作酒政。'
+  reason: '《洞悉圣经》“书珊”：位置、但8:2的异象、以斯帖记和尼希米的服侍（尼1:1）；“波斯、波斯人”称它为行政中心。OpenBible 的坐标：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

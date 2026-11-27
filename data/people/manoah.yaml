@@ -3,6 +3,8 @@ id: manoah
 name: Manóah
 names:
 - name: Manóah
+  zh:
+    name: 玛挪亚
 perspicacia: '1200002889'
 summary: Danita de Zorá, padre del juez Sansón. Un ángel anunció a su esposa estéril el nacimiento del hijo y volvió a petición
   suya. No quería una nuera filistea, pero fue con Sansón a Timná. En su tumba enterraron a Sansón.
@@ -16,12 +18,21 @@ links:
 - title: 'Perspicacia: «Manóah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Man%C3%B3ah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛挪亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8C%AA%E4%BA%9A/
 - title: Jueces 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/13/
   type: bible
+  zh:
+    title: 士师记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/13/
 - title: Jueces 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/14/
   type: bible
+  zh:
+    title: 士师记 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/14/
 relations:
 - type: lived_in
   place: zora
@@ -32,5 +43,14 @@ relations:
   reason: 'Jue 13:2: Manóah, danita, vivía en Zorá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士13:2：玛挪亚是但人，住在琐拉。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 玛挪亚
+  reason: 《洞悉圣经》“玛挪亚”第1、2、4段；士13:2-23；14:2-10；16:31。
+  summary: 琐拉的但人，士师参孙的父亲。一位天使向他不育的妻子宣告儿子的出生，应他的请求又回来。他不想要一个非利士儿媳，但还是陪参孙去了亭拿。参孙葬在他的墓里。
+  checked_on: '2026-11-27'
+  status: pending

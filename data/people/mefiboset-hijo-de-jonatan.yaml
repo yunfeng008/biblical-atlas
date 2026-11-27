@@ -3,8 +3,13 @@ id: mefiboset-hijo-de-jonatan
 name: Mefibóset
 names:
 - name: Mefibóset
+  zh:
+    name: 米非波设
 - name: Merib-Baal
   note: Nombre de 1Cr 8:34 y 9:40; la nota de 8:34 dice que es Mefibóset.
+  zh:
+    name: 米力巴力
+    note: 代上8:34和9:40的名字；8:34的注释说他就是米非波设。
 perspicacia: 1200002986#2
 disambiguation: Mefibóset hijo de Jonatán, cojo desde niño; no Mefibóset hijo de Saúl y de Rizpá.
 summary: Hijo de Jonatán y nieto de Saúl. Quedó cojo de los dos pies a los cinco años, cuando su nodriza huyó con él. David
@@ -23,18 +28,33 @@ links:
 - title: 'Perspicacia: «Mefibóset»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mefib%C3%B3set/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米非波设”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E9%9D%9E%E6%B3%A2%E8%AE%BE/
 - title: 2 Samuel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/4/
   type: bible
+  zh:
+    title: 撒母耳记下 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/4/
 - title: 2 Samuel 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/9/
   type: bible
+  zh:
+    title: 撒母耳记下 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/9/
 - title: 2 Samuel 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/16/
   type: bible
+  zh:
+    title: 撒母耳记下 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/16/
 - title: 2 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/19/
   type: bible
+  zh:
+    title: 撒母耳记下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/19/
 relations:
 - type: kin
   person: jonatan-hijo-de-saul
@@ -50,6 +70,8 @@ relations:
   reason: '2Sa 4:4: su padre era Jonatán, el hijo de Saúl.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下4:4：他的父亲是约拿单，扫罗的儿子。
 - type: kin
   person: saul
   word: grandfather
@@ -64,6 +86,8 @@ relations:
   reason: '2Sa 4:4: hijo de Jonatán, el hijo de Saúl; Perspicacia lo llama nieto del rey.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下4:4：约拿单的儿子，扫罗的儿子；《洞悉圣经》称他为王的孙子。
 - type: lived_in
   place: lo-debar
   inferred: false
@@ -73,6 +97,8 @@ relations:
   reason: '2Sa 9:4, 5: vivía en casa de Makir, en Lo-Debar.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下9:4、5：他住在罗底巴的玛吉家里。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -83,6 +109,8 @@ relations:
   reason: '2Sa 9:13: se queda a vivir en Jerusalén porque come siempre a la mesa del rey.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下9:13：他留在耶路撒冷住，因为常在王的席上吃饭。
 - type: tie
   person: makir-hijo-de-amiel
   word: host
@@ -93,6 +121,8 @@ relations:
   reason: '2Sa 9:4, 5: estaba en casa de Makir hijo de Amiel cuando David lo buscó.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下9:4、5：大卫找他时，他在亚米利的儿子玛吉家里。
 - type: tie
   person: david
   word: host
@@ -103,6 +133,8 @@ relations:
   reason: '2Sa 9:7, 10, 11, 13: David lo sienta a su mesa para siempre, como a uno de sus propios hijos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下9:7、10、11、13：大卫让他永远坐在王的席上，像王自己的儿子一样。
 checked_on: '2026-10-12'
 status: verified
 not_claimed:
@@ -111,3 +143,14 @@ not_claimed:
   una calumnia de Zibá.'
 distinct_from:
 - mefiboset-hijo-de-saul
+
+zh:
+  disambiguation: 约拿单的儿子米非波设，自幼双腿瘸了；不是扫罗和利斯巴的儿子米非波设。
+  name: 米非波设
+  not_claimed:
+  - 他就是代上8、9章的米力巴力：《洞悉圣经》只说有可能。
+  - 他留在耶路撒冷是等着恢复扫罗的王位：《洞悉圣经》“洗巴”和“米非波设”第2条认为，这是洗巴的诬告。
+  reason: 《洞悉圣经》“米非波设”第2条；撒下4:4。
+  summary: 约拿单的儿子，扫罗的孙子。他五岁时乳母抱着他逃跑，两只脚都瘸了。大卫把扫罗的田地还给他，让他常在王的席上吃饭。
+  checked_on: '2026-11-27'
+  status: pending

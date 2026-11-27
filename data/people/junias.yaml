@@ -3,6 +3,8 @@ id: junias
 name: Junias
 names:
 - name: Junias
+  zh:
+    name: '犹尼亚'
 date:
   from: 56
   to: 56
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 56 e.c. (fecha de Romanos)
+  zh:
+    text: '约公元56年（罗马书的写作时间）'
 summary: Hermano de Roma al que Pablo saluda con Andrónico como parientes y compañeros de cautiverio. Fue de los
   primeros discípulos.
 reason: Perspicacia «Junias»; Ro 16:7. La fecha es la de Romanos, escrita en Corinto hacia 56 según la Tabla de los libros.
@@ -22,12 +26,24 @@ links:
 - title: 'Perspicacia: «Junias»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Junias/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹尼亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%B0%BC%E4%BA%9A/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/16/'
 perspicacia: '1200002554'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '犹尼亚'
+  summary: '罗马的兄弟，保罗和安多尼古一起问候了他，称他们是亲戚，也是同坐监的。他是最早成为门徒的人之一。'
+  reason: '《洞悉圣经》“犹尼亚”；罗16:7。日期是罗马书的写作时间，按圣经卷目写于哥林多，约在56年。'
+  checked_on: '2026-11-25'
+  status: pending
 relations:
 - type: lived_in
   place: roma
@@ -38,6 +54,8 @@ relations:
   reason: Recibe el saludo de Pablo en Roma (Ro 16:7).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '保罗在罗马问候了他（罗16:7）。'
 - type: accompanies
   person: pablo
   caption: compañero de prisión
@@ -50,6 +68,10 @@ relations:
     ni cuándo.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '罗16:7把他和安多尼古算在保罗同坐监的人当中。经文和《洞悉圣经》都没有说在哪里、什么时候。'
+    caption: '狱友'
+    inverse_caption: '狱友'
 - type: kin
   person: pablo
   word: relative
@@ -61,3 +83,5 @@ relations:
     familiar de sangre.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '罗16:7：保罗称他和安多尼古是自己的亲戚。《洞悉圣经》“犹尼亚”认为主要是指血亲。'

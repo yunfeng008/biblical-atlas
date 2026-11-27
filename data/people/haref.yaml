@@ -3,6 +3,8 @@ id: haref
 name: Haref
 names:
 - name: Haref
+  zh:
+    name: 哈列
 perspicacia: '1200001876'
 summary: Descendiente de Judá, hijo de Hur, al que el texto llama padre de Bet-Gader.
 reason: Perspicacia «Haref» y «Bet-gader»; 1Cr 2:51.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Haref»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Haref/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%8B%92/
 relations:
 - type: kin
   person: hur-hijo-de-caleb
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 2:50, 51: hijo de Hur, el primer hijo de Efrata.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:50、51：他是户珥的儿子，户珥是以法他的长子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈列
+  reason: 《洞悉圣经》“哈列”和“伯迦得”；代上2:51。
+  summary: 犹大的后裔，户珥的儿子，经文称他为伯迦得的父亲。
+  checked_on: '2026-11-27'
+  status: pending

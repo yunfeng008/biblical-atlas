@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 50 y 52 e.c. (tiempo narrativo: durante la estancia en Corinto)'
+  zh:
+    text: '公元50–52年之间（叙事时间：在哥林多期间）'
 narrative_order:
   series: hechos
   order: 1809
@@ -33,6 +35,17 @@ links:
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/18/'
 search: visión de Pablo en Corinto
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶稣在哥林多的异象中鼓励保罗'
+  summary: '一天夜里，主在异象中叫保罗不要害怕，要继续传道：主会保护他，这城里有许多属主的人。保罗在那里教导了一年半。'
+  reason: '《为上帝的王国作彻底的见证》第19章第12段说，说话的主是耶稣，并把异象放在哥林多一年半生活之前；研究3（第24和25段）说那一年半是从50年秋到52年春。'
+  search: '保罗在哥林多的异象'
+  checked_on: '2026-11-25'
+  status: pending

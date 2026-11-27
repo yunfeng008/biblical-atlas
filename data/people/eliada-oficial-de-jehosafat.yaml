@@ -3,6 +3,8 @@ id: eliada-oficial-de-jehosafat
 name: Eliadá
 names:
 - name: Eliadá
+  zh:
+    name: 以利亚大
 perspicacia: 1200001293#3
 summary: Guerrero de Benjamín que mandaba 200.000 hombres armados con arco y escudo en el ejército de Jehosafat; Jehozabad
   estaba bajo su mando.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Eliadá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliad%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利雅大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E9%9B%85%E5%A4%A7/
 relations:
 - type: tie
   person: jehosafat
@@ -24,6 +29,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下17:17、19：他是服侍王的便雅悯首领之一。
 disambiguation: Benjamita, jefe de arqueros de Jehosafat (Perspicacia «Eliadá», núm. 3); no el hijo de David ni el padre de
   Rezón.
 checked_on: '2026-10-13'
@@ -31,3 +38,11 @@ status: verified
 distinct_from:
 - eliada-hijo-de-david
 - eliada-padre-de-rezon
+
+zh:
+  disambiguation: 便雅悯人、约沙法的弓箭手首领（《洞悉圣经》“以利亚大”第3条）；不是大卫的儿子，也不是利逊的父亲。
+  name: 以利亚大
+  reason: 《洞悉圣经》“以利亚大”第3条；代下17:17、19。
+  summary: 便雅悯的勇士，在约沙法的军队中统领二十万拿弓和盾牌的人；约萨拔归他指挥。
+  checked_on: '2026-11-27'
+  status: pending

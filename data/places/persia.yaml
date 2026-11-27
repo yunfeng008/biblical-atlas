@@ -3,6 +3,8 @@ id: persia
 name: Persia
 names:
 - name: Persia
+  zh:
+    name: '波斯'
 type: country
 lat: 34.8065
 lon: 48.516247
@@ -26,5 +28,15 @@ links:
 - title: 'Perspicacia: «Persia, persas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Persia-persas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“波斯，波斯人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E6%96%AF%E6%B3%A2%E6%96%AF%E4%BA%BA/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '波斯'
+  summary: '波斯人的土地，在伊朗高原西南部，波斯湾沿岸。因居鲁士而得名的帝国从印度一直统治到埃及。'
+  reason: '《洞悉圣经》“波斯、波斯人”：帕尔萨即今法尔斯的位置，以及帝国的扩张；《看看“美地”》给出其疆域。OpenBible坐标：仅作代表性取点。'
+  coord_note: 'OpenBible将波斯理解为帝国，并采用埃克巴坦那的坐标点。波斯本土位于更东南方。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+  zh:
+    text: '约公元前1450年到约1173年之间（叙事时间：基甸去世后、耶弗他之前）'
 companions: []
 summary: Jotán, el menor de los hijos de Gedeón y el único que se salva, advierte a Siquem desde el monte Guerizim con la
   parábola de los árboles y huye a Beer.
@@ -38,6 +40,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：基甸去世后、耶弗他之前）'
   note: Salida. Desde la cima grita a los de Siquem la historia de los árboles.
   reason: 'Jue 9:7 dice que, al saber que han hecho rey a Abimélec, Jotán sube al Guerizim y habla desde allí. Suceso ancla:
     jotan-cuenta-el-relato-de-los-arboles (entre Gedeón y Jefté, c. 1173, según Perspicacia «Jefté»).'
@@ -48,6 +52,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发地。他从山顶向示剑人喊出树的故事。'
+    reason: '士9:7说，听说他们立亚比米勒为王，约坦上基利心山，从那里说话。锚点事件：“约坦在基利心山上讲树的比喻”（在基甸和耶弗他之间，约公元前1173年，据《洞悉圣经》“耶弗他”条）。'
 - order: 2
   place: beer-de-jotan
   reference: Jue 9:21
@@ -59,6 +66,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：基甸去世后、耶弗他之前）'
   note: Llegada. Se queda allí por miedo a su hermano.
   reason: 'Jue 9:21: Jotán escapa a Beer y vive allí. Perspicacia «Beer» no sabe dónde estaba. Suceso ancla: jotan-cuenta-el-relato-de-los-arboles
     (entre Gedeón y Jefté, c. 1173, según Perspicacia «Jefté»).'
@@ -68,3 +77,12 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达。他因怕哥哥住在那里。'
+    reason: '士9:21：约坦逃往比珥，住在那里。《洞悉圣经》“比珥”条不知道它在哪里。锚点事件：“约坦在基利心山上讲树的比喻”（在基甸和耶弗他之间，约公元前1173年，据《洞悉圣经》“耶弗他”条）。'
+zh:
+  name: '约坦逃往比珥'
+  summary: '约坦是基甸众子中最小的，也是唯一活下来的，他从基利心山上用树的比喻警告示剑人，然后逃往比珥。'
+  reason: '士师记9:7-21给出出发地和目的地。jw.org上没有给出年份：和亚比米勒统治的同一时期，耶弗他之前，约公元前1173年（《洞悉圣经》“耶弗他”条）。'
+  checked_on: '2026-11-25'
+  status: pending

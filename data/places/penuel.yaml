@@ -3,11 +3,19 @@ id: penuel
 name: Penuel
 names:
 - name: Penuel
+  zh:
+    name: '毗努伊勒'
 - name: Peniel
   note: Nombre que le dio Jacob (Gé 32:30); la nota dice que significa «rostro de Dios».
+  zh:
+    name: '毗努伊勒'
+    note: '雅各所起的名称（创32:30）；脚注说意为“上帝的面”。'
 - name: Tulul edh-Dhahab esh-Sherqiyeh
   modern: true
   note: Sitio con el que Perspicacia suele identificar la ciudad, junto al Jaboc y unos 6 km al este de Sucot.
+  zh:
+    name: '东图卢勒达哈卜'
+    note: '《洞悉圣经》通常用来指认该城的地点，在雅博河边，疏割以东约6公里。'
 type: city
 lat: 32.187016
 lon: 35.69211
@@ -28,8 +36,20 @@ links:
 - title: 'Perspicacia: «Penuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Penuel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比努伊勒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%8A%AA%E4%BC%8A%E5%8B%92/'
 - title: Génesis 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/32/
   type: bible
+  zh:
+    title: '创世记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/32/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '毗努伊勒'
+  summary: '雅博渡口附近的地方，雅各在那里与一位天使摔跤；他给那地方起这名，因为他面对面见了上帝，性命仍得保全。后来它成了一座设防城。'
+  reason: '《洞悉圣经》“毗努伊勒”和“毗努伊勒”，第3条；创32:24-31。OpenBible：仅取该点。'
+  checked_on: '2026-11-27'
+  status: pending

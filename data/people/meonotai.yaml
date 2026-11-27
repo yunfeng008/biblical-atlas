@@ -3,6 +3,8 @@ id: meonotai
 name: Meonotái
 names:
 - name: Meonotái
+  zh:
+    name: 米俄挪太
 perspicacia: '1200002984'
 summary: 'Judaíta, padre de Ofrá: o fue antepasado de un hombre llamado Ofrá, o fundó un lugar con ese nombre.'
 reason: Perspicacia «Meonotai»; 1Cr 4:14.
@@ -13,6 +15,16 @@ links:
 - title: 'Perspicacia: «Meonotai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meonotai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米挪泰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%8C%AA%E6%B3%B0/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 米俄挪太
+  reason: 《洞悉圣经》“米俄挪太”；代上4:14。
+  summary: 犹大人，是俄弗拉的父亲：他可能是名叫俄弗拉的人的先祖，也可能建立了同名的地方。
+  checked_on: '2026-11-27'
+  status: pending

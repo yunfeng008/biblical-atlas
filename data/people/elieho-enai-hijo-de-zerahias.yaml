@@ -3,6 +3,8 @@ id: elieho-enai-hijo-de-zerahias
 name: Elieho-Enái
 names:
 - name: Elieho-Enái
+  zh:
+    name: 以利何乃
 perspicacia: 1200001301#2
 disambiguation: El hijo de Zerahías que volvió con Esdras (Esd 8:4); no el portero coreíta hijo de Meselemías.
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Elieho-enai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elieho-enai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利约埃奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E7%BA%A6%E5%9F%83%E5%A5%88/
 relations:
 - type: kin
   person: zerahias-padre-de-elieho-enai
@@ -27,6 +32,8 @@ relations:
   reason: 'Esd 8:4: Elieho-Enái hijo de Zerahías.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:4：以利何乃是西拉希雅的儿子。
 - type: kin
   person: pahat-moab
   word: ancestor
@@ -37,6 +44,8 @@ relations:
   reason: 'Esd 8:4: de los hijos de Pahat-Moab.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:4：属于巴哈摩押的后代。
 - type: accompanies
   person: esdras
   date:
@@ -47,6 +56,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -54,5 +65,15 @@ relations:
   reason: 'Esd 8:1, 4: subió con Esdras con 200 varones.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:1、4：他带着二百名男子和以斯拉一起上去。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 西拉希雅的儿子，随以斯拉回来的以利何乃（拉8:4）；不是可拉后代、米施利米雅的儿子那个守门人。
+  name: 以利何乃
+  reason: 《洞悉圣经》“以利何乃”第2条；拉8:1、4。
+  summary: 西拉希雅的儿子，巴哈摩押家族的人。公元前468年，他带领二百名男子随以斯拉一起回来。
+  checked_on: '2026-11-27'
+  status: pending

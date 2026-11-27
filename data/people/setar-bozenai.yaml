@@ -3,6 +3,8 @@ id: setar-bozenai
 name: Setar-Bozenái
 names:
 - name: Setar-Bozenái
+  zh:
+    name: 示他波斯乃
 perspicacia: '1200004027'
 date:
   from: -519
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 520 a.e.c.
+  zh:
+    text: 公元前520年
 summary: Funcionario persa, quizá secretario, que acompañaba a Tatenái. Fue con él a Jerusalén, firmó el informe a Darío sobre
   el templo y después obedeció la orden de no estorbar la obra.
 reason: 'Perspicacia «Setar-bozenai»: oficial asociado a Tatenai en tiempos de Darío I. Esd 5:3, 6 y 6:6, 13.'
@@ -23,6 +27,9 @@ links:
 - title: 'Perspicacia: «Setar-bozenai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Setar-bozenai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示达波斯奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E8%BE%BE%E6%B3%A2%E6%96%AF%E5%A5%88/
 relations:
 - type: accompanies
   person: tatenai
@@ -35,6 +42,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 520 a.e.c.
+    zh:
+      text: 公元前520年
   sources:
   - esdras-5
   - esdras-6
@@ -44,5 +53,14 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉5:3、6和6:6、13总是把他和达乃一起提到；《洞悉圣经》“示他波斯乃”称他为达乃的同僚，也许是书记。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 示他波斯乃
+  reason: 《洞悉圣经》“示他波斯乃”：达乃在大利乌一世时代的同僚。拉5:3、6和6:6、13。
+  summary: 波斯官员，也许是书记，达乃的同僚。他和达乃一起去耶路撒冷，签署了给大利乌关于圣殿的报告，之后遵从了不拦阻工程的命令。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: selomit-hija-de-zorobabel
 name: Selomit
 names:
 - name: Selomit
+  zh:
+    name: 示罗密
 perspicacia: 1200003994#5
 disambiguation: Selomit hija de Zorobabel (núm. 5 de Perspicacia); no la danita hija de Dibrí.
 summary: Hija del gobernador Zorobabel, la única hija suya cuyo nombre se conoce.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Selomit»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Selomit/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示罗密”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%BD%97%E5%AF%86/
 relations:
 - type: kin
   person: zorobabel
@@ -27,6 +32,8 @@ relations:
     de él.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:19称她为米书兰和哈拿尼雅的姐妹，他们都是所罗巴伯的儿子；《洞悉圣经》“示罗密”第5条说她是所罗巴伯的女儿。
 distinct_from:
 - selomit-hija-de-dibri
 - selomot-descendiente-de-eliezer
@@ -35,3 +42,11 @@ distinct_from:
 - selomit-hijo-de-josifias
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 所罗巴伯的女儿示罗密（《洞悉圣经》第5条）；不是但支派底伯利的女儿示罗密。
+  name: 示罗密
+  reason: 《洞悉圣经》“示罗密”；代上3:19、20。
+  summary: 省长所罗巴伯的女儿，是人们知道名字的他唯一的女儿。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: netanel-hijo-de-jese
 name: Netanel
 names:
 - name: Netanel
+  zh:
+    name: 拿坦业
 perspicacia: 1200003236#2
 summary: Cuarto de los siete hijos de Jesé que nombra la lista y, por tanto, hermano mayor de David. Era judaíta.
 reason: Perspicacia «Netanel», núm. 2; 1Cr 2:13-15.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Netanel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Netanel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿坦业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%9D%A6%E4%B8%9A/
 relations:
 - type: kin
   person: jese
@@ -23,6 +28,8 @@ relations:
   reason: 1Cr 2:13-15 lo cuenta entre los siete hijos de Jesé.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:13-15把他列在耶西的七个儿子之中。
 - type: kin
   person: david
   word: brother
@@ -32,6 +39,8 @@ relations:
   reason: '1Cr 2:13-15: hijo de Jesé nombrado antes que David, el séptimo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:13-15：耶西的儿子，排在大卫（第七个）之前。
 disambiguation: Netanel hijo de Jesé, hermano de David; no Netanel hijo de Zuar, el jefe de Isacar en el desierto.
 distinct_from:
 - netanel-hijo-de-zuar
@@ -45,3 +54,11 @@ distinct_from:
 - netanel-musico-de-la-procesion
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 耶西的儿子拿坦业，大卫的哥哥；不是琐珥的儿子拿坦业、旷野中以萨迦的首领。
+  name: 拿坦业
+  reason: 《洞悉圣经》“拿坦业”第2条；代上2:13-15。
+  summary: 名单所列耶西七个儿子中的第四个，因此是大卫的哥哥。他是犹大人。
+  checked_on: '2026-11-27'
+  status: pending

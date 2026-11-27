@@ -3,10 +3,18 @@ id: joaquin
 name: Joaquín
 names:
 - name: Joaquín
+  zh:
+    name: 约雅斤
 - name: Jeconías
   note: Variante del nombre (Est 2:6).
+  zh:
+    name: 耶哥尼雅
+    note: 名字的变体（斯2:6）。
 - name: Conías
   note: Forma abreviada (Jer 37:1).
+  zh:
+    name: 哥尼雅
+    note: 简称（耶37:1）。
 date:
   from: -617
   to: -616
@@ -15,6 +23,8 @@ date:
   type: anchored
   chronology: tnm
   text: 618-617 a.e.c.
+  zh:
+    text: 公元前618–617年
 summary: Hijo de Jehoiaquim, rey a los dieciocho años. A los tres meses y diez días se rindió y fue llevado a Babilonia. Hacia
   580 Evil-Merodac lo sacó de la cárcel.
 reason: Perspicacia «Joaquín», párr. 1, 2 y 5; 2Re 24:8-15 y 25:27-30.
@@ -38,9 +48,15 @@ links:
 - title: 'Perspicacia: «Joaquín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joaqu%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约雅斤”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E9%9B%85%E6%96%A4/
 - title: 2 Reyes 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/24/
   type: bible
+  zh:
+    title: 列王纪下 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/24/
 relations:
 - type: kin
   person: jehoiaquim
@@ -59,6 +75,8 @@ relations:
   reason: Hijo de Jehoiaquim y Nehustá (2Re 24:6, 8).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 约雅敬和尼护施她的儿子（王下24:6、8）。
 - type: succeeds
   person: jehoiaquim
   inferred: false
@@ -70,6 +88,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 父亲死后，他登基作王（王下24:6）。
 - type: lived_in
   place: babilonia
   inferred: false
@@ -87,6 +107,8 @@ relations:
   reason: Pasó el resto de su vida desterrado en Babilonia (2Re 24:15; 25:27-30).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 他一生其余时间都在巴比伦被掳（王下24:15；25:27-30）。
 - type: kin
   person: josias
   word: grandfather
@@ -96,6 +118,8 @@ relations:
   reason: Mt 1:11 hace a Josías padre de Jeconías; la nota explica que era su abuelo, por medio de Jehoiaquim.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 太1:11称约西亚为耶哥尼雅的父亲；注释说明约西亚是他的祖父，经由约雅敬。
 - type: kin
   person: nehusta
   word: mother
@@ -107,6 +131,8 @@ relations:
   reason: '2Re 24:8: su madre se llamaba Nehustá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下24:8：他母亲名叫尼护施她。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -118,6 +144,8 @@ relations:
   reason: '2Re 24:8: reinó tres meses en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下24:8：他在耶路撒冷作王三个月。
 - type: tie
   person: nabucodonosor-ii
   word: custodian
@@ -133,6 +161,8 @@ relations:
   reason: '2Re 24:12, 15: Nabucodonosor lo tomó cautivo y lo desterró a Babilonia.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下24:12、15：尼布甲尼撒把他掳去，带到巴比伦。
 - type: kin
   person: sedequias
   word: uncle
@@ -144,6 +174,8 @@ relations:
   reason: 2Re 24:17 llama a Matanías, luego Sedequías, tío de Joaquín.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下24:17称玛探雅（后来的西底家）为约雅斤的叔叔。
 - type: tie
   person: evil-merodac
   word: host
@@ -156,6 +188,8 @@ relations:
     vida.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下25:28-30：以未·米罗达把他从监里放出来，给他尊贵的王位，让他一辈子在王的桌前吃饭。
 - type: died_in
   place: babilonia
   sources:
@@ -167,6 +201,15 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶52:31-34：他一直在巴比伦，在王的桌前吃饭，直到去世；耶22:26早已预言了这事（《全本圣经》第24册，第18段）。
 perspicacia: '1200002375'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 约雅斤
+  summary: 约雅敬的儿子，十八岁作王。三个月零十天后投降，被掳到巴比伦。约公元前580年，以未·米罗达把他从监里放出来。
+  reason: 《洞悉圣经》“约雅斤”第1、2、5段；王下24:8-15和25:27-30。
+  checked_on: '2026-11-27'
+  status: pending

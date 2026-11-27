@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元33年尼散月14日'
 places:
 - jerusalen
 people:
@@ -45,5 +47,15 @@ history:
 - date: '2026-09-29'
   change: La razón citaba la tabla A7-G, pero este suceso está en A7-H (parte 2), que es la que ya lleva en fuentes.
   source: tnm-a7-h
+  zh:
+    change: '原因原来引用附录A7-G的表格，但这件事在附录A7-H（第二部分），来源里已经有了。'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '预言彼得会否认他，使徒会逃散'
+  summary: '耶稣预告所有人都要离弃他，彼得会在鸡叫以前三次否认认识他。彼得坚持说自己不会这样做。'
+  reason: '附录A7-H的表格给出了日期和地点。太26:31-35和平行经文。'
+  search: '预言彼得否认他 使徒逃散'
+  checked_on: '2026-11-25'
+  status: pending

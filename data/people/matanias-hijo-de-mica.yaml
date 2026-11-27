@@ -3,6 +3,8 @@ id: matanias-hijo-de-mica
 name: Matanías
 names:
 - name: Matanías
+  zh:
+    name: 玛他尼雅
 perspicacia: null
 summary: Levita descendiente de Asaf, hijo de Micá, que vivió en Jerusalén después del destierro. Perspicacia no le da entrada
   propia; ve posible que sea su Matanías núm. 2.
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Matanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Matan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛探雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8E%A2%E9%9B%85/
 relations:
 - type: kin
   person: mica-hijo-de-zicri
@@ -32,6 +37,8 @@ relations:
   reason: '1Cr 9:15: Matanías, hijo de Micá; Perspicacia «Micá», núm. 3, lo da por su hijo.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:15：玛他尼雅是米迦的儿子；《洞悉圣经》“米迦”第3条说他是米迦的儿子。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -41,6 +48,8 @@ relations:
   reason: '1Cr 9:15, 34: de los jefes de los levitas que vivían en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:15、34：他是住在耶路撒冷的利未人首领之一。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -55,3 +64,11 @@ distinct_from:
 - matanias-portero
 disambiguation: El levita Matanías hijo de Micá, de la línea de Asaf (Perspicacia «Micá», núm. 3). No el rey Sedequías, llamado
   antes Matanías.
+
+zh:
+  disambiguation: 利未人玛他尼雅，米迦的儿子，属亚萨一系（《洞悉圣经》“米迦”第3条）。不是先前叫玛他尼雅的西底家王。
+  name: 玛他尼雅
+  reason: 《洞悉圣经》“玛他尼雅”第2条和“米迦”第3条；代上9:15。
+  summary: 亚萨后代的利未人，米迦的儿子，在被掳归回后住在耶路撒冷。《洞悉圣经》没有给他单独的条目；认为他可能是第2条的玛他尼雅。
+  checked_on: '2026-11-27'
+  status: pending

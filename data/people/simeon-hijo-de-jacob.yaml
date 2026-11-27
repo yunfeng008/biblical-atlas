@@ -3,6 +3,8 @@ id: simeon-hijo-de-jacob
 name: Simeón
 names:
 - name: Simeón
+  zh:
+    name: 西缅
 disambiguation: Simeón hijo de Jacob; no el anciano Simeón del templo ni la tribu.
 distinct_from:
 - simeon-del-templo
@@ -26,9 +28,15 @@ links:
 - title: 'Perspicacia: «Simeón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西缅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%BC%85/
 - title: Génesis 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/29/
   type: bible
+  zh:
+    title: 创世记 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/29/
 relations:
 - type: kin
   person: jacob
@@ -44,6 +52,8 @@ relations:
   reason: 'Perspicacia «Simeón», párr. 2: segundo hijo de Jacob, que tuvo con Lea (Gé 29:33).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西缅”第2段：雅各和利亚的次子（创29:33）。
 - type: kin
   person: lea
   word: mother
@@ -56,6 +66,8 @@ relations:
   reason: 'Perspicacia «Simeón», párr. 2: segundo hijo de Jacob, que tuvo con Lea (Gé 29:33).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西缅”第2段：雅各和利亚的次子（创29:33）。
 - type: born_in
   place: haran
   inferred: true
@@ -68,6 +80,8 @@ relations:
     junto a Harán (Gé 29:33; 35:26).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“便雅悯”第2段：雅各所有的儿子除了便雅悯，都出生在巴旦·亚兰，雅各当时住在哈兰附近（创29:33；35:26）。
 - type: kin
   person: dina
   word: sister
@@ -77,6 +91,8 @@ relations:
   reason: 'Gé 34:25: Simeón y Leví eran hermanos de Dina.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创34:25：西缅和利未是底拿的兄弟。
 - type: kin
   person: levi-hijo-de-jacob
   word: brother
@@ -87,6 +103,8 @@ relations:
   reason: 'Gé 34:25: Simeón y Leví, dos hijos de Jacob, actúan juntos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创34:25：西缅和利未是雅各的两个儿子，一起行动。
 - type: lived_in
   place: egipto
   inferred: false
@@ -95,6 +113,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: entra en Egipto con la casa de Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他随雅各一家进入埃及。
 - type: lived_in
   place: gosen
   inferred: false
@@ -105,6 +125,8 @@ relations:
     con su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创47:4-6、11：法老让约瑟的兄弟们住在歌珊，就是兰塞地，约瑟把他们和父亲安顿在那里。
 - type: died_in
   place: egipto
   inferred: false
@@ -113,13 +135,27 @@ relations:
   reason: 'Éx 1:1, 6: llegó a Egipto con Jacob y allí murió, como sus hermanos y toda aquella generación.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出1:1、6：他随雅各到了埃及，在那里去世，他的兄弟们和那一代人也都如此。
 perspicacia: 1200004124#1
 history:
 - date: '2026-09-29'
   change: 'Concordancia en la razón de nacio_en: «todos los hijos […] nacieron», no «nació». El dato no cambia.'
   source: genesis-29
+  zh:
+    change: “出生于”缘由的表述统一为“所有的儿子……都出生”，而不是“出生”。数据不变。
 - date: '2026-09-29'
   change: La razón de dónde nació cita Gé 29:33, donde nace, en lugar de Gé 29:4 y 31:41, que no lo nombran.
   source: genesis-29
+  zh:
+    change: 出生地缘由改引创29:33（西缅出生之处），不再引创29:4和31:41，那两处没有提到他。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 雅各的儿子西缅，不是圣殿里的老人西缅，也不是西缅支派。
+  name: 西缅
+  reason: 《洞悉圣经》“西缅”第1条，第2到4段；创29:33、34:25-31和42:24。
+  summary: 雅各和利亚的次子。他和利未为妹妹底拿报仇，杀了示剑城的男子。在埃及，约瑟把他扣为人质，直到兄弟们带便雅悯回来。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: seera
 name: Seerá
 names:
 - name: Seerá
+  zh:
+    name: 舍伊拉
 perspicacia: '1200003984'
 summary: Efraimita, hija de Efraín o de Berías. Se le atribuye la construcción de Bet-Horón Baja y Alta y de Uzén-Seerá.
 reason: Perspicacia «Seerá»; 1Cr 7:22-24.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Seerá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seer%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“舍伊拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%88%8D%E4%BC%8A%E6%8B%89/
 relations:
 - type: kin
   person: efrain
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 7:24: hija de Efraín o de Berías, según Perspicacia «Seerá»; en los dos casos desciende de Efraín.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:24：她是以法莲的女儿或比利亚的女儿，按《洞悉圣经》“舍伊拉”的说法；无论哪种情况，她都是以法莲的后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 舍伊拉
+  reason: 《洞悉圣经》“舍伊拉”；代上7:22-24。
+  summary: 以法莲人，是以法莲的女儿或比利亚的女儿。人们把下伯和仑和上伯和仑以及乌申舍伊拉的建造归功于她。
+  checked_on: '2026-11-27'
+  status: pending

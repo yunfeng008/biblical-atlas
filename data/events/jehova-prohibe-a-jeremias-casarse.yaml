@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 647 y 607 a.e.c. (tiempo narrativo: durante la obra de Jeremías en Judá, antes de caer Jerusalén)'
+  zh:
+    text: 公元前647–607年（叙事时间：耶利米在犹大传道期间，耶路撒冷陷落之前）
 places: []
 people:
 - jeremias-profeta
@@ -29,13 +31,28 @@ links:
 - title: Jeremías 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/16/
   type: bible
+  zh:
+    title: 耶利米书 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/16/
 - title: 'Perspicacia: «Jeremías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3/
 history:
 - date: '2026-10-13'
   change: 'Sale de la serie jeremias (orden 16001): el capítulo no nombra rey ni da año, y el libro va por temas, así que
     nada lo sitúa antes o después de los demás.'
   source: it-jeremias-libro
+  zh:
+    change: 从耶利米系列中去掉（顺序16001）：这一章没有提到王，也没有给出年份，耶利米书又是按主题编排的，所以没有什么能把它放在其他事件之前或之后。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶和华禁止耶利米结婚，作为预兆
+  summary: 耶利米不可娶妻生子，也不可进入丧家或宴乐之家。这样就宣告：孩子要死在无人埋葬中，没有人安慰人，婚礼也要停止。
+  reason: 《洞悉圣经》“耶利米”第6条把这个命令放在他的预言性表演之中，作为对这座城末日出生的孩子的警告。日期和耶利米书16章相同；经文没有说地点。
+  checked_on: '2026-11-25'
+  status: pending

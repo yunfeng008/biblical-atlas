@@ -3,6 +3,8 @@ id: gamaliel-hijo-de-pedahzur
 name: Gamaliel
 names:
 - name: Gamaliel
+  zh:
+    name: 迦玛列
 perspicacia: 1200001604#1
 disambiguation: Gamaliel hijo de Pedahzur, jefe de Manasés en el desierto; no el fariseo maestro de Pablo.
 distinct_from:
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Gamaliel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gamaliel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦玛列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E7%8E%9B%E5%88%97/
 relations:
 - type: kin
   person: pedahzur
@@ -34,6 +39,8 @@ relations:
   reason: Nú 1:10 y 2:20 lo llaman hijo de Pedahzur.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:10和2:20说他是毗大蓿的儿子。
 - type: accompanies
   person: moises
   word: companion
@@ -43,6 +50,8 @@ relations:
   reason: 'Nú 1:4, 10, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、10、44：他是和摩西、亚伦一起登记以色列人的十二位首领之一。
 - type: accompanies
   person: aaron
   word: companion
@@ -52,5 +61,15 @@ relations:
   reason: 'Nú 1:4, 10, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、10、44：他是和摩西、亚伦一起登记以色列人的十二位首领之一。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 毗大蓿的儿子迦玛列，旷野中玛拿西的首领；不是保罗的老师法利赛人迦玛列。
+  name: 迦玛列
+  reason: 《洞悉圣经》“迦玛列”第1条；民1:10、16；2:20。
+  summary: 毗大蓿的儿子，玛拿西支派的首领。他协助西奈的人口登记，统领本支派的军队，在以法莲旁边向西扎营。
+  checked_on: '2026-11-27'
+  status: pending

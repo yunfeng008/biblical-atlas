@@ -3,6 +3,8 @@ id: zebedeo
 name: Zebedeo
 names:
 - name: Zebedeo
+  zh:
+    name: '西庇太'
 summary: Padre de los apóstoles Santiago y Juan. Tenía en el mar de Galilea un negocio de pesca con asalariados.
   No consta que siguiera a Jesús, pero su familia sí lo hizo.
 reason: Perspicacia «Zebedeo» (párr. 2 y 3); Mr 1:19, 20.
@@ -20,9 +22,23 @@ links:
 - title: 'Perspicacia: «Zebedeo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zebedeo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西庇太”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%BA%87%E5%A4%AA/'
 - title: Marcos 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/marcos/1/
   type: bible
+  zh:
+    title: '马可福音 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%8F%AF%E7%A6%8F%E9%9F%B3/1/'
 perspicacia: '1200004672'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '西庇太'
+  summary: '使徒雅各和约翰的父亲。他在加利利海有一份雇了工人的捕鱼生意。没有记载说他跟随耶稣，但他的家人跟随了耶稣。'
+  reason: '《洞悉圣经》“西庇太”（第2和3段）；可1:19、20。'
+  not_claimed:
+  - '他的妻子是撒罗米，是马利亚（耶稣的母亲）的姐妹：《洞悉圣经》认为这是普遍看法，不是经文的说法。'
+  checked_on: '2026-11-25'
+  status: pending

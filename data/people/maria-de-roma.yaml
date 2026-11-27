@@ -3,6 +3,8 @@ id: maria-de-roma
 name: María de Roma
 names:
 - name: María
+  zh:
+    name: '马利亚'
 perspicacia: 1200002918#6
 date:
   from: 56
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 56 e.c. (fecha de Romanos)
+  zh:
+    text: '约公元56年（罗马书的写作时间）'
 disambiguation: La María de la congregación de Roma. Perspicacia la distingue de las otras cinco Marías de la Biblia.
 distinct_from:
 - maria-madre-de-jesus
@@ -31,9 +35,15 @@ links:
 - title: 'Perspicacia: «María»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mar%C3%ADa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“马利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%A9%AC%E5%88%A9%E4%BA%9A/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/16/'
 relations:
 - type: lived_in
   place: roma
@@ -44,5 +54,14 @@ relations:
   reason: Pablo la saluda entre los cristianos de Roma (Ro 16:6).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '保罗在罗马的基督徒当中问候了她（罗16:6）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '罗马的马利亚'
+  disambiguation: '罗马会众的马利亚。《洞悉圣经》把她和其他五位马利亚区分开。'
+  summary: '罗马的基督徒，保罗问候了她，称赞她为会众多多劳苦。圣经没有再提到她别的。'
+  reason: '《洞悉圣经》“马利亚”；罗16:6。她是第6条；那节经文的学习注释说她只出现在这里。日期是罗马书的写作时间，按圣经卷目约在56年。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -4,9 +4,15 @@ name: Monte Ebal
 names:
 - name: Monte Ebal
   note: No es Ebal, el hijo del horeo Sobal, que tiene ficha de persona.
+  zh:
+    name: 以巴路山
+    note: 不是以巴路，何利人琐巴的儿子，他有人的条目。
 - name: Jebel Eslamiyeh (Har ʽEval)
   modern: true
   note: Monte con el que Perspicacia identifica hoy el Ebal, al noreste del Guerizim, con Nablus en el valle que los separa.
+  zh:
+    name: 杰贝勒·伊斯拉米耶（哈·埃瓦勒）
+    note: 《洞悉圣经》认为今天的以巴路就是这座山，在基利心东北，拿布卢斯在分隔两座山的谷里。
 type: mountain
 lat: 32.234
 lon: 35.2733
@@ -27,11 +33,27 @@ links:
 - title: 'Perspicacia: «Ebal, Monte»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ebal-Monte/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以巴路山”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%B7%B4%E8%B7%AF%E5%B1%B1/
 - title: Deuteronomio 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/11/
   type: bible
+  zh:
+    title: 申命记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/11/
 - title: Deuteronomio 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/27/
   type: bible
+  zh:
+    title: 申命记 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/27/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 在杰贝勒·伊斯拉米耶（哈·埃瓦勒）的点，《洞悉圣经》给出的认定。
+  name: 以巴路山
+  reason: 《洞悉圣经》“以巴路山”第1、3和第5段；申11:29、30。OpenBible 的坐标：我们只取这个点。
+  summary: 撒马利亚900多米高的山，在基利心东北，隔着示剑谷跟它相对。咒诅应该在那里宣告，约书亚在那里向耶和华筑了一座坛。
+  checked_on: '2026-11-25'
+  status: pending

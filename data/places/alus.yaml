@@ -3,6 +3,8 @@ id: alus
 name: Alús
 names:
 - name: Alús
+  zh:
+    name: '亚录'
 type: region
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: sitio de Alús en el mapa B3, calculado ajustando la imagen a dieciséis lugares del mapa con punto de OpenBible.
     Radio nuestro.'
+  zh:
+    name: '据图版B3，在脱加与利非订之间'
+    reason: '《洞悉圣经》不知其位置，只知在脱加与利非订之间；图版B3以疑问号标出。'
+    note: '中心：图版B3中亚录的位置，通过将图像与OpenBible中16个有地点的地图对齐计算得出。半径为我们设定。'
 summary: Campamento de Israel en la península del Sinaí, entre Dofcá y Refidim. No se sabe dónde estaba.
 reason: Perspicacia «Alús»; Nú 33:13, 14. El mapa B3 lo pone con signo de duda.
 sources:
@@ -35,8 +41,20 @@ links:
 - title: 'Perspicacia: «Alús»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Al%C3%BAs/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚录”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%BD%95/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚录'
+  summary: '以色列人在西奈半岛的营地，位于脱加与利非订之间。具体位置不详。'
+  reason: '《洞悉圣经》“亚录”；民33:13、14。图版B3以疑问号标出。'
+  checked_on: '2026-11-25'
+  status: pending

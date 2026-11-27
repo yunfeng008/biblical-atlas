@@ -11,6 +11,8 @@ date:
   text: Pascua de 31 e.c.
   detail:
     month: nisan
+  zh:
+    text: '公元31年逾越节'
 narrative_order:
   series: a7
   order: 29
@@ -34,3 +36,10 @@ sources:
 - jy-cap-30
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶稣在安息日在毕士大池边治病'
+  summary: '在耶路撒冷，毕士大池边，耶稣在安息日医治了一个病了38年的人。一些犹太人想杀他，因为他这样做，又称上帝为父。'
+  reason: '附录A7-C第10行：31年逾越节。约5:1的学习注释解释说那个没有点名的节期就是这个逾越节；《洞悉圣经》“毕士大”说水池在圣殿北面。'
+  checked_on: '2026-11-25'
+  status: pending

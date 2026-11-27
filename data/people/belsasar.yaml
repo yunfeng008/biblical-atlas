@@ -3,6 +3,8 @@ id: belsasar
 name: Belsasar
 names:
 - name: Belsasar
+  zh:
+    name: 伯沙撒
 date:
   from: -552
   to: -538
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 553-539 a.e.c., reinado de Belsasar
+  zh:
+    text: 公元前553—539年，伯沙撒在位期间
 summary: Primogénito de Nabonido y corregente en Babilonia mientras su padre vivía en Temá. En su banquete apareció la escritura
   en la pared, y murió la noche en que cayó la ciudad.
 reason: 'Perspicacia «Belsasar»: ejerció la autoridad real desde el tercer año de Nabonido y murió al caer la ciudad, un
@@ -27,9 +31,15 @@ links:
 - title: 'Perspicacia: «Belsasar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Belsasar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伯沙撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E6%B2%99%E6%92%92/
 - title: Daniel 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/5/
   type: bible
+  zh:
+    title: 但以理书 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/5/
 not_claimed:
 - 'Que Belsasar fuera nieto de Nabucodonosor: es una hipótesis que no todos aceptan.'
 relations:
@@ -43,6 +53,8 @@ relations:
   checked_on: '2026-09-29'
   word: father
   status: verified
+  zh:
+    reason: 《洞悉圣经》“伯沙撒”：拿波尼度的长子和摄政王。
 - type: died_in
   place: babilonia
   date:
@@ -53,6 +65,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 539 a.e.c. (5 de octubre)
+    zh:
+      text: 公元前539年（10月5日）
   inferred: false
   sources:
   - it-belsasar
@@ -60,6 +74,8 @@ relations:
   reason: 'Da 5:30 y Perspicacia «Belsasar»: murió al caer Babilonia.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: 但5:30和《洞悉圣经》“伯沙撒”：他在巴比伦陷落时死去。
 - type: holds_office
   place: babilonia
   office: coregent
@@ -71,6 +87,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 553-539 a.e.c.
+    zh:
+      text: 公元前553-539年
   inferred: true
   sources:
   - daniel-5
@@ -82,14 +100,29 @@ relations:
     este, que «Toda Escritura», libro 27, pone en 553; murió en 539.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但5:1；7:1；8:1称他为王。《洞悉圣经》“伯沙撒”：他从父亲拿波尼度第三年起任摄政王，《圣经全都受上帝感动而有益》第27章把那年定在553年；他死于539年。
 perspicacia: '1200000628'
 history:
 - date: '2026-10-14'
   change: La fecha solo daba su muerte. Da 7:1 cuenta su primer año, que «Toda Escritura», libro 27, nota f, pone en 553,
     el tercero de Nabonido según Perspicacia «Belsasar».
   source: daniel-7
+  zh:
+    change: 日期原来只写了他的死。按《圣经全都受上帝感动而有益》第27章注释f，但7:1提到他的元年，定在553年，也就是《洞悉圣经》“伯沙撒”说的拿波尼度第三年。
 - date: '2026-10-14'
   change: El cargo de corregente lleva ya la fecha de su reinado, 553-539, y su razón cita Da 7:1 y 8:1.
   source: daniel-7
+  zh:
+    change: 摄政王的职位已经带有他执政的日期553—539年，原因引用但7:1和8:1。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 伯沙撒
+  not_claimed:
+  - 伯沙撒是尼布甲尼撒的外孙：这是一种不是人人都接受的假设。
+  reason: 《洞悉圣经》“伯沙撒”：从拿波尼度第三年起行使王权，城陷落时死去，按公历是10月5日。但5:1、30。
+  summary: 拿波尼度的长子，在父亲住在提玛期间任巴比伦的摄政王。在他的宴会上，墙上出现了字迹；就在城陷落的那天晚上，他死了。
+  checked_on: '2026-11-27'
+  status: pending

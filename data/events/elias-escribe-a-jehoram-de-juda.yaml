@@ -9,6 +9,8 @@ date:
   from: -912
   to: -905
   text: 'entre 913 y 906 a.e.c. (tiempo narrativo: hacia el final del reinado de Jehoram de Judá)'
+  zh:
+    text: '公元前913至906年间（叙事时间：犹大王约兰在位将近结束时）'
 narrative_order:
   series: 2-cronicas
   order: 21012
@@ -37,5 +39,15 @@ links:
 - title: 'Perspicacia: «Elías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/El%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '以利亚写信给犹大王约兰'
+  summary: '约兰收到先知以利亚的一封信：因为他效法以色列诸王，杀了自己的兄弟，耶和华要惩罚他的百姓和家人，他要患肠病。'
+  reason: '《洞悉圣经》“以利亚”第1条把这封信放在约兰八年作王快结束的时候，约兰从公元前913年开始作王（附录A6-A），那是在他被旋风接去多年之后。经文没有说他们在哪里。'
+  checked_on: '2026-11-25'
+  status: pending

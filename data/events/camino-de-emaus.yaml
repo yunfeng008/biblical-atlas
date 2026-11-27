@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 16
+  zh:
+    text: '公元33年尼散月16日'
 places:
 - emaus
 - jerusalen
@@ -38,5 +40,15 @@ history:
   change: 'El encuentro y la cena pasan camino de Emaús y en la aldea (Lu 24:13-31): Emaús es el sitio principal y va primero.
     Como su ubicación es incierta, el suceso ya no sitúa a nadie.'
   source: lucas-24
+  zh:
+    change: '相遇和晚餐发生在去以马忤斯的路上和村子里（路24:13-31）：以马忤斯是主要地点，排第一。因为位置不确定，这件事不再定位任何人。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '与两个门徒同去以马忤斯'
+  summary: '耶稣和革流巴以及另一个门徒同去以马忤斯，一路向他们讲解圣经。他们在擘饼的时候认出了他，当晚就回了耶路撒冷。'
+  reason: '附录A7-H把以马忤斯列为尼散月16日的地点之一；《洞悉圣经》“革流巴”和“以马忤斯”（第2段）。'
+  search: '以马忤斯 革流巴'
+  checked_on: '2026-11-25'
+  status: pending

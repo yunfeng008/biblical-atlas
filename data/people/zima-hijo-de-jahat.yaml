@@ -3,6 +3,8 @@ id: zima-hijo-de-jahat
 name: Zimá
 names:
 - name: Zimá
+  zh:
+    name: 西玛
 perspicacia: '1200004735'
 summary: Levita guersonita, hijo de Jáhat y padre de Joá. Perspicacia ve posible que sea el Zimá de la línea de Asaf (1Cr
   6:42).
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Zimá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zim%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“辛玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BE%9B%E7%8E%9B/
 relations:
 - type: kin
   person: jahat-hijo-de-libni
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 6:20: «su hijo Zimá», tras Jáhat.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:20：雅哈之后说“他的儿子西玛”。
 - type: same_as
   person: zima-hijo-de-simei
   certainty: possible
@@ -34,6 +41,8 @@ relations:
   reason: 'Perspicacia «Zimá»: posiblemente es el mismo Zimá de 1Cr 6:42.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西玛”：他可能是代上6:42的西玛。
 - type: same_as
   person: zima-padre-de-joa
   certainty: possible
@@ -44,5 +53,14 @@ relations:
   reason: 'Perspicacia «Zimá»: si la genealogía de Leví omite nombres, el hijo de Jáhat podría ser el Zimá de 2Cr 29:12.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西玛”：如果利未的家谱省略了名字，雅哈的儿子可能是代下29:12的西玛。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 西玛
+  reason: 《洞悉圣经》“西玛”；代上6:20。
+  summary: 革顺族利未人，雅哈的儿子、约亚的父亲。《洞悉圣经》认为他可能是亚萨一系的西玛（代上6:42）。
+  checked_on: '2026-11-27'
+  status: pending

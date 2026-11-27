@@ -3,9 +3,14 @@ id: guimzo
 name: Guimzó
 names:
 - name: Guimzó
+  zh:
+    name: '瑾琐'
 - name: Gimzu
   modern: true
   note: Pueblo con el que Perspicacia suele identificar la ciudad, unos 23 km al sureste de Tel Aviv-Yafo.
+  zh:
+    name: '金祖'
+    note: '《洞悉圣经》一般认为这座城就是这个村子，在特拉维夫—雅法东南约23公里。'
 type: city
 lat: 31.929705
 lon: 34.946809
@@ -24,8 +29,21 @@ links:
 - title: 'Perspicacia: «Guimzó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guimz%C3%B3/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“瑾琐”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%91%BE%E7%90%90/'
 - title: 2 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: '历代志下 28（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/28/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '瑾琐'
+  summary: '犹大的一座城，亚哈斯在位时被非利士人连同属城一起攻取。一般认为就是金祖，在特拉维夫—雅法东南约23公里。'
+  reason: '《洞悉圣经》“瑾琐”；代下28:18。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 的首选认定，吉姆祖：就是《洞悉圣经》一般认为的那个金祖。'
+  checked_on: '2026-11-25'
+  status: pending

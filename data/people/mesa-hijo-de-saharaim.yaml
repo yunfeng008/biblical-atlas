@@ -3,6 +3,8 @@ id: mesa-hijo-de-saharaim
 name: Mesá
 names:
 - name: Mesá
+  zh:
+    name: 米沙
 perspicacia: 1200003006#3
 disambiguation: Mesá hijo de Saharaim, benjamita; no Mesá, el rey de Moab, ni el Mesá de la línea de Caleb.
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Mesá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mes%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%B2%99/
 relations:
 - type: kin
   person: saharaim
@@ -27,6 +32,8 @@ relations:
   reason: 1Cr 8:9, 10 lo cuenta entre los hijos de Saharaim.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:9、10把他列在沙哈连的儿子中。
 - type: kin
   person: hodes
   word: mother
@@ -36,5 +43,15 @@ relations:
   reason: '1Cr 8:9: su madre fue Hodes.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:9：他的母亲是何得。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 沙哈连的儿子米沙，便雅悯人；不是摩押王米沙，也不是迦勒一系的米沙。
+  name: 米沙
+  reason: 《洞悉圣经》“米沙”第3条；代上8:1、8-10。
+  summary: 便雅悯人，是沙哈连和何得的儿子，一家之长。
+  checked_on: '2026-11-27'
+  status: pending

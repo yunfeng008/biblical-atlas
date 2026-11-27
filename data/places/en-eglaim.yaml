@@ -4,6 +4,9 @@ name: En-Eglaim
 names:
 - name: En-Eglaim
   note: Perspicacia le da el sentido de «fuente de dos terneros».
+  zh:
+    name: 隐以革莲
+    note: 《洞悉圣经》解释它的意思是“两只牛犊的泉源”。
 type: city
 lat: null
 lon: null
@@ -25,6 +28,10 @@ candidates:
   coord_source: openbible:ad44943
   coord_url: https://www.openbible.info/geo/ancient/ad44943/eneglaim
   note: Segunda identificación de OpenBible; solo tomamos el punto.
+  zh:
+    name: 因费什卡，在死海西北
+    reason: 几乎所有学者把它放在西岸这处绿洲，离隐基底约29公里（《洞悉圣经》）。
+    note: OpenBible 的第二个定点；我们只取这个点。
 - name: Cerca de Zóar, en la orilla sureste
   geometry:
     type: zone
@@ -40,6 +47,10 @@ candidates:
     (Perspicacia).
   coord_source: calculation
   note: 'Centro: punto de es-Safi que OpenBible da a Zóar (aacfcda), 31,0369 N; 35,4877 E. El radio de 15 km es nuestro.'
+  zh:
+    name: 靠近琐珥，在东南岸
+    reason: 别人，像 Y. 亚丁一样，在死海东南找它，好让捕鱼从一岸到另一岸都包括（《洞悉圣经》）。
+    note: 中心：OpenBible 给琐珥的萨菲点（aacfcda），31.0369 N；35.4877 E。15公里的半径是我们定的。
 summary: Lugar junto a un manantial a orillas del mar Muerto. En la visión de Ezequiel, las aguas saneadas tendrán pescadores
   desde En-Guedí hasta En-Eglaim.
 reason: 'Perspicacia «En-eglaim»; Eze 47:8-10. Perspicacia recoge dos zonas sin elegir y trata en otro artículo la Eglaim
@@ -52,8 +63,21 @@ links:
 - title: 'Perspicacia: «En-eglaim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/En-eglaim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“隐以革莲”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9A%90%E4%BB%A5%E9%9D%A9%E8%8E%B2/
 - title: Ezequiel 47 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/47/
   type: bible
+  zh:
+    title: 以西结书 47（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/47/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 隐以革莲
+  summary: 死海边一处泉水旁的地方。在以西结的异象里，水得了医治，从隐基底到隐以革莲都有渔夫。
+  reason: 《洞悉圣经》“隐以革莲”；结47:8-10。《洞悉圣经》收录了两个地区，没有选，摩押的以基莲在另一篇文章里讲。OpenBible：只有这些点。
+  checked_on: '2026-11-25'
+  status: pending

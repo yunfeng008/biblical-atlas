@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 617 y 607 a.e.c. (tiempo narrativo: reinando Sedequías, tras el destierro de Jeconías)'
+  zh:
+    text: 公元前617–607年（叙事时间：西底家作王期间，耶哥尼雅被掳之后）
 narrative_order:
   series: jeremias
   order: 424001
@@ -37,13 +39,28 @@ links:
 - title: Jeremías 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/24/
   type: bible
+  zh:
+    title: 耶利米书 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/24/
 - title: 'Perspicacia: «Jeremías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 24001 a 424001: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从24001改成424001：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米看见两筐无花果
+  summary: 耶和华给耶利米看放在圣殿前的两筐无花果，一筐极好，一筐坏得不能吃。好的就是和耶哥尼雅一起被掳的人，他们要回来；坏的就是西底家和留在犹大或埃及的人。
+  reason: 耶24:1把它放在耶哥尼雅被掳（公元前617年，研究3）之后，24:8说西底家在位、耶路撒冷还在（公元前607年陷落）。异象在圣殿前：没有把任何人定位到具体地点。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

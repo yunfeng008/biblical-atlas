@@ -3,8 +3,13 @@ id: jesisai
 name: Jesisái
 names:
 - name: Jesisái
+  zh:
+    name: 耶西筛
 - name: Jesisai
   note: Grafía de Perspicacia.
+  zh:
+    name: 耶西筛
+    note: 《洞悉圣经》的拼法。
 perspicacia: '1200002444'
 summary: Gadita, hijo de Jahdó y padre de Miguel, en la línea de Abihail.
 reason: Perspicacia «Jesisai»; 1Cr 5:14.
@@ -15,6 +20,9 @@ links:
 - title: 'Perspicacia: «Jesisai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jesisai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶示筛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%A4%BA%E7%AD%9B/
 relations:
 - type: kin
   person: jahdo
@@ -25,5 +33,14 @@ relations:
   reason: 1Cr 5:14 da la línea de padre a hijo, de Buz a Abihail.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:14按父子次序列出家谱，从布斯到亚比孩。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶西筛
+  summary: 迦得人，雅多的儿子，米迦勒的父亲，亚比孩一系的人。
+  reason: 《洞悉圣经》“耶西筛”；代上5:14。
+  checked_on: '2026-11-27'
+  status: pending

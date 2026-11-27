@@ -3,8 +3,13 @@ id: helcai
 name: Helcái
 names:
 - name: Helcái
+  zh:
+    name: 希勒凯
 - name: Helqai
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 希勒凯
+    note: 《洞悉圣经》标题的拼写。
 perspicacia: '1200001975'
 summary: Sacerdote que encabezaba la casa paterna de Merayot en días del sumo sacerdote Joiaquim.
 reason: Perspicacia «Helqai»; Ne 12:12, 15.
@@ -15,6 +20,9 @@ links:
 - title: 'Perspicacia: «Helqai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Helqai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希勒凯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%8B%92%E5%87%AF/
 relations:
 - type: kin
   person: merayot-familia-sacerdotal
@@ -25,6 +33,8 @@ relations:
   reason: 'Ne 12:12-21: Helcái encabezaba la casa paterna que llevaba el nombre de este sacerdote.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12-21：希勒凯是这个祭司父家的首领，父家以这位祭司的名字命名。
 - type: holds_office
   office: priest
   inferred: false
@@ -33,5 +43,14 @@ relations:
   reason: 'Ne 12:12: los jefes de las casas paternas de días de Joiaquim eran sacerdotes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12：约雅金时代各父家的首领都是祭司。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 希勒凯
+  reason: 《洞悉圣经》“希勒凯”；尼12:12、15。
+  summary: 约雅金任大祭司时期，米拉约父家的首领祭司。
+  checked_on: '2026-11-27'
+  status: pending

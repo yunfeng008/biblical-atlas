@@ -3,6 +3,8 @@ id: elisa
 name: Elisá
 names:
 - name: Elisá
+  zh:
+    name: 以利沙
 perspicacia: '1200001317'
 summary: Hijo de Javán y cabeza de una familia que pobló islas y costas. Ezequiel nombra las islas de Elisá, que daban a Tiro
   hilo azul y lana púrpura; los indicios apuntan a Grecia, sin pruebas firmes.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Elisá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elis%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊利沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%88%A9%E6%B2%99/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: javan
@@ -29,10 +37,21 @@ relations:
   reason: Gé 10:4 lo nombra el primero de los hijos de Javán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:4说他是雅完的儿子当中第一个。
 history:
 - date: '2026-10-13'
   change: 'Las islas de Elisá no vendían tinte: según Eze 27:7 y Perspicacia «Elisá», daban hilo azul y lana teñida de púrpura
     para los toldos.'
   source: it-elisa
+  zh:
+    change: 以利沙群岛不是卖染料：按结27:7和《洞悉圣经》“以利沙”，它们提供蓝色线和染成紫色的羊毛做篷帐。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 以利沙
+  reason: 《洞悉圣经》“以利沙”；创10:4、5。
+  summary: 雅完的儿子，一个家族的首领，他们住在各海岛和沿海一带。以西结提到以利沙群岛，它们给推罗提供蓝色线和紫色羊毛；种种迹象指向希腊，但没有确凿证据。
+  checked_on: '2026-11-27'
+  status: pending

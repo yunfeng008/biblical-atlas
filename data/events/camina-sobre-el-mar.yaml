@@ -11,6 +11,8 @@ date:
   text: cerca de la Pascua de 32 e.c.
   detail:
     month: nisan
+  zh:
+    text: '公元32年逾越节前后'
 narrative_order:
   series: a7
   order: 51
@@ -37,3 +39,10 @@ sources:
 - jy-cap-53
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '在海上行走，在革尼撒勒治病'
+  summary: '众人想立他为王，耶稣退去祷告。天快亮时，他在水面上行走，追上船，彼得也向他走了一段路；他们在革尼撒勒上岸，治好了许多病人。'
+  reason: '附录A7-D第10行：湖的东北岸和革尼撒勒。《洞悉圣经》“革尼撒勒”（第2段）描述了他行医治的平原。'
+  checked_on: '2026-11-25'
+  status: pending

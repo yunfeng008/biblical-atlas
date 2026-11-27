@@ -3,6 +3,8 @@ id: tibni
 name: Tibní
 names:
 - name: Tibní
+  zh:
+    name: 提比尼
 date:
   from: -950
   to: -946
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 951-947 a.e.c.
+  zh:
+    text: 约公元前951–947年
 summary: Hijo de Guinat. Parte del pueblo lo quiso rey frente a Omrí; tras unos cuatro años de división perdió y murió.
 reason: Perspicacia «Tibní»; 1Re 16:21-22.
 sources:
@@ -21,9 +25,15 @@ links:
 - title: 'Perspicacia: «Tibní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tibn%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“提比尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E6%AF%94%E5%B0%BC/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 perspicacia: '1200004400'
 checked_on: '2026-09-30'
 status: verified
@@ -38,6 +48,8 @@ relations:
   reason: '1Re 16:21, 22: Tibní hijo de Guinat.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:21、22：基纳的儿子提比尼。
 - type: tie
   person: omri
   word: enemy
@@ -48,3 +60,12 @@ relations:
   reason: '1Re 16:21, 22: el pueblo se dividió entre Tibní y Omrí, y los de Omrí vencieron.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:21、22：百姓分成两派，一派拥护提比尼，一派拥护暗利，暗利一派获胜。
+
+zh:
+  name: 提比尼
+  reason: 《洞悉圣经》“提比尼”；王上16:21-22。
+  summary: 基纳的儿子。一部分百姓想立他作王，对抗暗利；分裂约四年后他败亡了。
+  checked_on: '2026-11-27'
+  status: pending

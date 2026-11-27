@@ -2,6 +2,8 @@
 id: vision-del-tercer-ano-de-ciro
 title: Última visión de Daniel, junto al Tigris
 date:
+  zh:
+    text: '公元前536至535年，居鲁士第三年'
   from: -535
   to: -534
   precision: range
@@ -34,23 +36,42 @@ links:
 - title: 'Perspicacia: «Daniel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Daniel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“但以理”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%86%E4%BB%A5%E7%90%86/'
 - title: Daniel 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/10/
   type: bible
+  zh:
+    title: '但以理书 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/10/'
 history:
 - date: '2026-10-14'
   change: «Profecías de Daniel», cap. 12, párr. 3, la publicación más reciente, da el año tercero de Ciro como 536/535; el
     día 24 del primer mes (Da 10:4) va en la razón.
   source: dp-12
+  zh:
+    change: '《要留意但以理的预言！》第12章第3段，即最新的出版物，把居鲁士第三年定为536/535年；正月二十四日（但10:4）放在理由中。'
 - date: '2026-10-14'
   change: 'Los capítulos 10 a 12 son una sola visión: el pasaje la cubre entera, no solo su comienzo y su último versículo.'
   source: daniel-10
+  zh:
+    change: '第10至12章是一个异象：该段落涵盖整个异象，不只是它的开头和最后一节。'
 - date: '2026-10-14'
   change: 'La razón recoge el día del texto, el lugar y por qué el año queda en 536-535: el párr. 5 de «Profecías de Daniel»,
     cap. 12, encaja mejor con nisán de 535.'
   source: daniel-10
+  zh:
+    change: '理由中收录了经文的日子、地点以及为什么年份定在536至535年：《要留意但以理的预言！》第12章第5段与公元前535年的尼散月更吻合。'
 narrative_order:
   series: daniel
   order: 110001
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '但以理最后的异象，在底格里斯河边'
+  summary: '在居鲁士第三年，但以理在底格里斯河边得到关于波斯诸王以及北方王和南方王之间冲突的异象。这是关于他所知的最后记载。'
+  reason: '《要留意但以理的预言！》第12章第3段：居鲁士第三年，536/535年；《洞悉圣经》「但以理」说是536年。但10:4：正月二十四日，在底格里斯河边。第5段说圣殿的根基已经立好，是在536年以亚月。'
+  checked_on: '2026-11-25'
+  status: pending

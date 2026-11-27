@@ -2,6 +2,8 @@
 id: el-pueblo-da-mas-de-lo-necesario
 title: El pueblo da más de lo necesario y Moisés lo detiene
 date:
+  zh:
+    text: '公元前1513年至1512年之间（叙事时间：摩西带着新法版从西奈下来之后、公元前1512年亚笔月1日支搭圣幕之前）'
   from: -1512
   to: -1511
   precision: range
@@ -33,5 +35,15 @@ links:
 - title: Éxodo 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/36/
   type: bible
+  zh:
+    title: '出埃及记 36（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/36/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '百姓奉献的超过所需，摩西叫他们停下'
+  summary: '摩西把收集的财物交给比撒列、亚何利亚伯和工匠，但百姓每天早晨还在带来奉献。工匠告诉他材料有多余，他就叫人在营里宣告，不许再带来。'
+  reason: '在摩西公元前1513年带着新法版下山之后，那是出埃及的年份（研究3），在公元前1512年亚笔月1日支搭圣幕之前。《洞悉圣经》“比撒列”第1条。'
+  checked_on: '2026-11-25'
+  status: pending

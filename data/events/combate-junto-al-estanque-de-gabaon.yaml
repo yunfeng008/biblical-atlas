@@ -11,6 +11,9 @@ date:
   text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
   note: «David», párr. 20, e «Is-bóset», párr. 3, ponen la muerte de Is-Bóset unos dos años después de 1077; «Hebrón», núm.
     3, párr. 5, pone el paso de Abner a David hacia el final del reinado en Hebrón (1070).
+  zh:
+    text: '约公元前1077–1075年（叙事时间：在伊施波设统治的两年里）'
+    note: '《洞悉圣经》“大卫”第20段和“伊施波设”第3段认为，伊施波设死于公元前1077年后约两年；“希伯仑”第3条第5段把押尼珥归顺大卫放在希伯仑统治快结束时（公元前1070年）。'
 narrative_order:
   series: 2-samuel
   order: 2012
@@ -39,11 +42,27 @@ links:
 - title: 2 Samuel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/2/
   type: bible
+  zh:
+    title: '撒母耳记下 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/2/'
 - title: 'Perspicacia: «Gabaón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gaba%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基遍”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E9%81%8D/'
 - title: 'Perspicacia: «Joab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joab/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约押”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8A%BC/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫的人在基遍池旁胜过押尼珥的人'
+  summary: '押尼珥的人和约押的人坐在基遍池的两边。各出十二人比武，全部战死在希利甲哈锁琳；接下来的战斗中，大卫一方获胜。'
+  reason: '撒下2:12–17；《洞悉圣经》“基遍”、“约押”第2条和“希利甲哈锁琳”。大卫在公元前1077年受膏（研究3），伊施波设约两年后去世（《洞悉圣经》“大卫”第20段）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

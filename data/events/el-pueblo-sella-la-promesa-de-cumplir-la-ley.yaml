@@ -2,6 +2,8 @@
 id: el-pueblo-sella-la-promesa-de-cumplir-la-ley
 title: El pueblo sella por escrito la promesa de cumplir la Ley
 date:
+  zh:
+    text: '公元前455年提斯利月二十四日'
   from: -454
   to: -454
   precision: day
@@ -104,3 +106,10 @@ sources:
 - si-3
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '民众盖章立约要遵守律法'
+  summary: '民众承认全国的罪之后，立约盖章要遵守律法：不与外族人通婚，守安息日，供养圣殿。尼希米第一个盖章。'
+  reason: '大会是七月二十四日的大会（尼9:1）；《洞悉圣经》「尼希米」把它定在公元前455年住棚节之后，即城墙完工那年（研究3）。只有尼希米列入在场人物：其他名字可能是家族。'
+  checked_on: '2026-11-25'
+  status: pending

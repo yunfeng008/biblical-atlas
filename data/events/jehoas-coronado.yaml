@@ -43,23 +43,44 @@ links:
 - title: 'Perspicacia: «Jehoás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeho%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约阿施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E9%98%BF%E6%96%BD/
 - title: 'Perspicacia: «Atalía»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atal%C3%ADa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚他利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BB%96%E5%88%A9%E9%9B%85/
 - title: 2 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/11/
   type: bible
+  zh:
+    title: 列王纪下 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/11/
 search: Jehoás coronado Jehoiadá
 history:
 - date: '2026-09-30'
   change: 'El sitio principal pasa a ser el monte Moria: la coronación fue en el patio del templo (2Re 11:11-13), como los
     demás sucesos del templo.'
   source: 2-reyes-11
+  zh:
+    change: 主要地点改成摩利亚山：加冕是在圣殿院子里（王下11:11-13），和其他圣殿事件一样。
 - date: '2026-09-30'
   change: Los pasajes del pacto y del templo de Baal (2Re 11:17, 18; 2Cr 23:16-19) pasan a su propio suceso.
   source: 2-reyes-11
+  zh:
+    change: 关于立约和巴力庙的经文（王下11:17、18；代下23:16-19）归到它们自己的事件里。
 narrative_order:
   series: 2-reyes
   order: 11004
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 约阿施加冕，亚他利雅被处死
+  summary: 七岁的约阿施由大祭司耶何耶大在圣殿院子里、在武装守卫中加冕。亚他利雅喊这是阴谋，被处死了。
+  reason: 研究3把约阿施登基定在公元前898年；《洞悉圣经》“约阿施”第1条第3段和“亚他利雅”第1条第3段。
+  search: 约阿施 加冕 耶何耶大
+  checked_on: '2026-11-25'
+  status: pending

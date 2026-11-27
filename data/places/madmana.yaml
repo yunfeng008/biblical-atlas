@@ -3,9 +3,14 @@ id: madmana
 name: Madmaná
 names:
 - name: Madmaná
+  zh:
+    name: 麦玛拿
 - name: Bet-Marcabot
   note: Nombre de Jos 19:5 y 1Cr 4:31; significa «casa de los carros». Perspicacia cree que quizá fue un nombre secundario
     de Madmaná.
+  zh:
+    name: 伯玛加博
+    note: 书19:5和代上4:31的名字；意思是“战车之家”。《洞悉圣经》认为它可能是麦玛拿的第二个名字。
 type: city
 lat: 31.350265
 lon: 34.928577
@@ -29,14 +34,33 @@ links:
 - title: 'Perspicacia: «Madmaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Madman%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“麦玛拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BA%A6%E7%8E%9B%E6%8B%BF/
 - title: 'Perspicacia: «Bet-marcabot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-marcabot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伯玛加博”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E7%8E%9B%E5%8A%A0%E5%8D%9A/
 - title: Josué 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/15/
   type: bible
+  zh:
+    title: 约书亚记 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/15/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  coord_note: 基尔贝特·塔特里特，OpenBible 的第一个定点；《洞悉圣经》把它当作最有可能的提议。
+  name: 麦玛拿
+  reason: 《洞悉圣经》“麦玛拿”第2条，和“伯玛加博”：平行的名单表明是同一座城。书15:31；19:5；代上4:31。OpenBible：只取这个点。
+  summary: 犹大南部归西缅作飞地的城，书19:5叫它伯玛加博。可能供从别是巴往北的战车使用。提议的地点是基尔贝特·塔特里特，在别是巴东北约15公里。
+  checked_on: '2026-11-25'
+  status: pending

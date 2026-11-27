@@ -3,6 +3,8 @@ id: zair
 name: Zaír
 names:
 - name: Zaír
+  zh:
+    name: '撒益'
 type: city
 lat: 31.036904
 lon: 35.487657
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Zaír»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Za%C3%ADr/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒益”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%9B%8A/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '撒益'
+  summary: '以东或其周围的地方。犹大王约兰被以东人围住，在那里夜间袭击了他们。不知道它在哪里。'
+  reason: '《洞悉圣经》“撒益”；王下8:21。OpenBible：只取这个点。'
+  coord_note: '萨菲的点，OpenBible 的第一个认定，把它当作琐珥。《洞悉圣经》不知道这个地方：只说它在以东或附近。'
+  checked_on: '2026-11-25'
+  status: pending

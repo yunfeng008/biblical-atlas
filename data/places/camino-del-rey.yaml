@@ -3,9 +3,14 @@ id: camino-del-rey
 name: Camino del Rey
 names:
 - name: Camino del Rey
+  zh:
+    name: 王家大道
 parts:
 - name: Camino de Basán
   note: Perspicacia cree que así se llamaba su tramo norte, de Hesbón a Astarot (Nú 21:33).
+  zh:
+    name: 巴珊路
+    note: 《洞悉圣经》认为这是它北段的名字，从希实本到亚斯他录（民21:33）。
 type: region
 lat: 31.9547
 lon: 35.9343
@@ -29,11 +34,28 @@ links:
 - title: 'Perspicacia: «Camino del rey»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Camino-del-rey/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“王家大道”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%8B%E5%AE%B6%E5%A4%A7%E9%81%93/
 - title: Números 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/20/
   type: bible
+  zh:
+    title: 民数记 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/20/
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: 民数记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 王家大道
+  summary: 一条从南向北穿过亚拉巴和约旦河东高原的路，经过以东的主要城市。以色列答应，如果以东和西宏让他们通过，他们就不离开这条路。
+  reason: 《洞悉圣经》“王家大道”和“以东”，“战略位置”一节；民20:17。OpenBible：只取这个点。
+  coord_note: OpenBible 给这条路的代表点，它从亚喀巴湾向北，至少到雅博河，也许到大马士革。OpenBible 给亚扪同一个点。
+  checked_on: '2026-11-25'
+  status: pending

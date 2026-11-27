@@ -3,8 +3,13 @@ id: sinim
 name: Sinim
 names:
 - name: Sinim
+  zh:
+    name: '秦国'
 - name: País de Sinim
   note: Forma completa de Is 49:12 y título del artículo de Perspicacia.
+  zh:
+    name: '秦国'
+    note: '赛49:12的完整说法，也是《洞悉圣经》文章的标题。'
 type: country
 lat: null
 lon: null
@@ -26,6 +31,10 @@ candidates:
   note: Punto de Asuán, la única identificación de la ficha Syene de OpenBible, que asigna Is 49:12 a ese sitio.
   coord_source: openbible:a8a6a5b
   coord_url: https://www.openbible.info/geo/ancient/a8a6a5b/syene
+  zh:
+    name: '西耶尼，在埃及最南端（阿斯旺）'
+    reason: '《洞悉圣经》“希尼地”说，某些学者把它等同于结30:6的西耶尼，但没有肯定这种说法。'
+    note: '阿斯旺的点，OpenBible 的西耶尼条目唯一的认定，它把赛49:12归到这个地方。'
 - name: Elam, en la tierra de los persas
   geometry:
     type: point
@@ -41,6 +50,10 @@ candidates:
   note: Punto de Susa, el mismo que usa elam como representativo del país.
   coord_source: openbible:a7e3a59
   coord_url: https://www.openbible.info/geo/ancient/a7e3a59/elam
+  zh:
+    name: '以拦，在波斯人之地'
+    reason: '《洞悉圣经》“希尼地”：希伯来文说秦国的地方，七十士译本写波斯人之地，包括以拦，古阿卡德语中以拦的名字是 Si-nim。'
+    note: '苏撒的点，以拦条目也用它作为国家的代表点。'
 summary: País del que, según Is 49:12, volverían israelitas dispersos. Como el versículo nombra aparte el norte y el oeste,
   Perspicacia lo supone al sur o al este de Israel; su sitio sigue sin saberse.
 reason: Perspicacia «Sinim, País de»; Is 49:12. El mapa solo muestra los dos candidatos que recoge ese artículo.
@@ -54,8 +67,22 @@ links:
 - title: 'Perspicacia: «Sinim, País de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sinim-Pa%C3%ADs-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希尼地”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%B0%BC%E5%9C%B0/'
 - title: Isaías 49 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/49/
   type: bible
+  zh:
+    title: '以赛亚书 49（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/49/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '秦国'
+  summary: '按赛49:12，分散的以色列人要从那里回来。既然那节经文另外提到了北方和西方，《洞悉圣经》推测它在以色列的南方或东方；它的位置至今不明。'
+  reason: '《洞悉圣经》“希尼地”；赛49:12。地图上只显示那篇文章提到的两个可能地点。'
+  not_claimed:
+  - '秦国就是西耶尼或以拦：《洞悉圣经》只收录了这两个说法，位置仍不确定。'
+  checked_on: '2026-11-25'
+  status: pending

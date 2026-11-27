@@ -3,6 +3,8 @@ id: abiasaf
 name: Abiasaf
 names:
 - name: Abiasaf
+  zh:
+    name: 亚比亚撒
 perspicacia: '1200000029'
 summary: Levita, hijo de Coré y descendiente de Cohat. No murió en la rebelión de su padre; los descendientes de Coré aparecen
   luego en los encabezamientos de varios salmos.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Abiasaf»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abiasaf/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比亚撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E4%BA%9A%E6%92%92/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: core-hijo-de-izhar
@@ -30,6 +38,8 @@ relations:
   reason: 'Éx 6:24: hijo de Coré.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:24：可拉的儿子。
 - type: same_as
   person: ebiasaf
   certainty: probable
@@ -41,5 +51,14 @@ relations:
   reason: 'Perspicacia «Abiasaf»: parece que 1Cr 6:37 lo llama Ebiasaf, y quizá también 6:23.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚比亚撒”：代上6:37似乎称他为以比雅撒，也许6:23也是。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚比亚撒
+  reason: 《洞悉圣经》“亚比亚撒”；出6:24。
+  summary: 利未人，可拉的儿子、哥辖的后代。他没有死于父亲的叛乱；后来可拉子孙的名字出现在多篇诗篇的题注中。
+  checked_on: '2026-11-27'
+  status: pending

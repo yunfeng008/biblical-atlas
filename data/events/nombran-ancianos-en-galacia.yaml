@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+  zh:
+    text: '约公元47–48年之间（叙事时间：次序确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 1421
@@ -31,3 +33,10 @@ sources:
 search: nombran ancianos Hechos 14
 checked_on: '2026-09-28'
 status: verified
+zh:
+  title: '在加拉太的新会众中任命长老'
+  summary: '返回途中经过路司得、以哥念和安提阿，他们鼓励门徒，并通过祷告和禁食，在每个会众中任命长老。'
+  reason: '《洞悉圣经》“保罗”（第12段），以及徒14:23的学习注释。'
+  search: '任命 长老 使徒行传 14'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,14 +3,22 @@ id: sicar
 name: Sicar
 names:
 - name: Sicar
+  zh:
+    name: '叙加'
 - name: ʽAskar
   modern: true
   note: Aldea con la que la nota de Jn 4:5 identifica la ciudad, cerca de Nablus y a unos 700 m del pozo de Jacob.
+  zh:
+    name: '阿斯卡尔'
+    note: '约4:5的学习注释认为这座城就是这个村庄，在纳布卢斯附近，离雅各井约700米。'
 parts:
 - name: Pozo de Jacob
   near: true
   note: Pozo hondo junto a Sicar donde Jesús habló con la samaritana (Jn 4:6). Perspicacia lo llama «Fuente de Jacob» y lo
     pone en Bir Yaʽqub; OpenBible no le da punto.
+  zh:
+    name: '雅各井'
+    note: '叙加附近的深井，耶稣在那里和撒马利亚妇人说话（约4:6）。《洞悉圣经》称它为“雅各泉”，放在比尔雅各布；OpenBible 没有给它点。'
 type: city
 lat: 32.21776
 lon: 35.28897
@@ -30,8 +38,20 @@ links:
 - title: 'Perspicacia: «Sicar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sicar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“叙加”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%99%E5%8A%A0/'
 - title: Juan 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/4/
   type: bible
+  zh:
+    title: '约翰福音 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/4/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '叙加'
+  summary: '撒马利亚的城市，靠近示剑，在雅各给约瑟的田附近。在城外的雅各井旁，耶稣和一个撒马利亚妇人说话，又在那里住了两天。'
+  reason: '约4:5的学习注释认为它就是阿斯卡尔村，离雅各井700米；《洞悉圣经》“叙加”（第2段）认为这个认定还不肯定。OpenBible 给出阿斯卡尔的点。'
+  checked_on: '2026-11-25'
+  status: pending

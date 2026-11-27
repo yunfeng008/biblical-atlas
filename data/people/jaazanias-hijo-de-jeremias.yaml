@@ -3,6 +3,8 @@ id: jaazanias-hijo-de-jeremias
 name: Jaazanías
 names:
 - name: Jaazanías
+  zh:
+    name: 雅撒尼亚
 perspicacia: 1200002264#1
 disambiguation: El jefe de los recabitas, hijo de otro Jeremías (Perspicacia, núm. 1); no los hijos de Safán y de Azur que
   Ezequiel vio en el templo, ni el jefe militar de después de la caída de Jerusalén.
@@ -21,9 +23,15 @@ links:
 - title: 'Perspicacia: «Jaazanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jaazan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅撒尼亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%92%92%E5%B0%BC%E4%BA%9A/
 - title: Jeremías 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/35/
   type: bible
+  zh:
+    title: 耶利米书 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/35/
 relations:
 - type: kin
   person: jeremias-hijo-de-habazinias
@@ -35,6 +43,8 @@ relations:
   reason: Jer 35:3 da a Jeremías, hijo de Habazinías, por su padre.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶35:3说耶利米（哈巴洗尼雅的儿子）是他的父亲。
 - type: kin
   person: jehonadab-hijo-de-recab
   word: ancestor
@@ -46,6 +56,8 @@ relations:
     jefe.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶35:6、8、10：利甲人称约拿达为先祖；《洞悉圣经》“雅撒尼亚”第1条说这位首领也是如此。
 - type: kin
   person: recab-padre-de-jehonadab
   word: ancestor
@@ -56,6 +68,8 @@ relations:
   reason: 'Jer 35:8: los recabitas llaman a Recab su antepasado; Perspicacia «Recabitas» explica que de él toman el nombre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶35:8：利甲人称利甲为先祖；《洞悉圣经》“利甲人”解释说，他们的名字就是从他来的。
 - type: holds_office
   office: leader
   inferred: true
@@ -67,6 +81,8 @@ relations:
     nombra delante de su familia.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“利甲人”第3段称他为利甲人的首领，“雅撒尼亚”第1条称他为首领；耶35:3在他的家人之前提到他。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -76,10 +92,22 @@ relations:
   reason: 'Jer 35:11: los recabitas entraron en Jerusalén huyendo del ejército de Nabucodonosor y ya vivían allí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶35:11：利甲人逃避尼布甲尼撒的军队，进入耶路撒冷，住在那里。
 history:
 - date: '2026-10-13'
   change: La desambiguación nombra también a los dos Jaazanías de la visión de Ezequiel (Perspicacia, núm. 2 y 3), que ya
     tienen ficha o la tendrán.
   source: it-jaazanias
+  zh:
+    change: 辨别说明也提到以西结异象里的两位雅撒尼亚（《洞悉圣经》第2、3条），他们已有档案或将有档案。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 利甲人的首领，是另一位耶利米的儿子（《洞悉圣经》第1条）；不是沙番和亚述的儿子（以西结在圣殿里看见的人），也不是耶路撒冷陷落后那位军长。
+  name: 雅撒尼亚
+  reason: 《洞悉圣经》“雅撒尼亚”第1条和“利甲人”第3段；耶35:3-11。
+  summary: 约雅敬时代利甲人的首领，是耶利米的儿子、哈巴洗尼雅的孙子。耶利米把他和家人带到圣殿的一间屋子里，给他们酒喝，他们因约拿达的命令拒绝了。
+  checked_on: '2026-11-27'
+  status: pending

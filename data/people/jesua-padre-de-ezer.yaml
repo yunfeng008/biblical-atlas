@@ -3,6 +3,8 @@ id: jesua-padre-de-ezer
 name: Jesúa
 names:
 - name: Jesúa
+  zh:
+    name: 耶书亚
 perspicacia: null
 disambiguation: El padre de Ézer, príncipe de Mizpá (Ne 3:19), sin número propio en Perspicacia «Jesúa»; no los Jesúa que
   numera.
@@ -25,5 +27,16 @@ links:
 - title: 'Perspicacia: «Jesúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jes%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶书亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%A6%E4%BA%9A/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 耶书亚
+  disambiguation: 以谢的父亲，米斯巴的首领（尼3:19），在《洞悉圣经》“耶书亚”里没有自己的编号；不是《洞悉圣经》编号的那些耶书亚。
+  summary: 以谢的父亲，以谢是米斯巴的首领，修造了耶路撒冷的城墙。《洞悉圣经》没有给他立单独的条目；认为以谢可能属于耶书亚的利未人家族。
+  reason: 尼3:19；《洞悉圣经》“耶书亚”第5条提到以谢，但没有说他父亲是谁。
+  checked_on: '2026-11-27'
+  status: pending

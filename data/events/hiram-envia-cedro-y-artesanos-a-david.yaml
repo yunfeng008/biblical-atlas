@@ -11,6 +11,9 @@ date:
   text: 'c. 1070 a.e.c. (tiempo narrativo: tras tomar Sion y antes del pacto con David)'
   note: 'Límites: la toma de Sion, en 1070 (estudio 3), y el pacto con David, hacia 1070 (lámina B7), cuando David ya vivía
     en su casa de cedro.'
+  zh:
+    text: '约公元前1070年（叙事时间：攻取锡安之后，与大卫立约之前）'
+    note: '界限：攻取锡安，公元前1070年（研究3）；与大卫立约，约公元前1070年（附表B7），那时大卫已经住在自己的香柏木房子里。'
 narrative_order:
   series: 2-samuel
   order: 5011
@@ -39,8 +42,21 @@ links:
 - title: 'Perspicacia: «Hiram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hiram/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希兰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%85%B0/'
 - title: 2 Samuel 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/5/
   type: bible
+  zh:
+    title: '撒母耳记下 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/5/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '推罗王希兰送香柏木和工匠给大卫'
+  summary: '希兰王派使者送来香柏木、木匠和石匠，为大卫建造房屋。大卫明白，耶和华为了他的百姓以色列坚立了他的王国。'
+  reason: '《洞悉圣经》“希兰”第1条把这事放在攻取锡安的堡垒之后，公元前1070年（研究3）；附表B7把与大卫立约的时间定在约公元前1070年。'
+  checked_on: '2026-11-25'
+  status: pending

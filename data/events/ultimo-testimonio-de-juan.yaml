@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 30 e.c., tras la Pascua
+  zh:
+    text: '公元30年，逾越节之后'
 narrative_order:
   series: a7
   order: 17
@@ -37,5 +39,14 @@ history:
   change: 'Se añade presentes: el sitio ponía a Juan el Bautista en Judea, y Jn 3:23 lo sitúa en Enón, junto a Salim, en el
     valle del Jordán.'
   source: juan-3
+  zh:
+    change: '加上在场者：地点把施洗约翰放在犹太，约3:23却把他定在约旦河谷的撒冷附近的以嫩。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶稣在犹太；约翰在以嫩施洗'
+  summary: '逾越节后，耶稣走遍犹太乡间，门徒为人施洗。约翰在撒冷附近的以嫩施洗，对自己的门徒说，他必衰微，耶稣必兴旺。'
+  reason: '附录A7-B第7行：犹太和以嫩。《洞悉圣经》“以嫩”（第2段）把约翰定在30年逾越节之后在那里。'
+  checked_on: '2026-11-25'
+  status: pending

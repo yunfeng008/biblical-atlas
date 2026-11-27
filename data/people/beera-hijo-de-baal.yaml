@@ -3,8 +3,13 @@ id: beera-hijo-de-baal
 name: Beerá
 names:
 - name: Beerá
+  zh:
+    name: 比拉
 - name: Beerah
   note: Grafía de Perspicacia y de la nota de 1Cr 5:6.
+  zh:
+    name: 比拉
+    note: 《洞悉圣经》和代上5:6注释的拼写。
 perspicacia: '1200000608'
 disambiguation: Beerá hijo de Baal, jefe de los rubenitas desterrado por Tiglat-Piléser III; no Beerá de Aser (1Cr 7:37),
   que Perspicacia trata en otro artículo.
@@ -16,6 +21,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: destierro bajo Tiglat-Piléser III, reinando Pécah)'
+  zh:
+    text: 在公元前762年到约公元前758年之间（叙事时间：在比加在位时，提革拉·毗列色三世手下被掳）
 summary: Jefe rubenita, hijo de Baal y descendiente de Joel. Tiglat-Piléser III, rey de Asiria, se lo llevó al destierro con
   las tribus del este del Jordán.
 reason: 1Cr 5:4-6; Perspicacia «Beerah» sitúa el destierro al parecer en el reinado de Pécah. Fecha del suceso tiglat-pileser-deporta-al-norte-de-israel.
@@ -28,9 +35,15 @@ links:
 - title: 'Perspicacia: «Beerah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beerah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比珥拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E7%8F%A5%E6%8B%89/
 - title: 1 Crónicas 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/5/
   type: bible
+  zh:
+    title: 历代志上 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/5/
 checked_on: '2026-10-12'
 status: verified
 not_claimed:
@@ -46,6 +59,8 @@ relations:
     type: narrative
     chronology: tnm
     text: 'hasta su destierro, entre 762 y c. 758 a.e.c.'
+    zh:
+      text: 直到他被掳，在公元前762年到约公元前758年之间。
   inferred: true
   sources:
   - 1-cronicas-5
@@ -57,6 +72,8 @@ relations:
     y Nebo. Perspicacia «Rubén» da a la tribu ese territorio, y tierras hagritas, al parecer hasta el destierro.'
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    reason: 我们自己的推断：代上5:6说他是流便人的首领，5:7、8说他的兄弟比拉在亚罗珥和尼波之间。《洞悉圣经》“流便”说这个支派的地界是那里，还有哈基人的地，看来直到被掳。
 - type: kin
   person: baal-hijo-de-reaya
   word: father
@@ -67,6 +84,8 @@ relations:
   reason: '1Cr 5:5, 6: «su hijo Beerá», tras Baal; Perspicacia «Baal», núm. 2.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:5、6：“他的儿子比拉”，接在巴力之后；《洞悉圣经》“巴力”第2条。
 - type: kin
   person: jeiel-el-rubenita
   word: relative
@@ -76,6 +95,8 @@ relations:
   reason: '1Cr 5:7: sus «hermanos», según el registro de sus familias, son parientes sin grado dicho.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:7：他的“兄弟”按家族记录是亲属，没有说明亲疏。
 - type: kin
   person: zacarias-el-rubenita
   word: relative
@@ -85,6 +106,8 @@ relations:
   reason: '1Cr 5:7: sus «hermanos», según el registro de sus familias, son parientes sin grado dicho.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:7：他的“兄弟”按家族记录是亲属，没有说明亲疏。
 - type: kin
   person: bela-hijo-de-azaz
   word: relative
@@ -94,5 +117,17 @@ relations:
   reason: '1Cr 5:7: sus «hermanos», según el registro de sus familias, son parientes sin grado dicho.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:7：他的“兄弟”按家族记录是亲属，没有说明亲疏。
 distinct_from:
 - beera-de-aser
+
+zh:
+  disambiguation: 巴力的儿子比拉，被提革拉·毗列色三世掳去的流便人首领；不是亚设的比拉（代上7:37），《洞悉圣经》在另一篇文章里讲他。
+  name: 比拉
+  not_claimed:
+  - 他从哪里出发被掳、到了哪个目的地：代上5:6没有说。
+  reason: 代上5:4—6；《洞悉圣经》“比珥拉”把被掳定在比加在位时（看来如此）。事件日期见 tiglat-pileser-deporta-al-norte-de-israel。
+  summary: 流便人的首领，巴力的儿子，约珥的后代。亚述王提革拉·毗列色三世把他和约旦河东的各支派一起掳去。
+  checked_on: '2026-11-27'
+  status: pending

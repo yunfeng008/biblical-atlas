@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
+  zh:
+    text: '约公元前1077–1075年（叙事时间：伊施波设在位的两年）'
 companions:
 - abisai
 summary: Joab sale con los siervos de David al encuentro de Abner en Gabaón. Lo persigue hasta la colina de Amá, entierra
@@ -44,6 +46,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设在位的两年）'
   note: El texto no dice desde dónde sale; David reinaba en Hebrón.
   reason: '2Sa 2:13: Joab y los siervos de David salen y se encuentran con Abner en el estanque de Gabaón. Fecha: la del suceso
     combate-junto-al-estanque-de-gabaon.'
@@ -54,6 +58,9 @@ stops:
   - it-is-boset
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文没有说他从哪里出发；那时大卫在希伯仑作王。'
+    reason: '撒下2:13：约押和大卫的仆人出来，在基遍池旁遇见押尼珥。日期：“基遍池旁的战斗”事件的日期。'
 - order: 2
   place: colina-de-ama
   reference: 2Sa 2:24-28
@@ -65,6 +72,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设在位的两年）'
   note: Toca el cuerno y la lucha termina.
   reason: '2Sa 2:24, 28: Joab y Abisái llegan a la colina de Amá persiguiendo a Abner. Fecha: la del suceso abner-pide-a-joab-que-deje-de-perseguirlo.'
   sources:
@@ -75,6 +84,9 @@ stops:
   - it-is-boset
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他吹角，战斗就结束了。'
+    reason: '撒下2:24、28：约押和亚比筛追赶押尼珥，到了亚玛山。日期：“押尼珥求约押停止追赶”事件的日期。'
 - order: 3
   place: belen
   reference: 2Sa 2:32
@@ -86,6 +98,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设在位的两年）'
   note: Entierran a Asahel en la tumba de su padre.
   reason: '2Sa 2:32: se llevan a Asahel y lo entierran en Belén. Fecha: la del suceso entierran-a-asahel-en-belen.'
   sources:
@@ -95,6 +109,9 @@ stops:
   - it-is-boset
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们把亚撒黑葬在他父亲的坟墓里。'
+    reason: '撒下2:32：他们带走亚撒黑，把他葬在伯利恒。日期：“把亚撒黑葬在伯利恒”事件的日期。'
 - order: 4
   place: hebron
   reference: 2Sa 2:32
@@ -106,6 +123,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设在位的两年）'
   note: Llegan al amanecer.
   reason: '2Sa 2:32: después del entierro marchan de noche hasta Hebrón. Fecha: la del suceso entierran-a-asahel-en-belen.'
   sources:
@@ -116,3 +135,12 @@ stops:
   - it-is-boset
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们在黎明到达。'
+    reason: '撒下2:32：安葬之后，他们连夜走到希伯仑。日期：“把亚撒黑葬在伯利恒”事件的日期。'
+zh:
+  name: '约押在基遍'
+  summary: '约押率大卫的仆人到基遍迎战押尼珥。他追赶押尼珥到亚玛山，把他的兄弟亚撒黑葬在伯利恒，又走了一整夜回到希伯仑。'
+  reason: '撒下2:13-32；亚比筛和他一起追赶（2:24）。《洞悉圣经》“约押”条第2条和“押尼珥”条第5段说，夜间到希伯仑有22多公里。在约公元前1077–1075年之间。'
+  checked_on: '2026-11-27'
+  status: pending

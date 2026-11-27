@@ -3,8 +3,13 @@ id: kileab
 name: Kileab
 names:
 - name: Kileab
+  zh:
+    name: 基利押
 - name: Daniel
   note: Así se llama en la lista de Crónicas, según Perspicacia «Kileab».
+  zh:
+    name: 但以理
+    note: 历代志上的名单里这样称呼他，据《洞悉圣经》“基利押”。
 perspicacia: '1200000954'
 disambiguation: El hijo de David y de Abigaíl, llamado también Daniel; no Daniel el profeta.
 distinct_from:
@@ -20,9 +25,15 @@ links:
 - title: 'Perspicacia: «Kileab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kileab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基利押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%88%A9%E6%8A%BC/
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: 撒母耳记下 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/3/
 relations:
 - type: kin
   person: david
@@ -35,6 +46,8 @@ relations:
   reason: '2Sa 3:2, 3: el segundo hijo de David en Hebrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:2、3：大卫在希伯仑生的第二个儿子。
 - type: kin
   person: abigail-esposa-de-david
   word: mother
@@ -46,6 +59,8 @@ relations:
   reason: '2Sa 3:3: hijo de Abigaíl, la viuda de Nabal.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:3：亚比该的儿子，拿八的寡妇。
 - type: born_in
   place: hebron
   inferred: false
@@ -56,5 +71,15 @@ relations:
   reason: '2Sa 3:2, 3, 5: uno de los hijos que David tuvo en Hebrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:2、3、5：大卫在希伯仑生的儿子之一。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 基利押
+  disambiguation: 大卫和亚比该的儿子，也叫但以理；不是先知但以理。
+  summary: 大卫和亚比该（拿八的寡妇）的儿子，在希伯仑生的孩子中排第二。历代志上称他为但以理。
+  reason: 《洞悉圣经》“基利押”；撒下3:3。
+  checked_on: '2026-11-27'
+  status: pending

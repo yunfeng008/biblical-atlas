@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 e.c., tras la Pascua
+  zh:
+    text: '公元31年，逾越节之后'
 narrative_order:
   series: a7
   order: 36
@@ -40,10 +42,21 @@ history:
   change: Tiberíades iba primero y el mapa ponía allí a Jesús. A7-C sitúa la escena en Galilea, en Naín o cerca; Tiberíades
     es solo la cárcel de Juan.
   source: mateo-11
+  zh:
+    change: '提比哩亚原来排第一，地图把耶稣放在那里。附录A7-C把场景定在加利利，拿因或附近；提比哩亚只是约翰的监狱。'
 - date: '2026-09-29'
   change: 'presentes: [jesus]. Juan estaba preso (Mt 11:2) y no en la escena, así que el mapa ya no lo sitúa en Galilea.'
   source: mateo-11
+  zh:
+    change: '在场者：[耶稣]。约翰在狱中（太11:2），不在现场，所以地图不再把他定位在加利利。'
 present:
 - jesus
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约翰派门徒去问耶稣'
+  summary: '约翰在狱中派两个门徒去问耶稣是不是那要来的人。耶稣在他们面前治病，赞扬约翰，又责备哥拉汛、伯赛大和迦百农的不信。'
+  reason: '附录A7-C第17行：提比哩亚（约翰在狱中）和加利利，靠近拿因。《洞悉圣经》“约翰”（第1条）认为他囚在提比哩亚。'
+  checked_on: '2026-11-25'
+  status: pending

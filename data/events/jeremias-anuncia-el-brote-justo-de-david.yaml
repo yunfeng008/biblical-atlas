@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 647 y 607 a.e.c. (tiempo narrativo: durante la obra de Jeremías en Judá, antes de caer Jerusalén)'
+  zh:
+    text: 公元前647–607年（叙事时间：耶利米在犹大传道期间，耶路撒冷陷落之前）
 places:
 - jerusalen
 - juda
@@ -33,13 +35,28 @@ links:
 - title: Jeremías 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/23/
   type: bible
+  zh:
+    title: 耶利米书 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/23/
 - title: 'Perspicacia: «Jeremías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/
 history:
 - date: '2026-10-13'
   change: 'Sale de la serie jeremias (orden 23001): el capítulo no nombra rey ni da año, y el libro va por temas, así que
     nada lo sitúa antes o después de los demás.'
   source: it-jeremias-libro
+  zh:
+    change: 从耶利米系列中去掉（顺序23001）：这一章没有提到王，也没有给出年份，耶利米书又是按主题编排的，所以没有什么能把它放在其他事件之前或之后。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米宣告大卫的公义苗裔，谴责假先知
+  summary: 耶和华要惩罚驱散他羊群的牧人，聚集余民，使大卫的后裔中兴起一位公义的王。他谴责耶路撒冷的先知，他们编造梦境，没有受他差遣就说话。
+  reason: 耶23章没有提到王：从公元前647年蒙召到公元前607年陷落之间（研究3）。《圣经全部是受上帝感示的，都是有益的》第24卷第19段把它和下一章连在一起，下一章的异象因有日期而另立事件。
+  checked_on: '2026-11-25'
+  status: pending

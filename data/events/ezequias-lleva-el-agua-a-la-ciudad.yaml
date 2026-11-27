@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 746 y 732 a.e.c. (tiempo narrativo: en el reinado de Ezequías, ante el ataque de Senaquerib)'
+  zh:
+    text: '公元前746至732年间（叙事时间：希西家在位期间，西拿基立进攻之前）'
 narrative_order:
   series: 2-reyes
   order: 18012
@@ -37,5 +39,15 @@ links:
 - title: 2 Reyes 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/20/
   type: bible
+  zh:
+    title: '列王纪下 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/20/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '希西家挖隧道把基训的水引到城里'
+  summary: '希西家在岩石中开凿了一条533米长的水道，把基训泉的水引到城里的西罗亚池。在隧道里发现的铭文讲述了怎样从两端开凿。'
+  reason: '《洞悉圣经》“希西家”第1条“建筑和工程”：他在西拿基立进攻（公元前732年，研究3）之前做的；他从公元前746年开始作王（附录A6-B）。排在入侵之前。经文没有定位王。'
+  checked_on: '2026-11-25'
+  status: pending

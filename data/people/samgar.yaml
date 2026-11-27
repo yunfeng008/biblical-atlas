@@ -3,6 +3,8 @@ id: samgar
 name: Samgar
 names:
 - name: Samgar
+  zh:
+    name: 珊迦
 perspicacia: '1200003938'
 summary: Hijo de Anat. Salvó a Israel entre los tiempos de Ehúd y los de Barac; de él solo se cuenta que acabó con 600 filisteos
   usando una aguijada de bueyes.
@@ -15,12 +17,21 @@ links:
 - title: 'Perspicacia: «Samgar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samgar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“珊迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8F%8A%E8%BF%A6/
 - title: Jueces 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/3/
   type: bible
+  zh:
+    title: 士师记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/3/
 - title: Jueces 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/5/
   type: bible
+  zh:
+    title: 士师记 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/5/
 relations:
 - type: kin
   person: anat
@@ -33,6 +44,8 @@ relations:
   reason: 'Jue 3:31: Samgar hijo de Anat.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士3:31：亚拿的儿子珊迦。
 - type: succeeds
   person: ehud-hijo-de-guera
   office: judge
@@ -45,7 +58,18 @@ relations:
     doce jueces.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 士3:31把他放在以笏之后；《洞悉圣经》“珊迦”把他放在以笏和巴拉之间，“士师记”把他算在十二位士师当中。
 not_claimed:
 - 'Que Samgar fuera de Bet-Anat, en Neftalí: Perspicacia solo apunta que el apelativo «hijo de Anat» podría indicarlo.'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 珊迦
+  not_claimed:
+  - 珊迦是不是拿弗他利的伯亚纳人：《洞悉圣经》只提到“亚拿之子”这个称呼可能有这个意思。
+  reason: 《洞悉圣经》“珊迦”；士3:31。
+  summary: 亚拿的儿子。他在以笏和巴拉之间拯救了以色列；关于他只记载了一件事，就是他用赶牛的棍子杀了六百个非利士人。
+  checked_on: '2026-11-27'
+  status: pending

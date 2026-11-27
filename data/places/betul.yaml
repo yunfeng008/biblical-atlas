@@ -3,12 +3,23 @@ id: betul
 name: Betul
 names:
 - name: Betul
+  zh:
+    name: 比土力
 - name: Kesil
   note: Así la llama Jos 15:30, según Perspicacia «Betuel», núm. 2.
+  zh:
+    name: 基失
+    note: 书15:30这样称呼它，见《洞悉圣经》“伯土利”第2条。
 - name: Betuel
   note: Así la llama 1Cr 4:30.
+  zh:
+    name: 伯土利
+    note: 代上4:30这样称呼它。
 - name: Betel
   note: Parece ser la Betel de 1Sa 30:27, según Perspicacia.
+  zh:
+    name: 伯特利
+    note: 似乎是撒上30:27的伯特利，见《洞悉圣经》。
 type: city
 lat: null
 lon: null
@@ -30,6 +41,10 @@ candidates:
   coord_source: openbible:a92de65
   coord_url: https://www.openbible.info/geo/ancient/a92de65/bethul
   note: Segundo punto de la primera identificación de la ficha «Bethul» de OpenBible.
+  zh:
+    name: 卡里亚坦废墟（基列耶特丘）
+    reason: 《洞悉圣经》带着保留把它定在这里，在希伯仑以南约19公里。
+    note: OpenBible 的“伯土力”条目第一次定点的第二个点。
 - name: Khirbet er-Ras (Horvat Rosh)
   geometry:
     type: point
@@ -44,6 +59,10 @@ candidates:
   coord_source: openbible:a92de65
   coord_url: https://www.openbible.info/geo/ancient/a92de65/bethul
   note: Primer punto de la primera identificación de la ficha «Bethul» de OpenBible.
+  zh:
+    name: 拉什废墟（霍尔瓦特罗什）
+    reason: 有些人更喜欢这个地方，往西约24公里。
+    note: OpenBible 的“伯土力”条目第一次定点的第一个点。
 summary: Ciudad del sur de Judá dada a Simeón como enclave. Al comparar las listas, se ve que también se llamó Kesil y Betuel,
   y parece ser la Betel adonde David mandó despojo.
 reason: Perspicacia «Betul» y «Betuel», núm. 2; Jos 15:30; 19:4; 1Cr 4:30; 1Sa 30:27.
@@ -60,11 +79,27 @@ links:
 - title: 'Perspicacia: «Betul»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Betul/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比土力”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%9C%9F%E5%8A%9B/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 - title: 'Perspicacia: «Kesil»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kesil/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E8%A5%BF/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 比土力
+  summary: 犹大南部的一座城，作为飞地给了西缅。对照各份名单可以看出，它也叫基失和伯土利，似乎就是大卫送战利品去的那个伯特利。
+  reason: 《洞悉圣经》“比土力”和“伯土利”第2条；书15:30；19:4；代上4:30；撒上30:27。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: quis-antepasado-de-mardoqueo
 name: Quis
 names:
 - name: Quis
+  zh:
+    name: '基士'
 perspicacia: 1200002631#5
 disambiguation: Quis, antepasado benjaminita de Mardoqueo (Perspicacia «Quis», núm. 5); no el padre del rey Saúl ni los otros
   Quis.
@@ -22,6 +24,9 @@ links:
 - title: 'Perspicacia: «Quis»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quis/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基士”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%A3%AB/'
 not_claimed:
 - 'Que Quis fuera con seguridad el deportado con Jeconías: Perspicacia «Mardoqueo» lo da como una lectura posible de Est 2:6.'
 relations:
@@ -35,5 +40,16 @@ relations:
   reason: Est 2:5 lo llama benjaminita, y Perspicacia «Quis», núm. 5, lo da por benjamita.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '斯2:5称他为便雅悯人，《洞悉圣经》“基士”第5条也视他为便雅悯人。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '基士'
+  disambiguation: '基士，末底改的便雅悯人祖先（《洞悉圣经》“基士”第5条）；不是扫罗王的父亲，也不是其他基士。'
+  summary: '末底改的便雅悯人祖先。《洞悉圣经》认为可能是他的曾祖父或更早的人，并可能是公元前617年与耶哥尼雅一同被掳的人。'
+  reason: '《洞悉圣经》“基士”第5条及“末底改”第2条；斯2:5、6。'
+  not_claimed:
+  - '基士肯定就是与耶哥尼雅一同被掳的人：《洞悉圣经》“末底改”认为这是斯2:6的一种可能读法。'
+  checked_on: '2026-11-27'
+  status: pending

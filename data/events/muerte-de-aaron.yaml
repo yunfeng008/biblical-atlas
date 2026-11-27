@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1 de ab de 1474 a.e.c.
+  zh:
+    text: '公元前1474年埃波月1日'
   detail:
     month: ab
     day: 1
@@ -53,5 +55,15 @@ links:
 - title: Números 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/20/
   type: bible
+  zh:
+    title: '民数记 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/20/'
 checked_on: '2026-10-03'
 status: verified
+
+zh:
+  title: '亚伦死在何珥山'
+  summary: '以色列人从加低斯出发，往何珥山去。在全体百姓面前，摩西、亚伦和以利亚撒登上山顶；摩西把亚伦的衣服给以利亚撒穿上，亚伦死在那里。以色列人为他哀悼三十天。'
+  reason: '《洞悉圣经》“亚伦”第4、19段：他死于公元前1474年，123岁，在第四十年的埃波月第一天（民33:38）。'
+  checked_on: '2026-11-25'
+  status: pending

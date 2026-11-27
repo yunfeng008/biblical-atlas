@@ -3,6 +3,8 @@ id: naama-esposa-de-salomon
 name: Naamá
 names:
 - name: Naamá
+  zh:
+    name: 拿玛
 perspicacia: 1200003148#2
 disambiguation: Naamá la ammonita, madre de Rehoboam; no Naamá hija de Lamec ni la ciudad de Judá.
 distinct_from:
@@ -19,9 +21,15 @@ links:
 - title: 'Perspicacia: «Naamá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Naam%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E7%8E%9B/
 - title: 1 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/14/
   type: bible
+  zh:
+    title: 列王纪上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/14/
 relations:
 - type: born_in
   place: ammon
@@ -32,5 +40,15 @@ relations:
   reason: 1Re 14:21, 31 la llama Naamá la ammonita; que naciera en Ammón se deduce de ese gentilicio.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上14:21、31称她为亚扪人拿玛；她生在亚扪是从这个称呼推断出来的。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 亚扪人拿玛，罗波安的母亲；不是拉麦的女儿拿玛，也不是犹大的拿玛城。
+  name: 拿玛
+  reason: 《洞悉圣经》“拿玛”第2条和“罗波安”第6段；王上14:21、31。
+  summary: 亚扪女子，是所罗门的妻子、犹大王罗波安的母亲。《洞悉圣经》指出，这个母系家族的亚扪影响可能助长了她儿子所容忍的偶像崇拜。
+  checked_on: '2026-11-27'
+  status: pending

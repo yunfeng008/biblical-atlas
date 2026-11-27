@@ -4,6 +4,9 @@ name: Edén
 names:
 - name: Edén
   note: El de Is 37:12, 2Re 19:12 y Ez 27:23 (Perspicacia «Edén», núm. 2); no es la región del jardín, que es eden.
+  zh:
+    name: 伊甸
+    note: 赛37:12、王下19:12和结27:23的那个（《洞悉圣经》“伊甸”第2条）；不是花园所在的地区，那是伊甸条目。
 type: region
 lat: null
 lon: null
@@ -28,6 +31,10 @@ candidates:
   note: OpenBible trata Edén 2 como otro nombre de Bet-Edén y le da su punto. El radio de 60 km es nuestro, como en bet-eden.
   coord_source: openbible:a7409b9
   coord_url: https://www.openbible.info/geo/ancient/a7409b9/eden-2
+  zh:
+    name: 比阿迪尼，在幼发拉底河和巴利赫河之间
+    reason: 《洞悉圣经》“伊甸”第2条：人们认为它是伯伊甸的简称，有些人把它放在比阿迪尼地区，在幼发拉底河中游。
+    note: OpenBible 把伊甸2当作伯伊甸的另一个名字，给了它那个点。60公里的半径是我们定的，和伯伊甸条目一样。
 summary: Centro comercial que vendía a Tiro ropa de lujo, alfombras y sogas. Su gente, que vivía en Tel-Asar, estaba entre
   los pueblos vencidos por Asiria según Senaquerib.
 reason: Perspicacia «Edén», núm. 2, y «Bet-edén», último párr.; Is 37:12; 2Re 19:12; Ez 27:23.
@@ -43,11 +50,29 @@ links:
 - title: 'Perspicacia: «Edén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ed%C3%A9n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊甸”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E7%94%B8/
 - title: 'Perspicacia: «Bet-edén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-ed%C3%A9n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伯伊甸”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E4%BC%8A%E7%94%B8/
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: 以赛亚书 37（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 伊甸
+  summary: 向推罗出售豪华衣服、地毯和绳索的商业中心。它的人住在特拉萨，在西拿基立所说的被亚述打败的民族中间。
+  reason: 《洞悉圣经》“伊甸”第2条和“伯伊甸”最后一段；赛37:12；王下19:12；结27:23。
+  not_claimed:
+  - 肯定是伯伊甸（摩1:5）：《洞悉圣经》认为可能或看作可能，但没有断定，所以分成两个条目。
+  checked_on: '2026-11-25'
+  status: pending

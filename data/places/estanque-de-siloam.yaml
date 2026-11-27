@@ -3,8 +3,13 @@ id: estanque-de-siloam
 name: Estanque de Siloam
 names:
 - name: Estanque de Siloam
+  zh:
+    name: '西罗亚池'
 - name: Siloam
   note: Significa «enviado».
+  zh:
+    name: '西罗亚'
+    note: '意思是“被差遣”。'
 type: lake
 lat: 31.770556
 lon: 35.235
@@ -26,14 +31,29 @@ links:
 - title: 'Perspicacia: «Siloam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Siloam/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西罗亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%BD%97%E4%BA%9A/'
 - title: Juan 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/9/
   type: bible
+  zh:
+    title: '约翰福音 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/9/'
 search: Estanque de Siloam
 history:
 - date: '2026-09-30'
   change: Añade el acueducto de Ezequías que acababa en el estanque (2Re 20:20; Perspicacia «Ezequías», núm. 1); la referencia
     de 2Re 20:20 remite a Jn 9:11.
   source: 2-reyes-20
+  zh:
+    change: '补充了希西家修建的引水渠，它通到这个池子（王下20:20；《洞悉圣经》“希西家”第1条）；王下20:20的出处指向约9:11。'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '西罗亚池'
+  summary: '耶路撒冷南部的池子，希西家通过一条隧道把基训泉的水引到那里。耶稣叫一个生来瞎眼的人去那里洗，他就看见了。人们发掘了一个公元1世纪的池子。'
+  reason: '《洞悉圣经》“西罗亚”（第2段）、约9:7和《耶路撒冷和耶稣认识的圣殿》（第3段）。坐标来自 OpenBible：我们只取这个点。'
+  search: '西罗亚池'
+  checked_on: '2026-11-25'
+  status: pending

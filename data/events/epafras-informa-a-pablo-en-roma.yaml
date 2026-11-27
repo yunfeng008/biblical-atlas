@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 59-61 e.c. (primer encierro en Roma)
+  zh:
+    text: '约公元59–61年（第一次在罗马坐监）'
 narrative_order:
   series: hechos
   order: 2831
@@ -35,9 +37,23 @@ links:
 - title: Colosenses 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/colosenses/1/
   type: bible
+  zh:
+    title: '歌罗西书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%AD%8C%E7%BD%97%E8%A5%BF%E4%B9%A6/1/'
 - title: 'Perspicacia: «Epafras»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Epafras/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以巴弗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%B7%B4%E5%BC%97/'
 search: Epafras informa a Pablo en Roma
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以巴弗向在罗马坐牢的保罗报告歌罗西的情况'
+  summary: '以巴弗来到罗马，告诉保罗歌罗西人的爱和信心，也告诉他自己对他们的担忧。从那时起，他们为那个会众祷告；这份报告促使保罗写信给他们。'
+  reason: '《洞悉圣经》“以巴弗”：他在保罗第一次坐牢期间到罗马去，带去一份令人鼓舞的报告（西1:4-8）。《洞悉圣经》“歌罗西书”说这份报告是写信的原因，并把那次坐牢定在约59-61年。'
+  search: '以巴弗 向保罗报告 在罗马'
+  checked_on: '2026-11-25'
+  status: pending

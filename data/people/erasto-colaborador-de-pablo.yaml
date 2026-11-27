@@ -3,6 +3,8 @@ id: erasto-colaborador-de-pablo
 name: Erasto, colaborador de Pablo
 names:
 - name: Erasto
+  zh:
+    name: '以拉都'
 date:
   from: 55
   to: 65
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 55-65 e.c.
+  zh:
+    text: '约公元55–65年'
 disambiguation: El compañero de Hch 19:22. Perspicacia lo trata aparte del mayordomo de Corinto de Ro 16:23.
 distinct_from:
 - erasto-mayordomo-de-corinto
@@ -27,15 +31,23 @@ links:
 - title: 'Perspicacia: «Erasto»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Erasto/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以拉都”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%8B%89%E9%83%BD/'
 - title: Hechos 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/19/
   type: bible
+  zh:
+    title: '使徒行传 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/19/'
 perspicacia: 1200001413#1
 history:
 - date: '2026-10-13'
   change: La fecha llegaba solo a 55, pero el resumen y su relación con Corinto lo dan por probable el Erasto de 2Ti 4:20,
     de c. 65.
   source: 2-timoteo-4
+  zh:
+    change: '日期原来只到55年，但摘要和他与哥林多的关系都认为，他很可能就是提后4:20约在65年的以拉都。'
 checked_on: '2026-10-13'
 status: verified
 relations:
@@ -49,6 +61,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 55 e.c.
+    zh:
+      text: '约公元55年'
   inferred: false
   sources:
   - it-erasto
@@ -58,6 +72,8 @@ relations:
     3, párr. 26).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒19:22把他列在服侍保罗的人当中。保罗离开以弗所之前不久，在55年初（研究3，第26段）。'
 - type: lived_in
   place: corinto
   inferred: true
@@ -67,3 +83,12 @@ relations:
   reason: Si es el de 2Ti 4:20, se quedó en Corinto; Perspicacia lo da por probable.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '如果他就是提后4:20的那位，他留在了哥林多；《洞悉圣经》认为可能。'
+zh:
+  name: '以拉都'
+  disambiguation: '徒19:22的同伴。《洞悉圣经》把他和罗16:23哥林多的司库分开处理。'
+  summary: '基督徒，在第三次旅程中服侍保罗；保罗派他和提摩太从亚细亚去马其顿。他很可能就是留在哥林多的那位以拉都（提后4:20）。'
+  reason: '《洞悉圣经》“以拉都”第1条；徒19:22。保罗在55年初离开以弗所（研究3，第26段）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: onam-hijo-de-jerahmeel
 name: Onam
 names:
 - name: Onam
+  zh:
+    name: 阿南
 perspicacia: 1200003326#2
 summary: Hijo de Jerahmeel y de Atará, de la tribu de Judá, y padre de Samái y Jadá.
 reason: Perspicacia «Onam», núm. 2; 1Cr 2:26, 28.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Onam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Onam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄楠”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E6%A5%A0/
 relations:
 - type: kin
   person: jerahmeel-hijo-de-hezron
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:26: hijo de Jerahmeel y Atará.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:26：耶拉篾和亚他拉的儿子。
 - type: kin
   person: atara
   word: mother
@@ -32,8 +39,18 @@ relations:
   reason: '1Cr 2:26: Atará fue la madre de Onam.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:26：亚他拉是阿南的母亲。
 disambiguation: Onam hijo de Jerahmeel, de Judá; no Onam hijo de Sobal, el horeo de Seír.
 distinct_from:
 - onam-hijo-de-sobal
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 耶拉篾的儿子阿南，属犹大；不是朔巴的儿子、西珥的何利人阿南。
+  name: 阿南
+  reason: 《洞悉圣经》“阿南”第2条；代上2:26、28。
+  summary: 耶拉篾和亚他拉的儿子，属犹大支派，沙买和雅大的父亲。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: noe
 name: Noé
 names:
 - name: Noé
+  zh:
+    name: 挪亚
 date:
   from: -2969
   to: -2019
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 2970-2020 a.e.c.
+  zh:
+    text: 公元前2970-2020年
 summary: Hijo de Lamec y décimo desde Adán. Hombre justo que construyó el arca y predicó a su generación. Sobrevivió al
   Diluvio con su esposa, sus tres hijos y sus nueras, y vivió 350 años más.
 reason: Perspicacia «Noé», párr. 2, 4 a 6 y 11. El estudio 3 da su nacimiento en 2970 y su muerte en 2020 a.e.c. Gé 6:9 a
@@ -31,9 +35,15 @@ links:
 - title: 'Perspicacia: «Noé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/No%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“挪亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8C%AA%E4%BA%9A/
 - title: Génesis 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/7/
   type: bible
+  zh:
+    title: 创世记 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/7/
 relations:
 - type: kin
   person: lamec-padre-de-noe
@@ -47,6 +57,15 @@ relations:
   reason: 'Perspicacia «Noé», párr. 2: hijo de Lamec (Gé 5:28, 29).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“挪亚”第2段：拉麦的儿子（创5:28、29）。
 perspicacia: '1200003266'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 挪亚
+  reason: 《洞悉圣经》“挪亚”第2、4–6、11段。研究3给出他生于公元前2970年、死于公元前2020年。创6:9–9:29。
+  summary: 拉麦的儿子，从亚当算起第十代。义人，建造方舟，向他那个世代传道。他和妻子、三个儿子、三个儿媳在洪水中活了下来，又活了350年。
+  checked_on: '2026-11-27'
+  status: pending

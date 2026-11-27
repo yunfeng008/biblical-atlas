@@ -3,6 +3,8 @@ id: guera-padre-de-ehud
 name: Guerá
 names:
 - name: Guerá
+  zh:
+    name: 基拉
 perspicacia: 1200001656#3
 disambiguation: Guerá, el padre de Ehúd (Perspicacia, núm. 3); no el hijo de Bela ni el padre de Simeí.
 distinct_from:
@@ -20,8 +22,22 @@ links:
 - title: 'Perspicacia: «Guerá, I»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guer%C3%A1-I/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“格拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A0%BC%E6%8B%89/
 - title: Jueces 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/3/
   type: bible
+  zh:
+    title: 士师记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/3/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 基拉，以笏的父亲（《洞悉圣经》第3条）；不是比拉的儿子，也不是示每的父亲。
+  name: 基拉
+  reason: 《洞悉圣经》“基拉（一）”第3条；士3:15。
+  summary: 以笏的父亲；以笏是左手便利的便雅悯人，从摩押王伊矶伦手里拯救了以色列。圣经只提到他是以笏的父亲。
+  checked_on: '2026-11-27'
+  status: pending

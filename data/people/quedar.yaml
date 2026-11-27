@@ -3,6 +3,8 @@ id: quedar
 name: Quedar
 names:
 - name: Quedar
+  zh:
+    name: '基达'
 perspicacia: 1200002579#1
 disambiguation: Quedar hijo de Ismael; la tribu y el país de sus descendientes llevan su nombre.
 summary: Segundo hijo de Ismael. De él salió una tribu árabe de pastores, clasificada entre los hijos de Oriente, cuyo país
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Quedar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quedar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基达”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E8%BE%BE/'
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: '创世记 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/25/'
 relations:
 - type: kin
   person: ismael-hijo-de-abrahan
@@ -31,9 +39,20 @@ relations:
   reason: 'Gé 25:13-16: uno de los doce hijos de Ismael.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '创25:13-16：以实玛利十二个儿子之一。'
 history:
 - date: '2026-09-29'
   change: La clave apunta a la entrada 1 del artículo, que trata dos entradas.
   source: it-quedar
+  zh:
+    change: '索引指向该条目的第1项，该项涉及两个条目。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基达'
+  disambiguation: '以实玛利的儿子基达；他后代的部族和地方都叫这个名字。'
+  summary: '以实玛利的次子。从他出了一支阿拉伯牧羊人的部族，被列为东方人，他们的地方也叫基达。'
+  reason: '《洞悉圣经》“基达”第1、2项；创25:13。'
+  checked_on: '2026-11-27'
+  status: pending

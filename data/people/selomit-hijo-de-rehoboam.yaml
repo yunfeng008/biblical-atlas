@@ -3,6 +3,8 @@ id: selomit-hijo-de-rehoboam
 name: Selomit
 names:
 - name: Selomit
+  zh:
+    name: 示罗密
 perspicacia: 1200003994#4
 disambiguation: Selomit hijo de Rehoboam (2Cr 11:20); no la danita hija de Dibrí, la hija de Zorobabel, el hijo de Josifías
   ni los levitas llamados también Selomot.
@@ -22,6 +24,9 @@ links:
 - title: 'Perspicacia: «Selomit»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Selomit/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示罗密”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%BD%97%E5%AF%86/
 relations:
 - type: kin
   person: rehoboam
@@ -33,6 +38,8 @@ relations:
   reason: '2Cr 11:20: hijo de Rehoboam.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:20：罗波安的儿子。
 - type: kin
   person: maaca-hija-de-uriel
   word: mother
@@ -43,5 +50,15 @@ relations:
   reason: '2Cr 11:20: Maacá tuvo con Rehoboam a Abías, Atái, Zizá y Selomit.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:20：玛迦和罗波安生了亚比雅、亚太、细撒和示罗密。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 罗波安的儿子示罗密（代下11:20）；不是但支派底伯利的女儿示罗密，不是所罗巴伯的女儿，也不是约西斐的儿子，更不是也叫示罗摩的利未人。
+  name: 示罗密
+  reason: 《洞悉圣经》“示罗密”第4条；代下11:20-23。
+  summary: 男子，罗波安和玛迦的儿子，亚比雅王的兄弟；是代下11:20提到的玛迦四个儿子中的最后一个。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+  zh:
+    text: '公元前1107年至公元前1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
 narrative_order:
   series: 1-cronicas
   order: 12000
@@ -46,5 +48,14 @@ history:
   change: 'El orden del relato pasa de 12008 a 12000: llegaron mientras David huía de Saúl, antes de Ziclag, donde se le unen
     los benjaminitas de 1Cr 12:1-7.'
   source: it-abdias
+  zh:
+    change: '叙述顺序从12008改到12000：他们是在大卫逃避扫罗的时候来的，在洗革拉之前，代上12:1-7的便雅悯人就是在洗革拉投奔他的。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '迦得的勇士渡过涨水的约旦河投奔大卫'
+  summary: '十一位迦得首领行动敏捷，善于使用盾牌和长枪，在约旦河涨水的时候渡河，赶走了低地的人。他们在旷野的避难所投奔大卫。'
+  reason: '《洞悉圣经》“俄巴底亚”第3条和“耶利米”第2条：那时大卫正在逃避扫罗。旷野避难所的名字不详。他们在第一个月渡河。在公元前1107年（大卫出生，研究3）和公元前1078年之间。在系列中排在洗革拉之前。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 906-905 a.e.c.
+  zh:
+    text: '约公元前906–905年'
 places:
 - jerusalen
 summary: Un año en Jerusalén.
@@ -27,5 +29,14 @@ history:
 - date: '2026-09-30'
   change: '2 Reyes 9 no da la duración del reinado: el año de reinado está en 2Re 8:26, y 9:29 da su comienzo.'
   source: 2-reyes-8
+  zh:
+    change: '王下9章没有给出在位年数：在位一年在王下8:26，开始时间在王下9:29。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '亚哈谢在犹大作王'
+  summary: '在耶路撒冷作王一年。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。一年见王下8:26；王下9:29使他从以色列王约兰第11年开始作王。'
+  search: '亚哈谢 王'
+  checked_on: '2026-11-27'
+  status: pending

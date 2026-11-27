@@ -3,6 +3,8 @@ id: queros
 name: Querós
 names:
 - name: Querós
+  zh:
+    name: '基罗斯'
 perspicacia: '1200002596'
 summary: Sus descendientes, siervos del templo o netineos, se cuentan entre los que volvieron de Babilonia en 537 a.e.c.
 reason: Perspicacia «Querós»; Esd 2:44.
@@ -14,5 +16,14 @@ links:
 - title: 'Perspicacia: «Querós»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quer%C3%B3s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基罗斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E6%B4%9B/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '基罗斯'
+  summary: '他的子孙，即殿役或尼提宁，列在公元前537年从巴比伦返回的人中。'
+  reason: '《洞悉圣经》“基罗斯”；拉2:44。'
+  checked_on: '2026-11-27'
+  status: pending

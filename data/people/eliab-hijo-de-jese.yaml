@@ -3,6 +3,8 @@ id: eliab-hijo-de-jese
 name: Eliab
 names:
 - name: Eliab
+  zh:
+    name: 以利押
 perspicacia: 1200001292#4
 disambiguation: Eliab, primogénito de Jesé y hermano mayor de David; no el jefe de Zabulón hijo de Helón, ni el rubenita hijo
   de Palú, ni el levita antepasado de Samuel.
@@ -25,9 +27,15 @@ links:
 - title: 'Perspicacia: «Eliab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%8A%BC/
 - title: 1 Samuel 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/16/
   type: bible
+  zh:
+    title: 撒母耳记上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/16/
 relations:
 - type: kin
   person: jese
@@ -42,6 +50,8 @@ relations:
   reason: '1Sa 16:5, 6: Samuel lo ve entre los hijos de Jesé; Perspicacia lo llama primogénito.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 撒上16:5、6：撒母耳在耶西的儿子当中看到他；《洞悉圣经》称他为长子。
 - type: kin
   person: abinadab-hijo-de-jese
   word: brother
@@ -53,6 +63,8 @@ relations:
   reason: '1Sa 16:6-8: Jesé presenta a los dos, uno detrás del otro, entre sus hijos.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上16:6-8：耶西把两个儿子一个接一个带到他面前。
 - type: kin
   person: sama-hijo-de-jese
   word: brother
@@ -64,6 +76,8 @@ relations:
   reason: '1Sa 16:6-9: los dos pasan ante Samuel entre los hijos de Jesé.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上16:6-9：两个儿子一个接一个从撒母耳面前经过。
 - type: kin
   person: david
   word: brother
@@ -75,6 +89,8 @@ relations:
   reason: '1Sa 16:13: Samuel unge a David delante de sus hermanos.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上16:13：撒母耳在众兄弟面前膏立大卫。
 - type: same_as
   person: elihu-hermano-de-david
   certainty: possible
@@ -85,5 +101,15 @@ relations:
   reason: 'Perspicacia «Elihú», núm. 3: el Elihú hermano de David que encabezaba Judá (1Cr 27:18) es posiblemente Eliab.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以利户”第3条：统领犹大的以利户（大卫的兄弟，代上27:18）可能就是以利押。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 耶西的长子、大卫的长兄以利押；不是希伦的儿子、西布伦的首领，也不是法路的儿子流便人，也不是撒母耳的利未先祖。
+  name: 以利押
+  reason: 《洞悉圣经》“以利押”第4条，第1、2段；撒上16:6、7；17:13、28。
+  summary: 耶西的长子，伯利恒人。他的外表和身材让撒母耳以为他就是蒙选做王的人，但耶和华弃绝了他。后来他在扫罗的军队中服役。
+  checked_on: '2026-11-27'
+  status: pending

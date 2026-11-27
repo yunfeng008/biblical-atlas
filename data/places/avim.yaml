@@ -3,6 +3,8 @@ id: avim
 name: Avim
 names:
 - name: Avim
+  zh:
+    name: '亚卫'
 type: city
 lat: 31.905169
 lon: 35.270379
@@ -21,8 +23,21 @@ links:
 - title: 'Perspicacia: «Avim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Avim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚卫”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%8D%AB%E4%BA%BA%E4%BA%9A%E5%8D%AB/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚卫'
+  summary: '便雅悯境内位于伯特利之后的城市。可能由最后的亚卫人所建；有人将其鉴定为伯特利东南偏东约4公里处的基尔贝特哈扬。'
+  reason: '《洞悉圣经》“亚卫”，第2条；书18:23。OpenBible：仅取该点。'
+  coord_note: '基尔贝特哈扬的点，OpenBible的第三个鉴定，《洞悉圣经》采用的就是这个（据亚伯）。'
+  checked_on: '2026-11-25'
+  status: pending

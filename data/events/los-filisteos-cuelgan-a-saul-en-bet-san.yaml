@@ -40,18 +40,38 @@ links:
 - title: 1 Samuel 31 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/31/
   type: bible
+  zh:
+    title: '撒母耳记上 31（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/31/'
 - title: 'Perspicacia: «Bet-seán, Bet-san»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-se%C3%A1n-Bet-san/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯善”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%96%84/'
 - title: 'Perspicacia: «Astoret»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Astoret/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚斯他禄”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E4%BB%96%E7%A6%84/'
 history:
 - date: '2026-10-12'
   change: Se añade la cabeza de Saúl en el templo de Dagón, que cuenta 1Cr 10:10 y recoge Perspicacia «Dagón».
   source: 1-cronicas-10
+  zh:
+    change: '加上扫罗的头放在大衮神庙里的内容，代上10:10有记载，《洞悉圣经》“大衮”也收录了这一点。'
 - date: '2026-10-12'
   change: La razón cita 1Cr 10:10 y Perspicacia «Dagón» por la cabeza de Saúl.
   source: 1-cronicas-10
+  zh:
+    change: '原因引用了代上10:10和《洞悉圣经》“大衮”，作为扫罗的头的来源。'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '非利士人把扫罗和他儿子的尸体挂在伯善'
+  summary: '第二天，非利士人在基利波山找到尸体，砍下扫罗的头，到处传扬消息。他们把他的盔甲放在亚斯她录的神庙里，把他的头放在大衮的神庙里，把尸体挂在伯善的城墙上。'
+  reason: '撒上31:8-10；代上10:10和《洞悉圣经》“大衮”：他的头留在大衮的神庙里。《洞悉圣经》“伯善”第6段：非利士人的城市。只有尸体：不能确定任何人的位置。1078年那场战役的第二天（“约拿单”第2条）。'
+  checked_on: '2026-11-25'
+  status: pending

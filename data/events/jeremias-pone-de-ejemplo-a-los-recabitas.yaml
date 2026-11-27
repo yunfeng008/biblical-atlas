@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 620 y 618 a.e.c. (tiempo narrativo: al final del reinado de Jehoiaquim, tras el primer ataque babilonio)'
+  zh:
+    text: 公元前620–618年（叙事时间：约雅敬在位末期，巴比伦第一次进攻之后）
 narrative_order:
   series: jeremias
   order: 335012
@@ -35,10 +37,22 @@ links:
 - title: Jeremías 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/35/
   type: bible
+  zh:
+    title: 耶利米书 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/35/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 35012 a 335012: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从35012改成335012：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米以利甲人为榜样教导犹大
+  summary: 耶和华拿利甲人顺服祖先和犹大、耶路撒冷的耳聋作对比，向他们宣告灾祸。他应许利甲人，约拿达的后裔永远不会在他面前断绝。
+  reason: 耶35:12-19接着试酒的事。利甲人住在耶路撒冷（35:11），耶利米在那里对他们说话（35:18）；日期和上一件事相同。
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1473 a.e.c.
+  zh:
+    text: '约公元前1473年'
 companions: []
 summary: Balac, rey de Moab, llama a Balaam para que maldiga a Israel. Balaam viaja desde Petor, junto al Éufrates, y desde
   tres alturas que Balac le muestra bendice a Israel en lugar de maldecirlo.
@@ -39,6 +41,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1473 a.e.c.
+    zh:
+      text: '约公元前1473年'
   note: Recibe dos veces a los enviados de Balac; a la segunda se va con ellos y con dos siervos.
   reason: Nú 22:5 sitúa a Balaam en Petor, junto al Río, y 22:21 cuenta su salida con los príncipes de Moab. Fecha del suceso
     «Balac manda llamar a Balaam para maldecir a Israel».
@@ -48,6 +52,9 @@ stops:
   - it-petor
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他两次接待巴勒派来的人；第二次和他们、和两个仆人一起走了。'
+    reason: '民22:5说巴兰在毗夺、河边，22:21说他和摩押的首领一起出发。“巴勒派人请巴兰来咒诅以色列”事件的日期。'
 - order: 2
   place: arnon
   reference: Nú 22:22-38
@@ -59,6 +66,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1473 a.e.c.
+    zh:
+      text: '约公元前1473年'
   note: Antes, en un camino sin nombre, habla la burra y el ángel le cierra el paso. El encuentro es en una ciudad de Moab
     junto al río; Perspicacia «Ar» recoge que hay quien la identifica con Ar.
   reason: 'Nú 22:36: Balac sale a su encuentro en la ciudad de Moab junto al Arnón, en la frontera. Fecha del suceso «Balac
@@ -69,6 +78,9 @@ stops:
   - it-ar
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '之前，在一条没有名字的路上，驴开口说话，天使挡住他的路。会面是在摩押河边的一座城里；《洞悉圣经》“亚珥”条提到有人认为那城就是亚珥。'
+    reason: '民22:36：巴勒出来，在亚嫩河边的摩押城里迎接他，那是边界。“巴勒在亚嫩河边出来迎接巴兰”事件的日期。'
 - order: 3
   place: quiryat-huzot
   reference: Nú 22:39, 40
@@ -80,6 +92,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1473 a.e.c.
+    zh:
+      text: '约公元前1473年'
   note: Balac sacrifica reses y le manda parte de la carne.
   reason: 'Nú 22:39: Balaam va con Balac a Quiryat-Huzot. Fecha del suceso «Balac ofrece sacrificios en Quiryat-Huzot».'
   sources:
@@ -87,6 +101,9 @@ stops:
   - it-quiryat-huzot
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '巴勒宰了牛羊，分给他一部分肉。'
+    reason: '民22:39：巴兰和巴勒到了基列·胡琐。“巴勒在基列·胡琐献祭”事件的日期。'
 - order: 4
   place: bamot-baal
   reference: Nú 22:41–23:12
@@ -98,6 +115,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1473 a.e.c.
+    zh:
+      text: '约公元前1473年'
   note: Primera bendición.
   reason: 'Nú 22:41: por la mañana Balac lo sube a Bamot-Baal. Fecha del suceso «Balaam bendice a Israel desde Bamot-Baal».'
   sources:
@@ -106,6 +125,9 @@ stops:
   - it-bamot-baal
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '第一次祝福。'
+    reason: '民22:41：早上，巴勒领他上巴末·巴力。“巴兰在巴末·巴力祝福以色列”事件的日期。'
 - order: 5
   place: zofim
   reference: Nú 23:13-26
@@ -117,6 +139,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1473 a.e.c.
+    zh:
+      text: '约公元前1473年'
   note: Segunda bendición.
   reason: 'Nú 23:14: Balac lo lleva al campo de Zofim, en lo alto del Pisgá. Fecha del suceso «Balaam vuelve a bendecir a
     Israel desde Pisgá».'
@@ -125,6 +149,9 @@ stops:
   - it-zofim
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '第二次祝福。'
+    reason: '民23:14：巴勒领他到毗斯迦山顶的琐腓田。“巴兰在毗斯迦再次祝福以色列”事件的日期。'
 - order: 6
   place: peor
   reference: Nú 23:27–24:25
@@ -136,6 +163,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1473 a.e.c.
+    zh:
+      text: '约公元前1473年'
   note: Tercera bendición y anuncio de la estrella de Jacob. Después se va a su lugar; más tarde muere entre los madianitas
     (Nú 31:8).
   reason: Nú 23:28 lo sube a la cima de Peor, frente a Jesimón. Fecha de los sucesos «Balaam bendice a Israel desde la cima
@@ -147,10 +176,15 @@ stops:
   - it-peor
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '第三次祝福，并预言雅各的星。之后他回自己的地方；后来死在米甸人当中（民31:8）。'
+    reason: '民23:28领他上毗珥山顶，对着耶是门。“巴兰在毗珥山顶祝福以色列”和“巴兰预言雅各的星要出现”事件的日期。'
 - order: 7
   place: null
   unknown_area:
     words: su lugar
+    zh:
+      words: '他的地方'
     guesses:
     - name: madianitas junto a Moab
       type: ellipse
@@ -165,6 +199,10 @@ stops:
         entonces junto a Moab y al reino de Sehón. Allí lo matan con sus jefes (Nú 31:8; Jos 13:21, 22).
       checked_on: '2026-10-02'
       status: conjecture
+      zh:
+        name: '摩押旁边的米甸人'
+        note: '我们在毗珥和希实本以东的高原上画的椭圆，不碰这两处，往旷野去。没有资料给出轮廓。'
+        reason: '《洞悉圣经》“巴兰”条提到他留在米甸人当中，“米甸”条说当时很多米甸人似乎住在摩押和西宏王国旁边。他们在那里和首领一起被杀（民31:8；书13:21、22）。'
     - name: Petor
       type: circle
       center: {lat: 36.7014, lon: 38.0865}
@@ -177,6 +215,10 @@ stops:
         Perspicacia «Balaam» advierte que «su lugar» no tiene por qué ser Petor.
       checked_on: '2026-10-02'
       status: conjecture
+      zh:
+        name: '毗夺'
+        note: '我们在不确定的毗夺位置周围画的60公里圆圈，那是他的家乡（民22:5）。'
+        reason: '巴勒叫他回家（民24:11），他说要回自己的百姓那里（24:14），那就是毗夺（22:5）。《洞悉圣经》“巴兰”条提醒说，“他的地方”不一定是毗夺。'
   reference: Nú 24:25
   date:
     from: -1472
@@ -186,6 +228,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1473 a.e.c.
+    zh:
+      text: '约公元前1473年'
   note: Se va de Peor. La fuente no dice adónde, y no tiene por qué ser Petor.
   reason: Nú 24:25. Perspicacia «Balaam» explica que la expresión solo dice que dejó Peor, no que regresara a su casa de Petor.
   sources:
@@ -193,3 +237,12 @@ stops:
   - it-balaam
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他离开毗珥。经文没有说他去了哪里，也不一定是毗夺。'
+    reason: '民24:25。《洞悉圣经》“巴兰”条解释说，这句话只说他离开了毗珥，不是说他回到了毗夺的家。'
+zh:
+  name: '巴兰从毗夺到摩押'
+  summary: '摩押王巴勒请巴兰来咒诅以色列。巴兰从幼发拉底河边的毗夺出发，巴勒领他登上三处高地，他却祝福以色列，没有咒诅他。'
+  reason: '民数记22章到24章记述行程和三次祝福，申23:4说毗夺在美索不达米亚，是他的家乡。记载中的诸事件都在约公元前1473年，是到达摩押的那一年。'
+  checked_on: '2026-11-27'
+  status: pending

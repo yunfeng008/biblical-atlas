@@ -3,6 +3,8 @@ id: dionisio
 name: Dionisio
 names:
 - name: Dionisio
+  zh:
+    name: '丢尼修'
 date:
   from: 50
   to: 50
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 50 e.c.
+  zh:
+    text: '约公元50年'
 summary: Juez del tribunal del Areópago de Atenas que oyó la defensa de Pablo y se hizo creyente.
 reason: Perspicacia «Dionisio» y la nota de estudio de Hch 17:34. Pablo pasa por Atenas en 50, camino de Corinto (estudio 3,
   párr. 24).
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Dionisio»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dionisio/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“丢尼修”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B8%A2%E5%B0%BC%E4%BF%AE/'
 - title: Hechos 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/17/
   type: bible
+  zh:
+    title: '使徒行传 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/17/'
 perspicacia: '1200001184'
 checked_on: '2026-09-29'
 status: verified
@@ -39,3 +49,11 @@ relations:
   reason: Era miembro del tribunal del Areópago ateniense (Hch 17:34).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他是雅典亚略巴古法庭的成员（徒17:34）。'
+zh:
+  name: '丢尼修'
+  summary: '雅典亚略巴古法庭的法官，听了保罗的辩护，成了信徒。'
+  reason: '《洞悉圣经》“丢尼修”和徒17:34的学习注释。保罗在50年经过雅典，前往哥林多（研究3，第24段）。'
+  checked_on: '2026-11-25'
+  status: pending

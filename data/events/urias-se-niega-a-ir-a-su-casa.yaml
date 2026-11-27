@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: con el Arca ya en Jerusalén y antes de terminarse 2 Samuel)'
+  zh:
+    text: 公元前1070–约公元前1040年之间（叙事时间：约柜已在耶路撒冷，撒母耳记下写完之前）
 narrative_order:
   series: 2-samuel
   order: 11006
@@ -35,5 +37,15 @@ links:
 - title: 2 Samuel 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/11/
   type: bible
+  zh:
+    title: 撒母耳记下 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/11/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 乌利亚不肯回家
+  summary: 大卫把乌利亚从前线召回来，要他回家与妻子同寝。乌利亚拒绝，因为约柜和军队还在出征；即使喝醉了，他也不回家。
+  reason: 研究3把约柜运到耶路撒冷放在1070年之后，把撒母耳记下结束放在约1040年。《洞悉圣经》“乌利亚”第1条。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: elihoref
 name: Elihóref
 names:
 - name: Elihóref
+  zh:
+    name: 以利何烈
 perspicacia: '1200001305'
 summary: Hijo de Sisá. Él y su hermano Ahíya servían a Salomón como secretarios.
 reason: Perspicacia «Elihóref»; 1Re 4:3.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Elihóref»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elih%C3%B3ref/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利何烈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BD%95%E7%83%88/
 relations:
 - type: kin
   person: sisa
@@ -23,6 +28,8 @@ relations:
   reason: '1Re 4:3: Elihóref y Ahíya, hijos de Sisá.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:3：以利何烈和亚希亚是示撒的儿子。
 - type: kin
   person: ahiya-hijo-de-sisa
   word: brother
@@ -33,6 +40,8 @@ relations:
   reason: '1Re 4:3: los dos eran hijos de Sisá y secretarios.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:3：两人都是示撒的儿子，做书记。
 - type: tie
   person: salomon
   word: master
@@ -42,5 +51,14 @@ relations:
   reason: '1Re 4:3: secretario del rey Salomón.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:3：他是所罗门王的书记。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 以利何烈
+  reason: 《洞悉圣经》“以利何烈”；王上4:3。
+  summary: 示撒的儿子。他和兄弟亚希亚一起做所罗门的书记。
+  checked_on: '2026-11-27'
+  status: pending

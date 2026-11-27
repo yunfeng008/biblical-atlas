@@ -35,13 +35,28 @@ links:
 - title: Isaías 38 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/38/
   type: bible
+  zh:
+    title: '以赛亚书 38（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/38/'
 - title: 'Perspicacia: «Ezequías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequ%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希西家”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E8%A5%BF%E5%AE%B6/'
 history:
 - date: '2026-09-30'
   change: 'Pasa a la serie de 2 Reyes, con el orden 20011, para seguir entre la muerte de los 185.000 y la visita de Babilonia:
     los sucesos de Isaías 36-39 van ahora en esa serie.'
   source: 2-reyes-20
+  zh:
+    change: '归入列王纪下系列，次序20011，排在十八万五千人死后、巴比伦来访之前：以赛亚书36-39章的事件现在都在那个系列里。'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '希西家病愈后作了一首歌'
+  summary: '病好了，王把自己的经历写下来：他曾害怕在中年下到阴间，但耶和华救了他。他应许一生都要在耶和华的殿里用音乐赞美他。'
+  reason: '《洞悉圣经》“希西家”“文学贡献”和“希西家寿命奇迹般延长”两节：他在西拿基立威胁耶路撒冷、他作王第14年（公元前732年）时生病。赛38:9把这首歌放在痊愈之后，没有说他在哪里写的。'
+  checked_on: '2026-11-25'
+  status: pending

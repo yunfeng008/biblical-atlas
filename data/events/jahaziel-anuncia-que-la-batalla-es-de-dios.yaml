@@ -9,12 +9,16 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 920 y c. 917 a.e.c. (tiempo narrativo: tras Ramot-Galaad y antes de la alianza con Ocozías de Israel)'
+  zh:
+    text: 约公元前920–约公元前917年（叙事时间：拉末·基列之后，在与以色列王亚哈谢结盟之前）
 narrative_order:
   series: 2-cronicas
   order: 20014
   elapsed:
     days: 0
     reason: '2Cr 20:13, 14: habla ante la asamblea que acaba de oír la oración del rey.'
+    zh:
+      reason: 代下20:13、14：他在刚听完王的祷告的聚会面前说话。
 places:
 - monte-moria
 - jerusalen
@@ -39,5 +43,15 @@ links:
 - title: 2 Crónicas 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/20/
   type: bible
+  zh:
+    title: 历代志下 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/20/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 雅哈悉宣告这场仗是上帝的仗
+  summary: 在同一个聚会中，耶和华的灵降在利未人雅哈悉身上：犹大不用打仗，第二天会在洗斯隘口遇见敌人上来。众人都俯伏，利未人赞美。
+  reason: 代下20章在从拉末·基列回来之后，在与亚哈谢结盟（20:35）之前。和约沙法出征亚扪和摩押是同一个日期：在亚哈之死和约沙法的船在以旬迦别失事之间（附表A6-A）。
+  checked_on: '2026-11-25'
+  status: pending

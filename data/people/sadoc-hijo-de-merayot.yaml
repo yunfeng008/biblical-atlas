@@ -3,6 +3,8 @@ id: sadoc-hijo-de-merayot
 name: Sadoc
 names:
 - name: Sadoc
+  zh:
+    name: '撒督'
 perspicacia: 1200004652#3
 disambiguation: Sadoc nieto de Ahitub y padre de Salum (1Cr 6:12); no es el Sadoc de David ni los otros Sadoc que numera Perspicacia
   «Sadoc».
@@ -27,6 +29,9 @@ links:
 - title: 'Perspicacia: «Sadoc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sadoc/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒督”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%9D%A3/'
 relations:
 - type: kin
   person: ahitub-padre-de-merayot
@@ -39,6 +44,8 @@ relations:
   reason: 1Cr 6:12 lo da como hijo de Ahitub; Perspicacia «Ahitub», núm. 3, deduce de 1Cr 9:11 que entre ellos estaba Merayot.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '代上6:12把他列为亚希突的儿子；《洞悉圣经》“亚希突”第3条根据代上9:11推断他们之间有米拉约。'
 - type: kin
   person: merayot-hijo-de-ahitub
   word: father
@@ -50,6 +57,8 @@ relations:
   reason: '1Cr 9:11: Sadoc, hijo de Merayot. Perspicacia «Ahitub», núm. 3, deduce de ahí que Merayot era su padre.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '代上9:11：米拉约的儿子撒督。《洞悉圣经》“亚希突”第3条由此推断米拉约是他的父亲。'
 - type: holds_office
   office: priest
   inferred: true
@@ -60,5 +69,14 @@ relations:
     del sacerdote Azarías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“撒督”第3条把他列入大祭司世系；代上9:11把他列在祭司亚撒利雅的祖先中。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '撒督'
+  disambiguation: '亚希突的孙子、沙龙的父亲撒督（代上6:12）；不是大卫的撒督，也不是《洞悉圣经》“撒督”所数的其他撒督。'
+  summary: '大祭司世系的祭司，大卫时代撒督的后代，沙龙的父亲；文士以斯拉的祖先。代上6:12把他列为亚希突的儿子，而《洞悉圣经》认为亚希突是他的祖父。'
+  reason: '《洞悉圣经》“撒督”第3条及“亚希突”第3条；代上6:12。'
+  checked_on: '2026-11-27'
+  status: pending

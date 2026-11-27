@@ -3,6 +3,8 @@ id: saaf-hijo-de-jahdai
 name: Sáaf
 names:
 - name: Sáaf
+  zh:
+    name: '沙亚弗'
 perspicacia: 1200003921#2
 summary: Último de los seis hijos de Jahdái, contados entre los descendientes de Caleb hijo de Hezrón.
 reason: Perspicacia «Sáaf», núm. 2; 1Cr 2:47.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Sáaf»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%A1af/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙亚弗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E4%BA%9A%E5%BC%97/'
 relations:
 - type: kin
   person: jahdai
@@ -23,8 +28,17 @@ relations:
   reason: '1Cr 2:47: uno de los hijos de Jahdái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上2:47：雅代的儿子之一。'
 disambiguation: Sáaf hijo de Jahdái; no Sáaf hijo de Caleb y de Maacá, el padre de Madmaná.
 distinct_from:
 - saaf-hijo-de-caleb
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '沙亚弗'
+  disambiguation: '雅代之子沙亚弗；不是迦勒与玛迦之子、玛德曼纳之父沙亚弗。'
+  summary: '雅代六个儿子中的最后一个，列在希斯仑之子迦勒的后代中。'
+  reason: '《洞悉圣经》“沙亚弗”第2条；代上2:47。'
+  checked_on: '2026-11-27'
+  status: pending

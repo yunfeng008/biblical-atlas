@@ -3,6 +3,8 @@ id: ananias-de-damasco
 name: Ananías de Damasco
 names:
 - name: Ananías
+  zh:
+    name: '亚拿尼亚'
 date:
   from: 34
   to: 34
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 34 e.c.
+  zh:
+    text: '约公元34年'
 disambiguation: El discípulo de Damasco (Hch 9). No es el marido de Safira ni el sumo sacerdote que mandó golpear a Pablo.
 distinct_from:
 - ananias-sumo-sacerdote
@@ -25,14 +29,22 @@ links:
 - title: 'Perspicacia: «Ananías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Anan%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚拿尼亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%BF%E5%B0%BC%E4%BA%9A/'
 - title: Hechos 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/9/
   type: bible
+  zh:
+    title: '使徒行传 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/9/'
 perspicacia: 1200000267#2
 history:
 - date: '2026-09-29'
   change: La desambiguación deja de citar Hch 23, donde este Ananías no sale; no_confundir_con ya enlaza al sumo sacerdote.
   source: hch-23
+  zh:
+    change: '辨别说明不再引用徒23章，这位亚拿尼亚没有出现在那里；“不要混淆”已经链接到大祭司。'
 checked_on: '2026-09-29'
 status: verified
 relations:
@@ -46,3 +58,12 @@ relations:
   reason: Hch 22:12 dice que los judíos que vivían en Damasco hablaban bien de él.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒22:12说，住在大马士革的犹太人都称赞他。'
+zh:
+  name: '亚拿尼亚'
+  disambiguation: '大马士革的门徒（徒9章）。他不是撒非喇的丈夫，也不是下令打保罗的大祭司。'
+  summary: '大马士革的门徒，耶稣在异象中派他去犹大家里找扫罗。他使扫罗复明，并为他的受浸做准备。'
+  reason: '《洞悉圣经》“亚拿尼亚”第2条；徒9:10-18和22:12-16。'
+  checked_on: '2026-11-25'
+  status: pending

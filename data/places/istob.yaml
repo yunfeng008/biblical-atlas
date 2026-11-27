@@ -3,8 +3,13 @@ id: istob
 name: Istob
 names:
 - name: Istob
+  zh:
+    name: '伊施陀'
 - name: Hombres de Tob
   note: Otra lectura que da la nota al pie de 2Sa 10:6, 8.
+  zh:
+    name: '陀伯人'
+    note: '撒下10:6、8的脚注给出的另一种读法。'
 type: kingdom
 lat: null
 lon: null
@@ -27,6 +32,10 @@ candidates:
   coord_source: openbible:aaff3e1
   coord_url: https://www.openbible.info/geo/ancient/aaff3e1/tob
   note: Primer punto de la ficha «Tob» de OpenBible, el mismo de la ficha `tob`.
+  zh:
+    name: '陀伯地，在塔伊贝周围'
+    reason: '《洞悉圣经》“陀伯”认为，伊施陀可能意思是“陀伯人”。这是 OpenBible 的陀伯点。'
+    note: 'OpenBible“陀伯”条目的第一个点，和 tob 条目是同一个。'
 summary: Pequeño reino que mandó 12.000 hombres a luchar a sueldo de los ammonitas contra David y salió derrotado. Hoy no
   se sabe dónde estaba.
 reason: 'Perspicacia «Istob» y «Tob»; 2Sa 10:6, 8. Sin sitio conocido: damos Tob como candidato.'
@@ -41,11 +50,28 @@ links:
 - title: 'Perspicacia: «Istob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Istob/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伊施陀”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%96%BD%E9%99%80/'
 - title: 'Perspicacia: «Tob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tob/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“托巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%98%E5%B7%B4/'
 - title: 2 Samuel 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/10/
   type: bible
+  zh:
+    title: '撒母耳记下 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/10/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伊施陀'
+  summary: '一个小王国，派了一万二千人受雇于亚扪人，和大卫打仗，结果战败。今天不知道它在哪里。'
+  reason: '《洞悉圣经》“伊施陀”和“陀伯”；撒下10:6、8。没有已知位置：我们把陀伯列为候选地点。'
+  not_claimed:
+  - '它是耶弗他住过的陀伯地：《洞悉圣经》只说可能。'
+  checked_on: '2026-11-25'
+  status: pending

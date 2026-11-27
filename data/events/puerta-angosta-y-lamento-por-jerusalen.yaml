@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Después de la Dedicación de 32 e.c. y antes de la Pascua de 33
+  zh:
+    text: '公元32年修殿节之后、公元33年逾越节之前'
 places:
 - perea
 people:
@@ -39,5 +41,15 @@ history:
   change: Sin presentes, el sitio ponía a Herodes Antipas en Perea en esta escena. Lu 13:31 solo dice que unos fariseos transmiten
     su amenaza; él no está allí.
   source: lucas-13
+  zh:
+    change: '没有在场者，地点会把希律·安提帕放在比利亚，出现在这个场景里。路13:31只说法利赛人传达了他的威胁；他不在那里。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '窄门；为耶路撒冷哀哭'
+  summary: '耶稣勉励人要努力进窄门。法利赛人告诉他希律想杀他；他称希律为狐狸，为耶路撒冷哀哭。'
+  reason: '附录A7-F的表格给出了时间和地点。路13:31的学习注释确认是希律·安提帕；《洞悉圣经》“希律”（第2节）。'
+  search: '窄门'
+  checked_on: '2026-11-25'
+  status: pending

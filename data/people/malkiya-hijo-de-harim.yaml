@@ -3,6 +3,8 @@ id: malkiya-hijo-de-harim
 name: Malkiya
 names:
 - name: Malkiya
+  zh:
+    name: 玛基雅
 perspicacia: 1200002866#8
 disambiguation: El llamado hijo de Harim que reparó la Torre de los Hornos (Ne 3:11), núm. 8 de Perspicacia «Malkiya»; no
   los otros Malkiya que numera.
@@ -29,6 +31,9 @@ links:
 - title: 'Perspicacia: «Malkiya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Malkiya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%9F%BA%E9%9B%85/
 relations:
 - type: kin
   person: harim-cabeza-de-familia
@@ -42,6 +47,8 @@ relations:
     sacerdotal.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:11称他为哈琳的儿子；《洞悉圣经》“哈琳”第2条把他列在那个非祭司家族的“儿子们”之中。
 - type: accompanies
   person: hasub-hijo-de-pahat-moab
   word: fellow_worker
@@ -53,11 +60,23 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   inferred: false
   sources:
   - nehemias-3
   reason: 'Ne 3:11: Malkiya y Hasub repararon juntos un tramo y la Torre de los Hornos.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:11：玛基雅和哈述一起修了一段城墙和炉楼。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 被称为哈琳的儿子、修了炉楼的那位玛基雅（尼3:11），《洞悉圣经》“玛基雅”第8条；不是其他的玛基雅。
+  name: 玛基雅
+  reason: 《洞悉圣经》“玛基雅”第8条和“哈琳”第2条；尼3:11。
+  summary: 被称为哈琳的儿子。他和哈述一起修了炉楼和另一段城墙。他可能就是哈琳子孙中休了外邦妻子的那位玛基雅。
+  checked_on: '2026-11-27'
+  status: pending

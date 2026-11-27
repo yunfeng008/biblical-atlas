@@ -3,8 +3,13 @@ id: macaz
 name: Macaz
 names:
 - name: Macaz
+  zh:
+    name: 玛迦斯
 - name: Maqaz
   note: Grafía de Perspicacia.
+  zh:
+    name: 玛迦斯
+    note: 《洞悉圣经》的拼法。
 type: city
 lat: 31.803139
 lon: 34.811181
@@ -23,5 +28,15 @@ links:
 - title: 'Perspicacia: «Maqaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maqaz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛迦斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%BF%A6%E6%96%AF/
 checked_on: '2026-09-30'
 status: verified
+zh:
+  coord_note: 基尔贝特·穆海津的点，《洞悉圣经》提议的地点；OpenBible 先列出的是代尔·穆海辛。
+  name: 玛迦斯
+  reason: 《洞悉圣经》“玛迦斯”；王上4:9。OpenBible：只取这个点。
+  summary: 所罗门时代提克的儿子任督办的地方。《洞悉圣经》带保留地认为它就是基尔贝特·穆海津，在以革伦西北约5公里。
+  checked_on: '2026-11-25'
+  status: pending

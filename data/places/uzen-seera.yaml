@@ -3,6 +3,8 @@ id: uzen-seera
 name: Uzén-Seerá
 names:
 - name: Uzén-Seerá
+  zh:
+    name: '乌申舍伊拉'
 type: city
 lat: 31.887419
 lon: 35.044092
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Uzén-seerá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz%C3%A9n-seer%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“乌申舍伊拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E7%94%B3%E8%88%8D%E4%BC%8A%E6%8B%89/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '乌申舍伊拉'
+  summary: '以法莲的一座城，是以法莲女子舍伊拉建造或扩建的，和上下伯和仑一起。确切位置不明。'
+  reason: '《洞悉圣经》“乌申舍伊拉”；代上7:24。OpenBible：我们只取这个点。'
+  coord_note: '贝特锡拉的点，是《洞悉圣经》收录的一些地理学家的说法，在下伯和仑以西约4公里。是 OpenBible 的第二个认定。'
+  checked_on: '2026-11-25'
+  status: pending

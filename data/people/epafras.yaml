@@ -3,6 +3,8 @@ id: epafras
 name: Epafras
 names:
 - name: Epafras
+  zh:
+    name: '以巴弗'
 date:
   from: 60
   to: 61
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 60-61 e.c.
+  zh:
+    text: '约公元60–61年'
 disambiguation: El de Colosas. No es Epafrodito de Filipos.
 distinct_from:
 - epafrodito
@@ -29,19 +33,29 @@ links:
 - title: 'Perspicacia: «Epafras»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Epafras/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以巴弗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%B7%B4%E5%BC%97/'
 - title: Colosenses 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/colosenses/1/
   type: bible
+  zh:
+    title: '歌罗西书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%AD%8C%E7%BD%97%E8%A5%BF%E4%B9%A6/1/'
 perspicacia: '1200001379'
 history:
 - date: '2026-09-29'
   change: '«Quizás fundó» se quedaba corto: Perspicacia «Epafras» lo ve muy probable, «Colosas» (párr. 3) llama a la congregación
     fruto de su obra y la nota de Col 1:7 lo ve probable.'
   source: colosenses-1
+  zh:
+    change: '“也许创立了”说得不够：《洞悉圣经》“以巴弗”认为很可能，“歌罗西”（第3段）称会众是他工作的成果，西1:7的注释也认为可能。'
 - date: '2026-10-14'
   change: La relación con Pablo de 60-61 lleva el texto «compañero de prisión», como lo llama Flm 23; la de Roma cita Filemón
     1. El resto no cambia.
   source: filemon-1
+  zh:
+    change: '与保罗60–61年的关系加上“狱友”的说法，如门23所称；罗马那段关系引用腓利门书第1章。其余不变。'
 checked_on: '2026-10-14'
 status: verified
 relations:
@@ -54,6 +68,8 @@ relations:
   reason: Col 4:12 lo llama «uno de ustedes».
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: '西4:12称他为“你们那里的人”。'
 - type: accompanies
   person: pablo
   caption: compañero de prisión
@@ -66,6 +82,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 60-61 e.c.
+    zh:
+      text: '约公元60–61年'
   inferred: false
   sources:
   - it-epafras
@@ -77,6 +95,10 @@ relations:
     La Tabla de los libros fecha Filemón hacia 60-61.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    caption: '狱友'
+    inverse_caption: '狱友'
+    reason: '门23称他为保罗的狱友；注释认为，他可能和保罗一起被囚，也可能只是探望被囚的保罗。圣经卷目把腓利门书定在约60–61年。'
 - type: lived_in
   place: roma
   date:
@@ -87,6 +109,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 59-61 e.c. (primer encierro de Pablo en Roma)
+    zh:
+      text: '约公元59–61年（保罗第一次在罗马被囚）'
   inferred: true
   sources:
   - it-epafras
@@ -97,3 +121,12 @@ relations:
     se quedó allí un tiempo; sigue con él al escribir (Col 4:12, 13).'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“以巴弗”：他在保罗第一次被囚期间带着歌罗西的消息来到罗马（西1:8），看来在那里住了一段时间；写信时他仍和保罗在一起（西4:12、13）。'
+zh:
+  name: '以巴弗'
+  disambiguation: '歌罗西的那位。他不是腓立比的以巴弗提。'
+  summary: '他向歌罗西人传道，歌罗西会众很可能就是他工作的成果。他带着歌罗西的好消息去罗马见被囚的保罗，也为老底嘉和希拉波立的人多多劳苦。'
+  reason: '《洞悉圣经》“以巴弗”；西1:7、8；4:12、13；门23。歌罗西书和腓利门书的日期约60–61年，按圣经卷目。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 16
+  zh:
+    text: '公元33年尼散月16日'
 places:
 - jerusalen
 people:
@@ -31,3 +33,11 @@ sources:
 search: Las mujeres compran especias
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '妇女们买香料'
+  summary: '安息日一过，包括抹大拉的马利亚和雅各的母亲在内的三个妇女买了香料，要去膏耶稣的身体。'
+  reason: '附录B12-B把购买定在尼散月16日开始的那个傍晚；可16:1的学习注释解释了她们为什么等到那时。'
+  search: '妇女买香料'
+  checked_on: '2026-11-25'
+  status: pending

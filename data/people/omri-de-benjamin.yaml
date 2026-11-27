@@ -3,6 +3,8 @@ id: omri-de-benjamin
 name: Omrí
 names:
 - name: Omrí
+  zh:
+    name: 暗利
 perspicacia: 1200003324#1
 disambiguation: Omrí de Benjamín, de la casa de Béker; no el rey de Israel que fundó Samaria ni los otros Omrí.
 distinct_from:
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Omrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Omr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“暗利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9A%97%E5%88%A9/
 relations:
 - type: kin
   person: beker-hijo-de-benjamin
@@ -29,6 +34,8 @@ relations:
   reason: 1Cr 7:8 lo pone entre los hijos de Béker; Perspicacia «Omrí» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:8把他列在比结的儿子当中；《洞悉圣经》“暗利”没有说明他是儿子还是后代。
 - type: born_in
   place: egipto
   inferred: true
@@ -39,5 +46,15 @@ relations:
     Jacob en 1728 a.e.c.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚勒篾”第1条：代上7:8提到的比结的九个儿子都生在埃及，是雅各于公元前1728年到达之后生的。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 便雅悯人暗利，出自比结家；不是建立撒马利亚的以色列王，也不是其他暗利。
+  name: 暗利
+  reason: 《洞悉圣经》“暗利”第1条；代上7:6、8。
+  summary: 便雅悯人，出自比结家；是比结九个儿子的名单中的第五个名字。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: nicopolis
 name: Nicópolis
 names:
 - name: Nicópolis
+  zh:
+    name: '尼哥波立'
 type: city
 lat: 39.023485
 lon: 20.73736
@@ -21,8 +23,20 @@ links:
 - title: 'Perspicacia: «Nicópolis»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nic%C3%B3polis/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼哥波立”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%93%A5%E6%B3%A2%E7%AB%8B/'
 - title: Tito 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/tito/3/
   type: bible
+  zh:
+    title: '提多书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E5%A4%9A%E4%B9%A6/3/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '尼哥波立'
+  summary: '保罗决定在那里过冬、请提多去的城市。《洞悉圣经》认为这里是希腊西北部伊庇鲁的尼哥波立。'
+  reason: '《洞悉圣经》“尼哥波立”（第1、2段）；多3:12。在几个尼哥波立当中，伊庇鲁的那个最吻合。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

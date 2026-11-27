@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: después de la zarza y antes del éxodo)'
+  zh:
+    text: '公元前1514至1513年（叙事时间：荆棘丛之后、出埃及之前）'
 narrative_order:
   series: exodo
   order: 4029
@@ -31,5 +33,15 @@ links:
 - title: Éxodo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/4/
   type: bible
+  zh:
+    title: '出埃及记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/4/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西和亚伦在以色列长老面前行神迹'
+  summary: '回到埃及后，摩西和亚伦召集以色列的长老。亚伦重复耶和华的话，在百姓面前行了神迹；百姓相信了，知道上帝眷顾他们的苦难，就俯伏敬拜。'
+  reason: '《洞悉圣经》“亚伦”：回到埃及后，亚伦替摩西向长老们说话，行了神迹。这是在见法老之前，也是公元前1513年出埃及之前（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

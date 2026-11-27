@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1 de abib (nisán) de 1512 a.e.c.
+  zh:
+    text: '公元前1512年亚笔月（尼散月）1日'
   detail:
     month: nisan
     day: 1
@@ -36,5 +38,15 @@ links:
 - title: Éxodo 40 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/40/
   type: bible
+  zh:
+    title: '出埃及记 40（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/40/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西竖立会幕'
+  summary: '耶和华吩咐在正月初一日竖立会幕并膏抹它，连同亚伦和他的儿子们。当天摩西支起帐幕，把法版放在约柜里，安置每件家具，竖起院子。'
+  reason: '研究3把会幕建造的完成定在公元前1512年（出40:17）。《洞悉圣经》“会幕”说它在亚笔月第一天、在西奈附近竖立起来。'
+  checked_on: '2026-11-25'
+  status: pending

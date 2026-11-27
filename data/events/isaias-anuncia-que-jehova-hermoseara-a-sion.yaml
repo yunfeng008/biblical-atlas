@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 732 y 716 a.e.c. (tiempo narrativo: tras el aviso a Ezequías sobre Babilonia, en su reinado)'
+  zh:
+    text: 公元前732–716年（叙事时间：在向希西家警告巴比伦之后，在他作王期间）
 narrative_order:
   series: isaias
   order: 60001
@@ -53,20 +55,45 @@ links:
 - title: Isaías 60 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/60/
   type: bible
+  zh:
+    title: 以赛亚书 60（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/60/
 - title: Isaías 61 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/61/
   type: bible
+  zh:
+    title: 以赛亚书 61（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/61/
 - title: Isaías 62 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/62/
   type: bible
+  zh:
+    title: 以赛亚书 62（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/62/
 - title: Isaías 63 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/63/
   type: bible
+  zh:
+    title: 以赛亚书 63（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/63/
 - title: Isaías 64 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/64/
   type: bible
+  zh:
+    title: 以赛亚书 64（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/64/
 - title: 'Perspicacia: «Isaías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isa%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以赛亚书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 以赛亚宣告耶和华要使锡安荣美
+  summary: 以赛亚宣告，耶和华的荣耀要照亮锡安：她的儿女要回来，列国要把财富带来。一位受膏者要宣告自由，这城要得一个新名，以东要受审判，百姓求赦免。
+  reason: 《圣经全部是受上帝感示的，都是有益的》第23卷第30、31段把赛60:1–64:12归在一起，这段写于向希西家警告之后（《以赛亚的预言》（一）第30章第3段）。《洞悉圣经》“以赛亚”把他的工作结束在公元前732年之后不久；公元前716年（附表A6-B：希西家去世）是上限。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: simei-descendiente-de-ladan
 name: Simeí
 names:
 - name: Simeí
+  zh:
+    name: 示每
 perspicacia: 1200004047#8
 disambiguation: El Simeí de la línea de Ladán (1Cr 23:9); no Simeí hijo de Guersón, el del versículo siguiente, ni los demás
   Simeí que numera Perspicacia.
@@ -36,6 +38,9 @@ links:
 - title: 'Perspicacia: «Simeí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示每”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%AF%8F/
 relations:
 - type: kin
   person: ladan-hijo-de-guerson
@@ -48,5 +53,15 @@ relations:
     paternas de Ladán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“示每”第8条：他经拉但出自革顺；代上23:9说他的儿子们担任拉但家族的族长。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 拉但一系的示每（代上23:9），不是下一节革顺的儿子示每，也不是《洞悉圣经》列出的其他示每。
+  name: 示每
+  reason: 《洞悉圣经》“示每”第8条；代上23:9。
+  summary: 革顺族利未人，属拉但一系。他的三个儿子示罗密、哈薛、哈兰，在大卫组织利未人时担任拉但家族的族长。
+  checked_on: '2026-11-27'
+  status: pending

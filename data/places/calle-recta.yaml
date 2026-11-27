@@ -3,10 +3,18 @@ id: calle-recta
 name: Calle Recta
 names:
 - name: Calle Recta
+  zh:
+    name: '直街'
 - name: Recta
   note: Título del artículo de Perspicacia; Hch 9:11 habla de la calle llamada Recta.
+  zh:
+    name: '直街'
+    note: '《洞悉圣经》文章的标题；徒9:11提到一条叫直街的街。'
 - name: Darb al-Mustaqim
   note: Nombre árabe que aún conserva la calle, según Perspicacia.
+  zh:
+    name: '达尔布·穆斯塔基姆'
+    note: '据《洞悉圣经》，这条街至今仍保留这个阿拉伯名字。'
 type: region
 lat: 33.509167
 lon: 36.311389
@@ -26,9 +34,23 @@ links:
 - title: 'Perspicacia: «Recta»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Recta/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“直街”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%B4%E8%A1%97/'
 - title: Hechos 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/9/
   type: bible
+  zh:
+    title: '使徒行传 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/9/'
 search: calle Recta Damasco
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '直街'
+  summary: '罗马时期大马士革的大道，从东门向西延伸，约1.5公里。犹大的家就在这条街上，亚拿尼亚在那里使扫罗复明。'
+  reason: '《洞悉圣经》“直街”和徒9:11的学习注释，说这是希腊语经卷中唯一提到名字的街道。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '这是大马士革的一条街，不是一个区：这个点是 OpenBible 给出的城内街道位置。'
+  search: '直街 大马士革'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: samserai
 name: Samserái
 names:
 - name: Samserái
+  zh:
+    name: 珊示莱
 perspicacia: '1200003946'
 summary: Benjamita, hijo de Jeroham, cabeza de la casa de un antepasado en Jerusalén.
 reason: Perspicacia «Samserai»; 1Cr 8:26, 27, 28.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Samserai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samserai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“珊示莱”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8F%8A%E7%A4%BA%E8%8E%B1/
 relations:
 - type: kin
   person: jeroham-padre-de-samserai
@@ -23,6 +28,8 @@ relations:
   reason: 1Cr 8:27 lo cuenta entre los hijos de Jeroham.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:27把他算在耶罗罕的儿子当中。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -31,5 +38,14 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单里的各父家族长都住在耶路撒冷。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 珊示莱
+  reason: 《洞悉圣经》“珊示莱”；代上8:26、27、28。
+  summary: 便雅悯人，耶罗罕的儿子，是住在耶路撒冷的一位先祖的族长。
+  checked_on: '2026-11-27'
+  status: pending

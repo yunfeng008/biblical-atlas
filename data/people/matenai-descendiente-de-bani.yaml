@@ -3,8 +3,13 @@ id: matenai-descendiente-de-bani
 name: Matenái
 names:
 - name: Matenái
+  zh:
+    name: 玛特乃
 - name: Matenai
   note: Grafía de Perspicacia.
+  zh:
+    name: 玛特乃
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200002935#2
 summary: Israelita de los hijos de Baní. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Matenai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Matenai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛特奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E7%89%B9%E5%A5%88/
 relations:
 - type: kin
   person: bani-antepasado-de-doce-repatriados
@@ -27,9 +35,19 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:37把他列在巴尼的子孙中；《洞悉圣经》“玛特乃”第2条。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El de los hijos de Baní de Esd 10:37; no los demás Matenái que registra Perspicacia.
 distinct_from:
 - matenai-descendiente-de-hasum
 - matenai-de-la-casa-de-joiarib
+
+zh:
+  disambiguation: 拉10:37巴尼子孙中的那位；不是《洞悉圣经》所记载的其他玛特乃。
+  name: 玛特乃
+  reason: 《洞悉圣经》“玛特乃”第2条；拉10:37、44。
+  summary: 巴尼子孙中的以色列人。他娶了外邦女子为妻，以斯拉纠正这些婚姻时（公元前468—467年），他把妻子和儿女都休了。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: dodavahu
 name: Dodavahu
 names:
 - name: Dodavahu
+  zh:
+    name: 多大瓦户
 perspicacia: '1200001206'
 summary: Hombre de Maresá, padre del profeta Eliezer, el que anunció que los barcos de Jehosafat y Ocozías se destrozarían.
 reason: Perspicacia «Dodavahu»; 2Cr 20:37.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Dodavahu»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dodavahu/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“多达瓦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%9A%E8%BE%BE%E7%93%A6/
 relations:
 - type: lived_in
   place: maresa
@@ -23,5 +28,14 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下20:37：玛利沙的多大瓦户；《洞悉圣经》“多大瓦户”说他是那个城的居民。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 多大瓦户
+  reason: 《洞悉圣经》“多大瓦户”；代下20:37。
+  summary: 玛利沙人，先知以利以谢的父亲；以利以谢预言约沙法和亚哈谢的船会撞毁。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: sahar
 name: Sahar
 names:
 - name: Sahar
+  zh:
+    name: '撒哈'
 type: region
 lat: 33.550833
 lon: 36.139722
@@ -26,5 +28,17 @@ links:
 - title: Ezequiel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/27/
   type: bible
+  zh:
+    title: '以西结书 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/27/'
 checked_on: '2026-10-13'
 status: pending
+zh:
+  name: '撒哈'
+  summary: '大马士革用羊毛与推罗交换货物时，羊毛所来自的地方。jw.org 的任何出版物都没有说明它位于何处。'
+  reason: '结27:18。《洞悉圣经》无此条目。OpenBible坐标：仅取该点。新世界译本的注释给出另一种读法，无地名。'
+  coord_note: '大马士革西北的萨赫勒撒哈拉：OpenBible的首个认定。仅取该点；jw.org没有为撒哈定位，结27:18的注释允许不按地名来读这节经文。'
+  not_claimed:
+  - '萨哈肯定是地名： 结27:18的脚注允许读作“灰红色羊毛”，而《洞悉圣经》“大马士革”条目谈到这种颜色的羊毛。'
+  checked_on: '2026-11-27'
+  status: pending

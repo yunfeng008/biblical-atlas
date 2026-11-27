@@ -3,14 +3,22 @@ id: ono
 name: Onó
 names:
 - name: Onó
+  zh:
+    name: '阿挪'
 - name: Kafr ʽAna (Ono)
   modern: true
   note: Sitio con el que Perspicacia identifica la ciudad, al estesureste de Jope.
+  zh:
+    name: '凯夫尔阿纳（阿挪）'
+    note: '《洞悉圣经》用来指认该城的地点，在约帕东面偏南。'
 parts:
 - name: Llanura de Onó
   near: true
   note: 'Ne 6:2: allí querían citar a Nehemías Sanbalat y Guésem. Perspicacia «Onó» lo ve posiblemente el valle ancho donde
     está Kafr ʽAna.'
+  zh:
+    name: '阿挪平原'
+    note: '尼6:2：参巴拉和基善想在那里约见尼希米。《洞悉圣经》“阿挪”认为它可能是卡夫尔阿纳所在的宽阔谷地。'
 type: city
 lat: 32.027222
 lon: 34.868056
@@ -33,5 +41,15 @@ links:
 - title: 'Perspicacia: «Onó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/On%C3%B3/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“奥挪”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A5%A5%E6%8C%AA/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '阿挪'
+  summary: '便雅悯的一座城，靠近罗德，由便雅悯人示米德建造。被掳到巴比伦之后，便雅悯人又回来住在那里。'
+  reason: '《洞悉圣经》“阿挪”；代上8:12。OpenBible：仅取该点。'
+  coord_note: '卡夫尔阿纳地点，《洞悉圣经》用以认定该城，在约帕东南偏东约11公里。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   text: Pascua de 44 e.c.
   detail:
     month: nisan
+  zh:
+    text: '公元44年逾越节'
 narrative_order:
   series: hechos
   order: 1218
@@ -33,6 +35,17 @@ links:
 - title: Hechos 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/12/
   type: bible
+  zh:
+    title: '使徒行传 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/12/'
 search: Herodes castiga a los guardias Pedro
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '希律王搜捕彼得，惩治看守'
+  summary: '天亮时，士兵们因彼得不见了而大乱。希律王下令仔细搜查，没有找到，就审问看守，下令惩治他们。'
+  reason: '获释后的第二天早上（研究3第20段）。《洞悉圣经》“希律”第3条讲到看守受罚；《为上帝的王国作彻底的见证》第10章认为他们是被处死的。'
+  search: '希律王 惩治 看守 彼得'
+  checked_on: '2026-11-25'
+  status: pending

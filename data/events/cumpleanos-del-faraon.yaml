@@ -2,6 +2,8 @@
 id: cumpleanos-del-faraon
 title: En su cumpleaños, el faraón restituye al copero y cuelga al panadero
 date:
+  zh:
+    text: '公元前1740年至1739年之间（叙事时间：被卖约十一年后、公元前1737年的整整两年前）'
   from: -1739
   to: -1738
   precision: range
@@ -31,5 +33,15 @@ links:
 - title: Génesis 40 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/40/
   type: bible
+  zh:
+    title: '创世记 40（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/40/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '法老过生日，恢复酒政的职位，吊死膳长'
+  summary: '三天后，在生日的宴会上，法老恢复酒政的职位，吊死膳长，正如约瑟所说的。酒政却忘了他。'
+  reason: '《洞悉圣经》“约瑟”第13、15段：约瑟被卖（公元前1750年，研究3）约十一年后、公元前1737年受任命的两年前。约瑟仍在监里：这件事没有把他定位在那里。'
+  checked_on: '2026-11-25'
+  status: pending

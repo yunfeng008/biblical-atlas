@@ -34,39 +34,70 @@ links:
 - title: 'Perspicacia: «Jerusalén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerusal%C3%A9n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶路撒冷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E8%B7%AF%E6%92%92%E5%86%B7/'
 - title: 'Perspicacia: «David»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/David/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“大卫”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E5%8D%AB/'
 - title: 2 Samuel 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/5/
   type: bible
+  zh:
+    title: '撒母耳记下 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/5/'
 search: David rey de todo Israel Hebrón
 history:
 - date: '2026-09-29'
   change: «Sión» pasa a «Sion», la grafía de la TNM en 2Sa 5:7.
   source: 2-samuel-5
+  zh:
+    change: '锡安的拼写改为新世界译本在撒下5:7的写法。'
 - date: '2026-09-29'
   change: 'El suceso juntaba dos escenas: el pacto y la unción en Hebrón (2Sa 5:1-3) y la toma de Sion (5:6-10), que pasa
     a david-toma-la-fortaleza-de-sion.'
   source: 2-samuel-5
+  zh:
+    change: '这个事件原来合并了两个场景：在希伯仑立约并受膏（撒下5:1–3）和攻取锡安（5:6–10），后者移到大卫攻取锡安堡垒那个事件。'
 - date: '2026-09-29'
   change: 'Jerusalén sale: la toma de Sion es ahora su propio suceso.'
   source: 2-samuel-5
+  zh:
+    change: '耶路撒冷去掉：攻取锡安现在是独立的事件。'
 - date: '2026-09-29'
   change: 2Sa 5:6-10 y 1Cr 11:4-9 pasan a la toma de Sion. Entra 1Cr 12:23-40, que Perspicacia «David», párr. 20, junta con
     esta unción.
   source: 2-samuel-5
+  zh:
+    change: '撒下5:6–10和代上11:4–9移到攻取锡安。加入代上12:23–40，《洞悉圣经》“大卫”第20段把这段与这次受膏连在一起。'
 - date: '2026-09-29'
   change: El resumen deja la toma de Sion, que es otro suceso, y cuenta el pacto de 2Sa 5:1-3.
   source: 2-samuel-5
+  zh:
+    change: '摘要去掉攻取锡安（那是另一个事件），只讲撒下5:1–3的立约。'
 - date: '2026-09-29'
   change: La razón citaba la toma de la fortaleza, que pasa a su propio suceso.
   source: 2-samuel-5
+  zh:
+    change: '原因原来引用攻取堡垒，那已成为独立的事件。'
 - date: '2026-09-29'
   change: La búsqueda era la de la toma de Jerusalén, que pasa a su propio suceso.
   source: 2-samuel-5
+  zh:
+    change: '搜索词原来是攻取耶路撒冷的，那已成为独立的事件。'
 narrative_order:
   series: 2-samuel
   order: 5001
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '各支派在希伯仑立大卫作全以色列的王'
+  summary: '各支派的长老来到希伯仑，想起大卫在扫罗时代就已经带领以色列，在耶和华面前与他立约，膏他作全以色列的王。'
+  reason: '研究3把他登上全以色列王位定在公元前1070年（撒下5:3）。《洞悉圣经》“大卫”第20段补充了投奔他的军队（代上12:23–40）。'
+  search: '大卫 全以色列的王 希伯仑'
+  checked_on: '2026-11-25'
+  status: 'pending'

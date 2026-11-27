@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: en tiempos de los jueces, antes de Jefté)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：士师时代，耶弗他之前）'
 narrative_order:
   series: jueces
   order: 6007
@@ -31,6 +33,17 @@ links:
 - title: Jueces 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/6/
   type: bible
+  zh:
+    title: '士师记 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/6/'
 search: profeta Jueces 6 dioses de los amorreos
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华派一位先知到受米甸人压迫的以色列人那里'
+  summary: '以色列人求救，耶和华派了一位无名的先知去。先知提醒他们，上帝把他们从埃及领出来，把土地给了他们，责备他们敬畏亚摩利人的神，没有听从他。'
+  reason: '士6:7-10；经文没有给出先知的名字和地点，所以这件事没有指明地点。界限：士师记从约公元前1450年起（书卷表）；耶弗他从约公元前1173年起（《洞悉圣经》“耶弗他”）。'
+  search: '先知 士师记6 亚摩利人的神'
+  checked_on: '2026-11-25'
+  status: pending

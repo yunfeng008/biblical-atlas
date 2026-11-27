@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: primavera de 52 e.c.
+  zh:
+    text: '公元52年春天'
   detail:
     season: spring
 narrative_order:
@@ -35,5 +37,15 @@ history:
   change: 'La fecha pasa de narrativa a anclada, con la estación en detalle: el estudio 3, párr. 25, y «Testimonio completo»,
     cap. 19, párr. 17, ponen la salida de Corinto en la primavera de 52.'
   source: si-3
+  zh:
+    change: '日期从叙事日期改为有锚定的日期，季节写在细节里：研究3第25段和《为上帝的王国作彻底的见证》第19章第17段把离开哥林多放在52年春天。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗在坚革哩因许愿剪了头发'
+  summary: '保罗在哥林多又住了好些日子，然后和亚居拉、百基拉一起乘船前往叙利亚。在坚革哩，他剪了头发，因为他许了愿。'
+  reason: '徒18:18；研究3（第25段）把离开哥林多放在52年春天。'
+  search: '坚革哩 许愿'
+  checked_on: '2026-11-25'
+  status: pending

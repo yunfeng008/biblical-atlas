@@ -3,6 +3,8 @@ id: maaseya-hijo-del-rey
 name: Maaseya
 names:
 - name: Maaseya
+  zh:
+    name: 玛西雅
 perspicacia: 1200002811#4
 disambiguation: El «hijo del rey» que mató Zicrí en la invasión de Pécah; no el sacerdote padre de Sofonías, ni el padre de
   Sedequías, ni el hijo de Salum, ni los demás Maaseya.
@@ -34,6 +36,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 760 a.e.c.
+  zh:
+    text: 约公元前760年
 summary: Hombre de la casa real de Judá al que mató Zicrí, guerrero de Efraín, cuando Pécah invadió Judá. Perspicacia lo ve
   como descendiente de Acaz o quizá como un funcionario de sangre real.
 reason: Perspicacia «Maaseya», núm. 4; 2Cr 28:6, 7. Fecha de la invasión según Perspicacia «Zicrí», núm. 10.
@@ -45,9 +49,15 @@ links:
 - title: 'Perspicacia: «Maaseya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maaseya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%A5%BF%E9%9B%85/
 - title: 2 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: 历代志下 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/28/
 relations:
 - type: died_in
   place: juda
@@ -58,5 +68,15 @@ relations:
   reason: '2Cr 28:6, 7: lo mataron en la invasión de Judá; el texto no dice en qué sitio.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:6、7：他在犹大被入侵时被杀；经文没有说在什么地方。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 比加入侵时被细基利杀死的“王的儿子”；不是祭司、即西番雅的父亲，不是西底基的父亲，不是沙龙的儿子，也不是其他的玛西雅。
+  name: 玛西雅
+  reason: 《洞悉圣经》“玛西雅”第4条；代下28:6、7。入侵的日期按《洞悉圣经》“细基利”第10条。
+  summary: 犹大王室的人，被以法莲勇士细基利所杀，当时比加侵入犹大。《洞悉圣经》认为他是亚哈斯的后代，也可能是一位有王室血统的官员。
+  checked_on: '2026-11-27'
+  status: pending

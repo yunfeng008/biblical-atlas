@@ -3,6 +3,8 @@ id: sanson
 name: Sansón
 names:
 - name: Sansón
+  zh:
+    name: 参孙
 summary: Juez de la tribu de Dan, hijo de Manóah, nazareo desde que nació. Luchó contra los filisteos. Dalila lo traicionó
   y, ciego, derribó la casa de Dagón y murió con muchos filisteos tras juzgar veinte años.
 reason: Perspicacia «Sansón», párr. 2 y 9 a 11; Jue 13 a 16. Jue 16:21 dice que los filisteos lo bajaron a Gaza.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Sansón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sans%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“参孙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%82%E5%AD%99/
 - title: Jueces 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/16/
   type: bible
+  zh:
+    title: 士师记 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/16/
 relations:
 - type: died_in
   place: gaza
@@ -32,6 +40,8 @@ relations:
     no nombra la ciudad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士16:21-30：非利士人把他带到迦萨，他在那里推倒大衮的庙而死。《洞悉圣经》“参孙”第10、11段没有提那座城。
 - type: kin
   person: manoah
   word: father
@@ -45,6 +55,8 @@ relations:
   reason: 'Jue 13:2, 24: la esposa de Manóah da a luz a Sansón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士13:2、24：玛挪亚的妻子生了参孙。
 - type: born_in
   place: zora
   inferred: true
@@ -54,6 +66,8 @@ relations:
   reason: 'Jue 13:2, 24: sus padres eran de Zorá. Perspicacia «Zorá» dice que nació allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士13:2、24：他父母是琐拉人。《洞悉圣经》“琐拉”说他生在那里。
 - type: lived_in
   place: penasco-de-etam
   inferred: false
@@ -64,6 +78,15 @@ relations:
     «Etam», núm. 2, dice que vivió allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士15:8、11：杀戮之后，他住进那块磐石的一个洞里，犹大人到那里去找他；《洞悉圣经》“以坦”第2条说他住在那里。
 perspicacia: '1200003823'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 参孙
+  reason: 《洞悉圣经》“参孙”第2段和第9至11段；士13至16章。士16:21说非利士人把他带到迦萨。
+  summary: 但支派的士师，玛挪亚的儿子，从出生起就是拿细耳人。他和非利士人争战。大利拉出卖了他，他双目失明后推倒大衮的庙，和许多非利士人一起死了，作士师共二十年。
+  checked_on: '2026-11-27'
+  status: pending

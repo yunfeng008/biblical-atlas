@@ -3,6 +3,8 @@ id: sufa
 name: Sufá
 names:
 - name: Sufá
+  zh:
+    name: '苏法'
 type: region
 lat: 31.665609
 lon: 35.81749
@@ -21,8 +23,21 @@ links:
 - title: 'Perspicacia: «Sufá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Suf%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“苏法”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8B%8F%E6%B3%95/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '苏法'
+  summary: '一个地区或山谷，可能在亚嫩河边，民21:14引用的话把瓦希博放在那里。有些译本把这个词翻译出来，不当作名字。'
+  reason: '《洞悉圣经》“苏法”；民21:14。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 在苏费的点。《洞悉圣经》只说它可能在亚嫩河附近。'
+  checked_on: '2026-11-25'
+  status: pending

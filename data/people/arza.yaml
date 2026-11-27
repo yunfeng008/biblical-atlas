@@ -3,6 +3,8 @@ id: arza
 name: Arzá
 names:
 - name: Arzá
+  zh:
+    name: 亚撒
 perspicacia: '1200000396'
 summary: Mayordomo del rey Elá en Tirzá. El rey se estaba emborrachando en su casa cuando Zimrí lo mató.
 reason: Perspicacia «Arzá»; 1Re 16:9, 10.
@@ -13,9 +15,15 @@ links:
 - title: 'Perspicacia: «Arzá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arz%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚察”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%AF%9F/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 relations:
 - type: tie
   person: ela-de-israel
@@ -27,6 +35,8 @@ relations:
   reason: '1Re 16:9: Arzá llevaba la casa real de Elá en Tirzá.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:9：亚撒管理得撒的以拉王室。
 - type: lived_in
   place: tirza
   inferred: false
@@ -36,5 +46,14 @@ relations:
   reason: '1Re 16:9: tenía casa en Tirzá, y allí estaba bebiendo el rey.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:9：他在得撒有房子，王在那里喝酒。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 亚撒
+  reason: 《洞悉圣经》“亚撒”；王上16:9、10。
+  summary: 得撒的以拉王的管家。王在他家里喝醉时，心利杀了他。
+  checked_on: '2026-11-27'
+  status: pending

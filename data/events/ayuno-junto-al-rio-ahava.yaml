@@ -2,6 +2,8 @@
 id: ayuno-junto-al-rio-ahava
 title: Ayuno junto al río Ahavá
 date:
+  zh:
+    text: '公元前468年尼散月'
   from: -467
   to: -467
   precision: month
@@ -31,8 +33,21 @@ links:
 - title: 'Perspicacia: «Esdras»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esdras/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以斯拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%AF%E6%8B%89/'
 - title: Esdras 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/8/
   type: bible
+  zh:
+    title: '以斯拉记 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/8/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '在亚哈瓦河边禁食'
+  summary: '以斯拉吩咐禁食，求上帝指引旅程。他曾对王说上帝保护寻求他的人，不愿求王派护卫队；上帝垂听了他的恳求。'
+  reason: '拉8:21-23；《洞悉圣经》「以斯拉」第1条。在尼散月十二日离开亚哈瓦之前（拉8:31）。'
+  checked_on: '2026-11-25'
+  status: pending

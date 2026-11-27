@@ -37,6 +37,8 @@ roles:
       text: c. 1473 a.e.c.
       note: 'Perspicacia «Job»: Moisés acabó el libro hacia 1473 a.e.c., probablemente poco después de la muerte de Job, que
         vivió 140 años más tras la prueba (Job 42:16).'
+      zh:
+        note: '《洞悉圣经》“约伯”：摩西约在公元前1473年写完这本书，很可能在约伯去世后不久；约伯在考验之后又活了140年（伯42:16）。'
   jemima: born
   quesias: born
   queren-hapuc: born
@@ -59,5 +61,15 @@ links:
 - title: Job 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/42/
   type: bible
+  zh:
+    title: '约伯记 42（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/42/'
 checked_on: '2026-10-14'
 status: pending
+
+zh:
+  title: '耶和华使约伯恢复原状'
+  summary: '约伯为朋友祷告后，耶和华把他所有的加倍赐给他。亲戚朋友与他一同吃饭，送他钱和金环。他生了七个儿子、三个女儿，看到四代子孙，寿高年迈而死。'
+  reason: '《洞悉圣经》“约伯”：考验约在公元前1613年结束，约伯之后又活了140年（伯42:16），直到约公元前1473年。女儿们就在这些年间出生。事情发生在乌斯，约伯住在那里。'
+  checked_on: '2026-11-25'
+  status: pending

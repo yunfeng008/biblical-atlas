@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: c. 49-50 e.c. (entre finales de 49 y principios de 50)
+  zh:
+    text: '约公元49–50年（49年底到50年初之间）'
 narrative_order:
   series: hechos
   order: 1601
@@ -37,8 +39,20 @@ history:
   change: Se añade la imposición de manos de los ancianos, que la nota de 1Ti 4:14 pone probablemente en esta visita de Pablo
     a Listra.
   source: 1-timoteo-4
+  zh:
+    change: '加入长老按手的内容，提前4:14的注释大概把这事放在保罗这次访问路司得。'
 - date: '2026-10-13'
   change: La reason nombra la nota de 1Ti 4:14, que justifica el pasaje nuevo.
   source: 1-timoteo-4
+  zh:
+    change: '理由提到了提前4:14的注释，这条注释证明了新增的经文。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '提摩太在路司得加入保罗'
+  summary: '路司得和以哥念的弟兄们都称赞提摩太，保罗就邀请他同行。为了不绊倒犹太人，保罗给他行了割礼。长老们大概就是在这个时候按手在他身上。'
+  reason: '《洞悉圣经》“保罗”（第15段）和“提摩太”；《为上帝的王国作彻底的见证》第15章第14段：保罗约在47年认识他，两三年后邀请他同行。提前4:14的注释把按手放在这次访问路司得，大概就是这个时候。'
+  search: '提摩太 加入 保罗'
+  checked_on: '2026-11-25'
+  status: pending

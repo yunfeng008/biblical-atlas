@@ -34,15 +34,29 @@ history:
   change: 'La fecha pasa de 49-52 narrativa a c. 49 anclada: la nota de Gál 2:12, más reciente que Perspicacia, lo pone el
     mismo año que la decisión de Jerusalén.'
   source: galatas-2
+  zh:
+    change: '日期从49-52年叙事时间改为约49年锚定时间：加2:12的学习注释比《洞悉圣经》更新，说这事与耶路撒冷的决定同年。'
 - date: '2026-09-29'
   change: La razón da la fuente del año, la nota de Gál 2:12.
   source: galatas-2
+  zh:
+    change: '原因中给出年份的来源，即加2:12的学习注释。'
 - date: '2026-09-29'
   change: La nota decía que ninguna fuente da el año; la nota de estudio de Gál 2:12 lo da.
   source: galatas-2
+  zh:
+    change: '注释曾说没有来源给出年份；加2:12的学习注释给出了年份。'
 narrative_order:
   series: hechos
   order: 1535
   after: la-carta-de-jerusalen-llega-a-antioquia
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '保罗在安提阿纠正彼得'
+  summary: '彼得在安提阿与外邦基督徒一起吃饭，但雅各派来的人一到，他就退开；连巴拿巴也跟着他这样做。保罗当众纠正了他。'
+  reason: '加2:12的学习注释：约在哥尼流的事（36年）之后13年，与耶路撒冷的决定同年，约49年。《洞悉圣经》“彼得”第23段和“保罗”说这事在那次聚会之后不久。'
+  search: '保罗 纠正 彼得 安提阿'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '发生在保罗和巴拿巴开完会后仍在安提阿期间（徒15:35，加2:11的出处），在两人分开之前；研究3第24段说他们在那里一直待到49年夏末。'

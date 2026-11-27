@@ -3,6 +3,8 @@ id: carpo
 name: Carpo
 names:
 - name: Carpo
+  zh:
+    name: '加布'
 perspicacia: '1200000898'
 date:
   from: 61
@@ -12,6 +14,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 61 y 65 e.c. (tiempo narrativo: la última visita de Pablo a Troas)'
+  zh:
+    text: '约公元61到65年之间（叙事时间：保罗最后一次访问特罗亚）'
 summary: Cristiano de Troas en cuya casa Pablo dejó su capa, sus rollos y sus pergaminos. Quizá lo hospedó en su visita.
 reason: Perspicacia «Carpo»; 2Ti 4:13. Perspicacia «Troas» pone esa visita tras la liberación de Pablo en 61, no en la de
   56.
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Carpo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Carpo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“加布”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E5%B8%83/'
 - title: 2 Timoteo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-timoteo/4/
   type: bible
+  zh:
+    title: '提摩太后书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%90%8E%E4%B9%A6/4/'
 relations:
 - type: lived_in
   place: troas
@@ -36,5 +46,13 @@ relations:
   reason: '2Ti 4:13: la capa quedó en Troas, en casa de Carpo; Perspicacia lo llama residente de Troas.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '提后4:13：外衣留在特罗亚加布家里；《洞悉圣经》称他为特罗亚居民。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '加布'
+  summary: '特罗亚的基督徒，保罗把外衣、书卷和皮卷留在他家里。也许保罗到访时住在他家。'
+  reason: '《洞悉圣经》“加布”；提后4:13。《洞悉圣经》“特罗亚”把这次访问定在保罗61年获释之后，而不是56年那次。'
+  checked_on: '2026-11-25'
+  status: pending

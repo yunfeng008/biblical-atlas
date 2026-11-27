@@ -3,6 +3,8 @@ id: semiramot-levita-de-jehosafat
 name: Semiramot
 names:
 - name: Semiramot
+  zh:
+    name: 示米拉末
 perspicacia: 1200004008#2
 summary: Levita del grupo que Jehosafat mandó en su año tercero a recorrer las ciudades de Judá para instruir al pueblo con
   el libro de la Ley.
@@ -14,9 +16,20 @@ links:
 - title: 'Perspicacia: «Semiramot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semiramot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示米拉末”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%B1%B3%E6%8B%89%E6%9C%AB/
 disambiguation: Levita que Jehosafat mandó a instruir en la Ley (Perspicacia «Semiramot», núm. 2); no el músico de los días de
   David.
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - semiramot-musico
+
+zh:
+  disambiguation: 约沙法派去教导律法的利未人（《洞悉圣经》“示米拉末”第2条）；不是大卫时代的乐师。
+  name: 示米拉末
+  reason: 《洞悉圣经》“示米拉末”第2条；代下17:7-9。
+  summary: 利未人，约沙法第三年派去走遍犹大各城、用律法书教训百姓的那一班人中的一个。
+  checked_on: '2026-11-27'
+  status: pending

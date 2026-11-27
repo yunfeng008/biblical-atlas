@@ -3,6 +3,8 @@ id: mehetabel-esposa-de-hadar
 name: Mehetabel
 names:
 - name: Mehetabel
+  zh:
+    name: 米希大别
 perspicacia: 1200002961#1
 disambiguation: Mehetabel esposa de Hadar; no el antepasado de Semaya, del tiempo de Nehemías.
 summary: Mujer de Hadar, el último rey de Edom que nombra Gé 36. Su madre fue Matred, y su linaje se remonta a Mezahab.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Mehetabel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mehetabel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米希泰别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%B8%8C%E6%B3%B0%E5%88%AB/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: matred
@@ -30,7 +38,17 @@ relations:
   reason: 'Gé 36:39: hija de Matred; Perspicacia «Matred» dice que era su madre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:39：玛特列的女儿；《洞悉圣经》“玛特列”说玛特列是她的母亲。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - mehetabel-antepasado-de-semaya
+
+zh:
+  disambiguation: 哈达的妻子米希大别；不是尼希米时代示玛雅的先祖。
+  name: 米希大别
+  reason: 《洞悉圣经》“米希大别”第1条；创36:39。
+  summary: 哈达的妻子，哈达是创36章提到的最后一位以东王。她的母亲是玛特列，谱系可追溯到米撒合。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: seber
 name: Séber
 names:
 - name: Séber
+  zh:
+    name: 舍伯
 perspicacia: '1200003974'
 summary: Judaíta, hijo que Caleb tuvo con Maacá, su concubina.
 reason: Perspicacia «Séber»; 1Cr 2:48.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Séber»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%A9ber/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%88%AB/
 relations:
 - type: kin
   person: caleb-hijo-de-hezron
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:48, 49: Maacá, la concubina de Caleb, lo dio a luz.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:48、49：迦勒的妾玛迦生了他。
 - type: kin
   person: maaca-concubina-de-caleb
   word: mother
@@ -32,6 +39,8 @@ relations:
   reason: '1Cr 2:48, 49: Maacá lo dio a luz.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:48、49：玛迦生了他。
 - type: kin
   person: tirhana
   word: brother
@@ -41,5 +50,14 @@ relations:
   reason: '1Cr 2:48: Séber y Tirhaná, hijos de Maacá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:48：舍伯和提哈拿是玛迦的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 舍伯
+  reason: 《洞悉圣经》“舍伯”；代上2:48。
+  summary: 犹大人，迦勒和妾玛迦生的儿子。
+  checked_on: '2026-11-27'
+  status: pending

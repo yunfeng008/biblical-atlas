@@ -3,6 +3,8 @@ id: pau
 name: Paú
 names:
 - name: Paú
+  zh:
+    name: '帕乌'
 type: city
 lat: 31.121389
 lon: 35.19
@@ -21,8 +23,21 @@ links:
 - title: 'Perspicacia: «Paú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pa%C3%BA/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴乌”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E4%B9%8C/'
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: '创世记 36（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '帕乌'
+  summary: '以东的一座城，哈达王居住于此。今天其位置不详。'
+  reason: '《洞悉圣经》“帕乌”；创36:39。OpenBible：仅取该点。'
+  coord_note: '《洞悉圣经》说其位置不详；该点是OpenBible的点，可能并不正确。'
+  checked_on: '2026-11-27'
+  status: pending

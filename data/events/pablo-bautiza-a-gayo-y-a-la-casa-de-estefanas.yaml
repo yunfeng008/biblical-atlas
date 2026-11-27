@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 50 y 52 e.c. (tiempo narrativo: durante la estancia de Pablo en Corinto)'
+  zh:
+    text: '公元50–52年之间（叙事时间：保罗在哥林多期间）'
 narrative_order:
   series: 1-corintios
   order: 999
@@ -36,13 +38,27 @@ links:
 - title: 1 Corintios 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-corintios/1/
   type: bible
+  zh:
+    title: '哥林多前书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E4%B9%A6/1/'
 - title: 'Perspicacia: «Estéfanas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Est%C3%A9fanas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“司提反拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%B8%E6%8F%90%E5%8F%8D%E6%8B%BF/'
 history:
 - date: '2026-09-29'
   change: 'orden 1014 la ponía tras la carta perdida (1000), escrita cuando Pablo ya ha dejado Corinto. El bautismo es de
     su estancia allí, de 50 a 52 (estudio 3, párr. 24 y 25): pasa a 999.'
   source: si-3
+  zh:
+    change: '顺序1014把它排在失传书信（1000）之后，那封信是保罗离开哥林多后写的。施洗发生在他住在那里期间，即50-52年（研究3第24、25段）：改为999。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '保罗给该犹和士提反一家施洗'
+  summary: '在哥林多，保罗亲自给该犹和士提反一家施洗，士提反一家是亚该亚最先成为基督徒的。除了他们和基利司布之外，保罗不记得还在那里给谁施过洗。'
+  reason: '林前1:14-16。《洞悉圣经》“该犹”第3条和“士提反”，把这次施洗定在约55年的大约五年前。保罗在哥林多停留的时间是50-52年，见研究3第24、25段。'
+  checked_on: '2026-11-25'
+  status: pending

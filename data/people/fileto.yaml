@@ -3,6 +3,8 @@ id: fileto
 name: Fileto
 names:
 - name: Fileto
+  zh:
+    name: '腓理徒'
 perspicacia: '1200003465'
 date:
   from: 65
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 65 e.c.
+  zh:
+    text: '约公元65年'
 summary: Cristiano del siglo I que se desvió de la verdad. Con Himeneo enseñaba que la resurrección ya había sucedido y arruinaba
   la fe de algunos; la nota de estudio lo pone entre los falsos maestros de Éfeso.
 reason: Perspicacia «Fileto» e «Himeneo»; 2Ti 2:17, 18 y sus notas. La Tabla de los libros fecha 2 Timoteo hacia 65.
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Fileto»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Fileto/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“腓理徒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%85%93%E7%90%86%E5%BE%92/'
 - title: 2 Timoteo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-timoteo/2/
   type: bible
+  zh:
+    title: '提摩太后书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%90%8E%E4%B9%A6/2/'
 relations:
 - type: lived_in
   place: efeso
@@ -38,11 +48,21 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 65 e.c.
+    zh:
+      text: '约公元65年'
   inferred: true
   sources:
   - 2-timoteo-2
   reason: 'La nota de 2Ti 2:18: parece que Himeneo y Fileto estaban entre los falsos maestros de Éfeso.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '提后2:18的学习注释：许米乃和腓理徒似乎属于以弗所的假教师。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '腓理徒'
+  summary: '一世纪的基督徒，偏离了真理。他和许米乃教导说复活已经过去，败坏了一些人的信心；学习注释把他算在以弗所的假教师当中。'
+  reason: '《洞悉圣经》“腓理徒”和“许米乃”；提后2:17、18及学习注释。书卷表把提摩太后书定在约65年。'
+  checked_on: '2026-11-25'
+  status: pending

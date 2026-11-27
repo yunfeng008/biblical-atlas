@@ -3,6 +3,8 @@ id: aruma
 name: Arumá
 names:
 - name: Arumá
+  zh:
+    name: '亚鲁玛'
 type: city
 lat: 32.147556
 lon: 35.321583
@@ -23,8 +25,21 @@ links:
 - title: 'Perspicacia: «Arumá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arum%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚鲁玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E9%B2%81%E7%8E%9B/'
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: '士师记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚鲁玛'
+  summary: '以法莲境内靠近示剑的城，亚比米勒居住于此，而西布勒代他管理示剑。'
+  reason: '《洞悉圣经》“亚鲁玛”；士9:41。据《洞悉圣经》“鲁玛”，有人将两者等同，但也将亚鲁玛置于示剑附近。OpenBible：仅取该点。'
+  coord_note: 'OpenBible的首个认定，基尔贝特奥尔马，《洞悉圣经》作为提议收录，在示剑东南约8公里。'
+  checked_on: '2026-11-25'
+  status: pending

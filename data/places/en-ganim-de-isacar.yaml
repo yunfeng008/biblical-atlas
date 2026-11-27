@@ -4,11 +4,20 @@ name: En-Ganim
 names:
 - name: En-Ganim
   note: En-Ganim de Isacar; no la de Judá (Jos 15:34).
+  zh:
+    name: 隐干宁
+    note: 以萨迦的隐干宁；不是犹大的那个（书15:34）。
 - name: Anem
   note: Al parecer, la misma ciudad (1Cr 6:73).
+  zh:
+    name: 亚念
+    note: 看来是同一座城（代上6:73）。
 - name: Jenin
   modern: true
   note: Pueblo actual con el que Perspicacia relaciona por lo general la ciudad de Isacar; sus huertos encajan con el nombre.
+  zh:
+    name: 杰宁
+    note: 今天的村子，《洞悉圣经》一般把以萨迦的城和它联系起来；它的果园和这个名字相符。
 type: city
 lat: 32.46079
 lon: 35.29875
@@ -29,11 +38,28 @@ links:
 - title: 'Perspicacia: «En-ganim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/En-ganim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“隐干宁”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9A%90%E5%B9%B2%E5%AE%81/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: 约书亚记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 隐干宁
+  summary: 以萨迦的一座城，给了革顺人。人们一般把它和杰宁联系起来，在耶斯列谷南边，周围是果园，和它的名字相符。
+  reason: 《洞悉圣经》“隐干宁”第2条；书19:21；代上6:73。OpenBible：只取这个点。
+  coord_note: OpenBible 的特尔杰宁点，是第四个定点，就是《洞悉圣经》给的那个。
+  checked_on: '2026-11-25'
+  status: pending

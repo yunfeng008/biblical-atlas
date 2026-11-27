@@ -35,13 +35,28 @@ links:
 - title: Éxodo 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/32/
   type: bible
+  zh:
+    title: '出埃及记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/32/'
 - title: 'Perspicacia: «Moisés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mois%C3%A9s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“摩西”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E8%A5%BF/'
 history:
 - date: '2026-09-29'
   change: Se añade Dt 9:20, la oración de Moisés por Aarón, que Perspicacia «Aarón», párr. 16, cita junto a Éx 32:11. Antes
     estaba en moises-pide-perdon-por-el-pueblo.
+  zh:
+    change: '加上申9:20，摩西为亚伦的祷告，《洞悉圣经》“亚伦”第16段把它与出32:11并列引用。以前这节在moises-pide-perdon-por-el-pueblo。'
   source: deuteronomio-9
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西恳求耶和华不要毁灭以色列'
+  summary: '耶和华在山上告诉摩西百姓拜偶像的事，并提议灭绝百姓，从摩西兴起一个大国。摩西为上帝的名和向亚伯拉罕、以撒、以色列所起的誓求情；耶和华就改变了心意。'
+  reason: '《洞悉圣经》“摩西”第23段：他没有为自己求什么，而是维护耶和华的名。公元前1513年：在立约后第三个月的两次四十天停留期间，或在这两次之间（《洞悉圣经》“摩西”和“十诫”；研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

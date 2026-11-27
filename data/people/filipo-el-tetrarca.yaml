@@ -3,8 +3,13 @@ id: filipo-el-tetrarca
 name: Filipo
 names:
 - name: Filipo
+  zh:
+    name: '腓力'
 - name: Filipo el tetrarca
   note: Así lo llaman la nota de Lu 3:1 y Perspicacia para separarlo de Herodes Filipo.
+  zh:
+    name: '分封王腓力'
+    note: '路3:1的学习注释和《洞悉圣经》这样称呼他，以区别于希律·腓力。'
 perspicacia: 1200005013#2
 date:
   from: 29
@@ -14,6 +19,8 @@ date:
   type: anchored
   chronology: tnm
   text: 29 e.c.
+  zh:
+    text: '公元29年'
 disambiguation: Filipo, tetrarca de Iturea y Traconítide (Lu 3:1); no Herodes Filipo, primer esposo de Herodías, ni el apóstol
   Felipe ni Felipe el evangelizador.
 distinct_from:
@@ -31,12 +38,21 @@ links:
 - title: 'Perspicacia: «Filipo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Filipo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“腓力”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%85%93%E5%8A%9B/'
 - title: 'Perspicacia: «Herodes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Herodes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希律”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%BE%8B/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: herodes-el-grande
@@ -49,6 +65,8 @@ relations:
   reason: 'La nota de Lu 3:1 y Perspicacia «Filipo» (núm. 2): hijo de Herodes el Grande y de Cleopatra de Jerusalén.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:1的学习注释和《洞悉圣经》“腓力”（第2条）：他是大希律和耶路撒冷的克利奥帕特拉的儿子。'
 - type: kin
   person: filipo-esposo-de-herodias
   word: half_brother
@@ -58,6 +76,8 @@ relations:
   reason: 'Perspicacia «Herodes» (núm. 5 y 6): los dos Filipos eran hijos de Herodes el Grande con madres distintas.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“希律”（第5和6条）：两个腓力都是大希律的儿子，母亲不同。'
 - type: kin
   person: arquelao
   word: half_brother
@@ -67,6 +87,8 @@ relations:
   reason: Perspicacia «Filipo» (núm. 2) lo da como medio hermano de Arquelao.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“腓力”（第2条）说他是亚基老的异母兄弟。'
 - type: kin
   person: salome-hija-de-filipo
   word: wife
@@ -76,6 +98,8 @@ relations:
   reason: 'Perspicacia «Herodes» (núm. 6): se casó con Salomé, hija de Herodes Filipo y de Herodías.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“希律”（第6条）：他娶了撒罗米，撒罗米是希律·腓力和希罗底的女儿。'
 - type: lived_in
   place: iturea
   inferred: true
@@ -85,6 +109,8 @@ relations:
   reason: Lu 3:1 le da Iturea; Perspicacia «Herodes» (núm. 6), citando a Josefo, dice que pasaba el año en sus tierras.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:1说以土利亚归他；《洞悉圣经》“希律”（第6条）引用约瑟夫的话说，他一年到头都在自己的领地里。'
 - type: lived_in
   place: traconitide
   inferred: true
@@ -94,5 +120,14 @@ relations:
   reason: Lu 3:1 le da Traconítide; Perspicacia «Herodes» (núm. 6), citando a Josefo, dice que pasaba el año en sus tierras.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:1说特拉可尼归他；《洞悉圣经》“希律”（第6条）引用约瑟夫的话说，他一年到头都在自己的领地里。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '腓力'
+  disambiguation: '分封王腓力，统治以土利亚和特拉可尼（路3:1）；不是希罗底的第一任丈夫希律·腓力，也不是使徒腓力或传福音者腓力。'
+  summary: '大希律和耶路撒冷的克利奥帕特拉的儿子。父亲死后，他得到以土利亚、特拉可尼和邻近地区，统治了三十多年；公元29年时仍在位。'
+  reason: '《洞悉圣经》“腓力”（第2条）和“希律”（第6条）；路3:1的学习注释。'
+  checked_on: '2026-11-25'
+  status: pending

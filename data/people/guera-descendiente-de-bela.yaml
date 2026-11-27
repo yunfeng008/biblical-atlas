@@ -3,6 +3,8 @@ id: guera-descendiente-de-bela
 name: Guerá
 names:
 - name: Guerá
+  zh:
+    name: 基拉
 perspicacia: 1200001656#2
 disambiguation: El segundo Guerá de la lista de Bela (1Cr 8:5); no Guerá hijo de Bela del versículo 3, ni el padre de Ehúd
   ni el de Simeí.
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Guerá, I»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guer%C3%A1-I/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“格拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A0%BC%E6%8B%89/
 relations:
 - type: kin
   person: bela-hijo-de-benjamin
@@ -31,5 +36,15 @@ relations:
   reason: 1Cr 8:5 lo pone entre los hijos de Bela; Perspicacia «Guerá, I», núm. 2, lo llama otro descendiente de Bela.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:5把他列在比拉的儿子当中；《洞悉圣经》“基拉（一）”第2条称他为比拉的另一位后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 比拉名单上的第二位基拉（代上8:5）；不是第3节比拉的儿子基拉，也不是以笏的父亲或示每的父亲。
+  name: 基拉
+  reason: 《洞悉圣经》“基拉（一）”第2条；代上8:5。
+  summary: 便雅悯人，看来是比拉的另一位后代，和第3节的基拉不同。他可能就是第7节的基拉。
+  checked_on: '2026-11-27'
+  status: pending

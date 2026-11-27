@@ -3,6 +3,8 @@ id: amrafel
 name: Amrafel
 names:
 - name: Amrafel
+  zh:
+    name: 暗拉非
 perspicacia: '1200000253'
 summary: Rey de Sinar, en el sur de Mesopotamia. Se unió a Kedorlaomer para aplastar la rebelión de cinco reyes del mar Salado,
   y cayó derrotado cuando Abrán salió a rescatar a Lot.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Amrafel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amrafel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“安拉非”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%89%E6%8B%89%E9%9D%9E/
 not_claimed:
 - 'Que Amrafel fuera Hammurabi: Perspicacia dice que esa identificación es incierta.'
 relations:
@@ -25,6 +30,8 @@ relations:
   reason: Gé 14:1, 9 lo llama rey de Sinar.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:1、9称他为示拿王。
 - type: tie
   person: kedorlaomer
   word: ally
@@ -34,5 +41,16 @@ relations:
   reason: 'Gé 14:1, 9: fue uno de los tres reyes aliados de Kedorlaomer.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:1、9：他是基大老玛的三位盟王之一。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 暗拉非
+  not_claimed:
+  - 暗拉非就是汉谟拉比：《洞悉圣经》说这种认定不确定。
+  reason: 《洞悉圣经》“暗拉非”；创14:1、9。
+  summary: 示拿王，位于美索不达米亚南部。他和基大老玛联合，镇压了五个盐海王的反叛；亚伯兰出来搭救罗得时，他被打败了。
+  checked_on: '2026-11-27'
+  status: pending

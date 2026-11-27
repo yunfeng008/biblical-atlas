@@ -3,6 +3,8 @@ id: buz-hijo-de-nacor
 name: Buz
 names:
 - name: Buz
+  zh:
+    name: 布斯
 perspicacia: 1200000846#1
 disambiguation: El hijo de Nacor. No es Buz, cabeza de familia de la tribu de Gad, ni el lugar de Arabia con ese nombre.
 summary: Segundo de los ocho hijos que Milcá dio a Nacor, el hermano de Abrahán, y por tanto tío de Rebeca. De él vendrían
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Buz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Buz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“布斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%83%E6%96%AF/
 - title: Génesis 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/22/
   type: bible
+  zh:
+    title: 创世记 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/22/
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -32,6 +40,8 @@ relations:
   reason: 'Gé 22:20-23: hijo de Nacor, el hermano de Abrahán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创22:20—23：拿鹤（亚伯拉罕的兄弟）的儿子。
 - type: kin
   person: milca-hija-de-haran
   word: mother
@@ -42,5 +52,15 @@ relations:
   reason: 'Gé 22:20-23: uno de los ocho hijos que Milcá dio a Nacor.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创22:20—23：密迦给拿鹤生的八个儿子之一。
 distinct_from:
 - buz-el-gadita
+
+zh:
+  disambiguation: 拿鹤的儿子。不是迦得支派的家族首领布斯，也不是阿拉伯同名的地方。
+  name: 布斯
+  reason: 《洞悉圣经》“布斯”第1条，把伯32:2、6的布斯人称呼和他联系起来。
+  summary: 密迦给拿鹤（亚伯拉罕的兄弟）生的八个儿子中的第二个，因此是利百加的叔叔。布斯人（如巴拉迦，就是以利户的父亲）大概是他的后代。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: hara
 name: Hará
 names:
 - name: Hará
+  zh:
+    name: '哈拉'
 type: region
 lat: null
 lon: null
@@ -28,6 +30,10 @@ candidates:
   coord_url: https://www.openbible.info/geo/ancient/ad2fadf/media
   note: 'Centro: el punto de Ecbátana que OpenBible da a Media. El radio de 250 km es nuestro, para abarcar las montañas
     entre el Tigris y la meseta meda.'
+  zh:
+    name: '玛代群山，在底格里斯河谷以东'
+    reason: '《洞悉圣经》提到，许多学者在这里读作“玛代群山”，就像七十士译本在王下17:6那样，那么哈拉会在底格里斯河以东。'
+    note: '中心：OpenBible 给玛代的伊克巴他那点。250公里半径是我们划的，覆盖底格里斯河和玛代高原之间的群山。'
 summary: Uno de los sitios adonde Tiglat-Piléser III llevó desterradas a las tribus del este del Jordán (Rubén, Gad y medio
   Manasés). No se sabe dónde estaba; quizá el nombre venga de la palabra para «montaña».
 reason: 'Perspicacia «Hará»; 1Cr 5:26. Solo un candidato con zona: la otra opinión que recoge, una región montañosa de Turquía,
@@ -41,10 +47,24 @@ links:
 - title: 'Perspicacia: «Hará»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Har%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%89/'
 - title: 1 Crónicas 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/5/
   type: bible
+  zh:
+    title: '历代志上 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/5/'
 checked_on: '2026-09-30'
 status: pending
 not_claimed:
 - 'Que Hará sea un lugar de Turquía: Perspicacia solo dice que lo creen quienes toman Gozán por una población y no por un río.'
+zh:
+  name: '哈拉'
+  summary: '提革拉·毗列色三世把约旦河东的支派（吕便、迦得和玛拿西半支派）掳到的地方之一。不知道它在哪里；这个名字可能来自“山”这个词。'
+  reason: '《洞悉圣经》“哈拉”；代上5:26。只有一个带区域的候选地点：它提到的另一个看法，土耳其的一处山区，没有可以画的地点。'
+  not_claimed:
+  - '哈拉是土耳其的一处地方：《洞悉圣经》只说，那些把歌散当作一座城而不是一条河的人这样认为。'
+  checked_on: '2026-11-25'
+  status: pending

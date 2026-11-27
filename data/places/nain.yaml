@@ -3,6 +3,8 @@ id: nain
 name: Naín
 names:
 - name: Naín
+  zh:
+    name: '拿因'
 type: city
 lat: 32.630694
 lon: 35.350139
@@ -21,8 +23,20 @@ links:
 - title: 'Perspicacia: «Naín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Na%C3%ADn/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拿因”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%9B%A0/'
 - title: Lucas 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/7/
   type: bible
+  zh:
+    title: '路加福音 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/7/'
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '拿因'
+  summary: '加利利的城市，在摩利山西北麓，在拿撒勒向南偏东南约10公里。31年，耶稣在那里使一个寡妇的独生子复活。'
+  reason: '《洞悉圣经》“拿因”（第2和第3段）和路7:11的学习注释把它认定为拿因村。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

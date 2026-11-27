@@ -3,6 +3,8 @@ id: zacarias-hijo-de-bebai
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#23
 disambiguation: El cabeza de la casa de Bebái que volvió con Esdras (Esd 8:11), núm. 23 de Perspicacia; no los otros Zacarías
   que numera.
@@ -46,6 +48,9 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 relations:
 - type: kin
   person: bebai-cabeza-de-familia
@@ -59,6 +64,8 @@ relations:
     que volvieron con Esdras.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:11称他为比拜的儿子，属比拜的子孙；《洞悉圣经》“比拜”第1条把他列在随以斯拉回来的二十九个后代当中。
 - type: accompanies
   person: esdras
   date:
@@ -69,6 +76,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -76,5 +85,15 @@ relations:
   reason: 'Esd 8:1, 11: subió con Esdras con 28 varones.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:1、11：他和二十八个男子一起随以斯拉上去。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 随以斯拉回来的比拜家族首领撒迦利亚（拉8:11），《洞悉圣经》第23条，不是《洞悉圣经》列出的其他撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第23条；拉8:1、11。
+  summary: 公元前468年以斯拉旅程中比拜家族的首领；和他同行的有二十八个男子。
+  checked_on: '2026-11-27'
+  status: pending

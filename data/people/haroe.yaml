@@ -3,6 +3,8 @@ id: haroe
 name: Haroé
 names:
 - name: Haroé
+  zh:
+    name: 哈罗以
 perspicacia: '1200001889'
 summary: Hijo de Sobal en la genealogía de Judá. Por lo general se le tiene por el mismo Reayá de 1 Crónicas 4:2.
 reason: Perspicacia «Haroé»; 1Cr 2:52.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Haroé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Haro%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈罗以”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E7%BD%97%E4%BB%A5/
 relations:
 - type: kin
   person: sobal-hijo-de-hur
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:52: Sobal fue su padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:52：朔巴是他的父亲。
 - type: same_as
   person: reaya-hijo-de-sobal
   certainty: possible
@@ -36,5 +43,14 @@ relations:
     Va la certeza menor.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 两人都是朔巴的儿子（代上2:52；4:2）。《洞悉圣经》“利艾雅”第1条只认为有可能；“哈罗以”说一般是这样认为的。取较低的可信度。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈罗以
+  reason: 《洞悉圣经》“哈罗以”；代上2:52。
+  summary: 犹大家谱中朔巴的儿子。一般认为他就是代上4:2的利艾雅。
+  checked_on: '2026-11-27'
+  status: pending

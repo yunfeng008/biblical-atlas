@@ -19,6 +19,8 @@ recipients:
   - creta
   people:
   - tito
+  zh:
+    text: '提多，保罗把他留在克里特'
 people:
 - tito
 - tiquico
@@ -29,10 +31,14 @@ context_origin:
   summary: Tras salir libre de su primera prisión y antes de la última, Pablo estuvo en Creta con Tito.
   sources:
   - it-tito
+  zh:
+    summary: '从第一次被囚获释后、最后一次被囚之前，保罗和提多一起在克里特。'
 context_destination:
   summary: Tito debía corregir lo que faltaba y nombrar ancianos en las ciudades de Creta, frente a gente rebelde.
   sources:
   - it-tito
+  zh:
+    summary: '提多要纠正不足之处，在克里特各城任命长老，对付悖逆的人。'
 reason: 'La Tabla pone «Macedonia (?)» y c. 61-64: el lugar es dudoso en la propia fuente. Tit 1:5 sitúa a Tito en
   Creta.'
 sources:
@@ -45,8 +51,19 @@ links:
 - title: 'Perspicacia: «Tito, Carta a»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tito-Carta-a/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提多书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%A4%9A%E4%B9%A6/'
 - title: Tito 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/tito/1/
   type: bible
+  zh:
+    title: '提多书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E5%A4%9A%E4%B9%A6/1/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  book: '提多书'
+  reason: '圣经卷目写“马其顿（？）”和约61–64年：地点在资料本身就不确定。多1:5说提多在克里特。'
+  checked_on: '2026-11-25'
+  status: pending

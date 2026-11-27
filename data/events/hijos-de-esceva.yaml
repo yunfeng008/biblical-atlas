@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 53-55 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+  zh:
+    text: '约公元53–55年之间（叙事时间：次序确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 1913
@@ -28,3 +30,11 @@ sources:
 search: hijos de Esceva
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '士基瓦的儿子们和被烧掉的魔法书'
+  summary: '士基瓦的七个儿子奉“保罗所传的耶稣”的名赶鬼，结果受了伤，逃了出来。许多信徒当众烧掉自己的魔法书。'
+  reason: '《洞悉圣经》“士基瓦”和“底米丢”（第1条）讲述了徒19:13-20的这件事。'
+  search: '士基瓦的儿子们'
+  checked_on: '2026-11-25'
+  status: pending

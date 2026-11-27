@@ -11,6 +11,8 @@ date:
   text: otoño de 36 e.c.
   detail:
     season: autumn
+  zh:
+    text: '公元36年秋天'
 narrative_order:
   series: hechos
   order: 1001
@@ -32,3 +34,11 @@ sources:
 search: Cornelio visión
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '天使向哥尼流显现'
+  summary: '约在下午三点，天使对该撒利亚的百夫长哥尼流说，上帝已经记念他的祷告和赒济，要他派人去请住在约帕的彼得。'
+  reason: '《洞悉圣经》“哥尼流”第2段把异象定在36年秋天；徒10:3的学习注释解释时间。'
+  search: '哥尼流 异象'
+  checked_on: '2026-11-25'
+  status: pending

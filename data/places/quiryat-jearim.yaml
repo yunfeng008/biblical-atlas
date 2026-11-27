@@ -4,18 +4,36 @@ name: Quiryat-Jearim
 names:
 - name: Quiryat-Jearim
   note: Significa «ciudad de bosques», según Perspicacia.
+  zh:
+    name: '基列耶琳'
+    note: '据《洞悉圣经》，意思是“树林之城”。'
 - name: Baalá
   note: Otro nombre de la ciudad (Jos 15:9).
+  zh:
+    name: '巴拉'
+    note: '该城的另一个名称（书15:9）。'
 - name: Quiryat-Baal
   note: Otro nombre de la ciudad (Jos 15:60).
+  zh:
+    name: '基列巴力'
+    note: '该城的另一个名称（书15:60）。'
 - name: Baale-Judá
   note: Otro nombre de la ciudad (2Sa 6:2).
+  zh:
+    name: '巴拉犹大'
+    note: '该城的另一个名称（撒下6:2）。'
 - name: Quiryat
   note: Ciudad de Benjamín de Jos 18:28; Perspicacia dice que por lo general se la toma por Quiryat-Jearim.
+  zh:
+    name: '基列'
+    note: '书18:28所记便雅悯的一座城；《洞悉圣经》说通常认为它就是基列耶琳。'
 - name: Deir el-ʽAzar (Tel Qiryat Yeʽarim)
   modern: true
   note: Sitio que Perspicacia da por comúnmente aceptado para Quiryat-Jearim, en una colina unos 13 km al oestenoroeste de
     Jerusalén.
+  zh:
+    name: '代尔阿扎尔（特尔基列耶琳）'
+    note: '《洞悉圣经》认为这是基列耶琳普遍接受的地点，在一座山丘上，耶路撒冷西面偏北约13公里。'
 type: city
 lat: 31.808957
 lon: 35.10378
@@ -50,11 +68,27 @@ links:
 - title: 'Perspicacia: «Quiryat-jearim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quiryat-jearim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基烈耶琳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%83%88%E8%80%B6%E7%90%B3/'
 - title: Josué 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/9/
   type: bible
+  zh:
+    title: '约书亚记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/9/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '基列耶琳'
+  summary: '一座与基遍有关的希未人城邑，位于山地，在犹大与便雅悯的交界处。约柜曾在那里存放，可能约七十年，直到大卫将它运到耶路撒冷。'
+  reason: '《洞悉圣经》“基列耶琳”第1、2、4段；书9:17；15:9，60。代尔阿扎尔位于耶路撒冷西北偏西约13公里处。OpenBible：仅取该点。'
+  coord_note: '代尔阿扎尔（特尔基列耶琳），《洞悉圣经》视为公认的地点。'
+  checked_on: '2026-11-27'
+  status: pending

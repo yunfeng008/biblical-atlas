@@ -3,9 +3,16 @@ id: herodes-agripa-i
 name: Herodes Agripa I
 names:
 - name: Herodes Agripa I
+  zh:
+    name: '希律·亚基帕一世'
 - name: Herodes el rey
   note: Así lo llama Hch 12:1.
+  zh:
+    name: '希律王'
+    note: '徒12:1这样称呼他。'
 - name: Agripa
+  zh:
+    name: '亚基帕'
 disambiguation: El rey de Hechos 12. No es su abuelo Herodes el Grande, ni su tío Herodes Antipas, ni su hijo Agripa
   II, ante quien habló Pablo.
 date:
@@ -17,6 +24,9 @@ date:
   chronology: tnm
   text: 10 a.e.c.-44 e.c.
   note: De su nacimiento, que el libro «Testimonio completo» sitúa en 10 a.e.c., a su muerte en 44.
+  zh:
+    text: '公元前10年–公元44年'
+    note: '从他的出生（《作彻底的见证》把他的出生定在公元前10年）到他死于44年。'
 summary: Nieto de Herodes el Grande. Calígula lo hizo rey en 37 y Claudio le dio Judea en 41. Mató a Santiago, encarceló
   a Pedro y murió en Cesarea en 44, herido por el ángel de Jehová.
 reason: Perspicacia «Herodes», apartado 3 (párr. 41 a 49); la nota de estudio de Hch 12:1 da los años 37 y 41; el
@@ -41,6 +51,8 @@ relations:
   reason: 'Perspicacia, párr. 41, y la nota de Hch 12:1: nieto de Herodes el Grande. Lo dice la historia, no el texto bíblico.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '《洞悉圣经》第41段和徒12:1的学习注释：他是大希律的孙子。这是历史记载，不是圣经经文说的。'
 - type: died_in
   place: cesarea
   date:
@@ -51,6 +63,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 44 e.c.
+    zh:
+      text: '公元44年'
   inferred: false
   sources:
   - hechos-12
@@ -58,13 +72,28 @@ relations:
   reason: 'Hch 12:19-23: bajó a Cesarea y allí lo hirió el ángel. Perspicacia, párr. 48 y 49.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒12:19-23：他下到该撒利亚，耶和华的天使在那里击打了他。《洞悉圣经》第48和49段。'
 links:
 - title: 'Perspicacia: «Herodes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Herodes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希律”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%BE%8B/'
 - title: Hechos 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/12/
   type: bible
+  zh:
+    title: '使徒行传 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/12/'
 perspicacia: 1200002000#3
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '希律·亚基帕一世'
+  disambiguation: '使徒行传第12章中的王。不是他的祖父大希律，也不是他的叔父希律·安提帕，也不是他的儿子亚基帕二世，保罗曾在他面前说话。'
+  summary: '大希律的孙子。卡里古拉在37年立他为王，革老丢在41年把犹太给了他。他杀了雅各，把彼得囚禁起来，44年在该撒利亚去世，被耶和华的天使击打。'
+  reason: '《洞悉圣经》“希律”第3部分（第41至49段）；徒12:1的学习注释给出37年和41年；研究3（第20段）把他的死定在44年。'
+  checked_on: '2026-11-25'
+  status: pending

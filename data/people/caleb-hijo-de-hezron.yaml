@@ -3,8 +3,13 @@ id: caleb-hijo-de-hezron
 name: Caleb
 names:
 - name: Caleb
+  zh:
+    name: 迦勒
 - name: Kelubái
   note: Así lo llama 1Cr 2:9; su nota lo da por el Caleb de los versículos 18, 19 y 42.
+  zh:
+    name: 基绿拜
+    note: 代上2:9这样称呼他；那节的注释说他就是18、19、42节的迦勒。
 perspicacia: 1200000863#1
 summary: Hijo de Hezrón, de Judá, llamado también Kelubái. Tuvo hijos con sus esposas Azubá y Efrata, con Jeriot y con sus
   concubinas Efá y Maacá. Bezalel descendía de él.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Caleb»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Caleb/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%8B%92/
 relations:
 - type: kin
   person: hezron-hijo-de-perez
@@ -26,6 +34,8 @@ relations:
   reason: '1Cr 2:9, 18: Kelubái, o Caleb, hijo de Hezrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:9、18：基绿拜，就是迦勒，希斯仑的儿子。
 - type: kin
   person: azuba-esposa-de-caleb
   word: wife
@@ -35,6 +45,8 @@ relations:
   reason: '1Cr 2:18: tuvo hijos con su esposa Azubá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:18：他和妻子阿苏巴生了儿女。
 - type: kin
   person: jeriot
   word: concubine
@@ -45,6 +57,8 @@ relations:
   reason: '1Cr 2:18: también tuvo hijos con Jeriot; Perspicacia «Jeriot» cree que era concubina o sierva suya.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:18：他也和耶略生了儿女；《洞悉圣经》“耶略”认为她是他的妾或婢女。
 - type: kin
   person: efrata
   word: wife
@@ -54,6 +68,8 @@ relations:
   reason: '1Cr 2:19: muerta Azubá, Caleb se casa con Efrat.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:19：阿苏巴死后，迦勒娶了以法他。
 - type: lived_in
   place: egipto
   inferred: true
@@ -63,6 +79,8 @@ relations:
   reason: '1Cr 2:19; Perspicacia «Efrata», núm. 1: la boda con Efrata fue mientras aún estaban en Egipto.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:19；《洞悉圣经》“以法他”第1条：和以法他的婚事是在他们还在埃及时。
 - type: kin
   person: efa-concubina-de-caleb
   word: concubine
@@ -72,6 +90,8 @@ relations:
   reason: '1Cr 2:46: Efá, concubina de Caleb.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:46：以法是迦勒的妾。
 - type: kin
   person: maaca-concubina-de-caleb
   word: concubine
@@ -81,9 +101,19 @@ relations:
   reason: '1Cr 2:48: Maacá, concubina de Caleb.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:48：玛迦是迦勒的妾。
 disambiguation: Caleb hijo de Hezrón, hermano de Jerahmeel, de los días de Egipto; no Caleb hijo de Jefuné, el espía, que
   vivió como siglo y medio después.
 distinct_from:
 - caleb-hijo-de-jefune
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 希斯仑的儿子迦勒，耶拉篾的兄弟，生活在埃及时代；不是耶孚尼的儿子迦勒（探子），比他晚生活约一个半世纪。
+  name: 迦勒
+  reason: 《洞悉圣经》“迦勒”第1条和“以法他”第1条；代上2:9、18—20、42—50。
+  summary: 希斯仑的儿子，犹大人，也叫基绿拜。他和妻子阿苏巴和以法他、耶略以及妾以法和玛迦生了儿女。比撒列是他的后代。
+  checked_on: '2026-11-27'
+  status: pending

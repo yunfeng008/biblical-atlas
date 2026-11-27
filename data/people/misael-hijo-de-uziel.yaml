@@ -3,6 +3,8 @@ id: misael-hijo-de-uziel
 name: Misael
 names:
 - name: Misael
+  zh:
+    name: 米沙利
 perspicacia: 1200003078#1
 disambiguation: Misael hijo de Uziel; no el compañero de Daniel, llamado Mesac, ni el que estuvo junto a Esdras al leer la
   Ley.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Misael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Misael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米沙利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%B2%99%E5%88%A9/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: uziel-hijo-de-cohat
@@ -31,6 +39,8 @@ relations:
   reason: 'Éx 6:22: hijo de Uziel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:22：乌薛的儿子。
 - type: kin
   person: elizafan-hijo-de-uziel
   word: brother
@@ -41,6 +51,8 @@ relations:
   reason: 'Éx 6:22: Elzafán es otro hijo de Uziel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:22：以利撒反也是乌薛的儿子。
 - type: kin
   person: sitri
   word: brother
@@ -50,12 +62,24 @@ relations:
   reason: 'Éx 6:22: Sitrí es otro hijo de Uziel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:22：西提利也是乌薛的儿子。
 history:
 - date: '2026-09-29'
   change: El resumen cuenta que sacó los cuerpos de Nadab y Abihú, pero la ficha no citaba Le 10, de donde sale.
   source: levitico-10
+  zh:
+    change: 摘要提到他抬出拿答和亚比户的尸体，但条目没有引用利10章，事情出自那里。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - mesac
 - misael-junto-a-esdras
+
+zh:
+  disambiguation: 乌薛的儿子米沙利；不是但以理的同伴、被称为米煞的那位，也不是在以斯拉宣读律法时站在他身边的那位。
+  name: 米沙利
+  reason: 《洞悉圣经》“米沙利”第1条；出6:22；利10:4、5。
+  summary: 哥辖族的利未人，是乌薛的儿子。他和兄弟以利撒反把拿答和亚比户的尸体抬出营外。
+  checked_on: '2026-11-27'
+  status: pending

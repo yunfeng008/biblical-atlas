@@ -3,6 +3,8 @@ id: simri-levita-de-ezequias
 name: Simrí
 names:
 - name: Simrí
+  zh:
+    name: 心利
 perspicacia: 1200004052#4
 summary: Levita descendiente de Elizafán que ayudó a sacar lo impuro del templo en tiempos de Ezequías.
 reason: Perspicacia «Simrí», núm. 4; 2Cr 29:13-16.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Simrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Simr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“申利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%94%B3%E5%88%A9/
 disambiguation: El descendiente de Elizafán de los días de Ezequías (Perspicacia «Simrí», núm. 4); no el portero hijo de Hosá
   ni los otros Simrí.
 distinct_from:
@@ -30,5 +35,15 @@ relations:
   reason: 2Cr 29:13 lo cuenta entre los hijos de Elizafán; Perspicacia «Simrí», núm. 4, lo llama su descendiente.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下29:13把他列在以利撒反的儿子们当中；《洞悉圣经》“心利”第4条称他为以利撒反的后代。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 希西家时代以利撒反的后代心利（《洞悉圣经》“心利”第4条），不是何萨的儿子守门人心利，也不是其他心利。
+  name: 心利
+  reason: 《洞悉圣经》“心利”第4条；代下29:13-16。
+  summary: 以利撒反的后代利未人，希西家时代帮助把不洁之物搬出圣殿。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: zorobabel
 name: Zorobabel
 names:
 - name: Zorobabel
+  zh:
+    name: 所罗巴伯
 disambiguation: Gobernador de Judá después del destierro, hijo legal de Sealtiel; quizá el mismo que Sesbazar.
 date:
   from: -536
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: de 537 a 515 a.e.c.
+  zh:
+    text: 公元前537–515年
 summary: Descendiente de David y primer gobernador de los judíos repatriados. Guio el regreso de 537 a.e.c. y, con el sumo
   sacerdote Josué, levantó el altar y reconstruyó el templo hasta terminarlo en 515.
 reason: 'Perspicacia «Zorobabel»: nombrado gobernador por Ciro; altar en tisri de 537, cimientos en 536, obra prohibida en
@@ -37,9 +41,15 @@ links:
 - title: 'Perspicacia: «Zorobabel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zorobabel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“所罗巴伯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%80%E7%BD%97%E5%B7%B4%E4%BC%AF/
 - title: Esdras 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/3/
   type: bible
+  zh:
+    title: 以斯拉记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/3/
 relations:
 - type: kin
   person: david
@@ -51,6 +61,8 @@ relations:
   reason: Perspicacia «Zorobabel» lo da como descendiente de David y antepasado de Jesús; Mt 1:6-13 traza esa línea por Salomón.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“所罗巴伯”说他是大卫的后代、耶稣的先祖；太1:6-13按所罗门一系追溯了这个谱系。
 - type: lived_in
   place: jerusalen
   date:
@@ -61,6 +73,8 @@ relations:
     type: anchored
     chronology: tnm
     text: de 537 a 515 a.e.c.
+    zh:
+      text: 公元前537–515年
   inferred: false
   sources:
   - it-zorobabel
@@ -69,6 +83,8 @@ relations:
   reason: 'Perspicacia «Zorobabel»: gobernador en Jerusalén y Judá desde el regreso hasta que se terminó el templo.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“所罗巴伯”：从归回到圣殿完工，他一直是耶路撒冷和犹大的省长。
 - type: kin
   person: sealtiel
   word: father
@@ -85,6 +101,8 @@ relations:
   reason: Mt 1:12. La nota y Perspicacia «Sealtiel» explican que quizá era su padre legal y Pedaya, el natural.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 太1:12。注释和《洞悉圣经》“撒拉铁”解释说，撒拉铁可能是他的法定父亲，毗大雅是生父。
 - type: kin
   person: nedabias
   word: uncle
@@ -95,6 +113,8 @@ relations:
   reason: '1Cr 3:17-19: Nedabías es hermano de Pedaya, padre de Zorobabel; Perspicacia «Nedabías» lo llama tío de Zorobabel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:17-19：尼大比雅是毗大雅的兄弟，毗大雅是所罗巴伯的父亲；《洞悉圣经》“尼大比雅”称尼大比雅为所罗巴伯的叔叔。
 - type: kin
   person: pedaya-hijo-de-joaquin
   word: father
@@ -107,14 +127,28 @@ relations:
     padre y Sealtiel, el legal.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:19说所罗巴伯和示每是毗大雅的儿子。《洞悉圣经》“所罗巴伯”认为，毗大雅很可能是他的父亲，撒拉铁是法定父亲。
 perspicacia: '1200004716'
 history:
 - date: '2026-09-29'
   change: La relación con David decía «descendiente de David»; escrita en la ficha de Zorobabel, significa que David es el
     antepasado. Se corrige a «antepasado».
   source: mateo-1
+  zh:
+    change: 和大卫的关系原来写的是“大卫的后代”；写在所罗巴伯的卡片上，这句话的意思是大卫是先祖。改为“先祖”。
 - date: '2026-10-13'
   change: '«Probablemente» pasa a «quizá»: la nota de Esd 1:8 ve solo posible que Sesbazar sea Zorobabel.'
   source: esdras-1
+  zh:
+    change: “很可能”改为“可能”：拉1:8的注释认为设巴萨是所罗巴伯只是一种可能。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 被掳归回后的犹大省长所罗巴伯，撒拉铁的法定儿子；可能就是设巴萨。
+  name: 所罗巴伯
+  reason: 《洞悉圣经》“所罗巴伯”：古列任命他作总督；537年提斯利月筑坛，536年立根基，522年工程被禁，520年复工，515年完工。该2:21称他为犹大省长。
+  summary: 大卫的后代，第一位回国犹太人的总督。他带领公元前537年的归回，和大祭司约书亚一起立了祭坛，重建圣殿，直到515年完工。
+  checked_on: '2026-11-27'
+  status: pending

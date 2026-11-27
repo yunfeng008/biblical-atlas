@@ -3,9 +3,14 @@ id: hamon
 name: Hamón
 names:
 - name: Hamón
+  zh:
+    name: '哈们'
 - name: Umm el ʽAwamid
   modern: true
   note: Sitio costero con el que Perspicacia suele relacionar la Hamón de Aser, unos 16 km al sur-sudoeste de Tiro.
+  zh:
+    name: '乌姆·阿瓦米德'
+    note: '《洞悉圣经》一般认为亚设的哈们就是这个海边遗址，在推罗西南偏南约16公里。'
 type: city
 lat: 33.128108
 lon: 35.152022
@@ -24,8 +29,21 @@ links:
 - title: 'Perspicacia: «Hamón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ham%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈们”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E4%BB%AC/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈们'
+  summary: '亚设边界上、地中海边的城市。一般认为就是乌姆·阿瓦米德，在推罗西南偏南约16公里。不是历代志上的拿弗他利的哈们。'
+  reason: '《洞悉圣经》“哈们”第1条；书19:28。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 在乌姆·阿瓦米德的点。'
+  checked_on: '2026-11-25'
+  status: pending

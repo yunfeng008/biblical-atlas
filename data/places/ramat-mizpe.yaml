@@ -3,6 +3,8 @@ id: ramat-mizpe
 name: Ramat-Mizpé
 names:
 - name: Ramat-Mizpé
+  zh:
+    name: '拉玛米斯巴'
 type: city
 lat: 32.118511
 lon: 35.77702
@@ -20,8 +22,21 @@ links:
 - title: 'Perspicacia: «Ramat-mizpé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ramat-mizp%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉玛米斯巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E7%8E%9B%E7%B1%B3%E6%96%AF%E5%B7%B4/'
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: '约书亚记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '拉玛米斯巴'
+  summary: '迦得的一座城，在约旦河东，位于其领土从希实本延伸出去的边界上。想必靠近伯宁拉。'
+  reason: '《洞悉圣经》“拉末米斯巴”；书13:26。OpenBible：仅取该点。'
+  coord_note: '《洞悉圣经》未给出其地点，只说它在比多宁附近。我们取OpenBible的第一个点，杰拉德。'
+  checked_on: '2026-11-27'
+  status: pending

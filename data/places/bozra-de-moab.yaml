@@ -4,6 +4,9 @@ name: Bozrá
 names:
 - name: Bozrá
   note: 'Perspicacia, núm. 2: la ciudad de Moab; no es la Bozrá de Edom (bozra).'
+  zh:
+    name: 波斯拉
+    note: 《洞悉圣经》第2条：摩押的城；不是以东的波斯拉（见波斯拉条目）。
 type: city
 lat: null
 lon: null
@@ -26,6 +29,9 @@ candidates:
     Perspicacia solo recoge esa opinión.
   coord_source: openbible:a8adc43
   coord_url: https://www.openbible.info/geo/ancient/a8adc43/bozrah-2
+  zh:
+    name: 比悉（乌姆埃勒阿马德）
+    reason: 耶48:21把它放在平原上，申4:43用同一个说法说比悉；所以有些学者认为它是比悉。《洞悉圣经》只收录了这个看法。
 summary: Ciudad de Moab, en la meseta, nombrada en el juicio de Jer 48:24. No es la Bozrá de Edom. Algunos eruditos la tienen
   por Bézer, la ciudad de refugio de Rubén.
 reason: 'Perspicacia «Bozrá», núm. 2, y «Bézer», núm. 2; Jer 48:21, 24. OpenBible: solo el punto del candidato.'
@@ -40,5 +46,17 @@ links:
 - title: 'Perspicacia: «Bozrá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bozr%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“波斯拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E6%96%AF%E6%8B%89/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 波斯拉
+  summary: 摩押高原上的一座城，在耶48:24的审判中被提到。不是以东的波斯拉。有些学者认为它是比悉，流便的逃城。
+  reason: 《洞悉圣经》“波斯拉”第2条和“比悉”第2条；耶48:21、24。OpenBible：只取候选地点的点。
+  not_claimed:
+  - 肯定是比悉：《洞悉圣经》只收录了一些学者的看法。
+  checked_on: '2026-11-25'
+  status: pending

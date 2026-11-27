@@ -3,6 +3,8 @@ id: laisa
 name: Laisa
 names:
 - name: Laisa
+  zh:
+    name: 莱撒
 type: city
 lat: 31.798611
 lon: 35.248333
@@ -24,8 +26,23 @@ links:
 - title: 'Perspicacia: «Laisa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Laisa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“莱撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8E%B1%E6%92%92/
 - title: Isaías 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/10/
   type: bible
+  zh:
+    title: 以赛亚书 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/10/
 checked_on: '2026-09-30'
 status: verified
+zh:
+  coord_note: 伊萨维亚，OpenBible 的第一个定点：是《洞悉圣经》所引阿贝尔提议的地点，在圣殿山北北东约2.5公里。
+  name: 莱撒
+  not_claimed:
+  - 它是莱斯，就是但的古名：《洞悉圣经》把两者分开处理。
+  reason: 《洞悉圣经》“莱撒”；赛10:30。OpenBible：只取这个点。
+  summary: 便雅悯的居民点，靠近耶路撒冷，以赛亚叫它留心，因为亚述军队正一个村子一个村子地推进。
+  checked_on: '2026-11-25'
+  status: pending

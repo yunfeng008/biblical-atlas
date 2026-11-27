@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 539-331 a.e.c.
+  zh:
+    text: '公元前539–331年'
 places:
 - persia
 - media
@@ -30,3 +32,10 @@ sources:
 search: Medopersia potencia mundial
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '玛代波斯，第四个世界强国'
+  summary: '玛代人和波斯人在居鲁士率领下攻取巴比伦，让犹太人归回。它是但以理书第2章的银胸和但以理书第8章的两角公绵羊。'
+  reason: '附录B9把攻取巴比伦定在公元前539年，把亚历山大征服波斯定在公元前331年。《洞悉圣经》“象征性的野兽”条认定了那只公绵羊。'
+  search: '玛代波斯 世界强国'
+  checked_on: '2026-11-27'
+  status: pending

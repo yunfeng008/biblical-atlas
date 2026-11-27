@@ -3,6 +3,8 @@ id: tres-tabernas
 name: Tres Tabernas
 names:
 - name: Tres Tabernas
+  zh:
+    name: '三馆'
 type: city
 lat: 41.56194
 lon: 12.87389
@@ -20,8 +22,20 @@ links:
 - title: 'Perspicacia: «Tres Tabernas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tres-Tabernas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“三馆”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B8%89%E9%A6%86/'
 - title: Hechos 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/28/
   type: bible
+  zh:
+    title: '使徒行传 28（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/28/'
 checked_on: '2026-09-27'
 status: verified
+zh:
+  name: '三馆'
+  summary: '亚壁古道上的驿站，离罗马约49公里，另一群弟兄在那里等候保罗。'
+  reason: '《洞悉圣经》“三馆”描述此地；见徒28:15。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 44 e.c.
+  zh:
+    text: '公元44年'
 narrative_order:
   series: agabo
   order: 1
@@ -36,6 +38,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 44 e.c.
+    zh:
+      text: '公元44年'
   note: Van varios profetas; solo se nombra a Ágabo.
   reason: 'Hch 11:27: unos profetas bajan de Jerusalén. Fecha del suceso profecia-de-agabo.'
   sources:
@@ -43,6 +47,9 @@ stops:
   - it-agabo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '来了几位先知，只提到亚迦布的名字。'
+    reason: '徒11:27：几位先知从耶路撒冷下来。日期见“亚迦布的预言”事件。'
 - order: 2
   place: antioquia-de-siria
   reference: Hch 11:27, 28
@@ -54,6 +61,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 44 e.c.
+    zh:
+      text: '公元44年'
   note: Anuncia el hambre.
   reason: 'Hch 11:27, 28: llegan a Antioquía y Ágabo profetiza. Lugar y fecha del suceso profecia-de-agabo.'
   sources:
@@ -62,3 +71,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他预言饥荒。'
+    reason: '徒11:27、28：他们到了安提阿，亚迦布发预言。地点和日期见“亚迦布的预言”事件。'
+zh:
+  name: '亚迦布下安提阿'
+  summary: '几位先知从耶路撒冷下到安提阿。其中一位亚迦布预言将有大饥荒，饥荒在革老丢统治时来到，门徒便决定送帮助给犹太的弟兄。'
+  reason: '徒11:27、28给出出发地和目的地。日期见“亚迦布的预言”事件，依据研究3。'
+  checked_on: '2026-11-25'
+  status: pending

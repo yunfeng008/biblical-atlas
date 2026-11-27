@@ -3,7 +3,11 @@ id: claudio-lisias
 name: Claudio Lisias
 names:
 - name: Claudio Lisias
+  zh:
+    name: '革老丢·吕西亚'
 - name: Lisias
+  zh:
+    name: '吕西亚'
 disambiguation: Claudio Lisias, comandante romano en Jerusalén que rescató a Pablo; no es el emperador Claudio, que reinó
   del 41 al 54.
 date:
@@ -14,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 56 e.c.
+  zh:
+    text: '约公元56年'
 summary: Comandante de la guarnición romana de Jerusalén hacia 56. Rescató a Pablo de la turba, supo que era ciudadano
   romano y lo mandó a Cesarea con escolta y una carta para Félix.
 reason: Perspicacia «Claudio Lisias» (párr. 1 a 5); Hch 21:31–23:30.
@@ -27,9 +33,15 @@ links:
 - title: 'Perspicacia: «Claudio Lisias»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Claudio-Lisias/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“克劳狄·吕西亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%A9%E8%80%81%E4%B8%A2%C2%B7%E5%90%95%E8%A5%BF%E4%BA%9A/'
 - title: Hechos 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/23/
   type: bible
+  zh:
+    title: '使徒行传 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/23/'
 distinct_from:
 - claudio
 perspicacia: '1200000988'
@@ -46,6 +58,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 56 e.c.
+    zh:
+      text: '约公元56年'
   inferred: false
   sources:
   - it-claudio-lisias
@@ -54,3 +68,12 @@ relations:
   reason: Mandaba la guarnición romana de Jerusalén (Hch 21:31).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他指挥耶路撒冷的罗马驻军（徒21:31）。'
+zh:
+  name: '革老丢·吕西亚'
+  disambiguation: '革老丢·吕西亚，耶路撒冷的罗马千夫长，救了保罗；他不是皇帝革老丢，革老丢在位是公元41到54年。'
+  summary: '约在56年任耶路撒冷罗马驻军的千夫长。他把保罗从暴民手中救出来，得知保罗是罗马公民，就派兵护送他去该撒利亚，并给腓力斯写了一封信。'
+  reason: '《洞悉圣经》“克劳狄·吕西亚”（第1到5段）；徒21:31–23:30。'
+  checked_on: '2026-11-25'
+  status: pending

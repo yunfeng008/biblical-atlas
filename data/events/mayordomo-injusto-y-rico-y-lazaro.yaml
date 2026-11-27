@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Después de la Dedicación de 32 e.c. y antes de la Pascua de 33
+  zh:
+    text: '公元32年修殿节之后、公元33年逾越节之前'
 places:
 - perea
 people:
@@ -34,3 +36,11 @@ narrative_order:
 search: Parábolas del mayordomo injusto y del rico y Lázaro
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '不义的管家和财主与拉撒路的比喻'
+  summary: '耶稣讲了不义的管家的比喻，他行事精明；又讲了财主和拉撒路的比喻，两人的处境倒转过来。'
+  reason: '附录A7-F的表格给出了时间和地点。表格说“可能在比利亚”；《耶稣》第87、88章。比喻里的拉撒路不是伯大尼的拉撒路。这件事是附录A7-G那段的结尾，那段从33年尼散月8日开始。'
+  search: '不义的管家 财主和拉撒路的比喻'
+  checked_on: '2026-11-25'
+  status: pending

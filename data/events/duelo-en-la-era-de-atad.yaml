@@ -2,6 +2,8 @@
 id: duelo-en-la-era-de-atad
 title: Duelo por Jacob en la era de Atad
 date:
+  zh:
+    text: '公元前1711年至1710年之间（叙事时间：埃及为公元前1711年去世的雅各守丧70天之后）'
   from: -1710
   to: -1709
   precision: range
@@ -43,5 +45,15 @@ links:
 - title: Génesis 50 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/50/
   type: bible
+  zh:
+    title: '创世记 50（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/50/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在亚大禾场为雅各守丧'
+  summary: '经法老许可，约瑟带着兄弟、朝臣和埃及的长老上迦南去埋葬父亲。在约旦地区的亚大禾场，他们守丧七天。'
+  reason: '《洞悉圣经》“雅各”第41段和“亚大”：送葬队伍在去麦比拉的路上停在约旦地区。雅各死于公元前1711年（研究3），埃及为他哀哭了70天。'
+  checked_on: '2026-11-25'
+  status: pending

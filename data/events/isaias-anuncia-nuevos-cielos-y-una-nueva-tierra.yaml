@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 732 y 716 a.e.c. (tiempo narrativo: tras el aviso a Ezequías sobre Babilonia, en su reinado)'
+  zh:
+    text: 公元前732–716年（叙事时间：在向希西家警告巴比伦之后，在他作王期间）
 narrative_order:
   series: isaias
   order: 65001
@@ -47,8 +49,21 @@ links:
 - title: Isaías 65 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/65/
   type: bible
+  zh:
+    title: 以赛亚书 65（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/65/
 - title: Isaías 66 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/66/
   type: bible
+  zh:
+    title: 以赛亚书 66（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/66/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 以赛亚宣告新天新地
+  summary: 耶和华宣告要惩罚离弃他去拜别神的人，祝福他的仆人：他要创造新天新地，使耶路撒冷欢喜，使锡安一下子生出儿女，派使者到遥远的列国去。
+  reason: 《圣经全部是受上帝感示的，都是有益的》第23卷第32、33段把赛65:1–66:24归在一起，这段写于向希西家警告之后（《以赛亚的预言》（一）第30章第3段）。《洞悉圣经》“以赛亚”把他的工作结束在公元前732年之后不久；公元前716年（附表A6-B：希西家去世）是上限。
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: de 49 e.c. a c. 55 e.c.
+  zh:
+    text: '公元49年到约公元55年'
 companions:
 - priscila
 summary: Expulsados de Roma por Claudio, se instalan en Corinto y acogen a Pablo. Con él cruzan a Éfeso, donde enseñan a Apolos
@@ -38,6 +40,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 49 o principios de 50 e.c.
+    zh:
+      text: '公元49年或50年初'
   note: Áquila era natural del Ponto.
   reason: Hch 18:2 dice que acababan de llegar de Italia porque Claudio echó de Roma a los judíos. Fecha del suceso claudio-expulsa-a-los-judios-de-roma.
   sources:
@@ -46,6 +50,9 @@ stops:
   - it-claudio
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '亚居拉是本都本地人。'
+    reason: '徒18:2说他们刚从意大利来，因为革老丢把犹太人赶出罗马。日期见“革老丢把犹太人赶出罗马”事件。'
 - order: 2
   place: corinto
   reference: Hch 18:2, 3
@@ -57,6 +64,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 49-52 e.c.
+    zh:
+      text: '约公元49–52年'
   note: Pablo vive y trabaja con ellos haciendo tiendas.
   reason: 'Hch 18:1-3 y Perspicacia «Claudio»: llegan tras el decreto de 49 o principios de 50, poco antes que Pablo (otoño
     de 50). Sucesos claudio-expulsa-a-los-judios-de-roma, pablo-llega-a-corinto y crispo-cree.'
@@ -67,6 +76,9 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '保罗和他们一起生活、一起做帐篷工作。'
+    reason: '徒18:1-3和《洞悉圣经》“革老丢”：他们在49年或50年初的法令后到达，比保罗（50年秋天）稍早。见“革老丢把犹太人赶出罗马”“保罗到达哥林多”和“基利司布相信”事件。'
 - order: 3
   place: cencreas
   reference: Hch 18:18
@@ -78,6 +90,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 52 e.c.
+    zh:
+      text: '公元52年春天'
     detail:
       season: spring
   note: Se embarcan con Pablo hacia Siria.
@@ -87,6 +101,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们和保罗一起坐船去叙利亚。'
+    reason: '徒18:18：保罗和百基拉、亚居拉一起坐船，在坚革里剪了头发。日期见“在坚革里许愿”事件。'
 - order: 4
   place: efeso
   reference: Hch 18:19, 26; 1Co 16:19
@@ -98,6 +115,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 52-55 e.c.
+    zh:
+      text: '约公元52–55年'
   note: Enseñan a Apolos; la congregación se reúne en su casa.
   reason: Hch 18:19 los deja en Éfeso, y 1Co 16:19 manda saludos suyos desde allí. Fechas de los sucesos primera-parada-en-efeso
     y pablo-escribe-1-corintios.
@@ -107,8 +126,19 @@ stops:
   - it-aquila
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们教导亚波罗；会众在他们家里聚会。'
+    reason: '徒18:19把他们留在以弗所，林前16:19从那里问候他们。日期见“第一次停留在以弗所”和“保罗写哥林多前书”事件。'
 history:
 - date: '2026-10-02'
   change: 'Se corta en Éfeso: las paradas de Roma hacia 56 y de Éfeso hacia 65 pasan a relaciones lived_in con fecha de Áquila
     y Priscila, porque un saludo dice dónde vivían, no que viajaran.'
   source: romanos-16
+  zh:
+    change: '在以弗所截断：约56年回罗马和约65年再到以弗所的两个站点改为亚居拉和百基拉的lived_in关系并注明日期，因为一句问候只说明他们住在哪里，不是说他们旅行了。'
+zh:
+  name: '亚居拉和百基拉从罗马到以弗所'
+  summary: '革老丢把他们赶出罗马后，他们在哥林多定居，接待保罗。他们和保罗一起渡到以弗所，在那里教导亚波罗，会众在他们家里聚会。'
+  reason: '徒18章给出四个站点，林前16:19让他们约55年还在以弗所。回罗马和再到以弗所的行程只见于罗16章和提后4章，记在lived_in关系里。'
+  checked_on: '2026-11-25'
+  status: pending

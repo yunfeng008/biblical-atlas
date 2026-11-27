@@ -3,8 +3,13 @@ id: sardis
 name: Sardis
 names:
 - name: Sardis
+  zh:
+    name: '撒狄'
 - name: Sardes
   note: Forma que usa Josefo, citado por Perspicacia.
+  zh:
+    name: '撒狄斯'
+    note: '约瑟夫用的形式，《洞悉圣经》引用了他。'
 type: city
 lat: 38.488333
 lon: 28.040278
@@ -24,12 +29,26 @@ links:
 - title: 'Perspicacia: «Sardis»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sardis/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒狄”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%8B%84/'
 - title: Apocalipsis 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/apocalipsis/3/
   type: bible
+  zh:
+    title: '启示录 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%90%AF%E7%A4%BA%E5%BD%95/3/'
 history:
 - date: '2026-10-14'
   change: Decía que el terremoto de 17 arrasó la ciudad; Perspicacia «Sardis», párr. 3, dice que casi la arrasó.
   source: it-sardis
+  zh:
+    change: '原来它说公元17年的地震夷平了这座城；《洞悉圣经》“撒狄”第3段说几乎夷平了它。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '撒狄'
+  summary: '吕底亚古老的首都，在推雅推喇以南约50公里。公元17年的地震几乎把它夷为平地，罗马帮助重建了它。它的会众需要在属灵方面醒过来。'
+  reason: '《洞悉圣经》“撒狄”（第2至4段）；启3:1-6。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: antipas-de-pergamo
 name: Antipas de Pérgamo
 names:
 - name: Antipas
+  zh:
+    name: '安提帕'
 disambiguation: El mártir de Pérgamo (Ap 2:13). No es Herodes Antipas.
 date:
   from: 96
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: antes de c. 96 e.c.
+  zh:
+    text: '约公元96年之前'
 summary: Cristiano de la congregación de Pérgamo muerto por su fe. Jesús lo llama «mi testigo fiel» en su mensaje
   a esa congregación.
 reason: 'Perspicacia «Antipas», apartado 1 (párr. 2), y «Pérgamo» (párr. 6), que apunta que quizá murió por no adorar al
@@ -34,6 +38,8 @@ relations:
   reason: 'Ap 2:13: lo mataron en la ciudad.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: '启2:13：他在城里被杀。'
 - type: lived_in
   place: pergamo
   inferred: true
@@ -44,13 +50,28 @@ relations:
     aquellos cristianos.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“安提帕”第1条称他为别迦摩会众的殉道者，启2:13说他在那些基督徒中间被杀。'
 links:
 - title: 'Perspicacia: «Antipas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Antipas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“安提帕”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%89%E6%8F%90%E5%B8%95/'
 - title: Apocalipsis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/apocalipsis/2/
   type: bible
+  zh:
+    title: '启示录 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%90%AF%E7%A4%BA%E5%BD%95/2/'
 perspicacia: 1200000293#1
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '安提帕'
+  disambiguation: '别迦摩的殉道者（启2:13）。不是希律·安提帕。'
+  summary: '别迦摩会众的基督徒，因信仰而死。耶稣在给该会众的信息中称他为“我忠心的见证人”。'
+  reason: '《洞悉圣经》“安提帕”第1部分（第2段）和“别迦摩”（第6段），后者提到他可能因拒绝崇拜皇帝而死；启2:13。研究3：约翰约在96年写启示录，而启2:13已经提到他的死。'
+  checked_on: '2026-11-25'
+  status: pending

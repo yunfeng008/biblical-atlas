@@ -3,7 +3,11 @@ id: abednego
 name: Abednego
 names:
 - name: Abednego
+  zh:
+    name: 亚伯尼歌
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 date:
   from: -616
   to: -616
@@ -12,6 +16,8 @@ date:
   type: anchored
   chronology: tnm
   text: llevado a Babilonia en 617 a.e.c.
+  zh:
+    text: 公元前617年被掳到巴比伦
 summary: Nombre babilonio de Azarías, uno de los tres compañeros de Daniel llevados a Babilonia en 617 a.e.c. Administró
   el distrito de Babilonia y sobrevivió al horno por negarse a adorar la imagen.
 reason: 'Perspicacia «Abednego» y «Daniel», núm. 2: educado tres años en la corte (Da 1) y nombrado sobre el distrito de
@@ -30,9 +36,15 @@ links:
 - title: 'Perspicacia: «Abednego»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abednego/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚伯尼哥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BC%AF%E5%B0%BC%E5%93%A5/
 - title: Daniel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/1/
   type: bible
+  zh:
+    title: 但以理书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/1/
 not_claimed:
 - 'Que siguiera vivo cuando cayó Babilonia en 539 a.e.c.: la Biblia no lo dice.'
 relations:
@@ -47,6 +59,8 @@ relations:
   checked_on: '2026-09-29'
   word: companion
   status: verified
+  zh:
+    reason: 但1:6、7和《洞悉圣经》“亚伯尼歌”：但以理的三位同伴之一。
 - type: lived_in
   place: babilonia
   inferred: false
@@ -58,6 +72,8 @@ relations:
     cuándo vivió.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伯尼歌”：在王宫受教育，后来管理巴比伦地区。不知道他活到什么时候。
 - type: tie
   person: aspenaz
   word: custodian
@@ -69,6 +85,8 @@ relations:
   reason: 'Da 1:3-11: Aspenaz trae a los cuatro jóvenes, les cambia el nombre y se ocupa de su formación y su comida.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但1:3-11：亚施毗拿带来四个年轻人，给他们改名，负责他们的教育和饮食。
 - type: tie
   person: nabucodonosor-ii
   word: master
@@ -81,6 +99,8 @@ relations:
   reason: 'Da 1:19: tras el examen, los cuatro se quedan al servicio del rey.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但1:19：考试后，四人都留在王身边服侍。
 - type: lived_in
   place: jerusalen
   date:
@@ -91,6 +111,8 @@ relations:
     type: anchored
     chronology: tnm
     text: hasta 617 a.e.c.
+    zh:
+      text: 直到公元前617年
   inferred: true
   sources:
   - daniel-1
@@ -100,6 +122,8 @@ relations:
     en 617.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但1:3、6：属犹大的年轻人；《洞悉圣经》“米煞”说四人于617年从耶路撒冷被掳走。
 - type: lived_in
   place: provincia-de-babilonia
   inferred: false
@@ -112,6 +136,8 @@ relations:
     núm. 2: en puestos fuera de la corte.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但2:49：王派他和两位同伴管理巴比伦省；《洞悉圣经》“但以理”第2条：担任王宫以外的职位。
 perspicacia: '1200000017'
 checked_on: '2026-10-14'
 status: verified
@@ -145,3 +171,13 @@ distinct_from:
 - azarias-levita-que-explico-la-ley
 - azarias-sacerdote-firmante
 - azarias-de-la-procesion-del-muro
+
+zh:
+  disambiguation: 但以理的同伴亚撒利雅，在巴比伦被改名为亚伯尼歌；不是《洞悉圣经》编号的其他亚撒利雅，例如拿单的儿子或以法莲首领、耶何哈难的儿子。
+  name: 亚伯尼歌
+  not_claimed:
+  - 巴比伦在公元前539年陷落时他是否还活着：圣经没有说。
+  reason: 《洞悉圣经》“亚伯尼歌”和“但以理”第2条：在王宫受教育三年（但1），被派管理巴比伦地区（但2:49）；火窑的事在但3。
+  summary: 亚撒利雅的巴比伦名字，他是但以理的三位同伴之一，公元前617年被掳到巴比伦。他管理巴比伦的地区，因拒绝拜像而在火窑中存活下来。
+  checked_on: '2026-11-27'
+  status: pending

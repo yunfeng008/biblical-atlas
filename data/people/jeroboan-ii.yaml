@@ -3,6 +3,8 @@ id: jeroboan-ii
 name: Jeroboán II
 names:
 - name: Jeroboán II
+  zh:
+    name: 耶罗波安二世
 disambiguation: Decimocuarto rey de Israel, de la dinastía de Jehú; no es Jeroboán hijo de Nebat.
 distinct_from:
 - jeroboan-i
@@ -14,6 +16,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 844-803 a.e.c.
+  zh:
+    text: 约公元前844–803年
 summary: Hijo de Jehoás. Devolvió a Israel el límite desde Lebó-Hamat hasta el mar Salado, como había dicho Jonás. Hubo
   prosperidad, pero Amós y Oseas denunciaron la corrupción.
 reason: Perspicacia «Jeroboán», núm. 2, párr. 11-13; 2Re 14:23-29. Comienzo en A6-A; Perspicacia «Zacarías», núm. 14, y A6-B
@@ -30,9 +34,15 @@ links:
 - title: 'Perspicacia: «Jeroboán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerobo%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶罗波安”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%BD%97%E6%B3%A2%E5%AE%89/
 - title: 2 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/14/
   type: bible
+  zh:
+    title: 列王纪下 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/14/
 relations:
 - type: kin
   person: jehoas-de-israel
@@ -46,6 +56,8 @@ relations:
   reason: Hijo y sucesor de Jehoás (2Re 14:16).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 约阿施的儿子和继承人（王下14:16）。
 - type: succeeds
   person: jehoas-de-israel
   inferred: false
@@ -57,6 +69,8 @@ relations:
   checked_on: '2026-09-30'
   office: king
   status: verified
+  zh:
+    reason: 父亲死后，他登基作王（王下14:16）。
 - type: lived_in
   place: samaria
   inferred: false
@@ -65,14 +79,28 @@ relations:
   reason: '2Re 14:23: reinó cuarenta y un años en Samaria.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下14:23：他在撒玛利亚作王四十一年。
 perspicacia: 1200002431#2
 history:
 - date: '2026-09-29'
   change: El resumen deja de repetir la frase de 2Re 14:25 y dice «hasta el mar Salado».
   source: it-jeroboan
+  zh:
+    change: 摘要不再重复王下14:25那句话，改说“直到盐海”。
 - date: '2026-09-29'
   change: 'El límite norte que recobró era Lebó-Hamat, no Hamat: así lo dice 2Re 14:25, y Am 6:14 usa el mismo par de límites.
     Hamat es la ciudad, que 2Re 14:28 trata aparte.'
   source: 2-reyes-14
+  zh:
+    change: 他收复的北界是利巴·哈马，不是哈马：王下14:25这样说，摩6:14用的也是一对相同的界限。哈马是城，王下14:28另外提到。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶罗波安二世
+  disambiguation: 以色列第十四位王，耶户王朝的人；不是尼八的儿子耶罗波安。
+  summary: 约阿施的儿子。他把以色列的边界从利巴·哈马收回到盐海，正如约拿所说的。那时很繁荣，但阿摩司和何西阿揭露了腐败。
+  reason: 《洞悉圣经》“耶罗波安”第2条，第11至13段；王下14:23-29。登基年份按附录A6-A；《洞悉圣经》“撒迦利亚”第14条和附录A6-B把他的死定在公元前803年。
+  checked_on: '2026-11-27'
+  status: pending

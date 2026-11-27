@@ -3,6 +3,8 @@ id: guibea
 name: Guibeá
 names:
 - name: Guibeá
+  zh:
+    name: 基比亚
 perspicacia: '1200001678'
 summary: Judaíta de la rama de Caleb; su padre fue Sevá. El nombre puede designar también la ciudad de Guibeah de Judá, de
   la que Sevá sería fundador.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Guibeá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guibe%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基比阿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E6%AF%94%E9%98%BF/
 relations:
 - type: kin
   person: seva-hijo-de-caleb
@@ -25,5 +30,14 @@ relations:
   reason: '1Cr 2:49: Sevá, el padre de Macbená y Guibeá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:49：示瓦是玛便拿和基比亚的父亲。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 基比亚
+  reason: 《洞悉圣经》“基比亚”和“基比亚”第1条；代上2:49。
+  summary: 迦勒分支的犹大人；父亲是示瓦。这个名字也可能指犹大的基比亚城，示瓦可能是那城的创建人。
+  checked_on: '2026-11-27'
+  status: pending

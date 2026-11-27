@@ -2,6 +2,8 @@
 id: hermanos-de-jose-compran-grano-en-egipto
 title: Diez hermanos de José bajan a Egipto por grano
 date:
+  zh:
+    text: '公元前1729年至1728年之间（叙事时间：以撒去世约十年后、迁往埃及之前）'
   from: -1728
   to: -1727
   precision: range
@@ -56,5 +58,15 @@ links:
 - title: Génesis 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/42/
   type: bible
+  zh:
+    title: '创世记 42（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/42/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约瑟的十个兄弟下埃及买粮'
+  summary: '因饥荒，雅各派十个儿子去买粮，留下便雅悯。约瑟认出他们，说他们是探子，关了他们三天，扣下西缅，直到他们带着便雅悯回来。'
+  reason: '《洞悉圣经》“雅各”第38段：以撒去世（研究3定在公元前1738年）约十年后；接下来的迁徙是在公元前1728年。“约瑟”第22、23段。'
+  checked_on: '2026-11-25'
+  status: pending

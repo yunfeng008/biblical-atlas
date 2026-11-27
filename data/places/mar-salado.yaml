@@ -3,16 +3,30 @@ id: mar-salado
 name: Mar Salado
 names:
 - name: Mar Salado
+  zh:
+    name: 盐海
 - name: Mar Muerto
   modern: true
   note: Nombre de hoy, que da la nota de Gé 14:3; según Perspicacia no se usó hasta el siglo II e.c.
+  zh:
+    name: 死海
+    note: 今天的名字，创14:3的注释给出的；按《洞悉圣经》，直到公元2世纪才开始使用。
 - name: Mar del Arabá
   note: Así lo llaman Dt 3:17 y 4:49, por la gran fosa del Arabá en la que está.
+  zh:
+    name: 亚拉巴海
+    note: 申3:17和4:49这样叫它，因为它所在的亚拉巴大裂谷。
 - name: Mar oriental
   note: Así lo llama Joe 2:20, porque cerraba por el este la tierra de Israel, frente al mar occidental (Perspicacia «Mar
     Salado», apartado «Nombre»).
+  zh:
+    name: 东海
+    note: 珥2:20这样叫它，因为它从东边封闭了以色列地，跟西海相对（《洞悉圣经》“盐海”“名字”部分）。
 - name: Mar del este
   note: Así lo llaman Eze 47:18 y Zac 14:8; en los dos, la nota al pie aclara que es el mar Muerto.
+  zh:
+    name: 东边的海
+    note: 结47:18和亚14:8这样叫它；两处的脚注都说明那就是死海。
 type: sea
 lat: 31.5
 lon: 35.5
@@ -42,10 +56,22 @@ links:
 - title: 'Perspicacia: «Mar Salado»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mar-Salado/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“盐海”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%90%E6%B5%B7/
 history:
 - date: '2026-10-13'
   change: La nota de «Mar del este» añade Eze 47:18, donde la TNM también lo llama así y su nota lo identifica con el mar
     Muerto.
   source: ezequiel-47
+  zh:
+    change: “东边的海”这个注释加上结47:18，新世界译本在那里也这样叫它，脚注把它认定为死海。
 checked_on: '2026-10-13'
 status: verified
+zh:
+  coord_note: OpenBible 给整片海的代表点。
+  name: 盐海
+  reason: 《洞悉圣经》“盐海”“名字”、“自然特征”和“所多玛和蛾摩拉”各部分；创14:3。OpenBible 的坐标：我们只取这个点。
+  summary: 亚拉巴大裂谷里含盐很高的湖，约旦河注入其中；它的水面比地中海低约400米。南边淹没了古老的西订谷。
+  checked_on: '2026-11-25'
+  status: pending

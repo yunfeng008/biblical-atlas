@@ -3,6 +3,8 @@ id: amasias-hijo-de-hilquias
 name: Amasías
 names:
 - name: Amasías
+  zh:
+    name: 亚玛谢
 perspicacia: 1200000224#1
 disambiguation: Amasías hijo de Hilquías (1Cr 6:45); no es ninguno de los otros Amasías que numera Perspicacia «Amasías».
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Amasías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amas%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E8%B0%A2/
 relations:
 - type: kin
   person: hilquias-hijo-de-amzi
@@ -29,5 +34,15 @@ relations:
   reason: '1Cr 6:45: Amasías, «hijo de Hilquías».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:45：亚玛谢是“希勒家的儿子”。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 希勒家的儿子亚玛谢（代上6:45）；不是《洞悉圣经》“亚玛谢”编号的其他亚玛谢。
+  name: 亚玛谢
+  reason: 《洞悉圣经》“亚玛谢”第1条；代上6:45。
+  summary: 米拉利的利未人，希勒家的儿子、哈沙比雅的父亲。他的一个后代在大卫时代于会幕前领唱。
+  checked_on: '2026-11-27'
+  status: pending

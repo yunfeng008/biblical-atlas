@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 47-48 e.c. (primavera de 47 a otoño de 48; invierno siguiente en Antioquía)
+  zh:
+    text: '约公元47–48年（47年春天到48年秋天；接下来冬天在安提阿）'
 companions:
 - bernabe
 - {person: juan-marcos, from: 1, to: 5}
@@ -29,12 +31,18 @@ history:
   change: 'Paradas 2 a 4 (Seleucia, Salamina y Pafos) pasan de heredar c. 47-48 a c. 47 anclada, como los sucesos de Chipre:
     la nota de estudio de Hch 13:4 y Perspicacia «Paulo» dan el año 47.'
   source: nota-hechos-13
+  zh:
+    change: '第2–4站（西流基、撒拉米和帕弗）从继承的约公元47–48年收紧为约公元47年，和塞浦路斯的事件一样：徒13:4的学习版注释和《洞悉圣经》“保罗”都给出47年。'
 - date: '2026-09-30'
   change: 'Juan Marcos sale de companions: solo va de Antioquía a Perga, y su vuelta a Jerusalén es ahora el viaje juan-marcos-vuelve-a-jerusalen.'
   source: hch-13
+  zh:
+    change: '约翰·马可从同伴中删去：他只从安提阿到别加，他回耶路撒冷的行程现在是另一条旅程 juan-marcos-vuelve-a-jerusalen。'
 - date: '2026-10-02'
   change: 'Juan Marcos vuelve a companions con su tramo, de Antioquía a Perga (paradas 1 a 5): el esquema ya admite un acompañante en parte del viaje.'
   source: hch-13
+  zh:
+    change: '约翰·马可回到同伴名单，陪同安提阿到别加一段（第1–5站）：结构已支持部分路段的同伴。'
 checked_on: '2026-10-02'
 status: verified
 stops:
@@ -49,6 +57,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 47
+    zh:
+      text: '47年春天'
   note: Salida.
   reason: 'Hch 13:1-3 nombra Antioquía de Siria en el recorrido. El estudio 3 da la fecha: primavera de 47.'
   sources:
@@ -56,6 +66,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '出发。'
+    reason: '徒13:1-3在行程中提到叙利亚的安提阿。研究3给出日期：47年春天。'
 - order: 2
   place: seleucia
   reference: Hch 13:4
@@ -74,6 +87,9 @@ stops:
   - nota-hechos-13
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '安提阿的港口。'
+    reason: '徒13:4提到西流基。该节的学习版注释把上船的时间定在47年左右。'
 - order: 3
   place: salamina
   reference: Hch 13:5
@@ -92,6 +108,8 @@ stops:
   - it-paulo
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒13:5提到撒拉米。《洞悉圣经》“保罗”把访问塞浦路斯的时间定在47年左右。'
 - order: 4
   place: pafos
   reference: Hch 13:6-12
@@ -110,6 +128,9 @@ stops:
   - it-paulo
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '以吕马和方伯士求·保罗。'
+    reason: '徒13:6-12提到帕弗。《洞悉圣经》“保罗”把访问塞浦路斯的时间定在47年左右。'
 - order: 5
   place: perga
   reference: Hch 13:13
@@ -121,12 +142,17 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元47–48年之间（叙事时间：顺序确定，日期约略）'
   note: Juan Marcos vuelve a Jerusalén.
   reason: 'Hch 13:13 nombra Perga en el recorrido. No tiene año propio: hereda el tramo del viaje.'
   sources:
   - hch-13
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '约翰·马可回耶路撒冷。'
+    reason: '徒13:13在行程中提到别加。这一站没有自己的年份，沿用全程的年份。'
 - order: 6
   place: antioquia-de-pisidia
   reference: Hch 13:14-50
@@ -138,12 +164,16 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元47–48年之间（叙事时间：顺序确定，日期约略）'
   note: null
   reason: 'Hch 13:14-50 nombra Antioquía de Pisidia en el recorrido. No tiene año propio: hereda el tramo del viaje.'
   sources:
   - hch-13
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒13:14-50在行程中提到彼西底的安提阿。这一站没有自己的年份，沿用全程的年份。'
 - order: 7
   place: iconio
   reference: Hch 13:51–14:5
@@ -155,12 +185,16 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元47–48年之间（叙事时间：顺序确定，日期约略）'
   note: null
   reason: 'Hch 13:51–14:5 nombra Iconio en el recorrido. No tiene año propio: hereda el tramo del viaje.'
   sources:
   - hch-14
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒13:51–14:5在行程中提到以哥念。这一站没有自己的年份，沿用全程的年份。'
 - order: 8
   place: listra
   reference: Hch 14:6-20
@@ -172,12 +206,17 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元47–48年之间（叙事时间：顺序确定，日期约略）'
   note: Apedrean a Pablo.
   reason: 'Hch 14:6-20 nombra Listra en el recorrido. No tiene año propio: hereda el tramo del viaje.'
   sources:
   - hch-14
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '保罗被人用石头打。'
+    reason: '徒14:6-20在行程中提到路司得。这一站没有自己的年份，沿用全程的年份。'
 - order: 9
   place: derbe
   reference: Hch 14:20, 21
@@ -189,12 +228,16 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元47–48年之间（叙事时间：顺序确定，日期约略）'
   note: null
   reason: 'Hch 14:20, 21 nombra Derbe en el recorrido. No tiene año propio: hereda el tramo del viaje.'
   sources:
   - hch-14
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒14:20、21在行程中提到特庇。这一站没有自己的年份，沿用全程的年份。'
 - order: 10
   place: listra
   reference: Hch 14:21-23
@@ -206,12 +249,17 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元47–48年之间（叙事时间：顺序确定，日期约略）'
   note: Vuelta; nombran ancianos.
   reason: 'Hch 14:21-23 nombra Listra en el recorrido. No tiene año propio: hereda el tramo del viaje.'
   sources:
   - hch-14
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '回程；委任长老。'
+    reason: '徒14:21-23在行程中提到路司得。这一站没有自己的年份，沿用全程的年份。'
 - order: 11
   place: iconio
   reference: Hch 14:21-23
@@ -223,12 +271,16 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元47–48年之间（叙事时间：顺序确定，日期约略）'
   note: null
   reason: 'Hch 14:21-23 nombra Iconio en el recorrido. No tiene año propio: hereda el tramo del viaje.'
   sources:
   - hch-14
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒14:21-23在行程中提到以哥念。这一站没有自己的年份，沿用全程的年份。'
 - order: 12
   place: antioquia-de-pisidia
   reference: Hch 14:21-23
@@ -240,12 +292,16 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元47–48年之间（叙事时间：顺序确定，日期约略）'
   note: null
   reason: 'Hch 14:21-23 nombra Antioquía de Pisidia en el recorrido. No tiene año propio: hereda el tramo del viaje.'
   sources:
   - hch-14
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒14:21-23在行程中提到彼西底的安提阿。这一站没有自己的年份，沿用全程的年份。'
 - order: 13
   place: perga
   reference: Hch 14:24, 25
@@ -257,12 +313,16 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元47–48年之间（叙事时间：顺序确定，日期约略）'
   note: null
   reason: 'Hch 14:24, 25 nombra Perga en el recorrido. No tiene año propio: hereda el tramo del viaje.'
   sources:
   - hch-14
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒14:24、25在行程中提到别加。这一站没有自己的年份，沿用全程的年份。'
 - order: 14
   place: atalia
   reference: Hch 14:25
@@ -274,12 +334,16 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元47–48年之间（叙事时间：顺序确定，日期约略）'
   note: null
   reason: 'Hch 14:25 nombra Atalia en el recorrido. No tiene año propio: hereda el tramo del viaje.'
   sources:
   - hch-14
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒14:25在行程中提到亚大利。这一站没有自己的年份，沿用全程的年份。'
 - order: 15
   place: antioquia-de-siria
   reference: Hch 14:26-28
@@ -291,6 +355,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 48 a primavera de 49
+    zh:
+      text: '48年秋天到49年春天'
   note: null
   reason: 'Hch 14:26-28 nombra Antioquía de Siria en el recorrido. El estudio 3 da la fecha: otoño de 48 a primavera de 49.'
   sources:
@@ -298,3 +364,11 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒14:26-28在行程中提到叙利亚的安提阿。研究3给出日期：48年秋天到49年春天。'
+zh:
+  name: '第一次宣教旅程'
+  summary: '保罗和巴拿巴从叙利亚的安提阿出发，走遍塞浦路斯和加拉太南部，原路返回。约翰·马可在别加离开他们。'
+  reason: '研究3（第21段）把这次巡回定在47年春天到48年秋天；使徒行传13、14章按顺序给出各站。约翰·马可只到别加（徒13:5、13）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: hodias-levita-firmante
 name: Hodías
 names:
 - name: Hodías
+  zh:
+    name: 何达雅
 perspicacia: 1200002051#3
 summary: El primero de los dos levitas llamados Hodías que sellaron la promesa de 455 a.e.c., o un descendiente suyo. Uno
   de los dos es probablemente el levita de Ne 8:7.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Hodías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hod%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“荷第雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8D%B7%E7%AC%AC%E9%9B%85/
 relations:
 - type: same_as
   person: hodias-levita-que-explico-la-ley
@@ -25,6 +30,8 @@ relations:
   reason: 'Perspicacia «Hodías», núm. 2 a 4: probablemente uno de los dos levitas Hodías de Ne 10:10, 13 es el núm. 2.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“何达雅”第2-4条：尼10:10、13的两位利未人何达雅中，很可能有一位是第2条。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -32,3 +39,11 @@ distinct_from:
 - hodias-cunado-de-naham
 - hodias-segundo-levita-firmante
 disambiguation: Hodías, primero de los dos levitas Hodías de la lista de Ne 10 (v. 10) (Perspicacia «Hodías», núm. 3).
+
+zh:
+  disambiguation: 尼10章名单里两位利未人何达雅中的第一位（第10节）（《洞悉圣经》“何达雅”第3条）。
+  name: 何达雅
+  reason: 《洞悉圣经》“何达雅”第3条；尼10:10。
+  summary: 在公元前455年签了承诺的两位名叫何达雅的利未人中的第一位，或其后裔。两人中有一位很可能就是尼8:7的利未人。
+  checked_on: '2026-11-27'
+  status: pending

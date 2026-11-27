@@ -3,8 +3,13 @@ id: colaya-padre-de-acab
 name: Colaya
 names:
 - name: Colaya
+  zh:
+    name: 歌莱雅
 - name: Qolaya
   note: Grafía del artículo de Perspicacia; la TNM escribe Colaya en Jer 29:21.
+  zh:
+    name: 歌莱雅
+    note: 《洞悉圣经》这条目的拼写；新世界译本在耶29:21写作歌莱雅。
 perspicacia: 1200002647#1
 summary: Padre de Acab, uno de los falsos profetas que había entre los judíos desterrados en Babilonia antes de la caída de
   Jerusalén.
@@ -16,11 +21,25 @@ links:
 - title: 'Perspicacia: «Qolaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Qolaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哥莱雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E8%8E%B1%E9%9B%85/
 - title: Jeremías 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/29/
   type: bible
+  zh:
+    title: 耶利米书 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/29/
 disambiguation: 'Colaya núm. 1 de Perspicacia «Qolaya»: padre del falso profeta Acab (Jer 29:21).'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - colaya-hijo-de-maaseya
+
+zh:
+  disambiguation: 《洞悉圣经》“歌莱雅”第1条歌莱雅：假先知亚哈的父亲（耶29:21）。
+  name: 歌莱雅
+  reason: 《洞悉圣经》“歌莱雅”第1条；耶29:21。
+  summary: 亚哈的父亲；亚哈是耶路撒冷陷落前被掳到巴比伦的犹大人当中的假先知之一。
+  checked_on: '2026-11-27'
+  status: pending

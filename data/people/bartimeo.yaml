@@ -4,6 +4,9 @@ name: Bartimeo
 names:
 - name: Bartimeo
   note: Significa «hijo de Timeo».
+  zh:
+    name: '巴底买'
+    note: '意思是“底买的儿子”。'
 summary: Mendigo ciego sentado junto al camino de Jericó. Pidió a gritos misericordia al Hijo de David; Jesús le
   devolvió la vista y él lo siguió.
 reason: Perspicacia «Bartimeo» (párr. 2-3) y Mr 10:46-52; Mateo habla de dos ciegos y solo Marcos da el nombre.
@@ -16,9 +19,15 @@ links:
 - title: 'Perspicacia: «Bartimeo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bartimeo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴底买”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%BA%95%E4%B9%B0/'
 - title: Marcos 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/marcos/10/
   type: bible
+  zh:
+    title: '马可福音 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%8F%AF%E7%A6%8F%E9%9F%B3/10/'
 search: Bartimeo
 perspicacia: '1200000570'
 checked_on: '2026-09-29'
@@ -45,7 +54,11 @@ relations:
     text: primavera de 33 e.c.
     detail:
       season: spring
+    zh:
+      text: '公元33年春天'
   status: verified
+  zh:
+    reason: '恢复视力后，他在路上跟随耶稣（太20:34；可10:52）。马太没有提到他的名字；太20:30的学习注释确认了他的身份。'
 - type: kin
   person: timeo
   word: father
@@ -56,3 +69,12 @@ relations:
   reason: Mr 10:46 lo llama hijo de Timeo, y Perspicacia «Timeo» lo da como su padre.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '可10:46称他为底买的儿子，《洞悉圣经》“底买”说底买是他的父亲。'
+zh:
+  name: '巴底买'
+  summary: '坐在耶利哥路边的瞎眼乞丐。他大声求大卫的子孙怜悯他；耶稣使他恢复视力，他就跟随了耶稣。'
+  reason: '《洞悉圣经》“巴底买”（第2–3段）和可10:46-52；马太讲的是两个瞎子，只有马可提到他的名字。'
+  search: '巴底买'
+  checked_on: '2026-11-25'
+  status: pending

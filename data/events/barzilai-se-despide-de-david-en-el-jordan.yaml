@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：押沙龙叛乱之后，大卫已在耶路撒冷作王）'
 narrative_order:
   series: 2-samuel
   order: 19031
@@ -40,5 +42,15 @@ links:
 - title: 2 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/19/
   type: bible
+  zh:
+    title: '撒母耳记下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/19/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '巴西莱在约旦河边与大卫告别'
+  summary: '八十岁的巴西莱曾在玛哈念供养王，他护送王到约旦河边。他拒绝去耶路撒冷，把金罕托付给王；大卫亲吻他，祝福他，他就回家去了。'
+  reason: '撒下19:31–39；《洞悉圣经》“巴西莱”第2条。日期：从公元前1070年（研究3）到约公元前1040年，撒母耳记下结束（书卷表）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

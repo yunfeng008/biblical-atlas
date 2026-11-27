@@ -3,6 +3,8 @@ id: cam
 name: Cam
 names:
 - name: Cam
+  zh:
+    name: 含
 disambiguation: Cam hijo de Noé; no la ciudad de los zuzim ni la «tierra de Cam», que es Egipto en los Salmos.
 summary: Hijo de Noé, quizá el menor, que sobrevivió al Diluvio con su esposa. Fue padre de Cus, Mizraim, Put y Canaán.
   Faltó al respeto a su padre, y Noé maldijo a su hijo Canaán.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Cam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“含”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%AB/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: noe
@@ -36,6 +44,8 @@ relations:
   reason: 'Perspicacia «Cam», párr. 1 y 3: hijo de Noé que entró con él en el arca (Gé 7:13).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“含”第1、3段：挪亚的儿子，和他一起进方舟（创7:13）。
 - type: kin
   person: jafet
   word: brother
@@ -46,6 +56,16 @@ relations:
   reason: 'Gé 9:22: Cam se lo cuenta a sus dos hermanos, uno de ellos Jafet.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创9:22：含告诉他的两个兄弟，其中一个是雅弗。
 perspicacia: '1200001832'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 挪亚的儿子含；不是苏西人的城，也不是诗篇里称埃及为“含地”。
+  name: 含
+  reason: 《洞悉圣经》“含”第1条第1—4段；创9:18—27和10:6。
+  summary: 挪亚的儿子，也许是最小的，和妻子一起在洪水中活下来。他是古实、麦西、弗和迦南的父亲。他对父亲不敬，挪亚咒诅了他的儿子迦南。
+  checked_on: '2026-11-27'
+  status: pending

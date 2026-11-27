@@ -1,4 +1,3 @@
-# biblical-atlas: fuentes de la cobertura de joel. Esquema en docs/investigacion/README.md.
 it-petuel:
   title: Petuel
   work: Perspicacia para comprender las Escrituras
@@ -6,6 +5,11 @@ it-petuel:
   level: 1
   published: null
   checked_on: '2026-09-29'
+  zh:
+    title: '比土珥'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%9C%9F%E7%8F%A5/'
+    checked_on: '2026-11-27'
 it-joel-libro:
   title: Joel, Libro de
   work: Perspicacia para comprender las Escrituras
@@ -13,6 +17,11 @@ it-joel-libro:
   level: 1
   published: null
   checked_on: '2026-09-29'
+  zh:
+    title: '约珥书'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%8F%A5%E4%B9%A6/'
+    checked_on: '2026-11-27'
 si-joel:
   title: 'Libro bíblico número 29: Joel'
   work: “Toda Escritura es inspirada de Dios y provechosa”
@@ -20,6 +29,11 @@ si-joel:
   level: 1
   published: null
   checked_on: '2026-09-29'
+  zh:
+    title: '圣经的第29卷——约珥书'
+    work: '《圣经全部是受上帝感示的，都是有益的》'
+    url: 'https://wol.jw.org/cmn-Hans/wol/d/r23/lp-chs/1101990090'
+    checked_on: '2026-11-27'
 w20-ataque-del-norte:
   title: Un ataque que viene del norte
   work: La Atalaya (edición de estudio, abril de 2020)
@@ -27,6 +41,11 @@ w20-ataque-del-norte:
   level: 1
   published: 2020
   checked_on: '2026-09-29'
+  zh:
+    title: '来自北方的攻击！'
+    work: '《守望台》（研究版，2020年4月）'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E6%9D%82%E5%BF%97/%E5%AE%88%E6%9C%9B%E5%8F%B0%E7%A0%94%E8%AF%BB%E7%89%882020%E5%B9%B44%E6%9C%88/%E6%9D%A5%E8%87%AA%E5%8C%97%E6%96%B9%E7%9A%84%E6%94%BB%E5%87%BB/'
+    checked_on: '2026-11-27'
 w07-joel-y-amos:
   title: Puntos sobresalientes de los libros de Joel y Amós
   work: La Atalaya (1 de octubre de 2007)
@@ -34,6 +53,11 @@ w07-joel-y-amos:
   level: 1
   published: 2007
   checked_on: '2026-09-29'
+  zh:
+    title: '约珥书及阿摩司书经文选讲'
+    work: '《守望台》（2007年10月1日）'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E6%9D%82%E5%BF%97/w20071001/%E7%BA%A6%E7%8F%A5%E4%B9%A6%E5%8F%8A%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6%E7%BB%8F%E6%96%87%E9%80%89%E8%AE%B2/'
+    checked_on: '2026-11-27'
 it-jehosafat-llanura:
   title: Jehosafat, Llanura baja de
   work: Perspicacia para comprender las Escrituras
@@ -41,6 +65,11 @@ it-jehosafat-llanura:
   level: 1
   published: null
   checked_on: '2026-09-29'
+  zh:
+    title: '约沙法平原'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%B2%99%E6%B3%95%E5%B9%B3%E5%8E%9F/'
+    checked_on: '2026-11-27'
 it-sitim:
   title: Sitim
   work: Perspicacia para comprender las Escrituras
@@ -48,6 +77,11 @@ it-sitim:
   level: 1
   published: null
   checked_on: '2026-09-29'
+  zh:
+    title: '什亭'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%80%E4%BA%AD/'
+    checked_on: '2026-11-27'
 it-acacia:
   title: Acacia
   work: Perspicacia para comprender las Escrituras
@@ -55,6 +89,11 @@ it-acacia:
   level: 1
   published: null
   checked_on: '2026-09-29'
+  zh:
+    title: '金合欢'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%87%91%E5%90%88%E6%AC%A2/'
+    checked_on: '2026-11-27'
 rr-rios-de-bendiciones:
   title: Ríos de bendiciones de parte de Jehová
   work: 'La adoración pura de Jehová: ¡por fin restaurada!'
@@ -62,6 +101,11 @@ rr-rios-de-bendiciones:
   level: 1
   published: null
   checked_on: '2026-09-29'
+  zh:
+    title: '耶和华赐下带来福分的河'
+    work: '《正确的崇拜终于复兴了！》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%AD%A3%E7%A1%AE%E5%B4%87%E6%8B%9C/%E6%95%99%E5%AF%BC%E6%A0%8F/%E8%80%B6%E5%92%8C%E5%8D%8E%E8%B5%90%E4%B8%8B%E5%B8%A6%E6%9D%A5%E7%A6%8F%E5%88%86%E7%9A%84%E6%B2%B3/'
+    checked_on: '2026-11-27'
 gwt-joel:
   title: Joel
   work: '“Tu palabra es la verdad”. La Biblia libro a libro'
@@ -69,3 +113,8 @@ gwt-joel:
   level: 1
   published: 2026
   checked_on: '2026-10-28'
+  zh:
+    title: '约珥'
+    work: '《上帝的话语就是真理》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E4%B8%8A%E5%B8%9D%E7%9A%84%E8%AF%9D%E8%AF%AD%E5%B0%B1%E6%98%AF%E7%9C%9F%E7%90%86/%E7%BA%A6%E7%8F%A5%E4%B9%A6/'
+    checked_on: '2026-11-27'

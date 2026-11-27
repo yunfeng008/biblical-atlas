@@ -2,6 +2,8 @@
 id: reparacion-de-la-muralla-por-tramos-455
 title: Sacerdotes, familias y distritos reparan la muralla por tramos
 date:
+  zh:
+    text: '公元前455年（阿布月四日至以禄月二十五日之间）'
   from: -454
   to: -454
   precision: year
@@ -69,5 +71,15 @@ links:
 - title: Nehemías 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/3/
   type: bible
+  zh:
+    title: '尼希米记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/3/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '祭司、家族和地区分段修城墙'
+  summary: '每一组重修自己那一段城墙和城门：大祭司和祭司们、各家族、各行业、利未人和各地区的首领，从羊门起绕一圈直到回到羊门。'
+  reason: '《洞悉圣经》「尼希米」第3条：工程从阿布月四日到以禄月二十五日，即公元前455年；「地区」：尼希米分配了工作。尼希米系列：第1至7章按事件顺序排列。'
+  checked_on: '2026-11-25'
+  status: pending

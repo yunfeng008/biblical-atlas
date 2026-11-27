@@ -3,8 +3,13 @@ id: tel-asar
 name: Tel-Asar
 names:
 - name: Tel-Asar
+  zh:
+    name: '提拉萨'
 - name: Tel-asar
   note: Grafía de Perspicacia.
+  zh:
+    name: '提拉萨'
+    note: '《洞悉圣经》的写法。'
 type: city
 lat: null
 lon: null
@@ -28,6 +33,10 @@ candidates:
     de 60 km es nuestro.
   coord_source: openbible:a0e11c1
   coord_url: https://www.openbible.info/geo/ancient/a0e11c1/telassar
+  zh:
+    name: '上幼发拉底河的比阿底尼王国'
+    reason: '《洞悉圣经》“提勒阿撒”：因为伊甸的子孙，一般把它和比阿底尼联系起来。'
+    note: '提巴尔西普的点，OpenBible 给提拉萨的第一个认定；《洞悉圣经》没有提到那个地方。60公里半径是我们定的。'
 - name: Til-Ashuri, cerca del límite entre Asiria y Elam
   geometry:
     type: point
@@ -43,6 +52,10 @@ candidates:
   note: Punto de Til Assuri, segunda identificación de OpenBible para Tel-Asar.
   coord_source: openbible:a0e11c1
   coord_url: https://www.openbible.info/geo/ancient/a0e11c1/telassar
+  zh:
+    name: '提阿苏里，在亚述和以拦边界附近'
+    reason: '《洞悉圣经》“提勒阿撒”：提格拉毗列色三世和以撒哈顿提到一个提阿苏里，通常把它放在那里，所以认定不确定。'
+    note: '提阿苏里（Til Assuri）的点，OpenBible 给提拉萨的第二个认定。'
 - name: Bit-Adini, junto al alto Éufrates
   geometry:
     type: zone
@@ -59,6 +72,10 @@ candidates:
   note: Punto de OpenBible en Til Barsip, la primera identificación de su ficha. El radio de 60 km es nuestro, como en bet-eden.
   coord_source: openbible:a0e11c1
   coord_url: https://www.openbible.info/geo/ancient/a0e11c1/telassar
+  zh:
+    name: '比阿底尼，在上幼发拉底河边'
+    reason: '《洞悉圣经》“提勒阿撒”：因为提到伊甸的子孙，人们通常把它和比阿底尼小王国连在一起，但认定仍然不确定。'
+    note: 'OpenBible 在提巴尔西普的点，是它那个条目的第一个认定。60公里半径是我们定的，和伯伊甸条目一样。'
 - name: Til-Ashuri, hacia la frontera de Asiria con Elam
   geometry:
     type: point
@@ -74,6 +91,10 @@ candidates:
   note: Punto de OpenBible en Til Assuri, otra identificación de la misma ficha.
   coord_source: openbible:a0e11c1
   coord_url: https://www.openbible.info/geo/ancient/a0e11c1/telassar
+  zh:
+    name: '提阿苏里，往亚述和以拦的边界去'
+    reason: '《洞悉圣经》“提勒阿撒”：提格拉毗列色三世和以撒哈顿提到一个提阿苏里，把它放在亚述和以拦的分界线边。'
+    note: 'OpenBible 在提阿苏里（Til Assuri）的点，是同一个条目的另一个认定。'
 summary: Lugar donde vivía la gente de Edén, uno de los pueblos que, según Senaquerib, sus antepasados habían vencido. Estaría
   en el norte de Mesopotamia, pero su sitio es incierto.
 reason: Perspicacia «Tel-asar»; Is 37:12; 2Re 19:12. Dos candidatos, porque Perspicacia deja abierta la identificación.
@@ -86,11 +107,26 @@ links:
 - title: 'Perspicacia: «Tel-asar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tel-asar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提勒阿撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%8B%92%E9%98%BF%E6%92%92/'
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: '列王纪下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/'
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: '以赛亚书 37（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '提拉萨'
+  summary: '伊甸人住的地方，亚述王西拿基立说，他的先祖曾打败过那些民族。可能在美索不达米亚北部，但位置不确定。'
+  reason: '《洞悉圣经》“提勒阿撒”；赛37:12；王下19:12。有两个可能地点，因为《洞悉圣经》没有定下认定。'
+  checked_on: '2026-11-25'
+  status: pending

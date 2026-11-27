@@ -3,8 +3,13 @@ id: sobac
 name: Sobac
 names:
 - name: Sobac
+  zh:
+    name: 朔法
 - name: Sofac
   note: Así lo llama 1 Crónicas 19, según Perspicacia «Sobac».
+  zh:
+    name: 朔法
+    note: 按《洞悉圣经》“朔法”，代上19章这样称呼他。
 perspicacia: '1200004075'
 summary: Jefe del ejército de Hadadézer, rey de Zobá. Mandó a los sirios reunidos en Helam contra David; allí cayó herido
   y murió. Crónicas lo llama Sofac.
@@ -17,9 +22,15 @@ links:
 - title: 'Perspicacia: «Sobac»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sobac/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“朔法”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%94%E6%B3%95/
 - title: 2 Samuel 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/10/
   type: bible
+  zh:
+    title: 撒母耳记下 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/10/
 relations:
 - type: tie
   person: hadadezer
@@ -32,6 +43,8 @@ relations:
   reason: '2Sa 10:16, 18: Sobac era el jefe del ejército de Hadadézer.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下10:16、18：朔法是哈大底谢的军队统帅。
 - type: died_in
   place: helam
   inferred: false
@@ -43,5 +56,14 @@ relations:
   reason: '2Sa 10:18: David lo hiere y muere allí, en Helam.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下10:18：大卫打伤了他，他死在那里，就是希兰。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 朔法
+  reason: 《洞悉圣经》“朔法”；撒下10:16-18。
+  summary: 琐巴王哈大底谢的军队统帅。他率领聚集在希兰的亚兰人攻打大卫，在那里受伤身亡。历代志称他为朔法。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: nahat-comisionado-de-ezequias
 name: Náhat
 names:
 - name: Náhat
+  zh:
+    name: 拿哈
 perspicacia: 1200003168#3
 disambiguation: Comisionado de Ezequías (2Cr 31:13). Perspicacia «Náhat», núm. 3; no es el nieto de Esaú ni el antepasado
   de Samuel.
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Náhat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%A1hat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%93%88/
 relations:
 - inferred: false
   type: accompanies
@@ -29,6 +34,8 @@ relations:
   reason: '2Cr 31:13: uno de los diez levitas que ayudaban a Conanías con las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:13：十位利未人之一，按王的命令协助哥楠雅管理供物。
 - inferred: false
   type: accompanies
   person: simei-hermano-de-conanias
@@ -38,5 +45,15 @@ relations:
   reason: '2Cr 31:12, 13: ayudante de Simeí, el segundo encargado de las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:12、13：第二负责人示每的助手，按王的命令。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 希西家的专员（代下31:13）。《洞悉圣经》“拿哈”第3条；不是以扫的孙子，也不是撒母耳的祖先。
+  name: 拿哈
+  reason: 《洞悉圣经》“拿哈”第3条；代下31:12、13。
+  summary: 利未人，是希西家王任命的十个人之一，他们协助哥楠雅和他的兄弟、第二负责人示每，看管百姓带到圣殿的东西。
+  checked_on: '2026-11-27'
+  status: pending

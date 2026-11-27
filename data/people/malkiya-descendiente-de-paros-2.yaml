@@ -3,6 +3,8 @@ id: malkiya-descendiente-de-paros-2
 name: Malkiya
 names:
 - name: Malkiya
+  zh:
+    name: 玛基雅
 perspicacia: 1200002866#6
 summary: Israelita de los hijos de Parós. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos. La Septuaginta lo llama Hasabías.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Malkiya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Malkiya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%9F%BA%E9%9B%85/
 relations:
 - type: kin
   person: paros
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:25把他列在法勒斯的子孙中；《洞悉圣经》“玛基雅”第6条。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El segundo de los dos Malkiya de los hijos de Parós en Esd 10:25; no los demás Malkiya.
@@ -41,3 +48,11 @@ distinct_from:
 - malkiya-junto-a-esdras
 - malkiya-sacerdote-firmante
 - malkiya-sacerdote-de-la-inauguracion
+
+zh:
+  disambiguation: 拉10:25法勒斯子孙中的两位玛基雅里的第二位；不是其他的玛基雅。
+  name: 玛基雅
+  reason: 《洞悉圣经》“玛基雅”第6条；拉10:25、44。
+  summary: 法勒斯子孙中的以色列人。他娶了外邦女子为妻，以斯拉纠正这些婚姻时（公元前468—467年），他把妻子和儿女都休了。七十士译本称他为哈沙比雅。
+  checked_on: '2026-11-27'
+  status: pending

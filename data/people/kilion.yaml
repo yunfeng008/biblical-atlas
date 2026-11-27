@@ -3,6 +3,8 @@ id: kilion
 name: Kilión
 names:
 - name: Kilión
+  zh:
+    name: 基连
 perspicacia: '1200000955'
 summary: Hijo de Elimélec y Noemí y hermano de Mahlón. Se mudó con su familia de Belén a Moab, donde se casó con Orpá y murió
   sin dejar hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Kilión»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kili%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基连”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E8%BF%9E/
 relations:
 - type: kin
   person: elimelec
@@ -24,6 +29,8 @@ relations:
   reason: Rut 1:2.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得1:2。
 - type: kin
   person: noemi
   word: mother
@@ -33,6 +40,8 @@ relations:
   reason: Rut 1:2.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得1:2。
 - type: kin
   person: orpa
   word: wife
@@ -46,6 +55,8 @@ relations:
     la esposa de Kilión.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得1:4把两个兄弟分别许配给俄珥巴和路得，4:10说路得是玛伦的寡妇；《洞悉圣经》推断俄珥巴是基连的妻子。
 - type: died_in
   place: moab
   inferred: false
@@ -54,5 +65,14 @@ relations:
   reason: 'Rut 1:5: murió en Moab, como su hermano.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得1:5：他死在摩押，和他兄弟一样。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 基连
+  summary: 以利米勒和拿俄米的儿子，玛伦的兄弟。他跟着全家从伯利恒搬到摩押，在那里娶了俄珥巴，没有留下孩子就死了。
+  reason: 《洞悉圣经》“基连”；得1:1-5和4:9、10。
+  checked_on: '2026-11-27'
+  status: pending

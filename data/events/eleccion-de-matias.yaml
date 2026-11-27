@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 33 e.c., entre la ascensión y Pentecostés
+  zh:
+    text: '公元33年，升天和五旬节之间'
 narrative_order:
   series: hechos
   order: 115
@@ -52,5 +54,15 @@ history:
 - date: '2026-09-29'
   change: La razón no decía de dónde salen José y Simón, los hermanos de Jesús que se añadieron a personas.
   source: bt-2
+  zh:
+    change: '原因原来没有说明新列入人物的约瑟和西门（耶稣的弟弟们）出自哪里。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '选出马提亚代替犹大'
+  summary: '大约一百二十个门徒聚集在耶路撒冷。彼得引用圣经，提议补上犹大的空缺；他们祷告后，在两个候选人之间掣签，选中了马提亚。'
+  reason: '《洞悉圣经》“马提亚”（第2段）和“彼得”（第17段）把它定在33年五旬节前几天；《为上帝的王国作彻底的见证》第2章第17段说，马利亚在那里见到了自己的四个儿子。'
+  search: '马提亚'
+  checked_on: '2026-11-25'
+  status: pending

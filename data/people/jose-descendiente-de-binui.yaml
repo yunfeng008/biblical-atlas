@@ -3,6 +3,8 @@ id: jose-descendiente-de-binui
 name: José
 names:
 - name: José
+  zh:
+    name: 约瑟
 perspicacia: 1200002515#5
 summary: Israelita de los hijos de Binuí. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «José»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jos%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约瑟”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%91%9F/
 relations:
 - type: kin
   person: binui-cabeza-de-familia
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:42把他列在比努伊的子孙当中；《洞悉圣经》“约瑟”第5条。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El de los hijos de Binuí de Esd 10:42; no los demás José que registra Perspicacia.
@@ -40,3 +47,11 @@ distinct_from:
 - jose-hijo-de-matatias
 - jose-padre-de-igal
 - jose-de-la-casa-de-sebanias
+
+zh:
+  name: 约瑟
+  disambiguation: 拉10:42比努伊的子孙中的约瑟；不是《洞悉圣经》记载的其他约瑟。
+  summary: 比努伊子孙中的以色列人。他娶了外邦女子，以斯拉纠正这些婚姻的时候（公元前468–467年），他把她们和孩子都打发走了。
+  reason: 《洞悉圣经》“约瑟”第5条；拉10:42、44。
+  checked_on: '2026-11-27'
+  status: pending

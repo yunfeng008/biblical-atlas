@@ -3,8 +3,13 @@ id: jesus-justo
 name: Jesús Justo
 names:
 - name: Jesús
+  zh:
+    name: '耶数'
 - name: Justo
   note: Así lo llamaban (Col 4:11). Perspicacia lo trata en «Jesús», núm. 4, y en «Justo», núm. 3.
+  zh:
+    name: '犹士都'
+    note: '人们这样称呼他（西4:11）。《洞悉圣经》在“耶稣”第4条和“犹士都”第3条论述他。'
 perspicacia: 1200002450#4
 date:
   from: 60
@@ -14,6 +19,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 60-61 e.c. (fecha de Colosenses)
+  zh:
+    text: '约公元60–61年（歌罗西书成书年份）'
 disambiguation: Colaborador judío de Pablo en Roma (Col 4:11). No es Jesucristo ni Jesús hijo de Eliezer, ni Ticio Justo ni
   José Barsabás, que también se llamaba Justo.
 distinct_from:
@@ -34,12 +41,21 @@ links:
 - title: 'Perspicacia: «Jesús»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jes%C3%BAs/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶稣”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%A8%A3/'
 - title: 'Perspicacia: «Justo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Justo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹士都”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A3%AB%E9%83%BD/'
 - title: Colosenses 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/colosenses/4/
   type: bible
+  zh:
+    title: '歌罗西书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/歌罗西书/4/'
 relations:
 - type: accompanies
   person: pablo
@@ -61,5 +77,14 @@ relations:
     de Roma (Perspicacia «Justo», núm. 3).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '西4:11：他和亚里达古、马可一样，是保罗在罗马被囚期间仅有的犹太同工，给保罗安慰（《洞悉圣经》“犹士都”第3条）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '耶数·犹士都'
+  disambiguation: '保罗在罗马时的犹太同工（西4:11）。他不是耶稣基督，也不是以利以谢的儿子耶稣，不是提多·犹士都，也不是又名犹士都的约瑟·巴撒巴。'
+  summary: '保罗第一次在罗马被囚期间和他在一起的犹太基督徒。他和亚里达古、马可一样，是少数安慰保罗的受过割礼的同工，并向歌罗西人问候。'
+  reason: '《洞悉圣经》“耶稣”第4条和“犹士都”第3条；西4:10、11。日期是歌罗西书的成书年份，按圣经卷目约在60–61年。'
+  checked_on: '2026-11-25'
+  status: pending

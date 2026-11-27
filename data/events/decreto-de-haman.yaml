@@ -2,6 +2,8 @@
 id: decreto-de-haman
 title: Decreto de Hamán contra los judíos
 date:
+  zh:
+    text: '公元前484年尼散月十三日'
   from: -483
   to: -483
   precision: day
@@ -35,36 +37,58 @@ links:
 - title: 'Perspicacia: «Hamán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ham%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈曼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%9B%BC/'
 - title: Ester 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/3/
   type: bible
+  zh:
+    title: '以斯帖记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/3/'
 history:
 - date: '2026-10-14'
   change: 'Fecha anclada: Perspicacia «Purim» pone el 13 de nisán del año duodécimo, al parecer en la primavera de 484. Antes
     era nuestra cuenta.'
   source: it-purim
+  zh:
+    change: '日期已确定：《洞悉圣经》「普珥节」把诏令定在第十二年尼散月十三日，看来是公元前484年春天。以前是我们的计算。'
 - date: '2026-10-14'
   change: El suceso es solo la escena del decreto. La caída de Hamán (Est 7) y el segundo decreto (Est 8) son escenas de sus
     capítulos.
   source: ester-3
+  zh:
+    change: '该事件只是诏令的场景。哈曼的败落（斯7）和第二道诏令（斯8）是各自章节的场景。'
 - date: '2026-10-14'
   change: En Est 3:7-15 solo actúan Hamán y el rey; Mardoqueo y Ester van en las escenas siguientes.
   source: ester-3
+  zh:
+    change: '在斯3:7-15中只有哈曼和王行动；末底改和以斯帖在后面的场景中。'
 - date: '2026-10-14'
   change: 'Sin papeles: la muerte de Hamán (Est 7:10) y el decreto que escribe Mardoqueo (Est 8:9) pasan en otras escenas.'
   source: ester-3
+  zh:
+    change: '没有角色：哈曼的死（斯7:10）和末底改所写的诏令（斯8:9）发生在其他场景。'
 - date: '2026-10-14'
   change: El resumen cuenta solo Est 3:7-15.
   source: ester-3
+  zh:
+    change: '摘要只叙述斯3:7-15。'
 - date: '2026-10-14'
   change: La razón cita la fecha de Perspicacia «Purim».
   source: it-purim
+  zh:
+    change: '理由引用《洞悉圣经》「普珥节」的日期。'
 - date: '2026-10-14'
   change: Salen Ester 7 y 8, que son otras escenas; entran Perspicacia «Purim» y «Pur».
   source: ester-3
+  zh:
+    change: '删去以斯帖记7和8，因为它们是其他场景；加入《洞悉圣经》「普珥节」和「普珥」。'
 - date: '2026-10-14'
   change: 'Verificado: la fecha ya no es cuenta nuestra.'
   source: it-purim
+  zh:
+    change: '已核实：日期不再是我们计算的。'
 present:
 - haman
 - jerjes-i
@@ -73,3 +97,10 @@ narrative_order:
   order: 3007
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '哈曼针对犹太人的诏令'
+  summary: '哈曼掣普珥，就是掣签，掣出亚达月。他在王面前控告犹太人，得到王的戒指。尼散月十三日，诏书传遍各省，要在亚达月十三日灭绝他们。'
+  reason: '斯3:7-15。《洞悉圣经》「普珥节」把诏令定在亚哈随鲁第十二年尼散月十三日，看来是公元前484年春天；「普珥」解释这个词。'
+  checked_on: '2026-11-25'
+  status: pending

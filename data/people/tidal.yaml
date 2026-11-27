@@ -3,6 +3,8 @@ id: tidal
 name: Tidal
 names:
 - name: Tidal
+  zh:
+    name: 提达
 perspicacia: '1200004401'
 summary: Rey de Goyim, aliado de Kedorlaomer contra los cinco reyes rebeldes del mar Salado. Abrán venció a los invasores,
   pero el texto no dice que Tidal muriera ni que lo capturaran.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Tidal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tidal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“提达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E8%BE%BE/
 relations:
 - type: lived_in
   place: goyim
@@ -23,6 +28,8 @@ relations:
   reason: Gé 14:1, 9 lo llama rey de Goyim.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:1、9称他为戈印王。
 - type: tie
   person: kedorlaomer
   word: ally
@@ -32,5 +39,14 @@ relations:
   reason: 'Gé 14:1, 9: fue uno de los tres reyes aliados de Kedorlaomer.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:1、9：他是基大老玛三个盟王之一。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 提达
+  reason: 《洞悉圣经》“提达”；创14:1、9。
+  summary: 戈印王，基大老玛的盟友，一起攻打死海边五个反叛的王。亚伯兰打败了入侵者，但经文没有说提达死了或被俘。
+  checked_on: '2026-11-27'
+  status: pending

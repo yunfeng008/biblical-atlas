@@ -3,10 +3,18 @@ id: jose-barsabas
 name: José Barsabás
 names:
 - name: José Barsabás
+  zh:
+    name: '约瑟·巴撒巴'
 - name: Barsabás
   note: Quizá un patronímico o solo un nombre más, según Perspicacia «José», núm. 11.
+  zh:
+    name: '巴撒巴'
+    note: '按《洞悉圣经》“约瑟”第11条，可能是父名，也可能只是一个名字。'
 - name: Justo
   note: Sobrenombre que le da Hch 1:23.
+  zh:
+    name: '犹士都'
+    note: '徒1:23给他的绰号。'
 perspicacia: 1200002515#11
 date:
   from: 33
@@ -16,6 +24,8 @@ date:
   type: anchored
   chronology: tnm
   text: 33 e.c.
+  zh:
+    text: '公元33年'
 disambiguation: 'El candidato de Hch 1:23. No es Judas Barsabás, el enviado a Antioquía con Silas: Perspicacia no halla pruebas
   de que fueran hermanos.'
 distinct_from:
@@ -35,9 +45,15 @@ links:
 - title: 'Perspicacia: «José»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jos%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约瑟”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%91%9F/'
 - title: Hechos 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/1/
   type: bible
+  zh:
+    title: '使徒行传 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/1/'
 relations:
 - type: disciple_of
   person: jesus
@@ -48,5 +64,14 @@ relations:
   reason: 'Hch 1:21-23: los dos candidatos habían ido con Jesús desde su bautismo por Juan hasta que subió al cielo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒1:21-23：两位候选人从约翰给耶稣施洗起一直和耶稣同行，直到他升天。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '约瑟·巴撒巴'
+  disambiguation: '徒1:23的候选人。不是和西拉一起被派往安提阿的犹大·巴撒巴：《洞悉圣经》没有发现证据表明他们是兄弟。'
+  summary: '从约翰给耶稣施洗到耶稣升天，一直跟随耶稣的门徒。他和马提亚一起被提名为接替加略人犹大的候选人，但抽签抽中了马提亚。'
+  reason: '《洞悉圣经》“约瑟”第11条和“巴撒巴”；徒1:21-26。选举在33年五旬节前几天，按研究3的日期。'
+  checked_on: '2026-11-25'
+  status: pending

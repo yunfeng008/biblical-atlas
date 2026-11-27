@@ -3,6 +3,8 @@ id: maluki
 name: Malukí
 names:
 - name: Malukí
+  zh:
+    name: 玛路基
 perspicacia: '1200002874'
 summary: Familia sacerdotal cuyo representante, Jonatán, sirvió en días de Joiaquim, de Esdras y de Nehemías. La Septuaginta
   lee aquí Maluc, el nombre de Ne 12:2.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Malukí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maluk%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛陆基”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E9%99%86%E5%9F%BA/
 relations:
 - type: holds_office
   office: priest
@@ -23,5 +28,14 @@ relations:
   reason: 'Ne 12:12: su casa paterna era de sacerdotes; quien la encabezaba en días de Joiaquim era sacerdote.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12：他的父家是祭司家族；在约雅金时代主持这个家族的是祭司。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 玛路基
+  reason: 《洞悉圣经》“玛路基”；尼12:12、14、26。
+  summary: 祭司家族，其代表约拿单在约雅金、以斯拉和尼希米的时代任职。七十士译本在这里读作玛鹿，就是尼12:2的名字。
+  checked_on: '2026-11-27'
+  status: pending

@@ -2,6 +2,9 @@
 id: ester-reina
 title: Ester es elegida reina
 date:
+  zh:
+    text: '公元前489年提别月（我们推算）'
+    note: '以斯帖记2:16给出亚哈随鲁第七年的提别月。若以公元前495年为他的第一年（“亚哈随鲁”第3条），则为公元前489年；《洞悉圣经》“瓦实提”将其定在公元前493年约四年后。'
   from: -488
   to: -488
   precision: month
@@ -35,9 +38,15 @@ links:
 - title: 'Perspicacia: «Ester»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ester/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以斯帖”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%AF%E5%B8%96/'
 - title: Ester 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/2/
   type: bible
+  zh:
+    title: '以斯帖记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/2/'
 narrative_order:
   series: ester
   order: 2015
@@ -46,8 +55,19 @@ history:
   change: Perspicacia «Vasti» pone la elección unos cuatro años después de 493, y Est 2:16 da el tebet del año séptimo. El
     año sigue siendo cuenta nuestra, ahora aproximada.
   source: it-vasti
+  zh:
+    change: '《洞悉圣经》“瓦实提”将入选定在公元前493年约四年后，而以斯帖记2:16给出第七年的提别月。年份仍是我们的推算，现在是近似值。'
 - date: '2026-10-14'
   change: La razón cita Est 2:16, 17 y Perspicacia «Vasti».
   source: ester-2
+  zh:
+    change: '理由引用了以斯帖记2:16、17和《洞悉圣经》“瓦实提”。'
 checked_on: '2026-10-14'
 status: pending
+
+zh:
+  title: '以斯帖被选为王后'
+  summary: '亚哈随鲁从为替代瓦实提而召集的女子中拣选了以斯帖，立她为王后。以斯帖听从末底改的嘱咐，没有透露自己是犹太人。'
+  reason: '以斯帖记2:16、17：亚哈随鲁第七年的提别月。《洞悉圣经》“瓦实提”：在她失宠约四年后，即公元前493年。没有任何资料给出公元前489年：这是我们的推算，因此尚待确认。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: sibraim
 name: Sibraim
 names:
 - name: Sibraim
+  zh:
+    name: '西伯莲'
 type: city
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: punto de Homs que da OpenBible en su ficha de Hadrac (a3e8d63), 34,7238 N; 36,7144 E. El radio de 25 km es
     nuestro.'
+  zh:
+    name: '哈马以南的霍姆斯地区'
+    reason: '《洞悉圣经》记载，有人试图将其定位于霍姆斯方向、哈马以南，尽管其确切位置不明。'
+    note: '中心：OpenBible在哈得拉条目（a3e8d63）中给出的霍姆斯点，北纬34.7238；东经36.7144。25公里的半径是我们定的。'
 - name: Entre los territorios de Damasco y Hamat
   geometry:
     type: point
@@ -39,6 +45,10 @@ candidates:
   coord_source: openbible:ab5d319
   coord_url: https://www.openbible.info/geo/ancient/ab5d319/sibraim
   note: Solo tomamos el punto.
+  zh:
+    name: '在大马士革和哈马领地之间'
+    reason: '结47:16将其置于大马士革领地和哈马领地之间；这是OpenBible的第一个鉴定。'
+    note: '仅取该点。'
 summary: Lugar de la frontera norte que Ezequiel ve en su visión del reparto de Israel, entre el territorio de Damasco y el
   de Hamat. No se sabe dónde estaba.
 reason: 'Perspicacia «Sibraim»; Eze 47:16. OpenBible: solo los puntos.'
@@ -52,8 +62,22 @@ links:
 - title: 'Perspicacia: «Sibraim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sibraim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西伯莲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E4%BC%AF%E8%8E%B2/'
 - title: Ezequiel 47 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/47/
   type: bible
+  zh:
+    title: '以西结书 47（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/47/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '西伯莲'
+  summary: '以西结在以色列分地异象中看到的北界地方，在大马士革领地和哈马领地之间。不知其所在。'
+  reason: '《洞悉圣经》“西伯莲”；结47:16。OpenBible：仅取各点。'
+  not_claimed:
+  - '西比莱音是西法瓦音：《洞悉圣经》只认为有可能。'
+  checked_on: '2026-11-27'
+  status: pending

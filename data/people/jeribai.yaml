@@ -3,7 +3,11 @@ id: jeribai
 name: Jeribái
 names:
 - name: Jeribái
+  zh:
+    name: 耶利拜
 - name: Jeribai
+  zh:
+    name: 耶利拜
 perspicacia: '1200002425'
 summary: Hijo de Elnaam y guerrero poderoso de David, como su hermano Josavías.
 reason: Perspicacia «Jeribai»; 1Cr 11:46.
@@ -14,6 +18,9 @@ links:
 - title: 'Perspicacia: «Jeribai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeribai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利拜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E6%8B%9C/
 relations:
 - type: kin
   person: elnaam
@@ -24,6 +31,8 @@ relations:
   reason: '1Cr 11:46: Jeribái y Josavías, hijos de Elnaam.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:46：耶利拜和约沙未雅，以利拿的儿子。
 - type: kin
   person: josavias
   word: brother
@@ -33,6 +42,8 @@ relations:
   reason: '1Cr 11:46: los dos son hijos de Elnaam.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:46：二人都是以利拿的儿子。
 - type: tie
   person: david
   word: master
@@ -42,5 +53,14 @@ relations:
   reason: '1Cr 11:46: figura entre los valientes de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:46：列在大卫的勇士之中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶利拜
+  summary: 以利拿的儿子，大卫手下的勇士，与他的兄弟约沙未雅一样。
+  reason: 《洞悉圣经》"耶利拜"；代上11:46。
+  checked_on: '2026-11-27'
+  status: pending

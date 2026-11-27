@@ -4,6 +4,9 @@ name: Baal-Tamar
 names:
 - name: Baal-Tamar
   note: Perspicacia da como significado «dueño de la palmera».
+  zh:
+    name: '巴力他玛'
+    note: '《洞悉圣经》给出的意思是“棕树之主”。'
 type: region
 lat: null
 lon: null
@@ -26,6 +29,10 @@ candidates:
     allí al ejército tras alejar de la ciudad a los benjaminitas. No nombra ningún sitio.'
   note: Centro nuestro en el punto de guibea-de-benjamin, sin afirmar que estuviera en la ciudad, porque Jue 20:31, 32 lo aparta de ella. El radio de 5 km también es nuestro.
   coord_source: calculation
+  zh:
+    name: '基比亚附近'
+    reason: '《洞悉圣经》“巴力他玛”只说它在基比亚附近，位置不确定；士20:31-33记载军队把便雅悯人从城里引出来后在那里列阵。没有提到任何具体地点。'
+    note: '我们的中心设在便雅悯的基比亚的点上，但不主张它就在城里，因为士20:31、32把它与城分开。5公里半径也是我们设定的。'
 coord_note: 'Sin punto: jw.org no nombra ningún sitio; solo dice que estaba cerca de Guibeá.'
 summary: Lugar próximo a Guibeá donde formó el grueso del ejército de Israel en la tercera batalla contra Benjamín, mientras
   otra parte esperaba emboscada. Se desconoce dónde estaba.
@@ -37,9 +44,15 @@ links:
 - title: 'Perspicacia: «Baal-tamar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal-tamar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴力他玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8A%9B%E5%A1%94%E7%8E%9B/'
 - title: Jueces 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/20/
   type: bible
+  zh:
+    title: '士师记 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/20/'
 checked_on: '2026-10-02'
 status: verified
 history:
@@ -47,3 +60,12 @@ history:
   change: 'Pierde el punto de OpenBible (31.831498, 35.241283), Ras et-Tawil: jw.org no nombra ese sitio y da la ubicación
     por incierta. Queda como candidato lo que sí dice: cerca de Guibeá.'
   source: it-baal-tamar
+  zh:
+    change: '去掉OpenBible的地点（31.831498, 35.241283），拉斯塔维尔：jw.org没有提到该地点，并称位置不确定。保留其确实所说的内容作为候选：在基比亚附近。'
+zh:
+  name: '巴力他玛'
+  summary: '基比亚附近的一个地方，以色列军队在第三次攻打便雅悯时主力在那里列阵，另一部分人则设伏。地点不明。'
+  reason: '《洞悉圣经》“巴力他玛”；士20:33。没有地点：只有基比亚周围的一个候选区域。'
+  coord_note: '没有地点：jw.org没有提到任何具体地点；只说它在基比亚附近。'
+  checked_on: '2026-11-25'
+  status: pending

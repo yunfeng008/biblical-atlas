@@ -35,16 +35,32 @@ links:
 - title: 'Perspicacia: «Salomón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salom%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“所罗门”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%80%E7%BD%97%E9%97%A8/
 - title: 1 Reyes 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/6/
   type: bible
+  zh:
+    title: 列王纪上 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/6/
 search: construcción del templo de Salomón
 history:
 - date: '2026-09-30'
   change: 'Se añade el día: 2Cr 3:2 pone el comienzo el día dos del segundo mes (ziv, iyar).'
   source: 2-cronicas-3
+  zh:
+    change: 再加上日子：代下3:2说开工在第二个月（西弗月，以珥月）的第二天。
 narrative_order:
   series: 1-reyes
   order: 6001
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 开始建造圣殿
+  summary: 在位第四年的西弗月，所罗门在摩利亚山上动工建造圣殿，石头已按尺寸凿好。
+  reason: 研究3（第8段）把开工定在1034年四五月；《洞悉圣经》“所罗门”第12段。西弗是第二个月，即日历上的以珥月。
+  search: 所罗门圣殿建造
+  checked_on: '2026-11-25'
+  status: pending

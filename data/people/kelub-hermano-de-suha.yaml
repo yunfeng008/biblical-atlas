@@ -3,6 +3,8 @@ id: kelub-hermano-de-suha
 name: Kelub
 names:
 - name: Kelub
+  zh:
+    name: 基绿
 perspicacia: 1200000933#1
 disambiguation: Kelub hermano de Suha (núm. 1 de Perspicacia); no el padre de Ezrí, que cuidaba los campos en días de David.
 summary: Judaíta, hermano de Suha y padre de Mehir. Varias versiones antiguas leen Caleb en vez de Kelub.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Kelub»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kelub/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基录”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%BD%95/
 relations:
 - type: kin
   person: suha
@@ -25,7 +30,17 @@ relations:
   reason: '1Cr 4:11: Kelub, el hermano de Suha.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:11：基绿，书哈的兄弟。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - kelub-padre-de-ezri
+
+zh:
+  name: 基绿
+  disambiguation: 书哈的兄弟基绿（《洞悉圣经》第1条）；不是大卫时代看管田地的以斯利的父亲。
+  summary: 犹大人，书哈的兄弟，米黑的父亲。几个古译本读作迦勒，不读基绿。
+  reason: 《洞悉圣经》“基录”；代上4:11。
+  checked_on: '2026-11-27'
+  status: pending

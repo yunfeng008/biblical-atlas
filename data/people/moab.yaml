@@ -3,6 +3,8 @@ id: moab
 name: Moab
 names:
 - name: Moab
+  zh:
+    name: 摩押
 disambiguation: Moab, el hijo de Lot; no el territorio de Moab, que tomó el nombre de sus descendientes.
 perspicacia: '1200003097'
 summary: Hijo de Lot y de la mayor de sus hijas, nacido cuando vivían en una cueva de los montes tras dejar Zóar. Es el antepasado
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Moab, moabitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Moab-moabitas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“摩押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E6%8A%BC/
 - title: Génesis 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/19/
   type: bible
+  zh:
+    title: 创世记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/19/
 relations:
 - type: kin
   person: lot
@@ -29,6 +37,8 @@ relations:
   reason: 'Gé 19:36, 37: la hija mayor de Lot lo concibió de su propio padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创19:36、37：罗得的大女儿从自己的父亲怀上了他。
 - type: kin
   person: ben-ammi
   word: brother
@@ -39,5 +49,15 @@ relations:
   reason: 'Gé 19:37, 38: los dos son hijos de Lot. Perspicacia «Ben-ammí» los llama medio hermanos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创19:37、38：两兄弟都是罗得的儿子。《洞悉圣经》“便亚米”称他们为同父异母的兄弟。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 罗得的儿子摩押；不是摩押地区，那地区以他的后代命名。
+  name: 摩押
+  reason: 《洞悉圣经》“摩押、摩押人”第1条；创19:30-37。
+  summary: 罗得和他的大女儿的儿子，出生在他们离开琐珥后住在山上的洞里。他是摩押人的祖先。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jahzera
 name: Jahzerá
 names:
 - name: Jahzerá
+  zh:
+    name: 雅西拉
 perspicacia: '1200002301'
 summary: Sacerdote; un descendiente suyo residió en Jerusalén tras el destierro. Perspicacia ve posible que sea el Ahzai de
   la lista de Nehemías.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jahzerá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jahzer%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅希细拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%B8%8C%E7%BB%86%E6%8B%89/
 relations:
 - type: kin
   person: mesulam-hijo-de-mesilemit
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 9:12: Jahzerá, hijo de Mesulam.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:12：雅西拉是米书兰的儿子。
 - type: holds_office
   office: priest
   inferred: true
@@ -34,5 +41,14 @@ relations:
   reason: Perspicacia «Jahzerá» lo llama sacerdote; 1Cr 9:12.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“雅西拉”称他为祭司；代上9:12。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 雅西拉
+  reason: 《洞悉圣经》“雅西拉”；代上9:12。
+  summary: 祭司；他的一个后裔在流亡后住在耶路撒冷。《洞悉圣经》认为他可能就是尼希米名单里的亚筛。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: guersom-hijo-de-moises
 name: Guersom
 names:
 - name: Guersom
+  zh:
+    name: 革舜
 perspicacia: 1200001662#2
 disambiguation: Guersom, primogénito de Moisés; no Guersón, hijo de Leví, llamado también Guersom, ni el Guersom que volvió
   de Babilonia con Esdras.
@@ -24,12 +26,21 @@ links:
 - title: 'Perspicacia: «Guersom»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guersom/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“革舜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%A9%E8%88%9C/
 - title: Éxodo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/2/
   type: bible
+  zh:
+    title: 出埃及记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/2/
 - title: Éxodo 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/18/
   type: bible
+  zh:
+    title: 出埃及记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/18/
 relations:
 - type: kin
   person: moises
@@ -44,6 +55,8 @@ relations:
   reason: 'Éx 2:22: Moisés le puso el nombre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出2:22：摩西给他起了这个名字。
 - type: kin
   person: zipora
   word: mother
@@ -55,6 +68,8 @@ relations:
   reason: 'Éx 2:21, 22: lo dio a luz Ziporá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出2:21、22：西坡拉生了他。
 - type: born_in
   place: madian
   inferred: false
@@ -65,6 +80,8 @@ relations:
   reason: 'Perspicacia «Guersom», núm. 2: nació en Madián (Éx 2:22).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“革舜”第2条：他生在米甸（出2:22）。
 - type: kin
   person: eliezer-hijo-de-moises
   word: brother
@@ -78,5 +95,15 @@ relations:
   reason: 'Perspicacia «Ziporá»: los dos hijos de Moisés eran Guersom y Eliezer; Éx 4:20 los lleva a Egipto.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西坡拉”：摩西的两个儿子是革舜和以利以谢；出4:20把他们带去埃及。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 摩西的长子革舜；不是利未的儿子革顺（也叫革舜），也不是随以斯拉从巴比伦回来的革舜。
+  name: 革舜
+  reason: 《洞悉圣经》“革舜”第2条；出2:21、22及注释；出18:2-6。
+  summary: 摩西的长子，是西坡拉在父亲住在米甸时生的。他的名字提醒人，摩西在那里是寄居的。出埃及后，叶忒罗把他和母亲、兄弟一起带到营地。
+  checked_on: '2026-11-27'
+  status: pending

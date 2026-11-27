@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 746 y 716 a.e.c. (tiempo narrativo: durante el reinado de Ezequías)'
+  zh:
+    text: '公元前746–716年之间（叙事时间：在希西家在位期间）'
 narrative_order:
   series: 2-cronicas
   order: 32027
@@ -31,3 +33,10 @@ sources:
 - it-ezequias
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '希西家的财富和荣耀'
+  summary: '上帝赐给希西家许多财物。他为金银财宝、珠宝、香料、盾牌和其他宝物建造库房，为收成建造粮仓和酒窖，为牲畜建造棚圈和羊圈，又得了城市和许多牲畜。'
+  reason: '代下32:27-29没有给年份：涵盖整个统治期，公元前746至716年（附录A6-B表）。《洞悉圣经》“希西家”提到，他把这些宝物给巴比伦的使者看了。'
+  checked_on: '2026-11-25'
+  status: pending

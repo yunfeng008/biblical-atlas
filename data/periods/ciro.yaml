@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 539-530 a.e.c.
+  zh:
+    text: '公元前539–530年'
 places:
 - babilonia
 - persia
@@ -24,3 +26,10 @@ sources:
 search: Ciro
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '居鲁士，波斯王兼巴比伦王'
+  summary: '从攻取巴比伦到他在一次战役中去世。按巴比伦的惯例，他统治巴比伦的第一年，即颁布诏令的那一年，应为公元前538年尼散月到公元前537年尼散月。'
+  reason: '《洞悉圣经》“居鲁士”条“居鲁士的诏令……”一节和“去世与预言意义”一节；“波斯、波斯人”条。'
+  search: '居鲁士'
+  checked_on: '2026-11-27'
+  status: pending

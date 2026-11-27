@@ -3,6 +3,8 @@ id: mahli-hijo-de-merari
 name: Mahlí
 names:
 - name: Mahlí
+  zh:
+    name: 抹利
 perspicacia: 1200002850#1
 disambiguation: Mahlí hijo de Merarí; no su sobrino, el hijo de Musí, que se llama igual.
 summary: Levita de la rama de Merarí, su padre, y hermano de Musí. Tuvo por hijos a Eleazar y Quis, y de él toma el nombre
@@ -19,9 +21,15 @@ links:
 - title: 'Perspicacia: «Mahlí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mahl%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“抹利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%B9%E5%88%A9/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: merari
@@ -37,6 +45,8 @@ relations:
   reason: 'Éx 6:19: hijo de Merarí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:19：米拉利的儿子。
 - type: kin
   person: musi
   word: brother
@@ -51,7 +61,17 @@ relations:
   reason: 'Éx 6:19: Musí es el otro hijo de Merarí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:19：母示是米拉利的另一个儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - mahli-hijo-de-musi
+
+zh:
+  disambiguation: 米拉利的儿子抹利；不是他的侄子、母示的儿子，同名的抹利。
+  name: 抹利
+  reason: 《洞悉圣经》“抹利”第1条；出6:19。
+  summary: 利未人，属父亲米拉利一系，是母示的兄弟。他的儿子是以利亚撒和基士，利未人的抹利家族就以他命名。
+  checked_on: '2026-11-27'
+  status: pending

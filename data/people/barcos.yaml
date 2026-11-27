@@ -3,7 +3,11 @@ id: barcos
 name: Barcos
 names:
 - name: Barcos
+  zh:
+    name: 巴柯
 - name: Barqos
+  zh:
+    name: 巴柯
 perspicacia: '1200000564'
 summary: Sus descendientes, siervos del templo o netineos, se cuentan entre los que volvieron de Babilonia en 537 a.e.c.
 reason: Perspicacia «Barqos»; Esd 2:53.
@@ -15,5 +19,15 @@ links:
 - title: 'Perspicacia: «Barqos»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Barqos/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴哥斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%93%A5%E6%96%AF/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 巴柯
+  reason: 《洞悉圣经》“巴柯”；拉2:53。
+  summary: 他的后代是圣殿的仆人（尼提宁人），算在公元前537年从巴比伦归回的人当中。
+  checked_on: '2026-11-27'
+  status: pending

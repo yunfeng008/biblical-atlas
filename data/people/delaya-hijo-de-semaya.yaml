@@ -3,6 +3,8 @@ id: delaya-hijo-de-semaya
 name: Delayá
 names:
 - name: Delayá
+  zh:
+    name: 第莱雅
 perspicacia: 1200001148#2
 summary: Príncipe de la corte de Jehoiaquim, hijo de Semaya. Oyó a Baruc leer el rollo, ayudó a llevar sus palabras al rey
   y le rogó, sin éxito, que no lo quemara.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Delayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Delay%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“第莱雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%AC%AC%E8%8E%B1%E9%9B%85/
 - title: Jeremías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/36/
   type: bible
+  zh:
+    title: 耶利米书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/36/
 relations:
 - type: kin
   person: semaya-padre-de-delaya
@@ -29,6 +37,8 @@ relations:
   reason: Jer 36:12 lo llama Delayá hijo de Semaya.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶36:12称他为示玛雅的儿子第莱雅。
 - type: tie
   person: jehoiaquim
   word: master
@@ -40,6 +50,8 @@ relations:
     núm. 2, lo pone en su corte.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶36:12、25：他是聚集在王宫里的王侯之一，向约雅敬恳求；《洞悉圣经》“第莱雅”第2条把他放在他的朝中。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -49,3 +61,11 @@ distinct_from:
 - delaya-hijo-de-mehetabel
 disambiguation: El príncipe de Jehoiaquim que oyó leer el rollo (Jer 36:12); no el Delayá del turno sacerdotal de David ni
   el hijo de Elioenai de 1 Crónicas.
+
+zh:
+  disambiguation: 听见读卷书的约雅敬的王侯（耶36:12）；不是大卫的祭司班第莱雅，也不是代上3章以利约乃的儿子第莱雅。
+  name: 第莱雅
+  reason: 《洞悉圣经》“第莱雅”第2条；耶36:12、25。
+  summary: 约雅敬朝中的王侯，示玛雅的儿子。他听见巴录读那卷书，帮助把书上的话带给王，又求王不要烧掉，没有成功。
+  checked_on: '2026-11-27'
+  status: pending

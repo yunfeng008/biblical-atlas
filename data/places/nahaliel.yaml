@@ -4,6 +4,9 @@ name: Nahaliel
 names:
 - name: Nahaliel
   note: Significa torrente de Dios.
+  zh:
+    name: 拿哈列
+    note: 意思是神的溪谷。
 type: valley
 lat: null
 lon: null
@@ -24,6 +27,9 @@ candidates:
   reason: Uno de los dos uadis que Perspicacia vincula con Nahaliel. Punto de la primera identificación de OpenBible.
   coord_source: openbible:a8dafd6
   coord_url: https://www.openbible.info/geo/ancient/a8dafd6/nahaliel
+  zh:
+    name: 扎卡·马因河谷，在亚嫩河以北约19公里
+    reason: 《洞悉圣经》跟拿哈列联系起来的两条河谷之一。OpenBible 的第一个定点的点。
 - name: Wadi al-Wala, afluente del Arnón
   geometry:
     type: point
@@ -37,6 +43,9 @@ candidates:
   reason: El otro uadi que propone Perspicacia. Punto de la segunda identificación de OpenBible.
   coord_source: openbible:a8dafd6
   coord_url: https://www.openbible.info/geo/ancient/a8dafd6/nahaliel
+  zh:
+    name: 瓦拉河谷，亚嫩河的支流
+    reason: 《洞悉圣经》提议的另一条河谷。OpenBible 的第二个定点的点。
 summary: Campamento de Israel entre Mataná y Bamot, poco antes de la batalla contra Sehón. Estaba en un valle torrencial cercano
   al Arnón.
 reason: 'Perspicacia «Nahaliel»; Nú 21:19. Perspicacia duda entre dos uadis: dos candidatos, sin punto. OpenBible: solo los puntos.'
@@ -48,8 +57,20 @@ links:
 - title: 'Perspicacia: «Nahaliel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nahaliel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿哈列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%93%88%E5%88%97/
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: 民数记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 拿哈列
+  reason: 《洞悉圣经》“拿哈列”；民21:19。《洞悉圣经》在两条河谷之间犹豫：两个候选地点，没有点。OpenBible：只有这些点。
+  summary: 以色列在玛他拿和巴末之间的营地，在跟西宏开战前不久。它在亚嫩河附近的一条急流谷里。
+  checked_on: '2026-11-25'
+  status: pending

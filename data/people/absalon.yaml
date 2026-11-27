@@ -3,8 +3,13 @@ id: absalon
 name: Absalón
 names:
 - name: Absalón
+  zh:
+    name: 押沙龙
 - name: Abisalom
   note: Forma del nombre en 1 Reyes 15:2 y 10, según Perspicacia.
+  zh:
+    name: 押沙龙
+    note: 王上15:2、10用的这个名字形式，据《洞悉圣经》。
 perspicacia: '1200000063'
 summary: Tercer hijo de David, nacido en Hebrón de Maacá. Mató a su medio hermano Amnón por violar a Tamar, se sublevó después
   contra su padre y murió a manos de Joab en el bosque de Efraín.
@@ -24,6 +29,9 @@ links:
 - title: 'Perspicacia: «Absalón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Absal%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“押沙龙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E6%B2%99%E9%BE%99/
 relations:
 - type: kin
   person: david
@@ -39,6 +47,8 @@ relations:
   reason: El encabezamiento de Sal 3 lo llama hijo de David; 2Sa 3:3 lo pone entre los hijos nacidos en Hebrón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 诗3的题注称他为大卫的儿子；撒下3:3把他列在大卫在希伯仑生的儿子当中。
 - type: born_in
   place: hebron
   inferred: false
@@ -49,6 +59,8 @@ relations:
   reason: 'Perspicacia «Absalón», párr. 1: fue el tercero de los hijos que David tuvo en Hebrón (2Sa 3:2, 3).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“押沙龙”第1段：他是大卫在希伯仑生的儿子中的第三个（撒下3:2、3）。
 - type: kin
   person: maaca-hija-de-talmai
   word: mother
@@ -60,6 +72,8 @@ relations:
   reason: '2Sa 3:3: hijo de Maacá, hija de Talmái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:3：玛迦的儿子，她是达买的女儿。
 - type: kin
   person: talmai-hijo-de-amihud
   word: grandfather
@@ -73,6 +87,8 @@ relations:
   reason: '2Sa 3:3: su madre era hija de Talmái; Perspicacia «Talmai», núm. 2, lo llama su abuelo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:3：他母亲是达买的女儿；《洞悉圣经》“达买”第2条称达买为他的外祖父。
 - type: kin
   person: tamar-hija-de-david
   word: sister
@@ -84,6 +100,8 @@ relations:
   reason: '2Sa 13:1, 4, 20, 22: Tamar era su hermana. Perspicacia «Tamar», núm. 2, la da por hermana de padre y madre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下13:1、4、20、22：他玛是他的姐妹。《洞悉圣经》“他玛”第2条说她是同父同母的姐妹。
 - type: kin
   person: amnon-hijo-de-david
   word: half_brother
@@ -94,6 +112,8 @@ relations:
   reason: '2Sa 13:4, 20, 26: los dos se llaman hermanos. Perspicacia «Amnón», núm. 1, los da por medio hermanos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下13:4、20、26：两人互称兄弟。《洞悉圣经》“暗嫩”第1条说他们是同父异母的兄弟。
 - type: lived_in
   place: guesur
   inferred: false
@@ -106,6 +126,8 @@ relations:
   reason: '2Sa 13:37, 38: huyó a Guesur y se quedó allí tres años; 14:23, 32: Joab lo trae de allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下13:37、38：他逃到基述，在那里住了三年；14:23、32：约押把他从那里带回来。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -115,6 +137,8 @@ relations:
   reason: '2Sa 14:23, 24, 28: Joab lo trae a Jerusalén, donde vive dos años en su casa sin ver al rey.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下14:23、24、28：约押把他带回耶路撒冷，他在自己家里住了两年，没有见王。
 - type: tie
   person: ahitofel
   word: adviser
@@ -126,6 +150,8 @@ relations:
   inferred: false
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下16:20-23：押沙龙向亚希多弗求问计谋并照着做了，大卫以前也是这样。
 - type: tie
   person: husai
   word: adviser
@@ -136,6 +162,8 @@ relations:
   reason: '2Sa 17:5-14: Absalón le pide consejo y lo sigue, aunque Husái trabajaba para David (Perspicacia «Husai»).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下17:5-14：押沙龙向他求问计谋并照着做了，虽然户筛是为大卫做事的（《洞悉圣经》“户筛”）。
 - type: kin
   person: amasa-hijo-de-itra
   word: cousin
@@ -147,6 +175,8 @@ relations:
     Absalón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下17:25：他立亚玛撒为元帅，亚玛撒是大卫一位姐妹的儿子；《洞悉圣经》“亚玛撒”第1条称他为押沙龙的表兄弟。
 - type: died_in
   place: bosque-de-efrain
   inferred: false
@@ -156,5 +186,14 @@ relations:
   reason: '2Sa 18:9-17: Joab y sus escuderos lo matan en el bosque de Efraín, y allí lo echan a un hoyo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下18:9-17：约押和他的随从在以法莲树林里杀了他，把他丢进一个大坑里。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 押沙龙
+  reason: 《洞悉圣经》“押沙龙”第1、3、4段以及关于叛乱和他死亡的部分；诗3的题注。
+  summary: 大卫的第三个儿子，在希伯仑由玛迦所生。他因暗嫩强奸他玛而杀了同父异母的哥哥，后来反叛父亲，在以法莲树林里死于约押之手。
+  checked_on: '2026-11-27'
+  status: pending

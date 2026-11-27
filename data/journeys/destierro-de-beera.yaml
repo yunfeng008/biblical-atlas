@@ -12,6 +12,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+  zh:
+    text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死之前）'
 companions: []
 summary: Tiglat-Piléser III destierra de Galaad a Rubén, Gad y media Manasés, y los asienta en Halá, Habor, Hará y junto al
   río Gozán. Entre ellos va Beerá, jefe de los rubenitas.
@@ -44,6 +46,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死之前）'
   note: Salida. Las tres tribus vivían al este del Jordán, en Galaad y Basán; Beerá, de Rubén, va con ellas.
   reason: 2Re 15:29 hace que Tiglat-Piléser tome Galaad y se lleve a su gente; Perspicacia «Tiglat-piléser III» lo une a 1Cr
     5:26. Suceso tiglat-pileser-deporta-al-norte-de-israel.
@@ -55,6 +59,9 @@ stops:
   - it-beerah
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '出发地。三个支派住在约旦河东的基列和巴珊；流便人比拉和他们一起去。'
+    reason: '王下15:29说提革拉比列色攻取基列，把那里的人掳走；《洞悉圣经》“提革拉比列色三世”条把它和代上5:26连起来。事件见“提革拉比列色三世攻取以色列北部，把居民掳走”。'
 - order: 2
   place: hala
   branches_from: 1
@@ -67,6 +74,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死之前）'
   note: 'Destinos de todo el destierro, no las etapas de una ruta. Perspicacia no sabe dónde estaba.'
   reason: 1Cr 5:26 nombra Halá como destino de las tribus del este. Suceso tiglat-pileser-deporta-al-norte-de-israel. Se llega desde Galaad a la vez que a los otros destinos, porque el texto los enumera sin ruta.
   sources:
@@ -74,6 +83,9 @@ stops:
   - it-halah
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '这些是整个被掳群体的目的地，不是行程中的各站。《洞悉圣经》不知道它在哪里。'
+    reason: '代上5:26把哈腊列为东边支派的目的地。事件见“提革拉比列色三世攻取以色列北部，把居民掳走”。从基列到各目的地是同时到达的，因为经文只列出地名，没有路线。'
 - order: 3
   place: habor
   branches_from: 1
@@ -86,6 +98,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死之前）'
   note: null
   reason: 1Cr 5:26 nombra Habor como destino de las tribus del este. Suceso tiglat-pileser-deporta-al-norte-de-israel. Se llega desde Galaad a la vez que a los otros destinos, porque el texto los enumera sin ruta.
   sources:
@@ -93,6 +107,8 @@ stops:
   - it-habor
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    reason: '代上5:26把哈博列为东边支派的目的地。事件见“提革拉比列色三世攻取以色列北部，把居民掳走”。从基列到各目的地是同时到达的，因为经文只列出地名，没有路线。'
 - order: 4
   place: hara
   branches_from: 1
@@ -105,6 +121,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死之前）'
   note: Sin punto en el mapa; quizá los montes de los medos.
   reason: 1Cr 5:26 nombra Hará entre Habor y el río Gozán como destino de las tribus del este. Suceso tiglat-pileser-deporta-al-norte-de-israel. Se llega desde Galaad a la vez que a los otros destinos, porque el texto los enumera sin ruta.
   sources:
@@ -112,6 +130,9 @@ stops:
   - it-hara
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '地图上没有标出；可能在米底亚的山区。'
+    reason: '代上5:26把哈拉列在哈博和歌珊河之间，作为东边支派的目的地。事件见“提革拉比列色三世攻取以色列北部，把居民掳走”。从基列到各目的地是同时到达的，因为经文只列出地名，没有路线。'
 - order: 5
   place: rio-gozan
   branches_from: 1
@@ -124,6 +145,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死之前）'
   note: El río Gozán.
   reason: 1Cr 5:26 nombra el río Gozán como destino de las tribus del este. Suceso tiglat-pileser-deporta-al-norte-de-israel. Se llega desde Galaad a la vez que a los otros destinos, porque el texto los enumera sin ruta.
   sources:
@@ -131,3 +154,13 @@ stops:
   - it-gozan
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '歌珊河。'
+    reason: '代上5:26把歌珊河列为东边支派的目的地。事件见“提革拉比列色三世攻取以色列北部，把居民掳走”。从基列到各目的地是同时到达的，因为经文只列出地名，没有路线。'
+zh:
+  name: '东边支派被掳'
+  group: '被掳的流便人、迦得人和半个玛拿西支派'
+  summary: '提革拉比列色三世把流便、迦得和半个玛拿西从基列掳走，安置在哈腊、哈博、哈拉和歌珊河边。流便人的首领比拉也在其中。'
+  reason: '代上5:6、26和王下15:29；《洞悉圣经》“提革拉比列色三世”条和“撒玛利亚”条。这次被掳的是三个支派，不只是比拉。日期见“提革拉比列色三世攻取以色列北部，把居民掳走”事件。'
+  checked_on: '2026-11-25'
+  status: pending

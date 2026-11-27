@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Principios de 33 e.c., antes de la llegada a Betania
+  zh:
+    text: '公元33年初，来到伯大尼之前'
 places:
 - galilea
 - region-de-samaria
@@ -35,9 +37,21 @@ history:
   change: La razón atribuía el año 33 a la tabla A7-F, que solo da «después de la Dedicación del 32». El año sale de jy cap.
     92; A7-G da el límite de Betania.
   source: lucas-17
+  zh:
+    change: '原因原来把33年归于附录A7-F的表格，它只说“32年修殿节之后”。年份出自《耶稣》第92章；附录A7-G给出伯大尼这个界限。'
 - date: '2026-09-29'
   change: La nota de Lu 17:11 no decide si la aldea era de Samaria o de Galilea, así que el suceso ya no pone a Jesús en Galilea.
   source: lucas-17
+  zh:
+    change: '路17:11的学习注释没有确定那个村子属于撒玛利亚还是加利利，所以这件事不再把耶稣定位在加利利。'
 present: []
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '医治十个麻风病人；王国怎样来临'
+  summary: '在撒玛利亚和加利利交界的地方，他医治了十个麻风病人，只有一个撒玛利亚人回来感谢他。他解释说，王国的来临不会有看得见的预兆。'
+  reason: '附录A7-F：32年修殿节之后，撒玛利亚和加利利；附录A7-G：伯大尼之前。33年：《耶稣》第92章。路17:11的学习注释没有确定那个村子属于哪一边：不定位任何人。'
+  search: '医治十个麻风病人'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: elzabad-hijo-de-semaya
 name: Elzabad
 names:
 - name: Elzabad
+  zh:
+    name: 以利萨巴
 perspicacia: 1200001346#2
 disambiguation: El hijo de Semaya, portero (1Cr 26:7); no Elzabad el gadita que se unió a David (Perspicacia «Elzabad», núm.
   1 y 2).
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Elzabad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elzabad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利萨巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E8%90%A8%E5%B7%B4/
 relations:
 - type: kin
   person: semaya-hijo-de-obed-edom
@@ -26,6 +31,8 @@ relations:
   reason: 1Cr 26:7 lo cuenta entre los hijos de Semaya.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:7把他算在示玛雅的儿子当中。
 - type: kin
   person: elihu-portero
   word: brother
@@ -35,6 +42,8 @@ relations:
   reason: '1Cr 26:7: Elihú y Semakías eran hermanos de Elzabad.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:7：以利户和示玛迦是以利萨巴的兄弟。
 - type: kin
   person: semakias
   word: brother
@@ -44,7 +53,17 @@ relations:
   reason: '1Cr 26:7: Elihú y Semakías eran hermanos de Elzabad.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:7：以利户和示玛迦是以利萨巴的兄弟。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - elzabad-el-gadita
+
+zh:
+  disambiguation: 示玛雅的儿子、守门人以利萨巴（代上26:7）；不是归顺大卫的迦得人以利萨巴（《洞悉圣经》“以利萨巴”第1和2条）。
+  name: 以利萨巴
+  reason: 《洞悉圣经》“以利萨巴”第2条；代上26:7。
+  summary: 可拉后裔利未人，俄别以东的孙子（父亲是示玛雅）。他是能干的人，大卫在位时做守门人。
+  checked_on: '2026-11-27'
+  status: pending

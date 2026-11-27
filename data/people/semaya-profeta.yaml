@@ -3,6 +3,8 @@ id: semaya-profeta
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#6
 disambiguation: Semaya, profeta de Jehová en el reinado de Rehoboam (núm. 6 de Perspicacia); no el falso profeta de Nehelam
   ni los demás Semaya.
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 - title: 1 Reyes 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/12/
   type: bible
+  zh:
+    title: 列王纪上 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/12/
 relations:
 - type: holds_office
   office: prophet
@@ -33,6 +41,8 @@ relations:
   reason: 1Re 12:22 lo llama hombre del Dios verdadero, y 2Cr 12:5, el profeta Semaya.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上12:22称他为真神的人，代下12:5称他为先知示玛雅。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -62,3 +72,11 @@ distinct_from:
 - semaya-hijo-de-matanias
 - semaya-musico-de-la-procesion
 - semaya-sacerdote-de-la-inauguracion
+
+zh:
+  disambiguation: 耶和华的先知示玛雅，罗波安在位时（《洞悉圣经》第6条）；不是尼希兰的假先知，也不是其他示玛雅。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第6条；王上12:22-24；代下11:2-4、12:5-15。
+  summary: 罗波安时代的先知。公元前997年他禁止罗波安攻打十个支派，公元前993年示撒入侵犹大时，他宣告耶和华已经离弃了他们。他写了一部那一朝的编年史。
+  checked_on: '2026-11-27'
+  status: pending

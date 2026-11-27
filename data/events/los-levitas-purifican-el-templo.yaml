@@ -11,6 +11,8 @@ date:
   text: del 1 al 16 de nisán de 745 a.e.c.
   detail:
     month: nisan
+  zh:
+    text: '公元前745年尼散月1至16日'
 narrative_order:
   series: 2-cronicas
   order: 29012
@@ -64,3 +66,10 @@ sources:
 - it-azarias
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '祭司和利未人用十六天洁净圣殿'
+  summary: '哥辖、米拉利、革顺、以利撒番、亚萨、希幔和耶杜顿家族的十四位利未人召集他们的弟兄。祭司把不洁之物搬到院子里，利未人扔到汲沦溪。最后他们向希西家汇报。'
+  reason: '代下29:17：他们在正月初一日开始，十六日完成。《洞悉圣经》“示玛雅”第8条和“亚撒利雅”第16条把洁净定在745年，希西家第一年。王只是接到汇报，人不在圣殿里。'
+  checked_on: '2026-11-25'
+  status: pending

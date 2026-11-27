@@ -3,10 +3,18 @@ id: josue-hijo-de-nun
 name: Josué
 names:
 - name: Josué
+  zh:
+    name: 约书亚
 - name: Hosea
   note: Nombre original; Moisés lo llamó Josué (Nú 13:16).
+  zh:
+    name: 何细亚
+    note: 原名；摩西给他起名叫约书亚（民13:16）。
 - name: Jehosúa
   note: Forma larga del nombre.
+  zh:
+    name: 约书亚
+    note: 名字的长形式。
 date:
   from: -1512
   to: -1449
@@ -15,6 +23,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1513-c. 1450 a.e.c.
+  zh:
+    text: 公元前1513–约公元前1450年
 disambiguation: Josué hijo de Nun, sucesor de Moisés, que antes se llamaba Hosea; no Josué (Jesúa), el sumo sacerdote que
   volvió de Babilonia, ni Hosea, el último rey de Israel.
 distinct_from:
@@ -80,9 +90,15 @@ links:
 - title: 'Perspicacia: «Josué»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Josu%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约书亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E4%B9%A6%E4%BA%9A/
 - title: Josué 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/24/
   type: bible
+  zh:
+    title: 约书亚记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/24/
 relations:
 - type: succeeds
   person: moises
@@ -102,6 +118,8 @@ relations:
   checked_on: '2026-09-29'
   office: leader
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约书亚”第2和9段：按神的命令，摩西立他为继承人（申34:9；书1:1、2）。
 - type: tie
   person: moises
   word: master
@@ -116,6 +134,8 @@ relations:
   reason: Éx 24:13 lo llama ayudante de Moisés y lo hace subir con él a la montaña.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出24:13称他为摩西的助手，带他一起上山。
 - type: kin
   person: nun
   word: father
@@ -146,6 +166,8 @@ relations:
   reason: Éx 33:11 lo llama Josué hijo de Nun.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 出33:11称他为嫩的儿子约书亚。
 - type: lived_in
   place: sitim
   inferred: false
@@ -156,6 +178,8 @@ relations:
   reason: 'Jos 2:1: envía a los espías desde Sitim, donde acampaba Israel antes de cruzar el Jordán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书2:1：他从什亭派探子去，那时以色列在过约旦河之前驻扎在那里。
 - type: lived_in
   place: guilgal
   inferred: false
@@ -170,6 +194,8 @@ relations:
     oeste del Jordán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书4:19、20：过了河，约书亚和百姓在吉甲安营，《洞悉圣经》称那里为他们在约旦河西的第一个营地。
 - type: lived_in
   place: timnat-serah
   inferred: false
@@ -181,6 +207,8 @@ relations:
   reason: 'Jos 19:50: reconstruyó la ciudad que había pedido y se quedó a vivir en ella.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书19:50：他重建了自己求得的城，住在那里。
 - type: holds_office
   office: leader
   inferred: false
@@ -191,6 +219,8 @@ relations:
     «Josué» lo describe como caudillo.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 耶和华在会幕里立他为领袖，带领百姓进那地（申31:7、14）。《洞悉圣经》“约书亚”称他为首领。
 - type: kin
   person: efrain
   word: ancestor
@@ -200,10 +230,22 @@ relations:
   reason: '1Cr 7:20-27: la lista de los hijos de Efraín acaba en Josué.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:20-27：以法莲子孙的名单最后列到约书亚。
 perspicacia: 1200002523#1
 history:
 - date: '2026-09-29'
   change: Amaleq es la grafía de Perspicacia; la Traducción del Nuevo Mundo escribe Amalec (Éx 17:8-13).
   source: exodo-17
+  zh:
+    change: 《洞悉圣经》对亚玛力的拼法和新世界译本不同；新世界译本写作亚玛力（出17:8-13）。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约书亚
+  disambiguation: 嫩的儿子约书亚，摩西的继承人，原名何细亚；不是从巴比伦回来的大祭司约书亚（耶书亚），也不是以色列末代王何细亚。
+  summary: 以法莲人，从年轻时就服侍摩西。他率领以色列人打亚玛力人，是两个忠心的探子之一，接续摩西。带领百姓过约旦河，征服迦南。一百一十岁去世。
+  reason: 《洞悉圣经》“约书亚”第1条，第2、3、7、9和19段：公元前1513年他率领人打亚玛力；研究3的表把他的去世定在约公元前1450年。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: horma
 name: Hormá
 names:
 - name: Hormá
+  zh:
+    name: '何珥玛'
 - name: Zefat
   note: Nombre de la ciudad cananea antes de ser destruida (Jue 1:17).
+  zh:
+    name: '洗法'
+    note: '被毁之前这座迦南城市的名字（士1:17）。'
 type: city
 lat: null
 lon: null
@@ -29,6 +34,10 @@ candidates:
     todos quedan a más de 60 km al norte de Cadés.
   note: 'Centro: ʽAin Qedeis, el candidato favorecido de Cadés. Radio de 60 km, la distancia que da Perspicacia.'
   coord_source: calculation
+  zh:
+    name: '在加低斯以北不到60公里处'
+    reason: '被打败的人向加低斯逃跑，追兵一直追到何珥玛。《洞悉圣经》不接受有人建议的地点，因为它们都在加低斯以北60公里以外。'
+    note: '中心：库代斯泉，就是加低斯最受支持的候选地点。60公里半径，就是《洞悉圣经》给的距离。'
 - name: Tel Masos
   geometry:
     type: point
@@ -42,6 +51,9 @@ candidates:
   reason: Es el punto de OpenBible. Está a unos 80 km al norte de ʽAin Qedeis, más lejos de lo que Perspicacia considera posible.
   coord_source: openbible:ada25df
   coord_url: https://www.openbible.info/geo/ancient/ada25df/hormah
+  zh:
+    name: '马索斯遗址'
+    reason: '这是 OpenBible 的点。它在库代斯泉以北约80公里，比《洞悉圣经》认为可能的地方更远。'
 summary: Ciudad del sur, más tarde de Judá y de Simeón. Hasta allí persiguieron amalequitas y cananeos a los israelitas que
   atacaron sin el respaldo de Jehová. No se sabe dónde estaba.
 reason: Perspicacia «Hormá», párr. 1, 2, 3 y 6; Nú 14:45; Jue 1:17; 1Cr 4:30.
@@ -64,11 +76,26 @@ links:
 - title: 'Perspicacia: «Hormá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Horm%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“何珥玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E7%8F%A5%E7%8E%9B/'
 - title: Números 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/14/
   type: bible
+  zh:
+    title: '民数记 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/14/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '何珥玛'
+  summary: '南方的一座城，后来属犹大和西缅。亚玛力人和迦南人一直追赶那些没有耶和华支持就去进攻的以色列人，追到那里。不知道它在哪里。'
+  reason: '《洞悉圣经》“何珥玛”第1、2、3、6段；民14:45；士1:17；代上4:30。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: nahum-profeta
 name: Nahúm
 names:
 - name: Nahúm
+  zh:
+    name: 拿鸿
 date:
   from: -631
   to: -631
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: antes de 632 a.e.c.
+  zh:
+    text: 公元前632年之前
 summary: Profeta elcosita, es decir, de Elqós, que anunció la caída de Nínive. Parece que escribió en Judá, antes de 632 a.e.c.
 reason: Perspicacia «Nahúm», núm. 1; Na 1:1. La Tabla de los libros cierra el libro antes de 632.
 sources:
@@ -25,18 +29,29 @@ links:
 - title: 'Perspicacia: «Nahúm»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nah%C3%BAm/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“那鸿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%82%A3%E9%B8%BF/
 - title: Nahúm 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nah%C3%BAm/1/
   type: bible
+  zh:
+    title: 那鸿书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%82%A3%E9%B8%BF%E4%B9%A6/1/
 - title: 'Perspicacia: «Elqosita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elqosita/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊勒歌斯人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%8B%92%E6%AD%8C%E6%96%AF%E4%BA%BA/
 disambiguation: El profeta que escribió el libro de Nahúm; no Nahúm hijo de Eslí, antepasado de Jesús.
 perspicacia: 1200003172#1
 history:
 - date: '2026-09-29'
   change: El gentilicio pasa a la grafía de la TNM, «elcosita» (Na 1:1); «elqosita» es la de Perspicacia.
   source: nahum-1
+  zh:
+    change: 外号改用新世界译本的拼写“伊勒歌斯人”（鸿1:1）；《洞悉圣经》的拼写是“伊勒歌斯人”。
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
@@ -52,6 +67,8 @@ relations:
   reason: Na 1:1 lo llama el elcosita; Perspicacia entiende que vivía en Elqós.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 鸿1:1称他为伊勒歌斯人；《洞悉圣经》认为他住在伊勒歌斯。
 - type: lived_in
   place: juda
   inferred: true
@@ -63,4 +80,14 @@ relations:
   reason: La Atalaya de 2007 lo llama profeta de Judá. Perspicacia y «Toda Escritura» solo lo dan como probable, por el mensaje
     a Judá de Na 1:15.
   checked_on: '2026-09-29'
+  status: pending
+  zh:
+    reason: 《守望台》2007年称他为犹大的先知。《洞悉圣经》和《圣经全书》只说很可能，因为鸿1:15有给犹大的信息。
+
+zh:
+  disambiguation: 写拿鸿书的先知；不是以斯利的儿子拿鸿、耶稣的祖先。
+  name: 拿鸿
+  reason: 《洞悉圣经》“拿鸿”第1条；鸿1:1。书卷表把这本书的写作时间定在公元前632年之前。
+  summary: 伊勒歌斯的先知，就是伊勒歌斯人，他宣告尼尼微的倾覆。看来他在犹大写作，时间在公元前632年之前。
+  checked_on: '2026-11-27'
   status: pending

@@ -11,6 +11,8 @@ date:
   text: otoño de 29 e.c.
   detail:
     season: autumn
+  zh:
+    text: '公元29年秋天'
 narrative_order:
   series: a7
   order: 12
@@ -41,5 +43,14 @@ history:
 - date: '2026-09-29'
   change: El desierto de Judá tiene ya ficha propia; se añaden Jerusalén (Mt 4:5) y Satanás, que tienta a Jesús.
   source: mateo-4
+  zh:
+    change: '犹太旷野已有自己的档案；加上耶路撒冷（太4:5）和引诱耶稣的撒但。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '魔鬼试探耶稣'
+  summary: '受洗之后，耶稣在犹太旷野四十天没有吃东西。魔鬼三次试探他，他每次都用圣经回答。'
+  reason: '附录A7-B第2行：约公元29年10月，犹太旷野。这张卡没有地点，所以犹太排第一。太4:5还把他带到圣殿的最高处，在耶路撒冷。'
+  checked_on: '2026-11-25'
+  status: pending

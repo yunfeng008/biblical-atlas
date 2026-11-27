@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 44 e.c.
+  zh:
+    text: '公元44年'
 companions: []
 summary: Tras la fuga de Pedro, Herodes manda castigar a los guardias y baja de Judea a Cesarea. Allí recibe a los de Tiro
   y Sidón, se deja aclamar como a un dios y muere.
@@ -35,6 +37,8 @@ stops:
     type: anchored
     chronology: tnm
     text: Pascua de 44 e.c.
+    zh:
+      text: '公元44年逾越节'
     detail:
       month: nisan
   note: El texto dice que baja de Judea; lo anterior pasa en Jerusalén.
@@ -45,6 +49,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文说他从犹太下来；前面的事发生在耶路撒冷。'
+    reason: '徒12:3-19：逾越节期间，他在耶路撒冷，彼得在监里。日期见“彼得从监里获释”和“希律惩罚看守”事件。'
 - order: 2
   place: cesarea
   reference: Hch 12:19-23
@@ -56,6 +63,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 44 e.c.
+    zh:
+      text: '公元44年'
   note: Muere allí.
   reason: 'Hch 12:19: baja de Judea a Cesarea y se queda un tiempo. Lugar y fecha del suceso muerte-de-herodes-agripa-i.'
   sources:
@@ -64,3 +73,12 @@ stops:
   - it-blasto
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他死在那里。'
+    reason: '徒12:19：他从犹太下到该撒利亚，住了一段时间。地点和日期见“亚基帕一世之死”事件。'
+zh:
+  name: '希律·亚基帕一世下该撒利亚'
+  summary: '彼得逃走后，希律下令惩罚看守，从犹太下到该撒利亚。他在那里接见推罗和西顿的人，让人把他当作神来欢呼，就死了。'
+  reason: '徒12:19给出这次转移。日期见“彼得从监里获释”“希律惩罚看守”和“亚基帕一世之死”事件，依据研究3。'
+  checked_on: '2026-11-25'
+  status: pending

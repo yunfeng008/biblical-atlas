@@ -3,8 +3,13 @@ id: anac
 name: Anac
 names:
 - name: Anac
+  zh:
+    name: 亚衲
 - name: Anaq
   note: Grafía de Perspicacia; quizá significa «de cuello largo», por su estatura.
+  zh:
+    name: 亚衲
+    note: 《洞悉圣经》的拼写；这个名字也许意思是“脖子长”，指他身材高大。
 perspicacia: '1200000260'
 summary: Hijo de Arbá según Jos 15:13. De él toman nombre los anaquim, pueblo de gran estatura del que eran Sesái, Ahimán
   y Talmái. Perspicacia no descarta que sea solo el nombre de la tribu.
@@ -21,12 +26,21 @@ links:
 - title: 'Perspicacia: «Anaq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Anaq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚纳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%BA%B3/
 - title: 'Perspicacia: «Arbá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arb%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚巴2”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B7%B42/
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: 约书亚记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/
 relations:
 - type: kin
   person: arba
@@ -40,5 +54,17 @@ relations:
   reason: 'Jos 15:13: Arbá era el padre de Anac.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书15:13：亚巴是亚衲的父亲。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 亚衲
+  not_claimed:
+  - 我们不说亚衲是一个具体的人：《洞悉圣经》没有定论，说这个名字可能只指部落。
+  - 《洞悉圣经》没有定论，说亚衲是人还是只是一个部落的名字；我们按经文的说法，称他为亚巴的儿子。
+  reason: 《洞悉圣经》“亚衲”和“亚巴”；书15:13、14。
+  summary: 按书15:13，他是亚巴的儿子。亚衲人因他得名，是身材高大的人，西筛、亚希幔和达买都属这一族。《洞悉圣经》不排除这只是部落的名字。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: cabon
 name: Cabón
 names:
 - name: Cabón
+  zh:
+    name: 加本
 type: city
 lat: null
 lon: null
@@ -23,6 +25,9 @@ candidates:
   reason: Por la lectura «Kjabrá» de la Septuaginta, algunos la ponen aquí, unos 5 km al estesureste de Lakís.
   coord_source: openbible:a7ed00e
   coord_url: https://www.openbible.info/geo/ancient/a7ed00e/cabbon
+  zh:
+    name: 希伯拉废墟
+    reason: 根据七十士译本“基亚布拉”的读法，有人把它放在这里，在拉吉东南偏东约5公里。
 summary: Ciudad de Judá en la Sefelá. Por la Septuaginta algunos la ponen en Khirbet Hibra, cerca de Lakís; otros, por el
   nombre hebreo, en Al-Qubeiba, al suroeste de Beit Jibrin.
 reason: Perspicacia «Cabón»; Jos 15:40. Perspicacia no elige, y OpenBible no recoge Al-Qubeiba.
@@ -34,5 +39,15 @@ links:
 - title: 'Perspicacia: «Cabón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cab%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦本”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E6%9C%AC/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 加本
+  summary: 犹大在示非拉的一座城。有人根据七十士译本把它放在希伯拉废墟，靠近拉吉；也有人根据希伯来名字把它放在古贝巴，在伯吉布林西南。
+  reason: 《洞悉圣经》“迦本”；书15:40。《洞悉圣经》没有选，OpenBible 也没有收录古贝巴。
+  checked_on: '2026-11-25'
+  status: pending

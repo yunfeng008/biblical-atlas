@@ -3,6 +3,8 @@ id: hagui
 name: Haguí
 names:
 - name: Haguí
+  zh:
+    name: 哈基
 perspicacia: '1200001814'
 summary: Segundo hijo de Gad y nieto de Jacob. De él descienden los haguitas.
 reason: Perspicacia «Haguí»; Gé 46:16.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Haguí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hagu%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈基”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%9F%BA/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: gad-hijo-de-jacob
@@ -29,6 +37,8 @@ relations:
   reason: 'Gé 46:16: aparece entre los hijos de Gad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:16：他列在迦得的儿子当中。
 - type: lived_in
   place: egipto
   inferred: false
@@ -37,5 +47,14 @@ relations:
   reason: 'Gé 46:8, 26, 27: figura en la lista de la casa de Jacob que se instaló en Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他列在雅各家到埃及定居的名单里。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 哈基
+  reason: 《洞悉圣经》“哈基”；创46:16。
+  summary: 迦得的第二个儿子，雅各的孙子。哈基人就是从他来的。
+  checked_on: '2026-11-27'
+  status: pending

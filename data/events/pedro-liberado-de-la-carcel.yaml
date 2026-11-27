@@ -11,6 +11,8 @@ date:
   text: Pascua de 44 e.c.
   detail:
     month: nisan
+  zh:
+    text: '公元44年逾越节'
 narrative_order:
   series: hechos
   order: 1203
@@ -39,17 +41,36 @@ history:
   change: 'El suceso se parte en escenas: la casa de María (12:12-17) y el castigo de los guardias (12:18, 19) son sucesos
     propios.'
   source: hechos-12
+  zh:
+    change: '这个事件按场景分开：马利亚家（徒12:12-17）和惩治看守（徒12:18、19）各有自己的事件。'
 - date: '2026-09-29'
   change: Rode, María y Santiago pasan a pedro-en-casa-de-maria, la escena donde salen (Hch 12:12-17).
   source: hechos-12
+  zh:
+    change: '罗大、马利亚和雅各归到“彼得敲马利亚家的门，罗大认出他的声音”那个事件，他们在那里出现（徒12:12-17）。'
 - date: '2026-09-29'
   change: El resumen se ciñe a Hch 12:3-11; lo de la casa de María va en su propio suceso.
   source: hechos-12
+  zh:
+    change: '摘要只讲徒12:3-11；马利亚家的事归到它自己的事件。'
 - date: '2026-09-29'
   change: Rode ya no sale en este suceso.
   source: hechos-12
+  zh:
+    change: '罗大不再出现在这个事件里。'
 - date: '2026-09-29'
   change: La nota sobre adónde fue Pedro pasa a pedro-en-casa-de-maria; aquí se explica el lugar.
   source: hechos-12
+  zh:
+    change: '关于彼得去了哪里的注释归到“彼得敲马利亚家的门，罗大认出他的声音”那个事件；这里解释地点。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '天使救彼得出监'
+  summary: '在除酵节期间，希律王把彼得关进监狱，由四班士兵看守，每班四人。会众为他祷告，在最后一夜，耶和华的天使把他带到街上。'
+  reason: '研究3第20段把被捕定在44年的逾越节；徒12:3的学习注释说明这个节期；《洞悉圣经》“彼得”第21段。'
+  search: '彼得获释 天使'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '徒12章没有提到监狱所在的城市；那是耶路撒冷，会众仍在那里（《洞悉圣经》“罗大”和“马利亚”第5条）。'

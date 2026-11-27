@@ -3,8 +3,13 @@ id: nebai
 name: Nebái
 names:
 - name: Nebái
+  zh:
+    name: 尼拜
 - name: Nebai
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 尼拜
+    note: 《洞悉圣经》标题的拼写。
 perspicacia: '1200003195'
 summary: Jefe del pueblo; él o un descendiente suyo selló la promesa de los días de Nehemías (455 a.e.c.).
 reason: Perspicacia «Nebai»; Ne 10:19.
@@ -15,5 +20,15 @@ links:
 - title: 'Perspicacia: «Nebai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nebai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼拜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E6%8B%9C/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 尼拜
+  reason: 《洞悉圣经》“尼拜”；尼10:19。
+  summary: 百姓的首领；他或他的后代在尼希米的日子（公元前455年）签了约。
+  checked_on: '2026-11-27'
+  status: pending

@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 876 y 858 a.e.c. (tiempo narrativo: después de morir Jehoiadá y antes de la invasión siria)'
+  zh:
+    text: '公元前876–858年之间（叙事时间：在耶何耶大去世之后、叙利亚入侵之前）'
 narrative_order:
   series: 2-cronicas
   order: 24020
@@ -40,5 +42,15 @@ links:
 - title: 2 Crónicas 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-cronicas/24/
   type: bible
+  zh:
+    title: '历代志下 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/24/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '耶何耶大的儿子撒迦利亚之死'
+  summary: '上帝的灵感动撒迦利亚，他警告百姓，耶和华会离弃他们，因为他们离弃了耶和华。奉约阿施的命令，人在圣殿的院子里用石头打死他；他死的时候求耶和华鉴察、追讨。'
+  reason: '代下24:20-22；《洞悉圣经》“撒迦利亚”第12条和“约阿施”第1条。发生在耶何耶大去世之后，他在王第二十三年还活着（公元前876年，《洞悉圣经》“迦特”），在约阿施公元前858年去世之前（附录A6-A表）。'
+  checked_on: '2026-11-25'
+  status: pending

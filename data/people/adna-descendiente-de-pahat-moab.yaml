@@ -3,6 +3,8 @@ id: adna-descendiente-de-pahat-moab
 name: Adná
 names:
 - name: Adná
+  zh:
+    name: 亚拿
 perspicacia: 1200000107#1
 summary: Israelita de los hijos de Pahat-Moab. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Adná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adn%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“押纳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E7%BA%B3/
 relations:
 - type: kin
   person: pahat-moab
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:30把他列在巴哈摩押的子孙当中；《洞悉圣经》“亚拿”第1条。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El de los hijos de Pahat-Moab de Esd 10:30; no los demás Adná que registra Perspicacia.
@@ -32,3 +39,11 @@ distinct_from:
 - adna-de-manases
 - adna-general-de-jehosafat
 - adna-de-la-casa-de-harim
+
+zh:
+  disambiguation: 拉10:30提到的巴哈摩押子孙中的亚拿；不是《洞悉圣经》记载的其他亚拿。
+  name: 亚拿
+  reason: 《洞悉圣经》“亚拿”第1条；拉10:30、44。
+  summary: 巴哈摩押子孙中的以色列人。他娶了外邦女子为妻，以斯拉纠正这些婚姻时（公元前468-467年），他把妻子儿女都打发走了。
+  checked_on: '2026-11-27'
+  status: pending

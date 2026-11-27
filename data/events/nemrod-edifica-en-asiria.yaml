@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 2269 y 1657 a.e.c. (tiempo narrativo: después de la torre de Babel)'
+  zh:
+    text: '公元前2269至1657年（叙事时间：巴别塔之后）'
 narrative_order:
   series: genesis
   order: 10011
@@ -36,8 +38,21 @@ links:
 - title: 'Perspicacia: «Nemrod»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nemrod/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“宁录”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%81%E5%BD%95/'
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: '创世记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '宁录在亚述建造尼尼微等城市'
+  summary: '宁录从示拿去到亚述，就是闪后裔之地，建造尼尼微、利河伯、迦拉，还有尼尼微和迦拉之间的利鲜。'
+  reason: '《洞悉圣经》“宁录”第4段：这事在巴别塔之后，巴别塔在法勒的时代（从公元前2269年起，“年代”）。终点是创世记所覆盖的范围，因为没有人给出别的界限。'
+  checked_on: '2026-11-25'
+  status: pending

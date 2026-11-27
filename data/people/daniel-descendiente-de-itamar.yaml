@@ -3,6 +3,8 @@ id: daniel-descendiente-de-itamar
 name: Daniel
 names:
 - name: Daniel
+  zh:
+    name: 但以理
 perspicacia: 1200001117#3
 disambiguation: El sacerdote de la casa de Itamar que volvió con Esdras (Esd 8:2); no el profeta Daniel, que era de Judá.
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Daniel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Daniel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“但以理”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%86%E4%BB%A5%E7%90%86/
 relations:
 - type: kin
   person: itamar
@@ -30,6 +35,8 @@ relations:
   reason: 'Esd 8:2: de los hijos de Itamar, Daniel.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:2：以他玛的子孙中有但以理。
 - type: holds_office
   office: priest
   inferred: true
@@ -39,6 +46,8 @@ relations:
   reason: Perspicacia «Daniel», núm. 3, lo llama sacerdote; Esd 8:2 lo pone en la casa sacerdotal de Itamar.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“但以理”第3条称他为祭司；拉8:2把他放在以他玛的祭司家系中。
 - type: accompanies
   person: esdras
   date:
@@ -49,6 +58,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -56,5 +67,15 @@ relations:
   reason: 'Esd 8:1, 2: subió con Esdras desde Babilonia.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:1、2：他随以斯拉从巴比伦上去。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 随以斯拉归回的以他玛家祭司（拉8:2）；不是先知但以理，他是犹大人。
+  name: 但以理
+  reason: 《洞悉圣经》“但以理”第3条；拉8:2；尼10:6。
+  summary: 以他玛家的祭司，在公元前468年随以斯拉启程。他或他家系中的某人也许签了尼希米时代的约。
+  checked_on: '2026-11-27'
+  status: pending

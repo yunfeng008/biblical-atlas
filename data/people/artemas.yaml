@@ -3,6 +3,8 @@ id: artemas
 name: Ártemas
 names:
 - name: Ártemas
+  zh:
+    name: '亚提马'
 perspicacia: '1200000390'
 date:
   from: 61
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 61-64 e.c.
+  zh:
+    text: '约公元61-64年'
 summary: Compañero de Pablo, nombrado solo en Tit 3:12. Hacia 61-64 Pablo pensó mandarlo a Creta, o a Tíquico, quizá para
   relevar a Tito y que este pudiera ir a verlo a Nicópolis.
 reason: 'Perspicacia «Ártemas» y la nota de estudio de Tit 3:12: que Pablo lo pusiera a la par de Tíquico muestra cuánto confiaba
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Ártemas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%81rtemas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚提马”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8F%90%E9%A9%AC/'
 - title: Tito 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/tito/3/
   type: bible
+  zh:
+    title: '提多书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E5%A4%9A%E4%B9%A6/3/'
 relations:
 - type: accompanies
   person: pablo
@@ -39,6 +49,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 61-64 e.c.
+    zh:
+      text: '约公元61-64年'
   inferred: true
   sources:
   - it-artemas
@@ -48,5 +60,13 @@ relations:
     lo llaman su compañero; la carta es de c. 61-64 (Tabla de los libros).'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '多3:12：保罗打算派他去克里特，说明他在保罗身边。《洞悉圣经》“亚提马”和学习注释称他为保罗的同伴；这封信约写于61–64年（书卷表）。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '亚提马'
+  summary: '保罗的同伴，只在多3:12提到。约61–64年，保罗打算派他去克里特，或派推基古去，可能是为了接替提多，好让提多去尼科波立见他。'
+  reason: '《洞悉圣经》“亚提马”和多3:12的学习注释：保罗把他和推基古并列，可见多么信任他。不知道他们什么时候、在哪里认识。书信日期：书卷表。'
+  checked_on: '2026-11-25'
+  status: pending

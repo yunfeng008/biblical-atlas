@@ -3,6 +3,8 @@ id: acaz
 name: Acaz
 names:
 - name: Acaz
+  zh:
+    name: 亚哈斯
 date:
   from: -761
   to: -745
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 762-746 a.e.c.
+  zh:
+    text: 公元前762-746年
 summary: Hijo de Jotán. Idólatra, llegó a quemar a su hijo en el valle de Hinón. Pagó a Tiglat-Piléser III contra Siria e
   Israel y dejó Judá bajo el yugo asirio.
 reason: Perspicacia «Acaz», núm. 1, párr. 1, 3, 6 y 7; 2Re 16 y 2Cr 28.
@@ -28,9 +32,15 @@ links:
 - title: 'Perspicacia: «Acaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acaz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚哈斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88%E6%96%AF/
 - title: 2 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/16/
   type: bible
+  zh:
+    title: 列王纪下 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/16/
 relations:
 - type: kin
   person: jotan
@@ -46,6 +56,8 @@ relations:
   reason: Hijo del rey Jotán (2Re 16:1).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 约坦王的儿子（王下16:1）。
 - type: succeeds
   person: jotan
   inferred: false
@@ -57,6 +69,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 父亲死后他登基作王（王下15:38）。
 - type: kin
   person: david
   word: ancestor
@@ -69,6 +83,8 @@ relations:
   reason: 2Re 16:2 llama a David su antepasado; Is 7:2, 13 hablan a Acaz como la casa de David.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下16:2称大卫是他的先祖；赛7:2、13把亚哈斯称为大卫家。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -78,6 +94,8 @@ relations:
   reason: '2Re 16:2: reinó 16 años en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下16:2：他在耶路撒冷作王16年。
 - type: died_in
   place: jerusalen
   inferred: true
@@ -88,6 +106,8 @@ relations:
   reason: 2Re 16:20 solo habla de su sepultura en la Ciudad de David; el lugar de la muerte se deduce del entierro.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下16:20只说他葬在大卫城；死亡地点是根据安葬地推断的。
 - type: tie
   person: tiglat-pileser-iii
   word: master
@@ -99,6 +119,8 @@ relations:
   reason: '2Re 16:7: Acaz se declara siervo del rey de Asiria. Perspicacia «Acaz» habla de su vasallaje.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下16:7：亚哈斯自称亚述王的仆人。《洞悉圣经》“亚哈斯”提到他臣服于亚述。
 - type: kin
   person: abias-hija-de-zacarias
   word: wife
@@ -109,6 +131,8 @@ relations:
   reason: Perspicacia «Abías», núm. 7, la llama esposa de Acaz; 2Re 18:1, 2 da a Ezequías por hijo de Acaz y de Abí.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚比雅”第7条称她为亚哈斯的妻子；王下18:1、2说希西家是亚哈斯和亚比的儿子。
 - type: tie
   person: rezin-rey-de-siria
   word: enemy
@@ -122,6 +146,8 @@ relations:
     16:5 cuenta que lo cercó en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 赛7:1：亚哈斯在位时，利汛和比加一起上来攻打耶路撒冷，亚哈斯害怕他们的怒气（赛7:2、4）；王下16:5记载他们围困了耶路撒冷。
 - type: tie
   person: pecah
   word: enemy
@@ -135,21 +161,37 @@ relations:
     lo cercó en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 赛7:1、5、6：比加和利汛结盟反对亚哈斯，要立他比勒的儿子代替他；王下16:5记载他们围困了耶路撒冷。
 history:
 - date: '2026-09-28'
   change: El estudio 3 ponía su comienzo hacia 761 a.e.c.; A6-B, más reciente, da 762.
   source: tnm-a6-b
+  zh:
+    change: 研究3把他的即位定在约公元前761年；较新的 A6-B 给出762年。
 - date: '2026-09-30'
   change: 'El parentesco con David deja de ser deducido: 2Re 16:2 lo llama su antepasado. Is 7:2, 13 hablan a Acaz como la
     casa de David.'
   source: 2-reyes-16
+  zh:
+    change: 与大卫的亲属关系不再是推断：王下16:2称大卫是他的先祖。赛7:2、13把亚哈斯称为大卫家。
 - date: '2026-09-30'
   change: Las enemistades con Pécah y con Rezín, que 2 Reyes apuntó también en las fichas de ellos, quedan solo aquí y suman
     2Re 16:5.
   source: 2-reyes-16
+  zh:
+    change: 与比加和利汛的敌对关系原先列王纪下也记在他们两人的卡片上，现在只留在这里，并加上王下16:5。
 perspicacia: 1200000144#1
 disambiguation: Acaz, rey de Judá, hijo de Jotán; no Acaz hijo de Miqueas, descendiente de Saúl por Jonatán.
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - acaz-hijo-de-mica
+
+zh:
+  disambiguation: 犹大王亚哈斯，约坦的儿子；不是米迦的儿子亚哈斯，扫罗经由约拿单的后代。
+  name: 亚哈斯
+  reason: 《洞悉圣经》“亚哈斯”第1条第1、3、6、7段；王下16和代下28。
+  summary: 约坦的儿子。他拜偶像，甚至在欣嫩谷烧了自己的儿子。他出钱请提革拉毗列色三世对付叙利亚和以色列，使犹大处于亚述的轭下。
+  checked_on: '2026-11-27'
+  status: pending

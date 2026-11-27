@@ -3,6 +3,8 @@ id: azazias-padre-de-hosea
 name: Azazías
 names:
 - name: Azazías
+  zh:
+    name: 亚撒细雅
 perspicacia: 1200000489#2
 disambiguation: Azazías el efraimita, padre de Hosea; no el arpista levita de David ni el levita de los días de Ezequías.
 distinct_from:
@@ -17,6 +19,17 @@ links:
 - title: 'Perspicacia: «Azazías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azaz%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92%E8%A5%BF%E9%9B%85/
 relations: []
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 以法莲人亚撒细雅，何细亚的父亲；不是大卫的利未琴师，也不是希西家时代的利未人。
+  name: 亚撒细雅
+  reason: 《洞悉圣经》“亚撒细雅”第2条；代上27:20。
+  summary: 以法莲人，何细亚的父亲；何细亚在大卫时代是以法莲的首领。
+  checked_on: '2026-11-27'
+  status: pending

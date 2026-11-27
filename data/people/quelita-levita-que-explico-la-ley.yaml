@@ -3,6 +3,8 @@ id: quelita-levita-que-explico-la-ley
 name: Quelitá
 names:
 - name: Quelitá
+  zh:
+    name: '基利他'
 perspicacia: 1200002586#2
 disambiguation: El Quelitá de la lectura de la Ley (Ne 8:7); quizá el mismo que el levita Quelitá o Quelaya que despidió a
   su esposa extranjera.
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Quelitá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quelit%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基利他”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%88%A9%E4%BB%96/'
 relations:
 - type: accompanies
   person: esdras
@@ -27,6 +32,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: '公元前455年'
   sources:
   - nehemias-8
   - it-quelita
@@ -34,5 +41,14 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '尼8:7-9：在公元前455年七月向百姓讲解以斯拉所读的律法。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '基利他'
+  disambiguation: '宣读律法时的基利他（尼8:7）；也许就是遣走外族妻子的利未人基利他或基拉雅。'
+  summary: '公元前455年与其他利未人一同讲解律法的利未人。《洞悉圣经》认为可能是以斯拉日子的利未人基利他或基拉雅。'
+  reason: '《洞悉圣经》“基利他”第2条；尼8:7。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: obot
 name: Obot
 names:
 - name: Obot
+  zh:
+    name: '俄博'
 type: region
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: sitio de Obot en el mapa B3, calculado ajustando la imagen a dieciséis lugares del mapa con punto de OpenBible.
     Radio nuestro.'
+  zh:
+    name: '图版B3所示以耶·亚巴琳附近'
+    reason: '《洞悉圣经》不知道它在哪里，只知道它在弗农和以耶·亚巴琳之间；图版B3用问号标出它。'
+    note: '中心点：图版B3上俄博的位置，是把地图图像与十六个有 OpenBible 坐标的地点对齐后算出来的。半径是我们定的。'
 summary: Campamento de Israel entre Punón e Iyé-Abarim, en el rodeo de Edom al final de los cuarenta años. No se sabe dónde
   estaba.
 reason: Perspicacia «Obot»; Nú 21:10, 11. El mapa B3 lo marca con signo de duda cerca de Iyé-Abarim; no tomamos el punto de
@@ -38,11 +44,26 @@ links:
 - title: 'Perspicacia: «Obot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Obot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“奥伯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A5%A5%E4%BC%AF/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '俄博'
+  summary: '以色列人在弗农和以耶·亚巴琳之间的营地，位于四十年漂流快结束时绕行以东的路上。确切位置不知道。'
+  reason: '《洞悉圣经》“奥伯”；民21:10、11。图版B3在以耶·亚巴琳附近用问号标出它；我们没有采用 OpenBible 的点，那个点把它放在亚拉巴以西。'
+  checked_on: '2026-11-25'
+  status: pending

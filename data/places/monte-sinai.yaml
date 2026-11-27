@@ -3,10 +3,18 @@ id: monte-sinai
 name: Monte Sinaí
 names:
 - name: Monte Sinaí
+  zh:
+    name: 西奈山
 - name: Horeb
   note: Al parecer, otro nombre del monte o de la zona montañosa que lo rodea (Éx 3:1).
+  zh:
+    name: 何烈山
+    note: 看来是这座山或它周围山区的另一个名字（出3:1）。
 - name: Montaña del Dios verdadero
   note: Así llama 1Re 19:8 al Horeb, adonde llegó Elías huyendo de Jezabel.
+  zh:
+    name: 真神的山
+    note: 王上19:8这样称呼何烈山，以利亚逃避耶洗别，到了那里。
 type: mountain
 lat: null
 lon: null
@@ -31,6 +39,10 @@ candidates:
     de 1993 lo ve muy posible; la ruta de Israel iba hacia las montañas del sur.
   note: 'Centro calculado: punto medio entre Jebel Musa y Ras Safsafa de OpenBible. Radio nuestro.'
   coord_source: calculation
+  zh:
+    name: 南部半岛有两个山峰的山体
+    note: 算出的中心：OpenBible 的杰贝勒·穆萨和拉斯·萨夫萨法之间的中点。半径是我们定的。
+    reason: 传统把它跟一座约3公里长的花岗岩山岭联系起来，有两个山峰（《洞悉圣经》第4段）。1993年的《守望台》认为很有可能；以色列的路线是向南边的群山去的。
 - name: Ras Safsafa, la cumbre norte
   geometry:
     type: point
@@ -45,6 +57,9 @@ candidates:
     no hay una llanura así (Perspicacia, párr. 4-6).
   coord_source: openbible:abfba2a
   coord_url: https://www.openbible.info/geo/ancient/abfba2a/mount-sinai
+  zh:
+    name: 拉斯·萨夫萨法，北边的山峰
+    reason: 许多学者更倾向它，因为它脚下有一片约3公里长、1公里宽的平原，叫拉哈平原；杰贝勒·穆萨前面没有这样的平原（《洞悉圣经》第4-6段）。
 - name: Jebel Musa, la cumbre sur
   geometry:
     type: point
@@ -59,6 +74,9 @@ candidates:
     1999, párr. 5).
   coord_source: openbible:abfba2a
   coord_url: https://www.openbible.info/geo/ancient/abfba2a/mount-sinai
+  zh:
+    name: 杰贝勒·穆萨，南边的山峰
+    reason: 传统认为它是西奈山，是这个山体最高的山峰（《洞悉圣经》第6段；1999年《警醒！》第5段）。
 summary: Monte de Arabia, según Gál 4:25, donde Israel acampó casi un año y recibió la Ley. No se sabe cuál es con seguridad;
   lo más citado es un macizo de dos cumbres en el sur de la península del Sinaí.
 reason: Perspicacia «Sinaí» (párr. 1, con Gál 4:25, y 3-6) y «Horeb» (párr. 3); el mapa B3 lo dibuja. Har Karkom y Jebel Sin
@@ -97,18 +115,37 @@ links:
 - title: 'Perspicacia: «Sinaí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sina%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%A5%88/
 - title: 'Perspicacia: «Horeb»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Horeb/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何烈山”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E7%83%88%E5%B1%B1/
 - title: Éxodo 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/19/
   type: bible
+  zh:
+    title: 出埃及记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/19/
 history:
 - date: '2026-09-29'
   change: Añade que Pablo lo llama montaña de Arabia (Gál 4:25), con lo que abre Perspicacia «Sinaí», párr. 1.
   source: galatas-4
+  zh:
+    change: 加上保罗称它为阿拉伯的山（加4:25），《洞悉圣经》“西奈”第1段就是这样开头的。
 - date: '2026-09-29'
   change: La razón cita el párr. 1 de Perspicacia «Sinaí», que apoya lo de Arabia.
   source: galatas-4
+  zh:
+    change: 理由引用《洞悉圣经》“西奈”第1段，它支持阿拉伯的说法。
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: 西奈山
+  reason: 《洞悉圣经》“西奈”（第1段，含加4:25，和第3-6段）和“何烈”（第3段）；地图 B3 画了它。哈·卡尔库姆和杰贝勒·辛·比沙尔没有出现在 wol.jw.org 上，所以我们不收录。
+  summary: 按加4:25，它是阿拉伯的山，以色列在那里扎营将近一年，领受了律法。不知道确切是哪一座；最常提到的是西奈半岛南部一座有两个山峰的山体。
+  checked_on: '2026-11-25'
+  status: pending

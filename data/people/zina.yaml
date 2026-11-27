@@ -3,8 +3,13 @@ id: zina
 name: Ziná
 names:
 - name: Ziná
+  zh:
+    name: 西拿
 - name: Zizá
   note: Así lo llama 1Cr 23:11, con la variante Zizah en nota; Perspicacia «Ziná» y «Zizah» lo tratan como la misma persona.
+  zh:
+    name: 西撒
+    note: 代上23:11这样称呼他，注释里还有西撒这个异文；《洞悉圣经》“西拿”和“西撒”把他看作同一个人。
 perspicacia: '1200004739'
 summary: Levita guersonita, segundo de los hijos de Simeí. Encabezaba una casa paterna cuando David asignó tareas a los levitas.
 reason: Perspicacia «Ziná» y «Zizah»; 1Cr 23:10, 11.
@@ -16,9 +21,15 @@ links:
 - title: 'Perspicacia: «Ziná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zin%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“齐拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BD%90%E6%8B%BF/
 - title: 'Perspicacia: «Zizah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zizah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“齐萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BD%90%E8%90%A8/
 relations:
 - type: kin
   person: simei-hijo-de-guerson
@@ -30,9 +41,19 @@ relations:
   reason: 1Cr 23:10 lo nombra segundo de los hijos de Simeí; 23:11 lo llama Zizá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:10说他是示每的儿子中排第二的；23:11称他为西撒。
 checked_on: '2026-10-13'
 status: verified
 disambiguation: Ziná o Zizá, levita hijo de Simeí; no Zizá, el simeonita hijo de Sifí.
 distinct_from:
 - ziza-hijo-de-sifi
 - ziza-hijo-de-rehoboam
+
+zh:
+  disambiguation: 西拿（或西撒），利未人，示每的儿子，不是示非的儿子西缅人细撒。
+  name: 西拿
+  reason: 《洞悉圣经》“西拿”和“西撒”；代上23:10、11。
+  summary: 革顺族利未人，示每的儿子中排第二。大卫分配利未人的任务时，他是一个族长的首领。
+  checked_on: '2026-11-27'
+  status: pending

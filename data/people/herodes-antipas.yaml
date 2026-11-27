@@ -3,8 +3,13 @@ id: herodes-antipas
 name: Herodes Antipas
 names:
 - name: Herodes Antipas
+  zh:
+    name: '希律·安提帕'
 - name: Herodes
   note: Así lo llaman los Evangelios y Hechos, a veces con el título de gobernante del distrito.
+  zh:
+    name: '希律'
+    note: '福音书和使徒行传这样称呼他，有时加上分封王的称号。'
 disambiguation: El tetrarca de los Evangelios; no es su padre, Herodes el Grande, ni Herodes Agripa I, que mató
   a Santiago.
 distinct_from:
@@ -24,6 +29,8 @@ relations:
     hijo de Herodes el Grande.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '《洞悉圣经》（第2部分）说他是大希律和玛他基的儿子，太14:1的学习注释也称他为大希律的儿子。'
 - type: kin
   person: herodias
   word: wife
@@ -37,6 +44,8 @@ relations:
     boda.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太14:3、4和可6:17：约翰责备他娶了希罗底为妻。《洞悉圣经》“希律”（第2条）讲述了这桩婚事。'
 - type: kin
   person: filipo-esposo-de-herodias
   word: half_brother
@@ -49,6 +58,8 @@ relations:
   reason: Mt 14:3 llama a Filipo hermano de Herodes; Perspicacia «Herodes» (núm. 2 y 5) precisa que eran medio hermanos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太14:3称腓力为希律的兄弟；《洞悉圣经》“希律”（第2和5条）说明他们是异母兄弟。'
 - type: lived_in
   place: tiberiades
   inferred: true
@@ -60,6 +71,8 @@ relations:
     su tetrarquía.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太14:3和6节的学习注释说他住在提比哩亚；《洞悉圣经》“提比哩亚”（第1条）说那里是他分封领地的首府。'
 - type: kin
   person: filipo-el-tetrarca
   word: half_brother
@@ -70,6 +83,8 @@ relations:
   reason: Lu 3:1 llama a Filipo hermano de Herodes; Perspicacia «Filipo» (núm. 2) precisa que eran medio hermanos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:1称腓力为希律的兄弟；《洞悉圣经》“腓力”（第2条）说明他们是异母兄弟。'
 - type: tie
   person: poncio-pilato
   word: friend
@@ -81,6 +96,8 @@ relations:
     2) lo cuenta.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路23:12：他们本来是仇敌，彼拉多把耶稣送到他那里那天，他们成了朋友；《洞悉圣经》“希律”（第2条）讲述了这件事。'
 - type: kin
   person: aretas
   word: father_in_law
@@ -92,6 +109,8 @@ relations:
     a Herodías.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“亚哩达”第2段和“阿拉伯”：安提帕娶了亚哩达的一个女儿，后来离开她，和希罗底在一起。'
 summary: Tetrarca de Galilea y Perea, nacido de Herodes el Grande. Hizo decapitar a Juan el Bautista y, el día en
   que murió Jesús, lo interrogó en Jerusalén y se burló de él.
 reason: Perspicacia «Herodes», apartado 2 (párrafos sobre Juan el Bautista y «Se burla de Jesús»); Lu 23:6-12 narra
@@ -108,10 +127,24 @@ links:
 - title: 'Perspicacia: «Herodes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Herodes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希律”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%BE%8B/'
 - title: Lucas 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/23/
   type: bible
+  zh:
+    title: '路加福音 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/23/'
 search: Herodes Antipas
 perspicacia: 1200002000#2
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '希律·安提帕'
+  disambiguation: '福音书中的分封王；不是他的父亲大希律，也不是杀了雅各的希律·亚基帕一世。'
+  summary: '加利利和比利亚的分封王，大希律的儿子。他斩首了施洗者约翰，耶稣受死那天，他在耶路撒冷审问耶稣并戏弄他。'
+  reason: '《洞悉圣经》“希律”第2部分（关于施洗者约翰和“戏弄耶稣”的段落）；路23:6-12讲述耶稣在他面前受审的经过。'
+  search: '希律·安提帕'
+  checked_on: '2026-11-25'
+  status: pending

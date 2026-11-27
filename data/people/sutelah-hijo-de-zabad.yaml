@@ -3,6 +3,8 @@ id: sutelah-hijo-de-zabad
 name: Sutélah
 names:
 - name: Sutélah
+  zh:
+    name: 书提拉
 perspicacia: 1200004103#2
 disambiguation: Sutélah hijo de Zabad; no Sutélah hijo de Efraín, cabeza de los sutelahítas, de quien desciende.
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Sutélah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sut%C3%A9lah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“书提拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%A6%E6%8F%90%E6%8B%89/
 relations:
 - type: kin
   person: zabad-hijo-de-tahat
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 7:21: este Sutélah era hijo de Zabad.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:21：这个书提拉是撒拔的儿子。
 - type: kin
   person: sutelah-hijo-de-efrain
   word: ancestor
@@ -36,5 +43,15 @@ relations:
   reason: 'Perspicacia «Sutélah», núm. 2: descendía de Sutélah hijo de Efraín (1Cr 7:20, 21).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“书提拉”第2条：他是以法莲的儿子书提拉的后代（代上7:20、21）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 撒拔的儿子书提拉，不是以法莲的儿子书提拉（书提拉家族的首领），他是从那位书提拉而出的。
+  name: 书提拉
+  reason: 《洞悉圣经》“书提拉”第2条；代上7:20、21。
+  summary: 以法莲人，撒拔的儿子，是以法莲的儿子书提拉的后代。
+  checked_on: '2026-11-27'
+  status: pending

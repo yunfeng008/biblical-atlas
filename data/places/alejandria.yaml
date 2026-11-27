@@ -3,9 +3,14 @@ id: alejandria
 name: Alejandría
 names:
 - name: Alejandría
+  zh:
+    name: '亚历山太'
 - name: Al-Iskandariyya
   modern: true
   note: Nombre árabe de la ciudad actual, que ocupa el mismo sitio, según Perspicacia.
+  zh:
+    name: '伊斯坎达里耶'
+    note: '如今这座城市的阿拉伯语名字，它占据同一地点，据《洞悉圣经》。'
 type: city
 lat: 31.1825
 lon: 29.8965
@@ -27,8 +32,20 @@ links:
 - title: 'Perspicacia: «Alejandría»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Alejandr%C3%ADa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚历山大（城）”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7%E5%9F%8E/'
 - title: Hechos 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/6/
   type: bible
+  zh:
+    title: '使徒行传 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/6/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚历山太'
+  summary: '公元1世纪埃及的主要城市，公元前332或331年由亚历山大大帝建立，有许多犹太人。一些亚历山太人与司提反辩论；亚波罗生在那里，保罗乘坐的船也从那里来。'
+  reason: '《洞悉圣经》“亚历山大（城）”第1至5段；徒6:9。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

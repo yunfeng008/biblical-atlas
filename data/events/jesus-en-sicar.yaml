@@ -11,6 +11,8 @@ date:
   text: c. kislev (noviembre-diciembre) de 30 e.c.
   detail:
     month: kislev
+  zh:
+    text: '约公元30年基斯流月（11-12月）'
 narrative_order:
   series: a7
   order: 19
@@ -33,3 +35,10 @@ sources:
 - it-fuente-de-jacob
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶稣在叙加和撒玛利亚妇人谈话'
+  summary: '往加利利去的路上，耶稣在叙加城外的雅各井旁休息，向一位撒玛利亚妇人表明自己就是弥赛亚。城里许多人信了，他在那里住了两天。'
+  reason: '附录A7-B第9行：撒玛利亚的叙加。约4:35的学习注释算出离收割还有四个月，推到基斯流月；《耶稣》一书（第19章）说11月或12月。'
+  checked_on: '2026-11-25'
+  status: pending

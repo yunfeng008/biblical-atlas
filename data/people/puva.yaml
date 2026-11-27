@@ -3,10 +3,18 @@ id: puva
 name: Puvá
 names:
 - name: Puvá
+  zh:
+    name: 普瓦
 - name: Puá
   note: Nombre que le da 1 Crónicas 7, según Perspicacia.
+  zh:
+    name: 普阿
+    note: 据《洞悉圣经》，这是历代志上7章给他的名字。
 - name: Pua
   note: Grafía de la TNM en 1Cr 7:1; Perspicacia «Puá», núm. 1, remite a Puvá.
+  zh:
+    name: 普阿
+    note: 《新世界译本》在代上7:1的写法；《洞悉圣经》“普阿”第1项指向普瓦。
 perspicacia: '1200003595'
 summary: Hijo de Isacar. Sus descendientes se llamaron punitas.
 reason: Perspicacia «Puvá»; Gé 46:13.
@@ -19,9 +27,15 @@ links:
 - title: 'Perspicacia: «Puvá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Puv%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“普瓦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%99%AE%E7%93%A6/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/46/
 relations:
 - type: kin
   person: isacar-hijo-de-jacob
@@ -35,6 +49,8 @@ relations:
   reason: 'Gé 46:13: aparece entre los hijos de Isacar.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创46:13：他出现在以萨迦的儿子中。
 - type: lived_in
   place: egipto
   inferred: false
@@ -43,10 +59,18 @@ relations:
   reason: 'Gé 46:8, 26, 27: figura en la lista de la casa de Jacob que se instaló en Egipto.'
   checked_on: '2026-09-29'
   status: verified
-disambiguation: Puvá hijo de Isacar, al que la TNM llama Pua en 1 Crónicas 7; no Pua, la partera hebrea de Egipto, ni el padre
-  del juez Tolá.
+  zh:
+    reason: 创46:8、26、27：他列在迁居埃及的雅各家名单中。
+disambiguation: Puvá hijo de Isacar, al que la TNM llama Pua en 1 Crónicas 7; no Pua, la partera hebrea de Egipto, ni el padre del juez Tolá.
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - pua-partera
 - pua-hijo-de-dodo
+zh:
+  name: 普瓦
+  disambiguation: 以萨迦的儿子普瓦，《新世界译本》在历代志上7章称他为普阿；不是埃及的希伯来接生妇普阿，也不是士师陀拉的父亲。
+  summary: 以萨迦的儿子。他的后代称为普尼人。
+  reason: 《洞悉圣经》“普瓦”；创46:13。
+  checked_on: '2026-11-27'
+  status: pending

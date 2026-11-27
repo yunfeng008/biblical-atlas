@@ -3,8 +3,13 @@ id: jehoacaz-de-juda
 name: Jehoacaz
 names:
 - name: Jehoacaz
+  zh:
+    name: 约哈斯
 - name: Salum
   note: Nombre que le dan Jeremías 22:11 y 1 Crónicas 3:15.
+  zh:
+    name: 沙龙
+    note: 耶利米书22:11和历代志上3:15给他起的名字。
 disambiguation: Rey de Judá, hijo de Josías; no es Jehoacaz de Israel, hijo de Jehú, ni Ocozías de Judá, al que Crónicas llama
   también Jehoacaz.
 distinct_from:
@@ -31,6 +36,8 @@ date:
   type: anchored
   chronology: tnm
   text: 628 a.e.c.
+  zh:
+    text: 公元前628年
 summary: Hijo de Josías, rey a los veintitrés años. A los tres meses el faraón Nekó lo encerró en Riblá y se lo llevó a Egipto,
   donde murió como había dicho Jeremías.
 reason: Perspicacia «Jehoacaz», núm. 3; 2Re 23:30-34 y Jer 22:10-12.
@@ -45,9 +52,15 @@ links:
 - title: 'Perspicacia: «Jehoacaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehoacaz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约哈斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%93%88%E6%96%AF/
 - title: 2 Reyes 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/23/
   type: bible
+  zh:
+    title: 列王纪下 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/23/
 relations:
 - type: kin
   person: josias
@@ -62,6 +75,8 @@ relations:
   reason: El pueblo eligió a este hijo de Josías (2Re 23:30).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 百姓选了约西亚的这个儿子作王（王下23:30）。
 - type: succeeds
   person: josias
   inferred: false
@@ -74,6 +89,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 父亲死后，他们膏立他作王（王下23:30）。
 - type: died_in
   place: egipto
   inferred: false
@@ -84,6 +101,8 @@ relations:
   reason: Nekó lo llevó a Egipto y allí murió (2Re 23:34).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 尼哥把他带到埃及，他死在那里（王下23:34）。
 - type: kin
   person: hamutal
   word: mother
@@ -94,6 +113,8 @@ relations:
   reason: '2Re 23:31: su madre se llamaba Hamutal.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下23:31：他母亲名叫哈慕她。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -103,6 +124,8 @@ relations:
   reason: '2Re 23:31: reinó tres meses en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下23:31：他在耶路撒冷作王三个月。
 - type: tie
   person: neko
   word: custodian
@@ -114,6 +137,8 @@ relations:
   reason: '2Re 23:33, 34: Nekó lo encerró en Riblá y luego se lo llevó a Egipto.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下23:33、34：尼哥把他囚禁在利比拉，后来带他去了埃及。
 - type: kin
   person: jehoiaquim
   word: half_brother
@@ -127,6 +152,8 @@ relations:
     a Eliaquim el mayor.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 两人都是约西亚的儿子，母亲不同，分别是哈慕她和西比大（王下23:30-36）。《洞悉圣经》“约雅敬”认为以利亚敬是长子。
 - type: kin
   person: sedequias
   word: brother
@@ -137,6 +164,16 @@ relations:
   reason: Los dos son hijos de Josías y Hamutal (2Re 23:31; 24:18). Perspicacia «Sedequías», núm. 4, lo llama su hermano carnal.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 两人都是约西亚和哈慕她的儿子（王下23:31；24:18）。《洞悉圣经》“西底家”第4条称他为同胞兄弟。
 perspicacia: 1200002372#3
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约哈斯
+  disambiguation: 犹大王约哈斯，约西亚的儿子；不是以色列的约哈斯（耶户的儿子），也不是犹大的亚哈谢，历代志也称他为约哈斯。
+  summary: 约西亚的儿子，二十三岁登基作王。三个月后，法老尼哥把他囚禁在利比拉，带到埃及，他死在那里，正如耶利米所说。
+  reason: 《洞悉圣经》“约哈斯”第3条；王下23:30-34和耶22:10-12。
+  checked_on: '2026-11-27'
+  status: pending

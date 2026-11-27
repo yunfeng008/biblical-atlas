@@ -3,6 +3,8 @@ id: zacarias-padre-de-juan
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: '撒迦利亚'
 disambiguation: Sacerdote de la división de Abías, padre de Juan el Bautista; no es el profeta Zacarías.
 distinct_from:
 - zacarias-profeta
@@ -52,6 +54,8 @@ relations:
   reason: Lu 1:5.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路1:5。'
 - type: kin
   person: aaron
   word: ancestor
@@ -63,6 +67,8 @@ relations:
     Aarón.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他是祭司（路1:5）；《洞悉圣经》“约翰”第1条说，约翰的父母双方都出自亚伦的祭司家族。'
 - type: lived_in
   place: judea
   inferred: false
@@ -74,13 +80,28 @@ relations:
     núm. 31.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路1:23、39、40和65：值班结束，他回到犹太山区的家；《洞悉圣经》“撒迦利亚”第31条。'
 links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒迦利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/'
 - title: Lucas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/1/
   type: bible
+  zh:
+    title: '路加福音 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/1/'
 perspicacia: 1200004681#31
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '撒迦利亚'
+  disambiguation: '亚比雅班的祭司，施洗约翰的父亲；不是先知撒迦利亚。'
+  summary: '亚比雅班的祭司，和以利沙伯一起住在犹太山区。在圣殿里，加百列向他宣布约翰将要出生；他一直哑到写下孩子的名字。'
+  reason: '《洞悉圣经》“撒迦利亚”（第31条）讲述了异象（定在公元前3年春末夏初）和出生后的预言。'
+  checked_on: '2026-11-25'
+  status: pending

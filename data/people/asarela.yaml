@@ -3,6 +3,8 @@ id: asarela
 name: Asarelá
 names:
 - name: Asarelá
+  zh:
+    name: 亚萨利拉
 perspicacia: '1200000408'
 summary: Levita de los hijos de Asaf apartado para cantar en el santuario en días de David. Perspicacia lo ve probablemente
   el mismo que Jesarela.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Asarelá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asarel%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅萨利拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E8%90%A8%E5%88%A9%E6%8B%89/
 - title: 'Perspicacia: «Jesarela»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jesarela/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶萨利拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E8%90%A8%E5%88%A9%E6%8B%89/
 relations:
 - type: kin
   person: asaf-hijo-de-berekias
@@ -29,6 +37,8 @@ relations:
   reason: 1Cr 25:2 lo cuenta entre los hijos de Asaf.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:2把他列在亚萨的儿子当中。
 - type: same_as
   person: jesarela
   certainty: probable
@@ -40,5 +50,14 @@ relations:
   reason: 'Perspicacia «Asarelá» y «Jesarela»: el Jesarela de 1Cr 25:14 es probablemente otra forma de Asarelá (25:2).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚萨利拉”和“耶萨利拉”：代上25:14的耶萨利拉很可能是亚萨利拉（25:2）的另一种形式。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚萨利拉
+  reason: 《洞悉圣经》“亚萨利拉”；代上25:2。
+  summary: 亚萨儿子中的利未人，大卫时代被分别出来在圣所歌唱。《洞悉圣经》认为他很可能就是耶萨利拉。
+  checked_on: '2026-11-27'
+  status: pending

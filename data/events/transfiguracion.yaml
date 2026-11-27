@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Tras la Pascua de 32 e.c.
+  zh:
+    text: '公元32年逾越节之后'
 places:
 - monte-de-la-transfiguracion
 people:
@@ -41,3 +43,11 @@ narrative_order:
 search: La transfiguración
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶稣显出荣耀：耶和华从云中说话'
+  summary: '彼得、雅各和约翰看见耶稣在一座高山上变了形貌，和摩西、以利亚在一起，听见上帝从云中说他是自己心爱的儿子。'
+  reason: '附录A7-E的表格给出了时间和地点。表格说“可能是黑门山”；太17:1的学习注释和《洞悉圣经》“黑门”（第8段）只说可能，不确定。'
+  search: '耶稣显出荣耀'
+  checked_on: '2026-11-25'
+  status: pending

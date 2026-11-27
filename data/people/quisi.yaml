@@ -3,6 +3,8 @@ id: quisi
 name: Quisí
 names:
 - name: Quisí
+  zh:
+    name: '基示'
 perspicacia: '1200002632'
 summary: Levita merarita, hijo de Abdí y padre del cantor Etán según la genealogía de los músicos de David. Perspicacia lo
   da, al parecer, por el mismo que Cusayá.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Quisí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quis%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基示”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%A4%BA/'
 relations:
 - type: kin
   person: abdi-hijo-de-maluc
@@ -25,5 +30,13 @@ relations:
   reason: '1Cr 6:44: Quisí, «hijo de Abdí».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上6:44：基示是“亚伯底的儿子”。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基示'
+  summary: '米拉利族利未人，亚伯底的儿子，大卫乐师谱系中歌手以探的父亲。《洞悉圣经》似乎认为他就是古沙雅。'
+  reason: '《洞悉圣经》“基示”；代上6:44；15:17。'
+  checked_on: '2026-11-27'
+  status: pending

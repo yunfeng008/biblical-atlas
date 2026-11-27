@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: tras la muerte de Aarón y antes de vencer a Sehón)'
+  zh:
+    text: '公元前1474年至公元前1473年之间（叙事时间：亚伦去世之后、战胜西宏之前）'
 narrative_order:
   series: numeros
   order: 21004
@@ -36,5 +38,15 @@ links:
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西造了一条铜蛇'
+  summary: '绕过以东的时候，百姓厌烦了，又抱怨吗哪。耶和华打发毒蛇来，死了许多人。摩西代求，在杆子上挂了一条铜蛇：望见它的人就活了。'
+  reason: '在亚伦去世（公元前1474年埃波月1日，《洞悉圣经》“亚伦”）和战胜西宏和噩（约公元前1473年，“巴珊”第5段）之间。《洞悉圣经》“铜蛇”：靠近以东边界。'
+  checked_on: '2026-11-25'
+  status: pending

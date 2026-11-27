@@ -3,6 +3,8 @@ id: obed-edom-de-tiempos-de-amasias
 name: Obed-Edom
 names:
 - name: Obed-Edom
+  zh:
+    name: 俄别以东
 perspicacia: 1200003291#5
 summary: Tenía a su cargo el oro, la plata y los objetos de la casa de Dios cuando reinaba Amasías. Jehoás de Israel se llevó
   esos tesoros a Samaria; Perspicacia ve posible que se lo llevara también a él.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Obed-edom»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Obed-edom/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄别以东”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E5%88%AB%E4%BB%A5%E4%B8%9C/
 relations: []
 disambiguation: El encargado de los tesoros del templo en tiempos de Amasías (2Cr 25:24); no es el guitita que guardó el Arca
   ni ninguno de los músicos o porteros de tiempos de David.
@@ -25,3 +30,11 @@ distinct_from:
 - obed-edom-portero
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 亚玛谢时代负责圣殿宝物的管理员（代下25:24）；不是看守约柜的迦特人，也不是大卫时代的乐师或守门人。
+  name: 俄别以东
+  reason: 《洞悉圣经》“俄别以东”第5条；代下25:24及其注释，注释把这处译作“由他看管”。
+  summary: 亚玛谢作王时，他负责看管上帝殿里的金银和器皿。以色列王约阿施把这些财宝带到撒马利亚；《洞悉圣经》认为约阿施可能也把他带走了。
+  checked_on: '2026-11-27'
+  status: pending

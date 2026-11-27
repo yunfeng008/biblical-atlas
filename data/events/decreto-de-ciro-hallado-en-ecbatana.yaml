@@ -2,6 +2,9 @@
 id: decreto-de-ciro-hallado-en-ecbatana
 title: Se encuentra en Ecbátana el decreto de Ciro
 date:
+  zh:
+    text: '约公元前520-519年（我们推算）'
+    note: '《洞悉圣经》说它是在发出后约18年发现的（公元前538年末或公元前537年初）：约公元前520-519年。拉5和拉6没有给出年份。'
   from: -519
   to: -518
   precision: range
@@ -30,24 +33,43 @@ links:
 - title: 'Perspicacia: «Ecbátana»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ecb%C3%A1tana/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“埃克巴坦那”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%83%E5%85%8B%E5%B7%B4%E5%9D%A6%E9%82%A3/'
 - title: Esdras 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/6/
   type: bible
+  zh:
+    title: '以斯拉记 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/6/'
 history:
 - date: '2026-10-13'
   change: 'Esd 5:3-17 pasa a tatenai-pide-cuentas-de-la-obra-del-templo, la visita a Jerusalén y el informe, y Esd 6:6-13
     a dario-manda-apoyar-la-obra-del-templo: son escenas con otro lugar y otros protagonistas.'
   source: esdras-6
+  zh:
+    change: '拉5:3-17转到达乃要求交代建殿工程、访问耶路撒冷和报告，拉6:6-13转到大利乌下令支持建殿工程：这些是另一个地点和其他人物的场景。'
 - date: '2026-10-13'
   change: El resumen se ciñe al hallazgo (Esd 6:1-5); la consulta de Tatenái y la orden de Darío tienen ahora sus propios
     sucesos.
   source: esdras-6
+  zh:
+    change: '摘要只限于发现（拉6:1-5）；达乃的询问和大利乌的命令现在各有自己的事件。'
 - date: '2026-10-13'
   change: 'Esd 6:1 dice que la búsqueda se hizo por orden del rey Darío: va en people, sin situarlo en Ecbátana.'
   source: esdras-6
+  zh:
+    change: '拉6:1说搜寻是奉大利乌王命进行的：放在人物中，没有把它定位在埃克巴他拿。'
 present: []
 narrative_order:
   series: esdras
   order: 6001
 checked_on: '2026-10-13'
 status: pending
+
+zh:
+  title: '在埃克巴他拿发现居鲁士的诏令'
+  summary: '奉大利乌之命，人在王室档案库中搜寻，结果在米底亚的埃克巴他拿城堡中发现了居鲁士元年的备忘录：圣殿、其尺寸、其费用以及器皿的归还。'
+  reason: '《洞悉圣经》「大流士」第2条和「埃克巴他拿」；「波斯，波斯人」给出18年。年份是我们的推算，因此仍待定。'
+  checked_on: '2026-11-25'
+  status: pending

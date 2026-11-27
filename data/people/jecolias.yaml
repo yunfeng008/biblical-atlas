@@ -3,6 +3,8 @@ id: jecolias
 name: Jecolías
 names:
 - name: Jecolías
+  zh:
+    name: 耶可利雅
 perspicacia: '1200002354'
 summary: Mujer de Jerusalén, madre del rey Uzías, también llamado Azarías, y esposa del rey Amasías. Perspicacia pone el nacimiento
   de su hijo hacia 845 a.e.c.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Jecolías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jecol%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶可利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%8F%AF%E5%88%A9%E9%9B%85/
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: 列王纪下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/
 relations:
 - type: lived_in
   place: jerusalen
@@ -29,5 +37,14 @@ relations:
   reason: 2Re 15:2 la llama Jecolías de Jerusalén.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下15:2称她为耶路撒冷的耶可利雅。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶可利雅
+  reason: 《洞悉圣经》“耶可利雅”；王下15:2。
+  summary: 耶路撒冷的女子，是乌西雅王（又名亚撒利雅）的母亲、亚玛谢王的妻子。《洞悉圣经》把她儿子的出生定在约公元前845年。
+  checked_on: '2026-11-27'
+  status: pending

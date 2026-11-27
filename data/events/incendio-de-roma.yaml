@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: julio de 64 e.c.
+  zh:
+    text: '公元64年7月'
 places:
 - roma
 people: []
@@ -24,3 +26,11 @@ sources:
 search: incendio de Roma 64
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '罗马大火'
+  summary: '一场大火烧毁了罗马四分之一的城区。尼禄把罪名推给基督徒，开始残酷迫害他们。'
+  reason: '《洞悉圣经》“年表”把大火定在公元64年7月；“凯撒”条目补充了被毁的部分和尼禄对基督徒的指控。'
+  search: '罗马大火 公元64年'
+  checked_on: '2026-11-25'
+  status: pending

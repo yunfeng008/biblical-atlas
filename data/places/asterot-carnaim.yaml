@@ -3,8 +3,13 @@ id: asterot-carnaim
 name: Asterot-Carnaim
 names:
 - name: Asterot-Carnaim
+  zh:
+    name: '亚斯他录加宁'
 - name: Asterot-qarnaim
   note: Grafía de Perspicacia.
+  zh:
+    name: '亚斯他录加宁'
+    note: '《洞悉圣经》的拼写。'
 type: city
 lat: 32.804167
 lon: 36.015833
@@ -24,5 +29,15 @@ links:
 - title: 'Perspicacia: «Asterot-qarnaim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asterot-qarnaim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚斯他录加宁”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E4%BB%96%E7%BD%97%E5%8A%A0%E5%AE%81/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚斯他录加宁'
+  summary: '约旦河以东一地，基大老玛在此击败利乏音人。可能是亚斯她录的全名，或是亚斯她录与一个名为加宁的城镇相邻。'
+  reason: '《洞悉圣经》“亚斯他录加宁”；创14:5。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible的点在特尔亚斯他录，亚斯她录通常定位于此；加宁被认为与附近的谢赫萨阿德有关。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: miguel-hijo-de-jesisai
 name: Miguel
 names:
 - name: Miguel
+  zh:
+    name: 米迦勒
 perspicacia: 1200003035#8
 disambiguation: Miguel hijo de Jesisái (1Cr 5:14); no es ninguno de los otros Miguel que numera Perspicacia «Miguel».
 distinct_from:
@@ -25,6 +27,9 @@ links:
 - title: 'Perspicacia: «Miguel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Miguel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米迦勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%BF%A6%E5%8B%92/
 relations:
 - type: kin
   person: jesisai
@@ -35,5 +40,15 @@ relations:
   reason: 1Cr 5:14 da la línea de padre a hijo, de Buz a Abihail.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:14给出父子谱系，从布斯到亚比孩。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 耶西筛的儿子米迦勒（代上5:14）；不是《洞悉圣经》“米迦勒”所列的其他米迦勒。
+  name: 米迦勒
+  reason: 《洞悉圣经》“米迦勒”第8条；代上5:14。
+  summary: 迦得人，是布斯的后代、耶西筛的儿子。他的时代比亚比孩的儿子米迦勒早至少五代。
+  checked_on: '2026-11-27'
+  status: pending

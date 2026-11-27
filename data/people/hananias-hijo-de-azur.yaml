@@ -3,6 +3,8 @@ id: hananias-hijo-de-azur
 name: Hananías
 names:
 - name: Hananías
+  zh:
+    name: 哈拿尼雅
 perspicacia: 1200001853#5
 disambiguation: El profeta falso de Gabaón, hijo de Azur, que rompió el yugo de Jeremías; no es Sadrac, cuyo nombre hebreo
   también era Hananías, ni el padre del príncipe Sedequías ni el abuelo de Iriya.
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Hananías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hanan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拿尼雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E5%B0%BC%E9%9B%85/
 - title: Jeremías 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/28/
   type: bible
+  zh:
+    title: 耶利米书 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/28/
 relations:
 - type: kin
   person: azur-padre-de-hananias
@@ -32,6 +40,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶28:1：押朔的儿子哈拿尼雅。
 - type: lived_in
   place: gabaon
   sources:
@@ -41,6 +51,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶28:1称他为基遍的哈拿尼雅；《洞悉圣经》说他是那个便雅悯城的先知。
 - type: tie
   person: jeremias-profeta
   word: enemy
@@ -53,6 +65,8 @@ relations:
     habla mediante Jeremías», cap. 5, párr. 6, lo cuenta entre sus enemigos.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶28:1-17：他在公开场合反驳耶利米，打断了他的轭。《洞悉圣经》说他反对耶利米，《上帝通过耶利米对我们说话》第5章第6段把他算在耶利米的敌人当中。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -70,3 +84,11 @@ distinct_from:
 - hananias-cabeza-del-pueblo
 - hananias-de-la-casa-de-jeremias
 - hananias-trompetista-de-la-inauguracion
+
+zh:
+  disambiguation: 基遍的假先知，押朔的儿子，打断了耶利米的轭；不是沙得拉（他的希伯来名字也是哈拿尼雅），也不是首领西底家的父亲，更不是伊利雅的祖父。
+  name: 哈拿尼雅
+  reason: 《洞悉圣经》“哈拿尼雅”第5条；耶28:1-17。《圣经全部是受上帝感示的，都是有益的》第24卷把他的死算在耶利米看到应验的预言当中。
+  summary: 基遍的假先知。在西底家第四年，他在圣殿里宣告，两年内耶和华要打碎巴比伦的权势，还打断了耶利米的轭。正如耶利米所说，他那年就死了。
+  checked_on: '2026-11-27'
+  status: pending

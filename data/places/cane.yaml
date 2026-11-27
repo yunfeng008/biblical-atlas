@@ -3,6 +3,8 @@ id: cane
 name: Cané
 names:
 - name: Cané
+  zh:
+    name: 干尼
 type: city
 lat: null
 lon: null
@@ -27,6 +29,10 @@ candidates:
   note: 'Centro: punto medio entre el punto de Harán y el que OpenBible da a Edén 2 (Bit-Adini). El radio de 150 km es nuestro.'
   coord_source: calculation
   checked_on: '2026-10-13'
+  zh:
+    name: 美索不达米亚北部，往幼发拉底河中游去
+    reason: 《洞悉圣经》“干尼”：因为它是和哈兰、以登一起被提到的，它可能在美索不达米亚北部，往幼发拉底河中段去。
+    note: 中心：哈兰的点和 OpenBible 给以登2（比阿迪尼）的点之间的中点。150公里的半径是我们定的。
 summary: Lugar que comerciaba con Tiro junto con Harán y Edén, así que quizá estaba en el norte de Mesopotamia. Algunos eruditos
   ven en su nombre una forma breve de Calné.
 reason: Perspicacia «Cané»; Eze 27:23. Solo una zona, porque Perspicacia no da ningún sitio.
@@ -42,8 +48,23 @@ links:
 - title: 'Perspicacia: «Cané»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Can%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“干尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B9%B2%E5%B0%BC/
 - title: Ezequiel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/27/
   type: bible
+  zh:
+    title: 以西结书 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/27/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 干尼
+  summary: 和哈兰、以登一起跟推罗做生意的地方，所以它可能在美索不达米亚北部。有些学者认为它的名字是迦勒尼的简称。
+  reason: 《洞悉圣经》“干尼”；结27:23。只有一个地区，因为《洞悉圣经》没有给任何地点。
+  not_claimed:
+  - 肯定是迦勒尼：有些学者这样认为，OpenBible 把它等同于叙利亚的迦勒尼，但《洞悉圣经》没有断定。
+  checked_on: '2026-11-25'
+  status: pending

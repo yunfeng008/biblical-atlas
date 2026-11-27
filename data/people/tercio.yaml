@@ -3,6 +3,8 @@ id: tercio
 name: Tercio
 names:
 - name: Tercio
+  zh:
+    name: '德丢'
 date:
   from: 56
   to: 56
@@ -22,9 +24,15 @@ links:
 - title: 'Perspicacia: «Tercio»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tercio/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“德丢”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BE%B7%E4%B8%A2/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/罗马书/16/'
 perspicacia: '1200004371'
 checked_on: '2026-09-29'
 status: verified
@@ -47,3 +55,11 @@ relations:
   reason: Escribe Romanos con Pablo en Corinto (Ro 16:22). La Tabla de los libros fecha Romanos hacia 56.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他在哥林多和保罗一起写罗马书（罗16:22）。圣经卷目把罗马书定在约56年。'
+zh:
+  name: '德丢'
+  summary: '按保罗口授写下罗马书的秘书，并加上自己的问候。他是保罗的秘书中唯一知道名字的一位。'
+  reason: '《洞悉圣经》“德丢”；罗16:22。日期是罗马书的成书年份，按圣经卷目，写于哥林多，约56年。'
+  checked_on: '2026-11-25'
+  status: pending

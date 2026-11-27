@@ -3,6 +3,8 @@ id: tertulo
 name: Tértulo
 names:
 - name: Tértulo
+  zh:
+    name: '帖土罗'
 date:
   from: 56
   to: 56
@@ -25,9 +27,15 @@ links:
 - title: 'Perspicacia: «Tértulo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/T%C3%A9rtulo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“帖土罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%96%E5%9C%9F%E7%BD%97/'
 - title: Hechos 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/24/
   type: bible
+  zh:
+    title: '使徒行传 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/24/'
 perspicacia: '1200004372'
 checked_on: '2026-09-29'
 status: verified
@@ -51,3 +59,13 @@ relations:
     3, párr. 26 y 27).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他和大祭司、几位长老一起下到该撒利亚（徒24:1）。这发生在56年被捕几天后（研究3，第26、27段）。'
+zh:
+  name: '帖土罗'
+  summary: '在该撒利亚向腓力斯陈述犹太人对保罗的控告的演说家。他的讲辞几乎全是奉承总督的话。'
+  reason: '《洞悉圣经》“帖土罗”；徒24:1-8。这是被捕的那一年：保罗在56年五旬节前后到达耶路撒冷（研究3，第26、27段）。'
+  not_claimed:
+  - '他是犹太人还是罗马人：《洞悉圣经》说不知道。'
+  checked_on: '2026-11-25'
+  status: pending

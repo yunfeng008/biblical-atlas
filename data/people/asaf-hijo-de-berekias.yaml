@@ -3,6 +3,8 @@ id: asaf-hijo-de-berekias
 name: Asaf
 names:
 - name: Asaf
+  zh:
+    name: 亚萨
 perspicacia: 1200000400#1
 disambiguation: El músico levita de David, hijo de Berekías; no el padre de Joah en tiempos de Ezequías ni el guarda del parque
   del rey Artajerjes.
@@ -14,6 +16,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1077-1038 a.e.c. (en el reinado de David)
+  zh:
+    text: 公元前1077-1038年（在大卫统治期间）
 summary: Levita descendiente de Guersom al que David puso al frente de los cantores, con címbalos; acompañó el traslado del
   Arca. Doce salmos llevan su nombre, quizá por la casa de cantores que salió de él.
 reason: Perspicacia «Asaf», núm. 1, y «Berekías», núm. 1; 1Cr 6:39 lo da como hijo de Berekías. El encabezamiento de Sal 50
@@ -49,21 +53,39 @@ links:
 - title: 'Perspicacia: «Asaf»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asaf/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%90%A8/
 - title: 'Perspicacia: «Berekías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Berek%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比利基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%88%A9%E5%9F%BA%E9%9B%85/
 - title: Salmo 50 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/50/
   type: bible
+  zh:
+    title: 诗篇 50（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/50/
 - title: Salmo 73 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/73/
   type: bible
+  zh:
+    title: 诗篇 73（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/73/
 - title: Salmo 74 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/74/
   type: bible
+  zh:
+    title: 诗篇 74（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/74/
 - title: Salmo 75 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/75/
   type: bible
+  zh:
+    title: 诗篇 75（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/75/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -82,6 +104,8 @@ relations:
   reason: '1Cr 6:39: Asaf, «hijo de Berekías».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:39：亚萨是“比利家的儿子”。
 - type: accompanies
   person: heman-hijo-de-joel
   word: fellow_worker
@@ -91,6 +115,8 @@ relations:
   reason: '1Cr 6:39: su «hermano» Asaf, compañero levita según la nota, se ponía a su derecha.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:39：他的“兄弟”亚萨是利未同伴，按注释的说法，站在希幔右边。
 - type: tie
   person: david
   word: master
@@ -101,3 +127,15 @@ relations:
   reason: '1Cr 25:6: los tres jefes de los cantores, Asaf, Jedutún y Hemán, dependían del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:6：三位歌者首领亚萨、耶杜顿和希幔都归王管理。
+
+zh:
+  disambiguation: 大卫的音乐家利未人，比利家的儿子；不是希西家时代约亚的父亲，也不是亚达薛西王的园林看守。
+  name: 亚萨
+  not_claimed:
+  - 亚萨亲自写了所有以他命名的诗篇：第74篇哀悼耶路撒冷的毁灭，那是他之后很久的事。
+  reason: 《洞悉圣经》“亚萨”第1条和“比利家”第1条；代上6:39说他是比利家的儿子。诗50的题注把那篇诗归于他。
+  summary: 革顺后裔的利未人，大卫立他为歌者之首，敲钹；他陪同约柜的运送。十二篇诗篇以他的名字命名，也许是因为出自他的歌者家族。
+  checked_on: '2026-11-27'
+  status: pending

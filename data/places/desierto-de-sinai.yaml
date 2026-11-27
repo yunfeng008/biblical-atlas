@@ -3,9 +3,14 @@ id: desierto-de-sinai
 name: Desierto de Sinaí
 names:
 - name: Desierto de Sinaí
+  zh:
+    name: 西奈旷野
 - name: Horeb
   note: 'Perspicacia «Horeb»: el nombre suele designar la región montañosa que rodea el monte Sinaí, que es este desierto.
     El monte lleva también ese nombre.'
+  zh:
+    name: 何烈
+    note: 《洞悉圣经》“何烈山”：这个名字通常指环绕西奈山的山区，就是这片旷野。那座山也叫这个名字。
 type: desert
 lat: 28.539722
 lon: 33.973333
@@ -54,11 +59,28 @@ links:
 - title: 'Perspicacia: «Sinaí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sina%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%A5%88/
 - title: 'Perspicacia: «Horeb»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Horeb/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何烈山”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E7%83%88%E5%B1%B1/
 - title: Éxodo 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/17/
   type: bible
+  zh:
+    title: 出埃及记 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/17/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 西奈旷野
+  summary: 西奈山脚下的旷野，靠近利非订，以色列在那里扎营将近一年。叶忒罗在那里把摩西的家人带来，律法之约在那里立定，会幕在那里建造。
+  reason: 《洞悉圣经》“西奈”第2条、“何烈山”第1段和“会幕”，“什么时候落成”一节；出17:6；18:5；19:1、2，和32到40章，营地在山脚下。OpenBible：只取这个点。
+  coord_note: OpenBible 在杰贝勒穆萨的点，一个约50公里地区的中心。圣经没有给出它的界限。
+  checked_on: '2026-11-25'
+  status: pending

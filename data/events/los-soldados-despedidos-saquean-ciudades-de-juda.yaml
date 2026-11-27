@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 858 y c. 844 a.e.c. (tiempo narrativo: mientras Amasías combate contra Edom)'
+  zh:
+    text: '公元前858–约公元前844年之间（叙事时间：在亚玛谢与以东作战期间）'
 narrative_order:
   series: 2-cronicas
   order: 25013
@@ -35,8 +37,21 @@ links:
 - title: 2 Crónicas 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/25/
   type: bible
+  zh:
+    title: '历代志下 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/25/'
 - title: 'Perspicacia: «Bet-horón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-hor%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯和仑”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%92%8C%E4%BB%91/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '被遣散的以色列士兵洗劫犹大的城市'
+  summary: '因为被遣散而恼怒，以色列的士兵攻打犹大的城市，从撒玛利亚到伯和仑：杀了三千人，夺了许多战利品。'
+  reason: '代下25:10、13；《洞悉圣经》“亚玛谢”第2条和“伯和仑”，后者没有说是指哪一个伯和仑。这事发生在亚玛谢与以东作战期间，在公元前858至约公元前844年之间（附录A6-A）。'
+  checked_on: '2026-11-25'
+  status: pending

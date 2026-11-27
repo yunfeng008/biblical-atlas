@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 940 y 921 a.e.c. (tiempo narrativo: después del Carmelo y antes de la viña de Nabot)'
+  zh:
+    text: 公元前940–921年（叙事时间：迦密山之后，拿伯的葡萄园之前）
 narrative_order:
   series: 1-reyes
   order: 19001
@@ -36,5 +38,15 @@ links:
 - title: 1 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/19/
   type: bible
+  zh:
+    title: 列王纪上 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/19/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 耶洗别发誓要杀以利亚
+  summary: 亚哈告诉耶洗别，以利亚用刀杀了巴力的先知。她派一个使者去，凭她的神发誓，明天他也要落得同样的下场。
+  reason: 《洞悉圣经》“亚哈”第1条第4段：亚哈回到耶斯列，耶洗别在那里，他告诉了她；“耶洗别”第1条第3段。日期：在迦密山之后，在呼召以利沙和拿伯的葡萄园之前（附表A6-A）。
+  checked_on: '2026-11-25'
+  status: pending

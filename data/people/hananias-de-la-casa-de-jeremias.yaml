@@ -3,6 +3,8 @@ id: hananias-de-la-casa-de-jeremias
 name: Hananías
 names:
 - name: Hananías
+  zh:
+    name: 哈拿尼雅
 perspicacia: 1200001853#10
 summary: Sacerdote que, en días de Joiaquim, encabezaba la casa paterna de Jeremías; Perspicacia lo sitúa durante la gobernación
   de Nehemías.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Hananías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hanan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拿尼雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E5%B0%BC%E9%9B%85/
 relations:
 - type: kin
   person: jeremias-sacerdote-de-zorobabel
@@ -25,6 +30,8 @@ relations:
     núm. 8, el Jeremías del regreso.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12：耶利米家的哈拿尼雅。《洞悉圣经》“耶利米”第10条没有定论，这个家族是不是第8条、回归的耶利米的家族。
 - type: holds_office
   office: priest
   inferred: false
@@ -33,6 +40,8 @@ relations:
   reason: 'Ne 12:12: los jefes de las casas paternas de días de Joiaquim eran sacerdotes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12：约雅金时代父家的首领都是祭司。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -52,3 +61,11 @@ distinct_from:
 - sadrac
 disambiguation: 'Hananías núm. 10 de Perspicacia: el cabeza de la casa de Jeremías (Ne 12:12); no los demás Hananías que registra
   Perspicacia «Hananías».'
+
+zh:
+  disambiguation: 《洞悉圣经》“哈拿尼雅”第10条：耶利米家的首领（尼12:12）；不是《洞悉圣经》“哈拿尼雅”条下记录的其他哈拿尼雅。
+  name: 哈拿尼雅
+  reason: 《洞悉圣经》“哈拿尼雅”第10条；尼12:12、26。
+  summary: 祭司，在约雅金时代带领耶利米的父家；《洞悉圣经》把他放在尼希米治理时期。
+  checked_on: '2026-11-27'
+  status: pending

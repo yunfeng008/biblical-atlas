@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 778 y 716 a.e.c. (tiempo narrativo: durante la obra de Isaías)'
+  zh:
+    text: 公元前778–716年（叙事时间：以赛亚传道期间）
 narrative_order:
   series: isaias
   order: 14027
@@ -62,11 +64,27 @@ links:
 - title: Isaías 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/21/
   type: bible
+  zh:
+    title: 以赛亚书 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/21/
 - title: Isaías 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/23/
   type: bible
+  zh:
+    title: 以赛亚书 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/23/
 - title: 'Perspicacia: «Isaías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isa%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以赛亚书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 以赛亚宣告列国要荒凉
+  summary: 以赛亚宣告耶和华对邻国的审判：非利士、摩押、大马士革、古实和埃及、巴比伦、以东、阿拉伯各部族和推罗，也宣告耶路撒冷要受审判，因为她倚靠防御工事而不倚靠上帝。
+  reason: 《圣经全部是受上帝感示的，都是有益的》第23卷第15和16段把赛14:28–23:18归在一起。赛14:28是公元前746年的事，但针对大马士革的信息在它陷落之前，发生在亚哈斯的日子。其余部分没有日期；这卷书以希西家（公元前716年）作结。
+  checked_on: '2026-11-25'
+  status: pending

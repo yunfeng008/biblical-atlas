@@ -3,6 +3,8 @@ id: conanias-levita-de-josias
 name: Conanías
 names:
 - name: Conanías
+  zh:
+    name: 哥楠雅
 perspicacia: 1200001019#2
 summary: Jefe levita en tiempos de Josías. Con sus hermanos Semaya y Netanel y con otros jefes, dio a los levitas 5.000 animales
   y 500 reses para la Pascua del año 18 del rey.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Conanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Conan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哥楠雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E6%A5%A0%E9%9B%85/
 disambiguation: El jefe levita de la Pascua de Josías (Perspicacia «Conanías», núm. 2); no el levita que guardaba las contribuciones
   en días de Ezequías.
 relations:
@@ -25,6 +30,8 @@ relations:
   reason: 2Cr 35:9 lo nombra el primero de los jefes de los levitas.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下35:9把他列为利未首领中的第一位。
 - type: kin
   person: semaya-levita-de-josias
   word: brother
@@ -34,6 +41,8 @@ relations:
   reason: 2Cr 35:9 llama a Semaya hermano de Conanías.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下35:9称示玛雅为哥楠雅的兄弟。
 - type: kin
   person: netanel-levita-de-josias
   word: brother
@@ -43,7 +52,17 @@ relations:
   reason: 2Cr 35:9 llama a Netanel hermano de Conanías.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下35:9称拿坦业为哥楠雅的兄弟。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - conanias-de-tiempos-de-ezequias
+
+zh:
+  disambiguation: 约西亚逾越节的利未首领（《洞悉圣经》“哥楠雅”第2条）；不是希西家时代看管供物的利未人。
+  name: 哥楠雅
+  reason: 《洞悉圣经》“哥楠雅”第2条；代下35:9、19。
+  summary: 约西亚时代的利未首领。他和兄弟示玛雅、拿坦业及其他首领一起，为王十八年的逾越节给了利未人5000只牲畜和500头牛。
+  checked_on: '2026-11-27'
+  status: pending

@@ -47,13 +47,28 @@ links:
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: '以赛亚书 37（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/'
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: '列王纪下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/'
 history:
 - date: '2026-09-30'
   change: 'Se funde con el suceso de 2 Reyes, dueño del relato: toma su título, su resumen y su orden, y suma el monte Moria,
     donde Ezequías entró en la casa de Jehová.'
   source: 2-reyes-19
+  zh:
+    change: '与列王纪下那件事合并，由列王纪下那件主导叙述：采用它的标题、概述和次序，并加上摩利亚山——希西家在那里进了耶和华的殿。'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '希西家穿着麻布，派人去求问以赛亚'
+  summary: '拉伯沙基的侮辱让希西家很痛苦，他穿上麻布，去圣殿，派以利亚敬、舍伯那和年老的祭司去见以赛亚。耶和华回答说不要害怕：亚述王要回到自己的国家。'
+  reason: '赛37:1-7紧接拉伯沙基的话，在公元前732年（研究3；《洞悉圣经》“希西家”）。以赛亚住在耶路撒冷；经文没有说他在城里什么地方接待使者。'
+  checked_on: '2026-11-25'
+  status: pending

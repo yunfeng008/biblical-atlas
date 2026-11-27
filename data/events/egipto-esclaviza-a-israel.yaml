@@ -2,6 +2,8 @@
 id: egipto-esclaviza-a-israel
 title: Un nuevo rey de Egipto esclaviza a Israel
 date:
+  zh:
+    text: '公元前1657年至1597年之间（叙事时间：约瑟去世之后、针对希伯来婴孩的命令之前）'
   from: -1656
   to: -1596
   precision: range
@@ -36,5 +38,15 @@ links:
 - title: Éxodo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/1/
   type: bible
+  zh:
+    title: '出埃及记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/1/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '埃及的新王奴役以色列'
+  summary: '约瑟和他那一代人都死了，以色列人增多，新王把他们看作威胁。埃及人用和泥、制砖和田间劳作强迫他们服苦役，叫他们建造比东和兰塞。'
+  reason: '约瑟死于公元前1657年（研究3）。据《洞悉圣经》“出埃及”，针对婴孩的命令在亚伦公元前1597年出生时还没有颁布；“兰塞”说那城在摩西出生前就已在建造。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: zia
 name: Zía
 names:
 - name: Zía
+  zh:
+    name: 西亚
 perspicacia: '1200004723'
 summary: Gadita de Basán, uno de los siete hijos de Abihail.
 reason: Perspicacia «Zía»; 1Cr 5:13, 14.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Zía»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Z%C3%ADa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“齐亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BD%90%E4%BA%9A/
 relations:
 - type: kin
   person: abihail-hijo-de-huri
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 5:13, 14: los siete eran hijos de Abihail.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:13、14：七个人都是亚比孩的儿子。
 - type: lived_in
   place: galaad
   inferred: false
@@ -31,6 +38,8 @@ relations:
   reason: 1Cr 5:16 los sitúa en Galaad, en Basán con sus pueblos y en los pastos de Sarón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:16说他们住在基列、巴珊的城镇和沙仑的草场。
 - type: lived_in
   place: basan
   inferred: false
@@ -39,6 +48,8 @@ relations:
   reason: 1Cr 5:16 los sitúa en Galaad, en Basán con sus pueblos y en los pastos de Sarón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:16说他们住在基列、巴珊的城镇和沙仑的草场。
 - type: lived_in
   place: saron-de-gad
   inferred: false
@@ -47,5 +58,14 @@ relations:
   reason: 1Cr 5:16 los sitúa en Galaad, en Basán con sus pueblos y en los pastos de Sarón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:16说他们住在基列、巴珊的城镇和沙仑的草场。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 西亚
+  reason: 《洞悉圣经》“西亚”；代上5:13、14。
+  summary: 巴珊的迦得人，亚比孩七个儿子之一。
+  checked_on: '2026-11-27'
+  status: pending

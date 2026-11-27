@@ -3,6 +3,8 @@ id: azarias-hijo-de-natan
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#5
 disambiguation: Azarías hijo de Natán, jefe de los comisarios de Salomón; no Azarías hijo de Sadoc ni los demás Azarías de
   Perspicacia.
@@ -44,6 +46,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: kin
   person: natan-padre-de-zabud
@@ -56,6 +61,8 @@ relations:
     el profeta.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:5称他为拿单的儿子。《洞悉圣经》“拿单”第2条说亚撒利雅和撒布是同一个拿单的儿子，也许就是那位先知。
 - type: tie
   person: salomon
   word: master
@@ -65,5 +72,15 @@ relations:
   reason: '1Re 4:5: estaba al mando de los comisarios del rey Salomón.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:5：他统管所罗门王的督办官。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 拿单的儿子亚撒利雅，所罗门督办官的首领；不是撒督的儿子亚撒利雅，也不是《洞悉圣经》的其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第5条和“拿单”第2条；王上4:5、7、19。
+  summary: 拿单的儿子，所罗门王手下十二个督办官的首领，负责供应王室。
+  checked_on: '2026-11-27'
+  status: pending

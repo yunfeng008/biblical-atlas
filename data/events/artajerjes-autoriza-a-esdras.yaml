@@ -2,6 +2,8 @@
 id: artajerjes-autoriza-a-esdras
 title: Artajerjes autoriza a Esdras a ir a Jerusalén
 date:
+  zh:
+    text: '公元前468年（亚达薛西第七年）'
   from: -467
   to: -467
   precision: year
@@ -32,8 +34,21 @@ links:
 - title: 'Perspicacia: «Artajerjes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Artajerjes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚达薛西”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%BE%BE%E8%96%9B%E8%A5%BF/'
 - title: Esdras 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/7/
   type: bible
+  zh:
+    title: '以斯拉记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/7/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '亚达薛西授权以斯拉前往耶路撒冷'
+  summary: '在他第七年，亚达薛西给以斯拉一道诏书：他可以带领愿意去的以色列人，携带为圣殿的金银和王府库的款项，并在幼发拉底河以西任命审判官。'
+  reason: '《洞悉圣经》「亚达薛西」第2条和「以斯拉」第1条；研究3（公元前468年）。虽以斯拉记第7章把诏书抄录在后，此事发生在拉7:9出发之前。无地点：经文没有说王在哪里。'
+  checked_on: '2026-11-25'
+  status: pending

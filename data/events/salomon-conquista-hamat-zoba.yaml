@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: acabados los veinte años de obras y antes de morir Salomón)'
+  zh:
+    text: 公元前1014–998年之间（叙事时间：二十年工程完工之后，所罗门去世之前）
 narrative_order:
   series: 2-cronicas
   order: 8003
@@ -32,5 +34,15 @@ links:
 - title: 'Perspicacia: «Hamat-zobá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hamat-zob%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈马琐巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E9%A9%AC%E7%90%90%E5%B7%B4/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 所罗门攻取哈马琐巴
+  summary: 二十年工程完工后，所罗门攻打哈马琐巴并攻取。这是圣经记载的他唯一一次军事行动；之后他在哈马建造储藏城。
+  reason: 代下8:1-4。《洞悉圣经》“所罗门”把二十年工程结束在公元前1014年，所罗门在位至998年。《洞悉圣经》“哈马琐巴”和“哈马，哈马人”把这次征服与所罗门对哈马的统治连在一起。
+  checked_on: '2026-11-25'
+  status: pending

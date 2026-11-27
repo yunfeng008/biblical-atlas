@@ -3,6 +3,8 @@ id: colosas
 name: Colosas
 names:
 - name: Colosas
+  zh:
+    name: '歌罗西'
 type: city
 lat: 37.78664
 lon: 29.25994
@@ -22,8 +24,20 @@ links:
 - title: 'Perspicacia: «Colosas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Colosas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“歌罗西”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E7%BD%97%E8%A5%BF/'
 - title: Colosenses 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/colosenses/1/
   type: bible
+  zh:
+    title: '歌罗西书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%AD%8C%E7%BD%97%E8%A5%BF%E4%B9%A6/1/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '歌罗西'
+  summary: '吕古斯河谷的城市，在亚细亚省；保罗没有在那里传过道，但写信给那里的会众。'
+  reason: '《洞悉圣经》“歌罗西”描述此地；见西1:2；4:7-9。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: ladan-hijo-de-guerson
 name: Ladán
 names:
 - name: Ladán
+  zh:
+    name: 拉但
 perspicacia: 1200002660#2
 disambiguation: El guersonita de 1Cr 23:7; no el efraimita antepasado de Josué que Perspicacia «Ladán» trata como núm. 1.
 summary: Levita de la rama de Guersón del que salieron varias casas paternas, contadas cuando David repartió el servicio.
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Ladán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lad%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉但”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E4%BD%86/
 relations:
 - type: kin
   person: guerson
@@ -33,6 +38,8 @@ relations:
     y «Ladán», núm. 2, lo identifica con Libní.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:7把他和示米列在革舜人当中；《洞悉圣经》“雅哈”第3条称示米为革舜的另一个儿子，“拉但”第2条把他认作立尼。
 - type: kin
   person: simei-hijo-de-guerson
   word: brother
@@ -45,6 +52,8 @@ relations:
     el otro hijo de Guersón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:7把拉但和示米并列为革舜的两个分支；《洞悉圣经》“雅哈”第3条说示米是革舜的另一个儿子。
 - type: same_as
   person: libni-hijo-de-guerson
   certainty: probable
@@ -58,7 +67,17 @@ relations:
     hermano de Libní.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“拉但”第2条说他看来也叫立尼。代上23:7把他和示米并列，示米是立尼的兄弟。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - ladan-hijo-de-tahan
+
+zh:
+  name: 拉但
+  disambiguation: 代上23:7的革舜人拉但；不是《洞悉圣经》“拉但”第1条的以法莲人、约书亚的先祖。
+  summary: 革舜支的利未人，大卫分派圣所服侍的时候，几个父家从他而来。《洞悉圣经》认为他就是革舜的儿子立尼。
+  reason: 《洞悉圣经》“拉但”第2条；代上23:7-9。
+  checked_on: '2026-11-27'
+  status: pending

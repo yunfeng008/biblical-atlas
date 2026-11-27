@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1474 a.e.c. (año cuadragésimo del éxodo)
+  zh:
+    text: '公元前1474年（出埃及第四十年）'
 narrative_order:
   series: numeros
   order: 20002
@@ -41,5 +43,15 @@ links:
 - title: Números 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/20/
   type: bible
+  zh:
+    title: '民数记 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/20/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '摩西在米利巴从磐石取水'
+  summary: '在加低斯没有水，百姓与摩西和亚伦争吵。耶和华吩咐对磐石说话，叫磐石出水，摩西却击打磐石两下。水流出来了，但因为他们没有尊耶和华为圣，两人都不能进入那地。'
+  reason: '《洞悉圣经》“米利巴”第2条：这件事看来发生在第四十年，亚伦去世（公元前1474年，“亚伦”第4段）之前。诗106:32、33提到这事。'
+  checked_on: '2026-11-25'
+  status: 'pending'

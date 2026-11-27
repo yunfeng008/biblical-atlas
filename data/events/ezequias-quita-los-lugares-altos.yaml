@@ -38,10 +38,22 @@ links:
 - title: 2 Reyes 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/18/
   type: bible
+  zh:
+    title: '列王纪下 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/18/'
 history:
 - date: '2026-10-13'
   change: 'Fecha anclada en 745: Perspicacia «Ezequías» cuenta su primer año desde nisán de 745 y pone esto tras la Pascua
     de ese año, como los sucesos de 2Cr 29-31.'
   source: 2-cronicas-31
+  zh:
+    change: '日期定在公元前745年：《洞悉圣经》“希西家”从公元前745年尼散月算他的第一年，把这事放在那年逾越节之后，和代下29-31章的事件一样。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '希西家除掉邱坛，打碎铜蛇'
+  summary: '希西家除掉邱坛，打碎柱像，砍倒亚舍拉神柱。又打碎摩西造的铜蛇，百姓拜它，称它尼胡施坦。'
+  reason: '附录A6-B把他开始作王定在公元前746年；《洞悉圣经》“希西家”从公元前745年尼散月算他的第一年，把毁坏放在那年逾越节之后（代下31:1）。经文没有说地点：不定位任何人。'
+  checked_on: '2026-11-25'
+  status: pending

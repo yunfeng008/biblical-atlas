@@ -3,6 +3,8 @@ id: sealtiel
 name: Sealtiel
 names:
 - name: Sealtiel
+  zh:
+    name: 撒拉铁
 perspicacia: '1200003967'
 summary: Descendiente de David y primer hijo que tuvo Joaquín en el destierro. Se le llama padre de Zorobabel, quizá porque
   lo crió o lo heredó de su hermano Pedaya.
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Sealtiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sealtiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒拉铁”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E6%8B%89%E9%93%81/
 relations:
 - type: kin
   person: joaquin
@@ -32,6 +37,8 @@ relations:
   reason: Mt 1:12; Perspicacia «Sealtiel».
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 太1:12；《洞悉圣经》“撒拉铁”。
 - type: born_in
   place: babilonia
   inferred: true
@@ -41,6 +48,8 @@ relations:
   reason: Mt 1:12 lo pone tras la deportación y Perspicacia dice que nació durante el destierro de su padre.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 太1:12把他放在被掳之后，《洞悉圣经》说他生在他父亲被掳期间。
 - type: kin
   person: neri
   inferred: false
@@ -52,6 +61,8 @@ relations:
   checked_on: '2026-09-29'
   word: relative
   status: verified
+  zh:
+    reason: 路3:27称他为尼利的儿子；因为他父亲是耶哥尼雅，《洞悉圣经》认为他可能是尼利的女婿。
 - type: kin
   person: pedaya-hijo-de-joaquin
   word: brother
@@ -63,5 +74,14 @@ relations:
   reason: '1Cr 3:17, 18: los dos son hijos de Jeconías; Perspicacia «Pedaya», núm. 3, y «Sealtiel» los llaman hermanos.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:17、18：两人都是耶哥尼雅的儿子；《洞悉圣经》“毗大雅”第3条和“撒拉铁”称他们为兄弟。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 撒拉铁
+  reason: 《洞悉圣经》“撒拉铁”；太1:12及其注释。
+  summary: 大卫的后代，约雅斤在被掳之地生的第一个儿子。人们称他为所罗巴伯的父亲，也许因为他抚养了所罗巴伯，或是所罗巴伯从他兄弟毗大雅过继给他。
+  checked_on: '2026-11-27'
+  status: pending

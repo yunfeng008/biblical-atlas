@@ -3,6 +3,8 @@ id: abigail-hija-de-nahas
 name: Abigaíl
 names:
 - name: Abigaíl
+  zh:
+    name: 亚比该
 perspicacia: 1200000037#2
 disambiguation: La hermana de David, hija de Nahás y madre de Amasá; no Abigaíl de Carmelo, la viuda de Nabal que se casó
   con David.
@@ -19,9 +21,15 @@ links:
 - title: 'Perspicacia: «Abigail»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abigail/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比该”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E8%AF%A5/
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记下 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/17/
 relations:
 - type: kin
   person: nahas-padre-de-abigail
@@ -33,6 +41,8 @@ relations:
   reason: 2Sa 17:25 la llama hija de Nahás.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下17:25称她为拿哈施的女儿。
 - type: kin
   person: zeruya
   word: sister
@@ -44,5 +54,15 @@ relations:
   reason: 2Sa 17:25 la presenta como hermana de Zeruyá, la madre de Joab.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下17:25说她是洗鲁雅的姐妹，洗鲁雅是约押的母亲。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 大卫的姐妹，拿哈施的女儿、亚玛撒的母亲；不是迦密人亚比该，就是拿八的遗孀、后来嫁给大卫的那位。
+  name: 亚比该
+  reason: 《洞悉圣经》“亚比该”第2条和“拿哈施”第2条；撒下17:25；代上2:16、17。
+  summary: 大卫和洗鲁雅的姐妹，或许是同父异母的姐妹。她是拿哈施的女儿，和以特拉生了亚玛撒，这是她唯一已知的儿子。
+  checked_on: '2026-11-27'
+  status: pending

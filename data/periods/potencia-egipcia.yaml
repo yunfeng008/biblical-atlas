@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: después de 1600 a.e.c.
+  zh:
+    text: '公元前1600年之后'
 places:
 - egipto
 events:
@@ -25,3 +27,10 @@ sources:
 search: Egipto primera potencia mundial
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '埃及，第一个世界强国'
+  summary: '圣经历史上的第一个世界强国。在它的统治下，以色列民族形成，并于公元前1513年离开那里。我们没有它被亚述取代的日期。'
+  reason: '研究3的图表把埃及崛起为第一个强国放在公元前1600年之后；2010年11月的《警醒！》也这样称呼它。没有读过的来源给出它结束的日期。'
+  search: '埃及 第一个世界强国'
+  checked_on: '2026-11-27'
+  status: pending

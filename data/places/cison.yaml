@@ -3,12 +3,23 @@ id: cison
 name: Cisón
 names:
 - name: Cisón
+  zh:
+    name: 基顺
 - name: Arroyo de Cisón
   note: Así lo llaman Jue 4:7, 13 y Sl 83:9; la nota de Jue 4:7 da «wadi de Cisón».
+  zh:
+    name: 基顺溪
+    note: 士4:7、13和诗83:9这样称呼它；士4:7的注释给出“基顺的干河”。
 - name: Valle torrencial de Cisón
   note: Así lo titula Perspicacia.
+  zh:
+    name: 基顺溪谷
+    note: 《洞悉圣经》这样给它起名。
 - name: Aguas de Meguidó
   note: Jue 5:19. Perspicacia «Cisón» dice que se cree que la expresión se refiere a este torrente.
+  zh:
+    name: 米吉多水
+    note: 士5:19。《洞悉圣经》“基顺”说，人们认为这个说法是指这条溪流。
 type: river
 lat: 32.816667
 lon: 35.033333
@@ -31,13 +42,29 @@ links:
 - title: 'Perspicacia: «Cisón, Valle torrencial de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cis%C3%B3n-Valle-torrencial-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基顺溪谷”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E9%A1%BA%E6%BA%AA%E8%B0%B7/
 - title: Salmo 83 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/83/
   type: bible
+  zh:
+    title: 诗篇 83（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/83/
 history:
 - date: '2026-09-29'
   change: La nota de «Valle torrencial de Cisón» decía que así lo llama Jue 4:7, pero la TNM de estudio dice «arroyo de Cisón»
     en 4:7 y 4:13. Se añade ese nombre.
   source: jueces-4
+  zh:
+    change: 《基顺溪谷》的注释说士4:7这样称呼它，但学习版新世界译本在4:7和4:13说“基顺溪”。加上了这个名字。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 基顺
+  summary: 一条溪流，穿过耶斯列平原，在迦密山和加利利丘陵之间流入地中海。夏天几乎干涸，冬天会泛滥。西西拉的军队在那里覆灭。
+  reason: 《洞悉圣经》“基顺溪谷”第1至3段；士4:7、13；5:21；诗83:9。OpenBible：只取这个点。
+  coord_note: OpenBible 给整条溪流的代表点，它直线约37公里流入亚柯湾。
+  checked_on: '2026-11-25'
+  status: pending

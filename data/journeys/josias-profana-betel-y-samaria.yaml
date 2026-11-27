@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 642 a.e.c.
+  zh:
+    text: '约公元前642年'
 companions: []
 summary: Tras limpiar Jerusalén de ídolos, Josías derriba el altar de Betel y quema en él huesos de las tumbas, salvo los
   del hombre de Dios de Judá. Hace lo mismo en las ciudades de Samaria y vuelve.
@@ -37,6 +39,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 642 a.e.c.
+    zh:
+      text: '约公元前642年'
   note: Salida.
   reason: '2Re 23:4-14: limpia el templo y los alrededores de Jerusalén. Suceso josias-limpia-juda-de-idolatria.'
   sources:
@@ -44,6 +48,9 @@ stops:
   - it-josias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发。'
+    reason: '王下23:4-14：他洁净圣殿和耶路撒冷周围。“约西亚清除犹大的偶像崇拜”事件。'
 - order: 2
   place: betel
   reference: 2Re 23:15-18
@@ -55,6 +62,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 642 a.e.c.
+    zh:
+      text: '约公元前642年'
   note: Respeta la tumba del profeta de Judá, junto al que vino de Samaria.
   reason: '2Re 23:15-18: derriba y quema el altar de Betel. Suceso josias-profana-el-altar-de-betel.'
   sources:
@@ -63,6 +72,9 @@ stops:
   - it-josias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他保留犹大先知的坟墓，就是和从撒玛利亚来的那位先知葬在一起的。'
+    reason: '王下23:15-18：他拆毁并焚烧伯特利的坛。“约西亚污秽伯特利的坛”事件。'
 - order: 3
   place: israel
   reference: 2Re 23:19, 20
@@ -74,6 +86,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 642 a.e.c.
+    zh:
+      text: '约公元前642年'
   note: Las ciudades de Samaria, sin nombres; el suceso usa también israel.
   reason: '2Re 23:19, 20: quita los lugares altos de las ciudades de Samaria. Suceso josias-quita-los-lugares-altos-de-samaria.'
   sources:
@@ -81,6 +95,9 @@ stops:
   - it-josias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '撒玛利亚各城，没有名字；事件也用了以色列。'
+    reason: '王下23:19、20：他除掉撒玛利亚各城的邱坛。“约西亚除掉撒玛利亚的邱坛”事件。'
 - order: 4
   place: jerusalen
   reference: 2Re 23:20
@@ -92,9 +109,19 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 642 a.e.c.
+    zh:
+      text: '约公元前642年'
   note: null
   reason: '2Re 23:20: después regresa a Jerusalén. Mismo suceso ancla, que la incluye.'
   sources:
   - 2-reyes-23
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王下23:20：之后他返回耶路撒冷。同一个锚定事件，也包括这一站。'
+zh:
+  name: '约西亚污秽伯特利和撒玛利亚各城'
+  summary: '约西亚清除耶路撒冷的偶像后，拆毁伯特利的坛，把坟墓里的骸骨烧在坛上，只留下犹大神人的骸骨。他在撒玛利亚各城也这样做，然后回去。'
+  reason: '王下23:4-20给出次序：耶路撒冷、伯特利、撒玛利亚各城、返回。他的事件都定在约公元前642年。'
+  checked_on: '2026-11-27'
+  status: pending

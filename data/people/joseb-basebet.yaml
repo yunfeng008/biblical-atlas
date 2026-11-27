@@ -3,8 +3,13 @@ id: joseb-basebet
 name: Joseb-Basébet
 names:
 - name: Joseb-Basébet
+  zh:
+    name: 约设·巴谢别
 - name: Jasobeam
   note: Así lo llama 1Cr 11:11; Perspicacia cree que quizá es la forma más correcta del nombre.
+  zh:
+    name: 雅朔班
+    note: 代上11:11这样称呼他；《洞悉圣经》认为这可能是更正确的名字写法。
 perspicacia: '1200002521'
 summary: Tahkemonita, jefe de los tres guerreros más destacados de David. En una ocasión abatió con su lanza a 800 hombres,
   y fue uno de los tres que llevaron a David agua de Belén.
@@ -20,9 +25,15 @@ links:
 - title: 'Perspicacia: «Joseb-basébet»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joseb-bas%C3%A9bet/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约设巴设”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E8%AE%BE%E5%B7%B4%E8%AE%BE/
 - title: 'Perspicacia: «Jasobeam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jasobeam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅朔班”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%9C%94%E7%8F%AD/
 relations:
 - type: tie
   person: david
@@ -35,6 +46,8 @@ relations:
   reason: '2Sa 23:8: encabeza la lista de los guerreros poderosos de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:8：他排在大卫勇士名单的最前面。
 - type: kin
   person: zabdiel-padre-de-jasobeam
   word: father
@@ -46,5 +59,14 @@ relations:
   reason: '1Cr 27:2: Jasobeam hijo de Zabdiel; Perspicacia «Jasobeam», núm. 2, y «Zabdiel», núm. 1.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:2：雅朔班是撒拔叠的儿子；《洞悉圣经》“雅朔班”第2条和“撒拔叠”第1条。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 约设·巴谢别
+  summary: 他革扪人，大卫手下三勇士的首领。有一次他用枪杀了八百人，又是三人中去伯利恒为大卫取水的人之一。
+  reason: 《洞悉圣经》“约设·巴谢别”和“雅朔班”第2条；撒下23:8、13-17。
+  checked_on: '2026-11-27'
+  status: pending

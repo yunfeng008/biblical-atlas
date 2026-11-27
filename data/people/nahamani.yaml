@@ -3,6 +3,8 @@ id: nahamani
 name: Nahamaní
 names:
 - name: Nahamaní
+  zh:
+    name: 拿哈玛尼
 perspicacia: '1200003165'
 summary: Uno de los doce hombres que encabezan, con Zorobabel, la lista de los que volvieron del destierro en Babilonia. La
   lista paralela de Esdras no lo nombra.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Nahamaní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nahaman%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿哈玛尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%93%88%E7%8E%9B%E5%B0%BC/
 relations:
 - type: lived_in
   place: juda
@@ -23,5 +28,14 @@ relations:
   reason: 'Ne 7:6, 7: volvió con Zorobabel a Jerusalén y Judá, donde cada uno fue a su ciudad.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼7:6、7：他和所罗巴伯一起回到耶路撒冷和犹大，各人回到自己的城。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 拿哈玛尼
+  reason: 《洞悉圣经》“拿哈玛尼”；尼7:6、7。
+  summary: 十二位首领之一，与所罗巴伯一起，带领从巴比伦被掳之地回来的人。以斯拉的平行名单没有提到他。
+  checked_on: '2026-11-27'
+  status: pending

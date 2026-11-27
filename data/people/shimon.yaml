@@ -3,6 +3,8 @@ id: shimon
 name: Shimón
 names:
 - name: Shimón
+  zh:
+    name: 示门
 perspicacia: '1200004050'
 summary: 'Judaíta, padre de cuatro hijos: Amnón, Riná, Ben-Hanán y Tilón.'
 reason: Perspicacia «Shimón»; 1Cr 4:20.
@@ -13,6 +15,16 @@ links:
 - title: 'Perspicacia: «Shimón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Shim%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示门”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E9%97%A8/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 示门
+  reason: 《洞悉圣经》“示门”；代上4:20。
+  summary: 犹大人，四个儿子的父亲：暗嫩、利拿、便哈难和提伦。
+  checked_on: '2026-11-27'
+  status: pending

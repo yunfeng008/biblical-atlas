@@ -3,6 +3,8 @@ id: diotrefes
 name: Diótrefes
 names:
 - name: Diótrefes
+  zh:
+    name: '丢特腓'
 date:
   from: 98
   to: 98
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 98 e.c.
+  zh:
+    text: '约公元98年'
 summary: Miembro de una congregación que quería el primer lugar. No respetaba a Juan, no recibía a los hermanos
   que viajaban y quería expulsar a quienes sí los hospedaban.
 reason: Perspicacia «Diótrefes» (párr. 2) y «Juan, Cartas de» (párr. 17); 3Jn 9, 10.
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Diótrefes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Di%C3%B3trefes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“丢特腓”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B8%A2%E7%89%B9%E8%85%93/'
 - title: 3 Juan 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/3-juan/1/
   type: bible
+  zh:
+    title: '约翰三书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E4%B8%89%E4%B9%A6/1/'
 relations:
 - type: tie
   person: juan-apostol
@@ -40,6 +50,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 98 e.c.
+    zh:
+      text: '约公元98年'
   inferred: false
   sources:
   - 3-juan-1
@@ -50,6 +62,16 @@ relations:
     otros responsables.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    caption: '不尊重他的权威，还说他的坏话'
+    inverse_caption: '写信责备他不尊重权威'
+    reason: '约三9、10：他对约翰的话毫不尊重，还说约翰的坏话。《洞悉圣经》“丢特腓”称他不尊重使徒的权威、悖逆；《圣经全部是受上帝感示的，都是有益的》第64卷第4段补充说，他也不尊重其他负责人。'
 perspicacia: '1200001185'
 checked_on: '2026-10-15'
 status: verified
+zh:
+  name: '丢特腓'
+  summary: '会众中想居首位的人。他不尊重约翰，不接待四处奔走的弟兄，还想把接待他们的弟兄赶出去。'
+  reason: '《洞悉圣经》“丢特腓”（第2段）和“约翰书信”（第17段）；约三9、10。'
+  checked_on: '2026-11-25'
+  status: pending

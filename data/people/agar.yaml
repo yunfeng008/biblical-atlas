@@ -3,6 +3,8 @@ id: agar
 name: Agar
 names:
 - name: Agar
+  zh:
+    name: 夏甲
 date:
   from: -1932
   to: -1912
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1933-1913 a.e.c. (de su entrega a Abrán a su despedida con Ismael)
+  zh:
+    text: 约公元前1933-1913年（从她被交给亚伯兰到她和以实玛利被打发走）
 summary: Sierva egipcia de Sara que Abrahán tomó como esposa secundaria; fue madre de Ismael. Despedida con su hijo, anduvo
   por el desierto de Beer-Seba, donde Dios le mostró un pozo.
 reason: 'Perspicacia «Agar», párr. 2 a 6; Gé 16:1-16 y 21:9-21. El estudio 3: Ismael nace en 1932 a.e.c. y es despedido
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Agar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Agar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“夏甲”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%8F%E7%94%B2/
 - title: Génesis 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/16/
   type: bible
+  zh:
+    title: 创世记 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/16/
 relations:
 - type: born_in
   place: egipto
@@ -39,6 +49,8 @@ relations:
   reason: Gé 16:1, 3 la llaman sierva egipcia.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创16:1、3称她为埃及使女。
 - type: tie
   person: sara
   word: mistress
@@ -49,11 +61,22 @@ relations:
   reason: 'Gé 16:1, 8: era sierva de Sarái.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创16:1、8：她是撒莱的使女。
 perspicacia: '1200001811'
 history:
 - date: '2026-09-29'
   change: 'Gé 16:3, 4 la muestra activa antes del nacimiento de Ismael: Sarái se la da a Abrán a los diez años en Canaán,
     que el estudio 3 cita junto a 1933 a.e.c.'
   source: genesis-16
+  zh:
+    change: 创16:3、4表明她在以实玛利出生之前就起了作用：撒莱在迦南住了十年后把她给了亚伯兰，研究3把这件事和公元前1933年连在一起。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 夏甲
+  reason: 《洞悉圣经》“夏甲”第2至6段；创16:1-16和21:9-21。研究3：以实玛利生于公元前1932年，公元前1913年以撒断奶时被打发走；夏甲和他一起离开（创21:14）。
+  summary: 撒拉的埃及使女，亚伯拉罕娶她为次妻；她是以实玛利的母亲。她和儿子被打发走后，在别是巴的旷野流浪，上帝在那里给她指了一口井。
+  checked_on: '2026-11-27'
+  status: pending

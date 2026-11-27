@@ -3,6 +3,8 @@ id: isi-hijo-de-apaim
 name: Isí
 names:
 - name: Isí
+  zh:
+    name: 以示
 perspicacia: 1200002213#1
 summary: Hijo de Apaim y padre de Sesán, de la rama de Jerahmeel en Judá.
 reason: Perspicacia «Isí», núm. 1; 1Cr 2:31.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Isí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Is%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%96%BD/
 relations:
 - type: kin
   person: apaim
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:31: el hijo de Apaim fue Isí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:31：亚拜的儿子是以示。
 checked_on: '2026-10-12'
 status: verified
 disambiguation: Isí, hijo de Apaim, de la rama de Jerahmeel; no el padre de Zohet, ni el simeonita, ni el jefe de Manasés.
@@ -30,3 +37,11 @@ distinct_from:
 - isi-de-manases
 - isi-padre-de-zohet
 - isi-simeonita
+
+zh:
+  disambiguation: 亚拜的儿子以示，出自耶拉篾一支；不是琐黑的父亲，也不是西缅人，也不是玛拿西的首领。
+  name: 以示
+  reason: 《洞悉圣经》“以示”第1条；代上2:31。
+  summary: 亚拜的儿子，示珊的父亲，出自犹大的耶拉篾一支。
+  checked_on: '2026-11-27'
+  status: pending

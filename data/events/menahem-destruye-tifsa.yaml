@@ -32,8 +32,21 @@ links:
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: '列王纪下 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/'
 - title: 'Perspicacia: «Tifsah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tifsah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提弗萨”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%BC%97%E8%90%A8/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '米拿现摧毁提弗萨'
+  summary: '米拿现从得撒出发攻打提弗萨和它的领土。因为那城不开门，他就把它夷为平地，剖开孕妇的肚子。'
+  reason: '王下15:16把它放在他登基的时候；《洞悉圣经》“米拿现”说大概是在他统治之初，附录A6-B把他的统治开始定在约公元前791年。'
+  checked_on: '2026-11-25'
+  status: pending

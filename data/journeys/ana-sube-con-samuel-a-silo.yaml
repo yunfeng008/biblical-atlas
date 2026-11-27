@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1180 y 1117 a.e.c. (tiempo narrativo: después de destetar a Samuel, en días de Elí)'
+  zh:
+    text: '约公元前1180年到1117年之间（叙事时间：给撒母耳断奶之后，以利在世的日子）'
 companions:
 - elcana-hijo-de-jeroham
 summary: Cuando desteta a Samuel, Ana sube con él y con ofrendas de Ramá a Siló, lo entrega a Elí para que sirva a Jehová
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1180 y 1117 a.e.c. (tiempo narrativo: después de destetar a Samuel, en días de Elí)'
+    zh:
+      text: '约公元前1180年到1117年之间（叙事时间：给撒母耳断奶之后，以利在世的日子）'
   note: Salida. Se había quedado en casa hasta destetar al niño.
   reason: '1Sa 1:21-23: Ana no sube con los demás hasta que Samuel deja el pecho; la casa es la de Ramá (1:19). Suceso ancla:
     ana-lleva-a-samuel-a-silo (entre el nacimiento de Samuel, c. 1180, y 1117).'
@@ -49,6 +53,9 @@ stops:
   - it-samuel
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发站。她留在家里，直到孩子断奶。'
+    reason: '撒上1:21-23：孩子断奶之前，哈拿没有和其他人一起上去；家在拉玛（撒上1:19）。锚定事件：“哈拿带撒母耳上示罗”（撒母耳出生约1180年到1117年之间）。'
 - order: 2
   place: silo
   reference: 1Sa 1:24–2:10
@@ -60,6 +67,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1180 y 1117 a.e.c. (tiempo narrativo: después de destetar a Samuel, en días de Elí)'
+    zh:
+      text: '约公元前1180年到1117年之间（叙事时间：给撒母耳断奶之后，以利在世的日子）'
   note: Deja a Samuel con Elí para servir en la casa de Jehová y canta su oración.
   reason: '1Sa 1:24 dice que sube con el niño y ofrendas a Siló. Suceso ancla: cantico-de-ana (entre el nacimiento de Samuel,
     c. 1180, y 1117).'
@@ -71,6 +80,9 @@ stops:
   - it-samuel
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '她把撒母耳交给以利，在耶和华的殿里终身事奉，又唱了祷告。'
+    reason: '撒上1:24说她带着孩子和祭物上示罗去。锚定事件：“哈拿的颂歌”（撒母耳出生约1180年到1117年之间）。'
 - order: 3
   place: ramataim-zofim
   reference: 1Sa 2:11
@@ -82,6 +94,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1180 y 1117 a.e.c. (tiempo narrativo: después de destetar a Samuel, en días de Elí)'
+    zh:
+      text: '约公元前1180年到1117年之间（叙事时间：给撒母耳断奶之后，以利在世的日子）'
   note: Llegada. El versículo nombra solo a Elcaná; el niño se queda en Siló.
   reason: '1Sa 2:11 dice que Elcaná vuelve a su casa de Ramá; que Ana volviera con él es deducción (2:19, 20 cuenta los regresos
     de los años siguientes). Suceso ancla: ana-lleva-a-samuel-a-silo (entre el nacimiento de Samuel, c. 1180, y 1117).'
@@ -90,4 +104,13 @@ stops:
   - it-ana
   - it-samuel
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '到达站。那节经文只提到以利加拿；孩子留在示罗。'
+    reason: '撒上2:11说以利加拿回到拉玛的家；哈拿和他一起回来是推断（撒上2:19、20记述以后几年的回来）。锚定事件：“哈拿带撒母耳上示罗”（撒母耳出生约1180年到1117年之间）。'
+zh:
+  name: '哈拿带撒母耳上示罗'
+  summary: '给撒母耳断奶后，哈拿带着他和祭物从拉玛上示罗，把他交给以利，终身事奉耶和华，又唱了祷告。然后他们回到拉玛，孩子没有带回来。'
+  reason: '撒上1:21–2:11给出各站。jw.org 上没有年份：撒母耳出生（约1180年，书卷表）之后，扫罗受膏（1117年，研究3）之前。'
+  checked_on: '2026-11-25'
   status: pending

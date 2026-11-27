@@ -15,6 +15,8 @@ object_date:
   type: anchored
   chronology: tnm
   text: siglo I e.c. (se cree)
+  zh:
+    text: '公元1世纪（据信）'
 summary: 'Pavimento hallado en Corinto en 1929 con una inscripción latina: un Erasto, procurador y edil, lo pagó
   de su bolsillo. No se sabe si es el Erasto de Romanos 16:23.'
 reason: 'Perspicacia «Erasto», núm. 2: cuenta el hallazgo, lo cree del siglo I y deja abierta la identificación.'
@@ -23,3 +25,10 @@ sources:
 - romanos-16
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  name: '哥林多的以拉都石板路'
+  summary: '1929年在哥林多发现的一条石板路，上面有拉丁铭文：一位以拉都，是府库主管和市政官，自掏腰包铺了这条路。不知道是不是罗16:23的以拉都。'
+  reason: '《洞悉圣经》“以拉都”第2条：讲述了这次发现，认为是一世纪的东西，没有定论说是不是同一个人。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: sutelah-hijo-de-efrain
 name: Sutélah
 names:
 - name: Sutélah
+  zh:
+    name: 书提拉
 perspicacia: 1200004103#1
 disambiguation: Sutélah hijo de Efraín; no el efraimita del mismo nombre que desciende de él en 1 Crónicas 7.
 summary: Hijo de Efraín y cabeza de los sutelahítas. Su hijo Erán fundó la familia de los eranitas.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Sutélah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sut%C3%A9lah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“书提拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%A6%E6%8F%90%E6%8B%89/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 relations:
 - type: kin
   person: efrain
@@ -30,6 +38,8 @@ relations:
   reason: Nú 26:35 lo cuenta entre los hijos de Efraín.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 民26:35把他列在以法莲的儿子们当中。
 - type: kin
   person: beker-hijo-de-efrain
   word: brother
@@ -39,6 +49,8 @@ relations:
   reason: 'Nú 26:35: Béker es otro de los hijos de Efraín.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:35：比结是以法莲的另一个儿子。
 - type: kin
   person: tahan
   word: brother
@@ -48,7 +60,17 @@ relations:
   reason: 'Nú 26:35: Tahán es otro de los hijos de Efraín.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:35：他罕是以法莲的另一个儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - sutelah-hijo-de-zabad
+
+zh:
+  disambiguation: 以法莲的儿子书提拉，不是代上7章同名、从他而出的以法莲人书提拉。
+  name: 书提拉
+  reason: 《洞悉圣经》“书提拉”第1条；民26:35、36。
+  summary: 以法莲的儿子，书提拉家族的首领。他的儿子以兰创立了以兰家族。
+  checked_on: '2026-11-27'
+  status: pending

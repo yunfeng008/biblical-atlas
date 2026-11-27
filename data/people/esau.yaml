@@ -3,8 +3,13 @@ id: esau
 name: Esaú
 names:
 - name: Esaú
+  zh:
+    name: 以扫
 - name: Edom
   note: Sobrenombre que le vino del guisado rojo de lentejas (Gé 25:30).
+  zh:
+    name: 以东
+    note: 因红豆汤而得的绰号（创25:30）。
 date:
   from: -1857
   to: -1737
@@ -13,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1858-1738 a.e.c. (de su nacimiento al entierro de Isaac)
+  zh:
+    text: 公元前1858-1738年（从他出生到埋葬以撒）
 summary: Primogénito de Isaac y Rebeca y gemelo de Jacob, nacido en 1858 a.e.c. Cazador que vendió su primogenitura por
   un guisado. Se estableció en Seír y de él vienen los edomitas.
 reason: 'Perspicacia «Esaú», párr. 2, 3, 5 y 10; Gé 25:24-34 y 36:6-8. Perspicacia «Esaú» y el estudio 3: nace en 1858
@@ -39,9 +46,15 @@ links:
 - title: 'Perspicacia: «Esaú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esa%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以扫”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%89%AB/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: isaac
@@ -56,6 +69,8 @@ relations:
   reason: 'Perspicacia «Esaú», párr. 2: primogénito de Isaac y Rebeca (Gé 25:25, 26).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以扫”第2段：他是以撒和利百加的长子（创25:25、26）。
 - type: kin
   person: rebeca
   word: mother
@@ -67,6 +82,8 @@ relations:
   reason: 'Perspicacia «Esaú», párr. 2: primogénito de Isaac y Rebeca (Gé 25:25, 26).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以扫”第2段：他是以撒和利百加的长子（创25:25、26）。
 - type: kin
   person: jacob
   word: twin_brother
@@ -83,6 +100,8 @@ relations:
   reason: 'Perspicacia «Esaú», párr. 2: hermano mellizo de Jacob (Gé 25:24-26).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以扫”第2段：他是雅各的双胞胎兄弟（创25:24-26）。
 - type: kin
   person: judit
   word: wife
@@ -93,6 +112,8 @@ relations:
   reason: 'Gé 26:34: a los 40 años se casó con Judit.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创26:34：他40岁时娶了朱迪。
 - type: kin
   person: basemat-hija-de-elon
   word: wife
@@ -103,6 +124,8 @@ relations:
   reason: 'Gé 26:34: también se casó con Basemat hija de Elón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创26:34：他也娶了以伦的女儿巴实抹。
 - type: kin
   person: mahalat-hija-de-ismael
   word: wife
@@ -114,6 +137,8 @@ relations:
   reason: 'Gé 28:9: además de las esposas que ya tenía, se casó con Mahalat, hija de Ismael.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创28:9：除了已有的妻子，他又娶了以实玛利的女儿玛哈拉。
 - type: lived_in
   place: seir
   inferred: false
@@ -129,6 +154,8 @@ relations:
   reason: 'Gé 32:3: cuando Jacob volvió, Esaú vivía en Seír, en Edom. Perspicacia «Seír», núm. 2.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创32:3：雅各回来时，以扫住在西珥、在以东。《洞悉圣经》“西珥”第2条。
 - type: lived_in
   place: edom
   inferred: false
@@ -138,6 +165,8 @@ relations:
   reason: 'Gé 32:3: la tierra de Seír donde estaba Esaú era el territorio de Edom.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创32:3：以扫所在的西珥地就是以东的领土。
 - type: kin
   person: ada-hija-de-elon
   word: wife
@@ -148,6 +177,8 @@ relations:
   reason: 'Gé 36:2, 10: Esaú se casó con Adá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:2、10：以扫娶了亚大。
 - type: kin
   person: oholibama-hija-de-ana
   word: wife
@@ -158,6 +189,8 @@ relations:
   reason: 'Gé 36:2, 14: Esaú se casó con Oholibamá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:2、14：以扫娶了阿何利巴玛。
 - type: kin
   person: basemat-hija-de-ismael
   word: wife
@@ -168,6 +201,8 @@ relations:
   reason: 'Gé 36:3, 10: Esaú se casó con Basemat.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:3、10：以扫娶了巴实抹。
 - type: lived_in
   place: canaan
   inferred: false
@@ -177,6 +212,15 @@ relations:
   reason: 'Gé 36:5, 6: tuvo hijos y acumuló riquezas en la tierra de Canaán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:5、6：他在迦南地生儿育女、积累财富。
 perspicacia: '1200001417'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 以扫
+  reason: 《洞悉圣经》“以扫”第2、3、5和10段；创25:24-34和36:6-8。《洞悉圣经》“以扫”和研究3：他生于公元前1858年；以撒死于公元前1738年，由以扫和雅各安葬（创35:29）。
+  summary: 以撒和利百加的长子，雅各的双胞胎兄弟，生于公元前1858年。他是猎人，为了一碗汤出卖了长子的名分。后来定居西珥，以东人就是从他来的。
+  checked_on: '2026-11-27'
+  status: pending

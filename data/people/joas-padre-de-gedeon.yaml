@@ -3,6 +3,8 @@ id: joas-padre-de-gedeon
 name: Joás
 names:
 - name: Joás
+  zh:
+    name: 约阿施
 perspicacia: 1200002474#3
 disambiguation: Joás el abí-ezrita, padre del juez Gedeón; no los reyes Jehoás de Judá e Israel, a los que a veces se llama
   Joás.
@@ -26,12 +28,21 @@ links:
 - title: 'Perspicacia: «Joás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jo%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约阿斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E9%98%BF%E6%96%AF/
 - title: Jueces 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/6/
   type: bible
+  zh:
+    title: 士师记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/6/
 - title: Jueces 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/8/
   type: bible
+  zh:
+    title: 士师记 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/8/
 relations:
 - type: kin
   person: abi-ezer-hijo-de-galaad
@@ -45,6 +56,8 @@ relations:
   reason: 'Jue 6:11 lo llama Joás el abí-ezrita: era de la familia de Abí-Ézer, de la tribu de Manasés.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士6:11称他为亚比以谢人约阿施：他属于玛拿西支派亚比以谢的家族。
 - type: lived_in
   place: ofra-de-gedeon
   inferred: false
@@ -56,5 +69,15 @@ relations:
     a su hijo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士6:11、25-30：俄弗拉的大树是他的，那里有他的巴力坛，城里的人向他儿子要人。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 约阿施
+  disambiguation: 亚比以谢人约阿施，士师基甸的父亲；不是犹大和以色列的约阿施王，他们有时也叫约阿施。
+  summary: 玛拿西的亚比以谢人，基甸的父亲，俄弗拉有影响力的人。他有巴力的坛和木偶；基甸拆了它们，他在城里人面前为儿子辩护，称他为耶路巴力。基甸葬在他父亲的坟墓里。
+  reason: 《洞悉圣经》“约阿施”第3条；士6:11、25-32；7:14；8:13、29、32。《洞悉圣经》从他的坛、木偶和仆人推断他很富有。
+  checked_on: '2026-11-27'
+  status: pending

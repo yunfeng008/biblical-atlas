@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, antes de la muerte del rey)'
+  zh:
+    text: '公元前1107年至1078年之间（叙事时间：大卫逃避扫罗，在王去世之前）'
 narrative_order:
   series: 1-samuel
   order: 24001
@@ -37,5 +39,15 @@ links:
 - title: 1 Samuel 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/24/
   type: bible
+  zh:
+    title: '撒母耳记上 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/24/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫在隐基底的洞里饶恕扫罗的性命'
+  summary: '扫罗带着三千士兵在隐基底的悬崖寻找大卫，独自进了一个洞，大卫和他的人正藏在洞里。大卫不让他们下手，只割下他外袍的一角。'
+  reason: '撒上24:1–7；《洞悉圣经》“隐基底”第3段和“洞穴”。时间：大卫逃亡期间，在他出生（公元前1107年，研究3）到扫罗去世（公元前1078年，《洞悉圣经》“约拿单”第2条）之间。'
+  checked_on: '2026-11-25'
+  status: 'pending'

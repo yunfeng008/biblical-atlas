@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 978 y 963 a.e.c. (tiempo narrativo: primeros años de Asá, antes de la asamblea de su año 15)'
+  zh:
+    text: '公元前978至963年间（叙事时间：亚撒最初几年，在他第15年的会众聚集之前）'
 narrative_order:
   series: 1-reyes
   order: 15013
@@ -36,8 +38,21 @@ links:
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: '列王纪上 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/'
 - title: 'Perspicacia: «Asá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/As%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '亚撒废黜祖母玛迦，烧了她的偶像'
+  summary: '玛迦为亚舍拉神柱造了一个可憎的偶像。她的孙子亚撒废了她太后的位子，砍下偶像，在汲沦谷烧了。'
+  reason: '王上15:13。《洞悉圣经》“亚撒”第1条把它算在他起初的热心之内，在第15年立约（公元前963年）之前；“玛迦”第9条。亚撒从公元前978年开始作王（附录A6-A）。'
+  checked_on: '2026-11-25'
+  status: pending

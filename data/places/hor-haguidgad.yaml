@@ -3,8 +3,13 @@ id: hor-haguidgad
 name: Hor-Haguidgad
 names:
 - name: Hor-Haguidgad
+  zh:
+    name: '何珥哈吉甲'
 - name: Gudgoda
   note: Nombre que usa Dt 10:7. Perspicacia «Gudgoda» lo da como probablemente el mismo lugar, en un segundo paso de Israel.
+  zh:
+    name: '古德哥大'
+    note: '申10:7用的名字。《洞悉圣经》“古德哥大”说，它很可能就是同一个地方，是以色列第二次经过那里。'
 type: region
 lat: 30.11424
 lon: 34.71154
@@ -27,13 +32,28 @@ links:
 - title: 'Perspicacia: «Hor-haguidgad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hor-haguidgad/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“何珥哈吉甲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E7%8F%A5%E5%93%88%E5%90%89%E7%94%B2/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 history:
 - date: '2026-09-29'
   change: La TNM (Dt 10:7) y Perspicacia escriben Gudgoda, sin tilde, y Perspicacia da la identidad con Hor-Haguidgad como
     probable.
   source: deuteronomio-10
+  zh:
+    change: '新世界译本（申10:7）和《洞悉圣经》写作古德哥大，《洞悉圣经》认为它很可能就是何珥哈吉甲。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '何珥哈吉甲'
+  summary: '以色列人在旷野的营地，在比尼·亚干和约巴他之间。它的位置不确定。'
+  reason: '《洞悉圣经》“何珥哈吉甲”和“比尼·亚干”；民33:32、33。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 在卡达希德河谷的点，不少学者建议那里，在亚喀巴湾北偏西北约65公里。地图B3把它标在那里。'
+  checked_on: '2026-11-25'
+  status: pending

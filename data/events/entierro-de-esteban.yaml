@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 34 e.c. (tiempo narrativo: después de Pentecostés y antes de la conversión de Saulo)'
+  zh:
+    text: '公元33至34年之间（叙事时间：五旬节之后、扫罗归信之前）'
 narrative_order:
   series: hechos
   order: 802
@@ -31,9 +33,23 @@ links:
 - title: 'Perspicacia: «Esteban»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esteban/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“司提反”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%B8%E6%8F%90%E5%8F%8D/'
 - title: Hechos 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/8/
   type: bible
+  zh:
+    title: '使徒行传 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/8/'
 search: entierro de Esteban
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '安葬司提反'
+  summary: '几个敬畏上帝的人把司提反的身体抬走，安葬了他，为他大大哀哭，那时逼迫已经开始了。'
+  reason: '徒8:2；《洞悉圣经》“司提反”第5段。他死在城外（徒7:58），坟墓没有点名，所以不定位任何人。年份在33年五旬节和扫罗归信（约34年，研究3）之间。'
+  search: '安葬司提反'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,7 +3,11 @@ id: mispar
 name: Mispar
 names:
 - name: Mispar
+  zh:
+    name: 米斯拔
 - name: Mispéret
+  zh:
+    name: 米斯毗列
 perspicacia: '1200003084'
 summary: Judío de renombre que volvió de Babilonia con Zorobabel. En la lista de Nehemías se escribe Mispéret.
 reason: Perspicacia «Mispar»; Esd 2:2.
@@ -15,6 +19,9 @@ links:
 - title: 'Perspicacia: «Mispar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mispar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米斯拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%96%AF%E6%8B%94/
 relations:
 - type: lived_in
   place: juda
@@ -25,5 +32,14 @@ relations:
   reason: 'Esd 2:1, 2: volvió con Zorobabel a Jerusalén y Judá, donde cada familia fue a su ciudad.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 拉2:1、2：他随所罗巴伯回到耶路撒冷和犹大，各家族回到自己的城。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 米斯拔
+  reason: 《洞悉圣经》“米斯拔”；拉2:2。
+  summary: 著名的犹大人，随所罗巴伯从巴比伦回来。尼希米的名单写作米斯毗列。
+  checked_on: '2026-11-27'
+  status: pending

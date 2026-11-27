@@ -2,6 +2,8 @@
 id: vision-del-carnero-y-el-macho-cabrio
 title: Daniel ve un carnero y un macho cabrío junto al Ulái
 date:
+  zh:
+    text: '公元前551至550年（叙事时间：伯沙撒第三年）'
   from: -550
   to: -549
   precision: range
@@ -41,8 +43,21 @@ links:
 - title: Daniel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/8/
   type: bible
+  zh:
+    title: '但以理书 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/8/'
 - title: 'Perspicacia: «Ulai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ulai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“乌莱”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%8E%B1/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '但以理在乌莱河边看见一只公绵羊和一只公山羊'
+  summary: '在异象中，但以理在书珊的乌莱河边看见一只公山羊把一只双角的公绵羊撞倒。加百列向他解释，公绵羊是米底亚和波斯的王，公山羊是希腊的王。'
+  reason: '《洞悉圣经》「象征性的兽」：在前一个异象之后两年（553年）；《要留意但以理的预言！》第10章：607年之后57年。按「乌莱」条，不知道但以理是否去了书珊：没有把任何人定位于此。顺序8001：在巴比伦陷落之前。'
+  checked_on: '2026-11-25'
+  status: pending

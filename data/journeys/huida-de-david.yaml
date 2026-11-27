@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+  zh:
+    text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
 companions: []
 summary: 'Durante años David huye de Saúl: de Ramá a Nob y a Gat, a la cueva de Adulam, a Moab, a Queilá y por los desiertos
   de Zif, Maón, En-Guedí y Parán, hasta refugiarse con Akís, que le da Ziclag.'
@@ -59,6 +61,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: tras la victoria sobre Goliat, en vida de Saúl, Jonatán y Samuel)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：战胜歌利亚之后，扫罗、约拿单和撒母耳在世时）'
   note: Salida. Va con Samuel a Nayot, en Ramá.
   reason: '1Sa 19:18 dice que David huye a Samuel en Ramá y los dos se quedan en Nayot. Suceso ancla: david-huye-a-samuel-en-rama
     (entre 1107 y 1078, estudio 3).'
@@ -69,6 +73,9 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '出发地。他和撒母耳一起去拉玛的拿约。'
+    reason: '撒上19:18说大卫逃到拉玛的撒母耳那里，两人住在拿约。锚点事件：“大卫逃到拉玛，与撒母耳同住在拿约”（公元前1107年到1078年之间，研究3）。'
 - order: 2
   place: nob
   reference: 1Sa 21:1-9
@@ -80,6 +87,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
   note: Antes (1Sa 20) se despide de Jonatán cerca de la corte, en un sitio que el texto no nombra. El sacerdote Ahimélec
     le da pan santo y la espada de Goliat.
   reason: '1Sa 21:1 dice que David llega a Nob, donde está Ahimélec. Suceso ancla: david-recibe-el-pan-santo-en-nob (entre
@@ -92,6 +101,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在这之前（撒上20章），他在朝廷附近一个经文没有提到的地方与约拿单告别。祭司亚希米勒给他圣饼和歌利亚的刀。'
+    reason: '撒上21:1说大卫来到挪伯，亚希米勒在那里。锚点事件：“大卫在挪伯领受圣饼和歌利亚的刀”（公元前1107年到1078年之间，研究3）。'
 - order: 3
   place: gat
   reference: 1Sa 21:10-15
@@ -103,6 +115,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
   note: Ante el rey Akís se hace el loco.
   reason: '1Sa 21:10-13: sigue huyendo, llega a Akís de Gat y finge haber perdido el juicio. Suceso ancla: david-se-hace-el-loco-ante-akis
     (entre 1107 y 1078, estudio 3).'
@@ -112,6 +126,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在亚吉王面前，他装疯。'
+    reason: '撒上21:10-13：他继续逃亡，来到迦特的亚吉那里，假装失去理智。锚点事件：“大卫在亚吉面前装疯”（公元前1107年到1078年之间，研究3）。'
 - order: 4
   place: adulam
   reference: 1Sa 22:1, 2
@@ -123,6 +140,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
   note: Se le unen su familia y unos 400 descontentos.
   reason: '1Sa 22:1 lo lleva de Gat a la cueva de Adulam. Suceso ancla: david-se-refugia-en-la-cueva-de-adulam (entre 1107
     y 1078, estudio 3).'
@@ -132,6 +151,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他的家人和约400名不满现状的人加入他。'
+    reason: '撒上22:1说他从迦特来到亚杜兰洞。锚点事件：“大卫逃到亚杜兰洞避难”（公元前1107年到1078年之间，研究3）。'
 - order: 5
   place: mizpe-de-moab
   reference: 1Sa 22:3, 4
@@ -143,6 +165,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
   note: Deja a sus padres con el rey de Moab.
   reason: '1Sa 22:3 dice que de allí va a Mizpé de Moab. Suceso ancla: david-deja-a-sus-padres-con-el-rey-de-moab (entre 1107
     y 1078, estudio 3).'
@@ -152,6 +176,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他把父母留在摩押王那里。'
+    reason: '撒上22:3说他从那里去摩押的米斯巴。锚点事件：“大卫把父母留在摩押王那里”（公元前1107年到1078年之间，研究3）。'
 - order: 6
   place: bosque-de-heret
   reference: 1Sa 22:5
@@ -163,6 +190,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
   note: El profeta Gad le dice que vuelva a Judá.
   reason: '1Sa 22:5: por consejo de Gad entra en el bosque de Héret. Suceso ancla: gad-manda-a-david-volver-a-juda (entre
     1107 y 1078, estudio 3).'
@@ -172,6 +201,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '先知迦得叫他回犹大地。'
+    reason: '撒上22:5：听从迦得的建议，他进入哈列树林。锚点事件：“先知迦得吩咐大卫回犹大地”（公元前1107年到1078年之间，研究3）。'
 - order: 7
   place: queila
   reference: 1Sa 23:1-13
@@ -183,6 +215,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
   note: Libra la ciudad de los filisteos; aquí se le une Abiatar con el efod. Sale al saber que Saúl viene.
   reason: '1Sa 23:5, 6, 13: David lucha en Queilá y se va de allí con unos 600 hombres. Suceso ancla: david-libra-queila-de-los-filisteos
     (entre 1107 y 1078, estudio 3).'
@@ -193,6 +227,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他救了这座城脱离非利士人；亚比亚他带着以弗得在这里加入他。得知扫罗要来，他离开了。'
+    reason: '撒上23:5、6、13：大卫在基伊拉作战，带着约600人离开那里。锚点事件：“大卫救基伊拉脱离非利士人”（公元前1107年到1078年之间，研究3）。'
 - order: 8
   place: zif
   reference: 1Sa 23:14, 15
@@ -204,6 +241,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
   note: El desierto de Zif, en lugares de difícil acceso.
   reason: '1Sa 23:14 lo esconde en los montes del desierto de Zif. Suceso ancla: jonatan-anima-a-david-en-hores (entre 1107
     y 1078, estudio 3).'
@@ -213,6 +252,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '西弗旷野，在难以到达的地方。'
+    reason: '撒上23:14说他藏在西弗旷野的山里。锚点事件：“约拿单在何烈鼓励大卫”（公元前1107年到1078年之间，研究3）。'
 - order: 9
   place: hores
   reference: 1Sa 23:15-18
@@ -224,6 +266,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
   note: Jonatán va a animarlo y hacen un pacto.
   reason: '1Sa 23:15, 16, 18 lo sitúan en Hores, dentro del desierto de Zif (Perspicacia «Hores»). Suceso ancla: jonatan-anima-a-david-en-hores
     (entre 1107 y 1078, estudio 3).'
@@ -234,6 +278,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '约拿单来鼓励他，他们立约。'
+    reason: '撒上23:15、16、18说他在西弗旷野里的何烈（《洞悉圣经》“何烈”条）。锚点事件：“约拿单在何烈鼓励大卫”（公元前1107年到1078年之间，研究3）。'
 - order: 10
   place: maon
   reference: 1Sa 23:24-26
@@ -245,6 +292,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
   note: Desierto de Maón, en el Arabá; Jesimón queda al norte.
   reason: '1Sa 23:24, 25 lo lleva al desierto de Maón mientras los zifitas avisan a Saúl. Suceso ancla: saul-persigue-a-david-en-el-desierto-de-maon
     (entre 1107 y 1078, estudio 3).'
@@ -254,6 +303,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '玛云旷野，在亚拉巴；耶示门在北边。'
+    reason: '撒上23:24、25说他来到玛云旷野，这时西弗人去告诉扫罗。锚点事件：“扫罗在玛云旷野追赶大卫”（公元前1107年到1078年之间，研究3）。'
 - order: 11
   place: penasco-de-las-divisiones
   reference: 1Sa 23:26-28
@@ -265,6 +317,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
   note: Saúl casi lo alcanza, pero se retira por un ataque filisteo.
   reason: '1Sa 23:25-28: David baja hacia el peñasco, que recibe su nombre cuando Saúl deja la persecución. Suceso ancla:
     saul-persigue-a-david-en-el-desierto-de-maon (entre 1107 y 1078, estudio 3).'
@@ -274,6 +328,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '扫罗几乎追上他，但因非利士人的袭击而撤退。'
+    reason: '撒上23:25-28：大卫下到磐石那里，扫罗停止追赶后，那磐石因此得名。锚点事件：“扫罗在玛云旷野追赶大卫”（公元前1107年到1078年之间，研究3）。'
 - order: 12
   place: en-guedi
   reference: 1Sa 23:29–24:22
@@ -285,6 +342,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, antes de la muerte del rey)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，王去世之前）'
   note: Perdona la vida a Saúl en una cueva.
   reason: '1Sa 23:29 dice que sube a esconderse en En-Guedí, y el capítulo 24 cuenta allí el encuentro. Suceso ancla: david-perdona-la-vida-a-saul-en-en-guedi
     (entre 1107 y 1078, estudio 3).'
@@ -295,6 +354,9 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '他在一个洞里饶恕扫罗的性命。'
+    reason: '撒上23:29说他上去藏在隐基底，第24章记载那里的相遇。锚点事件：“大卫在隐基底的洞里饶恕扫罗的性命”（公元前1107年到1078年之间，研究3）。'
 - order: 13
   place: desierto-de-paran
   reference: 1Sa 25:1-42
@@ -307,6 +369,8 @@ stops:
     chronology: tnm
     text: 'entre c. 1090 y c. 1080 a.e.c. (tiempo narrativo: después de la muerte de Samuel y antes de que David se refugie
       en Gat)'
+    zh:
+      text: '约公元前1090年到约1080年之间（叙事时间：撒母耳去世后、大卫逃往迦特之前）'
   note: Tras morir Samuel. Nabal lo desprecia y Abigail sale a su encuentro desde Carmelo.
   reason: '1Sa 25:1 dice que David baja al desierto de Parán; Perspicacia «Parán» nota que la Septuaginta dice Maón, pero
     sigue el texto hebreo. Suceso ancla: david-baja-al-desierto-de-paran (tras morir Samuel, c. 1090-1080, tabla de libros).'
@@ -317,6 +381,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '撒母耳去世后。拿八轻视他，亚比该从迦密山出来迎接他。'
+    reason: '撒上25:1说大卫下到巴兰旷野；《洞悉圣经》“巴兰”条指出，七十士译本作玛云，但它沿用希伯来文。锚点事件：“大卫下到巴兰旷野”（撒母耳去世后，约公元前1090–1080年，书卷表）。'
 - order: 14
   place: hakila
   reference: 1Sa 26:1-25
@@ -329,6 +396,8 @@ stops:
     chronology: tnm
     text: 'entre c. 1090 y c. 1080 a.e.c. (tiempo narrativo: después de la muerte de Samuel y antes de que David se refugie
       en Gat)'
+    zh:
+      text: '约公元前1090年到约1080年之间（叙事时间：撒母耳去世后、大卫逃往迦特之前）'
   note: En la colina, frente a Jesimón, vuelve a perdonar a Saúl.
   reason: '1Sa 26:1-5: los zifitas lo delatan en la colina de Hakilá, donde acampa Saúl y adonde David entra de noche. Suceso
     ancla: david-perdona-otra-vez-la-vida-a-saul (tras morir Samuel, c. 1090-1080, tabla de libros).'
@@ -339,6 +408,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在山上，面对耶示门，他再次饶恕扫罗。'
+    reason: '撒上26:1-5：西弗人告发他在哈基拉山，扫罗在那里安营，大卫夜间进去。锚点事件：“大卫再次饶恕扫罗的性命”（撒母耳去世后，约公元前1090–1080年，书卷表）。'
 - order: 15
   place: gat
   reference: 1Sa 27:1-4
@@ -352,6 +424,9 @@ stops:
     text: c. 1080-1078 a.e.c.
     note: 'Cuenta nuestra: un año y cuatro meses entre los filisteos (1Sa 27:7), hasta subir a Hebrón poco después de morir Saúl
       en 1078 (Perspicacia «Jonatán», núm. 2; 2Sa 2:1-4). Contando hacia atrás, llegó a finales de 1080 o en 1079.'
+    zh:
+      text: '约公元前1080-1078年'
+      note: '我们自己的推算：他们在非利士人那里住了一年零四个月（撒上27:7），之后不久上希伯仑，那时扫罗已于公元前1078年去世（《洞悉圣经》“约拿单”第2条；撒下2:1-4）。往前推算，他在公元前1080年底或1079年到达。'
   note: Con sus 600 hombres y sus dos esposas se instala con Akís.
   reason: '1Sa 27:2, 3: David pasa a Gat para que Saúl deje de buscarlo. Suceso ancla: david-se-refugia-con-akis-en-gat, con
     fecha derivada: año y cuatro meses antes de la muerte de Saúl en 1078.'
@@ -362,6 +437,9 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: pending
+  zh:
+    note: '他带着600人、两个妻子投奔亚吉，住在那里。'
+    reason: '撒上27:2、3：大卫去迦特，好让扫罗不再找他。锚点事件：“大卫逃到迦特，投奔亚吉”，日期是推算的：扫罗死于公元前1078年，往前一年零四个月。'
 - order: 16
   place: ziclag
   reference: 1Sa 27:5-7
@@ -375,6 +453,9 @@ stops:
     text: c. 1080-1078 a.e.c.
     note: 'Cuenta nuestra: un año y cuatro meses entre los filisteos (1Sa 27:7), hasta subir a Hebrón poco después de morir Saúl
       en 1078 (Perspicacia «Jonatán», núm. 2; 2Sa 2:1-4). Contando hacia atrás, llegó a finales de 1080 o en 1079.'
+    zh:
+      text: '约公元前1080-1078年'
+      note: '我们自己的推算：他们在非利士人那里住了一年零四个月（撒上27:7），之后不久上希伯仑，那时扫罗已于公元前1078年去世（《洞悉圣经》“约拿单”第2条；撒下2:1-4）。往前推算，他在公元前1080年底或1079年到达。'
   note: Llegada. Vive en el campo filisteo un año y cuatro meses.
   reason: '1Sa 27:6 dice que Akís le da Ziclag. Suceso ancla: akis-da-ziclag-a-david, con fecha derivada: año y cuatro meses
     antes de la muerte de Saúl en 1078.'
@@ -384,4 +465,13 @@ stops:
   - it-jonatan
   - si-3
   checked_on: '2026-10-01'
+  status: pending
+  zh:
+    note: '到达。他在非利士人的地方住了一年零四个月。'
+    reason: '撒上27:6说亚吉把洗革拉给他。锚点事件：“亚吉把洗革拉给大卫”，日期是推算的：扫罗死于公元前1078年，往前一年零四个月。'
+zh:
+  name: '大卫逃避扫罗'
+  summary: '多年来，大卫一直在逃避扫罗：从拉玛到挪伯和迦特，到亚杜兰洞，到摩押，到基伊拉，经过西弗、玛云、隐基底和巴兰旷野，最后投奔亚吉，亚吉把洗革拉给他。'
+  reason: '撒母耳记上19至27章按次序给出各站。jw.org上没有给出年份：在大卫生日（公元前1107年，研究3）到扫罗去世（公元前1078年，《洞悉圣经》“约拿单”第2条）之间；结尾按撒上27:7计算。'
+  checked_on: '2026-11-25'
   status: pending

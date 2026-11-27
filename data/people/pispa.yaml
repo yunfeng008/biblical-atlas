@@ -3,6 +3,8 @@ id: pispa
 name: Pispá
 names:
 - name: Pispá
+  zh:
+    name: '毗斯巴'
 perspicacia: '1200003500'
 summary: Aserita, hijo de Jéter y uno de los dirigentes de la tribu.
 reason: Perspicacia «Pispá»; 1Cr 7:38, 40.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Pispá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pisp%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“毗斯巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%96%AF%E5%B7%B4/'
 relations:
 - type: kin
   person: jeter-de-aser
@@ -23,5 +28,13 @@ relations:
   reason: 1Cr 7:38 lo cuenta entre los hijos de Jéter.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上7:38把他列在耶帖的儿子中。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '毗斯巴'
+  summary: '亚设人，耶帖的儿子，是支派的首领之一。'
+  reason: '《洞悉圣经》“毗斯巴”；代上7:38、40。'
+  checked_on: '2026-11-27'
+  status: pending

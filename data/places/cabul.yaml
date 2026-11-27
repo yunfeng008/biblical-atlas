@@ -3,9 +3,14 @@ id: cabul
 name: Cabul
 names:
 - name: Cabul
+  zh:
+    name: 加步
 - name: Kabul
   modern: true
   note: Pueblo actual que corresponde a la ciudad de Aser, según Perspicacia «Cabul», núm. 1.
+  zh:
+    name: 卡布尔
+    note: 今天的村子，对应亚设的这座城，见《洞悉圣经》“迦步勒”第1条。
 type: city
 lat: 32.868333
 lon: 35.211389
@@ -24,8 +29,22 @@ links:
 - title: 'Perspicacia: «Cabul»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cabul/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦步勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E6%AD%A5%E5%8B%92/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 加步
+  summary: 亚设的一座城，今天是卡布尔，在亚柯东南偏东约13公里。不是“加步之地”，就是所罗门给希兰的二十座城。
+  reason: 《洞悉圣经》“迦步勒”第1和第2条；书19:27；王上9:13。OpenBible：只取这个点。
+  coord_note: OpenBible 在卡布尔的点。
+  checked_on: '2026-11-25'
+  status: pending

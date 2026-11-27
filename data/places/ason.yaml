@@ -3,9 +3,14 @@ id: ason
 name: Asón
 names:
 - name: Asón
+  zh:
+    name: '亚朔'
 - name: Behramkale
   modern: true
   note: Nombre actual del lugar; antes se llamaba Behramköy.
+  zh:
+    name: '贝赫拉姆卡莱'
+    note: '该地现在的名字；以前叫贝赫拉姆柯伊。'
 type: port
 lat: 39.49056
 lon: 26.33667
@@ -23,8 +28,20 @@ links:
 - title: 'Perspicacia: «Asón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/As%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚朔”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%9C%94/'
 - title: Hechos 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/20/
   type: bible
+  zh:
+    title: '使徒行传 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/20/'
 checked_on: '2026-09-27'
 status: verified
+zh:
+  name: '亚朔'
+  summary: '米西亚的港口；保罗从特罗亚步行到那里，和同伴一起上船。'
+  reason: '《洞悉圣经》“亚朔”描述此地；见徒20:13、14。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

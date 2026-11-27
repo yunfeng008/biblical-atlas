@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+  zh:
+    text: 公元前1117–1078年之间（叙事时间：扫罗在位初期）
 narrative_order:
   series: 1-samuel
   order: 13008
@@ -37,5 +39,15 @@ links:
 - title: 1 Samuel 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/13/
   type: bible
+  zh:
+    title: 撒母耳记上 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/13/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 扫罗不等撒母耳就献祭
+  summary: 七日期满，撒母耳还没有来，扫罗见军队四散，就亲自献燔祭。撒母耳责备他不顺服，宣告他的王国不会长久，然后上基比亚去。
+  reason: 撒上13:8-15；《洞悉圣经》“扫罗”中“擅自犯罪”一节和“吉甲”第1条。年代：扫罗受膏之后（1117年，研究3），他去世之前（1078年，《洞悉圣经》“约拿单”第2条）。
+  checked_on: '2026-11-25'
+  status: pending

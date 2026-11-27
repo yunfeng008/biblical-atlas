@@ -3,6 +3,8 @@ id: telah
 name: Télah
 names:
 - name: Télah
+  zh:
+    name: 提拉
 perspicacia: '1200004347'
 summary: Efraimita, antepasado de Josué hijo de Nun.
 reason: Perspicacia «Télah»; 1Cr 7:20, 25-27.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Télah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/T%C3%A9lah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“特拉赫”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E6%8B%89%E8%B5%AB/
 relations:
 - type: kin
   person: efrain
@@ -24,5 +29,14 @@ relations:
   reason: 1Cr 7:20, 25 lo cuenta entre los descendientes de Efraín, en la línea que acaba en Josué.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:20、25把他列在以法莲的后代中，属通往约书亚的一系。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 提拉
+  reason: 《洞悉圣经》“提拉”；代上7:20、25-27。
+  summary: 以法莲人，嫩的儿子约书亚的先祖。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: rehob
 name: Rehob
 names:
 - name: Rehob
+  zh:
+    name: '利合'
 type: city
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
     sitio exacto es incierto.
   note: Centro nuestro en el sur de la Becá, unos 43 km al norte-nordeste de Dan. Radio nuestro.
   coord_source: calculation
+  zh:
+    name: '贝卡谷地南部'
+    reason: '《洞悉圣经》“伯利合”可能将其定位于贝卡谷地以南、黎巴嫩山和前黎巴嫩山之间，并称其确切位置不确定。'
+    note: '我们定的圆心位于比卡谷南部，但以北东北约43公里处。半径是我们定的。'
 coord_note: 'Sin punto: jw.org solo la pone, probablemente, en el sur de la Becá. El punto de OpenBible marcaba el centro
   del valle.'
 summary: Lugar del norte, cerca de Lebó-Hamat, hasta donde llegaron los espías de Moisés. Probablemente es el Rehob o Bet-Rehob
@@ -40,12 +46,21 @@ links:
 - title: 'Perspicacia: «Rehob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rehob/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利合”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E5%90%88/'
 - title: 'Perspicacia: «Bet-rehob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-rehob/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯利合”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%88%A9%E5%90%88/'
 - title: Números 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/13/
   type: bible
+  zh:
+    title: '民数记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/13/'
 checked_on: '2026-10-02'
 status: verified
 history:
@@ -53,3 +68,12 @@ history:
   change: 'Pierde el punto de OpenBible (34.008889, 36.145278): jw.org dice que no se sabe dónde estaba y no nombra ese sitio.
     Queda como candidato lo que sí dice jw.org.'
   source: it-rehob
+  zh:
+    change: 'OpenBible坐标（34.008889, 36.145278）：jw.org说不知道它在哪里，也没有提到该地点。候选方案是jw.org确实提到的内容。'
+zh:
+  name: '利合'
+  summary: '北方的一个地方，靠近哈马口，摩西派出的探子曾到达那里。很可能就是《撒母耳记下》第10章提到的亚兰人的利合或伯利合。'
+  reason: '《洞悉圣经》“利霍博”第3条，以及“伯利霍博”，后者很可能将其定位在贝卡谷地南部、黎巴嫩山和前黎巴嫩山之间；民13:21。OpenBible坐标：仅取该点。'
+  coord_note: '无地点：jw.org只说它可能在贝卡南部。OpenBible的点标的是山谷中心。'
+  checked_on: '2026-11-27'
+  status: pending

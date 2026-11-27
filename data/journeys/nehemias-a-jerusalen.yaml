@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 455 a.e.c. (sale en nisán)
+  zh:
+    text: '公元前455年（尼散月出发）'
 companions: []
 summary: Nehemías, que sirve el vino al rey Artajerjes, pide permiso para reconstruir Jerusalén. Sale de Susa con cartas para
   los gobernadores del oeste del Éufrates y una escolta, y a los tres días de llegar revisa la muralla.
@@ -28,10 +30,14 @@ history:
   source: nehemias-2
   change: La nota de la parada 2 decía que el atlas no tiene la región al oeste del Éufrates; ya existe (region-al-oeste-del-eufrates,
     desde Esdras).
+  zh:
+    change: '第2站的注释原来写地图里没有幼发拉底河西的地区；现在有了（幼发拉底河西地区，从以斯拉起）。'
 - date: '2026-10-14'
   change: muros-de-jerusalen-455 es ahora solo el final de la obra; la razón apunta a los sucesos del permiso y del principio
     de la obra.
   source: nehemias-2
+  zh:
+    change: '“耶路撒冷城墙——455年”现在只是工程的结尾；理由指向求准和开工的事件。'
 checked_on: '2026-10-14'
 status: verified
 stops:
@@ -46,6 +52,8 @@ stops:
     type: anchored
     chronology: tnm
     text: nisán de 455 a.e.c.
+    zh:
+      text: '公元前455年尼散月'
     detail:
       month: nisan
   note: El rey le pregunta cuánto tiempo estará fuera y le da las cartas que pide.
@@ -58,6 +66,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '王问他要离开多久，又给了他所求的信。'
+    reason: '尼1:1说他在书珊城堡，尼2:1-8记述尼散月的觐见。“尼希米求亚达薛西王允许”事件的年份（研究3）。'
 - order: 2
   place: jerusalen
   reference: Ne 2:9-11
@@ -69,6 +80,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: '公元前455年'
   note: Por el camino entrega las cartas del rey a los gobernadores de la región al oeste del Éufrates. Van con él jefes militares
     y jinetes.
   reason: 'Ne 2:9-11: entrega las cartas, llega a Jerusalén y a los tres días sale de noche a ver la muralla. La obra empieza
@@ -80,3 +93,12 @@ stops:
   - it-copero
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    note: '路上他把王的信交给幼发拉底河西地区的省长。有军长和骑兵同行。'
+    reason: '尼2:9-11：他递交书信，到了耶路撒冷，三天后夜间出来查看城墙。工程在公元前455年阿布月初四开始（“分段修建城墙——455年”事件）。'
+zh:
+  name: '尼希米去耶路撒冷'
+  summary: '尼希米给亚达薛西王斟酒，求王让他去重建耶路撒冷。他带着给幼发拉底河西省长的信和一队护卫从书珊出发，到了三天后查看城墙。'
+  reason: '尼2:1把求见放在亚达薛西20年尼散月（“尼希米求亚达薛西王允许”事件）。研究3把修城墙的工程定在公元前455年，从阿布月初四开始（“分段修建城墙——455年”事件）。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: petahias-levita-de-la-confesion
 name: Petahías
 names:
 - name: Petahías
+  zh:
+    name: '毗他希雅'
 perspicacia: 1200003453#3
 disambiguation: El levita Petahías de la confesión (Ne 9:5); no el cabeza del turno sacerdotal 19 de David. Quizá el levita
   Petahías de los días de Esdras.
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Petahías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Petah%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“毗他希雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E4%BB%96%E5%B8%8C%E9%9B%85/'
 relations:
 - type: same_as
   person: petahias-levita-de-tiempos-de-esdras
@@ -30,5 +35,14 @@ relations:
   reason: 'Perspicacia «Petahías», núm. 3: el levita de Ne 9:5 quizá sea el núm. 2, el levita de los días de Esdras.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“毗他希雅”第3条：尼9:5的利未人可能是第2条，即以斯拉日子里的利未人。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '毗他希雅'
+  disambiguation: '认罪时的利未人毗他希雅（尼9:5）；不是大卫第19祭司班的首领。可能是以斯拉日子里的利未人毗他希雅。'
+  summary: '一位利未人，与另外七人一起请民众赞美耶和华，并在回顾民族历史后提议立约守忠。'
+  reason: '《洞悉圣经》“毗他希雅”第3条；尼9:5。'
+  checked_on: '2026-11-27'
+  status: pending

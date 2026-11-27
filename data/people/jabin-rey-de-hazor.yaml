@@ -4,6 +4,9 @@ name: Jabín
 names:
 - name: Jabín
   note: Perspicacia cree que quizá era un nombre dinástico o un título de los reyes de Hazor.
+  zh:
+    name: 耶宾
+    note: 《洞悉圣经》认为这也许是夏琐诸王的王朝名或称号。
 perspicacia: 1200002272#1
 disambiguation: El rey de Hazor al que venció Josué (Perspicacia, núm. 1); no el Jabín posterior, llamado rey de Canaán, al
   que vencieron Barac y Débora.
@@ -20,9 +23,15 @@ links:
 - title: 'Perspicacia: «Jabín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jab%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶宾”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%AE%BE/
 - title: Josué 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/11/
   type: bible
+  zh:
+    title: 约书亚记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/11/
 relations:
 - type: lived_in
   place: hazor
@@ -33,6 +42,8 @@ relations:
   reason: 'Jos 11:1, 10: era rey de Hazor, la ciudad que mandaba sobre aquellos reinos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书11:1、10：他是夏琐王，是统领那些王国的城市的王。
 - type: died_in
   place: hazor
   inferred: false
@@ -42,5 +53,15 @@ relations:
   reason: 'Jos 11:10: Josué volvió, tomó Hazor y mató a su rey a espada.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书11:10：约书亚回来，攻取夏琐，用刀杀了它的王。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 约书亚打败的夏琐王（《洞悉圣经》第1条）；不是后来被称为迦南王的耶宾，巴拉和底波拉打败了他。
+  name: 耶宾
+  reason: 《洞悉圣经》“耶宾”第1条；书11:1-14和12:19。
+  summary: 以色列征服迦南时的夏琐王。他召集北方的诸王对抗以色列；在米伦水边战败后，约书亚攻取夏琐，杀了他，烧了那城。
+  checked_on: '2026-11-27'
+  status: pending

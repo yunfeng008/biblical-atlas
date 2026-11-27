@@ -4,6 +4,9 @@ name: Beer
 names:
 - name: Beer
   note: Significa pozo. Es otro lugar que el Beer del desierto, al norte del Arnón.
+  zh:
+    name: '比珥'
+    note: '意思是井。与亚嫩河以北旷野中的比珥是另一个地方。'
 type: city
 lat: null
 lon: null
@@ -25,6 +28,10 @@ candidates:
   coord_source: openbible:a520374
   coord_url: https://www.openbible.info/geo/ancient/a520374/beer-2
   note: Primera resolución de la primera identificación de la ficha «Beer 2» de OpenBible (El Bira).
+  zh:
+    name: '伯善以北的比拉'
+    reason: '《洞悉圣经》收录说有些人把它放在这里，伯善以北约12公里，他泊山东南。'
+    note: 'OpenBible“比珥2”条目第一个认定的第一种解析（比拉）。'
 - name: Beerot
   geometry:
     type: point
@@ -41,6 +48,10 @@ candidates:
   coord_url: https://www.openbible.info/geo/ancient/a520374/beer-2
   note: Primera resolución de la segunda identificación de «Beer 2» en OpenBible, que lo da por otro nombre de Beeroth (Khirbet
     el-Burj).
+  zh:
+    name: '比录'
+    reason: '据《洞悉圣经》，另一些人把它等同于比录，比录的位置也不确定。'
+    note: 'OpenBible“比珥2”第二个认定的第一种解析，将其作为比录的别名（基尔贝特布尔吉）。'
 summary: Lugar donde se instaló Jotán, hijo de Gedeón, huyendo de su hermano Abimélec. No se sabe qué dirección tomó desde
   el Guerizim, así que su sitio es incierto.
 reason: 'Perspicacia «Beer», núm. 2; Jue 9:21. OpenBible: solo los puntos de los candidatos.'
@@ -52,8 +63,20 @@ links:
 - title: 'Perspicacia: «Beer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beer/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E7%8F%A5/'
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: '士师记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '比珥'
+  summary: '基甸的儿子约坦逃避他兄弟亚比米勒时居住的地方。不知道他从基利心山往哪个方向去，所以地点不确定。'
+  reason: '《洞悉圣经》“比珥”，第2条；士9:21。OpenBible：仅取候选的点。'
+  checked_on: '2026-11-25'
+  status: pending

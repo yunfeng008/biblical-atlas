@@ -3,6 +3,8 @@ id: gayo-de-3-juan
 name: Gayo, destinatario de 3 Juan
 names:
 - name: Gayo
+  zh:
+    name: '该犹'
 disambiguation: 'El Gayo de 3 Juan, amigo de Juan. No se sabe quién era: nada muestra que sea uno de los Gayo de Hechos o
   de las cartas de Pablo, escritas al menos treinta años antes.'
 date:
@@ -13,6 +15,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 98 e.c.
+  zh:
+    text: '约公元98年'
 distinct_from:
 - gayo-de-corinto
 - gayo-de-macedonia
@@ -30,14 +34,29 @@ links:
 - title: 'Perspicacia: «Gayo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gayo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“该犹”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%AF%A5%E7%8A%B9/'
 - title: 3 Juan 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/3-juan/1/
   type: bible
+  zh:
+    title: '约翰三书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E4%B8%89%E4%B9%A6/1/'
 perspicacia: 1200001592#4
 history:
 - date: '2026-10-14'
   change: Decía que probablemente no es ninguno de los otros Gayo. Perspicacia «Juan, Cartas de» y «Toda Escritura», libro
     64, solo dicen que no se sabe y que nada lo muestra.
   source: si-3-juan
+  zh:
+    change: '原来写他很可能不是其他任何一位该犹。《洞悉圣经》“约翰书信”和《圣经全部是受上帝感示的，都是有益的》第64卷只说不知道他是谁，也没有任何证据表明是他。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '该犹'
+  disambiguation: '约翰三书中的该犹，约翰的朋友。不知道他是谁：没有任何证据表明他是使徒行传或保罗书信中的任何一位该犹，那些书信写于至少三十年前。'
+  summary: '约翰约在98年写第三封信给这位基督徒，称赞他遵行真理，接待四处奔走的弟兄。'
+  reason: '《洞悉圣经》“该犹”第4部分（第5段）和“约翰书信”（第16段），后者说不知道他是谁。'
+  checked_on: '2026-11-25'
+  status: pending

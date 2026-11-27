@@ -3,6 +3,8 @@ id: efod
 name: Efod
 names:
 - name: Efod
+  zh:
+    name: 以弗
 perspicacia: '1200001399'
 disambiguation: Efod el padre de Haniel; no el efod, la prenda de los sacerdotes (Perspicacia «Efod, I»).
 summary: Padre de Haniel, el jefe de Manasés que Jehová nombró para ayudar a repartir la tierra de Canaán.
@@ -14,8 +16,22 @@ links:
 - title: 'Perspicacia: «Efod, II»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Efod-II/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以弗德”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%BC%97%E5%BE%B7/
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: 民数记 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 哈聂的父亲以弗；不是祭司穿的以弗得（《洞悉圣经》“以弗得一”）。
+  name: 以弗
+  reason: 《洞悉圣经》“以弗二”；民34:23。
+  summary: 哈聂的父亲；哈聂是耶和华指定帮助分迦南地的玛拿西首领。
+  checked_on: '2026-11-27'
+  status: pending

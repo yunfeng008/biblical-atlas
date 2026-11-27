@@ -11,6 +11,8 @@ date:
   text: otoño de 36 e.c.
   detail:
     season: autumn
+  zh:
+    text: '公元36年秋天'
 narrative_order:
   series: hechos
   order: 1009
@@ -33,3 +35,11 @@ sources:
 search: visión de Pedro en Jope
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '彼得在约帕看见不洁净的动物'
+  summary: '中午，彼得在硝皮匠西门的房顶上祷告，看见一块大布，里面有不洁净的动物，又听见声音说，上帝洁净了的，他不可当作不洁净。这时哥尼流派来的人到了。'
+  reason: '《为上帝的王国作彻底的见证》第9章（第1至4段），把这事定在36年秋天；《洞悉圣经》“约帕”第6段。'
+  search: '彼得在约帕的异象'
+  checked_on: '2026-11-25'
+  status: pending

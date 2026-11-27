@@ -2,6 +2,8 @@
 id: batalla-del-valle-de-sidim
 title: Batalla del valle de Sidim y captura de Lot
 date:
+  zh:
+    text: '公元前1943年至1933年之间（叙事时间：亚伯兰在迦南的头十年里）'
   from: -1942
   to: -1932
   precision: range
@@ -45,5 +47,15 @@ links:
 - title: Génesis 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/14/
   type: bible
+  zh:
+    title: '创世记 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/14/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '西订谷之战，罗得被掳'
+  summary: '臣服十二年后，包括所多玛和蛾摩拉王在内的五个地区的王起来反叛。基大老玛和他的盟友在西订谷打败他们，洗劫所多玛和蛾摩拉，掳走了罗得。'
+  reason: '公元前1943年至1933年之间：研究3把救罗得放在公元前1933年之前。序号是14008，因为第4至7节讲的是先前的战役。'
+  checked_on: '2026-11-25'
+  status: pending

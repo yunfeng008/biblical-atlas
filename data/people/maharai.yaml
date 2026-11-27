@@ -3,8 +3,13 @@ id: maharai
 name: Maharái
 names:
 - name: Maharái
+  zh:
+    name: 玛哈莱
 - name: Maharai
   note: Grafía de Perspicacia.
+  zh:
+    name: 玛哈莱
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200002844'
 summary: Netofatita descendiente de Zérah, uno de los treinta guerreros de David. Tuvo a su cargo la división del décimo mes.
 reason: Perspicacia «Maharai» y «Netofá»; 2Sa 23:28.
@@ -18,6 +23,9 @@ links:
 - title: 'Perspicacia: «Maharai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maharai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛哈莱”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%93%88%E8%8E%B1/
 relations:
 - type: lived_in
   place: netofa
@@ -30,6 +38,8 @@ relations:
   reason: '2Sa 23:28: Maharái el netofatita; Perspicacia «Netofá».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:28：尼陀法人玛哈莱；《洞悉圣经》“尼陀法”。
 - type: tie
   person: david
   word: master
@@ -41,6 +51,8 @@ relations:
   reason: '2Sa 23:28: uno de los treinta guerreros de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:28：大卫三十勇士之一。
 - type: kin
   person: zerah-hijo-de-juda
   word: ancestor
@@ -53,5 +65,14 @@ relations:
     pone en la familia del hijo de Judá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:13说他出自谢拉族；《洞悉圣经》“玛哈莱”称他为谢拉的后代，“谢拉”第3条把他列在犹大的儿子所属的家族中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛哈莱
+  reason: 《洞悉圣经》“玛哈莱”和“尼陀法”；撒下23:28。
+  summary: 尼陀法人，谢拉的后代，大卫三十勇士之一。他负责十月的班次。
+  checked_on: '2026-11-27'
+  status: pending

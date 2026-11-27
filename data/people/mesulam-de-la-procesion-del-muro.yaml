@@ -3,6 +3,8 @@ id: mesulam-de-la-procesion-del-muro
 name: Mesulam
 names:
 - name: Mesulam
+  zh:
+    name: 米书兰
 perspicacia: 1200003014#21
 summary: Uno de los que marcharon sobre el muro en la procesión que Nehemías organizó para inaugurarlo. Perspicacia ve posible
   que sea el jefe que Esdras mandó a Casifía.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mesulam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesulam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米书兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E4%B9%A6%E5%85%B0/
 relations:
 - type: same_as
   person: mesulam-enviado-a-casifia
@@ -25,6 +30,8 @@ relations:
   reason: Perspicacia «Mesulam», núm. 21, remite al núm. 13, el enviado a Casifía, que quizá sea el mismo.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米书兰”第21条指向第13条、即被派往迦西斐雅的那位，他可能是同一人。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -49,3 +56,11 @@ distinct_from:
 - salum-hijo-de-sadoc
 disambiguation: 'Mesulam núm. 21 de Perspicacia: el de la procesión del muro (Ne 12:33); no los demás Mesulam que registra
   Perspicacia «Mesulam».'
+
+zh:
+  disambiguation: 《洞悉圣经》第21条的米书兰：城墙游行中的那位（尼12:33）；不是《洞悉圣经》“米书兰”所记载的其他米书兰。
+  name: 米书兰
+  reason: 《洞悉圣经》“米书兰”第21条；尼12:31、33。
+  summary: 在尼希米为城墙奉献组织的游行中走在城墙上的人之一。《洞悉圣经》认为他可能是以斯拉派往迦西斐雅的那位首领。
+  checked_on: '2026-11-27'
+  status: pending

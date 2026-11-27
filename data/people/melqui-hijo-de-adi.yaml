@@ -3,6 +3,8 @@ id: melqui-hijo-de-adi
 name: Melquí
 names:
 - name: Melquí
+  zh:
+    name: '耳其'
 perspicacia: 1200002969#1
 disambiguation: Melquí hijo de Adí (Lu 3:28); no Melquí hijo de Janaí (Lu 3:24).
 distinct_from:
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Melquí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Melqu%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“默基”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BB%98%E5%9F%BA/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: adi
@@ -30,5 +38,14 @@ relations:
   reason: Lu 3:28 lo llama hijo de Adí; Perspicacia «Melquí» (núm. 1) admite que fuera descendiente, así que va como antepasado.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:28称他为亚底的儿子；《洞悉圣经》“默基”（第1条）承认他可能是后代，所以按祖先处理。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '耳其'
+  disambiguation: '亚底的儿子耳其（路3:28）；不是雅拿的儿子麦基（路3:24）。'
+  summary: '路加家谱里马利亚的祖先，在亚底和尼利之间。《洞悉圣经》没有定论他是亚底的儿子还是更远的后代。'
+  reason: '《洞悉圣经》“默基”第1条；路3:28。'
+  checked_on: '2026-11-25'
+  status: pending

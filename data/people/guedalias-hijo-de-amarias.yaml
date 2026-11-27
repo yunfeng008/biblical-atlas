@@ -3,6 +3,8 @@ id: guedalias-hijo-de-amarias
 name: Guedalías
 names:
 - name: Guedalías
+  zh:
+    name: 基大利
 perspicacia: 1200001632#2
 disambiguation: El abuelo de Sofonías; no es el gobernador hijo de Ahiqam (guedalias) ni los otros tres hombres de ese nombre
   que da Perspicacia.
@@ -21,9 +23,15 @@ links:
 - title: 'Perspicacia: «Guedalías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guedal%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基大利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%A4%A7%E5%88%A9/
 - title: Sofonías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Sofon%C3%ADas/1/
   type: bible
+  zh:
+    title: 西番雅书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%A5%BF%E7%95%AA%E9%9B%85%E4%B9%A6/1/
 relations:
 - type: kin
   person: amarias-hijo-de-ezequias
@@ -34,5 +42,15 @@ relations:
   reason: Sof 1:1 lo presenta como hijo de Amarías.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 番1:1介绍他是亚玛利雅的儿子。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 西番雅的祖父；不是总督基大利（亚希甘的儿子，guedalias），也不是《洞悉圣经》列出的另外三个同名的人。
+  name: 基大利
+  reason: 《洞悉圣经》“基大利”第2条；番1:1。
+  summary: 先知西番雅的祖父，亚玛利雅的儿子。他的名字意思是“耶和华是伟大的”。《洞悉圣经》说他可能就是希西家王的后代。
+  checked_on: '2026-11-27'
+  status: pending

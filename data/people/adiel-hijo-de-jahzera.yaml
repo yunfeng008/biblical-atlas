@@ -3,6 +3,8 @@ id: adiel-hijo-de-jahzera
 name: Adiel
 names:
 - name: Adiel
+  zh:
+    name: 亚叠
 perspicacia: 1200000097#3
 summary: Sacerdote de la casa paterna de Imer, hijo de Jahzerá. Su hijo Maasái fue sacerdote en Jerusalén tras volver del
   destierro.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Adiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚底业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%BA%95%E4%B8%9A/
 relations:
 - type: kin
   person: jahzera
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 9:12: Adiel, hijo de Jahzerá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:12：亚叠是雅西拉的儿子。
 - type: holds_office
   office: priest
   inferred: true
@@ -33,6 +40,8 @@ relations:
   reason: Perspicacia «Adiel», núm. 3, lo llama sacerdote aarónico; 1Cr 9:12.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚叠”第3条称他为亚伦的祭司；代上9:12。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -40,3 +49,11 @@ distinct_from:
 - adiel-simeonita
 disambiguation: 'Adiel núm. 3 de Perspicacia: sacerdote de la casa paterna de Imer, hijo de Jahzerá. No los demás Adiel que
   numera Perspicacia.'
+
+zh:
+  disambiguation: 《洞悉圣经》第3条的亚叠：音麦父系家族的祭司，雅西拉的儿子。不是《洞悉圣经》编号的其他亚叠。
+  name: 亚叠
+  reason: 《洞悉圣经》“亚叠”第3条；代上9:12。
+  summary: 音麦父系家族的祭司，雅西拉的儿子。他的儿子玛赛在流亡归回后于耶路撒冷任祭司。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: jozacar
 name: Jozacar
 names:
 - name: Jozacar
+  zh:
+    name: 约撒甲
 - name: Zabad
   note: Otro nombre suyo, el de 2Cr 24:26, según Perspicacia.
+  zh:
+    name: 撒拔
+    note: 他的另一个名字，代下24:26的写法，据《洞悉圣经》。
 perspicacia: '1200002533'
 date:
   from: -857
@@ -14,6 +19,8 @@ date:
   type: anchored
   chronology: tnm
   text: 858 a.e.c.
+  zh:
+    text: 公元前858年
 summary: Siervo del rey Jehoás de Judá, hijo de la ammonita Simeat. Con Jehozabad mató al rey; Perspicacia lo pone como venganza
   por la muerte de Zacarías, hijo de Jehoiadá. Amasías lo ejecutó después.
 reason: 'Perspicacia «Jozacar»; 2Re 12:20, 21 y 2Cr 24:25, 26. Año: el final del reinado de Jehoás, 858 a.e.c. (tabla A6-A).'
@@ -26,9 +33,15 @@ links:
 - title: 'Perspicacia: «Jozacar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jozacar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约撒甲”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%92%92%E7%94%B2/
 - title: 2 Reyes 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/12/
   type: bible
+  zh:
+    title: 列王纪下 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/12/
 relations:
 - type: kin
   person: simeat
@@ -41,6 +54,8 @@ relations:
   reason: 2Re 12:21 lo llama hijo de Simeat; Perspicacia «Simeat» dice que era una mujer ammonita.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下12:21称他为示米押的儿子；《洞悉圣经》“示米押”说她是亚扪女子。
 - type: tie
   person: jehoas-de-juda
   word: master
@@ -51,6 +66,8 @@ relations:
   reason: '2Re 12:20, 21: era uno de los siervos de Jehoás.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下12:20、21：他是约阿施的仆人之一。
 disambiguation: Jozacar, el siervo que mató al rey Jehoás y que también se llamó Zabad; no Zabad hijo de Natán, de Judá, ni
   Zabad de Efraín, ni Zabad hijo de Ahlái, guerrero de David.
 checked_on: '2026-10-13'
@@ -62,3 +79,11 @@ distinct_from:
 - zabad-descendiente-de-hasum
 - zabad-descendiente-de-nebo
 - zabad-descendiente-de-zatu
+
+zh:
+  name: 约撒甲
+  disambiguation: 约撒甲，杀死约阿施王的仆人，也叫撒拔；不是犹大的拿单的儿子撒拔，也不是以法莲的撒拔、大卫勇士亚哈莱的儿子撒拔。
+  summary: 犹大王约阿施的仆人，亚扪女子示米押的儿子。他和约萨拔一起杀了王；《洞悉圣经》认为这是为耶何耶大的儿子撒迦利亚之死报仇。后来亚玛谢处死了他。
+  reason: 《洞悉圣经》“约撒甲”；王下12:20、21和代下24:25、26。年份：约阿施统治的最后一年，公元前858年（附录A6-A表）。
+  checked_on: '2026-11-27'
+  status: pending

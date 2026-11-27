@@ -44,12 +44,26 @@ history:
   change: 'La fecha pasa de narrativa a anclada: Perspicacia «Tesalónica» y el estudio 3 (párr. 24) sitúan la fundación de
     la congregación hacia 50.'
   source: it-tesalonica
+  zh:
+    change: '日期从叙事时间改为锚定年份：《洞悉圣经》“帖撒罗尼迦”和研究3（第24段）把会众的成立定在约50年。'
 - date: '2026-09-29'
   change: La razón nombra las fuentes que dan el año.
   source: hch-17
+  zh:
+    change: '原因中点明了给出年份的来源。'
 - date: '2026-10-13'
   change: 'El resumen dice ya que Pablo y Silas trabajaron para mantenerse durante la estancia: lo cuentan 2Te 3:7-10 y 1Te
     2:9, y Perspicacia «Tesalónica» lo pone en esa visita.'
   source: 2-tesalonicenses-3
+  zh:
+    change: '摘要现在说，保罗和西拉在逗留期间靠做工维持生活：帖后3:7-10和帖前2:9都提到这一点，《洞悉圣经》“帖撒罗尼迦”也把这事放在这次访问中。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '帖撒罗尼迦发生骚乱，针对耶孙的家'
+  summary: '保罗在会堂里连续三个安息日讲论，成立了一个会众；他和西拉靠做工维持生活。嫉妒的犹太人冲击耶孙的家，把他带到官长面前；弟兄们夜间把二人送往庇哩亚。'
+  reason: '《洞悉圣经》“耶孙”（第1段）和“保罗”（第16段）。《洞悉圣经》“帖撒罗尼迦”第1段和研究3第24段把会众的成立定在约50年。'
+  search: '耶孙 帖撒罗尼迦 骚乱'
+  checked_on: '2026-11-25'
+  status: pending

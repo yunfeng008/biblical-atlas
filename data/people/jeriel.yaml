@@ -3,6 +3,8 @@ id: jeriel
 name: Jeriel
 names:
 - name: Jeriel
+  zh:
+    name: 耶利
 perspicacia: '1200002427'
 summary: Isacarita de la casa de Tolá, su padre; encabezó una casa paterna.
 reason: Perspicacia «Jeriel»; 1Cr 7:1, 2.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jeriel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeriel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%8B%92/
 relations:
 - type: kin
   person: tola-hijo-de-isacar
@@ -23,5 +28,14 @@ relations:
   reason: 1Cr 7:2 lo cuenta entre los hijos de Tolá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:2把他列在陀拉的儿子之中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶利
+  summary: 以萨迦人，属他父亲陀拉的家；是一宗族的首领。
+  reason: 《洞悉圣经》"耶利"；代上7:1、2。
+  checked_on: '2026-11-27'
+  status: pending

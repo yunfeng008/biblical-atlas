@@ -4,12 +4,21 @@ name: Berotá
 names:
 - name: Berotá
   note: Grafía de Ez 47:16, que la pone en la frontera norte, entre Hamat y Damasco.
+  zh:
+    name: '比罗他'
+    note: '结47:16的拼写，将其置于北界，在哈马与大马士革之间。'
 - name: Berotái
   note: Grafía de 2Sa 8:8; Perspicacia cree que es la misma ciudad. En su lugar 1Cr 18:8 dice Cun, que Perspicacia solo ve
     posible que sea otro nombre de ella.
+  zh:
+    name: '比罗他'
+    note: '撒下8:8的拼写；《洞悉圣经》认为这是同一座城。代上18:8称其为昆，《洞悉圣经》仅认为可能是其另一名。'
 - name: Britel (Bereitan)
   modern: true
   note: Pueblo de la Becá con el que Perspicacia suele identificar la ciudad, unos 10 km al suroeste de Baalbek.
+  zh:
+    name: '布里特尔（贝雷坦）'
+    note: '贝卡谷地的村庄，《洞悉圣经》通常用以认定该城，位于巴勒贝克西南约10公里。'
 type: city
 lat: 33.935278
 lon: 36.150833
@@ -31,8 +40,21 @@ links:
 - title: 'Perspicacia: «Berotá, Berotai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Berot%C3%A1-Berotai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比罗他”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E7%BD%97%E7%89%B9/'
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: '撒母耳记下 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '比罗他'
+  summary: '琐巴王哈大底谢的一座城；大卫从那里夺走了大量铜。它位于以西结描述的土地北界，在哈马与大马士革之间。'
+  reason: '《洞悉圣经》“比罗他”和“昆”；撒下8:8。OpenBible坐标：仅取该点。'
+  coord_note: '贝卡谷地的布里特尔（贝雷坦），位于巴勒贝克西南约10公里：据《洞悉圣经》，这是通常认定该城的遗址。OpenBible给琐巴同一点。'
+  checked_on: '2026-11-25'
+  status: pending

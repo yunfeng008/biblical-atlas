@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 803-791 a.e.c.
+  zh:
+    text: '约公元前803–791年'
 places:
 - samaria
 summary: Seis meses de reinado confirmado hacia 792, tras unos once años sin que su gobierno quedara firme.
@@ -23,3 +25,10 @@ sources:
 search: Zacarías rey
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '撒迦利亚在以色列作王'
+  summary: '约在公元前792年起作王六个月并得到确认，此前约十一年他的统治一直没有稳固。'
+  reason: '附表A6-B把他放在约公元前803年，“六个月，正式”，并补充说他的统治直到约公元前792年才得到确认；沙龙约在公元前791年作王。'
+  search: '撒迦利亚 王'
+  checked_on: '2026-11-27'
+  status: pending

@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1473-1117 a.e.c.
+  zh:
+    text: '公元前1473–1117年'
 summary: Josué conquista y reparte Canaán. Después gobiernan los jueces, hasta que Samuel unge a Saúl como primer rey. Lo
   cuentan Josué, Jueces y Rut.
 reason: Perspicacia «Cronología» deduce 356 años entre la entrada en Canaán, en 1473 a.e.c., y el año en que empieza a reinar
@@ -21,3 +23,11 @@ search: período de los jueces 356 años
 checked_on: '2026-09-28'
 status: verified
 note: 'El año frontera se repite a propósito: es el último de una época y el primero de la siguiente.'
+zh:
+  name: '约书亚与士师'
+  summary: '约书亚征服迦南并分地。之后士师治理百姓，直到撒母耳膏扫罗为第一位王。约书亚记、士师记和路得记记载了这段历史。'
+  reason: '《洞悉圣经》“年表”条推算出356年，从公元前1473年进入迦南到公元前1117年扫罗开始作王。'
+  search: '士师时期 356年'
+  note: '分界年份是特意重复的：它既是上一个时期的最后一年，也是下一个时期的第一年。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: melquisedec
 name: Melquisedec
 names:
 - name: Melquisedec
+  zh:
+    name: 麦基洗德
 date:
   from: -1942
   to: -1932
@@ -11,6 +13,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: su encuentro con Abrán, que el estudio 3 pone antes de 1933)'
+  zh:
+    text: 公元前1943年到公元前1933年之间（叙事时间：他与亚伯兰相遇，研究3把这件事定在公元前1933年之前）
 summary: Rey de Salem y sacerdote del Dios Altísimo, el primer sacerdote que nombra la Biblia. Bendijo a Abrahán tras su
   victoria y recibió de él la décima parte. Prefigura el sacerdocio de Jesús.
 reason: 'Perspicacia «Melquisedec», párr. 2 a 4 y 9: vivió antes de 1933 a.e.c. y no se registran sus padres ni su
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Melquisedec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Melquisedec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“麦基洗德”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BA%A6%E5%9F%BA%E6%B4%97%E5%BE%B7/
 - title: Génesis 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/14/
   type: bible
+  zh:
+    title: 创世记 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/14/
 not_claimed:
 - 'Que Melquisedec fuera Sem: Perspicacia dice que esa identificación no está confirmada.'
 relations:
@@ -40,6 +50,8 @@ relations:
   reason: 'Perspicacia «Melquisedec», párr. 2: era rey de Salem, que se cree el núcleo de la Jerusalén posterior (Sl 76:2).'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“麦基洗德”第2段：他是撒冷王，撒冷被认为是后来耶路撒冷的核心（诗76:2）。
 - type: holds_office
   office: king
   inferred: false
@@ -50,6 +62,8 @@ relations:
   reason: Gé 14:18 lo llama rey de Salem.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 创14:18称他为撒冷王。
 - type: holds_office
   office: priest
   inferred: false
@@ -61,11 +75,24 @@ relations:
     la Biblia.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 创14:18称他为至高神的祭司；《洞悉圣经》“麦基洗德”说他是圣经提到的第一位祭司。
 perspicacia: '1200002970'
 history:
 - date: '2026-09-29'
   change: El estudio 3 y Perspicacia lo sitúan antes de 1933 a.e.c., no hacia 1933. Su único hecho fechable cae entre la llegada
     de Abrán a Canaán (1943) y 1933.
   source: genesis-14
+  zh:
+    change: 研究3和《洞悉圣经》把他定在公元前1933年之前，不是约公元前1933年。他唯一能确定日期的事发生在亚伯兰到达迦南（公元前1943年）到公元前1933年之间。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 麦基洗德
+  not_claimed:
+  - 麦基洗德就是闪：《洞悉圣经》说这种说法没有得到证实。
+  reason: 《洞悉圣经》“麦基洗德”第2-4、9段：他活在公元前1933年之前，父母和去世都没有记载。创14:18-20；来7:1-3。研究3把亚伯兰的到访定在公元前1933年之前。
+  summary: 撒冷王和至高神的祭司，是圣经提到的第一位祭司。他在亚伯拉罕得胜后祝福他，从他那里收了十分之一。他预表耶稣的祭司职分。
+  checked_on: '2026-11-27'
+  status: pending

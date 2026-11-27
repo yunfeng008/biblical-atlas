@@ -3,6 +3,8 @@ id: asaf-guarda-del-parque
 name: Asaf
 names:
 - name: Asaf
+  zh:
+    name: 亚萨
 perspicacia: 1200000400#4
 disambiguation: El guarda del parque del rey Artajerjes (Ne 2:8); no el músico levita de David, el cohatita de cuya casa salieron
   porteros ni el padre de Joá.
@@ -18,6 +20,8 @@ date:
   type: anchored
   chronology: tnm
   text: 455 a.e.c.
+  zh:
+    text: 公元前455年
 summary: Guarda del parque del rey persa cuando Nehemías fue a Jerusalén en 455 a.e.c. Artajerjes le escribió para que diera
   madera para las puertas de la fortaleza del templo, la muralla y la casa de Nehemías.
 reason: Perspicacia «Asaf», núm. 4, y «Parque»; Ne 2:8. Perspicacia ve posible que fuera otro judío con un puesto en la corte.
@@ -29,6 +33,9 @@ links:
 - title: 'Perspicacia: «Asaf»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asaf/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%90%A8/
 relations:
 - type: tie
   person: artajerjes-i
@@ -41,6 +48,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   inferred: true
   sources:
   - nehemias-2
@@ -49,5 +58,15 @@ relations:
   reason: Ne 2:8 lo llama guarda del Parque del Rey; Perspicacia «Parque» dice que el rey persa lo había puesto allí.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼2:8称他为王的园林看守；《洞悉圣经》“园林”说波斯王把他安置在那里。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 亚达薛西王的园林看守（尼2:8）；不是大卫的音乐家利未人、不是哥辖人（守门人出自他的家族），也不是约亚的父亲。
+  name: 亚萨
+  reason: 《洞悉圣经》“亚萨”第4条和“园林”；尼2:8。《洞悉圣经》认为他可能是另一个在朝廷任职的犹太人。
+  summary: 波斯王的园林看守，尼希米于公元前455年去耶路撒冷时他在任。亚达薛西写信给他，让他提供木料，用于圣殿堡垒的门、城墙和尼希米的房子。
+  checked_on: '2026-11-27'
+  status: pending

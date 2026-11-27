@@ -3,6 +3,8 @@ id: sosipatro
 name: Sosípatro
 names:
 - name: Sosípatro
+  zh:
+    name: '索西帕特'
 perspicacia: '1200004189'
 date:
   from: 56
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 56 e.c. (fecha de Romanos)
+  zh:
+    text: '约公元56年（罗马书成书年份）'
 summary: Compañero de Pablo en Corinto al que el apóstol llama pariente; mandó saludos a Roma. Perspicacia lo cree probablemente
   el Sópater de Berea que viajó con Pablo desde Grecia.
 reason: Perspicacia «Sosípatro»; Ro 16:21. La fecha es la de Romanos, hacia 56 según la Tabla de los libros.
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Sosípatro»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sos%C3%ADpatro/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“索西帕特”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B4%A2%E8%A5%BF%E5%B8%95%E7%89%B9/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/罗马书/16/'
 relations:
 - type: kin
   person: pablo
@@ -38,6 +48,8 @@ relations:
   reason: Ro 16:21 lo cuenta entre los parientes de Pablo que mandan saludos.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '罗16:21把他列在向罗马人问候的保罗亲属当中。'
 - type: accompanies
   person: pablo
   word: companion
@@ -58,5 +70,13 @@ relations:
     según la Tabla de los libros.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“索西帕特”称他为保罗在哥林多的同伴，从那里问候（罗16:21）。按圣经卷目，罗马书写于约56年。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '索西帕特'
+  summary: '保罗在哥林多的同伴，使徒称他为亲属；他向罗马人问候。《洞悉圣经》认为他很可能就是从希腊和保罗同行的庇哩亚人索帕特。'
+  reason: '《洞悉圣经》“索西帕特”；罗16:21。日期是罗马书的成书年份，按圣经卷目约在56年。'
+  checked_on: '2026-11-25'
+  status: pending

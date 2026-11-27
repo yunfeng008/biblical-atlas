@@ -3,7 +3,11 @@ id: judas-barsabas
 name: Judas Barsabás
 names:
 - name: Judas Barsabás
+  zh:
+    name: '犹大·巴撒巴'
 - name: Barsabás
+  zh:
+    name: '巴撒巴'
 date:
   from: 49
   to: 49
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Judas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Judas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7/'
 - title: Hechos 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/15/
   type: bible
+  zh:
+    title: '使徒行传 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/15/'
 perspicacia: 1200002541#7
 checked_on: '2026-09-29'
 status: verified
@@ -39,6 +49,8 @@ relations:
   reason: Lo envía la congregación de Jerusalén y después vuelve allí (Hch 15:22, 33).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '耶路撒冷会众派他去，之后他回到那里（徒15:22、33）。'
 - type: accompanies
   person: pablo
   date:
@@ -56,7 +68,16 @@ relations:
   reason: Viaja con Pablo, Bernabé y Silas de Jerusalén a Antioquía (Hch 15:22, 30).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他和保罗、巴拿巴、西拉一起从耶路撒冷到安提阿（徒15:22、30）。'
 distinct_from:
 - jose-barsabas
 - judas-el-galileo
 - judas-de-damasco
+zh:
+  name: '犹大·巴撒巴'
+  disambiguation: '徒15:22的犹大。《洞悉圣经》认为没有根据说他是约瑟·巴撒巴（徒1:23）的兄弟。'
+  summary: '耶路撒冷的先知，和西拉一起被派往安提阿，传达关于割礼的决定。他在那里用许多话勉励弟兄。'
+  reason: '《洞悉圣经》“犹大”第7条；徒15:22-32。'
+  checked_on: '2026-11-25'
+  status: pending

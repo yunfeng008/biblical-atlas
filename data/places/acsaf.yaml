@@ -3,6 +3,8 @@ id: acsaf
 name: Acsaf
 names:
 - name: Acsaf
+  zh:
+    name: '押煞'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,10 @@ candidates:
   coord_source: openbible:a8ce5c4
   coord_url: https://www.openbible.info/geo/ancient/a8ce5c4/achshaph
   note: Punto de la segunda identificación de la ficha «Achshaph» de OpenBible.
+  zh:
+    name: '特尔凯桑（特尔基顺），亚柯东南约10公里'
+    reason: '《洞悉圣经》说一些学者将其定位于此。OpenBible的点。'
+    note: 'OpenBible“押煞”条目第二个认定的点。'
 - name: Khirbet el-Harbaj (Tel Regev), unos 11 km al SE de Haifa
   geometry:
     type: point
@@ -38,6 +44,10 @@ candidates:
   coord_source: openbible:a8ce5c4
   coord_url: https://www.openbible.info/geo/ancient/a8ce5c4/achshaph
   note: Primer punto de la ficha «Achshaph» de OpenBible.
+  zh:
+    name: '基尔贝特哈巴吉（特尔雷格夫），海法东南约11公里'
+    reason: '据《洞悉圣经》，其他学者倾向于此地。OpenBible的点。'
+    note: 'OpenBible“押煞”条目的第一个点。'
 summary: Ciudad real cananea. Su rey respondió a Jabín, acampó con los demás junto a las aguas de Merom y murió en la derrota.
   Más tarde fue de la tribu de Aser.
 reason: Perspicacia «Acsaf»; Jos 11:1, 5; 12:20. Duda entre dos sitios, así que damos los dos como candidatos.
@@ -51,11 +61,26 @@ links:
 - title: 'Perspicacia: «Acsaf»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acsaf/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“押煞”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E7%85%9E/'
 - title: Josué 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/11/
   type: bible
+  zh:
+    title: '约书亚记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/11/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '押煞'
+  summary: '迦南王城。其王响应耶宾，与其他人一同在米伦水边安营，在战败中死亡。后来属亚设支派。'
+  reason: '《洞悉圣经》“押煞”；书11:1、5；12:20。在两个地点之间存疑，故将两者都列为候选。'
+  checked_on: '2026-11-25'
+  status: pending

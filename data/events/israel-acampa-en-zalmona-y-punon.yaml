@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: después de la muerte de Aarón y antes de llegar a las llanuras de Moab)'
+  zh:
+    text: '公元前1474年至公元前1473年之间（叙事时间：亚伦死后、到达摩押平原之前）'
 narrative_order:
   series: numeros
   order: 21009
@@ -32,5 +34,15 @@ links:
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人在撒摩拿和普嫩安营'
+  summary: '离开何珥山之后，以色列人在撒摩拿安营，然后在普嫩安营，前往阿伯。这些阶段只有民数记的名单提到。'
+  reason: '民33:38、41：他们在第四十年的五月亚伦死在何珥山之后离开，公元前1474年（《洞悉圣经》“亚伦”）。在系列中排在阿伯营地之前。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: og
 name: Og
 names:
 - name: Og
+  zh:
+    name: 俄革
 perspicacia: '1200003306'
 date:
   from: -1472
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1473 a.e.c.
+  zh:
+    text: 约公元前1473年
 summary: Rey amorreo de Basán, el último de los gigantescos refaím que quedaban en aquella región. Gobernaba sesenta ciudades
   fortificadas; cuando terminaban los cuarenta años en el desierto, Israel lo venció y lo mató en Edréi.
 reason: Perspicacia «Og», párr. 1 y 2, y «Basán», párr. 5, que fecha su derrota hacia 1473 a.e.c.; Sl 135:11.
@@ -35,12 +39,21 @@ links:
 - title: 'Perspicacia: «Og»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Og/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“噩”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%99%A9/
 - title: Salmo 135 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/135/
   type: bible
+  zh:
+    title: 诗篇 135（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/135/
 - title: Salmo 136 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/136/
   type: bible
+  zh:
+    title: 诗篇 136（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/136/
 relations:
 - type: lived_in
   place: basan
@@ -60,6 +73,8 @@ relations:
   reason: Sl 135:11 lo llama rey de Basán.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 诗135:11称他为巴珊王。
 - type: died_in
   place: edrei
   inferred: false
@@ -71,6 +86,8 @@ relations:
   reason: 'Nú 21:33-35: salió a pelear en Edréi y allí lo mataron con sus hijos y su ejército.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民21:33-35：他出来在以得雷交战，在那里和他的儿子、军队一同被杀。
 - type: lived_in
   place: astarot
   inferred: false
@@ -83,6 +100,8 @@ relations:
   reason: 'Dt 1:4: Og vivía en Astarot; Perspicacia «Og» la da como una de sus dos ciudades principales.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 申1:4：俄革住在亚斯她录；《洞悉圣经》“俄革”说那是他的两座主要城邑之一。
 - type: lived_in
   place: edrei
   inferred: false
@@ -95,9 +114,20 @@ relations:
   reason: 'Dt 1:4: Og vivía en Astarot, en Edréi; Perspicacia «Edrei», núm. 1, la llama ciudad real de Og.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 申1:4：俄革住在亚斯她录，就是以得雷；《洞悉圣经》“以得雷”第1条称它为俄革的王城。
 history:
 - date: '2026-09-29'
   change: El lugar de su derrota se escribe Edréi, como en la TNM (Nú 21:33); Edrei es la grafía de Perspicacia.
   source: numeros-21
+  zh:
+    change: 他战败的地方写作Edréi，和新世界译本一样（民21:33）；Edrei是《洞悉圣经》的拼法。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 俄革
+  reason: 《洞悉圣经》“俄革”第1、2段和“巴珊”第5段，“巴珊”条把他的败亡定在约公元前1473年；诗135:11。
+  summary: 亚摩利人巴珊王，是那一带剩下的最后的巨人利乏音人。他统治六十座坚固的城；在旷野四十年快结束时，以色列人在以得雷打败他，把他杀了。
+  checked_on: '2026-11-27'
+  status: pending

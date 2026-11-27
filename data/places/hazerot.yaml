@@ -3,6 +3,8 @@ id: hazerot
 name: Hazerot
 names:
 - name: Hazerot
+  zh:
+    name: '哈洗录'
 type: region
 lat: 28.896944
 lon: 34.421667
@@ -26,8 +28,21 @@ links:
 - title: 'Perspicacia: «Hazerot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hazerot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈洗录”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%B4%97%E5%BD%95/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈洗录'
+  summary: '以色列人在基博罗·哈他瓦之后、进入巴兰旷野之前最后一个营地。米利暗在那里因说摩西的坏话而长了大痲疯，在营外待了七天。'
+  reason: '《洞悉圣经》“哈洗录”；民11:35和12:1-16。地图B3给它定位没有疑问。OpenBible：我们只取这个点。'
+  coord_note: '凯德拉绿洲的点，在传统西奈东北约60公里，大多数学者把它和哈洗录联系起来。地图B3标它没有问号。'
+  checked_on: '2026-11-25'
+  status: pending

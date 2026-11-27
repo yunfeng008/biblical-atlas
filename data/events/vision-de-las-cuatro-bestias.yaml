@@ -2,6 +2,8 @@
 id: vision-de-las-cuatro-bestias
 title: Daniel sueña con cuatro bestias que salen del mar
 date:
+  zh:
+    text: '公元前553年，伯沙撒元年'
   from: -552
   to: -552
   precision: year
@@ -39,8 +41,21 @@ links:
 - title: Daniel 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/7/
   type: bible
+  zh:
+    title: '但以理书 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/7/'
 - title: 'Perspicacia: «Daniel, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Daniel-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“但以理书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '但以理梦见四只兽从海中上来'
+  summary: '但以理躺卧时在梦中所见，有四只兽从海中上来，又有天上的法庭把永远的国赐给一位像人子的。一位天使向他解释，他就写了下来。'
+  reason: '但7:1：伯沙撒元年，按《圣经全部是受上帝感示的，都是有益的》第27卷注f为公元前553年。《洞悉圣经》「但以理书」把该书定在巴比伦，只有书珊的异象例外。顺序7001：在巴比伦陷落之前。'
+  checked_on: '2026-11-25'
+  status: pending

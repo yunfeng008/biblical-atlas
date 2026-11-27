@@ -3,8 +3,13 @@ id: salum-hijo-de-sadoc
 name: Salum
 names:
 - name: Salum
+  zh:
+    name: 沙龙
 - name: Mesulam
   note: Otro nombre suyo en otros pasajes, según Perspicacia «Salum», núm. 7, y «Mesulam», núm. 4.
+  zh:
+    name: 米书兰
+    note: 按《洞悉圣经》“沙龙”第7条和“米书兰”第4条，他在别的经文里还有这个名字。
 perspicacia: 1200003933#7
 disambiguation: Salum hijo de Sadoc (1Cr 6:12, 13); no es ninguno de los otros Salum que numera Perspicacia «Salum».
 distinct_from:
@@ -55,6 +60,9 @@ links:
 - title: 'Perspicacia: «Salum»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salum/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙龙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E9%BE%99/
 relations:
 - type: kin
   person: sadoc-hijo-de-merayot
@@ -68,6 +76,8 @@ relations:
   reason: 1Cr 6:12 lo da como hijo de Sadoc.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上6:12说他是撒督的儿子。
 - type: holds_office
   office: priest
   inferred: true
@@ -78,5 +88,15 @@ relations:
     del sacerdote Azarías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“沙龙”第7条把他放在大祭司的谱系里；代上9:11把他算在祭司亚撒利雅的先祖当中。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 撒督的儿子沙龙（代上6:12、13）；不是《洞悉圣经》“沙龙”列出的其他沙龙。
+  name: 沙龙
+  reason: 《洞悉圣经》“沙龙”第7条；代上6:12、13。
+  summary: 大祭司谱系中的祭司，撒督的儿子、希勒家的父亲，希勒家是约西亚时代的大祭司。以斯拉是他的后代。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: bet-nimra
 name: Bet-Nimrá
 names:
 - name: Bet-Nimrá
+  zh:
+    name: '伯宁拉'
 - name: Nimrá
   note: Forma breve del nombre en Nú 32:3 (Perspicacia «Nimrá»).
+  zh:
+    name: '宁拉'
+    note: '民32:3中名称的简短形式（《洞悉圣经》“宁拉”）。'
 type: city
 lat: 31.909106
 lon: 35.63872
@@ -24,11 +29,26 @@ links:
 - title: 'Perspicacia: «Bet-nimrá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-nimr%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯宁拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%AE%81%E6%8B%89/'
 - title: 'Perspicacia: «Nimrá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nimr%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“宁拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%81%E6%8B%89/'
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: '民数记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伯宁拉'
+  summary: '迦得在约旦河东低平原的设防城，之前是西宏王国的一部分。'
+  reason: '《洞悉圣经》“伯宁拉”和“宁拉”：原址可能是特尔布莱比勒，在耶利哥东北东约19公里；民32:3、36。OpenBible：仅取这些点。'
+  checked_on: '2026-11-25'
+  status: pending

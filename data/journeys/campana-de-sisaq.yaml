@@ -43,6 +43,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '代下12:3：他的军队随他从埃及来。日期见“示撒入侵犹大”事件。'
 - order: 2
   place: juda
   reference: 2Cr 12:4
@@ -61,6 +63,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文没有提到他攻取的城市的名字。'
+    reason: '代下12:4：他攻取犹大的设防城。日期见“示撒入侵犹大”事件。'
 - order: 3
   place: jerusalen
   reference: 1Re 14:25, 26; 2Cr 12:4-9
@@ -80,3 +85,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他带走了圣殿和王宫的宝物，还有金盾牌。'
+    reason: '王上14:25、26和代下12:9说他到了耶路撒冷。日期见“示撒入侵犹大”事件。'
+zh:
+  name: '示撒攻打犹大的战役'
+  summary: '罗波安第五年，示撒率领战车、骑兵和利比亚人、苏基人、埃塞俄比亚人的军队从埃及上来。他攻取犹大的设防城，来到耶路撒冷，带走了宝物。'
+  reason: '代下12:2-9给出次序：埃及、犹大的城市和耶路撒冷。日期见“示撒入侵犹大”事件。'
+  checked_on: '2026-11-25'
+  status: pending

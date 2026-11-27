@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 49-52 e.c. (sale a finales del verano de 49; vuelve en el verano de 52)
+  zh:
+    text: '约公元49–52年（49年夏末出发，52年夏天返回）'
 companions:
 - {person: silas, from: 1, to: 14}
 - {person: silas, from: 16, to: 16}
@@ -40,15 +42,23 @@ history:
   change: 'Las paradas que heredaban c. 49-52 se acotan con el estudio 3: invierno de 49-50 en Asia Menor, 50 en Macedonia
     y Grecia, 52 a la vuelta. Siria y Galacia van en las notas de Cilicia y Frigia.'
   source: si-3
+  zh:
+    change: '从研究3收紧继承来的约公元49–52年各站日期：49–50年冬天在小亚细亚，50年在马其顿和希腊，52年返回。叙利亚和加拉太见基利家与弗吕家的注释。'
 - date: '2026-09-30'
   change: 'Áquila y Priscila salen de companions: solo van de Corinto a Éfeso, tramo que ya cuenta su viaje viajes-de-aquila-y-priscila.'
   source: hch-18
+  zh:
+    change: '亚居拉和百基拉从同伴中删去：他们只从哥林多到以弗所，这一段已有他们的旅程 viajes-de-aquila-y-priscila 记录。'
 - date: '2026-10-02'
   change: 'Silas, Timoteo y Lucas pasan de ir en todo el viaje a ir solo en sus paradas: Pablo llega solo a Atenas y Lucas va de Troas a Filipos.'
   source: hch-17
+  zh:
+    change: '西拉、提摩太和路加从全程同伴改为只在各自站点同行：保罗独自到雅典，路加从特罗亚到腓立比同行。'
 - date: '2026-10-02'
   change: 'Áquila y Priscila vuelven a companions con su tramo, de Corinto a Éfeso (paradas 16 a 18): el esquema ya admite un acompañante en parte del viaje.'
   source: hch-18
+  zh:
+    change: '亚居拉和百基拉回到同伴名单，陪同哥林多到以弗所一段（第16–18站）：结构已支持部分路段的同伴。'
 checked_on: '2026-10-02'
 status: verified
 stops:
@@ -63,6 +73,8 @@ stops:
     type: anchored
     chronology: tnm
     text: finales del verano de 49
+    zh:
+      text: '49年夏末'
   note: null
   reason: 'Hch 15:35-40 nombra Antioquía de Siria en el recorrido. El estudio 3 da la fecha: finales del verano de 49.'
   sources:
@@ -70,6 +82,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒15:35-40在行程中提到叙利亚的安提阿。研究3给出日期：49年夏末。'
 - order: 2
   place: cilicia
   reference: Hch 15:41
@@ -81,6 +95,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 49 e.c. (tras salir de Antioquía a finales del verano)
+    zh:
+      text: '约公元49年（从安提阿夏末出发之后）'
   note: Recorre Siria y Cilicia fortaleciendo congregaciones; Antioquía, de donde sale, ya está en Siria. Son regiones,
     no ciudades.
   reason: 'Hch 15:41: recorre Siria y Cilicia fortaleciendo las congregaciones. Sale de Antioquía a finales del verano de 49
@@ -90,6 +106,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '走遍叙利亚和基利家，坚固各会众；他出发的安提阿就在叙利亚境内。这是地区，不是城市。'
+    reason: '徒15:41：他走遍叙利亚和基利家，坚固各会众。49年夏末从安提阿出发（研究3，第24段）。'
 - order: 3
   place: derbe
   reference: Hch 16:1
@@ -101,6 +120,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 49 y 50 e.c. (tiempo narrativo: de la salida de Antioquía a la primavera en Troas)'
+    zh:
+      text: '公元49–50年之间（叙事时间：从安提阿出发到特罗亚异象的春天）'
   note: null
   reason: Hch 16:1 nombra Derbe. Cae entre la salida de Antioquía, a finales del verano de 49, y la visión de Troas, en la
     primavera de 50 (estudio 3, párr. 24).
@@ -109,6 +130,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒16:1提到特庇。时间在49年夏末离开安提阿和50年春天特罗亚异象之间（研究3，第24段）。'
 - order: 4
   place: listra
   reference: Hch 16:1-3
@@ -120,6 +143,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 49 y 50 e.c. (tiempo narrativo: de la salida de Antioquía a la primavera en Troas)'
+    zh:
+      text: '公元49–50年之间（叙事时间：从安提阿出发到特罗亚异象的春天）'
   note: Timoteo se une.
   reason: 'Hch 16:1-3: en Listra se le une Timoteo. Cae entre la salida de Antioquía, a finales del verano de 49, y la visión
     de Troas, en la primavera de 50 (estudio 3, párr. 24).'
@@ -128,6 +153,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '提摩太加入。'
+    reason: '徒16:1-3：提摩太在路司得加入他。时间在49年夏末离开安提阿和50年春天特罗亚异象之间（研究3，第24段）。'
 - order: 5
   place: frigia
   reference: Hch 16:6
@@ -139,6 +167,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 49 y 50 e.c. (tiempo narrativo: de la salida de Antioquía a la primavera en Troas)'
+    zh:
+      text: '公元49–50年之间（叙事时间：从安提阿出发到特罗亚异象的春天）'
   note: Atraviesan Frigia y la región de Galacia (Hch 16:6). Son regiones, no ciudades.
   reason: 'Hch 16:6: recorren Frigia y la región de Galacia. Cae entre la salida de Antioquía, a finales del verano de
     49, y la visión de Troas, en la primavera de 50 (estudio 3, párr. 24).'
@@ -147,6 +177,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '他们走过弗吕家和加拉太地区（徒16:6）。这是地区，不是城市。'
+    reason: '徒16:6：他们走过弗吕家和加拉太地区。时间在49年夏末离开安提阿和50年春天特罗亚异象之间（研究3，第24段）。'
 - order: 6
   place: misia
   reference: Hch 16:7, 8
@@ -158,6 +191,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 49 y 50 e.c. (tiempo narrativo: de la salida de Antioquía a la primavera en Troas)'
+    zh:
+      text: '公元49–50年之间（叙事时间：从安提阿出发到特罗亚异象的春天）'
   note: null
   reason: 'Hch 16:7, 8: llegan a Misia y la cruzan hasta Troas. Cae entre la salida de Antioquía, a finales del verano de 49,
     y la visión de Troas, en la primavera de 50 (estudio 3, párr. 24).'
@@ -166,6 +201,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒16:7、8：他们到了每西亚，穿过那里到特罗亚。时间在49年夏末离开安提阿和50年春天特罗亚异象之间（研究3，第24段）。'
 - order: 7
   place: troas
   reference: Hch 16:8-10
@@ -177,6 +214,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 50
+    zh:
+      text: '50年春天'
   note: Visión del hombre macedonio.
   reason: 'Hch 16:8-10 nombra Troas en el recorrido. El estudio 3 da la fecha: primavera de 50.'
   sources:
@@ -184,6 +223,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '马其顿人的异象。'
+    reason: '徒16:8-10在行程中提到特罗亚。研究3给出日期：50年春天。'
 - order: 8
   place: samotracia
   reference: Hch 16:11
@@ -195,6 +237,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 50
+    zh:
+      text: '50年春天'
   note: null
   reason: 'Hch 16:11: la travesía sigue a la visión de Troas, en la primavera de 50 (estudio 3, párr. 24).'
   sources:
@@ -202,6 +246,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒16:11：航行紧接特罗亚异象之后，在50年春天（研究3，第24段）。'
 - order: 9
   place: neapolis
   reference: Hch 16:11
@@ -213,6 +259,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 50
+    zh:
+      text: '50年春天'
   note: null
   reason: 'Hch 16:11: desembarcan en Neápolis al día siguiente de Samotracia, en la primavera de 50 (estudio 3, párr. 24).'
   sources:
@@ -220,6 +268,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒16:11：他们在萨摩特拉的第二天在尼阿波里登岸，在50年春天（研究3，第24段）。'
 - order: 10
   place: filipos
   reference: Hch 16:12-40
@@ -239,6 +289,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '吕底亚；监狱和地震。'
+    reason: '徒16:12-40：欧洲第一个会众。研究3（第24段）把马其顿和希腊的工作定在50年，在秋天到达哥林多之前。'
 - order: 11
   place: anfipolis
   reference: Hch 17:1
@@ -258,6 +311,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒17:1：他们去帖撒罗尼迦途中经过安非波里。研究3（第24段）把马其顿和希腊的工作定在50年，在秋天到达哥林多之前。'
 - order: 12
   place: apolonia
   reference: Hch 17:1
@@ -277,6 +332,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒17:1：他们去帖撒罗尼迦途中经过亚波罗尼亚。研究3（第24段）把马其顿和希腊的工作定在50年，在秋天到达哥林多之前。'
 - order: 13
   place: tesalonica
   reference: Hch 17:1-9
@@ -296,6 +353,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒17:1-9：在会堂里三个安息日和随后的骚乱。研究3（第24段）把马其顿和希腊的工作定在50年，在秋天到达哥林多之前。'
 - order: 14
   place: berea
   reference: Hch 17:10-14
@@ -315,6 +374,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒17:10-14：庇哩亚人查考圣经。研究3（第24段）把马其顿和希腊的工作定在50年，在秋天到达哥林多之前。'
 - order: 15
   place: atenas
   reference: Hch 17:15-34
@@ -334,6 +395,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '亚略巴古。'
+    reason: '徒17:15-34：他在广场和亚略巴古传道。研究3（第24段）把马其顿和希腊的工作定在50年，在秋天到达哥林多之前。'
 - order: 16
   place: corinto
   reference: Hch 18:1-17
@@ -345,6 +409,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 50 a primavera de 52 (18 meses)
+    zh:
+      text: '50年秋天到52年春天（18个月）'
   note: Áquila y Priscila; Galión.
   reason: 'Hch 18:1-17 nombra Corinto en el recorrido. El estudio 3 da la fecha: otoño de 50 a primavera de 52 (18 meses).'
   sources:
@@ -352,6 +418,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '亚居拉和百基拉；迦流。'
+    reason: '徒18:1-17在行程中提到哥林多。研究3给出日期：50年秋天到52年春天（18个月）。'
 - order: 17
   place: cencreas
   reference: Hch 18:18
@@ -363,6 +432,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 52
+    zh:
+      text: '52年春天'
   note: null
   reason: 'Hch 18:18: se corta el pelo por un voto al embarcarse. El estudio 3 (párr. 24 y 25) pone la salida de Corinto en
     la primavera de 52 y la llegada a Antioquía en el verano.'
@@ -371,6 +442,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒18:18：他上船时因许愿剪了头发。研究3（第24、25段）把离开哥林多定在52年春天，到达安提阿在夏天。'
 - order: 18
   place: efeso
   reference: Hch 18:19-21
@@ -382,6 +455,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 52
+    zh:
+      text: '52年春天'
   note: null
   reason: 'Hch 18:19-21: breve parada en Éfeso camino de Siria. El estudio 3 (párr. 24 y 25) pone la salida de Corinto en la
     primavera de 52 y la llegada a Antioquía en el verano.'
@@ -390,6 +465,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒18:19-21：去叙利亚途中在以弗所短暂停留。研究3（第24、25段）把离开哥林多定在52年春天，到达安提阿在夏天。'
 - order: 19
   place: cesarea
   reference: Hch 18:22
@@ -409,6 +486,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒18:22：在该撒利亚登岸。研究3（第24、25段）把离开哥林多定在52年春天，到达安提阿在夏天。'
 - order: 20
   place: jerusalen
   reference: Hch 18:22
@@ -429,6 +508,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '经文没有写明他问候会众的城市；《洞悉圣经》认为那是耶路撒冷。'
+    reason: '徒18:22：他上去问候会众，看来是耶路撒冷的会众。研究3（第24、25段）把离开哥林多定在52年春天，到达安提阿在夏天。'
 - order: 21
   place: antioquia-de-siria
   reference: Hch 18:22
@@ -440,6 +522,8 @@ stops:
     type: anchored
     chronology: tnm
     text: probablemente verano de 52
+    zh:
+      text: '可能是52年夏天'
   note: null
   reason: 'Hch 18:22 nombra Antioquía de Siria en el recorrido. El estudio 3 da la fecha: probablemente verano de 52.'
   sources:
@@ -447,3 +531,11 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒18:22在行程中提到叙利亚的安提阿。研究3给出日期：可能是52年夏天。'
+zh:
+  name: '第二次宣教旅程'
+  summary: '和西拉重访加拉太，在路司得带上提摩太，从特罗亚渡海到马其顿（路加在那里加入），在哥林多住了18个月。亚居拉和百基拉陪他从坚革里到以弗所。'
+  reason: '研究3（第24、25段）把出发定在49年夏末，到欧洲在50年春天，返回在52年夏天。同伴：徒15:40；16:1-17；17:14；18:2-19。'
+  checked_on: '2026-11-25'
+  status: pending

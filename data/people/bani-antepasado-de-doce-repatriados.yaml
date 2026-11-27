@@ -3,6 +3,8 @@ id: bani-antepasado-de-doce-repatriados
 name: Baní
 names:
 - name: Baní
+  zh:
+    name: 巴尼
 perspicacia: 1200000553#6
 summary: Cabeza de familia de Israel con, al parecer, doce descendientes en la lista de los casados con extranjeras. Perspicacia
   lo distingue del Baní de Esd 10:29.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Baní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ban%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%B0%BC/
 relations:
 - type: same_as
   person: bani-descendiente-de-perez
@@ -26,6 +31,8 @@ relations:
     el núm. 6.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“巴尼”第3条认为法勒斯的后代可能是第4条和第6条；拉10:34是第6条。
 - type: same_as
   person: bani-cabeza-de-familia
   certainty: possible
@@ -37,6 +44,8 @@ relations:
     y el núm. 5 o el 6; este es el núm. 6.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“巴尼”第3条认为法勒斯的后代可能同时是第4条（与所罗巴伯一同归回的那位）和第5条或第6条；这位是第6条。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El Baní de Esd 10:34, con doce descendientes en la lista; no el Baní de Esd 10:29.
@@ -50,3 +59,11 @@ distinct_from:
 - bani-cabeza-del-pueblo
 - bani-levita-firmante
 - bani-hijo-de-hasabias
+
+zh:
+  disambiguation: 拉10:34的巴尼，名单中有十二个后代；不是拉10:29的巴尼。
+  name: 巴尼
+  reason: 《洞悉圣经》“巴尼”第6条；拉10:34、44。
+  summary: 以色列一个家族的首领，娶外邦女子的名单中有看来十二个他的后代。《洞悉圣经》把他和拉10:29的巴尼区分开来。
+  checked_on: '2026-11-27'
+  status: pending

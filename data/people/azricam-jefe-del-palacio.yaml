@@ -3,8 +3,13 @@ id: azricam-jefe-del-palacio
 name: Azricam
 names:
 - name: Azricam
+  zh:
+    name: 亚斯利甘
 - name: Azriqam
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 亚斯利甘
+    note: 《洞悉圣经》标题的拼写。
 perspicacia: 1200000501#2
 disambiguation: El jefe del palacio del rey Acaz, al que mató Zicrí; no el hijo de Azel, ni el levita merarita, ni el hijo
   de Nearías.
@@ -16,6 +21,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 760 a.e.c.
+  zh:
+    text: 约公元前760年
 summary: Jefe del palacio del rey Acaz de Judá. Zicrí, guerrero de Efraín, lo mató cuando Pécah atacó Judá.
 reason: Perspicacia «Azriqam», núm. 2; 2Cr 28:6, 7. Fecha de la invasión según Perspicacia «Zicrí», núm. 10.
 sources:
@@ -26,9 +33,15 @@ links:
 - title: 'Perspicacia: «Azriqam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azriqam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚斯利甘”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E5%88%A9%E7%94%98/
 - title: 2 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: 历代志下 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/28/
 relations:
 - type: tie
   person: acaz
@@ -41,6 +54,8 @@ relations:
     rey Acaz.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:7说他掌管王宫，原文是“管家”；《洞悉圣经》“亚斯利甘”第2条说那是亚哈斯王的家。
 - type: died_in
   place: juda
   inferred: true
@@ -50,9 +65,19 @@ relations:
   reason: '2Cr 28:6, 7: lo mataron en la invasión de Judá; el texto no dice en qué sitio.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:6、7：他在入侵犹大时被杀；经文没有说在什么地方。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - azricam-hijo-de-azel
 - azricam-hijo-de-hasabias
 - azricam-hijo-de-nearias
+
+zh:
+  disambiguation: 亚哈斯王的王宫总管，被心利所杀；不是亚色的儿子，也不是米拉利的利未人，也不是尼利亚的儿子。
+  name: 亚斯利甘
+  reason: 《洞悉圣经》“亚斯利甘”第2条；代下28:6、7。入侵日期按《洞悉圣经》“心利”第10条。
+  summary: 犹大王亚哈斯的王宫总管。比加攻打犹大时，以法莲的勇士心利把他杀了。
+  checked_on: '2026-11-27'
+  status: pending

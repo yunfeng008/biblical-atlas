@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1180 y 1117 a.e.c. (tiempo narrativo: después de destetar a Samuel, en días de Elí)'
+  zh:
+    text: '约公元前1180年至公元前1117年之间（叙事时间：给撒母耳断奶之后，在以利的日子）'
 narrative_order:
   series: 1-samuel
   order: 1021
@@ -38,8 +40,21 @@ links:
 - title: 1 Samuel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/1/
   type: bible
+  zh:
+    title: '撒母耳记上 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/1/'
 - title: 1 Samuel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/2/
   type: bible
+  zh:
+    title: '撒母耳记上 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/2/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '哈拿把撒母耳送到示罗'
+  summary: '哈拿留在家里，直到给孩子断奶。然后她带着一头公牛、细面和酒上示罗，把撒母耳交给以利，让他终身事奉耶和华。以利加拿回拉玛去了。'
+  reason: '在撒母耳出生之后，约公元前1180年（书卷表），扫罗受膏之前，公元前1117年（研究3）。《洞悉圣经》“撒母耳”认为她至少等到孩子三岁才断奶。'
+  checked_on: '2026-11-25'
+  status: 'pending'

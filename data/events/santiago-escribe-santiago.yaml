@@ -11,6 +11,9 @@ date:
   text: antes de 62 e.c., quizás poco antes
   note: 'Tabla, estudio 3 y Perspicacia solo dan el límite de 62. «Toda Escritura», libro 59, párr. 4: muy probablemente tardía,
     quizás poco antes de 62, si Josefo acierta. El 61 es un límite inferior nuestro.'
+  zh:
+    text: '公元62年之前，或许不久之前'
+    note: '圣经卷目、研究3和《洞悉圣经》只给出62年这个上限。《圣经全部是受上帝感示的，都是有益的》第59卷第4段说：很可能写得晚，或许就在62年之前不久，如果约瑟夫的说法正确。61年是我们定的下限。'
 narrative_order:
   series: hechos
   order: 2843
@@ -39,11 +42,26 @@ links:
 - title: Santiago 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/santiago/1/
   type: bible
+  zh:
+    title: '雅各书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%9B%85%E5%90%84%E4%B9%A6/1/'
 - title: 'Perspicacia: «Santiago, Carta de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Santiago-Carta-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅各书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%90%84%E4%B9%A6/'
 search: Santiago escribe carta Jerusalén
 note: 'Orden 2843 en hechos. El estudio 3 la lista tras Hebreos (c. 61) y antes de 1 Timoteo y Tito (2850, 2851). Seguir a
   tito-queda-en-creta (2842) es decisión nuestra: no había número libre tras Hebreos (2841).'
 checked_on: '2026-10-14'
 status: pending
+
+zh:
+  title: '雅各从耶路撒冷写信'
+  summary: '雅各是耶稣的同母兄弟，他从耶路撒冷写信给散住的十二个支派，即属灵以色列的基督徒：要在考验中忍耐，不要偏袒富人，要用行为证明信心。'
+  reason: '圣经卷目和研究3：耶路撒冷，62年之前。《圣经全部是受上帝感示的，都是有益的》第59卷第4段：那时已经有了带长老的会众，所以写得晚。《洞悉圣经》“雅各书”：他住在耶路撒冷。'
+  search: '雅各写信 耶路撒冷'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '使徒行传系列第2843号。研究3把它列在希伯来书（约61年）之后、提摩太前书和提多书（2850、2851）之前。排在“保罗把提多留在革哩底”（2842）之后是我们定的：希伯来书（2841）之后没有空号了。'

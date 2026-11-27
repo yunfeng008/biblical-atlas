@@ -99,9 +99,9 @@ function apareceEnHtml(lib, cap, yaListados) {
   if (!sels.length) return '';
   const grupos = {};
   for (const s of sels) { const t = s.slice(0, s.indexOf(':')); (grupos[t] = grupos[t] || []).push(s); }
-  return `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Aparece en <b class="cuenta">${sels.length}</b></h3>
-    <p class="be-muted">Fichas que citan ${esc(lib.nombre)} ${cap} en su referencia, en su razón o entre sus fuentes.</p>
-    ${Object.entries(grupos).map(([t, xs]) => `<h4 class="subgrupo">${esc(GRUPO_SEL[t] || t)}</h4><div class="be-list">${xs.map((s) => BE.botonSel(s, BE.nombreSel(BE.parseSel(s)))).join('')}</div>`).join('')}
+  return `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Aparece en')} <b class="cuenta">${sels.length}</b></h3>
+    <p class="be-muted">${BE.t('Fichas que citan {libro} {cap} en su referencia, en su razón o entre sus fuentes.', { libro: esc(lib.nombre), cap })}</p>
+    ${Object.entries(grupos).map(([t, xs]) => `<h4 class="subgrupo">${esc(BE.t(GRUPO_SEL[t] || t))}</h4><div class="be-list">${xs.map((s) => BE.botonSel(s, BE.nombreSel(BE.parseSel(s)))).join('')}</div>`).join('')}
   </div></section>`;
 }
 
@@ -136,7 +136,7 @@ function videosPasajeHtml(lib, cap) {
   const vs = videosDe(lib, cap);
   if (!vs.length) return '';
   const max = 6;
-  return `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Vídeos de jw.org que lo citan <b class="cuenta">${vs.length}</b></h3>
+  return `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Vídeos de jw.org que lo citan')} <b class="cuenta">${vs.length}</b></h3>
     <ul class="videos">${vs.slice(0, max).map((v) => `<li><a href="${esc(v.url)}" ${EXTERNO}>${esc(v.titulo)}</a>${v.publicado ? `<span class="be-row__meta">${esc(BE.fmtDia(v.publicado))}</span>` : ''}</li>`).join('')}</ul>
     ${vs.length > max ? `<p class="be-muted">Y ${vs.length - max} más en jw.org.</p>` : ''}</div></section>`;
 }
@@ -152,17 +152,17 @@ function fichaPasaje(id) {
   const cartas = BE.D.cartas.filter((c) => r.claves.has(`carta:${c.id}`));
   const eventos = (BE.D.eventos || []).filter((e) => r.claves.has(`evento:${e.id}`));
   const ya = new Set([...cartas.map((c) => `carta:${c.id}`), ...eventos.map((e) => `evento:${e.id}`)]);
-  return `${BE.migas('Pasajes', `${lib.nombre} ${cap}`)}${BE.cerrarHtml()}
+  return `${BE.migas(BE.t('Pasajes'), `${lib.nombre} ${cap}`)}${BE.cerrarHtml()}
     <section class="be-card"><div class="be-card__pad">
-      <div class="be-card__eyebrow">Pasaje · <button type="button" class="enlace-texto" data-sel="libro:${esc(lib.slug)}">${esc(lib.nombre)}</button></div>
+      <div class="be-card__eyebrow">${BE.t('Pasaje')} · <button type="button" class="enlace-texto" data-sel="libro:${esc(lib.slug)}">${esc(lib.nombre)}</button></div>
       <h2 class="be-card__title">${esc(lib.nombre)} ${cap}</h2>
-      <p class="be-card__body">El texto se lee en jw.org, con las notas de estudio al lado. En el mapa y en la línea de tiempo queda resaltado lo que cuenta este capítulo.</p>
-    </div><div class="be-card__foot"><button type="button" class="be-btn be-btn--sm" data-leer="${esc(idPasaje(lib, cap))}">Modo lectura</button><span class="be-spacer"></span><a class="be-wol" href="${BE.urlCapitulo(lib, cap)}" ${EXTERNO}>Leer ${esc(lib.nombre)} ${cap} y sus notas de estudio</a></div></section>
-    ${paradas.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Paradas de Pablo <b class="cuenta">${paradas.length}</b></h3>
+      <p class="be-card__body">${BE.t('El texto se lee en jw.org, con las notas de estudio al lado. En el mapa y en la línea de tiempo queda resaltado lo que cuenta este capítulo.')}</p>
+    </div><div class="be-card__foot"><button type="button" class="be-btn be-btn--sm" data-leer="${esc(idPasaje(lib, cap))}">${BE.t('Modo lectura')}</button><span class="be-spacer"></span><a class="be-wol" href="${BE.urlCapitulo(lib, cap)}" ${EXTERNO}>${BE.t('Leer {libro} {cap} y sus notas de estudio', { libro: esc(lib.nombre), cap })}</a></div></section>
+    ${paradas.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Paradas de Pablo')} <b class="cuenta">${paradas.length}</b></h3>
       <div class="be-list">${paradas.map((s) => BE.botonSel(`parada:${s.key}`, s.lugar.nombre, `${esc(s.p.referencia)} · ${esc(s.viaje.nombre)}`)).join('')}</div></div></section>` : ''}
-    ${cartas.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Carta</h3><div class="be-list">${cartas.map((c) => BE.botonSel(`carta:${c.id}`, c.libro, esc(fechaCorta(c.fecha)))).join('')}</div></div></section>` : ''}
-    ${eventos.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Sucesos <b class="cuenta">${eventos.length}</b></h3><div class="be-list">${eventos.map((e) => BE.botonSel(`evento:${e.id}`, e.titulo, esc([(e.pasajes || []).join('; '), e.fecha?.texto || ''].filter(Boolean).join(' · ')))).join('')}</div></div></section>` : ''}
-    ${!paradas.length && !cartas.length && !eventos.length && !lineaDeEnlace(id) ? '<p class="be-muted">Todavía no hay datos de este capítulo en el mapa ni en la línea de tiempo.</p>' : ''}
+    ${cartas.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Carta')}</h3><div class="be-list">${cartas.map((c) => BE.botonSel(`carta:${c.id}`, c.libro, esc(fechaCorta(c.fecha)))).join('')}</div></div></section>` : ''}
+    ${eventos.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Sucesos')} <b class="cuenta">${eventos.length}</b></h3><div class="be-list">${eventos.map((e) => BE.botonSel(`evento:${e.id}`, e.titulo, esc([(e.pasajes || []).join('; '), e.fecha?.texto || ''].filter(Boolean).join(' · ')))).join('')}</div></div></section>` : ''}
+    ${!paradas.length && !cartas.length && !eventos.length && !lineaDeEnlace(id) ? `<p class="be-muted">${BE.t('Todavía no hay datos de este capítulo en el mapa ni en la línea de tiempo.')}</p>` : ''}
     ${apareceEnHtml(lib, cap, ya)}
     ${videosPasajeHtml(lib, cap)}`;
 }
@@ -193,9 +193,14 @@ BE.tipo('pasaje', {
   },
   momento: momentoPasaje,
   ficha: fichaPasaje,
-  // «Hch 16», «Hechos 16:12», «1Co 5», «1 Corintios 13»
+  // «Hch 16», «Hechos 16:12», «1Co 5», «1 Corintios 13». En chino, «使徒行传16章», «使徒行传16章13节»,
+  // «约翰福音3:16»: «章» y «节» se quitan («16章13节» → «16:13») y el nombre del libro acepta caracteres chinos.
   buscar(q) {
-    const m = q.trim().match(/^([123]?\s?[A-Za-zÁÉÍÓÚáéíóúÑñ]+(?:\s+[A-Za-zÁÉÍÓÚáéíóúÑñ]+){0,3}?)\.?\s*(\d+)(?:\s*[:.,]\s*(\d+)(?:\s*[-–]\s*(\d+))?)?$/);
+    const t = q.trim();
+    const zh = /[\u4e00-\u9fff]/.test(t)
+      ? t.replace(/：/g, ':').replace(/(\d)\s*章\s*(?=\d)/g, '$1:').replace(/(\d)\s*章/g, '$1').replace(/(\d)\s*节/g, '$1')
+      : t;
+    const m = zh.match(/^([123]?\s?[A-Za-zÁÉÍÓÚáéíóúÑñ\u4e00-\u9fff]+(?:\s+[A-Za-zÁÉÍÓÚáéíóúÑñ\u4e00-\u9fff]+){0,3}?)\.?\s*(\d+)(?:\s*[:.,]\s*(\d+)(?:\s*[-–]\s*(\d+))?)?$/);
     if (!m) return [];
     const lib = libro(m[1]);
     if (!lib) return [];
@@ -203,7 +208,9 @@ BE.tipo('pasaje', {
     if (lib.capitulos && cap > lib.capitulos) return [];
     const id = idPasaje(lib, cap);
     const n = implicados({ tipo: 'pasaje', id }).claves.size;
-    return [{ grupo: 'Pasajes', sel: { tipo: 'pasaje', id }, titulo: `${lib.nombre} ${cap}${m[3] ? `:${m[3]}${m[4] ? `-${m[4]}` : ''}` : ''}`, meta: n ? `${n} ${n === 1 ? 'dato' : 'datos'} en el mapa` : 'sin datos en el mapa todavía', puntos: 1000 }];
+    // En chino, el título lleva el nombre chino del libro («使徒行传 16», no «Hechos 16»).
+    const nombreLibro = BE.idioma?.libros?.()?.[lib.slug]?.nombre || lib.nombre;
+    return [{ grupo: 'Pasajes', sel: { tipo: 'pasaje', id }, titulo: `${nombreLibro} ${cap}${m[3] ? `:${m[3]}${m[4] ? `-${m[4]}` : ''}` : ''}`, meta: n ? BE.t('{n} {datos} en el mapa', { n, datos: BE.t(n === 1 ? 'dato' : 'datos') }) : BE.t('sin datos en el mapa todavía'), puntos: 1000 }];
   },
 });
 

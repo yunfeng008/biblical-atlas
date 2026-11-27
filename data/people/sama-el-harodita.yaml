@@ -3,10 +3,18 @@ id: sama-el-harodita
 name: Samá
 names:
 - name: Samá
+  zh:
+    name: 沙玛
 - name: Samot
   note: Grafía de 1Cr 11:27, según Perspicacia «Samah», núm. 4.
+  zh:
+    name: 沙摩
+    note: 按《洞悉圣经》“沙玛”第4条，这是代上11:27的拼法。
 - name: Samhut
   note: Grafía de 1Cr 27:8, que lo pone al frente de la quinta división.
+  zh:
+    name: 撒母
+    note: 代上27:8的拼法，那里说他率领第五班。
 perspicacia: 1200003942#4
 disambiguation: Samá el harodita, uno de los treinta de David; no Samá hijo de Agué, ni el hermano de David, ni el hijo de
   Reuel.
@@ -28,6 +36,9 @@ links:
 - title: 'Perspicacia: «Samah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E7%8E%9B/
 relations:
 - type: tie
   person: david
@@ -41,5 +52,15 @@ relations:
   reason: '2Sa 23:25: Samá el harodita, uno de los treinta de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:25：哈律人沙玛，大卫三十勇士之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 哈律人沙玛，大卫三十勇士之一；不是亚基的儿子沙玛，也不是大卫的兄弟，也不是流珥的儿子沙玛。
+  name: 沙玛
+  reason: 《洞悉圣经》“沙玛”第4条和“哈律人”；撒下23:25。
+  summary: 哈律人，大卫三十勇士之一。后来他率领在第五个月服役的那一班。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jehozabad-oficial-de-jehosafat
 name: Jehozabad
 names:
 - name: Jehozabad
+  zh:
+    name: 约萨拔
 perspicacia: 1200002399#2
 summary: Jefe benjamita del ejército de Jehosafat, al mando de 180.000 hombres preparados para la guerra y bajo las órdenes
   de Eliadá.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jehozabad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehozabad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约萨拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E8%90%A8%E6%8B%94/
 relations:
 - type: tie
   person: eliada-oficial-de-jehosafat
@@ -24,6 +29,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下17:18：以利亚大统率他。
 - type: tie
   person: jehosafat
   word: master
@@ -33,6 +40,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下17:18、19：他是服侍王的首领之一。
 disambiguation: Benjamita, jefe del ejército de Jehosafat (Perspicacia «Jehozabad», núm. 2); no el que mató a Jehoás ni el
   portero hijo de Obed-Edom.
 checked_on: '2026-10-13'
@@ -40,3 +49,11 @@ status: verified
 distinct_from:
 - jehozabad-hijo-de-somer
 - jehozabad-hijo-de-obed-edom
+
+zh:
+  name: 约萨拔
+  disambiguation: 便雅悯人，约沙法军中的首领（《洞悉圣经》“约萨拔”第2条）；不是杀死约阿施的那位，也不是俄别·以东的儿子、那个守门人。
+  summary: 约沙法军中的便雅悯首领，率领十八万备战的士兵，归以利亚大统率。
+  reason: 《洞悉圣经》“约萨拔”第2条；代下17:18、19。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: beor-padre-de-bela
 name: Beor
 names:
 - name: Beor
+  zh:
+    name: 比珥
 perspicacia: 1200000646#1
 disambiguation: Beor el edomita; no Beor, padre del profeta Balaam.
 summary: Edomita, padre de Bela, el primer rey de Edom que se nombra.
@@ -15,10 +17,24 @@ links:
 - title: 'Perspicacia: «Beor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“彼珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BD%BC%E7%8F%A5/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - beor-padre-de-balaam
+
+zh:
+  disambiguation: 以东人比珥；不是先知巴兰的父亲比珥。
+  name: 比珥
+  reason: 《洞悉圣经》“比珥”第1条；创36:32。
+  summary: 以东人，比拉的父亲；比拉是被提到的第一位以东王。
+  checked_on: '2026-11-27'
+  status: pending

@@ -35,17 +35,35 @@ history:
   change: El suceso se ciñe al terremoto y al carcelero (Hch 16:25-34); la expulsión del demonio, los azotes y la liberación
     son sucesos propios.
   source: hch-16
+  zh:
+    change: '这件事只讲地震和狱卒（徒16:25-34）；赶鬼、受鞭打和获释各有自己的事件。'
 - date: '2026-09-29'
   change: El resumen cubría todo Hch 16:16-40; ahora cuenta solo la noche en la cárcel.
   source: hch-16
+  zh:
+    change: '摘要原来涵盖徒16:16-40的全部内容；现在只讲在监里的那一夜。'
 - date: '2026-09-29'
   change: La razón citaba la nota de Hch 16:16, que pasa al suceso de la expulsión del demonio.
   source: hch-16
+  zh:
+    change: '原因原来引用徒16:16的学习注释，那条注释属于赶鬼的事件。'
 - date: '2026-09-29'
   change: Pasa a Hch 16:25, tras la expulsión del demonio (1616) y los azotes (1619).
   source: hch-16
+  zh:
+    change: '时间排在徒16:25，在赶鬼（1616）和受鞭打（1619）之后。'
 - date: '2026-09-29'
   change: 'Era narrativa de un solo año; el estudio 3 (párr. 24) pone Filipos en 50: es anclada.'
   source: si-3
+  zh:
+    change: '原来是只跨一年的叙事时间；研究3（第24段）把腓立比的事定在50年：这是锚定年份的事件。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在腓立比坐牢：地震和狱卒'
+  summary: '午夜前后，保罗和西拉在监里祷告歌唱。地震震开了监门，松开了锁链；保罗拦住要自杀的狱卒，狱卒当夜就和全家受了洗。'
+  reason: '《洞悉圣经》“保罗”（第16段）和“西拉、西尔瓦努”（第4段）；徒16:33的学习注释解释了狱卒和他全家立刻受洗的事。研究3（第24段）把腓立比的事定在50年。'
+  search: '腓立比的狱卒'
+  checked_on: '2026-11-25'
+  status: pending

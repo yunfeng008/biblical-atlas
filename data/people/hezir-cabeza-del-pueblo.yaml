@@ -3,6 +3,8 @@ id: hezir-cabeza-del-pueblo
 name: Hezir
 names:
 - name: Hezir
+  zh:
+    name: 希悉
 perspicacia: 1200002013#2
 summary: Uno de los jefes del pueblo, o su descendiente, que en 455 a.e.c. apoyó el compromiso de ser leales a Jehová.
 reason: Perspicacia «Hezir», núm. 2; Ne 10:20.
@@ -13,8 +15,19 @@ links:
 - title: 'Perspicacia: «Hezir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hezir/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希悉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E6%82%89/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - hezir-de-tiempos-de-david
 disambiguation: Hezir, cabeza del pueblo en la lista de Ne 10:20 (Perspicacia «Hezir», núm. 2).
+
+zh:
+  disambiguation: 尼10:20名单里的民首领希悉（《洞悉圣经》“希悉”第2条）。
+  name: 希悉
+  reason: 《洞悉圣经》“希悉”第2条；尼10:20。
+  summary: 民的首领之一（或其后裔），公元前455年支持了忠于耶和华的承诺。
+  checked_on: '2026-11-27'
+  status: pending

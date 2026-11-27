@@ -3,6 +3,8 @@ id: asjur
 name: Asjur
 names:
 - name: Asjur
+  zh:
+    name: 亚施户
 perspicacia: '1200000419'
 summary: Hijo de Hezrón nacido después de morir su padre, de la tribu de Judá. Tuvo siete hijos con dos esposas. Fue padre
   de Tecoa, quizá en el sentido de fundador.
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Asjur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asjur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚施户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%BD%E6%88%B7/
 relations:
 - type: kin
   person: hezron-hijo-de-perez
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 2:24: hijo de Hezrón nacido tras su muerte.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:24：希斯仑去世后出生的儿子。
 - type: kin
   person: abias-esposa-de-hezron
   word: mother
@@ -35,6 +42,8 @@ relations:
   reason: '1Cr 2:24: Abías dio a luz a Asjur.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:24：亚比雅生了亚施户。
 - type: kin
   person: hela
   word: wife
@@ -45,6 +54,8 @@ relations:
   reason: '1Cr 4:5: Asjur tuvo dos esposas, Helá y Naará.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:5：亚施户有两位妻子，希拉和拿拉。
 - type: kin
   person: naara
   word: wife
@@ -55,5 +66,14 @@ relations:
   reason: '1Cr 4:5: Asjur tuvo dos esposas, Helá y Naará.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:5：亚施户有两位妻子，希拉和拿拉。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚施户
+  reason: 《洞悉圣经》“亚施户”和“提哥亚”；代上2:24。
+  summary: 希斯仑的儿子，在父亲去世后出生，属犹大支派。他和两位妻子生了七个儿子。他是提哥亚的父亲，也许是指建立者。
+  checked_on: '2026-11-27'
+  status: pending

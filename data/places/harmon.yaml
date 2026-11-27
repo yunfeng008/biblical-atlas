@@ -3,6 +3,8 @@ id: harmon
 name: Harmón
 names:
 - name: Harmón
+  zh:
+    name: '哈门'
 type: mountain
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
   note: Punto de Rammun, la segunda resolución de OpenBible para Rimmon 1, porque Perspicacia identifica el peñasco con Rammun.
   coord_source: openbible:a45acc3
   coord_url: https://www.openbible.info/geo/ancient/a45acc3/rimmon-1
+  zh:
+    name: '琳门磐石（拉蒙）'
+    reason: '《洞悉圣经》“哈蒙”认为可能，如果七十士译本说的“利曼山”反映了希伯来文。“琳门”第4条把那块磐石放在拉蒙，在伯特利以东约6公里。'
+    note: '拉蒙的点，是 OpenBible 给琳门1的第二个结果，因为《洞悉圣经》认为那块磐石就是拉蒙。'
 summary: Sitio adonde, según Amós, serían echadas las mujeres ricas de Samaria. No se sabe qué designa la palabra hebrea;
   quizá el peñasco de Rimón, cerca de Betel.
 reason: 'Perspicacia «Harmón»: no se puede precisar; otras versiones traducen «palacio» o «estiércol». Am 4:3. El punto del
@@ -42,11 +48,29 @@ links:
 - title: 'Perspicacia: «Harmón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Harm%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈蒙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%92%99/'
 - title: 'Perspicacia: «Rimón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rim%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“琳门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%90%B3%E9%97%A8/'
 - title: Amós 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/4/
   type: bible
+  zh:
+    title: '阿摩司书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/4/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈门'
+  summary: '按阿摩司的说法，撒玛利亚的富贵妇女会被抛到的地方。不知道希伯来词指什么；可能是伯特利附近的琳门磐石。'
+  reason: '《洞悉圣经》“哈蒙”：不能确定；其他译本译作“宫殿”或“粪堆”。摩4:3。候选地点的点来自 OpenBible。'
+  not_claimed:
+  - '哈蒙肯定是一个专名地点：《洞悉圣经》不知道希伯来词指什么。'
+  - '哈蒙在黑门山上，像 OpenBible 建议的那样：这个认定不是来自 jw.org。'
+  checked_on: '2026-11-25'
+  status: pending

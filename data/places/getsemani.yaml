@@ -4,6 +4,9 @@ name: Getsemaní
 names:
 - name: Getsemaní
   note: Significa «prensa de aceite»; probablemente un olivar con prensa.
+  zh:
+    name: '客西马尼'
+    note: '意思是“榨油机”；可能是一座有榨油机的橄榄园。'
 type: region
 lat: null
 lon: null
@@ -28,6 +31,9 @@ candidates:
     con 1 km de margen.'
   coord_source: openbible:a42418f
   coord_url: https://www.openbible.info/geo/ancient/a42418f/gethsemane
+  zh:
+    name: '橄榄山西坡，汲沦溪以东'
+    reason: '《洞悉圣经》和太26:36的学习注释这样描述它。计算得出的中心：OpenBible 的传统地点，留出1公里的余地。'
 - name: Huerto cercado en 1848 al pie del monte de los Olivos
   geometry:
     type: point
@@ -41,6 +47,9 @@ candidates:
   reason: Perspicacia (párr. 4) dice que la tradición lo pone aquí. Punto de OpenBible.
   coord_source: openbible:a42418f
   coord_url: https://www.openbible.info/geo/ancient/a42418f/gethsemane
+  zh:
+    name: '1848年圈起来的园子，在橄榄山脚下'
+    reason: '《洞悉圣经》（第4段）说传统认为就在这里。OpenBible 的点。'
 summary: Jardín al este de Jerusalén, cruzando el Cedrón, donde Jesús solía reunirse con sus discípulos. Allí oró
   y allí lo arrestaron, al empezar el 14 de nisán de 33.
 reason: 'Perspicacia «Getsemaní» (párr. 2 y 4) y la nota de Mt 26:36: la ubicación exacta no se puede determinar.'
@@ -54,9 +63,22 @@ links:
 - title: 'Perspicacia: «Getsemaní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Getseman%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“客西马尼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%A2%E8%A5%BF%E9%A9%AC%E5%B0%BC/'
 - title: Mateo 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/26/
   type: bible
+  zh:
+    title: '马太福音 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/26/'
 search: Getsemaní
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '客西马尼'
+  summary: '耶路撒冷东面的园子，过了汲沦溪，耶稣常和门徒在那里聚会。耶稣在那里祷告，在那里被捕，是33年尼散月14日开始的时候。'
+  reason: '《洞悉圣经》“客西马尼”（第2和第4段）和太26:36的学习注释：确切位置无法确定。'
+  search: '客西马尼'
+  checked_on: '2026-11-25'
+  status: pending

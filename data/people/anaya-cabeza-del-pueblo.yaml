@@ -3,6 +3,8 @@ id: anaya-cabeza-del-pueblo
 name: Anaya
 names:
 - name: Anaya
+  zh:
+    name: 亚拿雅
 perspicacia: 1200000259#2
 summary: Uno de los jefes del pueblo cuyo descendiente, o él mismo, selló la promesa hecha con Nehemías en 455 a.e.c.
 reason: Perspicacia «Anaya», núm. 2; Ne 10:22.
@@ -13,8 +15,19 @@ links:
 - title: 'Perspicacia: «Anaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Anaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚奈雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A5%88%E9%9B%85/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - anaya-junto-a-esdras
 disambiguation: Anaya, cabeza del pueblo en la lista de Ne 10:22 (Perspicacia «Anaya», núm. 2).
+
+zh:
+  disambiguation: 尼10:22名单上的百姓首领亚拿雅（《洞悉圣经》“亚拿雅”第2条）。
+  name: 亚拿雅
+  reason: 《洞悉圣经》“亚拿雅”第2条；尼10:22。
+  summary: 百姓的首领之一；他的后代或他本人，签署了和尼希米一起在公元前455年立下的承诺。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: sahazuma
 name: Sahazuma
 names:
 - name: Sahazuma
+  zh:
+    name: '撒哈苏玛'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,10 @@ candidates:
   reason: Perspicacia la pone entre Bet-Semes y el monte Tabor, en la frontera de Isacar.
   coord_source: calculation
   note: 'Centro nuestro: punto medio entre el Tabor (Jebel et-Tur) y el-ʽAbeidiyeh de OpenBible. Radio nuestro.'
+  zh:
+    name: '在他泊山和以萨迦的伯示麦之间'
+    reason: '《洞悉圣经》把它定在伯示麦和他泊山之间，在以萨迦的边界上。'
+    note: '我们定的圆心：他泊山（杰贝勒图尔）与OpenBible阿贝迪耶之间的中点。半径是我们定的。'
 summary: Lugar de la frontera de Isacar, entre el monte Tabor y Bet-Semes. No se ha identificado.
 reason: Perspicacia «Sahazuma»; Jos 19:22. Zona calculada por nosotros.
 sources:
@@ -34,8 +40,20 @@ links:
 - title: 'Perspicacia: «Sahazuma»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sahazuma/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙哈洗玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E5%93%88%E6%B4%97%E7%8E%9B/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '撒哈苏玛'
+  summary: '以萨迦边界的地方，在他泊山和伯示麦之间。尚未确认。'
+  reason: '《洞悉圣经》“沙哈洗玛”；书19:22。区域是我们计算的。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: mardoqueo
 name: Mardoqueo
 names:
 - name: Mardoqueo
+  zh:
+    name: 末底改
 disambiguation: El primo de Ester; no el Mardoqueo de Esd 2:2, que regresó en 537 con Zorobabel.
 date:
   from: -492
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: de 493 a c. 475 a.e.c.
+  zh:
+    text: 公元前493年到约公元前475年
 summary: Benjamita al servicio del rey en Susa, primo mayor y tutor de Ester. Se negó a postrarse ante Hamán, lo sustituyó
   como primer ministro y probablemente escribió el libro de Ester.
 reason: Perspicacia «Mardoqueo», núm. 2, y «Ester, Libro de», apartado «Escritor»; el estudio 3 dice que completó el libro
@@ -34,9 +38,15 @@ links:
 - title: 'Perspicacia: «Mardoqueo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mardoqueo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“末底改”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%AB%E5%BA%95%E6%94%B9/
 - title: Ester 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/3/
   type: bible
+  zh:
+    title: 以斯帖记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/3/
 not_claimed:
 - 'Que el propio Mardoqueo fuera deportado en 617 a.e.c.: lo que da Est 2:5, 6 es su linaje.'
 relations:
@@ -50,6 +60,8 @@ relations:
     type: anchored
     chronology: tnm
     text: de 493 a c. 475 a.e.c.
+    zh:
+      text: 公元前493年到约公元前475年
   inferred: false
   sources:
   - it-mardoqueo
@@ -60,6 +72,8 @@ relations:
     de 493 a c. 475 (Tabla de los libros).
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 斯2:5说他住在书珊城堡附近，《洞悉圣经》“末底改”说他在王的门口。以斯帖记涵盖公元前493年到约公元前475年（书卷表）。
 - type: kin
   person: jair-padre-de-mardoqueo
   word: father
@@ -70,6 +84,8 @@ relations:
   reason: 'Est 2:5: Mardoqueo, hijo de Jaír.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯2:5：末底改是睚珥的儿子。
 - type: kin
   person: simei-antepasado-de-mardoqueo
   word: ancestor
@@ -80,6 +96,8 @@ relations:
   reason: Est 2:5 lo pone en su linaje, y Perspicacia «Simeí», núm. 15, lo llama antepasado de Mardoqueo.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯2:5把他列在谱系中，《洞悉圣经》“示每”第15条称示每为末底改的先祖。
 - type: kin
   person: quis-antepasado-de-mardoqueo
   word: ancestor
@@ -91,6 +109,8 @@ relations:
   reason: Est 2:5 lo pone en su linaje; Perspicacia «Mardoqueo», núm. 2, ve posible que fuera su bisabuelo o alguien anterior.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯2:5把他列在谱系中；《洞悉圣经》“末底改”第2条认为，示每可能是他的曾祖父或更早的先祖。
 - type: kin
   person: benjamin-hijo-de-jacob
   word: ancestor
@@ -101,6 +121,8 @@ relations:
   reason: 'Est 2:5: un benjaminita; Perspicacia «Mardoqueo», núm. 2: él y Ester eran de la tribu de Benjamín.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯2:5：便雅悯人；《洞悉圣经》“末底改”第2条：他和以斯帖都属便雅悯支派。
 - type: kin
   person: abihail-padre-de-ester
   word: uncle
@@ -111,6 +133,8 @@ relations:
   reason: 'Est 2:15: Mardoqueo era sobrino de Abihail, el padre de Ester.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯2:15：末底改是亚比孩的侄子，亚比孩是以斯帖的父亲。
 - type: tie
   person: jerjes-i
   word: master
@@ -127,8 +151,20 @@ relations:
     núm. 2: estaba al servicio del rey.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯2:19、21说他坐在王的门口，斯10:3说他是亚哈随鲁王之下的第二位。《洞悉圣经》“末底改”第2条：他在王那里供职。
 perspicacia: 1200003111#2
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - mardoqueo-repatriado
+
+zh:
+  disambiguation: 以斯帖的堂兄；不是拉2:2的末底改，他在公元前537年随所罗巴伯回来。
+  name: 末底改
+  not_claimed:
+  - 末底改本人在公元前617年被掳：斯2:5、6给出的只是他的谱系。
+  reason: 《洞悉圣经》“末底改”第2条和“以斯帖记”（“作者”部分）；研究3说，他约在公元前475年完成这本书。
+  summary: 在书珊王宫供职的便雅悯人，是以斯帖年长的堂兄和监护人。他拒绝向哈曼下拜，后来取代哈曼作首相，可能写了以斯帖记。
+  checked_on: '2026-11-27'
+  status: pending

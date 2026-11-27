@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: ya reina Acaz y vive aún Pécah)'
+  zh:
+    text: '公元前762–约公元前758年之间（叙事时间：亚哈斯已经作王，比加还活着）'
 narrative_order:
   series: 2-reyes
   order: 16005
@@ -37,8 +39,21 @@ links:
 - title: 2 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/16/
   type: bible
+  zh:
+    title: '列王纪下 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/16/'
 - title: 'Perspicacia: «Rezín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rez%C3%ADn/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利迅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E8%BF%85/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '利迅和比加围攻耶路撒冷'
+  summary: '叙利亚王利迅和以色列王比加来到耶路撒冷，围困亚哈斯，却没有攻下这城。'
+  reason: '王下16:5；赛7:1；《洞悉圣经》“利迅”第1条和“比加”：这事发生在亚哈斯开始作王之后，在比加第十七年（公元前762年，附录A6-B），在比加约公元前758年去世之前。'
+  checked_on: '2026-11-25'
+  status: pending

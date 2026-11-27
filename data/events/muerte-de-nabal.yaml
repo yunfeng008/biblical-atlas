@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: 'entre c. 1090 y c. 1080 a.e.c. (tiempo narrativo: después de la muerte de Samuel y antes de que David se refugie
     en Gat)'
+  zh:
+    text: '约公元前1090年至约公元前1080年之间（叙事时间：撒母耳去世之后、大卫逃到迦特之前）'
 narrative_order:
   series: 1-samuel
   order: 25036
@@ -37,10 +39,22 @@ links:
 - title: 1 Samuel 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/25/
   type: bible
+  zh:
+    title: '撒母耳记上 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/25/'
 history:
 - date: '2026-09-29'
   change: 'Acababa en 1078, con la muerte de Saúl. Ahora acaba c. 1080: Samuel muere antes de que David se refugie en Gat,
     donde pasa dieciséis meses hasta esa muerte.'
   source: 1-samuel-25
+  zh:
+    change: '以前结束于1078年，即扫罗去世时。现在结束于约公元前1080年：撒母耳死在大卫逃到迦特之前，大卫在迦特住了十六个月，直到扫罗去世。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '拿巴死了'
+  summary: '拿巴摆宴席，喝醉了。早上亚比该把发生的事告诉他，他全身僵硬，约十天后耶和华使他死去。'
+  reason: '撒上25:36-38；《洞悉圣经》“拿巴”。经文没有提到他的家在哪里；亚比该住在迦密（第40节）。日期：在约公元前1090年，撒母耳写完路得记（诸书年表），至约公元前1080年，大卫去迦特之间。'
+  checked_on: '2026-11-25'
+  status: pending

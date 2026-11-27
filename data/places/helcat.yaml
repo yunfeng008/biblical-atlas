@@ -3,12 +3,23 @@ id: helcat
 name: Helcat
 names:
 - name: Helcat
+  zh:
+    name: '希勒甲'
 - name: Helqat
   note: Grafía de Perspicacia.
+  zh:
+    name: '希勒甲'
+    note: '《洞悉圣经》的拼法。'
 - name: Huqoq
   note: Grafía de Perspicacia y de la nota de 1Cr 6:75 para el nombre que el texto da como Hucoc.
+  zh:
+    name: '胡戈'
+    note: '《洞悉圣经》和代上6:75的注释用的拼法，对应经文里的胡各。'
 - name: Hucoc
   note: Grafía que usa 1Cr 6:75. No es la Hucoc de Neftalí.
+  zh:
+    name: '胡各'
+    note: '代上6:75用的拼法。不是拿弗他利的胡各。'
 type: city
 lat: null
 lon: null
@@ -30,6 +41,10 @@ candidates:
   coord_source: openbible:a1d1918
   coord_url: https://www.openbible.info/geo/ancient/a1d1918/helkath
   note: Primer punto de la ficha «Helkath» de OpenBible.
+  zh:
+    name: '卡西斯废丘（卡什什遗址）'
+    reason: '《洞悉圣经》引用的一部参考书更喜欢这个地方，在耶斯列谷入口。'
+    note: 'OpenBible“希勒甲”条目的第一个点。'
 - name: Khirbet el-Harbaj (Tel Regev)
   geometry:
     type: point
@@ -44,6 +59,10 @@ candidates:
   coord_source: openbible:a1d1918
   coord_url: https://www.openbible.info/geo/ancient/a1d1918/helkath
   note: Punto de la tercera identificación de la ficha «Helkath» de OpenBible.
+  zh:
+    name: '哈巴基废丘（雷格夫遗址）'
+    reason: '有人认为它是迦密山脚下的这个地方，在亚柯以南约18公里。'
+    note: 'OpenBible“希勒甲”条目的第三认定的点。'
 summary: Ciudad de la frontera de Aser que después se dio a los guersonitas. 1Cr 6:75 la llama Hucoc. Dónde estaba es una
   conjetura.
 reason: Perspicacia «Helqat» y «Huqoq»; Jos 19:25; 1Cr 6:75. Dos propuestas, sin identificación segura.
@@ -58,11 +77,26 @@ links:
 - title: 'Perspicacia: «Helqat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Helqat/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希勒甲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%8B%92%E7%94%B2/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: '约书亚记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '希勒甲'
+  summary: '亚设边界上的城市，后来分给革顺人。代上6:75叫它胡各。它在哪里只是推测。'
+  reason: '《洞悉圣经》“希勒甲”和“胡戈”；书19:25；代上6:75。有两个建议，没有确定的认定。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -4,6 +4,9 @@ name: Maher-Salal-Has-Baz
 names:
 - name: Maher-Salal-Has-Baz
   note: Según la nota de Is 8:1, quizá significa que se corre al despojo y se viene deprisa al saqueo.
+  zh:
+    name: 玛黑珥沙拉勒哈施巴斯
+    note: 按赛8:1的注释，这个名字的意思可能是“掳掠速临，抢夺快来”。
 perspicacia: '1200002848'
 summary: Segundo hijo de Isaías y de su esposa, la profetisa. Su nombre se escribió ante testigos antes de que naciera y anunciaba
   que Asiria saquearía Damasco y Samaria antes de que el niño supiera llamar a sus padres.
@@ -16,9 +19,15 @@ links:
 - title: 'Perspicacia: «Maher-salal-has-baz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maher-salal-has-baz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛黑珥沙拉勒哈施巴斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E9%BB%91%E7%8F%A5%E6%B2%99%E6%8B%89%E5%8B%92%E5%93%88%E6%96%BD%E5%B7%B4%E6%96%AF/
 - title: Isaías 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/8/
   type: bible
+  zh:
+    title: 以赛亚书 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/8/
 relations:
 - type: kin
   person: isaias
@@ -30,6 +39,8 @@ relations:
   reason: 'Is 8:3: Isaías tiene relaciones con la profetisa, su esposa, que da a luz a este hijo.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛8:3：以赛亚与女先知、他的妻子同房，她就生了这个儿子。
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -40,5 +51,14 @@ relations:
     el nacimiento de este.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《圣经全书》第23册第3段说，以赛亚和妻子、至少两个儿子住在耶路撒冷；赛8:3记载了这个儿子的出生。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 玛黑珥沙拉勒哈施巴斯
+  reason: 《洞悉圣经》“玛黑珥沙拉勒哈施巴斯”和“以赛亚”（家庭部分）；赛8:1-4、18。
+  summary: 以赛亚和他的妻子——女先知——的第二个儿子。他的名字在出生前就当着见证人的面写下来，预告亚述将在孩子学会叫父母之前掳掠大马士革和撒马利亚。
+  checked_on: '2026-11-27'
+  status: pending

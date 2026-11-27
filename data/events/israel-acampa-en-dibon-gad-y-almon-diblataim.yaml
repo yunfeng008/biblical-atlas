@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: año cuarenta del éxodo, entre Iyé-Abarim y las llanuras de Moab)'
+  zh:
+    text: '公元前1474年至公元前1473年之间（叙事时间：出埃及的第四十年，在以耶亚巴琳和摩押平原之间）'
 narrative_order:
   series: numeros
   order: 21012
@@ -33,5 +35,15 @@ links:
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人在底本迦得、亚门低比拉太音和亚巴琳山安营'
+  summary: '从以因出发，以色列人在底本迦得安营，然后在亚门低比拉太音，再到亚巴琳山，尼波山对面，下到摩押平原之前。'
+  reason: '《洞悉圣经》“亚门低比拉太音”：出埃及的第四十年，公元前1473年；时间范围与邻近事件相同。在比珥之前：底本是离开以因之后的第一站（民33:45），在亚嫩河以北5公里（“底本”）。'
+  checked_on: '2026-11-25'
+  status: pending

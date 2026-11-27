@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+  zh:
+    text: '公元前1117年至公元前1078年之间（叙事时间：扫罗作王初期）'
 narrative_order:
   series: 1-samuel
   order: 14015
@@ -43,5 +45,15 @@ links:
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: '撒母耳记上 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人在密抹击败非利士人'
+  summary: '地震和上帝使非利士营地陷入惊慌，他们自相残杀。扫罗赶来，逃兵和躲藏的人都加入他，追击一直到了伯亚文。'
+  reason: '撒上14:15-23；《洞悉圣经》“密抹”第5段和“伯亚文”第1条。扫罗先在基比亚附近和亚希亚说话。日期：扫罗受膏之后（公元前1117年，研究3），他去世之前（公元前1078年，《洞悉圣经》“约拿单”第2条）。'
+  checked_on: '2026-11-25'
+  status: pending

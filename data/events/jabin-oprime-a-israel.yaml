@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Ehúd y antes de la batalla del Cisón)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：以笏死后、基顺河之战之前）'
 narrative_order:
   series: jueces
   order: 4001
@@ -36,8 +38,21 @@ links:
 - title: Jueces 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/4/
   type: bible
+  zh:
+    title: '士师记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/4/'
 - title: 'Perspicacia: «Jabín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jab%C3%ADn/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶宾”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%AE%BE/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '迦南王耶宾压迫以色列二十年'
+  summary: '以笏死后，以色列人又行恶，耶和华把他们交给在夏琐作王的耶宾。他的军长西西拉住在夏罗设；他们用九百辆铁车残酷地压迫以色列人二十年。'
+  reason: '《洞悉圣经》“耶宾”第2条和“西西拉”第1条：这次压迫在摩押的压迫之后，在巴拉和底波拉手里结束。界限：士师记从约公元前1450年起（书卷表）；耶弗他从约公元前1173年起（《洞悉圣经》“耶弗他”）。'
+  checked_on: '2026-11-25'
+  status: pending

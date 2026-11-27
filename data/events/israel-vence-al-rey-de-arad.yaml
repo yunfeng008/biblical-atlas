@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: tras la muerte de Aarón y antes de vencer a Sehón)'
+  zh:
+    text: '公元前1474年至公元前1473年之间（叙事时间：亚伦死后、战胜西宏之前）'
 narrative_order:
   series: numeros
   order: 21001
@@ -36,5 +38,15 @@ links:
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人在何珥玛战胜亚拉得王'
+  summary: '尼革夫的迦南人亚拉得王攻打以色列，掳走了一些人。以色列人向耶和华许愿要毁灭他们的城邑；他们获胜，毁灭了那些城邑，称那地方为何珥玛。'
+  reason: '在亚伦去世（公元前1474年阿布月1日，《洞悉圣经》“亚伦”）和战胜西宏和噩（约公元前1473年，“巴珊”第5段）之间。《洞悉圣经》“何珥玛”：在漂流结束的时候。'
+  checked_on: '2026-11-25'
+  status: pending

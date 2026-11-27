@@ -4,6 +4,9 @@ name: Guebal
 names:
 - name: Guebal
   note: No es la Guebal fenicia, Biblos. Perspicacia la sitúa por los pueblos con los que la nombra Sl 83:7.
+  zh:
+    name: '迦巴勒'
+    note: '不是腓尼基的迦巴勒（比布鲁斯）。《洞悉圣经》按诗83:7和它一起提到的民族来定位它。'
 type: region
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
   coord_source: openbible:a59b2e2
   coord_url: https://www.openbible.info/geo/ancient/a59b2e2/gebal-2
   note: El radio de 40 km es nuestro.
+  zh:
+    name: '死海和佩特拉之间'
+    reason: '《洞悉圣经》：因为它和亚扪、亚玛力并列，它应该在死海以南或以东；一些学者把它放在佩特拉附近。'
+    note: '40公里半径是我们划的。'
 summary: Pueblo o territorio que el Salmo 83 cuenta entre los aliados contra Israel, junto a Ammón y Amalec. No se conoce
   su sitio exacto.
 reason: Perspicacia «Guebal, guebalitas», núm. 2; Sl 83:7.
@@ -40,8 +47,22 @@ links:
 - title: 'Perspicacia: «Guebal, guebalitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guebal-guebalitas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦巴勒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%B7%B4%E5%8B%92/'
 - title: Salmo 83 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/83/
   type: bible
+  zh:
+    title: '诗篇 83（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/83/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '迦巴勒'
+  summary: '诗篇83篇列为与以色列为敌的盟友之一的民族或领土，和亚扪、亚玛力并列。不知道它的确切位置。'
+  reason: '《洞悉圣经》“迦巴勒，迦巴勒人”第2条；诗83:7。'
+  not_claimed:
+  - '它在佩特拉附近：《洞悉圣经》只提到这是一些学者的看法。'
+  checked_on: '2026-11-25'
+  status: pending

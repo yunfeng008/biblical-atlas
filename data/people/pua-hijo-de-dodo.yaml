@@ -3,8 +3,13 @@ id: pua-hijo-de-dodo
 name: Pua
 names:
 - name: Pua
+  zh:
+    name: '普阿'
 - name: Puá
   note: Grafía de Perspicacia.
+  zh:
+    name: '普阿'
+    note: '《洞悉圣经》的写法。'
 perspicacia: 1200003574#3
 disambiguation: Pua de Isacar, padre del juez Tolá; no Puvá hijo de Isacar ni la partera hebrea de tiempos de Moisés, que
   la TNM también llama Pua.
@@ -20,9 +25,15 @@ links:
 - title: 'Perspicacia: «Puá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pu%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“普阿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%99%AE%E7%93%A6/'
 - title: Jueces 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/10/
   type: bible
+  zh:
+    title: '士师记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/士师记/10/'
 relations:
 - type: kin
   person: dodo-de-isacar
@@ -34,5 +45,14 @@ relations:
   reason: Jue 10:1; Perspicacia «Puá», núm. 3, lo da como hijo de Dodó.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '士10:1；《洞悉圣经》“普阿”第3项说他是陀多的儿子。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '普阿'
+  disambiguation: '以萨迦的普阿，士师陀拉的父亲；不是以萨迦的儿子普瓦，也不是摩西时代希伯来的接生妇，后者《新世界译本》也译作普阿。'
+  summary: '以萨迦支派的人，陀多的儿子，士师陀拉的父亲。'
+  reason: '《洞悉圣经》“普阿”第3项；士10:1。'
+  checked_on: '2026-11-27'
+  status: pending

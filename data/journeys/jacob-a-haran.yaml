@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1781 a.e.c.
+  zh:
+    text: '公元前1781年'
 companions: []
 summary: Amenazado por Esaú y enviado a buscar esposa entre los suyos, Jacob sale de Beer-Seba con 77 años. En Luz sueña con
   una escalera y la llama Betel; sigue hacia el este hasta un pozo de Harán.
@@ -44,6 +46,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1781 a.e.c.
+    zh:
+      text: '公元前1781年'
   note: Isaac lo bendice y lo manda a Padán-Aram.
   reason: Gé 28:10 dice que Jacob salió de Beer-Seba camino de Harán. Fecha del suceso «Isaac envía a Jacob a Padán-Aram».
   sources:
@@ -53,6 +57,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '以撒祝福他，叫他去巴旦亚兰。'
+    reason: '创28:10说雅各离开别是巴，往哈兰去。日期见“以撒打发雅各往巴旦亚兰去”事件。'
 - order: 2
   place: betel
   reference: Gé 28:11-22
@@ -64,6 +71,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1781 a.e.c.
+    zh:
+      text: '公元前1781年'
   note: La ciudad se llamaba antes Luz. Duerme con la cabeza sobre una piedra y luego la alza como columna.
   reason: Gé 28:19 da el nombre de Betel al sitio donde durmió. Fecha del suceso «Jacob sueña con una escalera en Betel».
   sources:
@@ -72,6 +81,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '这座城以前叫路斯。他头枕着一块石头睡觉，后来把石头立作柱子。'
+    reason: '创28:19给他在那里睡觉的地方起名叫伯特利。日期见“雅各在伯特利梦见天梯”事件。'
 - order: 3
   place: haran
   reference: Gé 29:1-14
@@ -83,6 +95,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1781 a.e.c.
+    zh:
+      text: '公元前1781年'
   note: Cruza el país de los orientales; junto al pozo conoce a Raquel, y Labán lo recibe en su casa.
   reason: Gé 29:4-14 pone junto al pozo a pastores de Harán y a Raquel, la hija de Labán. Fecha del suceso «Jacob conoce a
     Raquel junto a un pozo de Harán».
@@ -93,3 +107,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他穿过东方人的地方；在井旁认识拉结，拉班接他到家里。'
+    reason: '创29:4-14说井旁有哈兰的牧人和拉班的女儿拉结。日期见“雅各在哈兰的井旁认识拉结”事件。'
+zh:
+  name: '雅各逃往哈兰'
+  summary: '以扫威胁他，他又受命去亲族那里娶妻，雅各77岁离开别是巴。在路斯，他梦见天梯，称那地方为伯特利；他继续往东走，来到哈兰的一口井旁。'
+  reason: '创28:10至29:14给出出发地、在伯特利过夜和到达。研究3把雅各逃往哈兰定在公元前1781年，《洞悉圣经》“雅各”条说他离开别是巴时77岁。'
+  checked_on: '2026-11-25'
+  status: pending

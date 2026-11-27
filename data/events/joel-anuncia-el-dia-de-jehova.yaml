@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 820 a.e.c. (?)
+  zh:
+    text: 约公元前820年（？）
 narrative_order:
   series: joel
   order: 1001
@@ -41,17 +43,39 @@ links:
 - title: Joel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/joel/1/
   type: bible
+  zh:
+    title: 约珥书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%8F%A5%E4%B9%A6/1/
 - title: Joel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/joel/2/
   type: bible
+  zh:
+    title: 约珥书 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%8F%A5%E4%B9%A6/2/
 - title: Joel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/joel/3/
   type: bible
+  zh:
+    title: 约珥书 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%8F%A5%E4%B9%A6/3/
 - title: 'Perspicacia: «Joel, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joel-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约珥书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%8F%A5%E4%B9%A6/
 - title: 'Perspicacia: «Jehosafat, Llanura baja de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehosafat-Llanura-baja-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约沙法平原”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%B2%99%E6%B3%95%E5%B9%B3%E5%8E%9F/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 约珥宣告耶和华的日子
+  summary: 约珥宣告耶和华的日子：蝗虫般的大军要蹂躏犹大。他呼吁百姓禁食归向上帝，并应许降雨、他的灵和在约沙法谷审判列国。
+  reason: 研究3和圣经卷目把它定在约公元前820年，但不确定；《洞悉圣经》“约珥书”把它放在约沙法获胜之后。经文没有说他在哪里讲这些话；jw.org 网站推断地点在犹大。
+  checked_on: '2026-11-25'
+  status: pending

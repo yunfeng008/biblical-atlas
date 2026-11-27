@@ -3,8 +3,13 @@ id: valle-de-escol
 name: Valle de Escol
 names:
 - name: Valle de Escol
+  zh:
+    name: '以实各谷'
 - name: Wadi de Escol
   note: Otra traducción que da la nota de Nú 13:23.
+  zh:
+    name: '以实各干河谷'
+    note: '民13:23注释给的另一种翻译。'
 type: valley
 lat: 31.525087
 lon: 35.10222
@@ -26,11 +31,27 @@ links:
 - title: 'Perspicacia: «Escol»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Escol/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以实各”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%AE%9E%E5%90%84/'
 - title: Números 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/13/
   type: bible
+  zh:
+    title: '民数记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/13/'
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: '民数记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '以实各谷'
+  summary: '希伯仑附近的干河谷，探子在那里割下一挂大葡萄，两个人用杠子抬着。它的名字意思是葡萄串。'
+  reason: '《洞悉圣经》“以实各”第2条；民13:23、24及其注释。OpenBible 的坐标：我们只取这个点。'
+  coord_note: 'OpenBible 把它放在希伯仑不到5公里的地方，给了那座城的点。《洞悉圣经》把它放在希伯仑北边一点。'
+  checked_on: '2026-11-25'
+  status: pending

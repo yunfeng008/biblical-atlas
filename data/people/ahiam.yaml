@@ -3,6 +3,8 @@ id: ahiam
 name: Ahiam
 names:
 - name: Ahiam
+  zh:
+    name: 亚希暗
 perspicacia: '1200000149'
 summary: Hijo de Sarar el hararita y uno de los treinta guerreros de David.
 reason: Perspicacia «Ahiam»; 2Sa 23:33.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Ahiam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahiam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希暗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E6%9A%97/
 relations:
 - type: kin
   person: sarar
@@ -25,6 +30,8 @@ relations:
   reason: '2Sa 23:33: Ahiam, hijo de Sarar el hararita.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:33：亚希暗是哈拉人沙拉的儿子。
 - type: tie
   person: david
   word: master
@@ -35,5 +42,14 @@ relations:
   reason: '2Sa 23:33: uno de los treinta guerreros de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:33：大卫的三十位勇士之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚希暗
+  reason: 《洞悉圣经》“亚希暗”；撒下23:33。
+  summary: 哈拉人沙拉的儿子，大卫的三十位勇士之一。
+  checked_on: '2026-11-27'
+  status: pending

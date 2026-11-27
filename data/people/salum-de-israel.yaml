@@ -3,6 +3,8 @@ id: salum-de-israel
 name: Salum
 names:
 - name: Salum
+  zh:
+    name: 沙龙
 disambiguation: Rey de Israel; no es Salum, otro nombre de Jehoacaz de Judá.
 distinct_from:
 - jehoacaz-de-juda
@@ -26,6 +28,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 791 a.e.c.
+  zh:
+    text: 约公元前791年
 summary: Hijo de Jabés. Mató a Zacarías en una conspiración y reinó un mes lunar en Samaria, hasta que Menahem lo mató.
 reason: Perspicacia «Salum», núm. 5; 2Re 15:10-15.
 sources:
@@ -36,9 +40,15 @@ links:
 - title: 'Perspicacia: «Salum»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salum/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙龙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E9%BE%99/
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: 列王纪下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/
 relations:
 - type: succeeds
   person: zacarias-de-israel
@@ -50,6 +60,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 他杀了撒迦利亚后作了王（王下15:10）。
 - type: kin
   person: jabes
   word: father
@@ -60,6 +72,8 @@ relations:
   reason: 2Re 15:10, 13, 14 lo llaman hijo de Jabés.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下15:10、13、14称他为雅比的儿子。
 - type: lived_in
   place: samaria
   inferred: false
@@ -68,6 +82,8 @@ relations:
   reason: '2Re 15:13: reinó un mes en Samaria.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下15:13：他在撒马利亚作王一个月。
 - type: died_in
   place: samaria
   inferred: false
@@ -76,6 +92,16 @@ relations:
   reason: '2Re 15:14: Menahem lo mató en Samaria.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下15:14：米拿现在撒马利亚把他杀了。
 perspicacia: 1200003933#5
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以色列王；不是沙龙——犹大王约哈斯的另一个名字。
+  name: 沙龙
+  reason: 《洞悉圣经》“沙龙”第5条；王下15:10-15。
+  summary: 雅比的儿子。他在阴谋中杀了撒迦利亚，在撒马利亚作王一个月（阴历月），直到米拿现把他杀了。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: basemat-hija-de-salomon
 name: Basemat
 names:
 - name: Basemat
+  zh:
+    name: 巴实抹
 perspicacia: 1200000573#3
 disambiguation: Basemat hija de Salomón; no las dos esposas de Esaú, hijas de Elón y de Ismael.
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Basemat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Basemat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴实抹”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%AE%9E%E6%8A%B9/
 relations:
 - type: kin
   person: salomon
@@ -28,5 +33,15 @@ relations:
   reason: '1Re 4:15: Basemat, otra hija de Salomón.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:15：巴实抹是所罗门的另一个女儿。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 所罗门的女儿巴实抹；不是以扫的两个妻子（以伦的女儿和以实玛利的女儿）。
+  name: 巴实抹
+  reason: 《洞悉圣经》“巴实抹”第3条；王上4:15。
+  summary: 所罗门王的女儿，亚希玛斯的妻子；亚希玛斯是他在拿弗他利的督办官。
+  checked_on: '2026-11-27'
+  status: pending

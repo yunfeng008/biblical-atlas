@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+  zh:
+    text: '约公元前1450年到约1173年之间（叙事时间：基甸去世后、耶弗他之前）'
 companions: []
 summary: Siquem se rebela con Gaal. Abimélec, avisado por Zebul, lo vence, arrasa la ciudad, quema a los refugiados de la
   torre con ramas del Zalmón y muere en Tebez herido por una mujer.
@@ -43,6 +45,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：基甸去世后、耶弗他之前）'
   note: Salida. Zebul le manda mensajeros; el texto no dice dónde los recibe.
   reason: 'Jue 9:41 lo sitúa viviendo en Arumá y Perspicacia «Arumá» dice que desde allí atacó Siquem. Es deducción: la nota
     de 9:31 no nombra Arumá. Suceso ancla: abimelec-derrota-a-gaal (entre Gedeón y Jefté, c. 1173, según Perspicacia «Jefté»).'
@@ -52,6 +56,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '出发地。西布勒派使者去见他；经文没有说他在哪里接到使者。'
+    reason: '士9:41说他住在亚鲁玛，《洞悉圣经》“亚鲁玛”条说他从那里攻打示剑。这是推断：9:31的注释没有提到亚鲁玛。锚点事件：“亚比米勒在示剑城外打败迦勒”（在基甸和耶弗他之间，约公元前1173年，据《洞悉圣经》“耶弗他”条）。'
 - order: 2
   place: siquem
   reference: Jue 9:34-40
@@ -63,6 +70,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：基甸去世后、耶弗他之前）'
   note: Embosca a Gaal ante la puerta y lo pone en fuga.
   reason: 'Jue 9:34-40: de noche, en cuatro grupos, se esconde a las afueras de Siquem y vence a Gaal. Suceso ancla: abimelec-derrota-a-gaal
     (entre Gedeón y Jefté, c. 1173, según Perspicacia «Jefté»).'
@@ -72,6 +81,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在城门前设伏，打败迦勒，把他赶走。'
+    reason: '士9:34-40：夜间分成四队，埋伏在示剑外面，打败迦勒。锚点事件：“亚比米勒在示剑城外打败迦勒”（在基甸和耶弗他之间，约公元前1173年，据《洞悉圣经》“耶弗他”条）。'
 - order: 3
   place: aruma
   reference: Jue 9:41
@@ -83,6 +95,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：基甸去世后、耶弗他之前）'
   note: Zebul expulsa a Gaal de la ciudad.
   reason: 'Jue 9:41 lo sitúa en Arumá tras la batalla. Suceso ancla: abimelec-derrota-a-gaal (entre Gedeón y Jefté, c. 1173,
     según Perspicacia «Jefté»).'
@@ -92,6 +106,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '西布勒把迦勒赶出城。'
+    reason: '士9:41说战后他在亚鲁玛。锚点事件：“亚比米勒在示剑城外打败迦勒”（在基甸和耶弗他之间，约公元前1173年，据《洞悉圣经》“耶弗他”条）。'
 - order: 4
   place: siquem
   reference: Jue 9:42-45
@@ -103,6 +120,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：基甸去世后、耶弗他之前）'
   note: Al día siguiente toma la ciudad, la arrasa y la siembra de sal.
   reason: 'Jue 9:42-45 cuenta el ataque a los que salen al campo y la destrucción de Siquem. Suceso ancla: abimelec-destruye-siquem
     (entre Gedeón y Jefté, c. 1173, según Perspicacia «Jefté»).'
@@ -112,6 +131,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '第二天，他攻取那城，夷为平地，撒上盐。'
+    reason: '士9:42-45记载他攻打出城到田间的人，毁灭示剑。锚点事件：“亚比米勒毁灭示剑，撒上盐”（在基甸和耶弗他之间，约公元前1173年，据《洞悉圣经》“耶弗他”条）。'
 - order: 5
   place: monte-zalmon
   reference: Jue 9:48
@@ -123,6 +145,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：基甸去世后、耶弗他之前）'
   note: Sube con sus hombres a cortar ramas.
   reason: 'Jue 9:48: al saber que los de la torre se han refugiado en el templo, sube al monte Zalmón. Suceso ancla: abimelec-quema-la-torre-de-siquem
     (entre Gedeón y Jefté, c. 1173, según Perspicacia «Jefté»).'
@@ -132,6 +156,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他带着人上山砍树枝。'
+    reason: '士9:48：听说塔里的人躲进神庙，他上撒们山去。锚点事件：“亚比米勒烧死示剑塔里的人”（在基甸和耶弗他之间，约公元前1173年，据《洞悉圣经》“耶弗他”条）。'
 - order: 6
   place: siquem
   reference: Jue 9:46-49
@@ -143,6 +170,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：基甸去世后、耶弗他之前）'
   note: Quema el refugio de la torre de Siquem; mueren unas mil personas.
   reason: 'Jue 9:49: apilan las ramas contra el refugio del templo de El-Berit y le prenden fuego. Suceso ancla: abimelec-quema-la-torre-de-siquem
     (entre Gedeón y Jefté, c. 1173, según Perspicacia «Jefté»).'
@@ -152,6 +181,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他烧掉示剑塔的避难所；约一千人死去。'
+    reason: '士9:49：他们把树枝堆在巴力比利土神庙的避难所旁，点火烧了它。锚点事件：“亚比米勒烧死示剑塔里的人”（在基甸和耶弗他之间，约公元前1173年，据《洞悉圣经》“耶弗他”条）。'
 - order: 7
   place: tebez
   reference: Jue 9:50-54
@@ -163,6 +195,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：基甸去世后、耶弗他之前）'
   note: Llegada. Una mujer le rompe el cráneo con una piedra de molino y su escudero lo remata.
   reason: 'Jue 9:50-54: toma Tebez y muere al atacar su torre. Suceso ancla: muerte-de-abimelec (entre Gedeón y Jefté, c.
     1173, según Perspicacia «Jefté»).'
@@ -173,3 +207,12 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达。一个女人用磨石打碎他的头骨，他的拿兵器的人把他杀死。'
+    reason: '士9:50-54：他攻取提备斯，在攻打塔时死去。锚点事件：“亚比米勒死在提备斯”（在基甸和耶弗他之间，约公元前1173年，据《洞悉圣经》“耶弗他”条）。'
+zh:
+  name: '亚比米勒与示剑开战'
+  summary: '示剑人跟着迦勒反叛。亚比米勒得到西布勒的警告，打败迦勒，夷平那城，用撒们山的树枝烧死躲进塔里的人，最后在提备斯被一个女人打伤而死。'
+  reason: '士师记9:22-55按次序给出各站。jw.org上没有给出年份：在他统治的三年之后（士9:22）、耶弗他之前，约公元前1173年（《洞悉圣经》“耶弗他”条；研究3关于本书的开头）。'
+  checked_on: '2026-11-25'
+  status: pending

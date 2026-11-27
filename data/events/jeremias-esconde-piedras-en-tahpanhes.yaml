@@ -36,13 +36,28 @@ links:
 - title: Jeremías 43 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/43/
   type: bible
+  zh:
+    title: 耶利米书 43（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/43/
 - title: 'Perspicacia: «Tahpanés, Tahpanhés, Tehafnehés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tahpan%C3%A9s-Tahpanh%C3%A9s-Tehafneh%C3%A9s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“答比匿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%AD%94%E6%AF%94%E5%8C%BF/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 43008 a 943008: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从43008改成943008：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米在答比匿藏石头
+  summary: 在犹大人面前，耶利米用灰泥把几块大石头藏在法老房子旁边的砖窑里，宣告尼布甲尼撒要把宝座安在石头上面，攻打埃及，烧毁他们神的庙。
+  reason: 耶43:8-13。《洞悉圣经》“答比匿”把它放在他们逃到那城的时候，就是公元前607年的逃亡（研究3第6段）；“耶利米”第6条把它算在他的预言性表演之中。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

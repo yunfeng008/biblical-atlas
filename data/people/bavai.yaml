@@ -3,8 +3,13 @@ id: bavai
 name: Bavái
 names:
 - name: Bavái
+  zh:
+    name: 巴瓦伊
 - name: Bavai
   note: Grafía de Perspicacia.
+  zh:
+    name: 巴瓦伊
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200000583'
 summary: Levita, hijo de Henadad y príncipe de la otra mitad del distrito de Queilá. Dirigió a sus hermanos levitas en la
   reparación de un tramo de la muralla.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Bavai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bavai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴瓦伊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E7%93%A6%E4%BC%8A/
 relations:
 - type: kin
   person: henadad
@@ -27,5 +35,14 @@ relations:
   reason: 'Ne 3:18: Bavái hijo de Henadad.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:18：希拿达的儿子巴瓦伊。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 巴瓦伊
+  reason: 《洞悉圣经》“巴瓦伊”；尼3:18。
+  summary: 利未人，希拿达的儿子，基伊拉另一半地区的首领。他带领利未弟兄修补一段城墙。
+  checked_on: '2026-11-27'
+  status: pending

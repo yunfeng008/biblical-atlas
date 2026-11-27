@@ -3,6 +3,8 @@ id: sobal-hijo-de-seir
 name: Sobal
 names:
 - name: Sobal
+  zh:
+    name: 朔巴
 perspicacia: 1200004077#1
 disambiguation: Sobal hijo de Seír; no Sobal hijo de Hur, de Judá.
 summary: Uno de los jeques horeos, hijo de Seír; tuvo cinco hijos.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Sobal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sobal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“朔巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%94%E5%B7%B4/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: seir
@@ -30,6 +38,8 @@ relations:
   reason: 'Gé 36:20: hijo de Seír el horeo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:20：西珥何利人的儿子。
 - type: lived_in
   place: seir
   inferred: false
@@ -39,7 +49,17 @@ relations:
   reason: 'Gé 36:21, 29, 30: jeque horeo en la tierra de Seír.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:21、29、30：西珥地的何利人族长。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - sobal-hijo-de-hur
+
+zh:
+  disambiguation: 西珥的儿子朔巴，不是犹大支派户珥的儿子朔巴。
+  name: 朔巴
+  reason: 《洞悉圣经》“朔巴”第1条；创36:20、23、29。
+  summary: 何利人族长之一，西珥的儿子，有五个儿子。
+  checked_on: '2026-11-27'
+  status: pending

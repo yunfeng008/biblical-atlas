@@ -3,6 +3,8 @@ id: guebim
 name: Guebim
 names:
 - name: Guebim
+  zh:
+    name: '基宾'
 type: city
 lat: null
 lon: null
@@ -27,6 +29,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: punto medio entre los puntos de OpenBible de Hai (et-Tell) y Nob (Ras el-Mesharif), primera y última etapa
     de la marcha. Radio nuestro, para cubrir las dos.'
+  zh:
+    name: '在赛10:28-32的亚述行军路线上，艾城和挪伯之间'
+    reason: '《洞悉圣经》“基宾”说，那里的居民逃避向锡安进发的亚述军队，但不知道它在哪里。'
+    note: '中心：OpenBible 的艾城（埃特泰尔）和挪伯（拉斯·梅沙里夫）两点的中点，是行军的第一站和最后一站。我们划的半径，覆盖这两处。'
 summary: Lugar cuyos habitantes buscan refugio ante el ejército asirio que avanza hacia Sion, según Perspicacia seguramente
   en días de Ezequías. No se sabe dónde estaba.
 reason: 'Perspicacia «Guebim»; Is 10:31. Sin sitio: una zona sobre la ruta que da el texto.'
@@ -38,8 +44,20 @@ links:
 - title: 'Perspicacia: «Guebim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guebim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基宾”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%AE%BE/'
 - title: Isaías 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/10/
   type: bible
+  zh:
+    title: '以赛亚书 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/10/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '基宾'
+  summary: '亚述军队向锡安进发时，那里的居民要找地方避难；《洞悉圣经》认为很可能是在希西家在位的日子。不知道它在哪里。'
+  reason: '《洞悉圣经》“基宾”；赛10:31。没有位置：只在经文给出的路线上画一个区域。'
+  checked_on: '2026-11-25'
+  status: pending

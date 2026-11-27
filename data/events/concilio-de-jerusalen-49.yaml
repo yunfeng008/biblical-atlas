@@ -45,12 +45,26 @@ history:
   change: El suceso se ciñe a la reunión de Jerusalén (Hch 15:4-29); el debate en Antioquía, el camino por Fenicia y Samaria
     y la entrega de la carta son sucesos propios.
   source: hch-15
+  zh:
+    change: '这件事只讲耶路撒冷的会议（徒15:4-29）；安提阿的辩论、经过腓尼基和撒玛利亚的行程以及送信各有自己的事件。'
 - date: '2026-09-29'
   change: El resumen decía que Silas llevó la carta con Pablo y Bernabé y omitía a Judas (Hch 15:22, 27); ahora cuenta la
     reunión, y la entrega va en su propio suceso.
   source: hch-15
+  zh:
+    change: '摘要原来写西拉和保罗、巴拿巴一起送信，漏了犹大（徒15:22, 27）；现在只讲会议，送信的事归自己的事件。'
 - date: '2026-09-29'
   change: Pasa a Hch 15:4, tras el debate de Antioquía (1501) y el camino por Fenicia y Samaria (1503).
   source: hch-15
+  zh:
+    change: '时间排在徒15:4，在安提阿辩论（1501）和经过腓尼基、撒玛利亚的行程（1503）之后。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶路撒冷会议讨论割礼问题'
+  summary: '信了主的法利赛人要求给外邦人行割礼。经过长时间辩论，彼得、巴拿巴、保罗和雅各先后发言；使徒和长老决定不把割礼强加给他们，并派犹大和西拉送信去。'
+  reason: '研究3：约49年，在第一次和第二次宣教旅程之间（第23段）。《洞悉圣经》“彼得”（第22段）、“雅各”（第13段）和“约翰”（第30段）说三人都在那里；加2:9称他们为柱石。'
+  search: '割礼问题'
+  checked_on: '2026-11-25'
+  status: pending

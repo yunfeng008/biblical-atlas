@@ -3,10 +3,15 @@ id: madon
 name: Madón
 names:
 - name: Madón
+  zh:
+    name: 玛顿
 - name: Qarn Hattin (Horvat Qarne Hittim)
   modern: true
   note: Sitio con el que Perspicacia suele identificar la ciudad, al oeste-noroeste de Tiberíades, unos 8 km; hay quien duda
     de esa identificación.
+  zh:
+    name: 卡尔奈·哈丁（霍尔瓦特·卡尔奈·希丁）
+    note: 《洞悉圣经》一般认为这座城就是这个地方，在提比哩亚西北偏西约8公里；有人怀疑这个认定。
 type: city
 lat: 32.799722
 lon: 35.459722
@@ -26,8 +31,21 @@ links:
 - title: 'Perspicacia: «Madón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mad%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛顿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E9%A1%BF/
 - title: Josué 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/11/
   type: bible
+  zh:
+    title: 约书亚记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/11/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: 卡尔奈·哈丁的点，《洞悉圣经》给出的地点。OpenBible 先列出的是另一个定点。
+  name: 玛顿
+  reason: 《洞悉圣经》“玛顿”：一般认为就是卡尔奈·哈丁，在提比哩亚西北偏西约8公里；基尔贝特·马丁保留了这个名字，但有人怀疑。书11:1-12；12:19。OpenBible：只取这个点。
+  summary: 北方的迦南王城。它的王约巴联合夏琐对抗以色列，被打败了。
+  checked_on: '2026-11-25'
+  status: pending

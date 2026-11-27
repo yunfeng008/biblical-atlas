@@ -3,9 +3,14 @@ id: santiago-hijo-de-alfeo
 name: Santiago
 names:
 - name: Santiago, hijo de Alfeo
+  zh:
+    name: '亚勒腓的儿子雅各'
 - name: Santiago el Menor
   note: Así lo llama Mr 15:40, y la nota de estudio de ese versículo lo identifica con el hijo de Alfeo. Perspicacia usa la
     forma antigua «el Menos».
+  zh:
+    name: '小雅各'
+    note: '可15:40这样称呼他，那节经文的学习注释把他认定为亚勒腓的儿子。《洞悉圣经》用的是旧说法。'
 disambiguation: Apóstol, hijo de Alfeo; no es Santiago, hijo de Zebedeo, ni Santiago, el medio hermano de Jesús.
 distinct_from:
 - santiago-hijo-de-zebedeo
@@ -34,6 +39,8 @@ relations:
   reason: Mt 10:3.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太10:3。'
 - type: kin
   person: maria-esposa-de-clopas
   word: mother
@@ -48,6 +55,8 @@ relations:
     «María», núm. 4, a ella la esposa de Clopas.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太27:56称她为雅各和约西的母亲；可15:40的注释说这位雅各是亚勒腓的儿子，《洞悉圣经》“马利亚”第4条说她是革罗罢的妻子。'
 - type: kin
   person: alfeo-padre-de-santiago
   word: father
@@ -61,6 +70,8 @@ relations:
   reason: Mt 10:3 lo llama hijo de Alfeo; Perspicacia «Alfeo», núm. 2.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太10:3称他为亚勒腓的儿子；《洞悉圣经》“亚勒腓”第2条。'
 - type: kin
   person: joses
   word: brother
@@ -73,33 +84,58 @@ relations:
     con el hijo de Alfeo.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太27:56和可15:40说小雅各和约西是同一个母亲；可15:40的注释把这位雅各认定为亚勒腓的儿子。'
 links:
 - title: 'Perspicacia: «Santiago»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Santiago/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅各”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%90%84/'
 - title: Mateo 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/10/
   type: bible
+  zh:
+    title: '马太福音 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/10/'
 perspicacia: 1200002313#3
 history:
 - date: '2026-09-29'
   change: La relación con Jesús decía «apóstol de», que con la regla «Y es el R de X» se lee al revés; pasa a «maestro», como
     pide la tabla de relaciones (Mt 10:2-4).
   source: mateo-10
+  zh:
+    change: '和耶稣的关系原来写的是“使徒”，按“甲是乙的某某”这个读法会读反；改成“老师”，按关系表的要求（太10:2–4）。'
 - date: '2026-09-29'
   change: La TNM de estudio (Mr 15:40 y la nota de Mt 27:56) dice «Santiago el Menor» y lo identifica con el hijo de Alfeo;
     «el Menos» es la forma de Perspicacia.
   source: mateo-27
+  zh:
+    change: '学习版新世界译本（可15:40和太27:56的注释）说“小雅各”，并把他认定为亚勒腓的儿子；“小雅各”是《洞悉圣经》的说法。'
 - date: '2026-09-29'
   change: La nota de Mr 15:40 identifica sin reservas a Santiago el Menor con el hijo de Alfeo; lo que se cree es solo que
     Alfeo y Clopas son el mismo.
   source: mateo-27
+  zh:
+    change: '可15:40的注释毫不含糊地把小雅各认定为亚勒腓的儿子；人们认为的只是亚勒腓和革罗罢是同一个人。'
 - date: '2026-09-29'
   change: La razón cita ahora la nota de Mr 15:40 y Mt 27:56, que sostienen el nombre y la familia.
   source: mateo-27
+  zh:
+    change: '理由现在引用可15:40的注释和太27:56，支撑名字和家庭。'
 - date: '2026-09-29'
   change: La razón de la relación con su madre era condicional («sería su madre si…»); la nota de Mr 15:40 ya identifica a
     este Santiago con el de Mt 27:56.
   source: mateo-27
+  zh:
+    change: '和母亲的关系原来是有条件的（“如果是……，她就是母亲”）；可15:40的注释已经把这位雅各认定为太27:56的那位。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '雅各'
+  disambiguation: '使徒，亚勒腓的儿子；不是西庇太的儿子雅各，也不是耶稣同母异父的兄弟雅各。'
+  summary: '十二使徒之一，亚勒腓的儿子。学习版新世界译本把他认定为小雅各——约西的兄弟，他的母亲马利亚目睹了耶稣的死。'
+  reason: '《洞悉圣经》“雅各”（第3条）认为亚勒腓和革罗罢很可能是同一个人。可15:40的注释称他为小雅各；太27:56提到了他的母亲和兄弟。'
+  checked_on: '2026-11-25'
+  status: pending

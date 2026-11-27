@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: invierno de 58-59 e.c.
+  zh:
+    text: '公元58–59年冬天'
 narrative_order:
   series: hechos
   order: 2807
@@ -30,3 +32,11 @@ sources:
 search: Publio Malta
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗治好部百流的父亲'
+  summary: '部百流是岛上的首领，接待他们三天。保罗祷告后，把手按在患热病和痢疾的部百流父亲身上，治好了他；后来又有别的病人来。'
+  reason: '《洞悉圣经》“部百流”。徒28:7、8。在马耳他过冬，在沉船之后，是58-59年的冬天（研究3第27段）。'
+  search: '部百流 马耳他'
+  checked_on: '2026-11-25'
+  status: pending

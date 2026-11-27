@@ -2,6 +2,8 @@
 id: babilonia-en-ruinas
 title: Babilonia queda en ruinas
 date:
+  zh:
+    text: '公元4世纪'
   from: 301
   to: 400
   precision: range
@@ -22,3 +24,11 @@ sources:
 search: ruinas de Babilonia
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '巴比伦沦为废墟'
+  summary: '到4世纪，该城已成废墟，之后不复存在。今天只剩下土丘，正如耶利米书51:37所宣告的。'
+  reason: '《洞悉圣经》「巴比伦」（第1条，「历史」节）将该城的废墟定在公元4世纪。'
+  search: '巴比伦废墟'
+  checked_on: '2026-11-25'
+  status: pending

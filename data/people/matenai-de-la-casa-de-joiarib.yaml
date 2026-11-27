@@ -3,8 +3,13 @@ id: matenai-de-la-casa-de-joiarib
 name: Matenái
 names:
 - name: Matenái
+  zh:
+    name: 玛特乃
 - name: Matenai
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 玛特乃
+    note: 《洞悉圣经》标题的拼写。
 perspicacia: 1200002935#3
 summary: Sacerdote de días de Joiaquim, cabeza de la casa paterna de Joiarib.
 reason: Perspicacia «Matenai», núm. 3; Ne 12:12, 19.
@@ -15,6 +20,9 @@ links:
 - title: 'Perspicacia: «Matenai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Matenai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛特奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E7%89%B9%E5%A5%88/
 relations:
 - type: kin
   person: jehoiarib
@@ -26,6 +34,8 @@ relations:
     casa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:19：约雅立家是玛特乃。《洞悉圣经》“约雅立”第1条也称约雅立家的首领为耶何雅立。
 - type: holds_office
   office: priest
   inferred: false
@@ -34,6 +44,8 @@ relations:
   reason: 'Ne 12:12: los jefes de las casas paternas de días de Joiaquim eran sacerdotes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12：约雅金时代各父家的首领都是祭司。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -41,3 +53,11 @@ distinct_from:
 - matenai-descendiente-de-hasum
 disambiguation: 'Matenái núm. 3 de Perspicacia: el cabeza de la casa de Joiarib (Ne 12:19); no los demás Matenái que registra
   Perspicacia «Matenai».'
+
+zh:
+  disambiguation: 《洞悉圣经》第3条的玛特乃：约雅立家的首领（尼12:19）；不是《洞悉圣经》“玛特乃”所记载的其他玛特乃。
+  name: 玛特乃
+  reason: 《洞悉圣经》“玛特乃”第3条；尼12:12、19。
+  summary: 约雅金时代的祭司，约雅立父家的首领。
+  checked_on: '2026-11-27'
+  status: pending

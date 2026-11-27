@@ -3,13 +3,24 @@ id: quenat
 name: Quenat
 names:
 - name: Quenat
+  zh:
+    name: '基纳'
 - name: Nóbah
   note: Nombre que le puso Nóbah al tomarla (Nú 32:42); no duró, porque después se la vuelve a llamar Quenat.
+  zh:
+    name: '挪巴'
+    note: '挪巴攻取该城后所起的名称（民32:42）；没有沿用下来，因为后来它又被称为基纳。'
 - name: Canata
   note: Nombre posterior, cuando era una de las ciudades de la Decápolis (Perspicacia «Quenat»).
+  zh:
+    name: '加拿他'
+    note: '后来的名称，当时它是十城区之一（《洞悉圣经》“基纳”）。'
 - name: Qanawat
   modern: true
   note: Ruinas con las que Perspicacia identifica la ciudad, unos 7 km al noroeste de la actual Soueida.
+  zh:
+    name: '卡纳瓦特'
+    note: '《洞悉圣经》用来指认该城的废墟，在今苏韦达西北约7公里。'
 type: city
 lat: 32.75616
 lon: 36.61899
@@ -30,11 +41,26 @@ links:
 - title: 'Perspicacia: «Quenat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quenat/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基纳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%BA%B3/'
 - title: 'Perspicacia: «Nóbah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%B3bah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“挪巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8C%AA%E5%B7%B4/'
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: '民数记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基纳'
+  summary: '约旦河东北部的一座城，挪巴夺取了这城和所属的村庄，按自己的名字给它命名。后来它恢复了原名，再后来作为加拿他，属于低加波利。'
+  reason: '《洞悉圣经》“基纳”和“挪巴”第2条：卡纳瓦特遗址，在大马士革南偏东南约90公里处；民32:42。OpenBible：仅取该点。'
+  checked_on: '2026-11-27'
+  status: pending

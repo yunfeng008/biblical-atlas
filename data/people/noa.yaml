@@ -3,6 +3,8 @@ id: noa
 name: Noá
 names:
 - name: Noá
+  zh:
+    name: 挪阿
 perspicacia: '1200006013'
 summary: Hija de Zelofehad, de Manasés. Como su padre no dejó varones, ella y sus hermanas heredaron su tierra, con la condición
   de casarse dentro de su tribu.
@@ -17,15 +19,26 @@ links:
 - title: 'Perspicacia: «Noá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/No%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“挪阿”
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 - title: Números 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/27/
   type: bible
+  zh:
+    title: 民数记 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/27/
 - title: Números 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/36/
   type: bible
+  zh:
+    title: 民数记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/36/
 relations:
 - type: kin
   person: zelofehad
@@ -40,5 +53,14 @@ relations:
   reason: Nú 26:33 la nombra entre las hijas de Zelofehad.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:33把她列在西罗非哈的女儿当中。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 挪阿
+  reason: 《洞悉圣经》“挪阿”；民26:33。
+  summary: 西罗非哈的女儿，属玛拿西支派。她父亲没有留下儿子，她和姐妹们就继承了父亲的地业，条件是只能在本支派内出嫁。
+  checked_on: '2026-11-27'
+  status: pending

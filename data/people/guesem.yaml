@@ -3,6 +3,8 @@ id: guesem
 name: Guésem
 names:
 - name: Guésem
+  zh:
+    name: 基善
 perspicacia: '1200001666'
 date:
   from: -454
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 455 a.e.c.
+  zh:
+    text: 公元前455年
 summary: Árabe influyente que, con Sanbalat y Tobías, se burló de los judíos y se opuso a que Nehemías reconstruyera la muralla
   de Jerusalén. Más tarde lo acusó de tramar una rebelión.
 reason: Perspicacia «Guésem»; Ne 2:19; 6:1-7. Año de Perspicacia «Nehemías», núm. 3.
@@ -24,6 +28,9 @@ links:
 - title: 'Perspicacia: «Guésem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gu%C3%A9sem/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基善”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%96%84/
 relations:
 - type: born_in
   place: arabia
@@ -35,6 +42,8 @@ relations:
   reason: 'Ne 2:19 lo llama «Guésem el árabe»: gentilicio de un pueblo extranjero.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼2:19称他为“阿拉伯人基善”：这是外邦民族的称呼。
 - type: tie
   person: nehemias
   word: enemy
@@ -46,6 +55,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   inferred: false
   sources:
   - nehemias-2
@@ -54,5 +65,14 @@ relations:
   reason: 'Ne 2:19: se burla de Nehemías y de los judíos y los acusa de rebelarse contra el rey.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼2:19：他嘲笑尼希米和犹大人，指控他们背叛王。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 基善
+  reason: 《洞悉圣经》“基善”；尼2:19；6:1-7。年份按《洞悉圣经》“尼希米”第3条。
+  summary: 有权势的阿拉伯人，和参巴拉、多比雅一起嘲笑犹大人，反对尼希米重建耶路撒冷的城墙。后来他指控尼希米图谋反叛。
+  checked_on: '2026-11-27'
+  status: pending

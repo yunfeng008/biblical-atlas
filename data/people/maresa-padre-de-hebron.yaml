@@ -3,8 +3,13 @@ id: maresa-padre-de-hebron
 name: Maresá
 names:
 - name: Maresá
+  zh:
+    name: 玛利沙
 - name: Maresah
   note: Otra grafía que da la nota de 1Cr 2:42.
+  zh:
+    name: 玛利沙
+    note: 代上2:42注释给出的另一种拼写。
 perspicacia: 1200002900#1
 summary: Descendiente de Judá por Caleb hijo de Hezrón y padre de Hebrón. Como su hijo Hebrón tuvo hijos, Perspicacia ve en
   él una persona, no la ciudad.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Maresá, Maresah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mares%C3%A1-Maresah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛利沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%88%A9%E6%B2%99/
 relations:
 - type: kin
   person: caleb-hijo-de-hezron
@@ -27,8 +35,18 @@ relations:
     Judá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:42把玛利沙的儿子们列在迦勒的子孙中；《洞悉圣经》“玛利沙”第1条说他是犹大的后代。
 checked_on: '2026-10-12'
 status: verified
 disambiguation: Maresá, padre de Hebrón en la línea de Caleb; no Maresá hijo de Laadá, de la casa de Selá.
 distinct_from:
 - maresa-hijo-de-laada
+
+zh:
+  disambiguation: 迦勒一系的玛利沙，希伯仑的父亲；不是示拉家族中拉大的儿子玛利沙。
+  name: 玛利沙
+  reason: 《洞悉圣经》“玛利沙”第1条；代上2:42。
+  summary: 犹大人，经希斯伦的儿子迦勒而出，是希伯仑的父亲。因为他的儿子希伯仑有儿子，《洞悉圣经》认为他是一个人，不是那座城。
+  checked_on: '2026-11-27'
+  status: pending

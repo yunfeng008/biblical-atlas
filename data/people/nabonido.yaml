@@ -3,6 +3,8 @@ id: nabonido
 name: Nabonido
 names:
 - name: Nabonido
+  zh:
+    name: 拿波尼度
 date:
   from: -555
   to: -538
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 556-539 a.e.c.
+  zh:
+    text: 公元前556-539年
 summary: Último rey supremo de Babilonia. Pasó años en el oasis de Temá y dejó a Belsasar el gobierno de la capital; tras
   la caída de la ciudad en 539 a.e.c. quedó en manos de Ciro.
 reason: 'Perspicacia «Nabonido»: se cree que reinó unos 17 años (556-539); la Crónica de Nabonido lo pone en Temá y dice
@@ -22,7 +26,19 @@ links:
 - title: 'Perspicacia: «Nabonido»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nabonido/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿波尼度”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E6%B3%A2%E5%B0%BC%E5%BA%A6/
 not_claimed:
 - Que Nabonido estuviera en Babilonia la noche de su caída.
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  name: 拿波尼度
+  not_claimed:
+  - 拿波尼度在巴比伦陷落之夜身在巴比伦。
+  reason: 《洞悉圣经》“拿波尼度”：据认为他统治约17年（公元前556—539年）；《拿波尼度编年史》说他在提玛，又说他回来时被捕。
+  summary: 巴比伦最后的最高统治者。他在提玛绿洲住了几年，把首都的统治交给伯沙撒；公元前539年城陷落后，他落入古列手中。
+  checked_on: '2026-11-27'
+  status: pending

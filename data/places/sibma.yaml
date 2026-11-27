@@ -3,8 +3,13 @@ id: sibma
 name: Sibmá
 names:
 - name: Sibmá
+  zh:
+    name: '西比玛'
 - name: Sebam
   note: Nombre de Nú 32:3; Perspicacia lo toma, al parecer, por otro nombre de Sibmá.
+  zh:
+    name: '西班'
+    note: '民32:3中的名称；《洞悉圣经》似乎将其视为西比玛的另一个名称。'
 type: city
 lat: 31.782365
 lon: 35.761314
@@ -28,11 +33,27 @@ links:
 - title: 'Perspicacia: «Sibmá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sibm%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西比玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%AF%94%E7%8E%9B/'
 - title: 'Perspicacia: «Sebam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sebam/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西班”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%8F%AD/'
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: '民数记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '西比玛'
+  summary: '约旦河东的一座城镇，以色列人从亚摩利人西宏手中夺取，分给流便，流便重建了它。后来它归回摩押，并因葡萄园而闻名。'
+  reason: '《洞悉圣经》“西比玛”和“示班”：位置不明；民32:3、38。OpenBible：仅取该点。'
+  coord_note: '暂定认定（库尔恩基卜什），位于希实本西南偏西约5公里。耶柔米将其定位于更靠近希实本的地方。'
+  checked_on: '2026-11-27'
+  status: pending

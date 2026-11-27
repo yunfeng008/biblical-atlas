@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Josué y antes de que Jefté empezara a juzgar)'
+  zh:
+    text: 约公元前1450–约公元前1173年之间（叙事时间：约书亚死后，耶弗他开始作士师之前）
 narrative_order:
   series: jueces
   order: 8008
@@ -33,5 +35,15 @@ links:
 - title: Jueces 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/8/
   type: bible
+  zh:
+    title: 士师记 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/8/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 毗努伊勒人拒绝给基甸饼
+  summary: 毗努伊勒人的回答和疏割人一样。基甸宣告，等他得胜回来，就要拆毁这城的塔楼。
+  reason: 从俄陀聂起，士师记是按顺序的（《洞悉圣经》“士师记”）：约书亚死后，约公元前1450年（研究3），耶弗他之前，约公元前1173年（《洞悉圣经》“耶弗他”）。
+  checked_on: '2026-11-25'
+  status: pending

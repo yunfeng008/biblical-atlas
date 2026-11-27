@@ -45,33 +45,60 @@ history:
   change: Perspicacia «Josías» y «Carquemis» fechaban la muerte hacia 629 a.e.c.; A6-B, más reciente, pone a su sucesor en
     628, como el estudio 3.
   source: tnm-a6-b
+  zh:
+    change: '《洞悉圣经》“约西亚”和“迦基米施”原来把他的死定在约公元前629年；较新的附录A6-B把他的继承者定在628年，和研究3一样。'
 - date: '2026-09-30'
   change: 'Josías salió a luchar contra Nekó y cayó en Meguidó (2Re 23:29): estaba allí, y present no lo llevaba.'
   source: 2-reyes-23
+  zh:
+    change: '约西亚出去与尼哥交战，在米吉多倒下（王下23:29）：他当时在那里，但原来没有把他列入在场人物。'
 - date: '2026-09-30'
   change: El título lo hacía morir en Meguidó; 2Cr 35:24 dice que murió en Jerusalén, y Perspicacia «Josías» deja abierto
     si en el camino o al llegar.
   source: 2-reyes-23
+  zh:
+    change: '标题原来写他死在米吉多；代下35:24说他死在耶路撒冷，《洞悉圣经》“约西亚”没有定论是在路上还是到了之后。'
 - date: '2026-09-30'
   change: El resumen decía que Josías moría en Meguidó. 2Re 23:29, 30 y 2Cr 35:23, 24 no coinciden en el sitio; se dice solo
     lo que dan los dos.
   source: 2-cronicas-35
+  zh:
+    change: '摘要原来写约西亚死在米吉多。王下23:29、30和代下35:23、24对地点说法不一；只写两处记载都有的内容。'
 - date: '2026-09-30'
   change: 'La razón explica por qué el papel died no lleva lugar: los dos relatos no dan el mismo sitio de la muerte.'
   source: 2-reyes-23
+  zh:
+    change: '原因说明为什么died角色不带地点：两处记载给出的死亡地点不一样。'
 links:
 - title: 'Perspicacia: «Josías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jos%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约西亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E8%A5%BF%E4%BA%9A/'
 - title: 'Perspicacia: «Meguidó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meguid%C3%B3-2/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“米吉多”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%90%89%E5%A4%9A-2/'
 - title: 2 Reyes 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/23/
   type: bible
+  zh:
+    title: '列王纪下 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/23/'
 search: muerte de Josías Meguidó Nekó
 narrative_order:
   series: 2-reyes
   order: 23029
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '约西亚在米吉多受致命重伤'
+  summary: '法老尼哥向幼发拉底河进军，去帮助亚述。约西亚出去在米吉多拦阻他，身受致命重伤；他在回耶路撒冷的路上或到了之后去世，百姓立他的儿子约哈斯为王。'
+  reason: '附录A6-B和研究3把约哈斯的开始定在628年；《洞悉圣经》“约西亚”第1条第9段，以及“米吉多”第8段。died角色没有地点：王下23:29说米吉多，代下35:24说耶路撒冷。'
+  search: '约西亚之死 米吉多 尼哥'
+  checked_on: '2026-11-25'
+  status: pending

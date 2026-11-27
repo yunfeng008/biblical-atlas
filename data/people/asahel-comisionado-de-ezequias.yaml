@@ -3,6 +3,8 @@ id: asahel-comisionado-de-ezequias
 name: Asahel
 names:
 - name: Asahel
+  zh:
+    name: 亚撒黑
 perspicacia: 1200000398#3
 disambiguation: Comisionado de Ezequías (2Cr 31:13). Perspicacia «Asahel», núm. 3; no es el sobrino de David ni el levita
   que Jehosafat mandó a enseñar.
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Asahel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asahel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒黑”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92%E9%BB%91/
 relations:
 - inferred: false
   type: accompanies
@@ -30,6 +35,8 @@ relations:
   reason: '2Cr 31:13: uno de los diez levitas que ayudaban a Conanías con las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:13：在王的命令下，他是十位帮助哥拿尼雅管理奉献的利未人之一。
 - inferred: false
   type: accompanies
   person: simei-hermano-de-conanias
@@ -39,5 +46,15 @@ relations:
   reason: '2Cr 31:12, 13: ayudante de Simeí, el segundo encargado de las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:12、13：在王的命令下，他是第二位奉献管理人示每的助手。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 希西家任命的官员（代下31:13）。《洞悉圣经》“亚撒黑”第3条；不是大卫的外甥，也不是约沙法派去教导的利未人。
+  name: 亚撒黑
+  reason: 《洞悉圣经》“亚撒黑”第3条；代下31:12、13。
+  summary: 利未人，希西家王任命的十个人之一，他们帮助哥拿尼雅和他的兄弟示每看管百姓带到圣殿的东西。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: uziel-hijo-de-heman
 name: Uziel
 names:
 - name: Uziel
+  zh:
+    name: 乌薛
 - name: Azarel
   note: Así se le llama en 1Cr 25:18; Perspicacia «Uziel», núm. 3, y «Azarel», núm. 2, lo dan por el mismo.
+  zh:
+    name: 亚萨烈
+    note: 代上25:18这样称呼他；《洞悉圣经》“乌薛”第3条和“亚萨烈”第2条认为就是同一个人。
 perspicacia: 1200004536#3
 disambiguation: El hijo de Hemán llamado también Azarel (1Cr 25:4, 18); no Uziel hijo de Cohat ni Azarel hijo de Jeroham (Perspicacia
   «Uziel» y «Azarel»).
@@ -18,9 +23,15 @@ links:
 - title: 'Perspicacia: «Uziel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uziel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%96%9B/
 - title: 'Perspicacia: «Azarel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azarel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚萨列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%90%A8%E5%88%97/
 relations:
 - type: kin
   person: heman-hijo-de-joel
@@ -32,6 +43,8 @@ relations:
   reason: 1Cr 25:4, 18 lo cuenta entre los hijos de Hemán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:4、18把他列在希幔的儿子们当中。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -45,3 +58,11 @@ distinct_from:
 - uziel-hijo-de-harhaya
 - azarel-hijo-de-ahzai
 - azarel-musico-de-la-procesion
+
+zh:
+  disambiguation: 希幔的儿子乌薛，也叫亚萨烈（代上25:4、18），不是哥辖的儿子乌薛，也不是耶罗罕的儿子亚萨烈（《洞悉圣经》“乌薛”和“亚萨烈”）。
+  name: 乌薛
+  reason: 《洞悉圣经》“乌薛”第3条；代上25:4、18。
+  summary: 利未乐师，希幔的儿子。以亚萨烈的名字，他抽到第十一签，带领那一组十二人。
+  checked_on: '2026-11-27'
+  status: pending

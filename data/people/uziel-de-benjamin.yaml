@@ -3,6 +3,8 @@ id: uziel-de-benjamin
 name: Uziel
 names:
 - name: Uziel
+  zh:
+    name: 乌薛
 perspicacia: 1200004536#2
 disambiguation: Uziel de Benjamín, de la línea de Bela; no Uziel hijo de Cohat, tío de Moisés, ni los levitas y el simeonita
   de ese nombre.
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Uziel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uziel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%96%9B/
 relations:
 - type: kin
   person: bela-hijo-de-benjamin
@@ -32,5 +37,15 @@ relations:
   reason: 1Cr 7:7 lo pone entre los hijos de Bela; Perspicacia «Uziel» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:7把他列在比拉的儿子们当中；《洞悉圣经》“乌薛”没有说明他是儿子还是后代。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 便雅悯人乌薛，属比拉一系，不是哥辖的儿子乌薛（摩西的叔叔），也不是同名的利未人、西缅人。
+  name: 乌薛
+  reason: 《洞悉圣经》“乌薛”第2条；代上7:6、7。
+  summary: 比拉一系的便雅悯人，是一个家族的首领。
+  checked_on: '2026-11-27'
+  status: pending

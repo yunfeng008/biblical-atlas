@@ -3,6 +3,8 @@ id: mesulam-hijo-de-abihail
 name: Mesulam
 names:
 - name: Mesulam
+  zh:
+    name: 米书兰
 perspicacia: 1200003014#2
 disambiguation: Mesulam hijo de Abihail (1Cr 5:13, 14, 17); no es ninguno de los otros Mesulam que numera Perspicacia «Mesulam».
 distinct_from:
@@ -36,6 +38,9 @@ links:
 - title: 'Perspicacia: «Mesulam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesulam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米书兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E4%B9%A6%E5%85%B0/
 relations:
 - type: kin
   person: abihail-hijo-de-huri
@@ -46,6 +51,8 @@ relations:
   reason: '1Cr 5:13, 14: los siete eran hijos de Abihail.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:13、14：七人都是亚比孩的儿子。
 - type: lived_in
   place: galaad
   inferred: false
@@ -54,6 +61,8 @@ relations:
   reason: 1Cr 5:16 los sitúa en Galaad, en Basán con sus pueblos y en los pastos de Sarón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:16说他们住在基列、巴珊的村庄和沙仑的牧场。
 - type: lived_in
   place: basan
   inferred: false
@@ -62,6 +71,8 @@ relations:
   reason: 1Cr 5:16 los sitúa en Galaad, en Basán con sus pueblos y en los pastos de Sarón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:16说他们住在基列、巴珊的村庄和沙仑的牧场。
 - type: lived_in
   place: saron-de-gad
   inferred: false
@@ -70,5 +81,15 @@ relations:
   reason: 1Cr 5:16 los sitúa en Galaad, en Basán con sus pueblos y en los pastos de Sarón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:16说他们住在基列、巴珊的村庄和沙仑的牧场。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 亚比孩的儿子米书兰（代上5:13、14、17）；不是《洞悉圣经》“米书兰”所列的其他米书兰。
+  name: 米书兰
+  reason: 《洞悉圣经》“米书兰”第2条；代上5:13、14、17。
+  summary: 巴珊的迦得人，是亚比孩的儿子。《洞悉圣经》认为经文把两份记录合并在一起，一份是耶罗波安二世时代的，一份是约坦时代的，两位王并没有同时在位。
+  checked_on: '2026-11-27'
+  status: pending

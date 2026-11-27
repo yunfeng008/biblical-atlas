@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1037 y 1034 a.e.c. (tiempo narrativo: al principio del reinado, antes de empezar el templo)'
+  zh:
+    text: '公元前1037年至公元前1034年之间（叙事时间：作王初期，圣殿开工之前）'
 narrative_order:
   series: 1-reyes
   order: 3004
@@ -36,16 +38,34 @@ links:
 - title: 1 Reyes 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/3/
   type: bible
+  zh:
+    title: '列王纪上 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/3/'
 - title: 'Perspicacia: «Salomón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salom%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“所罗门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%80%E7%BD%97%E9%97%A8/'
 - title: 'Perspicacia: «Gabaón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gaba%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基遍”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E9%81%8D/'
 history:
 - date: '2026-10-13'
   change: El pasaje de Crónicas empieza en 2Cr 1:2, donde Salomón convoca a Israel antes de ir a Gabaón, como ya dice el viaje
     salomon-va-a-gabaon.
   source: 2-cronicas-1
+  zh:
+    change: '历代志的经文从代下1:2开始，那里说所罗门在去基遍之前召集以色列人，正如“所罗门去基遍”那个事件所说。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '耶和华在基遍向所罗门显现'
+  summary: '所罗门在主要的邱坛基遍献了一千祭牲。耶和华在梦中告诉他可以祈求；他求一颗顺服的心来审判，就得到了智慧、财富和荣耀。他回到耶路撒冷，在约柜前献祭。'
+  reason: '王上3:4-15；《洞悉圣经》“所罗门”（“所罗门明智的请求”一节）和“基遍”：在他作王初期。他从公元前1037年作王，圣殿工程在公元前1034年开始（研究3第4、8段）。'
+  checked_on: '2026-11-25'
+  status: pending

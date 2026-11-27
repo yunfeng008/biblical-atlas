@@ -3,6 +3,8 @@ id: ruma
 name: Rumá
 names:
 - name: Rumá
+  zh:
+    name: '鲁玛'
 type: city
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   note: Primera identificación de la ficha Rumah de OpenBible (Horbat Rumah); solo tomamos el punto.
   coord_source: openbible:a0009b3
   coord_url: https://www.openbible.info/geo/ancient/a0009b3/rumah
+  zh:
+    name: '霍尔瓦特鲁马（基尔贝特鲁梅），拿撒勒以北'
+    reason: '《洞悉圣经》“鲁玛”因名称相似而保留此鉴定，但有所保留；该地点位于拿撒勒以北约10公里处。'
+    note: 'OpenBible鲁玛条目（霍尔瓦特鲁玛）的第一个认定；仅取该点。'
 - name: Arumá, cerca de Siquem
   geometry:
     type: point
@@ -40,6 +46,10 @@ candidates:
   note: Punto de OpenBible para Arumá (Khirbet Urmah), el mismo de la ficha arumá; solo tomamos el punto.
   coord_source: openbible:af536fb
   coord_url: https://www.openbible.info/geo/ancient/af536fb/arumah
+  zh:
+    name: '亚鲁玛，示剑附近'
+    reason: '《洞悉圣经》“鲁玛”说，有人将其与士9:41的亚鲁玛联系起来，据信该地在示剑附近。'
+    note: 'OpenBible为亚鲁玛（基尔贝特乌尔玛）的点，与亚鲁玛条目是同一点；仅取该点。'
 summary: Localidad de Pedaya, padre de Zebidá, la madre del rey Jehoiaquim. Su ubicación no se conoce con certeza.
 reason: 'Perspicacia «Rumá»; 2Re 23:36. jw.org solo propone sitios con reservas. OpenBible: solo los puntos.'
 not_claimed:
@@ -52,8 +62,22 @@ links:
 - title: 'Perspicacia: «Rumá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rum%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“鲁玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%B2%81%E7%8E%9B/'
 - title: 2 Reyes 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/23/
   type: bible
+  zh:
+    title: '列王纪下 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/23/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '鲁玛'
+  summary: '比大雅的地方，他是约雅敬王之母西比大的父亲。其位置不能确定。'
+  reason: '《洞悉圣经》“鲁玛”；王下23:36。jw.org只提出有保留的地点。OpenBible：仅取这些点。'
+  not_claimed:
+  - '是士9:41的亚鲁玛：《洞悉圣经》只说有人提出这一说法。'
+  checked_on: '2026-11-27'
+  status: pending

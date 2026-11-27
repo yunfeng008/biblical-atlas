@@ -3,6 +3,8 @@ id: josifias
 name: Josifías
 names:
 - name: Josifías
+  zh:
+    name: 约西斐亚
 perspicacia: '1200002526'
 summary: De la casa paterna de Baní. Su hijo Selomit guio a los de esa casa en el viaje de Esdras de 468 a.e.c.
 reason: Perspicacia «Josifías»; Esd 8:10.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Josifías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Josif%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约细斐亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%BB%86%E6%96%90%E4%BA%9A/
 relations:
 - type: kin
   person: bani-cabeza-de-familia
@@ -29,5 +34,14 @@ relations:
     casa a la del Baní núm. 4, que volvió con Zorobabel.
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约西斐亚”把他算在拉8:10巴尼的父家当中；1987年新世界译本的注释把这个家指向和所罗巴伯一起回来的第4条巴尼。
 checked_on: '2026-10-15'
 status: verified
+
+zh:
+  name: 约西斐亚
+  summary: 巴尼父家的人。他的儿子示罗密在公元前468年以斯拉的旅程中带领那家的人。
+  reason: 《洞悉圣经》“约细斐亚”；拉8:10。
+  checked_on: '2026-11-27'
+  status: pending

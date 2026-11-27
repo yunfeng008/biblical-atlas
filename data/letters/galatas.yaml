@@ -23,6 +23,8 @@ recipients:
   - listra
   - derbe
   - antioquia-de-pisidia
+  zh:
+    text: '加拉太的各群会众（加1:2）；《洞悉圣经》认为他们在省的南部：以哥念、路司得、特庇和彼西底的安提阿。'
 people:
 - bernabe
 - tito
@@ -35,11 +37,15 @@ context_origin:
   sources:
   - tnm-tabla
   - it-galatas
+  zh:
+    summary: '圣经卷目说“哥林多或叙利亚的安提阿”。《洞悉圣经》认为更可能是哥林多，在50–52年一年半的停留期间。'
 context_destination:
   summary: Pablo ya había visitado dos veces las ciudades del sur de Galacia. Unos judaizantes presionaban para
     imponer la circuncisión.
   sources:
   - it-galatas
+  zh:
+    summary: '保罗已两次访问过加拉太南部的城市。一些犹太主义者施压，要求实行割礼。'
 reason: La Tabla y el estudio 3 dan dos lugares posibles y c. 50-52. Guardamos Corinto primero porque Perspicacia
   «Gálatas» lo cree más probable.
 sources:
@@ -52,9 +58,21 @@ links:
 - title: 'Perspicacia: «Gálatas, Carta a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/G%C3%A1latas-Carta-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“加拉太书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E6%8B%89%E5%A4%AA%E4%B9%A6/'
 - title: Gálatas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A1latas/1/
   type: bible
+  zh:
+    title: '加拉太书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8A%A0%E6%8B%89%E5%A4%AA%E4%B9%A6/1/'
 checked_on: '2026-09-28'
 status: verified
 note: 'Dos lugares de escritura posibles: el primero es el preferido; el segundo, la alternativa.'
+zh:
+  book: '加拉太书'
+  reason: '圣经卷目和研究3给出两个可能的地点和约50–52年。我们把哥林多排在前面，因为《洞悉圣经》“加拉太书”认为更可能是那里。'
+  note: '两个可能的写信地点：第一个是首选，第二个是备选。'
+  checked_on: '2026-11-25'
+  status: pending

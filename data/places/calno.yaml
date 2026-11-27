@@ -3,6 +3,8 @@ id: calno
 name: Calnó
 names:
 - name: Calnó
+  zh:
+    name: 迦勒挪
 type: city
 lat: null
 lon: null
@@ -27,6 +29,10 @@ candidates:
     tomamos el punto.
   coord_source: openbible:a7be664
   coord_url: https://www.openbible.info/geo/ancient/a7be664/calneh-2
+  zh:
+    name: 库拉尼，在叙利亚北部（可能是库兰柯伊）
+    reason: 《洞悉圣经》“迦勒挪”：把它和迦基米施一起提到，和亚述铭文中的库拉尼相符，提革拉毘列色三世夺取了它。“迦尼”第2条把它放在阿尔帕德附近，往东南去。
+    note: 库兰村的点，是 OpenBible 一个条目的第二个定点，那个条目把阿摩司的迦勒尼和这个迦勒挪放在一起；我们只取这个点。
 summary: Ciudad que el rey de Asiria, en la profecía de Isaías, pone junto a Carquemis entre las que ya dominaba. Según Perspicacia,
   la mayoría la tiene por la Calné de Amós, en el norte de Siria.
 reason: 'Perspicacia «Calnó»; Is 10:9. Ficha aparte de la Calné de Amós: jw.org solo recoge que la mayoría de los eruditos
@@ -42,11 +48,29 @@ links:
 - title: 'Perspicacia: «Calnó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Caln%C3%B3/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦勒挪”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%8B%92%E6%8C%AA/
 - title: 'Perspicacia: «Calné»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Caln%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%B0%BC/
 - title: Isaías 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/10/
   type: bible
+  zh:
+    title: 以赛亚书 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/10/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 迦勒挪
+  summary: 在以赛亚的预言中，亚述王把它和迦基米施放在一起，说它们都是他已经征服的。按《洞悉圣经》的说法，大多数人认为它是阿摩司说的迦勒尼，在叙利亚北部。
+  reason: 《洞悉圣经》“迦勒挪”；赛10:9。是阿摩司的迦勒尼的单独条目：jw.org 只收录了大多数学者认为迦勒挪是迦勒尼另一种形式的看法。
+  not_claimed:
+  - 肯定是摩6:2的迦勒尼：《洞悉圣经》“迦尼”第2条只认为可能，前提是那个迦勒尼就是库拉尼。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,9 +3,14 @@ id: eleale
 name: Elealé
 names:
 - name: Elealé
+  zh:
+    name: 以利亚利
 - name: el-ʽAl
   modern: true
   note: Promontorio donde Perspicacia suele situar la ciudad, unos 3 km al nordeste de Hesbón.
+  zh:
+    name: 艾勒阿勒
+    note: 《洞悉圣经》通常把这座城放在那处高地，在希实本东北约3公里。
 type: city
 lat: 31.819308
 lon: 35.828315
@@ -27,8 +32,21 @@ links:
 - title: 'Perspicacia: «Elealé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eleal%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利亚利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A%E5%88%A9/
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: 民数记 32（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以利亚利
+  summary: 约旦河东牧场地区的一座城，靠近希实本，流便人重建了它。几个世纪后它属于摩押。
+  reason: 《洞悉圣经》“以利亚利”：人们通常把它放在艾勒阿勒，在希实本东北约3公里；民32:3、37。OpenBible：只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

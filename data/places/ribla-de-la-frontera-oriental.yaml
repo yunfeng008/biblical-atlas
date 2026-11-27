@@ -4,6 +4,9 @@ name: Riblá
 names:
 - name: Riblá
   note: La que está al este de Ain; no es la Riblá de la tierra de Hamat (Perspicacia «Ain», núm. 1).
+  zh:
+    name: '利比拉'
+    note: '位于亚因东边的那个；不是哈马地的利比拉（《洞悉圣经》“亚因”第1条）。'
 type: city
 lat: null
 lon: null
@@ -25,6 +28,10 @@ candidates:
   reason: Perspicacia no la identifica; el texto la pone al este de Ain, que estaba al norte del mar de Kinéret.
   coord_source: calculation
   note: 'Centro: unos 20 km al este del centro de la zona de Ain. Radio nuestro.'
+  zh:
+    name: '亚因以东，基尼烈海以北'
+    reason: '《洞悉圣经》未确认其位置；经文将其放在亚因以东，亚因位于基尼烈海以北。'
+    note: '中心：艾因地区中心以东约20公里处。半径是我们定的。'
 summary: Lugar sin identificar del límite este de la tierra de Canaán, al este de Ain. No es la Riblá de la tierra de Hamat,
   junto al Orontes.
 reason: Perspicacia «Riblá», núm. 1, y «Ain», núm. 1; Nú 34:11.
@@ -36,8 +43,20 @@ links:
 - title: 'Perspicacia: «Riblá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ribl%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利比拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%AF%94%E6%8B%89/'
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: '民数记 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '利比拉'
+  summary: '迦南地东界一个未确定的地点，在亚因以东。它不是哈马地境内、靠近奥龙特斯的利比拉。'
+  reason: '《洞悉圣经》“利比拉”第1条，以及“亚因”第1条；民34:11。'
+  checked_on: '2026-11-27'
+  status: pending

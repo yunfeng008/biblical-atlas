@@ -3,6 +3,8 @@ id: leca
 name: Lecá
 names:
 - name: Lecá
+  zh:
+    name: 利迦
 perspicacia: '1200002709'
 summary: Probablemente un descendiente de Judá por Er, hijo de Selá; hay quien cree que Lecá era una población.
 reason: Perspicacia «Lecá»; 1Cr 4:21.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Lecá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lec%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“勒迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8B%92%E8%BF%A6/
 relations:
 - type: kin
   person: er-hijo-de-sela
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 4:21: Er, el padre de Lecá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:21：珥是利迦的父亲。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 利迦
+  summary: 很可能是犹大的后代，经示拉的儿子珥传下来；有人认为利迦是一个地方。
+  reason: 《洞悉圣经》“勒迦”；代上4:21。
+  checked_on: '2026-11-27'
+  status: pending

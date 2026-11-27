@@ -3,6 +3,8 @@ id: maaz
 name: Maaz
 names:
 - name: Maaz
+  zh:
+    name: 玛斯
 perspicacia: '1200002813'
 summary: Judaíta, primer hijo de Ram, que a su vez era el mayor de los hijos de Jerahmeel.
 reason: Perspicacia «Maaz»; 1Cr 2:27.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Maaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maaz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%96%AF/
 relations:
 - type: kin
   person: ram-hijo-de-jerahmeel
@@ -23,5 +28,14 @@ relations:
   reason: '1Cr 2:27: hijo de Ram, el primogénito de Jerahmeel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:27：兰的儿子，耶拉篾的长子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛斯
+  reason: 《洞悉圣经》“玛斯”；代上2:27。
+  summary: 犹大人，兰的长子；兰又是耶拉篾的长子。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: ada-esposa-de-lamec
 name: Adá
 names:
 - name: Adá
+  zh:
+    name: 亚大
 disambiguation: Adá esposa de Lamec, de la línea de Caín; no Adá la hitita, esposa de Esaú.
 perspicacia: 1200000086#1
 summary: Primera de las dos esposas de Lamec, de la línea de Caín. Tuvo con él a Jabal, iniciador de la cría de ganado en
@@ -15,10 +17,24 @@ links:
 - title: 'Perspicacia: «Adá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ad%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚黛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E9%BB%9B/
 - title: Génesis 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/4/
   type: bible
+  zh:
+    title: 创世记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/4/
 checked_on: '2026-10-02'
 status: verified
 distinct_from:
 - ada-hija-de-elon
+
+zh:
+  disambiguation: 拉麦的妻子亚大，属该隐一脉；不是赫人亚大，以扫的妻子。
+  name: 亚大
+  reason: 《洞悉圣经》“亚大”第1条；创4:19-23。
+  summary: 拉麦的两个妻子中的第一个，属该隐一脉。她和拉麦生了雅八（住帐篷牧养牲畜的始祖）和犹八（音乐的始祖）。
+  checked_on: '2026-11-27'
+  status: pending

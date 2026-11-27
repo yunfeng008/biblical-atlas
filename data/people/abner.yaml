@@ -3,6 +3,8 @@ id: abner
 name: Abner
 names:
 - name: Abner
+  zh:
+    name: 押尼珥
 perspicacia: '1200000057'
 summary: Benjamita, hijo de Ner y tío de Saúl, jefe de su ejército. Muerto Saúl, hizo rey a Is-Bóset en Mahanaim; más tarde
   pactó con David, y Joab lo mató en Hebrón.
@@ -22,12 +24,21 @@ links:
 - title: 'Perspicacia: «Abner»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abner/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“押尼珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E5%B0%BC%E7%8F%A5/
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: 撒母耳记上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/
 - title: 1 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记上 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/17/
 relations:
 - type: kin
   person: ner
@@ -44,6 +55,8 @@ relations:
   reason: '1Sa 14:50, 51: Abner hijo de Ner.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上14:50、51：押尼珥是尼珥的儿子。
 - type: tie
   person: saul
   word: master
@@ -57,6 +70,8 @@ relations:
   reason: '1Sa 14:50: era el jefe del ejército de Saúl.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上14:50：他是扫罗军队的元帅。
 - type: tie
   person: is-boset
   word: master
@@ -68,6 +83,8 @@ relations:
   reason: '2Sa 2:8, 12: lo hace rey y sale a Gabaón con sus siervos. Perspicacia «Joab», núm. 2, dice que mandaba sus fuerzas.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下2:8、12：他立伊施波设为王，带他的仆人去基遍。《洞悉圣经》“约押”第2条说他指挥伊施波设的军队。
 - type: tie
   person: david
   word: ally
@@ -79,6 +96,8 @@ relations:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: al final de los dos años de reinado de Is-Bóset)'
+    zh:
+      text: 约公元前1077-1075年（叙事时间：伊施波设两年统治的末期）
   inferred: false
   sources:
   - 2-samuel-3
@@ -89,6 +108,8 @@ relations:
     Fecha como su muerte («David», párr. 20).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下3:12、13、21：押尼珥向大卫提议立约，大卫接受了；《洞悉圣经》“押尼珥”说他投到大卫一边。年代与他的死相同（“大卫”第20段）。
 - type: died_in
   place: hebron
   inferred: false
@@ -98,12 +119,25 @@ relations:
   reason: '2Sa 3:27, 32: Joab lo mata en la puerta de Hebrón, donde lo entierran.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下3:27、32：约押在希伯仑城门口杀了他，他就葬在那里。
 history:
 - date: '2026-09-29'
   change: Is-bóset pasa a Is-Bóset, la grafía de la TNM en 2Sa 2:8-12.
   source: 2-samuel-2
+  zh:
+    change: 伊施波设改用新世界译本在撒下2:8-12的拼法 Is-Bóset。
 - date: '2026-09-29'
   change: 'Se dice dónde lo mató Joab: en Hebrón (2Sa 3:27).'
   source: 2-samuel-3
+  zh:
+    change: 写明约押杀他的地点：在希伯仑（撒下3:27）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 押尼珥
+  reason: 《洞悉圣经》“押尼珥”第1至4段；撒上14:50、51。
+  summary: 便雅悯人，尼珥的儿子、扫罗的叔叔，扫罗军队的元帅。扫罗死后，他在玛哈念立伊施波设为王；后来和大卫立约，约押在希伯仑杀了他。
+  checked_on: '2026-11-27'
+  status: pending

@@ -2,6 +2,8 @@
 id: segundo-mensaje-de-ageo
 title: Ageo anuncia que la gloria del templo será mayor
 date:
+  zh:
+    text: '公元前520年提斯利月21日'
   from: -519
   to: -519
   precision: day
@@ -37,8 +39,21 @@ links:
 - title: 'Perspicacia: «Ageo, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ageo-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈该书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%AF%A5%E4%B9%A6/'
 - title: Ageo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ageo/2/
   type: bible
+  zh:
+    title: '哈该书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%88%E8%AF%A5%E4%B9%A6/2/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '哈该宣告圣殿的荣耀将更大'
+  summary: '对那些认为新殿比起所罗门的殿算不了什么的人，耶和华吩咐他们要壮胆做工：他要震动列国，使他的殿充满荣耀，比先前的殿更荣耀。'
+  reason: '《洞悉圣经》“哈该，书”关于信息年份和地点；“耶书亚”第4条，以及《圣经全部是受上帝感示的，都是有益的》第10段。该2:1给出公元前520年七月（提斯利月）二十一日。'
+  checked_on: '2026-11-25'
+  status: pending

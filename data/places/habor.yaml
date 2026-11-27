@@ -3,6 +3,8 @@ id: habor
 name: Habor
 names:
 - name: Habor
+  zh:
+    name: '哈博'
 type: region
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   note: Punto de OpenBible para el río Jabur; solo tomamos el punto.
   coord_source: openbible:af19252
   coord_url: https://www.openbible.info/geo/ancient/af19252/habor
+  zh:
+    name: '哈布尔河，幼发拉底河的支流'
+    reason: '《洞悉圣经》提到，有人读作“哈博，歌散河”，把它当作哈布尔河，它流经土耳其东南部和叙利亚东北部。'
+    note: 'OpenBible 的哈布尔河点；我们只取这个点。'
 - name: Abhar, en el noroeste de Irán
   geometry:
     type: zone
@@ -40,6 +46,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: Teherán (35,69 N; 51,39 E) desplazado 210 km al oeste (2,32 grados de longitud). «Al O.» es aproximado: un
     rumbo desviado 25 grados mueve el punto unos 90 km, así que el radio es de 100 km.'
+  zh:
+    name: '阿布哈尔，在伊朗西北部'
+    reason: '《洞悉圣经》提到，有学者把它和阿布哈尔联系起来，那是伊朗西北部奎泽尔·乌赞河边的一个地方，在德黑兰以西210公里。'
+    note: '中心：德黑兰（北纬35.69度，东经51.39度）向西移210公里（经度2.32度）。“向西”只是约数：方向偏25度会让点移动约90公里，所以半径是100公里。'
 summary: Ciudad o distrito junto al río Gozán adonde los asirios llevaron a israelitas del reino del norte. Perspicacia recoge
   dos propuestas de sitio y no elige.
 reason: Perspicacia «Habor» y «Gozán»; 2Re 17:6 y 18:11. La TNM lee «Habor, junto al río Gozán», de acuerdo con 1Cr 5:26.
@@ -54,5 +64,14 @@ links:
 - title: 'Perspicacia: «Habor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Habor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈博”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%8D%9A/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '哈博'
+  summary: '歌散河边的一座城或地区，亚述人把北国以色列人掳到那里。《洞悉圣经》提到两个选址建议，没有选定。'
+  reason: '《洞悉圣经》“哈博”和“歌散”；王下17:6和18:11。新世界译本读作“哈博，歌散河边”，与代上5:26一致。'
+  checked_on: '2026-11-25'
+  status: pending

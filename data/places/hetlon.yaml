@@ -3,6 +3,8 @@ id: hetlon
 name: Hetlón
 names:
 - name: Hetlón
+  zh:
+    name: '希特伦'
 type: city
 lat: 34.60306
 lon: 36.13361
@@ -23,8 +25,21 @@ links:
 - title: 'Perspicacia: «Hetlón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hetl%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希特伦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E7%89%B9%E4%BC%A6/'
 - title: Ezequiel 47 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/47/
   type: bible
+  zh:
+    title: '以西结书 47（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/47/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '希特伦'
+  summary: '以西结看见分地时北界上的一处地方：边界从大海出发，经过希特伦路。有人把它放在海特拉，在的黎波里东北。'
+  reason: '《洞悉圣经》“希特伦”；结47:15；48:1。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 在海特拉的点，在黎巴嫩的黎波里东北约35公里：按《洞悉圣经》，一些学者建议的地方。'
+  checked_on: '2026-11-25'
+  status: pending

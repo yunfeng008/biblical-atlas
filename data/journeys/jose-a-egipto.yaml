@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1750 a.e.c.
+  zh:
+    text: '公元前1750年'
 companions: []
 summary: Jacob manda a José, de 17 años, a ver cómo están sus hermanos. No los halla en Siquem y los encuentra en Dotán, donde
   lo venden a una caravana que baja de Galaad; en Egipto lo compra Potifar.
@@ -44,6 +46,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1750 a.e.c.
+    zh:
+      text: '公元前1750年'
   note: Sale del valle de Hebrón.
   reason: Gé 37:14 hace salir a José del valle de Hebrón rumbo a Siquem. Fecha del suceso «Sus hermanos venden a José en Dotán».
   sources:
@@ -52,6 +56,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他从希伯仑谷出发。'
+    reason: '创37:14说约瑟从希伯仑谷出发，往示剑去。日期见“他的哥哥们在多坍卖了约瑟”事件。'
 - order: 2
   place: siquem
   reference: Gé 37:14-17
@@ -63,6 +70,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1750 a.e.c.
+    zh:
+      text: '公元前1750年'
   note: Un hombre lo encuentra perdido por el campo y le dice adónde fueron.
   reason: Gé 37:14-17 lo hace llegar a Siquem sin hallar a sus hermanos. Misma fecha.
   sources:
@@ -71,6 +80,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '有一个人在田野里遇见迷路的他，告诉他哥哥们去了哪里。'
+    reason: '创37:14-17说他到了示剑，却没有找到哥哥们。日期相同。'
 - order: 3
   place: dotan
   reference: Gé 37:17-28
@@ -82,6 +94,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1750 a.e.c.
+    zh:
+      text: '公元前1750年'
   note: Lo echan en una cisterna vacía y lo venden por 20 piezas de plata. Perspicacia pone Dotán a unos 100 km de Hebrón.
   reason: Gé 37:17 dice que los halló en Dotán, y allí lo venden. Fecha del suceso «Sus hermanos venden a José en Dotán».
   sources:
@@ -91,6 +105,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们把他丢进空井里，又以二十块银子把他卖了。《洞悉圣经》说多坍离希伯仑约100公里。'
+    reason: '创37:17说他在多坍找到了他们，他们就在那里卖了他。日期见“他的哥哥们在多坍卖了约瑟”事件。'
 - order: 4
   place: egipto
   reference: Gé 37:28, 36; 39:1
@@ -102,6 +119,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1750 a.e.c.
+    zh:
+      text: '公元前1750年'
   note: Lo compra Potifar, jefe de la guardia del faraón.
   reason: Gé 37:36 y 39:1 lo llevan a Egipto y a casa de Potifar. El suceso «José, esclavo en casa de Potifar» hace llegar
     a José en 1750 a.e.c.
@@ -114,3 +133,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '法老护卫长波提乏买了他。'
+    reason: '创37:36和39:1说他到了埃及，进了波提乏的家。“约瑟在波提乏家为奴”事件说约瑟在公元前1750年到达。'
+zh:
+  name: '约瑟从希伯仑到埃及'
+  summary: '雅各派17岁的约瑟去看哥哥们好不好。他在示剑没找到他们，在多坍找到了他们，他们把他卖给从基列下来的商队；到了埃及，波提乏买了他。'
+  reason: '创37:12-28记述了路线和被卖的经过，创37:36和39:1记述他到了埃及。研究3把被卖的日期定在公元前1750年，那时约瑟17岁（创37:2）。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: acabado el reparto desde Siló y en vida de Josué)'
+  zh:
+    text: '公元前1467年至公元前1450年之间（叙事时间：从示罗分完地之后，约书亚还在世时）'
 narrative_order:
   series: josue
   order: 22009
@@ -31,5 +33,15 @@ links:
 - title: Josué 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/22/
   type: bible
+  zh:
+    title: '约书亚记 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/22/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约旦河东的支派在约旦河边筑了一座坛'
+  summary: '在去基列的路上，流便人、迦得人和玛拿西半个支派在约旦河边、迦南那一侧筑了一座大坛。其余的以色列人听说后，聚集在示罗，要去攻打他们。'
+  reason: '书22:9-12；《洞悉圣经》“示罗”第8段，和“祭坛”，“其他祭坛”一节：以色列只能有一座坛，在耶和华选择的地方。日期：全面征服（公元前1467年）之后、约书亚去世（约公元前1450年，研究3）之前。'
+  checked_on: '2026-11-25'
+  status: pending

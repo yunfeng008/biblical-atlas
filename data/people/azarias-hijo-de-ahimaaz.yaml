@@ -3,6 +3,8 @@ id: azarias-hijo-de-ahimaaz
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#3
 disambiguation: Azarías hijo de Ahimáaz (1Cr 6:9); no es ninguno de los otros Azarías que numera Perspicacia «Azarías».
 distinct_from:
@@ -42,6 +44,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: kin
   person: ahimaaz-hijo-de-sadoc
@@ -52,5 +57,15 @@ relations:
   reason: 1Cr 6:9 lo da como hijo de Ahimáaz.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:9说他是亚希玛斯的儿子。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 亚希玛斯的儿子亚撒利雅（代上6:9）；不是《洞悉圣经》“亚撒利雅”编号的其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第3条；代上6:9。
+  summary: 以利亚撒一系的祭司，亚希玛斯的儿子、撒督的孙子，约哈难的父亲。
+  checked_on: '2026-11-27'
+  status: pending

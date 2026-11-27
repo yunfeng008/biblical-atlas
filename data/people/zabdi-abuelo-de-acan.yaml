@@ -3,6 +3,8 @@ id: zabdi-abuelo-de-acan
 name: Zabdí
 names:
 - name: Zabdí
+  zh:
+    name: 撒底
 perspicacia: 1200004646#1
 disambiguation: Zabdí de Judá, abuelo de Acán; no el cabeza benjamita de Jerusalén, el encargado del vino de David ni el levita
   antepasado de Matanías.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Zabdí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zabd%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒第”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%AC%AC/
 - title: Josué 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/7/
   type: bible
+  zh:
+    title: 约书亚记 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/7/
 relations:
 - type: kin
   person: zerah-hijo-de-juda
@@ -32,9 +40,19 @@ relations:
     de Judá, así que lo leemos como descendiente, no como hijo.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书7:1、18称他为谢拉的儿子。《洞悉圣经》“谢拉”第3条说，亚干后来出自犹大的这个家族，所以我们把他理解为后代，不是儿子。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - zabdi-descendiente-de-simei
 - zabdi-el-sifmita
 - zicri-hijo-de-asaf
+
+zh:
+  disambiguation: 犹大人撒底，亚干的祖父，不是耶路撒冷的便雅悯首领、大卫的酒政，也不是利未人玛他尼的先祖。
+  name: 撒底
+  reason: 《洞悉圣经》“撒底”第1条；书7:1、17、18。《洞悉圣经》没有给出他父亲的名字。
+  summary: 谢拉家族的犹大人，亚干的祖父。约书亚抽签找出偷盗的罪人时，签落在了他的家里。
+  checked_on: '2026-11-27'
+  status: pending

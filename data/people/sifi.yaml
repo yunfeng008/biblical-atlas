@@ -3,6 +3,8 @@ id: sifi
 name: Sifí
 names:
 - name: Sifí
+  zh:
+    name: 示非
 perspicacia: '1200004064'
 summary: Simeonita, hijo de Alón y padre de Zizá, jefe de los días de Ezequías.
 reason: Perspicacia «Sifí»; 1Cr 4:34-37.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Sifí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sif%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示非”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E9%9D%9E/
 relations:
 - type: kin
   person: alon
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 4:37: Sifí hijo de Alón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:37：亚伦的儿子示非。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 示非
+  reason: 《洞悉圣经》“示非”；代上4:34-37。
+  summary: 西缅人，亚伦的儿子，西撒的父亲，西撒是希西家时代的首领之一。
+  checked_on: '2026-11-27'
+  status: pending

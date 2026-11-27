@@ -3,6 +3,8 @@ id: ebed-melec
 name: Ébed-Mélec
 names:
 - name: Ébed-Mélec
+  zh:
+    name: 以伯米勒
 perspicacia: '1200001247'
 summary: Eunuco etíope al servicio del palacio de Sedequías. Cuando los príncipes dejaron a Jeremías en una cisterna para
   que muriera, habló en favor suyo ante el rey y lo sacó con 30 hombres.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Ébed-mélec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89bed-m%C3%A9lec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以伯米勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E4%BC%AF%E7%B1%B3%E5%8B%92/
 - title: Jeremías 38 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/38/
   type: bible
+  zh:
+    title: 耶利米书 38（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/38/
 relations:
 - type: tie
   person: sedequias
@@ -31,6 +39,8 @@ relations:
     en la casa de Sedequías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶38:7—9：王宫的太监，称王为“我的主，我的王”；《洞悉圣经》“以伯米勒”把他放在西底家的家中。
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -40,6 +50,8 @@ relations:
   reason: 'Jer 38:7, 8: servía en la casa del rey, en Jerusalén, de donde sale para hablar con él.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶38:7、8：他在耶路撒冷的王宫任职，出来找王说话。
 - type: born_in
   place: etiopia
   inferred: true
@@ -50,5 +62,14 @@ relations:
     del gentilicio, como en Naamá la ammonita.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶38:7称他为埃塞俄比亚人以伯米勒，《洞悉圣经》“以伯米勒”称他为埃塞俄比亚的太监；他生在埃塞俄比亚是从这个称呼推断的，就像亚扪人拿玛一样。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以伯米勒
+  reason: 《洞悉圣经》“以伯米勒”；耶38:7—13。
+  summary: 埃塞俄比亚的太监，在西底家王宫任职。王侯们把耶利米丢进蓄水池让他死时，他在王面前为他说话，带了30个人把他救出来。
+  checked_on: '2026-11-27'
+  status: pending

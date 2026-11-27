@@ -3,6 +3,8 @@ id: sema-hijo-de-hebron
 name: Sema
 names:
 - name: Sema
+  zh:
+    name: 示玛
 perspicacia: 1200003998#1
 summary: Judaíta de la rama de Caleb. Su padre fue Hebrón y su hijo, Raham.
 reason: Perspicacia «Sema», núm. 1; 1Cr 2:43, 44.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Sema»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sema/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B/
 relations:
 - type: kin
   person: hebron-hijo-de-maresa
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:43: hijo de Hebrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:43：希伯仑的儿子。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: Sema, hijo de Hebrón en la línea de Caleb; no el rubenita hijo de Joel ni el benjamita hijo de Elpaal.
@@ -30,3 +37,11 @@ distinct_from:
 - sema-hijo-de-elpaal
 - sema-hijo-de-joel
 - sema-junto-a-esdras
+
+zh:
+  disambiguation: 迦勒一脉希伯仑的儿子示玛；不是流便人约珥的儿子示玛，也不是便雅悯人以利巴力的儿子示玛。
+  name: 示玛
+  reason: 《洞悉圣经》“示玛”第1条；代上2:43、44。
+  summary: 迦勒一脉的犹大人。他父亲是希伯仑，儿子是拉罕。
+  checked_on: '2026-11-27'
+  status: pending

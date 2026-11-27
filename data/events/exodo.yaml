@@ -75,28 +75,49 @@ links:
 - title: 'Perspicacia: «Éxodo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89xodo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“出埃及”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%87%BA%E5%9F%83%E5%8F%8A/'
 search: éxodo 1513
 history:
 - date: '2026-09-29'
   change: 'Quedan los versículos de Éxodo sobre la salida. La décima plaga y el paso del mar Rojo son escenas distintas: decima-plaga-mueren-los-primogenitos
     e israel-cruza-el-mar-rojo.'
   source: exodo-12
+  zh:
+    change: '只保留关于出埃及的经文。第十灾和过红海是不同的场景：decima-plaga-mueren-los-primogenitos 和 israel-cruza-el-mar-rojo。'
 - date: '2026-09-29'
   change: El resumen deja el paso del mar Rojo, que ahora es israel-cruza-el-mar-rojo; el fin de los 400 años de aflicción
     lo une el estudio 3 a esa liberación.
   source: exodo-14
+  zh:
+    change: '摘要不再提过红海，那现在是 israel-cruza-el-mar-rojo；研究3把400年受苦的结束与这次解放联系起来。'
 - date: '2026-09-29'
   change: La salida parte de Ramesés hacia Sucot (Éx 12:37). El sitio del paso del mar va con israel-cruza-el-mar-rojo.
   source: exodo-12
+  zh:
+    change: '出埃及从兰塞出发往疏割去（出12:37）。过红海的地点归 israel-cruza-el-mar-rojo。'
 - date: '2026-09-29'
   change: Los versículos de Salmos sobre el mar, las plagas y los primogénitos pasan a israel-cruza-el-mar-rojo y a los sucesos
     de cada plaga; aquí quedan los de la salida.
   source: exodo-12
+  zh:
+    change: '关于海、灾和长子的诗篇经文移到 israel-cruza-el-mar-rojo 和各灾的事件里；这里只保留关于出埃及的经文。'
 - date: '2026-09-30'
   change: Se quita el pasaje «Nú 33:3-5», que estaba repetido en la lista.
   source: numeros-33
+  zh:
+    change: '删去重复列出的经文“民33:3-5”。'
 narrative_order:
   series: exodo
   order: 12031
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '出埃及'
+  summary: '第十灾之后，法老放以色列人走。百姓带着牲畜和埃及人给的东西，从兰塞出发往疏割去。那一天，满了从亚伯拉罕算起的430年。'
+  reason: '《洞悉圣经》“约”把公元前1513年尼散月14日定为解放的日子；研究3（第8至10段）用王上6:1核对这个年份。'
+  search: '出埃及 1513'
+  checked_on: '2026-11-25'
+  status: pending

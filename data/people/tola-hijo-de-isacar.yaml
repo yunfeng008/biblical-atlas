@@ -3,6 +3,8 @@ id: tola-hijo-de-isacar
 name: Tolá
 names:
 - name: Tolá
+  zh:
+    name: 陀拉
 perspicacia: 1200004444#1
 disambiguation: Tolá hijo de Isacar; no el juez de Israel hijo de Pua.
 summary: Primer hijo de Isacar. Fue a Egipto con la casa de Jacob en 1728 a.e.c., y sus hijos y nietos formaron las familias
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Tolá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tol%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“陀拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%99%80%E6%8B%89/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: isacar-hijo-de-jacob
@@ -33,6 +41,8 @@ relations:
   reason: 'Gé 46:13: aparece entre los hijos de Isacar.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创46:13：他列在以萨迦的儿子们当中。
 - type: lived_in
   place: egipto
   inferred: false
@@ -41,11 +51,23 @@ relations:
   reason: 'Gé 46:8, 26, 27: figura en la lista de la casa de Jacob que se instaló en Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他列在雅各一家下埃及定居的名单中。
 history:
 - date: '2026-09-29'
   change: El padre del juez Tolá se escribe Pua en la TNM (Jue 10:1); Puá es la grafía de Perspicacia.
   source: jueces-10
+  zh:
+    change: 士师陀拉的父亲在新世界译本中写作普瓦（士10:1）；普瓦是《洞悉圣经》的拼法。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - tola-hijo-de-pua
+
+zh:
+  disambiguation: 以萨迦的儿子陀拉，不是普瓦的儿子、以色列的士师陀拉。
+  name: 陀拉
+  reason: 《洞悉圣经》“陀拉”第1条；创46:13。
+  summary: 以萨迦的长子。公元前1728年，他随雅各一家去了埃及，他的儿子们和孙子们组成了陀拉家族。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: sintique
 name: Síntique
 names:
 - name: Síntique
+  zh:
+    name: '循都基'
 date:
   from: 60
   to: 61
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 60-61 e.c. (fecha de Filipenses)
+  zh:
+    text: '约公元60–61年（腓立比书的写作时间）'
 summary: Cristiana de Filipos a la que Pablo, con Evodia, exhorta a tener la misma forma de pensar en el Señor.
 reason: Perspicacia «Síntique»; Flp 4:2, 3. La fecha es la de Filipenses, hacia 60-61 según la Tabla de los libros.
 sources:
@@ -21,12 +25,24 @@ links:
 - title: 'Perspicacia: «Síntique»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%ADntique/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“循都基”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BE%AA%E9%83%BD%E5%9F%BA/'
 - title: Filipenses 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/filipenses/4/
   type: bible
+  zh:
+    title: '腓立比书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%85%93%E7%AB%8B%E6%AF%94%E4%B9%A6/4/'
 perspicacia: '1200004283'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '循都基'
+  summary: '腓立比的基督徒，保罗和友阿爹一起劝她，要在主里同心。'
+  reason: '《洞悉圣经》“循都基”；腓4:2、3。日期是腓立比书的写作时间，按圣经卷目约在60–61年。'
+  checked_on: '2026-11-25'
+  status: pending
 relations:
 - type: lived_in
   place: filipos
@@ -37,6 +53,8 @@ relations:
   reason: Perspicacia la llama cristiana filipense.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》称她为腓立比的基督徒。'
 - type: accompanies
   person: pablo
   word: fellow_worker
@@ -47,6 +65,8 @@ relations:
   reason: 'Flp 4:3: se esforzó con Pablo a favor de las buenas noticias. Perspicacia «Síntique» no dice dónde ni cuándo.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '腓4:3：她和保罗一起为好消息努力。《洞悉圣经》“循都基”没有说在哪里、什么时候。'
 - type: accompanies
   person: clemente
   word: fellow_worker
@@ -56,3 +76,5 @@ relations:
   reason: 'Flp 4:3: Síntique se esforzó por las buenas noticias junto a Pablo y también junto a Clemente.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '腓4:3：循都基和保罗一起，也和革利免一起，为好消息努力。'

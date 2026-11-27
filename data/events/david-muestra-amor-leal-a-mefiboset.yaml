@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: David ya reina en Jerusalén)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：大卫已在耶路撒冷作王）'
 narrative_order:
   series: 2-samuel
   order: 9001
@@ -40,5 +42,15 @@ links:
 - title: 2 Samuel 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/9/
   type: bible
+  zh:
+    title: '撒母耳记下 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/9/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫向米非波设表示忠贞之爱'
+  summary: '大卫寻找扫罗家还有没有活着的人。洗巴提到米非波设住在罗底巴。王把扫罗的田地还给他，派洗巴耕种，让他常与王同席吃饭。'
+  reason: '撒下9:13把这事放在耶路撒冷，在王的席上。日期：公元前1070年之后，大卫已在耶路撒冷作王，到撒母耳记下写成之前，约公元前1040年（研究3）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

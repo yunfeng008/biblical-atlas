@@ -3,6 +3,8 @@ id: malco
 name: Malco
 names:
 - name: Malco
+  zh:
+    name: '马勒古'
 summary: Esclavo del sumo sacerdote. En Getsemaní, Pedro, espada en mano, le cortó la oreja derecha, y Jesús se
   la curó.
 reason: Perspicacia «Malco» (párr. 2); Jn 18:10 da su nombre y Lu 22:50, 51, la curación.
@@ -16,10 +18,23 @@ links:
 - title: 'Perspicacia: «Malco»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Malco/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“马勒古”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%A9%AC%E5%8B%92%E5%8F%A4/'
 - title: Juan 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/18/
   type: bible
+  zh:
+    title: '约翰福音 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/18/'
 search: Malco
 perspicacia: '1200002869'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '马勒古'
+  search: '马勒古'
+  summary: '大祭司的奴隶。在客西马尼，彼得拔剑砍掉了他的右耳，耶稣把他的耳朵治好了。'
+  reason: '《洞悉圣经》“马勒古”（第2段）；约18:10提到他的名字，路22:50、51讲了医治的事。'
+  checked_on: '2026-11-25'
+  status: pending

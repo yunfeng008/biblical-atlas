@@ -3,6 +3,8 @@ id: semed
 name: Sémed
 names:
 - name: Sémed
+  zh:
+    name: 示麦
 perspicacia: '1200004003'
 summary: Benjamita de la casa de Elpaal y cabeza de una casa de antepasados. Se le atribuye la construcción de Onó y de Lod
   con sus pueblos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Sémed»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%A9med/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙麦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E9%BA%A6/
 relations:
 - type: kin
   person: elpaal
@@ -25,5 +30,14 @@ relations:
   reason: 1Cr 8:12 lo pone entre los hijos de Elpaal; Perspicacia «Sémed» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:12把他列在以利巴力的儿子当中；《洞悉圣经》“示麦”没有说清他是儿子还是后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 示麦
+  reason: 《洞悉圣经》“示麦”；代上8:1、12、13。
+  summary: 以利巴力家的便雅悯人，一家之长。据说他建造了阿挪和罗德及其所属的村庄。
+  checked_on: '2026-11-27'
+  status: pending

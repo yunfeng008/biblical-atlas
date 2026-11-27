@@ -3,6 +3,8 @@ id: jeiel-descendiente-de-adonicam
 name: Jeiel
 names:
 - name: Jeiel
+  zh:
+    name: 耶利
 perspicacia: 1200002406#9
 disambiguation: El descendiente de Adonicam que volvió con Esdras (Esd 8:13), núm. 9 de Perspicacia; no los otros Jeiel que
   numera.
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Jeiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9/
 relations:
 - type: kin
   person: adonicam
@@ -38,6 +43,8 @@ relations:
   reason: 'Esd 8:13: de los hijos de Adonicam.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:13：属亚多尼干的子孙。
 - type: accompanies
   person: esdras
   date:
@@ -48,6 +55,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -55,5 +64,15 @@ relations:
   reason: 'Esd 8:1, 13: subió con Esdras con Elifélet, Semaya y 60 varones.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:1、13：与以斯拉一同上去，同行的有以利法列、示玛雅和60名男子。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶利
+  disambiguation: 与以斯拉一同归回的亚多尼干的子孙（拉8:13），即《洞悉圣经》第9条；不是所列的其他耶利。
+  summary: 亚多尼干的后裔。在公元前468年以斯拉的归回中，他与以利法列和示玛雅率领该家族60名男子。
+  reason: 《洞悉圣经》“耶利”第9条；拉8:1、13。
+  checked_on: '2026-11-27'
+  status: pending

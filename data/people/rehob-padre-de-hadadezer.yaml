@@ -3,6 +3,8 @@ id: rehob-padre-de-hadadezer
 name: Rehob
 names:
 - name: Rehob
+  zh:
+    name: '利合'
 perspicacia: 1200003679#1
 disambiguation: El padre del rey Hadadézer de Zobá; no el levita que selló el pacto en días de Nehemías, ni las ciudades llamadas
   Rehob.
@@ -15,10 +17,23 @@ links:
 - title: 'Perspicacia: «Rehob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rehob/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利合”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E5%90%88/'
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: '撒母耳记下 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/撒母耳记下/8/'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - rehob-levita-firmante
+zh:
+  name: '利合'
+  disambiguation: '琐巴王哈大底谢的父亲；不是尼希米日子盖章确认誓约的利未人，也不是名为利合的各城。'
+  summary: '哈大底谢的父亲；哈大底谢是琐巴的亚兰王，被大卫击败。关于他别无记载。'
+  reason: '《洞悉圣经》“利合”第1项；撒下8:3、12。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: josafat-el-mitnita
 name: Josafat
 names:
 - name: Josafat
+  zh:
+    name: 约沙法
 perspicacia: 1200002518#1
 disambiguation: Josafat el mitnita, guerrero de David (1Cr 11:43); no el sacerdote que tocaba la trompeta ante el Arca.
 distinct_from:
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Josafat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Josafat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约沙弗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%B2%99%E5%BC%97/
 - title: 'Perspicacia: «Mitnita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mitnita/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“弥特尼人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BC%A5%E7%89%B9%E5%B0%BC%E4%BA%BA/
 relations:
 - type: tie
   person: david
@@ -30,5 +38,15 @@ relations:
   reason: '1Cr 11:43: figura entre los valientes de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:43：他列在大卫的勇士当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 约沙法
+  disambiguation: 米特尼人约沙法，大卫的勇士（代上11:43）；不是在约柜前吹号的祭司。
+  summary: 米特尼人，大卫的勇士之一。不知道“米特尼人”说的是他的地方还是他的家族。
+  reason: 《洞悉圣经》“约沙法”第1条和“米特尼人”；代上11:43。
+  checked_on: '2026-11-27'
+  status: pending

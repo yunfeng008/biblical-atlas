@@ -3,6 +3,8 @@ id: jotan-hijo-de-gedeon
 name: Jotán
 names:
 - name: Jotán
+  zh:
+    name: 约坦
 perspicacia: 1200002529#2
 disambiguation: Hijo menor del juez Gedeón; no el rey Jotán de Judá, hijo de Uzías, ni el descendiente de Judá llamado hijo
   de Jahdai.
@@ -19,9 +21,15 @@ links:
 - title: 'Perspicacia: «Jotán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jot%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约坦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%9D%A6/
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: 士师记 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/
 relations:
 - type: kin
   person: gedeon
@@ -33,6 +41,8 @@ relations:
   reason: Jue 9:5 lo llama hijo menor de Jerubaal, y Jue 9:57, hijo de Jerubaal.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士9:5称他为耶路巴力最小的儿子，士9:57称他为耶路巴力之子。
 - type: lived_in
   place: beer-de-jotan
   inferred: false
@@ -42,6 +52,8 @@ relations:
   reason: 'Jue 9:21: tras huir, se asentó en Beer por temor a Abimélec.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士9:21：逃跑之后，他因怕亚比米勒，定居在比珥。
 - type: lived_in
   place: ofra-de-gedeon
   inferred: true
@@ -52,5 +64,15 @@ relations:
     la matanza.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约坦”第2条把他放在俄弗拉，士9:5说屠杀的时候他藏在父亲家里。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 约坦
+  disambiguation: 士师基甸最小的儿子；不是犹大王约坦（乌西雅的儿子），也不是犹大后代、雅代的儿子约坦。
+  summary: 基甸最小的儿子，亚比米勒屠杀中唯一逃脱的人。他从基利心山上用一则树木求王的故事警告示剑人，然后去比珥居住。
+  reason: 《洞悉圣经》“约坦”第2条；士9:5-21、57。
+  checked_on: '2026-11-27'
+  status: pending

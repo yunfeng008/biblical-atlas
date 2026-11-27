@@ -3,8 +3,13 @@ id: moab
 name: Moab
 names:
 - name: Moab
+  zh:
+    name: 摩押
 - name: Campos de Moab
   note: Lectura literal que da la nota de Rut 1:1; Perspicacia la recoge como otro nombre del territorio.
+  zh:
+    name: 摩押田野
+    note: 得1:1注释给出的直译；《洞悉圣经》把它收录为这个领土的另一个名字。
 type: country
 lat: 31.180556
 lon: 35.701389
@@ -51,5 +56,15 @@ links:
 - title: 'Perspicacia: «Moab, moabitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Moab-moabitas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“摩押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E6%8A%BC/
 checked_on: '2026-10-13'
 status: verified
+zh:
+  coord_note: OpenBible 给整个领土的代表点。
+  name: 摩押
+  reason: 《洞悉圣经》“摩押，摩押人”第1和第2条第1段。OpenBible 的坐标：我们只取这个点。
+  summary: 死海以东的高原，在撒烈溪和亚嫩河之间，是摩押人的土地，他们是罗得的儿子摩押的后代。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: ezequias
 name: Ezequías
 names:
 - name: Ezequías
+  zh:
+    name: 希西家
 date:
   from: -745
   to: -715
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 746-716 a.e.c.
+  zh:
+    text: 公元前746-716年
 summary: Hijo de Acaz. Reabrió el templo, celebró una gran Pascua y se rebeló contra Asiria. Hizo el túnel de Guihón a Siloam;
   Jehová libró Jerusalén de Senaquerib.
 reason: Perspicacia «Ezequías», núm. 1, párr. 1, 5, 6, 11, 13 y 16; 2Re 18-20.
@@ -39,9 +43,15 @@ links:
 - title: 'Perspicacia: «Ezequías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequ%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希西家”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E8%A5%BF%E5%AE%B6/
 - title: 2 Reyes 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/18/
   type: bible
+  zh:
+    title: 列王纪下 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/18/
 relations:
 - type: kin
   person: acaz
@@ -57,6 +67,8 @@ relations:
   reason: Hijo y sucesor de Acaz (2Re 16:20).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 他是亚哈斯的儿子和继承人（王下16:20）。
 - type: succeeds
   person: acaz
   inferred: false
@@ -68,6 +80,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 父亲死后，他登基做王（王下16:20）。
 - type: same_as
   person: ezequias-antepasado-de-sofonias
   certainty: possible
@@ -82,6 +96,8 @@ relations:
     párr. 1, y Perspicacia «Amarías», núm. 6, dicen «probablemente». Sof 1:1 no lo llama rey.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》（1991年，最新版）在“希西家”第2条说“可能”是王。《圣经全部是受上帝感示的，都是有益的》（1990年）第36册第1段和《洞悉圣经》“亚玛利雅”第6条说“很可能”。番1:1没有称他为王。
 - type: kin
   person: abias-hija-de-zacarias
   word: mother
@@ -93,6 +109,8 @@ relations:
   reason: '2Re 18:2: su madre se llamaba Abí, forma breve de Abías.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下18:2：他的母亲叫亚比，是亚比雅的简称。
 - type: kin
   person: david
   word: ancestor
@@ -106,6 +124,8 @@ relations:
   reason: 'Is 38:5: Jehová, el Dios de su antepasado David, le responde por medio de Isaías.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 赛38:5：耶和华（他祖先大卫的上帝）通过以赛亚回答他。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -120,6 +140,8 @@ relations:
   reason: 'Is 36:2: el ejército asirio va a Jerusalén, donde estaba el rey Ezequías.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 赛36:2：亚述军队来到耶路撒冷，希西家王就在那里。
 - type: tie
   person: senaquerib
   word: enemy
@@ -135,6 +157,8 @@ relations:
     18:7).'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 赛36:1、5：西拿基立攻打犹大，拉伯沙基指责希西家背叛亚述王（王下18:7）。
 - type: kin
   person: hefziba
   word: wife
@@ -145,6 +169,8 @@ relations:
   reason: Perspicacia «Hefziba», núm. 1, la da como esposa de Ezequías; 2Re 21:1, 3 la hace madre de Manasés, hijo de Ezequías.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“黑西巴”第1条说她是希西家的妻子；王下21:1、3说她是玛拿西的母亲，玛拿西是希西家的儿子。
 - inferred: true
   type: died_in
   place: jerusalen
@@ -154,15 +180,21 @@ relations:
     del entierro.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下32:33只说他葬在哪里（大卫后代的墓地旁边），没说他死在哪里；我们采用埋葬的城市。
 history:
 - date: '2026-09-28'
   change: Perspicacia «Ezequías» y el estudio 3 daban 745-717 a.e.c.; A6-B, más reciente, da 746 para su comienzo y 716 para
     Manasés.
   source: tnm-a6-b
+  zh:
+    change: 《洞悉圣经》“希西家”和研究3原来给的日期是公元前745-717年；较新的 A6-B 给出公元前746年为开始，公元前716年为玛拿西开始。
 - date: '2026-09-29'
   change: Recibe el same_as con ezequias-antepasado-de-sofonias, que estaba en la otra ficha, deducido y pendiente. Va con
     certainty possible, la palabra de Perspicacia «Ezequías».
   source: it-ezequias
+  zh:
+    change: 接收和 ezequias-antepasado-de-sofonias 的 same_as 关系，那条关系原来在另一份档案里，是推断出来的、未决的。certainty 为 possible，用的是《洞悉圣经》“希西家”的说法。
 perspicacia: 1200002011#1
 disambiguation: El rey de Judá, hijo de Acaz. Perspicacia registra aparte al antepasado de Sofonías (ezequias-antepasado-de-sofonias),
   que quizá sea él, y a otro cuyos descendientes volvieron del destierro.
@@ -170,3 +202,11 @@ checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - ezequias-cabeza-de-familia
+
+zh:
+  disambiguation: 犹大王、亚哈斯的儿子希西家。《洞悉圣经》把西番雅的先祖（ezequias-antepasado-de-sofonias）分开记录，他可能就是希西家王；还有一位，他的后代从流亡中回来。
+  name: 希西家
+  reason: 《洞悉圣经》“希西家”第1条，第1、5、6、11、13和16段；王下18-20章。
+  summary: 亚哈斯的儿子。他重新开放圣殿，举行盛大的逾越节，背叛亚述。他修了从基训到西罗亚的水道；耶和华从西拿基立手里拯救了耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

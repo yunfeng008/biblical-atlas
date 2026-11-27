@@ -3,6 +3,8 @@ id: haguias
 name: Haguías
 names:
 - name: Haguías
+  zh:
+    name: 哈该亚
 perspicacia: '1200001815'
 summary: Levita merarita, hijo de Simeá y padre de Asaya.
 reason: Perspicacia «Haguías»; 1Cr 6:30.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Haguías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hagu%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%9F%BA%E9%9B%85/
 relations:
 - type: kin
   person: simea-hijo-de-uza
@@ -23,5 +28,14 @@ relations:
   reason: '1Cr 6:29, 30: «su hijo Haguías», tras Simeá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:29、30：“他的儿子哈该亚”，在示米亚之后。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈该亚
+  reason: 《洞悉圣经》“哈该亚”；代上6:30。
+  summary: 米拉利支派的利未人，示米亚的儿子，亚帅雅的父亲。
+  checked_on: '2026-11-27'
+  status: pending

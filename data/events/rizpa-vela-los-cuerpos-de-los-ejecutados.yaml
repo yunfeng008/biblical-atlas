@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: últimos sucesos del reinado de David)'
+  zh:
+    text: 公元前1070–约公元前1040年之间（叙事时间：大卫在位末期的事）
 narrative_order:
   series: 2-samuel
   order: 21010
@@ -35,5 +37,15 @@ links:
 - title: 2 Samuel 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/21/
   type: bible
+  zh:
+    title: 撒母耳记下 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/21/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 利斯巴看守被处死者的尸体
+  summary: 利斯巴在磐石上铺开麻布，日夜驱赶飞鸟走兽，不让它们靠近尸体，直到下雨为止。有人把这事告诉大卫。
+  reason: 撒下21:10、11；《洞悉圣经》“利斯巴”：可能有五六个月，直到秋雨降下。年代：在位末期的事，大卫已在耶路撒冷（1070年），按《洞悉圣经》“撒母耳记”；撒母耳记下约写到公元前1040年。
+  checked_on: '2026-11-25'
+  status: pending

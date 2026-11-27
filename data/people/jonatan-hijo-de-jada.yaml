@@ -3,6 +3,8 @@ id: jonatan-hijo-de-jada
 name: Jonatán
 names:
 - name: Jonatán
+  zh:
+    name: 约拿单
 perspicacia: 1200002506#9
 summary: Hijo de Jadá y hermano de Jéter, de la rama de Jerahmeel en Judá. Su hermano murió sin hijos; él tuvo a Pélez y Zazá.
 reason: Perspicacia «Jonatán», núm. 9; 1Cr 2:32, 33.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jonatán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jonat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8B%BF%E5%8D%95/
 relations:
 - type: kin
   person: jada
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:32: hijo de Jadá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:32：雅大的儿子。
 disambiguation: Jonatán hijo de Jadá, de Judá; no Jonatán hijo de Saúl ni los demás Jonatán de otras épocas.
 distinct_from:
 - jonatan-hijo-de-sague
@@ -40,3 +47,11 @@ distinct_from:
 - jonatan-hijo-de-semaya
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约拿单
+  disambiguation: 雅大的儿子约拿单，犹大人；不是扫罗的儿子约拿单，也不是其他时代的约拿单。
+  summary: 雅大的儿子，耶帖的兄弟，犹大耶拉篾支系的人。他兄弟没有儿子就死了；他生了比勒和撒撒。
+  reason: 《洞悉圣经》“约拿单”第9条；代上2:32、33。
+  checked_on: '2026-11-27'
+  status: pending

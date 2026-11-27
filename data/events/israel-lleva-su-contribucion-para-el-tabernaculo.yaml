@@ -2,6 +2,8 @@
 id: israel-lleva-su-contribucion-para-el-tabernaculo
 title: Israel lleva su contribución para el tabernáculo
 date:
+  zh:
+    text: '公元前1513年至1512年之间（叙事时间：摩西带着新法版从西奈下来之后、公元前1512年亚笔月1日支搭圣幕之前）'
   from: -1512
   to: -1511
   precision: range
@@ -31,5 +33,15 @@ links:
 - title: Éxodo 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/35/
   type: bible
+  zh:
+    title: '出埃及记 35（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/35/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人带来为圣幕奉献的财物'
+  summary: '摩西召集百姓，提醒他们守安息日，请他们自愿奉献。男女带来珠宝、金属、布料、皮子和木料；妇女纺线，首领献上宝石、油和香膏。'
+  reason: '在摩西公元前1513年带着新法版下山之后，那是出埃及的年份（研究3），在公元前1512年亚笔月1日支搭圣幕之前。这是在西奈附近做的（《洞悉圣经》“圣幕”）。'
+  checked_on: '2026-11-25'
+  status: pending

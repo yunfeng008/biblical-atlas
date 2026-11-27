@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1037 y 1027 a.e.c. (tiempo narrativo: del pacto con el rey de Tiro al final del templo)'
+  zh:
+    text: '公元前1037年到1027年之间（叙事时间：与推罗王立约之后到圣殿完工）'
 companions: []
 summary: Salomón hace venir de Tiro a Hiram, experto en cobre de madre israelita, que el rey de Tiro le envía. En Jerusalén
   hace las columnas, el Mar, los carritos y los utensilios del templo.
@@ -36,6 +38,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1037 y 1034 a.e.c. (tiempo narrativo: al comienzo del reinado de Salomón, antes de empezar el templo)'
+    zh:
+      text: '公元前1037年到1034年之间（叙事时间：所罗门统治初期，圣殿开工之前）'
   note: Lo envía el rey de Tiro, que en 2Cr 2:13 lo llama Hiram-Abí.
   reason: 1Re 7:13 dice que Salomón lo trajo desde Tiro. Fecha del suceso hiram-y-salomon-pactan-la-madera-del-templo, paralelo
     de 2Cr 2, donde el rey de Tiro lo ofrece.
@@ -46,6 +50,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '推罗王派他来，代下2:13称他为户兰阿比。'
+    reason: '王上7:13说所罗门把他从推罗带来。日期见“希兰和所罗门约定圣殿用的木材”事件，是代下2章的平行记载，那里说推罗王把他送来。'
 - order: 2
   place: jerusalen
   reference: 1Re 7:14, 40-45; 2Cr 4:11-16
@@ -57,6 +64,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1034 y 1027 a.e.c. (tiempo narrativo: durante la obra del templo)'
+    zh:
+      text: '公元前1034年到1027年之间（叙事时间：圣殿建造期间）'
   note: Hace las piezas de cobre del templo; la fundición, en el distrito del Jordán, la manda el rey.
   reason: 1Re 7:14, 40-45 lo pone ante Salomón y enumera su obra. Fecha del suceso hiram-hace-los-objetos-de-cobre-del-templo.
   sources:
@@ -66,3 +75,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他做圣殿的铜器；铸造工作在约旦河地区，是王下令做的。'
+    reason: '王上7:14、40-45说他来到所罗门面前，列出他的工作。日期见“希兰铸造圣殿的铜器”事件。'
+zh:
+  name: '匠人希兰去耶路撒冷'
+  summary: '所罗门叫人从推罗请来铜匠希兰，他母亲是以色列人，是推罗王派来的。他在耶路撒冷做柱子、铜海、盆座和圣殿的器具。'
+  reason: '王上7:13、14和代下2:13、14说他从哪里来；王上7:40-45和代下4:11-16说他做了什么。日期见“希兰和所罗门约定圣殿用的木材”和“希兰铸造圣殿的铜器”事件。'
+  checked_on: '2026-11-25'
+  status: pending

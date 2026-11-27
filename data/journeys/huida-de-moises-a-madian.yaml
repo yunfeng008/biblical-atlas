@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1553 a.e.c.
+  zh:
+    text: '公元前1553年'
 companions: []
 summary: Con cuarenta años, Moisés mata a un egipcio que golpeaba a un hebreo. Cuando el faraón intenta matarlo, huye a Madián,
   defiende a las hijas de Reuel junto a un pozo y se queda allí, casado con Ziporá.
@@ -39,6 +41,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1553 a.e.c.
+    zh:
+      text: '公元前1553年'
   note: Al día siguiente descubre que lo que hizo ya se sabe.
   reason: Éx 2:11-14 pone la muerte del egipcio entre los hebreos de Egipto. Fecha del suceso «Moisés mata a un egipcio para
     defender a un hebreo».
@@ -48,6 +52,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '第二天，他发现自己做的事已经被人知道了。'
+    reason: '出2:11-14说他在埃及的希伯来人中间杀死埃及人。日期见“摩西为保护希伯来人杀死一个埃及人”事件。'
 - order: 2
   place: madian
   reference: Éx 2:15-22; Hch 7:29
@@ -59,6 +66,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1553 a.e.c.
+    zh:
+      text: '公元前1553年'
   note: Junto a un pozo defiende a las siete hijas del sacerdote Reuel; se casa con Ziporá y nace Guersom.
   reason: Éx 2:15 dice que huyó del faraón y se instaló en la tierra de Madián. Fecha del suceso «Moisés huye a Madián».
   sources:
@@ -68,3 +77,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在井旁保护祭司流珥的七个女儿；娶了西坡拉，生下革舜。'
+    reason: '出2:15说他逃避法老，住在米甸地。日期见“摩西逃往米甸”事件。'
+zh:
+  name: '摩西逃往米甸'
+  summary: '四十岁时，摩西杀死一个殴打希伯来人的埃及人。法老想杀他，他逃往米甸，在井旁保护流珥的女儿们，留在那里，娶了西坡拉。'
+  reason: '出2:11-22和徒7:23-29记载逃亡和到达，徒7:23说他四十岁。研究3把逃往米甸定在公元前1553年。'
+  checked_on: '2026-11-25'
+  status: pending

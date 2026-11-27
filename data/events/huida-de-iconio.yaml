@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+  zh:
+    text: '约公元47–48年之间（叙事时间：次序确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 1401
@@ -35,8 +37,20 @@ history:
 - date: '2026-09-29'
   change: 'El suceso incluye 14:7: tras huir siguen predicando en Listra, Derbe y sus alrededores.'
   source: hch-14
+  zh:
+    change: '这件事包括14:7：逃走后，他们继续在路司得、特庇和周围一带传道。'
 - date: '2026-09-29'
   change: El resumen añade lo que cuenta 14:7.
   source: hch-14
+  zh:
+    change: '摘要加上了14:7的内容。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '保罗和巴拿巴逃离以哥念'
+  summary: '他们在以哥念放胆传道，许多人信了，但城里的人分裂了。得知有人图谋用石头打他们，他们就逃到吕卡尼的路司得和特庇，继续在那一带传道。'
+  reason: '徒14:1-6；《洞悉圣经》“保罗”（第12段）和“吕卡尼”。'
+  search: '以哥念 保罗 巴拿巴'
+  checked_on: '2026-11-25'
+  status: pending

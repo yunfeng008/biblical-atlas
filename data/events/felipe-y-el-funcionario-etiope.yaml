@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+  zh:
+    text: '公元33至36年之间（叙事时间：司提反死后、探望哥尼流之前）'
 narrative_order:
   series: hechos
   order: 826
@@ -38,5 +40,16 @@ history:
   change: El encuentro y el bautismo pasan en un punto del camino que el texto no nombra (Hch 8:26, 36); con Jerusalén primero,
     el sitio ponía allí a Felipe y al etíope.
   source: hechos-8
+  zh:
+    change: '相遇和施洗发生在经文没有点名的路上某处（徒8:26、36）；耶路撒冷排第一的话，地点会把腓利和埃塞俄比亚人放在那里。'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '腓利和埃塞俄比亚官员'
+  summary: '一位天使派腓利去从耶路撒冷下到迦萨的旷野路。在那里，他追上了一位埃塞俄比亚官员的车，那人正在读以赛亚书；腓利向他解释那是指耶稣说的，并给他施了洗。'
+  reason: '《洞悉圣经》“腓利”（第8段）和“埃塞俄比亚”（第5段）；《为上帝的王国作彻底的见证》第7章，第14、15段。'
+  search: '腓利 埃塞俄比亚太监'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '相遇发生在耶路撒冷到迦萨之间的路上某处；施洗的确切地点不详。'

@@ -3,6 +3,8 @@ id: hesed
 name: Hésed
 names:
 - name: Hésed
+  zh:
+    name: 希悉
 perspicacia: '1200002005'
 summary: Israelita cuyo hijo fue comisario de Salomón en Arubot, con Socó y toda la tierra de Héfer.
 reason: Perspicacia «Hésed»; 1Re 4:7, 10.
@@ -13,5 +15,15 @@ links:
 - title: 'Perspicacia: «Hésed»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/H%C3%A9sed/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希息”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E6%81%AF/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 希悉
+  reason: 《洞悉圣经》“希悉”；王上4:7、10。
+  summary: 以色列人，他的儿子是所罗门在亚鲁伯的官员，管辖梭哥和整个希弗地区。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: erasto-mayordomo-de-corinto
 name: Erasto, mayordomo de Corinto
 names:
 - name: Erasto
+  zh:
+    name: '以拉都'
 date:
   from: 56
   to: 56
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 56 e.c. (fecha de Romanos)
+  zh:
+    text: '约公元56年（罗马书写成之年）'
 disambiguation: El de Ro 16:23. Algunos lo identifican con el compañero de viaje de Pablo; Perspicacia lo ve difícil.
 distinct_from:
 - erasto-colaborador-de-pablo
@@ -28,9 +32,15 @@ links:
 - title: 'Perspicacia: «Erasto»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Erasto/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以拉都”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%8B%89%E9%83%BD/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/16/'
 perspicacia: 1200001413#2
 checked_on: '2026-09-29'
 status: verified
@@ -44,6 +54,8 @@ relations:
   reason: Ro 16:23 lo llama mayordomo de la ciudad, escrita desde Corinto.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '罗16:23称他为城内管银库的，书信写于哥林多。'
 - type: kin
   person: cuarto
   word: brother
@@ -53,4 +65,15 @@ relations:
   - it-cuarto
   reason: Ro 16:23 dice «su hermano Cuarto»; la nota de estudio deja abierto si era hermano de sangre o hermano en la fe.
   checked_on: '2026-09-29'
+  status: pending
+  zh:
+    reason: '罗16:23说“他的弟兄括土”；学习注释没有定论，说可能是血缘弟兄，也可能是信仰里的弟兄。'
+zh:
+  name: '以拉都'
+  disambiguation: '罗16:23的那位。有人认为他就是保罗的旅伴；《洞悉圣经》认为不太可能。'
+  summary: '哥林多城内管银库的，在罗马书里问候众人。哥林多发现的一块一世纪石板刻着一位以拉都的名字；不知道是不是他。'
+  reason: '《洞悉圣经》“以拉都”第2条；罗16:23。日期是罗马书的日期，罗马书约在56年写于哥林多，按圣经卷目。'
+  not_claimed:
+  - '哥林多石板路上的以拉都就是这位：《洞悉圣经》说不知道。'
+  checked_on: '2026-11-25'
   status: pending

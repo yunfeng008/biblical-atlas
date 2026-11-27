@@ -3,8 +3,13 @@ id: baal-hermon
 name: Baal-Hermón
 names:
 - name: Baal-Hermón
+  zh:
+    name: '巴力黑门'
 - name: Monte Baal-Hermón
   note: Así lo nombra Jue 3:3.
+  zh:
+    name: '巴力黑门山'
+    note: '士3:3如此称呼。'
 type: mountain
 lat: null
 lon: null
@@ -25,6 +30,10 @@ candidates:
   coord_source: openbible:ac8955e
   coord_url: https://www.openbible.info/geo/ancient/ac8955e/mount-baal-hermon
   note: Primera resolución de OpenBible, que lo da como otro nombre del Hermón; es el mismo punto de la ficha monte-hermon.
+  zh:
+    name: '黑门山'
+    reason: '《洞悉圣经》“巴力黑门”：这是最常见的鉴定。'
+    note: 'OpenBible的第一种解析，将其作为黑门山的另一名称；与黑门山条目同一点。'
 - name: Cordillera del Antilíbano
   geometry:
     type: zone
@@ -38,6 +47,10 @@ candidates:
   reason: Perspicacia «Baal-hermón» admite que el nombre abarque el Antilíbano entero o una parte.
   coord_source: calculation
   note: Centro nuestro en el punto de la ficha antilibano; el radio cubre la cordillera, de unos 100 km.
+  zh:
+    name: '安提黎巴嫩山脉'
+    reason: '《洞悉圣经》“巴力黑门”承认该名可涵盖整个安提黎巴嫩或其一部分。'
+    note: '我们以安提黎巴嫩条目的点为中心；半径覆盖该山脉，约100公里。'
 summary: Monte del norte que marca un extremo de la zona de los heveos, a los que Israel no echó de los montes del Líbano.
   Suele identificarse con el Hermón.
 reason: 'Perspicacia «Baal-hermón»: suele ser el Hermón, aunque puede aludir al Antilíbano o a parte de él; Jue 3:3. OpenBible:
@@ -51,8 +64,20 @@ links:
 - title: 'Perspicacia: «Baal-hermón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal-herm%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴力黑门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8A%9B%E9%BB%91%E9%97%A8/'
 - title: Jueces 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/3/
   type: bible
+  zh:
+    title: '士师记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/3/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '巴力黑门'
+  summary: '北部的山，标志着希未人地区的一端，以色列未将他们从黎巴嫩山区赶出。通常鉴定为黑门山。'
+  reason: '《洞悉圣经》“巴力黑门”：通常为黑门山，但也可能指安提黎巴嫩或其一部分；士3:3。OpenBible：仅取该点。'
+  checked_on: '2026-11-25'
+  status: pending

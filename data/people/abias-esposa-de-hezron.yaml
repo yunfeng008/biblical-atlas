@@ -3,6 +3,8 @@ id: abias-esposa-de-hezron
 name: Abías
 names:
 - name: Abías
+  zh:
+    name: 亚比雅
 perspicacia: 1200000041#2
 summary: Esposa de Hezrón, nieto de Judá, según el texto masorético. Muerto Hezrón, dio a luz a Asjur.
 reason: Perspicacia «Abías», núm. 2, y «Hezrón», núm. 2; 1Cr 2:24.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Abías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E9%9B%85/
 relations: []
 disambiguation: Abías, esposa de Hezrón, de los días de Egipto; no Abías la madre de Ezequías ni los varones Abías, como el
   rey de Judá o el hijo de Samuel.
@@ -27,3 +32,11 @@ distinct_from:
 - abias-sacerdote-de-zorobabel
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 埃及时代希斯仑的妻子亚比雅；不是希西家的母亲亚比雅，也不是男性的亚比雅，如犹大王、撒母耳的儿子。
+  name: 亚比雅
+  reason: 《洞悉圣经》“亚比雅”第2条和“希斯仑”第2条；代上2:24。
+  summary: 按马所拉文本，她是犹大的孙子希斯仑的妻子。希斯仑死后，她生了亚施户。
+  checked_on: '2026-11-27'
+  status: pending

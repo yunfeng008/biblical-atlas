@@ -3,6 +3,8 @@ id: baal-hanan-hijo-de-acbor
 name: Baal-Hanán
 names:
 - name: Baal-Hanán
+  zh:
+    name: 巴力哈南
 perspicacia: 1200000513#1
 disambiguation: Baal-Hanán rey de Edom; no Baal-Hanán el guederita, al servicio de David.
 summary: Hijo de Acbor y séptimo de los reyes de Edom que se nombran; sucedió a Shaúl.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Baal-hanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal-han%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴力哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8A%9B%E5%93%88%E5%8D%97/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: acbor-padre-de-baal-hanan
@@ -30,6 +38,8 @@ relations:
   reason: 'Gé 36:38: Baal-Hanán hijo de Acbor.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:38：押波的儿子巴力哈南。
 - type: succeeds
   person: shaul-de-edom
   inferred: false
@@ -41,6 +51,8 @@ relations:
   checked_on: '2026-10-12'
   office: king
   status: verified
+  zh:
+    reason: 创36:38：他接续扫罗作王。
 - type: holds_office
   place: edom
   office: king
@@ -51,7 +63,17 @@ relations:
   reason: Reinó en Edom tras Shaúl (Gé 36:31, 38).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 他在扫罗之后在以东作王（创36:31、38）。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - baal-hanan-el-guederita
+
+zh:
+  disambiguation: 以东王巴力哈南；不是为大卫效力的基德人巴力哈南。
+  name: 巴力哈南
+  reason: 《洞悉圣经》“巴力哈南”第1条；创36:38、39。
+  summary: 押波的儿子，被提到的以东王中的第七位；接续扫罗作王。
+  checked_on: '2026-11-27'
+  status: pending

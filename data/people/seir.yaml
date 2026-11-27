@@ -3,6 +3,8 @@ id: seir
 name: Seír
 names:
 - name: Seír
+  zh:
+    name: 西珥
 perspicacia: '1200003884'
 disambiguation: Seír el horeo, un hombre; no la región montañosa de Seír ni el monte Seír de Judá.
 summary: Antepasado de los horeos. Sus siete hijos, o quizá descendientes, gobernaron como jeques la tierra de Seír antes
@@ -16,8 +18,22 @@ links:
 - title: 'Perspicacia: «Seír»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Se%C3%ADr/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%8F%A5/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 何利人西珥，是一个人；不是西珥山区，也不是犹大的西珥山。
+  name: 西珥
+  reason: 《洞悉圣经》“西珥”第1条；创36:20、21、29、30。
+  summary: 何利人的先祖。他的七个儿子（或后代）在以东人之前作族长，治理西珥地；那个地区也许就是因他得名的。
+  checked_on: '2026-11-27'
+  status: pending

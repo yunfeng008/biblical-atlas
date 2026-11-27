@@ -3,6 +3,8 @@ id: simeon-hijo-de-judas
 name: Simeón
 names:
 - name: Simeón
+  zh:
+    name: '西缅'
 perspicacia: 1200004124#4
 disambiguation: Simeón hijo de Judas (Lu 3:30); no Simeón hijo de Jacob ni el anciano Simeón del templo.
 distinct_from:
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Simeón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西缅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%BC%85/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: judas-hijo-de-jose
@@ -30,5 +38,14 @@ relations:
   reason: 'Lu 3:30: Simeón, hijo de Judas.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:30：西缅是犹大的儿子。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '西缅'
+  disambiguation: '犹大的儿子西缅（路3:30）；不是雅各的儿子西缅，也不是圣殿里的老人西面。'
+  summary: '马利亚（耶稣的母亲）的祖先，属拿单一系。路加说他是犹大的儿子、利未的父亲。'
+  reason: '《洞悉圣经》“西缅”第4条；路3:30。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: clopas
 name: Clopas
 names:
 - name: Clopas
+  zh:
+    name: '革罗罢'
 perspicacia: '1200000993'
 disambiguation: El esposo de una de las Marías que vieron morir a Jesús (Jn 19:25). No es Cleopas, el discípulo que iba a
   Emaús.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Clopas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Clopas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“革罗罢”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%A9%E7%BD%97%E7%BD%A2/'
 - title: Juan 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/19/
   type: bible
+  zh:
+    title: '约翰福音 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/19/'
 relations:
 - type: kin
   person: maria-esposa-de-clopas
@@ -33,5 +41,16 @@ relations:
   reason: Jn 19:25 la llama María la esposa de Clopas.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约19:25称她为革罗罢的妻子马利亚。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '革罗罢'
+  disambiguation: '一位马利亚的丈夫，她目睹了耶稣的死（约19:25）。不是去以马忤斯的门徒革流巴。'
+  summary: '马利亚的丈夫，马利亚是目睹耶稣被处死的妇女之一；圣经只在约19:25提到他。他很可能是小雅各和约西的父亲，也很可能就是亚勒腓。'
+  reason: '《洞悉圣经》“革罗罢”和约19:25的学习注释。'
+  not_claimed:
+  - '他是耶稣养父的兄弟：《洞悉圣经》认为这是传统的一种推测。'
+  checked_on: '2026-11-25'
+  status: pending

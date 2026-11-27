@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: cerca de la Pascua de 32 e.c.
+  zh:
+    text: '公元32年逾越节前后'
   detail: &id001
     month: nisan
 narrative_order:
@@ -47,6 +49,8 @@ stops:
     type: anchored
     chronology: tnm
     text: cerca de la Pascua de 32 e.c.
+    zh:
+      text: '公元32年逾越节前后'
     detail: *id001
   note: Los apóstoles vuelven de su gira.
   reason: Mr 6:30-32 no nombra el lugar de salida; la tabla A7-D pone «Capernaúm (?)». Fecha del suceso alimenta-a-5000.
@@ -55,6 +59,9 @@ stops:
   - tnm-a7-d
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '使徒们出巡回来了。'
+    reason: '可6:30-32没有写明出发地点；表A7-D写“迦百农（？）”。日期见“五千人吃饱”事件。'
 - order: 2
   place: betsaida
   reference: Lu 9:10-17; Jn 6:1-15
@@ -66,6 +73,8 @@ stops:
     type: anchored
     chronology: tnm
     text: cerca de la Pascua de 32 e.c.
+    zh:
+      text: '公元32年逾越节前后'
     detail: *id001
   note: Al noreste del lago. Da de comer a unos 5.000 hombres.
   reason: Lu 9:10 se los lleva hacia una ciudad llamada Betsaida. Fecha del suceso alimenta-a-5000.
@@ -76,6 +85,9 @@ stops:
   - it-betsaida
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在湖的东北边。他让约五千个男人吃饱。'
+    reason: '路9:10带他们到一个叫伯赛大的城。日期见“五千人吃饱”事件。'
 - order: 3
   place: mar-de-galilea
   reference: Mr 6:45-52; Jn 6:16-21
@@ -87,6 +99,8 @@ stops:
     type: anchored
     chronology: tnm
     text: cerca de la Pascua de 32 e.c.
+    zh:
+      text: '公元32年逾越节前后'
     detail: *id001
   note: Camina sobre el agua hasta la barca.
   reason: 'Mr 6:45-48: manda a los discípulos cruzar en barca y los alcanza andando sobre el mar. Fecha del suceso camina-sobre-el-mar.'
@@ -96,6 +110,9 @@ stops:
   - tnm-a7-d
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在水面上走到船那里。'
+    reason: '可6:45-48：他叫门徒坐船先过去，自己在海面上走到他们那里。日期见“在海面上行走”事件。'
 - order: 4
   place: genesaret
   reference: Mr 6:53-56; Mt 14:34-36
@@ -107,6 +124,8 @@ stops:
     type: anchored
     chronology: tnm
     text: cerca de la Pascua de 32 e.c.
+    zh:
+      text: '公元32年逾越节前后'
     detail: *id001
   note: Cura a muchos.
   reason: 'Mr 6:53: tras cruzar llegan a Genesaret. Fecha del suceso camina-sobre-el-mar.'
@@ -117,6 +136,9 @@ stops:
   - it-genesaret
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他治好许多人。'
+    reason: '可6:53：渡过去后，他们到了革尼撒勒。日期见“在海面上行走”事件。'
 - order: 5
   place: capernaum
   reference: Jn 6:22-71
@@ -128,6 +150,8 @@ stops:
     type: anchored
     chronology: tnm
     text: cerca de la Pascua de 32 e.c.
+    zh:
+      text: '公元32年逾越节前后'
     detail: *id001
   note: Se presenta como el pan de la vida; muchos lo dejan.
   reason: Jn 6:24 y 59 lo sitúan en Capernaúm, enseñando en una sinagoga. Fecha del suceso pan-de-la-vida.
@@ -136,3 +160,12 @@ stops:
   - tnm-a7-d
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他自称生命的粮；许多人离开了他。'
+    reason: '约6:24和59把他定在迦百农，在会堂里教导。日期见“生命的粮”事件。'
+zh:
+  name: '退到伯赛大，经革尼撒勒回来'
+  summary: '使徒们回来后，他带着他们坐船去伯赛大休息。他在那里让约五千个男人吃饱；当夜他在海面上行走，船到了革尼撒勒，他在迦百农的会堂里教导。'
+  reason: '可6章和约6章给出次序。日期见“五千人吃饱”“在海面上行走”和“生命的粮”事件（表A7-D）。'
+  checked_on: '2026-11-25'
+  status: pending

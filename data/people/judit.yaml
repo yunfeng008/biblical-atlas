@@ -3,6 +3,8 @@ id: judit
 name: Judit
 names:
 - name: Judit
+  zh:
+    name: 犹滴
 perspicacia: '1200002551'
 summary: Hitita, hija de Beerí, que se casó con Esaú y amargó la vida de Isaac y Rebeca. Quizá es la Oholibamá de otra lista
   de sus esposas.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Judit»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Judit/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“犹迪”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E8%BF%AA/
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: 创世记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/
 relations:
 - type: kin
   person: beeri-padre-de-judit
@@ -28,6 +36,8 @@ relations:
   reason: 'Gé 26:34: Judit hija de Beerí el hitita.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创26:34：犹滴是赫人比利的女儿。
 - type: same_as
   person: oholibama-hija-de-ana
   certainty: possible
@@ -40,5 +50,14 @@ relations:
     a Judit.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“犹迪”说她可能是创36:2的阿何利巴玛；“以扫”把阿何利巴玛和犹滴并列，带问号。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 犹滴
+  summary: 赫人，比利的女儿，嫁给以扫，让以撒和利百加的生活很苦。也许她就是以扫妻子名单里的另一个阿何利巴玛。
+  reason: 《洞悉圣经》“犹迪”；创26:34、35。
+  checked_on: '2026-11-27'
+  status: pending

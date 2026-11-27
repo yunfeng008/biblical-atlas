@@ -3,26 +3,52 @@ id: valle-de-hinon
 name: Valle de Hinón
 names:
 - name: Valle de Hinón
+  zh:
+    name: '欣嫩谷'
 - name: Valle del Hijo de Hinón
   note: Otra forma del nombre (Jos 15:8).
+  zh:
+    name: '欣嫩子谷'
+    note: '名字的另一种形式（书15:8）。'
 - name: Valle de los Hijos de Hinón
   note: Forma que da la TNM en 2Re 23:10.
+  zh:
+    name: '欣嫩众子谷'
+    note: '新世界译本在王下23:10用的形式。'
 - name: Gehena
   note: Forma griega del nombre hebreo. Jesús la usa como imagen de la destrucción total (Mt 5:22, 29, 30).
+  zh:
+    name: '欣嫩谷'
+    note: '希伯来语名字的希腊语形式。耶稣用它比喻彻底的毁灭（太5:22、29、30）。'
 - name: Valle de la Matanza
   note: Nombre que Jehová anuncia para el valle por la cantidad de muertos que dejará su juicio (Jer 7:32; 19:6; Perspicacia
     «Hinón, Valle de»).
+  zh:
+    name: '杀戮谷'
+    note: '耶和华预告这片山谷的名字，因为他的审判要在那里留下许多死人（耶7:32；19:6；《洞悉圣经》“欣嫩谷”）。'
 - name: Valle
   note: Así se le llamaba también, como en el nombre de la Puerta del Valle (Ne 3:13; Perspicacia «Hinón, Valle de»).
+  zh:
+    name: '谷'
+    note: '也这样称呼它，像谷门的名字那样（尼3:13；《洞悉圣经》“欣嫩谷”）。'
 - name: Valle de los cadáveres y de las cenizas
   note: Así llama Jer 31:40 a un valle que Perspicacia «Hinón, Valle de» ve posible que sea este.
+  zh:
+    name: '尸体和灰烬谷'
+    note: '耶31:40这样称呼一片山谷，《洞悉圣经》“欣嫩谷”认为可能就是这片。'
 - name: Wadi er-Rababi (Ge Ben Hinnom)
   modern: true
   note: Nombre actual del valle, según Perspicacia «Hinón, Valle de».
+  zh:
+    name: '拉巴比干河谷（欣嫩子谷）'
+    note: '按《洞悉圣经》“欣嫩谷”，这片山谷今天的名字。'
 parts:
 - name: Tófet
   note: Lugar del valle, probablemente cerca de la Puerta de los Tiestos, donde se sacrificaba a niños en el fuego; Josías
     lo inutilizó (2Re 23:10; Jer 19:2, 6; Perspicacia «Tófet»).
+  zh:
+    name: '陀斐特'
+    note: '山谷里的地方，可能在瓦器门附近，人在那里把儿女献在火里；约西亚使它失效（王下23:10；耶19:2、6；《洞悉圣经》“陀斐特”）。'
 type: valley
 lat: 31.769167
 lon: 35.228056
@@ -55,23 +81,45 @@ links:
 - title: 'Perspicacia: «Hinón, Valle de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hin%C3%B3n-Valle-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“欣嫩谷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AC%A3%E5%AB%A9%E8%B0%B7/'
 - title: 'Perspicacia: «Gehena»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gehena/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“欣嫩谷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AC%A3%E5%AB%A9%E8%B0%B7/'
 - title: Mateo 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/5/
   type: bible
+  zh:
+    title: '马太福音 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/5/'
 history:
 - date: '2026-09-29'
   change: 'La TNM escribe «Hijo» con mayúscula en Jos 15:8: «valle del Hijo de Hinón».'
   source: josue-15
+  zh:
+    change: '新世界译本在书15:8把“儿子”首字母大写：“欣嫩子谷”。'
 - date: '2026-09-30'
   change: '2Re 23:10 dice «valle de los Hijos de Hinón», no «del Hijo»: la nota se corrige y se añaden esa forma y Tófet,
     el lugar del valle que Josías inutilizó.'
   source: 2-reyes-23
+  zh:
+    change: '王下23:10说“欣嫩众子谷”，不是“欣嫩子谷”：注释改正了，并补充了这个形式和陀斐特，就是约西亚使之失效的山谷里的地方。'
 - date: '2026-10-12'
   change: Perspicacia «Tófet» pone Tófet «probablemente» cerca de la Puerta de los Tiestos, no «quizá»; se añade el nombre
     «Valle de la Matanza» (Jer 7:32).
   source: jeremias-7
+  zh:
+    change: '《洞悉圣经》“陀斐特”把陀斐特放在瓦器门附近用的是“可能”，不是“也许”；补充了“杀戮谷”这个名字（耶7:32）。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '欣嫩谷'
+  summary: '深而窄的山谷，从南面和西南面包围耶路撒冷，直到和汲沦溪汇合。亚哈斯和玛拿西在那里献自己的儿女为祭；耶稣时代那里用来烧垃圾。'
+  reason: '《洞悉圣经》“欣嫩谷”第1、2、4段；太5:22的学习注释。OpenBible 的坐标：我们只取这个点。'
+  coord_note: '这片山谷的代表点。'
+  checked_on: '2026-11-25'
+  status: pending

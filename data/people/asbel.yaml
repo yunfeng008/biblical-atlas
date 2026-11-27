@@ -3,6 +3,8 @@ id: asbel
 name: Asbel
 names:
 - name: Asbel
+  zh:
+    name: 亚斯别
 perspicacia: '1200000410'
 summary: Hijo de Benjamín, tercero en esta lista y segundo en 1 Crónicas 8. Llegó a Egipto con Jacob; al parecer es el Jediael
   de 1 Crónicas 7.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Asbel, asbelitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asbel-asbelitas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚实别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%AE%9E%E5%88%AB/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: benjamin-hijo-de-jacob
@@ -33,6 +41,8 @@ relations:
   reason: 'Gé 46:21: aparece entre los hijos de Benjamín.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创46:21：他列在便雅悯的儿子当中。
 - type: lived_in
   place: egipto
   inferred: false
@@ -42,6 +52,8 @@ relations:
     allí antes de morir Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:21、26：他列在雅各家到埃及去的名单上。《洞悉圣经》“便雅悯”第1条承认他可能在雅各去世前生在那里。
 - type: same_as
   person: jediael-hijo-de-benjamin
   certainty: probable
@@ -54,5 +66,14 @@ relations:
     de la lista de Génesis.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶叠”第1条和“亚斯别”认为，代上7:6便雅悯的儿子耶叠很可能就是创世记名单上的亚斯别。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚斯别
+  reason: 《洞悉圣经》“亚斯别、亚斯别人”；创46:21。
+  summary: 便雅悯的儿子，在这份名单上排第三，在代上8章排第二。他和雅各一起到了埃及；他似乎就是代上7章的耶叠。
+  checked_on: '2026-11-27'
+  status: pending

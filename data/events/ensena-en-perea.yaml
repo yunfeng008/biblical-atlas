@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Después de la Dedicación de 32 e.c. y antes de la Pascua de 33
+  zh:
+    text: '公元32年修殿节之后、公元33年逾越节之前'
 places:
 - perea
 people:
@@ -27,3 +29,11 @@ narrative_order:
 search: Enseña en ciudades y aldeas de Perea
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '在比利亚各城各村教导'
+  summary: '往耶路撒冷去的路上，耶稣过了约旦河，走遍比利亚地区的各城各村教导人。'
+  reason: '附录A7-F的表格给出了时间和地点。《耶稣》第82章说他过了约旦河，在比利亚教导人。'
+  search: '在比利亚各城各村教导'
+  checked_on: '2026-11-25'
+  status: pending

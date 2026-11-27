@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la victoria de David sobre Edom)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：大卫战胜以东之后）'
 narrative_order:
   series: 1-reyes-hadad
   order: 11015
@@ -33,5 +35,15 @@ links:
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: '列王纪上 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/11/'
 checked_on: '2026-10-01'
 status: verified
+
+zh:
+  title: '约押在以东待了六个月，杀了那里的男人'
+  summary: '以东战败之后，大卫的元帅约押上去埋葬阵亡的人。他和以色列的军队留在那里六个月，杀了所有以东男人。'
+  reason: '王上11:15、16在介绍哈达时回顾了这件事；《洞悉圣经》“以东”把它和盐谷的胜利联系起来（公元前1070年至约公元前1040年之间）。与哈达单独成系列：在列王纪上的系列里，这件事会排在圣殿之后。'
+  checked_on: '2026-11-25'
+  status: pending

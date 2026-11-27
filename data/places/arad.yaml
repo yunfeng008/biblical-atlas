@@ -3,9 +3,14 @@ id: arad
 name: Arad
 names:
 - name: Arad
+  zh:
+    name: '亚拉得'
 - name: Tel ʽArad
   modern: true
   note: Montículo del Négueb con el que se suele identificar la ciudad; Perspicacia recoge también la propuesta de Tel Malhata.
+  zh:
+    name: '特尔亚拉得'
+    note: '南地的土丘，通常认为就是该城；《洞悉圣经》也收录了特尔马勒哈塔的提议。'
 type: city
 lat: 31.280833
 lon: 35.125
@@ -28,11 +33,27 @@ links:
 - title: 'Perspicacia: «Arad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arad/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚拉得”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%89%E5%BE%97/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚拉得'
+  summary: '位于南地、迦南南界的迦南城市。其王在以色列人接近那地时攻击以色列，结果城池尽失；后来约书亚也击败了一位亚拉得王。'
+  reason: '《洞悉圣经》“亚拉得”第2条；民21:1-3。特尔亚拉得位于别是巴以东约28公里。OpenBible：仅取该点。'
+  coord_note: 'OpenBible的点于特尔亚拉得，通常认为该城在此。《洞悉圣经》也收录了西南12公里处特尔马勒哈塔的提议。'
+  checked_on: '2026-11-25'
+  status: pending

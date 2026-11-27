@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 50 e.c.
+  zh:
+    text: '约公元50年'
 narrative_order:
   series: timoteo
   order: 1
@@ -41,6 +43,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 50 e.c.
+    zh:
+      text: '约公元50年'
   note: Se queda con Silas.
   reason: 'Hch 17:14: los hermanos sacan a Pablo hacia el mar, y Silas y Timoteo se quedan en Berea. Fecha del suceso los-de-berea-examinan-las-escrituras.'
   sources:
@@ -48,6 +52,9 @@ stops:
   - it-timoteo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他和西拉留下来。'
+    reason: '徒17:14：弟兄们把保罗送到海边，西拉和提摩太留在庇哩亚。日期见“庇哩亚人查考圣经”事件。'
 - order: 2
   place: tesalonica
   reference: 1Te 3:1-5
@@ -59,6 +66,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 50 e.c.
+    zh:
+      text: '约公元50年'
   note: Otra lectura de 1Te 3:1 lo haría salir de Atenas; Perspicacia prefiere Berea.
   reason: 1Te 3:2, 6 dice que lo enviaron a Tesalónica y que volvió de visitarlos. Perspicacia «Timoteo» lo hace salir de
     Berea. Año del suceso primera-carta-de-pablo.
@@ -68,6 +77,9 @@ stops:
   - it-atenas
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '按帖前3:1的另一种读法，他会从雅典出发；《洞悉圣经》认为是从庇哩亚。'
+    reason: '帖前3:2、6说派他去帖撒罗尼迦，他探望回来。《洞悉圣经》“提摩太”让他从庇哩亚出发。年份见“保罗的第一封信”事件。'
 - order: 3
   place: corinto
   reference: Hch 18:5; 1Te 3:6
@@ -79,6 +91,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 50 e.c.
+    zh:
+      text: '公元50年秋天'
   note: Silas y Timoteo bajan de Macedonia.
   reason: Hch 18:5 hace llegar a los dos desde Macedonia a Corinto, donde está Pablo. Fechas de los sucesos pablo-llega-a-corinto
     y primera-carta-de-pablo.
@@ -88,3 +102,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '西拉和提摩太从马其顿下来。'
+    reason: '徒18:5让两人从马其顿到哥林多找保罗。日期见“保罗到达哥林多”和“保罗的第一封信”事件。'
+zh:
+  name: '提摩太从庇哩亚到帖撒罗尼迦和哥林多'
+  summary: '保罗不得不逃走时，提摩太留在庇哩亚。保罗请他去帖撒罗尼迦探望弟兄、鼓励他们，他后来带着他们的好消息到了哥林多。'
+  reason: '徒17:14、帖前3:2、6和徒18:5给出各站；《洞悉圣经》“提摩太”认为派他去的时候他还在庇哩亚。日期见“庇哩亚人查考圣经”“保罗到达哥林多”和“保罗的第一封信”事件。'
+  checked_on: '2026-11-25'
+  status: pending

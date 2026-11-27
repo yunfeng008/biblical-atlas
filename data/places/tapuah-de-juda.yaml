@@ -3,6 +3,8 @@ id: tapuah-de-juda
 name: Tapúah
 names:
 - name: Tapúah
+  zh:
+    name: '他普亚'
 type: city
 lat: 31.695528
 lon: 34.996
@@ -21,5 +23,15 @@ links:
 - title: 'Perspicacia: «Tapúah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tap%C3%BAah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“他普亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E6%99%AE%E4%BA%9A/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '他普亚'
+  summary: '犹大示非拉的一个地方，和希伯仑附近的伯他普亚不同，也和以法莲的他普亚不同。有人带着疑问把它认定为贝特纳提夫，在伯利恒以西约20公里。'
+  reason: '《洞悉圣经》“他普亚”第2条；书15:34。OpenBible：只取这个点。'
+  coord_note: '贝特纳提夫，OpenBible 的第一个认定，《洞悉圣经》只作为暂定的说法。'
+  checked_on: '2026-11-25'
+  status: pending

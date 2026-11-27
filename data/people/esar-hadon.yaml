@@ -3,8 +3,13 @@ id: esar-hadon
 name: Esar-Hadón
 names:
 - name: Esar-Hadón
+  zh:
+    name: 以撒哈顿
 - name: Esar-hadón
   note: Grafía de Perspicacia.
+  zh:
+    name: 以撒哈顿
+    note: 《洞悉圣经》的拼法。
 perspicacia: '1200001416'
 summary: Rey de Asiria, uno de los hijos menores de Senaquerib, a quien sucedió tras su asesinato. Reconstruyó Babilonia,
   venció a Tirhacá y tomó Menfis; murió en Harán cuando volvía a Egipto a sofocar una revuelta.
@@ -18,12 +23,21 @@ links:
 - title: 'Perspicacia: «Esar-hadón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esar-had%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以撒哈顿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%92%92%E5%93%88%E9%A1%BF/
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: 列王纪下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: 以赛亚书 37（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/
 relations:
 - type: kin
   person: senaquerib
@@ -36,6 +50,8 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛37:38说他是西拿基立的儿子。
 - type: succeeds
   person: senaquerib
   office: king
@@ -47,5 +63,14 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛37:38：父亲被杀后，他登基做王。《洞悉圣经》补充说，他此前已被立为王储。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 以撒哈顿
+  reason: 《洞悉圣经》“以撒哈顿”第1、2段和“征服埃及”一节；赛37:38；王下19:37；拉4:2。
+  summary: 亚述王，是西拿基立较小的一个儿子，在父亲被刺杀后继承王位。他重建巴比伦，打败特哈加、攻取孟斐斯；回埃及镇压叛乱途中死在哈兰。
+  checked_on: '2026-11-27'
+  status: pending

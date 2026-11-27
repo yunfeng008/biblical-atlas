@@ -3,8 +3,13 @@ id: mebunai
 name: Mebunái
 names:
 - name: Mebunái
+  zh:
+    name: 米布乃
 - name: Mebunai
   note: Grafía de Perspicacia.
+  zh:
+    name: 米布乃
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200002950'
 summary: Husatita, uno de los treinta guerreros de David. Perspicacia cree que es el mismo Sibecai que mató al gigante Saf.
 reason: Perspicacia «Mebunai», «Sibecai» y «Husatita»; 2Sa 23:27.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Mebunai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mebunai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米本奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%9C%AC%E5%A5%88/
 relations:
 - type: same_as
   person: sibecai
@@ -28,6 +36,8 @@ relations:
   reason: 'Perspicacia «Mebunai» y «Sibecai»: al parecer 2Sa 23:27 llama Mebunái a Sibecai, el husatita de 1Cr 11:29.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米布乃”和“西比迦”：撒下23:27看来把西比迦称为米布乃，就是代上11:29的户沙人西比迦。
 - type: tie
   person: david
   word: master
@@ -37,5 +47,14 @@ relations:
   reason: '2Sa 23:27: Mebunái el husatita, uno de los treinta de David.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下23:27：户沙人米布乃，大卫三十勇士之一。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 米布乃
+  reason: 《洞悉圣经》“米布乃”“西比迦”和“户沙人”；撒下23:27。
+  summary: 户沙人，大卫三十勇士之一。《洞悉圣经》认为他就是杀死巨人撒弗的西比迦。
+  checked_on: '2026-11-27'
+  status: pending

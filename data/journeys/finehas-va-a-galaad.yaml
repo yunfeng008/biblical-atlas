@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: acabado el reparto desde Siló y en vida de Josué)'
+  zh:
+    text: '公元前1467年到1450年之间（叙事时间：从示罗分完地之后，约书亚在世时）'
 companions: []
 summary: Las tribus del este levantan un gran altar junto al Jordán. Israel, reunido en Siló, envía a Finehás con diez jefes
   a Galaad; oye la explicación, queda satisfecho y vuelve a informar.
@@ -36,6 +38,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: acabado el reparto desde Siló y en vida de Josué)'
+    zh:
+      text: '公元前1467年到1450年之间（叙事时间：从示罗分完地之后，约书亚在世时）'
   note: Va con diez jefes, uno por cada tribu; no tienen ficha.
   reason: 'Jos 22:12, 13: el pueblo se reúne en Siló y desde allí manda a Finehás. Fecha del suceso «Las tribus del este levantan
     un altar junto al Jordán».'
@@ -45,6 +49,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他带着十个首领去，每个支派一个；他们没有档案。'
+    reason: '书22:12、13：百姓聚集在示罗，从那里派非尼哈去。日期见“东边的支派在约旦河边筑起一座大坛”事件。'
 - order: 2
   place: galaad
   reference: Jos 22:15-31
@@ -56,6 +63,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: acabado el reparto desde Siló y en vida de Josué)'
+    zh:
+      text: '公元前1467年到1450年之间（叙事时间：从示罗分完地之后，约书亚在世时）'
   note: null
   reason: Jos 22:15 los lleva a la tierra de Galaad, donde hablan con las tribus del este. Fecha del suceso «Finehás pide
     cuentas a las tribus del este por el altar».
@@ -65,6 +74,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '书22:15说他们来到基列地，在那里与东边的支派说话。日期见“非尼哈为坛的事质问东边的支派”事件。'
 - order: 3
   place: silo
   reference: Jos 22:32-34
@@ -76,6 +87,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: acabado el reparto desde Siló y en vida de Josué)'
+    zh:
+      text: '公元前1467年到1450年之间（叙事时间：从示罗分完地之后，约书亚在世时）'
   note: El texto dice solo que vuelven a la tierra de Canaán.
   reason: Jos 22:32 los hace volver a Canaán a informar; lo ponemos en Siló porque allí se reunió el pueblo (22:12). Fecha
     del suceso «Finehás informa a Israel y se evita la guerra».
@@ -84,4 +97,13 @@ stops:
   - it-silo
   - si-3
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '经文只说他们回到迦南地。'
+    reason: '书22:32说他们回到迦南去报告；我们把地点定在示罗，因为百姓在那里聚集（22:12）。日期见“非尼哈向以色列人报告，避免了战争”事件。'
+zh:
+  name: '非尼哈质问东边的支派'
+  summary: '东边的支派在约旦河边筑起一座大坛。以色列人在示罗聚集，派非尼哈带着十个首领去基列；他听了他们的解释，感到满意，回去报告。'
+  reason: '书22:9-34记载聚集、行程和返回。没有确切年份：在分地之后、约书亚在世时，和那一章的事件一样。'
+  checked_on: '2026-11-25'
   status: pending

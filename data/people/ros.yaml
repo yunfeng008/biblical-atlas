@@ -3,6 +3,8 @@ id: ros
 name: Ros
 names:
 - name: Ros
+  zh:
+    name: '罗实'
 perspicacia: '1200003765'
 summary: Hijo de Benjamín en la lista de la casa de Jacob. No sale en listas posteriores; quizá murió sin hijos o su línea
   se unió a otra familia.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Ros»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ros/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“罗实”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E5%AE%9E/'
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: '创世记 46（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/46/'
 relations:
 - type: kin
   person: benjamin-hijo-de-jacob
@@ -28,6 +36,8 @@ relations:
   reason: 'Gé 46:21: aparece entre los hijos de Benjamín.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创46:21：出现在便雅悯的儿子中。'
 - type: lived_in
   place: egipto
   inferred: false
@@ -37,5 +47,13 @@ relations:
     allí antes de morir Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创46:21、26：列在埃及雅各家的名单中。《洞悉圣经》“便雅悯”第1项承认他可能在雅各死前生于埃及。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '罗实'
+  summary: '雅各家名单中便雅悯的儿子。后来的名单没有他；也许他死时无子，或他的世系并入别的家族。'
+  reason: '《洞悉圣经》“罗实”第1项；创46:21。'
+  checked_on: '2026-11-27'
+  status: pending

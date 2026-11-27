@@ -3,6 +3,8 @@ id: uriel-jefe-de-los-cohatitas
 name: Uriel
 names:
 - name: Uriel
+  zh:
+    name: 乌列
 perspicacia: 1200004522#2
 disambiguation: El jefe cohatita del traslado del Arca; no Uriel hijo de Táhat (núm. 1) ni el padre de la reina Micaya, madre
   de Abías (núm. 3), según Perspicacia «Uriel».
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Uriel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uriel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E5%88%97/
 relations:
 - type: kin
   person: cohat
@@ -26,8 +31,18 @@ relations:
   reason: 1Cr 15:5 lo pone al frente de los cohatitas, descendientes de Cohat.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上15:5把他列在哥辖人前面，他们是哥辖的后代。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - uriel-hijo-de-tahat
 - uriel-padre-de-micaya
+
+zh:
+  disambiguation: 抬约柜的哥辖族首领乌列，不是他哈的儿子乌列（第1条），也不是王后米该亚（亚比雅的母亲）的父亲乌列（第3条），依据《洞悉圣经》“乌列”。
+  name: 乌列
+  reason: 《洞悉圣经》“乌列”第2条；代上15:5、11-14。
+  summary: 大卫时代哥辖族的利未首领。他分别为圣，和一百二十个弟兄一起帮助把约柜抬到耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

@@ -5,6 +5,8 @@ id: marot
 name: Marot
 names:
 - name: Marot
+  zh:
+    name: 玛律
 type: city
 lat: null
 lon: null
@@ -28,6 +30,10 @@ candidates:
   note: Punto de Beit Ummar, segunda resolución de OpenBible para Maroth, porque es el sitio que Perspicacia da a Maarat.
   coord_source: openbible:a1ba491
   coord_url: https://www.openbible.info/geo/ancient/a1ba491/maroth
+  zh:
+    name: 在贝特乌马尔附近，如果它是书15:59的玛腊
+    note: 贝特乌马尔的点，OpenBible 给“玛律”的第二个解析，因为那是《洞悉圣经》给玛腊的地点。
+    reason: 《洞悉圣经》“玛律”收录了有人把它等同于玛腊的看法，“玛腊”把玛腊放在贝特乌马尔附近，在希伯仑以北约11公里。
 summary: 'Localidad que Miqueas nombra al anunciar el juicio sobre Judá y Jerusalén: sus habitantes esperaban algo bueno.
   El nombre viene de una raíz que significa «ser amargo».'
 reason: 'Perspicacia «Marot»; Miq 1:12. Su sitio exacto se ignora: el candidato solo recoge una propuesta.'
@@ -42,6 +48,20 @@ links:
 - title: 'Perspicacia: «Marot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Marot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛律”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%BE%8B/
 - title: Miqueas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/miqueas/1/
   type: bible
+  zh:
+    title: 弥迦书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BC%A5%E8%BF%A6%E4%B9%A6/1/
+zh:
+  name: 玛律
+  not_claimed:
+  - 玛律就是书15:59的玛腊：《洞悉圣经》只说有人这样想。
+  reason: 《洞悉圣经》“玛律”；弥1:12。确切位置不知道：候选地点只收录了一个提议。
+  summary: 弥迦在宣布对犹大和耶路撒冷的审判时提到的地方：居民期待好事。这个名字来自一个意思是“变苦”的词根。
+  checked_on: '2026-11-25'
+  status: pending

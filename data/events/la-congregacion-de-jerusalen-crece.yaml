@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 34 e.c. (tiempo narrativo: después de Pentecostés y antes de la conversión de Saulo)'
+  zh:
+    text: '公元33至34年之间（叙事时间：五旬节之后、扫罗归信之前）'
 narrative_order:
   series: hechos
   order: 242
@@ -44,6 +46,18 @@ links:
 - title: Hechos 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/2/
   type: bible
+  zh:
+    title: '使徒行传 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/2/'
 search: Hechos 2:42-47
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶路撒冷会众分享财物，不断增长'
+  summary: '在五旬节受洗的人向使徒学习，一起祷告，在家里一起吃饭，天天去圣殿。他们变卖财物，按需要分给人，信徒天天增加。'
+  reason: '徒2:42-47及第46节的学习注释。《为上帝的王国作彻底的见证》第3章的一条注释解释说，分东西是自愿的、暂时的，是为了留下来学习的访客。'
+  search: '徒2:42-47'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '资料没有给出年份：这个时间段介于33年五旬节和34年扫罗归信之间，两件事都是研究3定过年份的。'

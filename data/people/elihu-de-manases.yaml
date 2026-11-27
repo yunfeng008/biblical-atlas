@@ -3,6 +3,8 @@ id: elihu-de-manases
 name: Elihú
 names:
 - name: Elihú
+  zh:
+    name: 以利户
 perspicacia: 1200001306#4
 disambiguation: Elihú de Manasés, jefe de mil con David (1Cr 12:20); no el amigo de Job, el antepasado de Samuel ni el hermano
   de David.
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Elihú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elih%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%88%B7/
 relations:
 - type: tie
   person: david
@@ -31,5 +36,15 @@ relations:
   reason: '1Cr 12:20, 21: se pasó a David, lo ayudó contra los saqueadores y llegó a ser jefe en su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:20、21：他归顺大卫，帮助大卫对抗劫掠的队伍，后来做了他军队里的首领。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 玛拿西人以利户，大卫手下的一千夫长（代上12:20）；不是约伯的朋友、撒母耳的先祖，也不是大卫的兄弟。
+  name: 以利户
+  reason: 《洞悉圣经》“以利户”第4条；代上12:19-21。
+  summary: 玛拿西的一千夫长，在大卫去洗革拉时离开扫罗归顺大卫。他和大卫一起对抗劫掠的队伍，后来做了大卫军队里的首领。
+  checked_on: '2026-11-27'
+  status: pending

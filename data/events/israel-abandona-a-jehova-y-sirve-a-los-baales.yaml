@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: muertos Josué y los ancianos de su generación)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：约书亚和他那一代的长老都死了之后）'
 narrative_order:
   series: jueces
   order: 2010
@@ -31,10 +33,22 @@ links:
 - title: Jueces 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/2/
   type: bible
+  zh:
+    title: '士师记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/2/'
 history:
 - date: '2026-09-29'
   change: 'El límite final pasa de 1117 a c. 1173 a.e.c.: Perspicacia «Jueces, Libro de» hace de Jue 1:1-3:6 la introducción
     del relato que sigue en orden desde Jue 3:7, así que el suceso va antes de Otniel.'
   source: it-jueces
+  zh:
+    change: '最后的界限从公元前1117年改到约公元前1173年：《洞悉圣经》“士师记”说，士1:1-3:6是引言，叙述从士3:7起按顺序写，所以这件事在俄陀聂之前。'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '以色列人离弃耶和华，去拜巴力'
+  summary: '约书亚和他那个时代的长老死了之后，新一代人拜巴力和亚斯她录。耶和华把他们交给掳掠者，又给他们士师拯救他们，但每位士师一死，他们又再次败坏。'
+  reason: '士2:10-19；《洞悉圣经》“士师记”：这是全卷书的循环，是引言的一部分，在俄陀聂之前。界限：约书亚之死，约公元前1450年（研究3）；耶弗他，约公元前1173年（《洞悉圣经》“耶弗他”）。'
+  checked_on: '2026-11-25'
+  status: pending

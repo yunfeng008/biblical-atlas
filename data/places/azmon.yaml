@@ -4,6 +4,9 @@ name: Azmón
 names:
 - name: Azmón
   note: Quizá «osario» (Perspicacia).
+  zh:
+    name: '亚斯们'
+    note: '可能意为“骸骨堆”（《洞悉圣经》）。'
 type: region
 lat: 30.666667
 lon: 34.366667
@@ -24,8 +27,21 @@ links:
 - title: 'Perspicacia: «Azmón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azm%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚斯们”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E4%BB%AC/'
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: '民数记 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚斯们'
+  summary: '以色列地南界上哈萨亚达之后的点。边界从那里转向埃及溪。'
+  reason: '《洞悉圣经》“亚斯们”；民34:4、5。OpenBible：仅取该点。'
+  coord_note: '隐凯塞梅的点，OpenBible的第二个认定：即《洞悉圣经》提出的隐凯塞梅，在加低斯西北约13公里，有一小泉。《洞悉圣经》未提及第一个，隐穆韦利赫。'
+  checked_on: '2026-11-25'
+  status: pending

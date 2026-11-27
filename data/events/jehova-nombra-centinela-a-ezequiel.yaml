@@ -15,6 +15,8 @@ narrative_order:
   elapsed:
     days: 7
     reason: 'Eze 3:15, 16: la palabra llega al acabar los siete días que pasó aturdido en Tel-Abib.'
+    zh:
+      reason: 结3:15、16：他在提拉比惊愕了七天之后，耶和华的话就临到了他。
 places:
 - tel-abib
 - caldea
@@ -38,5 +40,15 @@ links:
 - title: 'Perspicacia: «Ezequiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以西结”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93/
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: 耶和华立以西结作以色列家的守望者
+  summary: 一周之后，耶和华立以西结作以色列的守望者。他要警告恶人和偏离正路的义人；如果他不说话，耶和华要向他追讨那人的血；如果他警告了，就救了自己的命。
+  reason: 结3:16-21。《洞悉圣经》“基巴尔”第3段把他的守望任务定在提拉比，公元前613年；“以西结” “守望者”一节解释了他的责任。
+  checked_on: '2026-11-25'
+  status: pending

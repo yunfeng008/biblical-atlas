@@ -2,6 +2,8 @@
 id: dios-bendice-a-jacob-en-betel
 title: Dios bendice a Jacob en Betel y confirma su nombre de Israel
 date:
+  zh:
+    text: '公元前1761年至1751年之间（叙事时间：雅各回到迦南之后、便雅悯出生之前）'
   from: -1760
   to: -1750
   precision: range
@@ -30,5 +32,15 @@ links:
 - title: Génesis 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/35/
   type: bible
+  zh:
+    title: '创世记 35（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/35/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '上帝在伯特利祝福雅各，确认他名叫以色列'
+  summary: '上帝再次向雅各显现，确认他名叫以色列，并向他重申对亚伯拉罕和以撒的应许。雅各立了一根石柱，在上面浇了奠祭。'
+  reason: '雅各在公元前1761年回到迦南（研究3）；便雅悯在雅各公元前1711年去世时是40到50岁（《洞悉圣经》“便雅悯”）。'
+  checked_on: '2026-11-25'
+  status: pending

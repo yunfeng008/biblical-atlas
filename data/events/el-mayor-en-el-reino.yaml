@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Tras la Pascua de 32 e.c.
+  zh:
+    text: '公元32年逾越节之后'
 places:
 - capernaum
 people:
@@ -42,5 +44,15 @@ history:
   change: 'Faltaba Juan: Mr 9:38-40 cuenta que quisieron impedir a otro expulsar demonios en nombre de Jesús y que Jesús lo
     corrigió. Se añade a personas y al resumen.'
   source: marcos-9
+  zh:
+    change: '原来没有约翰：可9:38-40记载他们想拦阻另一个奉耶稣的名赶鬼的人，耶稣纠正了他。约翰列入人物和概述。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '谁是王国里最大的；迷失的羊和不肯饶恕人的奴仆'
+  summary: '门徒争论谁最大，耶稣以一个孩子为榜样。约翰想拦阻一个奉耶稣的名赶鬼的人，耶稣纠正了他。他讲了迷失的羊和不肯饶恕人的奴仆的比喻。'
+  reason: '附录A7-E的表格给出了时间和地点。表格沿用上一行的地点；《耶稣》第62至64章。'
+  search: '谁是最大的'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: natan-padre-de-zabud
 name: Natán
 names:
 - name: Natán
+  zh:
+    name: 拿单
 perspicacia: null
 disambiguation: El padre de Zabud y, según Perspicacia, también de Azarías (1Re 4:5); quizá el profeta Natán, pero no Natán
   hijo de David ni Natán de Zobá.
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Zabud»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zabud/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒布得”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E5%B8%83%E5%BE%97/
 relations:
 - type: same_as
   person: natan-profeta
@@ -36,5 +41,15 @@ relations:
     fuera el profeta, sin afirmarlo.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:5提到拿单是亚撒利雅和撒布的父亲；《洞悉圣经》“撒布”和“拿单”第2条说他可能是先知，没有断言。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 撒布的父亲，按《洞悉圣经》也是亚撒利雅的父亲（王上4:5）；可能是先知拿单，但不是大卫的儿子拿单，也不是琐巴的拿单。
+  name: 拿单
+  reason: 《洞悉圣经》“撒布”和“拿单”第2条，那条没有把他单独编号；王上4:5。
+  summary: 撒布的父亲，撒布是所罗门的朋友、祭司；也是众官长的首领亚撒利雅的父亲。《洞悉圣经》没有给他单独的条目，认为他可能是先知拿单。
+  checked_on: '2026-11-27'
+  status: pending

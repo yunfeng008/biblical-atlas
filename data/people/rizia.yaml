@@ -3,6 +3,8 @@ id: rizia
 name: Rizía
 names:
 - name: Rizía
+  zh:
+    name: '利细雅'
 perspicacia: '1200003747'
 summary: Aserita, hijo de Ulá; guerrero y cabeza de familia.
 reason: Perspicacia «Rizía»; 1Cr 7:39, 40.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Rizía»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Riz%C3%ADa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利细雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E8%B0%A2/'
 relations:
 - type: kin
   person: ula
@@ -23,5 +28,13 @@ relations:
   reason: 1Cr 7:39 lo cuenta entre los hijos de Ulá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上7:39把他列为乌拉的儿子之一。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '利细雅'
+  summary: '亚设人，乌拉的儿子；勇士和族长。'
+  reason: '《洞悉圣经》“利细雅”；代上7:39、40。'
+  checked_on: '2026-11-27'
+  status: pending

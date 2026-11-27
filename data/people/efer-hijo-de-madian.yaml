@@ -3,6 +3,8 @@ id: efer-hijo-de-madian
 name: Éfer
 names:
 - name: Éfer
+  zh:
+    name: 以弗
 perspicacia: 1200001384#1
 disambiguation: Éfer hijo de Madián; no Éfer de Judá ni el cabeza de Manasés.
 summary: Segundo hijo de Madián que nombra la Biblia; nieto de Abrahán y Queturá.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Éfer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89fer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以弗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%BC%97/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: madian
@@ -30,8 +38,18 @@ relations:
   reason: Gé 25:4.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:4。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - efer-hijo-de-ezra
 - efer-de-manases
+
+zh:
+  disambiguation: 米甸的儿子以弗；不是犹大的以弗，也不是玛拿西的首领。
+  name: 以弗
+  reason: 《洞悉圣经》“以弗”第1条；创25:4。
+  summary: 圣经提到的米甸的第二个儿子；亚伯拉罕和基土拉的孙子。
+  checked_on: '2026-11-27'
+  status: pending

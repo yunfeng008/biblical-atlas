@@ -2,6 +2,8 @@
 id: jacob-sube-a-betel
 title: Jacob sube a Betel y levanta el altar de El-Betel
 date:
+  zh:
+    text: '公元前1761年至1751年之间（叙事时间：雅各回到迦南之后、便雅悯出生之前）'
   from: -1760
   to: -1750
   precision: range
@@ -39,5 +41,15 @@ links:
 - title: Génesis 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/35/
   type: bible
+  zh:
+    title: '创世记 35（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/35/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '雅各上伯特利，筑了伊勒伯特利的坛'
+  summary: '奉上帝的命令，雅各叫全家交出外邦神像，埋在示剑附近，上伯特利去筑坛。利百加的奶妈底波拉死在那里。'
+  reason: '雅各在公元前1761年回到迦南（研究3）；便雅悯在雅各公元前1711年去世时是40到50岁（《洞悉圣经》“便雅悯”）。底波拉死于利百加出嫁约125年后（《洞悉圣经》“底波拉”）。'
+  checked_on: '2026-11-25'
+  status: pending

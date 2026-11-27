@@ -3,10 +3,18 @@ id: hazar-susa
 name: Hazar-Susá
 names:
 - name: Hazar-Susá
+  zh:
+    name: '哈萨苏撒'
 - name: Hazar-Susim
   note: Así la llama 1Cr 4:31.
+  zh:
+    name: '哈萨苏心'
+    note: '代上4:31这样叫它。'
 - name: Hazar-susah
   note: Grafía de Perspicacia.
+  zh:
+    name: '哈萨苏撒'
+    note: '《洞悉圣经》的拼法。'
 type: city
 lat: null
 lon: null
@@ -28,6 +36,10 @@ candidates:
   coord_source: openbible:ab270f6
   coord_url: https://www.openbible.info/geo/ancient/ab270f6/hazar-susah
   note: Primer punto de la ficha «Hazar-susah» de OpenBible.
+  zh:
+    name: '珊萨尼亚废丘，在别是巴东北偏北'
+    reason: '如果它是珊撒那的另一个名字，像好几位学者认为的那样可能，它会在那里。'
+    note: 'OpenBible“哈萨苏撒”条目的第一个点。'
 - name: Sbalat Abu Susein, al oeste de Beer-Seba
   geometry:
     type: point
@@ -42,6 +54,10 @@ candidates:
   coord_source: openbible:ab270f6
   coord_url: https://www.openbible.info/geo/ancient/ab270f6/hazar-susah
   note: Punto de la segunda identificación de la ficha «Hazar-susah» de OpenBible.
+  zh:
+    name: '斯巴拉特·阿布·苏塞因，在别是巴以西'
+    reason: '如果它和珊撒那不同，有人把它放在别是巴以西约26公里。'
+    note: 'OpenBible“哈萨苏撒”条目的第二个认定的点。'
 summary: Enclave de Simeón en el sur de Judá, también llamado Hazar-Susim; su nombre habla de yeguas. Quizá es otro nombre
   de Sansaná, la ciudad de Jos 15:31.
 reason: Perspicacia «Hazar-susah»; Jos 19:5; 1Cr 4:31. Dos propuestas, sin identificación segura.
@@ -54,8 +70,20 @@ links:
 - title: 'Perspicacia: «Hazar-susah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hazar-susah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈萨苏撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%90%A8%E8%8B%8F%E6%92%92/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '哈萨苏撒'
+  summary: '西缅在犹大南部的飞地，也叫哈萨苏心；它的名字和母马有关。它可能是书15:31的珊撒那的另一个名字。'
+  reason: '《洞悉圣经》“哈萨苏撒”；书19:5；代上4:31。有两个建议，没有确定的认定。'
+  checked_on: '2026-11-25'
+  status: pending

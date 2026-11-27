@@ -3,6 +3,8 @@ id: paros
 name: Parós
 names:
 - name: Parós
+  zh:
+    name: 巴录
 perspicacia: '1200003387'
 summary: Fundador de una familia israelita. En 537 a.e.c. volvieron a Jerusalén con Zorobabel 2.172 de sus descendientes.
 reason: Perspicacia «Parós»; Esd 2:3.
@@ -17,6 +19,16 @@ links:
 - title: 'Perspicacia: «Parós»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Par%C3%B3s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“帕录”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%95%E5%BD%95/
 checked_on: '2026-10-14'
 status: verified
 relations: []
+
+zh:
+  name: 巴录
+  reason: 《洞悉圣经》“巴录”；拉2:3。
+  summary: 一个以色列家族的始祖。公元前537年，他的后代中有2172人和所罗巴伯一起回到耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

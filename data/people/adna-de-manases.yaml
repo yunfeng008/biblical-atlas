@@ -3,8 +3,13 @@ id: adna-de-manases
 name: Adná
 names:
 - name: Adná
+  zh:
+    name: 亚拿
 - name: Adnah
   note: Otra grafía, en la nota de 1Cr 12:20 y en Perspicacia.
+  zh:
+    name: 押拿
+    note: 另一种写法，见代上12:20的注释和《洞悉圣经》。
 perspicacia: 1200000108#1
 summary: Jefe de mil de Manasés que dejó a Saúl y se pasó a David cuando iba a Ziclag. Luchó con él contra la banda de saqueadores
   y fue jefe de su ejército.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Adnah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adnah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“押拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E6%8B%BF/
 disambiguation: Adná de Manasés, jefe de mil que se pasó a David (1Cr 12:20); no el general Adnah de Jehosafat ni los Adná
   de tiempos de Esdras.
 relations:
@@ -28,9 +36,19 @@ relations:
   reason: '1Cr 12:20, 21: se pasó a David, lo ayudó contra los saqueadores y llegó a ser jefe en su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:20、21：他投奔大卫，帮助大卫对抗劫掠者，后来成为大卫军队的首领。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - adna-general-de-jehosafat
 - adna-descendiente-de-pahat-moab
 - adna-de-la-casa-de-harim
+
+zh:
+  disambiguation: 玛拿西人亚拿，投奔大卫的千夫长（代上12:20）；不是约沙法的将军押拿，也不是以斯拉时代的亚拿。
+  name: 亚拿
+  reason: 《洞悉圣经》“押拿”第1条；代上12:19-21。
+  summary: 玛拿西的千夫长；大卫去洗革拉时，他离开扫罗投奔大卫。他和大卫一起对抗劫掠的匪帮，后来成为大卫军队的首领。
+  checked_on: '2026-11-27'
+  status: pending

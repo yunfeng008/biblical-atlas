@@ -3,8 +3,13 @@ id: naara
 name: Naará
 names:
 - name: Naará
+  zh:
+    name: 拿拉
 - name: Naarán
   note: Nombre de 1Cr 7:28; Perspicacia «Naarán» la da, al parecer, por la misma ciudad que Naará.
+  zh:
+    name: 拿兰
+    note: 代上7:28的名字；《洞悉圣经》“拿兰”看来把它当作跟拿拉同一座城。
 type: city
 lat: 31.893472
 lon: 35.42475
@@ -25,13 +30,28 @@ links:
 - title: 'Perspicacia: «Naará»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Naar%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E6%8B%89/
 - title: Josué 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/16/
   type: bible
+  zh:
+    title: 约书亚记 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/16/
 history:
 - date: '2026-10-12'
   change: El resumen dejaba Naarán como otra ciudad posible; Perspicacia «Naarán» la iguala, al parecer, con Naará, y esta
     ficha lleva ya los dos nombres.
   source: 1-cronicas-7
+  zh:
+    change: 摘要原来把拿兰当作另一座可能的城；《洞悉圣经》“拿兰”看来把它等同于拿拉，这个条目已经有了这两个名字。
 checked_on: '2026-10-12'
 status: verified
+zh:
+  coord_note: 特尔·吉斯尔的点，在耶利哥西北约3公里，《洞悉圣经》带保留提议它。它也是 OpenBible 的第一个定点，OpenBible 叫它拿兰。
+  name: 拿拉
+  reason: 《洞悉圣经》“拿拉”第2条；书16:7。OpenBible：只取这个点。
+  summary: 以法莲东界上的一座城，靠近耶利哥。历代志上第7章叫它拿兰；《洞悉圣经》认为就是同一座。
+  checked_on: '2026-11-25'
+  status: pending

@@ -33,14 +33,30 @@ links:
 - title: 2 Corintios 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-corintios/2/
   type: bible
+  zh:
+    title: '哥林多后书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%90%8E%E4%B9%A6/2/'
 - title: 'Perspicacia: «Corintios, Cartas a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Corintios-Cartas-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哥林多书信”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E6%9E%97%E5%A4%9A%E4%B9%A6%E4%BF%A1/'
 search: perdonar al expulsado arrepentido 2 Corintios 2
 history:
 - date: '2026-09-29'
   change: 'Pasa de la serie 2-corintios a hechos con el número 2004, tras Hch 20:1: build.py ordena por serie y lo ponía antes
     de que Pablo dejara Éfeso. Perspicacia pone Éfeso, Troas y luego Macedonia.'
   source: it-corintios
+  zh:
+    change: '从哥林多后书系列转到使徒行传系列，编号2004，在徒20:1之后：构建脚本按系列排序，原来把它排在保罗离开以弗所之前。《洞悉圣经》给出的顺序是以弗所、特罗亚，然后是马其顿。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗请人饶恕哥林多悔改的被赶之人'
+  summary: '哥林多会众赶出去的那个人，已经受到大多数人的责备，够了。保罗从马其顿写信，请他们饶恕他、安慰他、向他显明爱心。'
+  reason: '林后2:6的注释认定他就是哥林多前书吩咐赶出去的淫乱之人，并说他已经悔改。《洞悉圣经》“哥林多前书、后书”把这封信定在约55年的马其顿。事情发生在两个地方：没有人被定位在某地。'
+  search: '饶恕悔改的被赶之人 哥林多后书2章'
+  checked_on: '2026-11-25'
+  status: pending

@@ -4,11 +4,20 @@ name: Torrente de Egipto
 names:
 - name: Torrente de Egipto
   note: La nota de Nú 34:5 da también «wadi».
+  zh:
+    name: '埃及小河'
+    note: '民34:5的注释也给出“干河谷”。'
 - name: Valle torrencial de Egipto
   note: Nombre del artículo de Perspicacia.
+  zh:
+    name: '埃及溪谷'
+    note: '《洞悉圣经》文章的名字。'
 - name: Wadi el-ʽArish
   modern: true
   note: Uadi con el que Perspicacia suele relacionar el torrente; llega al Mediterráneo junto al pueblo de El-ʽArish.
+  zh:
+    name: '亚里士干河谷'
+    note: '《洞悉圣经》通常联系起来的干河谷；到地中海边、亚里士村附近。'
 type: river
 lat: 31.145708
 lon: 33.80649
@@ -32,8 +41,21 @@ links:
 - title: 'Perspicacia: «Egipto, Valle torrencial de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Egipto-Valle-torrencial-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“埃及溪谷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%83%E5%8F%8A%E6%BA%AA%E8%B0%B7/'
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: '民数记 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '埃及小河'
+  summary: '标明应许之地西南边界的大干河谷。人们把它和亚里士干河谷联系起来，夏天干涸，雨季水涨，流入地中海。'
+  reason: '《洞悉圣经》“埃及溪谷”；民34:5。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 在亚里士干河谷的点，靠近它的入海口。这条河道从西奈内陆200多公里外流来。'
+  checked_on: '2026-11-25'
+  status: pending

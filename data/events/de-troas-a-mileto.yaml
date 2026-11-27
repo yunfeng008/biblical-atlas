@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: primavera de 56 e.c.
+  zh:
+    text: '公元56年春天'
   detail:
     season: spring
 narrative_order:
@@ -42,6 +44,17 @@ links:
 - title: Hechos 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/20/
   type: bible
+  zh:
+    title: '使徒行传 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/20/'
 search: Troas Asón Mitilene Quíos Samos Mileto
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '从特罗亚到米利都，保罗步行到亚朔'
+  summary: '同伴们从特罗亚乘船到亚朔，保罗走陆路，约32公里。他在那里上船，船经过米推利尼、基阿对面和撒摩，来到米利都，没有在以弗所停留。'
+  reason: '《洞悉圣经》“亚朔”、“米推利尼”、“基阿”和“米利都”：这是56年春天的旅程。保罗想赶到耶路撒冷过五旬节（徒20:16；研究3，第26段）。'
+  search: '特罗亚 亚朔 米推利尼 基阿 撒摩 米利都'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: requem-rey-de-madian
 name: Réquem
 names:
 - name: Réquem
+  zh:
+    name: '利金'
 perspicacia: 1200003686#1
 disambiguation: Réquem, rey de Madián; no el manasita ni el judaíta de 1 Crónicas, ni la ciudad de Benjamín del mismo nombre.
 summary: Rey madianita, uno de los cinco que murieron en la guerra con que Israel castigó a Madián por el pecado de Peor.
@@ -19,16 +21,26 @@ links:
 - title: 'Perspicacia: «Réquem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/R%C3%A9quem/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利金”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E9%87%91/'
 - title: Números 31 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/31/
   type: bible
+  zh:
+    title: '民数记 31（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/民数记/31/'
 history:
 - date: '2026-09-29'
   change: 'Jos 13:21 dice que vivían en la tierra de Sehón que pasó a Rubén: ya lleva relación de lugar.'
   source: josue-13
+  zh:
+    change: '书13:21说他们住在归于流便的西宏之地：已带有地点关系。'
 - date: '2026-09-29'
   change: 'La relación con Sehón estaba al revés: es su vasallo, no su señor (Jos 13:21 y su nota).'
   source: josue-13
+  zh:
+    change: '与西宏的关系颠倒了：他是西宏的臣属，不是西宏的主子（书13:21及其注释）。'
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -41,6 +53,8 @@ relations:
   reason: 'Jos 13:21: Réquem y los otros jefes madianitas vivían en la tierra del reino de Sehón que Moisés dio a Rubén.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '书13:21：利金和其他米甸首领住在摩西分给流便的西宏王国之地。'
 - type: tie
   person: sehon
   word: master
@@ -50,6 +64,15 @@ relations:
   reason: 'Jos 13:21 y su nota: Réquem era uno de los reyes madianitas subordinados a Sehón.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '书13:21及其注释：利金是臣属于西宏的米甸王之一。'
 distinct_from:
 - requem-hijo-de-hebron
 - requem-de-manases
+zh:
+  name: '利金'
+  disambiguation: '米甸王利金；不是玛拿西人、历代志中的犹大人，也不是同名的便雅悯城。'
+  summary: '米甸王，在以色列因毗珥的罪惩罚米甸的战争中阵亡的五王之一。《洞悉圣经》认为他们臣属于亚摩利人。'
+  reason: '《洞悉圣经》“利金”第1项；民31:8；书13:21。据“米甸，米甸人”第3项，他们看来住在摩押和西宏附近；书13:21把他们列在分给流便的西宏之地。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: helez-hijo-de-azarias
 name: Hélez
 names:
 - name: Hélez
+  zh:
+    name: 希利斯
 perspicacia: 1200001973#2
 summary: Descendiente de Judá, hijo de Azarías y padre de Eleasá.
 reason: Perspicacia «Hélez», núm. 2; 1Cr 2:39.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Hélez»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/H%C3%A9lez/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希利斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%88%A9%E6%96%AF/
 relations:
 - type: kin
   person: azarias-hijo-de-jehu
@@ -23,8 +28,18 @@ relations:
   reason: '1Cr 2:39: Azarías fue su padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:39：亚撒利雅是他的父亲。
 disambiguation: Hélez hijo de Azarías, de la línea de Jarhá; no Hélez el paltita, uno de los guerreros de David.
 distinct_from:
 - helez-el-paltita
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚撒利雅的儿子希利斯，出自耶哈一系；不是帕勒提人希利斯，大卫的勇士之一。
+  name: 希利斯
+  reason: 《洞悉圣经》“希利斯”第2条；代上2:39。
+  summary: 犹大的后裔，亚撒利雅的儿子，以利亚萨的父亲。
+  checked_on: '2026-11-27'
+  status: pending

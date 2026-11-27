@@ -3,8 +3,13 @@ id: asan
 name: Asán
 names:
 - name: Asán
+  zh:
+    name: '亚珊'
 - name: Ain
   note: Nombre que le da Jos 21:16 en la lista de las ciudades levitas (Perspicacia «Ain», núm. 3; 1Cr 6:59).
+  zh:
+    name: '亚因'
+    note: '书21:16在利未城列表中给它的名称（《洞悉圣经》“亚因”第3条；代上6:59）。'
 type: city
 lat: null
 lon: null
@@ -26,6 +31,10 @@ candidates:
   coord_source: openbible:ab5175f
   coord_url: https://www.openbible.info/geo/ancient/ab5175f/ashan
   note: Primer punto de la ficha «Ashan» de OpenBible.
+  zh:
+    name: '基尔贝特阿珊'
+    reason: '有人将其置于此，在别是巴西北约2.5公里，亚珊溪旁。'
+    note: 'OpenBible“亚珊”条目的第一个点。'
 - name: Tell Beit Mirsim
   geometry:
     type: point
@@ -40,6 +49,10 @@ candidates:
   coord_source: openbible:ab5175f
   coord_url: https://www.openbible.info/geo/ancient/ab5175f/ashan
   note: Punto de Tell Beit Mirsim, segunda identificación de la ficha «Ashan» de OpenBible.
+  zh:
+    name: '特尔贝特米尔辛'
+    reason: '阿哈罗尼认为在特尔贝特米尔沙姆，别是巴北北东约25公里；OpenBible称之为特尔贝特米尔辛。'
+    note: '特尔贝特米尔辛的点，OpenBible“亚珊”条目的第二个认定。'
 summary: Ciudad de la Sefelá dada primero a Judá, luego a Simeón y después a los levitas descendientes de Cohat. Jos 21:16
   parece llamarla Ain. Perspicacia recoge dos sitios posibles.
 reason: 'Perspicacia «Asán» y «Ain», núm. 3; Jos 15:42; 19:7; 1Cr 6:59. OpenBible: solo los puntos.'
@@ -56,11 +69,26 @@ links:
 - title: 'Perspicacia: «Asán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/As%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚珊”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8F%8A/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: '约书亚记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '亚珊'
+  summary: '示非拉的城，先给犹大，后给西缅，再给哥辖后裔的利未人。书21:16似乎称之为亚因。《洞悉圣经》收录两个可能地点。'
+  reason: '《洞悉圣经》“亚珊”和“亚因”第3条；书15:42；19:7；代上6:59。OpenBible：仅取该点。'
+  checked_on: '2026-11-25'
+  status: pending

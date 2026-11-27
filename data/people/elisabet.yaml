@@ -3,6 +3,8 @@ id: elisabet
 name: Elisabet
 names:
 - name: Elisabet
+  zh:
+    name: '以利沙伯'
 summary: Madre de Juan el Bautista y esposa del sacerdote Zacarías, de la familia de Aarón. Ya mayor y estéril, concibió a
   Juan; en su sexto mes la visitó su pariente María.
 reason: Perspicacia «Elisabet» (párr. 2) y Lu 1:5-7, 36-45.
@@ -20,6 +22,8 @@ relations:
   reason: Lu 1:5 la hace descendiente de Aarón; la nota de estudio traduce literalmente «de las hijas de Aarón».
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路1:5说她是亚伦的后代；学习注释直译为“亚伦的女儿之一”。'
 - type: lived_in
   place: judea
   inferred: false
@@ -30,13 +34,27 @@ relations:
     2.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路1:39、40和65节：她的家在犹太山区的一座城里，按《耶稣——道路、真理、生命》第2章，那座城靠近耶路撒冷。'
 links:
 - title: 'Perspicacia: «Elisabet»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elisabet/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以利沙伯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%B2%99%E4%BC%AF/'
 - title: Lucas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/1/
   type: bible
+  zh:
+    title: '路加福音 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/1/'
 perspicacia: '1200001323'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '以利沙伯'
+  summary: '施洗者约翰的母亲，祭司撒迦利亚的妻子，出身亚伦家族。她年纪大了，又不能生育，后来怀了约翰；怀孕第六个月时，她的亲属马利亚来探望她。'
+  reason: '《洞悉圣经》“以利沙伯”（第2段）和路1:5-7、36-45。'
+  checked_on: '2026-11-25'
+  status: pending

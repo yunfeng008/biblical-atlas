@@ -3,189 +3,374 @@ id: jerusalen
 name: Jerusalén
 names:
 - name: Jerusalén
+  zh:
+    name: '耶路撒冷'
 - name: Salem
   note: Nombre más antiguo que se conoce de la ciudad, en tiempos de Abrahán (Gé 14:18).
+  zh:
+    name: '撒冷'
+    note: '这座城市已知最古老的名字，亚伯拉罕时代就这样称呼它（创14:18）。'
 - name: Jebús
   to: -1069
   note: Nombre que a veces recibió mientras la ocupaban los jebuseos, hasta que David la tomó en 1070 a.e.c. (Jue 19:10).
+  zh:
+    name: '耶布斯'
+    note: '耶布斯人占据此城期间它有时用的名字，直到大卫在公元前1070年攻取它（士19:10）。'
 - name: Ciudad de David
   from: -1069
   note: Nombre de la fortaleza de Sion que David tomó y habitó (2Sa 5:7).
+  zh:
+    name: '大卫城'
+    note: '大卫攻取并居住的锡安堡垒的名字（撒下5:7）。'
 - name: Sion
   note: Nombre de la fortaleza y, por extensión, de la ciudad (Is 33:20). Es la grafía de la TNM; Perspicacia escribe «Sión».
+  zh:
+    name: '锡安'
+    note: '堡垒的名字，引申指整座城（赛33:20）。这是新世界译本的拼写；《洞悉圣经》写作“Sión”。'
 - name: Ciudad santa
   note: Se la llamaba así porque en ella estaba el templo de Jehová (Mt 4:5; Ne 11:1).
+  zh:
+    name: '圣城'
+    note: '这样称呼它是因为耶和华的圣殿在那里（太4:5；尼11:1）。'
 - name: Jebusí
   note: Así la llama Jos 18:28, por los jebuseos que la habitaban.
+  zh:
+    name: '耶布西'
+    note: '约书亚记18:28这样称呼它，因住在那里的耶布斯人而得名。'
 - name: Jehová Es Nuestra Justicia
   note: Nombre que Jer 33:16 da a la Jerusalén restaurada; Perspicacia «Jehová Es Nuestra Justicia» dice que el nombre de
     Dios puesto sobre ella asegura su justicia.
+  zh:
+    name: '耶和华是我们的义'
+    note: '耶利米书33:16给复兴后的耶路撒冷起的名字；《洞悉圣经》“耶和华是我们的义”说，上帝的名字加在它身上保证了它的公义。'
 parts:
 - name: Torre de Siloam
   note: Torre de la ciudad que cayó y mató a 18 personas (Lu 13:4). Perspicacia «Siloam» no conoce su sitio exacto; la nota
     de estudio la pone probablemente cerca del estanque de Siloam.
+  zh:
+    name: '西罗亚楼'
+    note: '城里的一座楼，倒塌压死了18个人（路13:4）。《洞悉圣经》“西罗亚”不知道它的确切位置；学习注释认为它可能在西罗亚池附近。'
 - name: Puerta de las Ovejas
   note: Puerta del norte, cerca del templo, junto al estanque de Betzata (Jn 5:2). Perspicacia ve probable que sea la que
     reconstruyeron los sacerdotes con Nehemías (Ne 3:1) u otra en el mismo sitio.
+  zh:
+    name: '羊门'
+    note: '北边的门，靠近圣殿，在毕士大池旁（约5:2）。《洞悉圣经》认为它可能是尼希米时代祭司重建的那座门（尼3:1），或是同一地点的另一座门。'
 - name: Fortaleza Antonia
   note: Cuartel de la tropa romana pegado al recinto del templo, en su ángulo noroeste; allí subieron a Pablo tras el motín
     (nota de estudio de Hch 21:34).
+  zh:
+    name: '安东尼亚营楼'
+    note: '紧贴圣殿范围西北角的罗马驻军营房；暴乱后保罗被带到那里（徒21:34的学习注释）。'
 - name: Torre de David
   note: Torre de Can 4:4 de la que colgaban mil escudos. Perspicacia recoge que quizá sea la de la Casa del Rey (Ne 3:25);
     no es la moderna así llamada, de Herodes.
+  zh:
+    name: '大卫塔'
+    note: '雅歌4:4提到的塔，上面悬挂着一千面盾牌。《洞悉圣经》收录的看法认为它可能是王宫的那座塔（尼3:25）；不是现代所谓的“大卫塔”，那座是希律时代的。'
 - name: Puerta del Pescado
   note: Puerta del norte, al oeste de la de las Ovejas, quizá hacia el extremo norte del Tiropeón (Ne 3:3; Sof 1:10). Perspicacia
     sugiere que su nombre podía venir de un mercado de pescado cercano.
+  zh:
+    name: '鱼门'
+    note: '北边的门，在羊门以西，可能在泰罗皮安谷北端附近（尼3:3；番1:10）。《洞悉圣经》认为它的名字可能来自附近的鱼市。'
 - name: Segundo Barrio
   note: Zona al oeste o noroeste del recinto del templo, cerrada por los muros de Ezequías y Manasés. Se nombra por primera
     vez en tiempos de Josías (2Re 22:14; Sof 1:10).
+  zh:
+    name: '第二区'
+    note: '圣殿范围以西或西北的地区，由希西家和玛拿西的城墙围住。约西亚时代第一次提到它（王下22:14；番1:10）。'
 - name: Mactés
   note: Al parecer, un sector cerca de la Puerta del Pescado y del Segundo Barrio (Sof 1:11). Significa «mortero». Perspicacia
     recoge que suele situarse en el valle del Tiropeón, quizá en su parte alta, no en el Cedrón.
+  zh:
+    name: '玛克提斯'
+    note: '看来是鱼门和第二区附近的一个地区（番1:11）。意思是“臼”。《洞悉圣经》收录的看法认为它通常位于泰罗皮安谷，可能在谷的上部，不在汲沦谷。'
 - name: Puerta de Benjamín
   note: Puerta que daba hacia Benjamín (Jer 37:13; 38:7; Zac 14:10). Perspicacia «Puerta» recoge que unos la igualan con la
     de las Ovejas y otros con la de la Inspección.
+  zh:
+    name: '便雅悯门'
+    note: '通往便雅悯方向的门（耶37:13；38:7；亚14:10）。《洞悉圣经》“门”收录的看法认为，有人把它等同于羊门，也有人等同于守望门。'
 - name: Primera Puerta
   note: Solo en Zac 14:10, como límite de la ciudad. Perspicacia «Puerta» recoge que unos la igualan con la Puerta de la Ciudad
     Vieja y otros con la de Efraín.
+  zh:
+    name: '第一门'
+    note: '只出现在撒迦利亚书14:10，作为城市的界限。《洞悉圣经》“门”收录的看法认为，有人把它等同于古门，也有人等同于以法莲门。'
 - name: Puerta de la Esquina
   note: En el ángulo noroeste de la muralla, sobre el valle de Hinón, al oeste de la de Efraín. Jehoás de Israel derribó el
     muro hasta ella y Uzías le levantó una torre al lado (2Re 14:13; 2Cr 26:9; Zac 14:10).
+  zh:
+    name: '角门'
+    note: '在城墙西北角，欣嫩谷上方，以法莲门以西。以色列王约阿施拆毁城墙直到那里，乌西雅在旁边建了一座塔（王下14:13；代下26:9；亚14:10）。'
 - name: Torre de Hananel
   note: Torre del muro norte, cerca de la Torre de Meah y de la Puerta de las Ovejas; se reconstruyó con Nehemías (Zac 14:10;
     Jer 31:38; Ne 3:1; 12:39). Perspicacia «Torre».
+  zh:
+    name: '哈楠业楼'
+    note: '北城墙的塔，靠近米亚楼和羊门；尼希米时代重建了它（亚14:10；耶31:38；尼3:1；12:39）。《洞悉圣经》“塔”。'
 - name: Montículo
   note: Construcción de la Ciudad de David, dentro de ella o junto a ella, desde la que David edificó (2Sa 5:9). La nota la
     llama también Miló. Perspicacia no sabe qué era exactamente.
+  zh:
+    name: '米罗'
+    note: '大卫城里或旁边的一处建筑，大卫从那里开始建造（撒下5:9）。学习注释也用“米罗”称呼它。《洞悉圣经》不知道它到底是什么。'
 - name: Bet-Merhac
   note: Sitio donde se detuvo David al dejar la ciudad huyendo de Absalón (2Sa 15:17). Perspicacia «Bet-merhaq» cree que quizá
     fuera la última casa del lado del monte de los Olivos.
+  zh:
+    name: '伯米哈'
+    note: '大卫逃离押沙龙离开耶路撒冷时停留的地方（撒下15:17）。《洞悉圣经》“Bet-merhaq”认为它可能是橄榄山一侧的最后一户人家。'
 - name: Silá
   note: Lugar de la antigua Jerusalén al que bajaba el camino de la casa del Montículo, donde mataron a Jehoás (2Re 12:20).
     Perspicacia «Silá» solo lo conoce por ese versículo.
+  zh:
+    name: '西拉'
+    note: '古耶路撒冷的一处地方，从米罗宫下来的路通到那里，约阿施在那里被杀（王下12:20）。《洞悉圣经》“西拉”只从这节经文知道它。'
 - name: Puerta de Efraín
   note: Puerta del Muro Ancho, en el norte, que daba hacia Efraín, unos 400 codos al este de la otra puerta que nombra 2Re
     14:13. Perspicacia «Puerta».
+  zh:
+    name: '以法莲门'
+    note: '宽墙上的门，在北边，通往以法莲方向，在王下14:13提到的另一座门以东约400肘。《洞悉圣经》“门”。'
 - name: Estanque superior
   note: Estanque con un conducto que llegaba al lado de la calzada que iba al campo del lavandero (Is 7:3; 36:2; 2Re 18:17).
     Perspicacia «Estanque» dice que no se sabe bien dónde estaba.
+  zh:
+    name: '上池'
+    note: '一个水池，有水渠通到往漂布者田野去的大路旁边（赛7:3；36:2；王下18:17）。《洞悉圣经》“水池”说，不太清楚它在哪里。'
 - name: Escalera de Acaz
   note: Escalones por los que bajaba la sombra del sol; Jehová la hizo retroceder diez como señal para Ezequías (Is 38:8;
     2Re 20:11). Perspicacia «Sol» recoge, con Josefo, que estaba en el palacio y quizá medía las horas.
+  zh:
+    name: '亚哈斯的日晷'
+    note: '太阳影子落下的台阶；耶和华让影子后退十度，作为给希西家的记号（赛38:8；王下20:11）。《洞悉圣经》“太阳”收录了约瑟夫的看法，认为它在王宫里，可能用来计量时间。'
 - name: Puerta de Josué
   note: Puerta que llevaba el nombre de Josué, jefe de la ciudad; a su entrada había lugares altos que Josías derribó (2Re
     23:8).
+  zh:
+    name: '约书亚门'
+    note: '以城长约书亚命名的门；门附近有邱坛，约西亚拆毁了它们（王下23:8）。'
 - name: Jardín del rey
   near: true
   note: Junto a la puerta entre las dos murallas por la que huyeron Sedequías y sus soldados (2Re 25:4; Ne 3:15). Perspicacia
     «Jardín» lo pone probablemente fuera del muro sudeste.
+  zh:
+    name: '王园'
+    note: '在两道城墙之间的门旁边，西底家和士兵从那里逃走（王下25:4；尼3:15）。《洞悉圣经》“园子”认为它可能在东南城墙之外。'
 - name: Siloé
   near: true
   note: Canal que llevaba el agua de la fuente de Guihón por el Cedrón hasta un estanque del sur. Is 8:6 usa sus aguas tranquilas
     en sentido figurado (Perspicacia «Siloé»).
+  zh:
+    name: '西罗亚'
+    note: '水渠，把基训泉的水沿汲沦谷引到南边的一个水池。以赛亚书8:6用它缓流的水作比喻（《洞悉圣经》“西罗亚”）。'
 - name: Estanque inferior
   note: Is 22:9. Según Perspicacia «Estanque», los eruditos suelen situarlo en Birket el-Hamra, al sur del valle del Tiropeón;
     quizá sea el estanque del Canal de Ne 3:15.
+  zh:
+    name: '下池'
+    note: '以赛亚书22:9。据《洞悉圣经》“水池”，学者通常把它放在泰罗皮安谷南边的比尔凯特·哈姆拉；它可能是尼希米记3:15的水渠池。'
 - name: Estanque viejo
   note: Is 22:11. Perspicacia «Estanque» dice que la Biblia no permite saber dónde estaba respecto a la ciudad.
+  zh:
+    name: '古池'
+    note: '以赛亚书22:11。《洞悉圣经》“水池”说，圣经无法让人知道它相对于城市的位置。'
 - name: Ofel
   note: Colina amurallada de Jerusalén que salía hacia el este desde el ángulo sudeste del monte del templo, sobre el Cedrón
     (2Cr 27:3; Ne 3:26). Is 32:14 anuncia que quedaría desierta. Perspicacia «Ofel».
+  zh:
+    name: '俄斐勒'
+    note: '耶路撒冷有城墙的山丘，从圣殿山的东南角向东伸出，在汲沦谷上方（代下27:3；尼3:26）。以赛亚书32:14预言它会荒凉。《洞悉圣经》“俄斐勒”。'
 - name: Puerta de los hijos del pueblo
   note: Puerta por la que entraban y salían los reyes de Judá; allí debía empezar Jeremías su aviso sobre el sábado (Jer 17:19).
     jw.org no dice cuál era.
+  zh:
+    name: '民门'
+    note: '犹大诸王出入的门；耶利米应当在那里开始宣讲关于安息日的警告（耶17:19）。jw.org 没有说明它是哪座门。'
 - name: Puerta de los Tiestos
   note: Puerta del ángulo sudeste de la muralla, abierta al valle de Hinón cerca de Tófet; Perspicacia «Puerta» la iguala
     con la Puerta de los Montones de Ceniza de Nehemías (Jer 19:2; Ne 2:13).
+  zh:
+    name: '哈珥西门'
+    note: '城墙东南角的门，通往欣嫩谷，靠近陀斐特；《洞悉圣经》“门”把它等同于尼希米记的粪门（耶19:2；尼2:13）。'
 - name: Puerta de los Caballos
   note: Puerta del muro, probablemente al sudeste del recinto del templo, junto a la que repararon los sacerdotes (Ne 3:28;
     Jer 31:40). Perspicacia «Puerta» no la iguala con la entrada de los caballos del palacio.
+  zh:
+    name: '马门'
+    note: '城墙上的门，可能在圣殿范围东南，祭司在旁边修造（尼3:28；耶31:40）。《洞悉圣经》“门”没有把它等同于王宫的马匹入口。'
 - name: Patio de la Guardia
   note: Patio de la casa del rey donde Jeremías estuvo preso al final del sitio; allí podía recibir visitas y cerrar tratos
     (Jer 32:2, 8, 12; 37:21; Perspicacia «Prisión»). Ne 3:25 lo pone junto a la Casa del Rey.
+  zh:
+    name: '护卫院'
+    note: '王宫里的院子，围城末期耶利米囚在那里；他在那里可以接待来访的人、订立交易（耶32:2、8、12；37:21；《洞悉圣经》“监狱”）。尼希米记3:25把它放在王宫旁边。'
 - name: Calle de los panaderos
   note: De ella le daban a Jeremías un pan redondo cada día mientras quedó pan (Jer 37:21). Perspicacia «Panadero» deduce
     que los del oficio ocupaban una calle propia.
+  zh:
+    name: '饼铺街'
+    note: '每天从这条街给耶利米一个圆饼，直到城里没有饼为止（耶37:21）。《洞悉圣经》“面包师”推断，从事这一行的人住在同一条街上。'
 - name: Puerta del Medio
   note: Donde se sentaron los príncipes de Babilonia tras la brecha de 607 (Jer 39:3). Perspicacia «Puerta» la iguala, lo
     más probable, con la de la Ciudad Vieja; otros, con la de Efraín o la del Pescado.
+  zh:
+    name: '中门'
+    note: '巴比伦人攻破城墙后，众首领在公元前607年坐在那里（耶39:3）。《洞悉圣经》“门”认为，它最可能就是古门；也有人认为它是以法莲门或鱼门。'
 - name: Puerta del Valle
   note: En la esquina suroeste de la muralla, hacia el valle de Hinón. Uzías levantó una torre a su lado (2Cr 26:9). Perspicacia
     «Puerta, paso de entrada».
+  zh:
+    name: '谷门'
+    note: '在城墙西南角，朝向欣嫩谷。乌西雅在旁边建了一座塔（代下26:9）。《洞悉圣经》“门，出入口”。'
 - name: Contrafuerte
   note: Punto de la muralla donde Uzías puso otra torre (2Cr 26:9). Perspicacia «Jerusalén» cree que quizá estaba en el muro
     oriental, cerca de los edificios reales.
+  zh:
+    name: '扶壁'
+    note: '城墙上乌西雅又建了一座塔的地方（代下26:9）。《洞悉圣经》“耶路撒冷”认为它可能在东城墙，靠近王宫建筑。'
 - name: Fortaleza de la Casa
   note: Fortaleza al noroeste del templo, cuyas puertas necesitaban vigas (Ne 2:8; 7:2). Perspicacia «Castillo» dice que en
     ese sitio se levantó después la Fortaleza Antonia.
+  zh:
+    name: '城楼'
+    note: '圣殿西北的堡垒，它的门需要木料（尼2:8；7:2）。《洞悉圣经》“城堡”说，安东尼亚营楼后来就建在这个地方。'
 - name: Puerta de los Montones de Ceniza
   note: Puerta del ángulo sudeste, unos 1.000 codos al este de la Puerta del Valle, abierta al valle de Hinón (Ne 2:13; 3:13,
     14). Perspicacia «Puerta» la iguala con la Puerta de los Tiestos.
+  zh:
+    name: '粪门'
+    note: '东南角的门，在谷门以东约1000肘，通往欣嫩谷（尼2:13；3:13、14）。《洞悉圣经》“门”把它等同于哈珥西门。'
 - name: Puerta de la Fuente
   note: Puerta del extremo sur de la colina oriental, al sur de la Ciudad de David; daba a una fuente, quizá En-Roguel (Ne
     2:14; 3:15; 12:37). Perspicacia «Puerta».
+  zh:
+    name: '泉门'
+    note: '东边山丘南端的门，在大卫城以南；它通往一处水源，可能是隐罗结（尼2:14；3:15；12:37）。《洞悉圣经》“门”。'
 - name: Estanque del Rey
   note: Ne 2:14. Perspicacia «Estanque» ve posible situarlo entre las puertas de la Fuente y de los Montones de Ceniza; quizá
     sea el estanque de Ne 3:16.
+  zh:
+    name: '王池'
+    note: '尼希米记2:14。《洞悉圣经》“水池”认为它可能在泉门和粪门之间；它可能是尼希米记3:16提到的水池。'
 - name: Torre de Meá
   note: Torre del muro norte, al este de la de Hananel y cerca de la Puerta de las Ovejas; los sacerdotes santificaron el
     tramo hasta ella (Ne 3:1; 12:39). Perspicacia «Torre» no sabe de dónde viene el nombre, que significa «Centenar».
+  zh:
+    name: '米亚楼'
+    note: '北城墙的塔，在哈楠业楼以东，靠近羊门；祭司把直到那里的城墙分别为圣（尼3:1；12:39）。《洞悉圣经》“塔”不知道这个名字的来历，它的意思是“一百”。'
 - name: Puerta de la Ciudad Vieja
   note: Puerta del noroeste, entre la del Pescado y la de Efraín, donde el Muro Ancho se juntaba con el muro del Segundo Barrio;
     la repararon Joiadá y Mesulam (Ne 3:6; 12:39). Perspicacia «Puerta».
+  zh:
+    name: '古门'
+    note: '西北边的门，在鱼门和以法莲门之间，宽墙在那里与第二区的城墙相接；耶何耶大和米书兰修造了它（尼3:6；12:39）。《洞悉圣经》“门”。'
 - name: Muro Ancho
   note: Tramo norte de la muralla de la ciudad vieja, en el que estaba la Puerta de Efraín; hasta él pavimentaron Uziel y
     Hananías (Ne 3:8; 12:38). Perspicacia «Puerta».
+  zh:
+    name: '宽墙'
+    note: '旧城北边的一段城墙，以法莲门在上面；乌薛和哈拿尼雅铺路直到那里（尼3:8；12:38）。《洞悉圣经》“门”。'
 - name: Torre de los Hornos
   note: Torre del extremo noroeste, junto a la Puerta de la Esquina o cerca de ella; la repararon Malkiya y Hasub (Ne 3:11;
     12:38). Perspicacia «Torre» cree que el nombre quizá venga de panaderos del lugar.
+  zh:
+    name: '炉楼'
+    note: '西北端的塔，靠近角门或在角门旁边；玛基雅和哈述修造了它（尼3:11；12:38）。《洞悉圣经》“塔”认为，这个名字可能来自当地的面包师。'
 - name: Estanque del Canal
   note: Estanque al sur de la Ciudad de David, en la unión de los valles de Hinón y Tiropeón, cerca del Jardín del Rey; Salún
     reparó su muralla (Ne 3:15). Perspicacia «Estanque del Canal» lo iguala con el estanque inferior.
+  zh:
+    name: '水渠池'
+    note: '大卫城南边的水池，在欣嫩谷和泰罗皮安谷交汇处，靠近王园；沙仑修造了它的墙垣（尼3:15）。《洞悉圣经》“水渠池”把它等同于下池。'
 - name: Escalera
   note: La que baja de la Ciudad de David, hasta donde llegaba el tramo de Salún (Ne 3:15; 12:37). Perspicacia «Estanque del
     Canal» la pone en el extremo sur de la Ciudad de David. No es la Escalera de Acaz.
+  zh:
+    name: '台阶'
+    note: '从大卫城下来的台阶，沙仑修造的那段城墙到此为止（尼3:15；12:37）。《洞悉圣经》“水渠池”把它放在大卫城南端。它不是亚哈斯的日晷。'
 - name: Sepulturas de David
   note: Tumbas de David y de reyes de Judá en la Ciudad de David; desde enfrente de ellas reparó Nehemías hijo de Azbuc (Ne
     3:16; 1Re 2:10). Perspicacia «Sepultura» no conoce su sitio; algunos las ponen en la colina sudeste.
+  zh:
+    name: '大卫的坟地'
+    note: '大卫城里大卫和犹大诸王的坟墓；押卜的儿子尼希米从它们对面开始修造（尼3:16；王上2:10）。《洞悉圣经》“坟墓”不知道它们的位置；有人把它们放在东南山丘上。'
 - name: Casa de los Poderosos
   note: Edificio junto a la muralla donde acababa el tramo de Nehemías hijo de Azbuc (Ne 3:16). jw.org no dice qué era.
+  zh:
+    name: '勇士的府第'
+    note: '城墙边的一座建筑，押卜的儿子尼希米修造的那段城墙到此为止（尼3:16）。jw.org 没有说明它是什么。'
 - name: Arsenal
   note: Depósito de armas de la ciudad; Ézer reparó un tramo frente a la subida a él, en el Contrafuerte (Ne 3:19). jw.org
     no dice dónde estaba exactamente.
+  zh:
+    name: '军械库'
+    note: '城里的武器库；以谢在扶壁处、通往军械库的上坡对面修造了一段城墙（尼3:19）。jw.org 没有说明它的确切位置。'
 - name: Casa del Rey
   note: El palacio (nota de Ne 3:25), junto al Patio de la Guardia y a una torre (Ne 3:25; Jer 37:21). Perspicacia «Salomón»
     lo pone bajo el templo, junto a la Sala de las Columnas y la del Trono.
+  zh:
+    name: '王宫'
+    note: '王宫（尼希米记3:25的注释），在护卫院和一座塔旁边（尼3:25；耶37:21）。《洞悉圣经》“所罗门”把它放在圣殿下面，柱廊大厅和宝座厅旁边。'
 - name: Puerta del Agua
   note: Puerta del este, cerca de Ofel y del recinto del templo, quizá por su acceso a la fuente de Guihón; ante ella había
     una plaza donde Esdras leyó la Ley (Ne 3:26; 8:1). Perspicacia «Puerta».
+  zh:
+    name: '水门'
+    note: '东边的门，靠近俄斐勒和圣殿范围，可能因为它通往基训泉；门前有一个广场，以斯拉在那里宣读律法（尼3:26；8:1）。《洞悉圣经》“门”。'
 - name: Puerta de la Inspección
   note: Puerta del muro oriental, frente al templo y al norte de la Puerta de los Caballos; Malkiya el orfebre reparó hasta
     enfrente de ella (Ne 3:31). Perspicacia «Puerta» cree que era la Puerta de la Guardia.
+  zh:
+    name: '守望门'
+    note: '东城墙的门，正对圣殿，在马门以北；金匠玛基雅修造到它对面（尼3:31）。《洞悉圣经》“门”认为它就是护卫门。'
 - name: Casa de David
   note: Edificio de la Ciudad de David junto al que pasó el primer coro, entre la Escalera y la Puerta del Agua (Ne 12:37).
+  zh:
+    name: '大卫的宫殿'
+    note: '大卫城里的一座建筑，第一队歌咏者经过它，从台阶到水门（尼12:37）。'
 - name: Puerta de la Guardia
   note: Puerta donde se detuvo el segundo coro antes de bajar al templo (Ne 12:39, 40); Perspicacia «Puerta» cree que es la
     Puerta de la Inspección del muro oriental.
+  zh:
+    name: '护卫门'
+    note: '第二队歌咏者在它前面停下，然后下到圣殿（尼12:39、40）；《洞悉圣经》“门”认为它就是东城墙的守望门。'
 - name: Estanque de Siloam
   place: estanque-de-siloam
   note: Estanque del sur de la ciudad, adonde llegaba por un túnel el agua de Guihón; allí se lavó el ciego que Jesús curó
     (Jn 9:7).
+  zh:
+    name: '西罗亚池'
+    note: '城南的水池，基训泉的水通过隧道流到那里；耶稣治好的瞎子在那里洗了眼（约9:7）。'
 - name: Estanque de Betzata
   place: estanque-de-betzata
   note: Estanque de cinco pórticos al norte del recinto del templo, junto a la Puerta de las Ovejas (Jn 5:2).
+  zh:
+    name: '毕士大池'
+    note: '圣殿范围以北、羊门旁边的五廊水池（约5:2）。'
 - name: Guihón
   place: manantial-de-guihon
   near: true
   note: Manantial del valle de Cedrón, al este de la Ciudad de David; allí ungieron rey a Salomón (1Re 1:38, 39).
+  zh:
+    name: '基训'
+    note: '汲沦谷的泉源，在大卫城以东；所罗门在那里被膏为王（王上1:38、39）。'
 - name: Gólgota
   place: golgota
   near: true
   note: Lugar a las afueras de la ciudad donde ejecutaron a Jesús (Jn 19:17, 20; Heb 13:12).
+  zh:
+    name: '各各他'
+    note: '城外耶稣被处死的地方（约19:17、20；来13:12）。'
 - name: Getsemaní
   place: getsemani
   near: true
   note: Jardín al este de la ciudad, al otro lado del Cedrón, donde arrestaron a Jesús (Jn 18:1).
+  zh:
+    name: '客西马尼'
+    note: '城东、汲沦溪对岸的园子，耶稣在那里被捕（约18:1）。'
 type: city
 lat: 31.776667
 lon: 35.234167
@@ -483,27 +668,56 @@ links:
 - title: 'Perspicacia: «Jerusalén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerusal%C3%A9n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶路撒冷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E8%B7%AF%E6%92%92%E5%86%B7/'
 - title: 'Perspicacia: «Jebús»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeb%C3%BAs/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶布斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%B8%83%E6%96%AF/'
 - title: 'Perspicacia: «Salem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salem/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒冷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E5%86%B7/'
 - title: 2 Samuel 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/5/
   type: bible
+  zh:
+    title: '撒母耳记下 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/撒母耳记下/5/'
 - title: 'Perspicacia: «Sión»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Si%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“锡安”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%94%A1%E5%AE%89/'
 - title: 'Perspicacia: «Torre»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Torre/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“塔”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A1%94/'
 - title: 'Perspicacia: «Montículo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mont%C3%ADculo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“米罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%BD%97/'
 history:
 - date: '2026-09-29'
   change: «Sión» pasa a «Sion», como escribe la TNM (Sl 137:1; 2Sa 5:7). Perspicacia conserva la tilde.
   source: salmos-137
+  zh:
+    change: '“Sión”改为“Sion”，与新世界译本的拼写一致（诗137:1；撒下5:7）。《洞悉圣经》保留重音符号。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '耶路撒冷'
+  summary: '自公元前1070年起是以色列的首都，分裂后是犹大的首都。巴比伦在公元前607年毁灭了它。几个世纪后，保罗在49年为割礼的事上到那里，56年被捕。'
+  reason: '《洞悉圣经》“耶路撒冷”第1-3、21、35段；“耶布斯”第1-3段；“撒冷”第2段。保罗：徒15:4-29。OpenBible：只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

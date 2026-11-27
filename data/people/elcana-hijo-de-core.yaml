@@ -3,8 +3,13 @@ id: elcana-hijo-de-core
 name: Elcaná
 names:
 - name: Elcaná
+  zh:
+    name: 以利加拿
 - name: Elqaná
   note: Grafía de Perspicacia.
+  zh:
+    name: 以利加拿
+    note: 《洞悉圣经》的拼法。
 perspicacia: 1200001326#1
 disambiguation: Elcaná hijo de Coré; no el padre del profeta Samuel ni los otros levitas de ese nombre.
 summary: Levita, hijo de Coré. Igual que sus hermanos Asir y Abiasaf, no murió en la rebelión de su padre.
@@ -17,9 +22,15 @@ links:
 - title: 'Perspicacia: «Elqaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elqan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利加拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E5%8A%A0%E6%8B%BF/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: core-hijo-de-izhar
@@ -31,6 +42,8 @@ relations:
   reason: 'Éx 6:24: hijo de Coré.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:24：可拉的儿子。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -41,3 +54,11 @@ distinct_from:
 - elcana-el-coreita
 - elcana-portero
 - elcana-funcionario-de-acaz
+
+zh:
+  disambiguation: 可拉的儿子以利加拿；不是先知撒母耳的父亲，也不是其他同名的利未人。
+  name: 以利加拿
+  reason: 《洞悉圣经》“以利加拿”第1条；出6:24。
+  summary: 利未人，可拉的儿子。和他的兄弟亚惜、亚比雅撒一样，他没有在父亲的叛乱中死去。
+  checked_on: '2026-11-27'
+  status: pending

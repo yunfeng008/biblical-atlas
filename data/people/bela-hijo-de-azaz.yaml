@@ -3,6 +3,8 @@ id: bela-hijo-de-azaz
 name: Bela
 names:
 - name: Bela
+  zh:
+    name: 比拉
 perspicacia: 1200000622#3
 disambiguation: Bela hijo de Azaz (1Cr 5:8, 9); no es ninguno de los otros Bela que numera Perspicacia «Bela».
 distinct_from:
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Bela»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bela/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%89/
 relations:
 - type: kin
   person: azaz
@@ -28,6 +33,8 @@ relations:
   reason: '1Cr 5:8: Bela, «hijo de Azaz».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:8：比拉是“亚撒的儿子”。
 - type: lived_in
   place: aroer
   inferred: false
@@ -36,6 +43,8 @@ relations:
   reason: '1Cr 5:8: vivía en la región que va de Aroer a Nebo y Baal-Meón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:8：他住在从亚罗珥到尼波和巴力免的地区。
 - type: lived_in
   place: nebo
   inferred: false
@@ -44,6 +53,8 @@ relations:
   reason: '1Cr 5:8: vivía en la región que va de Aroer a Nebo y Baal-Meón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:8：他住在从亚罗珥到尼波和巴力免的地区。
 - type: lived_in
   place: baal-meon
   inferred: false
@@ -52,6 +63,8 @@ relations:
   reason: '1Cr 5:8: vivía en la región que va de Aroer a Nebo y Baal-Meón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:8：他住在从亚罗珥到尼波和巴力免的地区。
 - type: lived_in
   place: galaad
   inferred: false
@@ -60,5 +73,15 @@ relations:
   reason: '1Cr 5:9: sus rebaños crecieron en Galaad.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:9：他的牲畜在基列增多。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚撒的儿子比拉（代上5:8、9）；不是《洞悉圣经》“比拉”编号的其他比拉。
+  name: 比拉
+  reason: 《洞悉圣经》“比拉”第3条；代上5:8、9。
+  summary: 流便人，亚撒的儿子。住在从亚罗珥到尼波和巴力免的地；他的牲畜在基列增多，就向东扩展到幼发拉底河边的旷野。
+  checked_on: '2026-11-27'
+  status: pending

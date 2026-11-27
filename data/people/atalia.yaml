@@ -3,6 +3,8 @@ id: atalia
 name: Atalía
 names:
 - name: Atalía
+  zh:
+    name: 亚他利雅
 disambiguation: La reina de Judá; no es Atalia, el puerto de Panfilia.
 date:
   from: -904
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 905-898 a.e.c.
+  zh:
+    text: 约公元前905-898年
 summary: Hija de Acab y Jezabel, esposa de Jehoram de Judá. Al morir su hijo Ocozías mató a la familia real y reinó seis años,
   hasta que el sumo sacerdote Jehoiadá coronó a Jehoás.
 reason: Perspicacia «Atalía», núm. 1; 2Re 11:1-20.
@@ -28,9 +32,15 @@ links:
 - title: 'Perspicacia: «Atalía»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atal%C3%ADa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚他利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BB%96%E5%88%A9%E9%9B%85/
 - title: 2 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/11/
   type: bible
+  zh:
+    title: 列王纪下 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/11/
 relations:
 - type: kin
   person: acab
@@ -43,6 +53,8 @@ relations:
   reason: Hija de Acab (2Re 8:18).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 亚哈的女儿（王下8:18）。
 - type: kin
   person: jezabel
   word: mother
@@ -53,6 +65,8 @@ relations:
   reason: 'Perspicacia «Atalía», núm. 1: hija de Acab y de Jezabel, y nieta de Omrí (2Re 8:18, 26).'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚他利雅”第1条：亚哈和耶洗别的女儿、暗利的孙女（王下8:18、26）。
 - type: succeeds
   person: ocozias-de-juda
   inferred: false
@@ -64,6 +78,8 @@ relations:
   checked_on: '2026-10-13'
   office: queen
   status: verified
+  zh:
+    reason: 她儿子死后夺取王位（王下11:1-3）。
 - type: kin
   person: omri
   word: grandfather
@@ -75,6 +91,8 @@ relations:
   reason: '2Re 8:26: Atalía, nieta del rey Omrí de Israel; la nota dice que el hebreo pone «hija».'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下8:26：亚他利雅是暗利王的孙女；注释说希伯来语原文作“女儿”。
 - type: died_in
   place: jerusalen
   inferred: false
@@ -86,13 +104,25 @@ relations:
     núm. 1, en la entrada de los caballos del palacio.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下11:15、16、20：他们把她从圣殿带出来，在王宫旁边的城里杀了她；《洞悉圣经》“亚他利雅”第1条说在王宫的马门入口处。
 history:
 - date: '2026-09-29'
   change: 'La desambiguación ya no cita el versículo de Hechos del puerto: esa cita ponía a la reina en la página de ese capítulo.'
   source: it-atalia
+  zh:
+    change: 不再在消歧中引用使徒行传里港口的那节经文：那处引用把王后放到了那一章的页面上。
 perspicacia: 1200000457#1
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - atalia-de-benjamin
 - atalia-padre-de-jesaya
+
+zh:
+  disambiguation: 犹大的王后；不是旁非利亚的港口亚大利。
+  name: 亚他利雅
+  reason: 《洞悉圣经》“亚他利雅”第1条；王下11:1-20。
+  summary: 亚哈和耶洗别的女儿，犹大王约兰的妻子。她儿子亚哈谢死后，她杀了王室成员，作王六年，直到大祭司耶何耶大立约阿施为王。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: joel-profeta
 name: Joel
 names:
 - name: Joel
+  zh:
+    name: 约珥
 disambiguation: El profeta hijo de Petuel; Perspicacia registra otros doce hombres llamados Joel.
 date:
   from: -819
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 820 a.e.c. (?)
+  zh:
+    text: 约公元前820年（？）
 summary: Profeta hijo de Petuel, autor del libro de Joel. Lo escribió en Judá, quizás hacia 820 a.e.c.
 reason: Perspicacia «Joel», núm. 9; Joe 1:1. La Tabla pone «c. 820 (?)», con signo de duda, y el estudio 3 dice «probable».
   Según «Tu palabra es la verdad», Amós parece citar a Joel y hacia 820 reinaba Uzías.
@@ -30,12 +34,21 @@ links:
 - title: 'Perspicacia: «Joel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%8F%A5/
 - title: Joel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/joel/1/
   type: bible
+  zh:
+    title: 约珥书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%8F%A5%E4%B9%A6/1/
 - title: 'Perspicacia: «Joel, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joel-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约珥书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%8F%A5%E4%B9%A6/
 perspicacia: 1200002481#9
 not_claimed:
 - 'Que viviera con seguridad en Jerusalén: Perspicacia «Joel, Libro de» solo dice «quizás», y «Toda Escritura» duda entre
@@ -53,6 +66,8 @@ relations:
   reason: Joe 1:1 lo presenta como hijo de Petuel.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 珥1:1介绍他是毗土珥的儿子。
 - type: lived_in
   place: juda
   inferred: true
@@ -68,6 +83,8 @@ relations:
     2:17, 32). «Toda Escritura», la tabla de libros y La Atalaya de 2007 dan Judá.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约珥书”从他提到犹大、耶路撒冷和圣殿推断（珥3:1、2、16-20；1:9、14；2:17、32）。《全本圣经》、书卷表和2007年的《守望台》都说犹大。
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -81,6 +98,8 @@ relations:
     duda entre Jerusalén y Judá, por su trato con el templo (Joe 1:13, 14; 2:1, 15, 16).
   checked_on: '2026-09-29'
   status: pending
+  zh:
+    reason: 《洞悉圣经》“约珥书”说他可能住在耶路撒冷（珥3:1、2、16-20；1:9、14；2:17、32）。《全本圣经》在耶路撒冷和犹大之间拿不准，因为他常提到圣殿（珥1:13、14；2:1、15、16）。
 distinct_from:
 - joel-hijo-de-samuel
 - joel-simeonita
@@ -94,3 +113,13 @@ distinct_from:
 - joel-levita-de-ezequias
 - joel-descendiente-de-nebo
 - joel-hijo-de-zicri
+
+zh:
+  name: 约珥
+  disambiguation: 先知毗土珥的儿子约珥；《洞悉圣经》还记载了另外十二个叫约珥的人。
+  summary: 先知毗土珥的儿子，约珥书的作者。他在犹大写书，大概在公元前820年左右。
+  reason: 《洞悉圣经》“约珥”第9条；珥1:1。书卷表写“约公元前820年（？）”，带问号，研究3说“大概”。按《你的话就是真理》，阿摩司看来引用了约珥，约公元前820年乌西雅作王。
+  not_claimed:
+  - 他肯定住在耶路撒冷：《洞悉圣经》“约珥书”只说“可能”，《全本圣经》在耶路撒冷和犹大之间拿不准。
+  checked_on: '2026-11-27'
+  status: pending

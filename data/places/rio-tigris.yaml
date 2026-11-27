@@ -3,8 +3,13 @@ id: rio-tigris
 name: Río Tigris
 names:
 - name: Río Tigris
+  zh:
+    name: '底格里斯河'
 - name: Hidequel
   note: Nombre hebreo que da Gé 2:14; la nota de la TNM lo traduce Tigris.
+  zh:
+    name: '希底结'
+    note: '创2:14所给的希伯来语名称；《新世界译本》脚注将其译作底格里斯。'
 type: river
 lat: 32.9742
 lon: 44.728
@@ -27,11 +32,27 @@ links:
 - title: 'Perspicacia: «Hidequel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hidequel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希底结”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%BA%95%E7%BB%93/'
 - title: Génesis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/2/
   type: bible
+  zh:
+    title: '创世记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/2/'
 - title: Daniel 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/10/
   type: bible
+  zh:
+    title: '但以理书 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/10/'
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '底格里斯河'
+  summary: '伊甸园那条河的第三条支流，流向亚述以东。发源于土耳其东部，与幼发拉底河一起灌溉美索不达米亚，尼尼微就在它的岸边。全长约1850公里。'
+  reason: '《洞悉圣经》“希底结”，第2至4段和第6段；创2:14；但10:4。该点依从但以理，而非今日的汇流处，按《洞悉圣经》当时可能并不存在。'
+  coord_note: '我们自己的计算：Natural Earth当前河道上距巴比伦最近的点，相距56公里。但以理在但10:4的异象中就在其岸边，按《但以理书的预言》第12章，那里仍属巴比伦地。'
+  checked_on: '2026-11-27'
+  status: pending

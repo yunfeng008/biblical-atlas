@@ -4,13 +4,25 @@ name: Meribá
 names:
 - name: Meribá
   note: Significa «riña». No es el Meribá de junto a Refidim, que también se llamó Masá y tiene su propia ficha.
+  zh:
+    name: 米利巴
+    note: 意思是“争闹”。不是利非订旁边的米利巴，那个也叫玛撒，有自己的条目。
 - name: Aguas de Meribá
   note: Así lo llama Sl 106:32; otros pasajes añaden «en Cadés».
+  zh:
+    name: 米利巴的水
+    note: 诗106:32这样叫它；其他经文加上“在加低斯”。
 - name: Meribá de Cadés
   note: Así la llama Dt 32:51, que la sitúa en el desierto de Zin.
+  zh:
+    name: 加低斯的米利巴
+    note: 申32:51这样叫它，把它放在寻的旷野。
 - name: Meribat-Cadés
   note: Así la llaman Eze 47:19 y 48:28 como punto de la frontera sur. Perspicacia «Meribat-qadés» dice que el nombre recuerda
     la riña de Nú 20:1-13.
+  zh:
+    name: 米利巴加低斯
+    note: 结47:19和48:28这样叫它，作为南界的一点。《洞悉圣经》“米利巴加低斯”说，这个名字让人想起民20:1-13的争闹。
 type: region
 lat: null
 lon: null
@@ -35,6 +47,10 @@ candidates:
     mismo de la zona de los tres manantiales de Cadés.'
   coord_source: openbible:ac2cef0
   coord_url: https://www.openbible.info/geo/ancient/ac2cef0/kadesh-barnea
+  zh:
+    name: 在加低斯附近
+    note: 中心：加低斯受青睐的候选地点隐·奎迪斯，用它的 OpenBible 点。15公里的半径是我们定的，跟加低斯三处泉水的区域相同。
+    reason: 《洞悉圣经》把它放在加低斯附近，没有再具体说，加低斯的地点也不确定。
 summary: Paraje junto a Cadés donde, hacia el año cuarenta en el desierto, Israel riñó con Moisés por falta de agua. Moisés
   y Aarón no honraron allí a Jehová como santo, y por eso no entraron en la Tierra Prometida.
 reason: Perspicacia «Meribá», núm. 2; Sl 106:32, 33.
@@ -55,11 +71,28 @@ links:
 - title: 'Perspicacia: «Meribá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Merib%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米利巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%88%A9%E5%B7%B4/
 - title: Salmo 106 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/106/
   type: bible
+  zh:
+    title: 诗篇 106（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/106/
 - title: Números 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/20/
   type: bible
+  zh:
+    title: 民数记 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/20/
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: 米利巴
+  not_claimed:
+  - 知道确切地点：《洞悉圣经》只说它在加低斯附近。
+  reason: 《洞悉圣经》“米利巴”第2条；诗106:32、33。
+  summary: 加低斯旁边的地方，在旷野约第四十年，以色列因缺水跟摩西争闹。摩西和亚伦在那里没有尊耶和华为圣，所以没有进入应许之地。
+  checked_on: '2026-11-25'
+  status: pending

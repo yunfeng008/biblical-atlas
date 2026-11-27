@@ -3,6 +3,8 @@ id: hasub-hijo-de-azricam
 name: Hasub
 names:
 - name: Hasub
+  zh:
+    name: 哈述
 perspicacia: 1200001910#4
 summary: Levita de la familia de Merarí, hijo de Azricam y padre de Semaya, que vivió en Jerusalén tras el destierro.
 reason: Perspicacia «Hasub», núm. 4; 1Cr 9:14.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Hasub»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hasub/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈述”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%BF%B0/
 relations:
 - type: kin
   person: azricam-hijo-de-hasabias
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 9:14: Hasub, hijo de Azricam.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:14：哈述是亚斯利干的儿子。
 disambiguation: El levita merarita hijo de Azricam (1Cr 9:14), núm. 4 de Perspicacia «Hasub»; no los Hasub que repararon la
   muralla con Nehemías.
 checked_on: '2026-10-14'
@@ -33,3 +40,11 @@ distinct_from:
 - hasub-companero-de-benjamin
 - hasub-hijo-de-pahat-moab
 - hasub-cabeza-del-pueblo
+
+zh:
+  disambiguation: 米拉利的利未人，亚斯利干的儿子（代上9:14），《洞悉圣经》“哈述”第4条；不是和尼希米一起修城墙的哈述。
+  name: 哈述
+  reason: 《洞悉圣经》“哈述”第4条；代上9:14。
+  summary: 米拉利家族的利未人，亚斯利干的儿子，示玛雅的父亲，被掳归回后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

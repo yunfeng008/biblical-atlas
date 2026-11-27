@@ -11,6 +11,8 @@ date:
   text: Otoño de 32 e.c., después de la Fiesta de los Tabernáculos
   detail:
     season: autumn
+  zh:
+    text: '公元32年秋天，住棚节之后'
 narrative_order:
   series: a7
   order: 67
@@ -37,6 +39,17 @@ links:
 - title: Lucas 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/10/
   type: bible
+  zh:
+    title: '路加福音 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/10/'
 search: Marta y María
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在马大和马利亚家里'
+  summary: '马大接待耶稣到她家里。马利亚坐在耶稣脚前听他讲道，马大忙得团团转，抱怨起来；耶稣温柔地回答她，说马利亚选了上好的。'
+  reason: '附录A7-E的表格把这次探望定在伯大尼，32年秋天；路10:38的学习注释认定经文中没有点名的村子就是伯大尼。它排在比喻之后，表格同一行。'
+  search: '马大 马利亚'
+  checked_on: '2026-11-25'
+  status: pending

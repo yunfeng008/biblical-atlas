@@ -3,6 +3,8 @@ id: ziba
 name: Zibá
 names:
 - name: Zibá
+  zh:
+    name: 洗巴
 perspicacia: '1200004724'
 summary: Siervo de la casa de Saúl. David le encargó, con sus 15 hijos y 20 siervos, las tierras de Mefibóset. En la rebelión
   de Absalón lo calumnió ante el rey, que al final repartió el campo entre los dos.
@@ -16,15 +18,27 @@ links:
 - title: 'Perspicacia: «Zibá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zib%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“洗巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E5%B7%B4/
 - title: 2 Samuel 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/9/
   type: bible
+  zh:
+    title: 撒母耳记下 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/9/
 - title: 2 Samuel 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/16/
   type: bible
+  zh:
+    title: 撒母耳记下 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/16/
 - title: 2 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/19/
   type: bible
+  zh:
+    title: 撒母耳记下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/19/
 relations:
 - type: tie
   person: saul
@@ -38,6 +52,8 @@ relations:
   reason: '2Sa 9:2, 9: era siervo de la casa de Saúl, y David lo llama sirviente de Saúl.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下9:2、9：他是扫罗家的仆人，大卫称他为扫罗的仆人。
 - type: tie
   person: mefiboset-hijo-de-jonatan
   word: master
@@ -51,5 +67,14 @@ relations:
   reason: '2Sa 9:9-12: el rey da a Mefibóset lo que era de Saúl, y todos los de la casa de Zibá pasan a servirle.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下9:9-12：王把扫罗的产业给了米非波设，洗巴全家都服侍米非波设。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 洗巴
+  reason: 《洞悉圣经》“洗巴”；撒下9:2-12。
+  summary: 扫罗家的仆人。大卫把米非波设的田地交给他，带着他的十五个儿子和二十个仆人一起打理。押沙龙反叛时，他在王面前诬告米非波设，王最后把田地分给两人。
+  checked_on: '2026-11-27'
+  status: pending

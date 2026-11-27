@@ -3,6 +3,8 @@ id: dequer
 name: Déquer
 names:
 - name: Déquer
+  zh:
+    name: 底甲
 perspicacia: '1200001147'
 summary: Padre de un comisario de Salomón cuyo distrito, con Macaz, Saalbim, Bet-Semes y Elón-Bet-Hanán, estaba al parecer
   en el sur de Dan.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Déquer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/D%C3%A9quer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底甲”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E7%94%B2/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 底甲
+  reason: 《洞悉圣经》“底甲”；王上4:7、9。
+  summary: 所罗门一位总督的父亲；他的辖区包括玛迦斯、沙宾、伯示麦和以伦伯哈南，看来在但的南部。
+  checked_on: '2026-11-27'
+  status: pending

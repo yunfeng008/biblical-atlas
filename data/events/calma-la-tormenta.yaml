@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 o 32 e.c.
+  zh:
+    text: '公元31或32年'
 narrative_order:
   series: a7
   order: 43
@@ -32,3 +34,10 @@ sources:
 - jy-cap-44
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '在加利利海上平静风浪'
+  summary: '傍晚，他们渡到东岸。耶稣睡着的时候起了大风浪，门徒叫醒他，他平静了风和海。'
+  reason: '附录A7-D第2行。《洞悉圣经》“加利利海”（第5段）解释了为什么那里常有突如其来的风暴。'
+  checked_on: '2026-11-25'
+  status: pending

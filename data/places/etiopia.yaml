@@ -3,8 +3,13 @@ id: etiopia
 name: Etiopía
 names:
 - name: Etiopía
+  zh:
+    name: 埃塞俄比亚
 - name: Cus
   note: Término hebreo que Perspicacia hace corresponder más o menos con la Etiopía de los griegos.
+  zh:
+    name: 古实
+    note: 希伯来词，《洞悉圣经》把它大体对应希腊人的埃塞俄比亚。
 type: region
 lat: 16.935139
 lon: 33.75075
@@ -41,15 +46,33 @@ links:
 - title: 'Perspicacia: «Etiopía»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Etiop%C3%ADa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“埃塞俄比亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%83%E5%A1%9E%E4%BF%84%E6%AF%94%E4%BA%9A/
 - title: Hechos 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/8/
   type: bible
+  zh:
+    title: 使徒行传 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/8/
 history:
 - date: '2026-09-29'
   change: 'Se añade Perspicacia «Cus», núm. 2: el topacio de Cus de Job 28:19 era uno de los productos de esta tierra.'
   source: job-28
+  zh:
+    change: 加上《洞悉圣经》“古实”第2条：伯28:19的古实黄玉是这片土地的产品之一。
 - date: '2026-09-30'
   change: Se añade que fue una de las tierras de los judíos dispersados, como dice Perspicacia «Etiopía» al comentar Is 11:11.
   source: it-etiopia
+  zh:
+    change: 加上它也是被分散的犹太人的土地之一，像《洞悉圣经》“埃塞俄比亚”评论赛11:11时说的。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 埃塞俄比亚
+  summary: 对希腊人来说，是埃及以南非洲的地区：大体上是今天的苏丹和埃及最南端。不是今天的埃塞俄比亚。腓利给它的官员施洗就是从那里来的。有被掳的犹太人在那里。
+  reason: 《洞悉圣经》“埃塞俄比亚”（第2和第5段）和“古实”第2条，它把古实的黄玉算在它的产品里（伯28:19）；徒8:27。坐标是 OpenBible 的：我们只取这个点。
+  coord_note: 这个古代地区的代表点。
+  checked_on: '2026-11-25'
+  status: pending

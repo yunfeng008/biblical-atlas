@@ -19,7 +19,7 @@ const FORMAT = 'biblical-atlas-notes';
 const FORMATS = [FORMAT, 'biblical-earth-notes'];   // nombre-fijo: files and stores written before keep importing
 const VERSION = 1;
 const MAX_TEXT = 10000;   // what the note box lets a person type; text already stored or imported is never cut
-const LIMIT_MSG = 'Has llegado al máximo de 10 000 caracteres.';
+const limitMsg = () => BE.t('Has llegado al máximo de 10 000 caracteres.');
 const NARROW = '(max-width: 760px)';
 
 // Spanish names of the kinds of card. A type this list does not know still gets its notes, labelled «Ficha». A Map, so a
@@ -28,7 +28,7 @@ const KIND_LABEL = new Map(Object.entries({
   persona: 'Persona', lugar: 'Lugar', evento: 'Suceso', carta: 'Carta', viaje: 'Viaje', parada: 'Parada', periodo: 'Periodo',
   hallazgo: 'Hallazgo', libro: 'Libro', recorrido: 'Recorrido', pasaje: 'Capítulo', chapter: 'Capítulo', span: 'Versículos',
 }));
-const kindLabel = (kind) => KIND_LABEL.get(kind) || 'Ficha';
+const kindLabel = (kind) => BE.t(KIND_LABEL.get(kind) || 'Ficha');
 
 // ---------------------------------------------------------------------------
 // Keys
@@ -67,7 +67,7 @@ function normalKey(key) {
     the note stays, with the name it had when it was written. */
 function target(key) {
   const k = parseKey(key);
-  if (!k) return { kind: 'Ficha', title: null, open: null, reading: false };
+  if (!k) return { kind: BE.t('Ficha'), title: null, open: null, reading: false };
   if (k.kind === 'chapter' || k.kind === 'span') {
     const lib = (BE.LIBROS || []).find((l) => l.num === k.book);
     const id = lib && BE.idPasaje?.(lib, k.chapter);
@@ -104,25 +104,25 @@ function readEntries(entries) {
     (plus the notes it could read, when they come from a newer version of the site). */
 function validate(obj) {
   if (!obj || typeof obj !== 'object' || !FORMATS.includes(obj.format) || typeof obj.notes !== 'object' || !obj.notes || Array.isArray(obj.notes)) {
-    return { error: 'Este fichero no son notas de biblical-atlas.' };
+    return { error: BE.t('Este fichero no son notas de biblical-atlas.') };
   }
-  if (!Number.isInteger(obj.version) || obj.version < 1) return { error: 'Este fichero no son notas de biblical-atlas.' };
+  if (!Number.isInteger(obj.version) || obj.version < 1) return { error: BE.t('Este fichero no son notas de biblical-atlas.') };
   // Older versions would be migrated here, one step at a time, before reading them. Version 1 is the first.
   const r = readEntries(obj.notes);
-  if (obj.version > VERSION) return { ...r, error: 'Estas notas vienen de una versión más nueva del sitio: recarga la página y vuelve a probar.', newer: true };
+  if (obj.version > VERSION) return { ...r, error: BE.t('Estas notas vienen de una versión más nueva del sitio: recarga la página y vuelve a probar.'), newer: true };
   return r;
 }
 function read() {
   blocked = ''; blockedRaw = null; kept = {};
   let raw = null;
-  try { raw = localStorage.getItem(STORAGE_KEY); } catch { blocked = 'Este navegador no deja guardar notas aquí.'; return {}; }
+  try { raw = localStorage.getItem(STORAGE_KEY); } catch { blocked = BE.t('Este navegador no deja guardar notas aquí.'); return {}; }
   if (raw == null) return {};
   let obj;
   try { obj = JSON.parse(raw); } catch { obj = null; }
   const v = validate(obj);
   if (v.newer) {
     // Shown as they are, read only: this version never writes over what a newer one saved.
-    blocked = 'Tus notas se guardaron con una versión más nueva del sitio: recarga la página. Aquí se ven, pero no se cambian, para no perderlas.';
+    blocked = BE.t('Tus notas se guardaron con una versión más nueva del sitio: recarga la página. Aquí se ven, pero no se cambian, para no perderlas.');
     blockedRaw = raw;
     return v.notes;
   }
@@ -130,7 +130,7 @@ function read() {
     // Unreadable: a copy goes aside under its own date (never over an older copy), and only then does the store start
     // again empty. With no room for the copy, nothing is written until the person takes the notes away.
     try { localStorage.setItem(`${UNREADABLE_PREFIX}:${new Date().toISOString()}`, raw); } catch {
-      blocked = 'No se pudieron leer tus notas guardadas y este navegador no tiene sitio para apartar una copia. No se cambian, para no perderlas: descárgalas desde «Mis notas».';
+      blocked = BE.t('No se pudieron leer tus notas guardadas y este navegador no tiene sitio para apartar una copia. No se cambian, para no perderlas: descárgalas desde «Mis notas».');
       blockedRaw = raw;
       return {};
     }
@@ -188,8 +188,8 @@ const PENCIL = '<svg class="be-i be-i--sm" viewBox="0 0 24 24" aria-hidden="true
 function pencilHtml(key, label) {
   if (!key) return '';
   const has = !!get(key);
-  const what = has ? `Ver o cambiar tu nota sobre ${label}` : `Escribir una nota sobre ${label}`;
-  return `<button type="button" class="be-btn be-btn--sm be-btn--ghost note-pencil${has ? ' note-pencil--has' : ''}" data-note-key="${esc(key)}" data-note-label="${esc(label)}" aria-haspopup="dialog" aria-label="${esc(what)}" title="${esc(what)}. Solo se guarda en este navegador.">${PENCIL}<span class="sr-only">${has ? 'Tu nota' : 'Nota'}</span></button>`;
+  const what = has ? BE.t('Ver o cambiar tu nota sobre {label}', { label }) : BE.t('Escribir una nota sobre {label}', { label });
+  return `<button type="button" class="be-btn be-btn--sm be-btn--ghost note-pencil${has ? ' note-pencil--has' : ''}" data-note-key="${esc(key)}" data-note-label="${esc(label)}" aria-haspopup="dialog" aria-label="${esc(what)}" title="${esc(BE.t('{what}. Solo se guarda en este navegador.', { what }))}">${PENCIL}<span class="sr-only">${has ? BE.t('Tu nota') : BE.t('Nota')}</span></button>`;
 }
 /** The pencil of what a card shows (the cards call it through BE.cerrarHtml, in ficha.js). */
 function pencilForSel(sel) {
@@ -264,17 +264,17 @@ function dialog(id, cls, html) {
 function editor() {
   const d = dialog('note-editor', 'note-dialog note-editor', `<form method="dialog" class="note-form">
       <h2 class="note-title" id="note-editor-title"></h2>
-      <p class="note-privacy">Solo se guarda en este navegador. No va en el enlace compartido ni sale de aquí.</p>
-      <label class="sr-only" for="note-text">Texto de la nota</label>
+      <p class="note-privacy">${BE.t('Solo se guarda en este navegador. No va en el enlace compartido ni sale de aquí.')}</p>
+      <label class="sr-only" for="note-text">${BE.t('Texto de la nota')}</label>
       <textarea id="note-text" class="note-text" rows="7" maxlength="${MAX_TEXT}" autocomplete="off"></textarea>
       <p class="note-status" id="note-status" role="status"></p>
       <div class="note-actions">
-        <button type="button" class="be-btn be-btn--ghost note-delete" data-note-delete>Borrar la nota</button>
-        <button type="button" class="be-btn note-keep" data-note-keep hidden>No, conservarla</button>
+        <button type="button" class="be-btn be-btn--ghost note-delete" data-note-delete>${BE.t('Borrar la nota')}</button>
+        <button type="button" class="be-btn note-keep" data-note-keep hidden>${BE.t('No, conservarla')}</button>
         <span class="be-spacer"></span>
-        <button type="button" class="be-btn be-btn--ghost note-delete" data-note-delete-yes hidden>Sí, borrar la nota</button>
-        <button type="button" class="be-btn" data-note-copy hidden>Copiar el texto</button>
-        <button type="submit" class="be-btn be-btn--primary" value="done">Listo</button>
+        <button type="button" class="be-btn be-btn--ghost note-delete" data-note-delete-yes hidden>${BE.t('Sí, borrar la nota')}</button>
+        <button type="button" class="be-btn" data-note-copy hidden>${BE.t('Copiar el texto')}</button>
+        <button type="submit" class="be-btn be-btn--primary" value="done">${BE.t('Listo')}</button>
       </div>
     </form>`);
   d.setAttribute('aria-labelledby', 'note-editor-title');
@@ -285,7 +285,7 @@ function editor() {
       ED.dirty = true;
       clearTimeout(ED.timer); ED.timer = setTimeout(flush, 400);
       resetDelete(false);
-      if (text.value.length >= MAX_TEXT) status(LIMIT_MSG);
+      if (text.value.length >= MAX_TEXT) status(limitMsg());
     });
     // Deleting takes two different buttons: the first press puts «No, conservarla» in its place, and «Sí, borrar la nota»
     // on the other side, so a double click or a double tap never deletes. It ignores a press in its first 500 ms too.
@@ -295,15 +295,15 @@ function editor() {
       d.querySelector('[data-note-keep]').hidden = false;
       d.querySelector('[data-note-delete-yes]').hidden = false;
       d.querySelector('[data-note-keep]').focus();
-      status('¿Borrar la nota? No se puede deshacer.');
+      status(BE.t('¿Borrar la nota? No se puede deshacer.'));
     });
     d.querySelector('[data-note-keep]').addEventListener('click', () => resetDelete(true));
     d.querySelector('[data-note-delete-yes]').addEventListener('click', () => {
       if (performance.now() - ED.confirmAt < 500) return;
       clearTimeout(ED.timer); ED.dirty = false;
-      if (!remove(ED.key)) { status(blocked || 'No se pudo borrar: este navegador no deja guardar aquí.'); return; }
+      if (!remove(ED.key)) { status(blocked || BE.t('No se pudo borrar: este navegador no deja guardar aquí.')); return; }
       refreshPencils(ED.key);
-      BE.avisar?.('Nota borrada.');
+      BE.avisar?.(BE.t('Nota borrada.'));
       d.close();
     });
     d.querySelector('[data-note-copy]').addEventListener('click', copyText);
@@ -314,7 +314,7 @@ function editor() {
       if (ED.failed && !ED.warned) {
         e.preventDefault();
         ED.warned = true;
-        status('No se pudo guardar tu nota. Cópiala con «Copiar el texto» antes de cerrar; si pulsas «Listo» otra vez, se cierra sin guardarla.');
+        status(BE.t('No se pudo guardar tu nota. Cópiala con «Copiar el texto» antes de cerrar; si pulsas «Listo» otra vez, se cierra sin guardarla.'));
         d.querySelector('[data-note-copy]').focus();
       }
     };
@@ -357,14 +357,14 @@ function chrome() {
   const d = document.getElementById('note-editor');
   if (!d || !ED.key) return;
   const n = get(ED.key);
-  d.querySelector('#note-editor-title').textContent = `${n ? 'Tu nota' : 'Nota'} sobre ${ED.label}`;
+  d.querySelector('#note-editor-title').textContent = BE.t('{tuNota} sobre {label}', { tuNota: BE.t(n ? 'Tu nota' : 'Nota'), label: ED.label });
   if (d.querySelector('[data-note-keep]').hidden) d.querySelector('[data-note-delete]').hidden = !n || !!blocked;
 }
 async function copyText() {
   const text = document.getElementById('note-text');
-  try { await navigator.clipboard.writeText(text.value); status('Texto copiado. Pégalo en otro sitio para no perderlo.'); } catch {
+  try { await navigator.clipboard.writeText(text.value); status(BE.t('Texto copiado. Pégalo en otro sitio para no perderlo.')); } catch {
     text.select();
-    status('Texto seleccionado: cópialo con Ctrl+C (o Cmd+C) y pégalo en otro sitio.');
+    status(BE.t('Texto seleccionado: cópialo con Ctrl+C (o Cmd+C) y pégalo en otro sitio.'));
   }
 }
 function flush() {
@@ -375,17 +375,17 @@ function flush() {
   const cur = get(ED.key);   // also tells whether the store may be written (blocked)
   if (blocked) { status(blocked); return; }
   if (!text.trim()) {
-    if (cur) status('La nota está vacía: se conserva la anterior. Para borrarla, pulsa «Borrar la nota».');
+    if (cur) status(BE.t('La nota está vacía: se conserva la anterior. Para borrarla, pulsa «Borrar la nota».'));
     return;
   }
   let msg = '';
   if (cur && cur.updated !== ED.base && cur.text !== text) {
     // Saved meanwhile in another tab: both versions stay, joined, and the person is told. The caret does not move.
     const caret = box.selectionStart;
-    text = `${text}\n\n[Versión de otra pestaña, ${fmtWhen(cur.updated)}]\n${cur.text}`;
+    text = `${text}\n\n${BE.t('[Versión de otra pestaña, {fecha}]', { fecha: fmtWhen(cur.updated) })}\n${cur.text}`;
     box.value = text;
     box.setSelectionRange(caret, caret);
-    msg = 'Esta nota cambió en otra pestaña: se han juntado las dos versiones. Revisa el texto.';
+    msg = BE.t('Esta nota cambió en otra pestaña: se han juntado las dos versiones. Revisa el texto.');
   }
   if (cur?.text === text) { ED.base = cur.updated; ED.dirty = false; return; }
   const saved = put(ED.key, text, ED.label);
@@ -393,11 +393,11 @@ function flush() {
   if (saved) {
     ED.base = saved.updated; ED.dirty = false; ED.failed = false; ED.warned = false;
     d.querySelector('[data-note-copy]').hidden = true;
-    status(msg || (text.length >= MAX_TEXT ? `Guardada. ${LIMIT_MSG}` : 'Guardada en este navegador.'));
+    status(msg || (text.length >= MAX_TEXT ? BE.t('Guardada. {limite}', { limite: limitMsg() }) : BE.t('Guardada en este navegador.')));
   } else {
     ED.failed = !blocked;
     d.querySelector('[data-note-copy]').hidden = !ED.failed;
-    status(blocked || 'No se pudo guardar: este navegador no deja guardar aquí. Copia el texto para no perderlo.');
+    status(blocked || BE.t('No se pudo guardar: este navegador no deja guardar aquí. Copia el texto para no perderlo.'));
   }
   refreshPencils(ED.key);
   chrome();
@@ -429,13 +429,13 @@ function openEditor(key, label) {
 const IMP = { pending: null, message: '', returnTo: null, opening: false };
 function list() {
   const d = dialog('notes-list', 'note-dialog notes-list', `<header class="notes-head">
-      <h2 class="note-title" id="notes-list-title">Mis notas</h2>
-      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-notes-close>Cerrar <span aria-hidden="true">×</span></button>
+      <h2 class="note-title" id="notes-list-title">${BE.t('Mis notas')}</h2>
+      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-notes-close>${BE.t('Cerrar')} <span aria-hidden="true">×</span></button>
     </header>
-    <p class="note-privacy">Se guardan solo en este navegador y no van en ningún enlace. Para llevarlas a otro, expórtalas a un fichero e impórtalo allí.</p>
+    <p class="note-privacy">${BE.t('Se guardan solo en este navegador y no van en ningún enlace. Para llevarlas a otro, expórtalas a un fichero e impórtalo allí.')}</p>
     <div class="notes-tools">
-      <button type="button" class="be-btn be-btn--sm" data-notes-export>Exportar a un fichero</button>
-      <button type="button" class="be-btn be-btn--sm" data-notes-import>Importar un fichero</button>
+      <button type="button" class="be-btn be-btn--sm" data-notes-export>${BE.t('Exportar a un fichero')}</button>
+      <button type="button" class="be-btn be-btn--sm" data-notes-import>${BE.t('Importar un fichero')}</button>
       <input type="file" accept=".json,application/json" data-notes-file hidden>
     </div>
     <p class="notes-message" role="status"></p>
@@ -451,7 +451,7 @@ function list() {
       if (t.closest('[data-notes-export]')) { exportNotes(); return; }
       if (t.closest('[data-notes-import]')) { file.value = ''; file.click(); return; }
       if (t.closest('[data-notes-apply]')) { applyImport(); importButton().focus(); return; }
-      if (t.closest('[data-notes-cancel]')) { IMP.pending = null; IMP.message = 'Importación cancelada: no ha cambiado nada.'; paintList(); importButton().focus(); return; }
+      if (t.closest('[data-notes-cancel]')) { IMP.pending = null; IMP.message = BE.t('Importación cancelada: no ha cambiado nada.'); paintList(); importButton().focus(); return; }
       const raw = t.closest('[data-notes-raw]');
       if (raw) { downloadRaw(raw.dataset.notesRaw); return; }
       const open = t.closest('[data-notes-open]');
@@ -492,24 +492,24 @@ function focusBack() {
   const back = IMP.returnTo && !lost(IMP.returnTo) ? IMP.returnTo : document.getElementById('estudio-boton');
   back?.focus();
 }
-const fmtWhen = (iso) => { try { return new Intl.DateTimeFormat('es', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(iso)); } catch { return ''; } };
+const fmtWhen = (iso) => { try { return new Intl.DateTimeFormat(BE.idioma?.current === 'zh' ? 'zh-CN' : 'es', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(iso)); } catch { return ''; } };
 function itemHtml(key, n) {
   const t = target(key);
   const title = t.title || n.label || key;
   return `<li class="notes-item">
     <div class="notes-item-head"><span class="note-kind">${esc(t.kind)}</span><b class="notes-item-title">${esc(title)}</b><span class="be-muted notes-when">${esc(fmtWhen(n.updated))}</span></div>
     <p class="notes-item-text">${esc(n.text)}</p>
-    ${t.open ? '' : '<p class="be-muted notes-gone">Ya no está en los datos del sitio; la nota se conserva.</p>'}
+    ${t.open ? '' : `<p class="be-muted notes-gone">${BE.t('Ya no está en los datos del sitio; la nota se conserva.')}</p>`}
     <div class="notes-item-actions">
-      ${t.open ? `<button type="button" class="be-btn be-btn--sm" data-notes-open="${esc(key)}" aria-label="${esc(`Abrir ${t.kind.toLowerCase()}: ${title}`)}">Abrir ${esc(t.kind.toLowerCase())}</button>` : ''}
-      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-notes-edit="${esc(key)}" data-notes-label="${esc(title)}" aria-label="${esc(`Editar la nota sobre ${title}`)}">Editar</button>
+      ${t.open ? `<button type="button" class="be-btn be-btn--sm" data-notes-open="${esc(key)}" aria-label="${esc(BE.t('Abrir {kind}: {title}', { kind: t.kind.toLowerCase(), title }))}">${BE.t('Abrir {kind}', { kind: esc(t.kind.toLowerCase()) })}</button>` : ''}
+      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-notes-edit="${esc(key)}" data-notes-label="${esc(title)}" aria-label="${esc(BE.t('Editar la nota sobre {title}', { title }))}">${BE.t('Editar')}</button>
     </div></li>`;
 }
 function clashesHtml(p) {
   const n = p.clashes.length;
   return `<section class="notes-clashes" aria-labelledby="notes-clash-title">
-    <h3 class="notes-clash-title" id="notes-clash-title">${n === 1 ? 'Una nota del fichero choca' : `${n} notas del fichero chocan`} con las de este navegador</h3>
-    <p>Elige qué hacer con cada una. Hasta que pulses «Aplicar», no cambia nada.${p.added.length === 1 ? ' Además hay una nota nueva, que se añadirá.' : p.added.length ? ` Además hay ${p.added.length} notas nuevas, que se añadirán.` : ''}</p>
+    <h3 class="notes-clash-title" id="notes-clash-title">${n === 1 ? BE.t('Una nota del fichero choca con las de este navegador') : BE.t('{n} notas del fichero chocan con las de este navegador', { n })}</h3>
+    <p>${BE.t('Elige qué hacer con cada una. Hasta que pulses «Aplicar», no cambia nada.')}${p.added.length === 1 ? BE.t(' Además hay una nota nueva, que se añadirá.') : p.added.length ? BE.t(' Además hay {n} notas nuevas, que se añadirán.', { n: p.added.length }) : ''}</p>
     ${p.clashes.map((c, i) => {
       const t = target(c.key);
       const title = t.title || c.local.label || c.incoming.label || c.key;
@@ -517,23 +517,23 @@ function clashesHtml(p) {
       const opt = (v, txt, on) => `<label class="notes-choice"><input type="radio" name="notes-clash-${i}" value="${v}"${on ? ' checked' : ''}> ${txt}</label>`;
       return `<fieldset class="note-clash" data-clash="${i}"><legend>${esc(title)} <span class="be-muted">(${esc(t.kind)})</span></legend>
         <div class="clash-versions">
-          <div class="clash-version"><b>En este navegador</b> <span class="be-muted">${esc(fmtWhen(c.local.updated))}${localNewer ? ' · la más reciente' : ''}</span><p>${esc(c.local.text)}</p></div>
-          <div class="clash-version"><b>En el fichero</b> <span class="be-muted">${esc(fmtWhen(c.incoming.updated))}${localNewer ? '' : ' · la más reciente'}</span><p>${esc(c.incoming.text)}</p></div>
+          <div class="clash-version"><b>${BE.t('En este navegador')}</b> <span class="be-muted">${esc(fmtWhen(c.local.updated))}${localNewer ? BE.t(' · la más reciente') : ''}</span><p>${esc(c.local.text)}</p></div>
+          <div class="clash-version"><b>${BE.t('En el fichero')}</b> <span class="be-muted">${esc(fmtWhen(c.incoming.updated))}${localNewer ? '' : BE.t(' · la más reciente')}</span><p>${esc(c.incoming.text)}</p></div>
         </div>
-        ${opt('local', 'Quedarme con la de este navegador', localNewer)}
-        ${opt('file', 'Usar la del fichero', !localNewer)}
-        ${opt('both', 'Juntar las dos en una', false)}
+        ${opt('local', BE.t('Quedarme con la de este navegador'), localNewer)}
+        ${opt('file', BE.t('Usar la del fichero'), !localNewer)}
+        ${opt('both', BE.t('Juntar las dos en una'), false)}
       </fieldset>`;
     }).join('')}
-    <div class="notes-tools"><button type="button" class="be-btn be-btn--sm be-btn--primary" data-notes-apply>Aplicar la importación</button><button type="button" class="be-btn be-btn--sm be-btn--ghost" data-notes-cancel>Cancelar</button></div>
+    <div class="notes-tools"><button type="button" class="be-btn be-btn--sm be-btn--primary" data-notes-apply>${BE.t('Aplicar la importación')}</button><button type="button" class="be-btn be-btn--sm be-btn--ghost" data-notes-cancel>${BE.t('Cancelar')}</button></div>
   </section>`;
 }
 function unreadableHtml() {
   const copies = unreadableCopies();
   if (!copies.length) return '';
   return `<div class="notes-unreadable">
-    <p>${copies.length === 1 ? 'Unas notas guardadas antes no se pudieron leer.' : `${copies.length} copias de notas guardadas antes no se pudieron leer.`} Se apartaron sin tocarlas: descárgalas para no perderlas.</p>
-    <div class="notes-tools">${copies.map((c) => `<button type="button" class="be-btn be-btn--sm" data-notes-raw="${esc(c.key)}">Descargar la copia${fmtWhen(c.when) ? ` del ${esc(fmtWhen(c.when))}` : ''}</button>`).join('')}</div>
+    <p>${copies.length === 1 ? BE.t('Unas notas guardadas antes no se pudieron leer.') : BE.t('{n} copias de notas guardadas antes no se pudieron leer.', { n: copies.length })} ${BE.t('Se apartaron sin tocarlas: descárgalas para no perderlas.')}</p>
+    <div class="notes-tools">${copies.map((c) => `<button type="button" class="be-btn be-btn--sm" data-notes-raw="${esc(c.key)}">${BE.t('Descargar la copia{fecha}', { fecha: fmtWhen(c.when) ? BE.t(' del {fecha}', { fecha: esc(fmtWhen(c.when)) }) : '' })}</button>`).join('')}</div>
   </div>`;
 }
 function paintList() {
@@ -544,8 +544,8 @@ function paintList() {
   d.querySelector('[data-notes-import]').disabled = !!blocked;
   d.querySelector('.notes-message').textContent = IMP.message || blocked;
   d.querySelector('.notes-body').innerHTML = IMP.pending ? clashesHtml(IMP.pending)
-    : unreadableHtml() + (keys.length ? `<ul class="notes-items" aria-label="${keys.length} ${keys.length === 1 ? 'nota' : 'notas'}">${keys.map((k) => itemHtml(k, notes[k])).join('')}</ul>`
-      : blockedRaw ? '' : '<p class="be-muted notes-empty">Todavía no tienes notas. Pulsa el lápiz de cualquier ficha o capítulo para escribir una.</p>');
+    : unreadableHtml() + (keys.length ? `<ul class="notes-items" aria-label="${BE.t(keys.length === 1 ? '{n} nota' : '{n} notas', { n: keys.length })}">${keys.map((k) => itemHtml(k, notes[k])).join('')}</ul>`
+      : blockedRaw ? '' : `<p class="be-muted notes-empty">${BE.t('Todavía no tienes notas. Pulsa el lápiz de cualquier ficha o capítulo para escribir una.')}</p>`);
 }
 function openList() {
   IMP.pending = null; IMP.message = '';
@@ -570,13 +570,13 @@ function exportNotes() {
   if (blockedRaw) {
     // Notes this version cannot write (a newer version, or unreadable with no room for a copy) go out exactly as stored.
     download(name, blockedRaw);
-    IMP.message = `Tus notas guardadas se han descargado tal cual, al fichero ${name}.`;
+    IMP.message = BE.t('Tus notas guardadas se han descargado tal cual, al fichero {name}.', { name });
     paintList();
     return;
   }
   if (!Object.keys(notes).length) return;
   download(name, JSON.stringify({ format: FORMAT, version: VERSION, exported: new Date().toISOString(), notes: { ...kept, ...notes } }, null, 2) + '\n');
-  IMP.message = `${Object.keys(notes).length === 1 ? 'Exportada 1 nota' : `Exportadas ${Object.keys(notes).length} notas`} al fichero ${name}.`;
+  IMP.message = Object.keys(notes).length === 1 ? BE.t('Exportada 1 nota al fichero {name}.', { name }) : BE.t('Exportadas {n} notas al fichero {name}.', { n: Object.keys(notes).length, name });
   paintList();
 }
 function downloadRaw(key) {
@@ -585,15 +585,15 @@ function downloadRaw(key) {
   if (raw == null) return;
   const name = `biblical-atlas-notas-sin-leer-${(key.slice(UNREADABLE_PREFIX.length + 1) || 'copia').slice(0, 10)}.json`;
   download(name, raw);
-  IMP.message = `Copia descargada al fichero ${name}.`;
+  IMP.message = BE.t('Copia descargada al fichero {name}.', { name });
   paintList();
 }
 /** Reads an export file. A file that is not notes changes nothing and says why; clashes wait for the person to choose. */
 function planImport(text) {
   let obj = null;
   try { obj = JSON.parse(text); } catch { obj = null; }
-  const v = obj == null ? { error: 'No se pudo leer el fichero: no es un fichero de notas.' } : validate(obj);
-  if (v.error) { IMP.pending = null; IMP.message = `${v.error} No ha cambiado nada.`; paintList(); return; }
+  const v = obj == null ? { error: BE.t('No se pudo leer el fichero: no es un fichero de notas.') } : validate(obj);
+  if (v.error) { IMP.pending = null; IMP.message = BE.t('{error} No ha cambiado nada.', { error: v.error }); paintList(); return; }
   // A chapter written as «pasaje:<id>» joins the note of that chapter; two notes of one chapter in the file are joined.
   const incoming = {};
   for (const [key0, n] of Object.entries(v.notes)) {
@@ -610,7 +610,7 @@ function planImport(text) {
   }
   if (!p.added.length && !p.clashes.length) {
     IMP.pending = null;
-    IMP.message = Object.keys(incoming).length ? 'Todas las notas del fichero ya estaban aquí: no ha cambiado nada.' : 'El fichero no tiene notas: no ha cambiado nada.';
+    IMP.message = Object.keys(incoming).length ? BE.t('Todas las notas del fichero ya estaban aquí: no ha cambiado nada.') : BE.t('El fichero no tiene notas: no ha cambiado nada.');
     paintList();
     return;
   }
@@ -631,19 +631,19 @@ function applyImport() {
     if (choice === 'file') notes[c.key] = c.incoming;
     else if (choice === 'both') {
       // Both texts whole: stored text is never cut, however long the two together are.
-      notes[c.key] = { ...c.local, text: `${c.local.text}\n\n[Del fichero, ${fmtWhen(c.incoming.updated)}]\n${c.incoming.text}`, updated: new Date().toISOString() };
+      notes[c.key] = { ...c.local, text: `${c.local.text}\n\n${BE.t('[Del fichero, {fecha}]', { fecha: fmtWhen(c.incoming.updated) })}\n${c.incoming.text}`, updated: new Date().toISOString() };
     }
   });
   IMP.pending = null;
-  if (!write(notes)) { IMP.message = blocked || 'No se pudo guardar: este navegador no deja guardar aquí. No ha cambiado nada.'; paintList(); return; }
+  if (!write(notes)) { IMP.message = blocked || BE.t('No se pudo guardar: este navegador no deja guardar aquí. No ha cambiado nada.'); paintList(); return; }
   const parts = [];
-  if (p.added.length) parts.push(`${p.added.length} ${p.added.length === 1 ? 'nota nueva' : 'notas nuevas'}`);
-  if (p.same) parts.push(`${p.same} ${p.same === 1 ? 'ya estaba igual' : 'ya estaban iguales'}`);
-  if (counts.file) parts.push(`${counts.file} con la versión del fichero`);
-  if (counts.local) parts.push(`${counts.local} con la de este navegador`);
-  if (counts.both) parts.push(`${counts.both} con las dos juntas`);
-  if (p.skipped) parts.push(`${p.skipped} sin texto o sin ficha que se han dejado fuera`);
-  IMP.message = `Importación hecha: ${parts.join(', ')}.`;
+  if (p.added.length) parts.push(BE.t('{n} {notasNuevas}', { n: p.added.length, notasNuevas: BE.t(p.added.length === 1 ? 'nota nueva' : 'notas nuevas') }));
+  if (p.same) parts.push(BE.t('{n} {iguales}', { n: p.same, iguales: BE.t(p.same === 1 ? 'ya estaba igual' : 'ya estaban iguales') }));
+  if (counts.file) parts.push(BE.t('{n} con la versión del fichero', { n: counts.file }));
+  if (counts.local) parts.push(BE.t('{n} con la de este navegador', { n: counts.local }));
+  if (counts.both) parts.push(BE.t('{n} con las dos juntas', { n: counts.both }));
+  if (p.skipped) parts.push(BE.t('{n} sin texto o sin ficha que se han dejado fuera', { n: p.skipped }));
+  IMP.message = BE.t('Importación hecha: {parts}.', { parts: parts.join(', ') });
   paintList();
   refreshPencils(null);
 }

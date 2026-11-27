@@ -3,6 +3,8 @@ id: jose-esposo-de-maria
 name: José
 names:
 - name: José
+  zh:
+    name: '约瑟'
 disambiguation: Esposo de María y padre adoptivo de Jesús; no es José de Arimatea, ni José, el medio hermano de Jesús, ni
   José hijo de Jacob, ni Bernabé, ni los demás José de Perspicacia.
 distinct_from:
@@ -42,6 +44,8 @@ relations:
   reason: 'Mt 1:18 y Lu 1:27: María estaba comprometida con José; Mt 1:24: él se la llevó a su casa como esposa.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太1:18和路1:27：马利亚和约瑟订了婚；太1:24：他把马利亚接回家作妻子。'
 - type: lived_in
   place: nazaret
   inferred: false
@@ -51,6 +55,8 @@ relations:
   reason: Lu 2:4, 39; Mt 2:23.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路2:4、39；太2:23。'
 - type: lived_in
   place: belen
   inferred: true
@@ -60,6 +66,8 @@ relations:
   reason: Mt 2:11 habla de una casa; Perspicacia «José» (núm. 8) dice que residían en Belén cuando llegaron los astrólogos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太2:11提到一所房子；《洞悉圣经》“约瑟”（第8条）说占星者来的时候，他们住在伯利恒。'
 - type: kin
   person: jacob-hijo-de-mattan
   word: father
@@ -70,6 +78,8 @@ relations:
   reason: Mt 1:16; Perspicacia «José» (núm. 8).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太1:16；《洞悉圣经》“约瑟”（第8条）。'
 - type: kin
   person: david
   word: ancestor
@@ -81,6 +91,8 @@ relations:
   reason: Mt 1:6-16 lo pone en la línea de David, y en Mt 1:20 el ángel lo llama hijo de David.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太1:6-16把他放在大卫的谱系里，太1:20天使称他为大卫的子孙。'
 - type: lived_in
   place: egipto
   inferred: false
@@ -89,6 +101,8 @@ relations:
   reason: 'Mt 2:14, 15 y 19: se quedó en Egipto hasta la muerte de Herodes.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太2:14、15和19节：他留在埃及，直到希律死去。'
 - type: kin
   person: heli
   word: father_in_law
@@ -99,13 +113,28 @@ relations:
   reason: Lu 3:23 lo llama hijo de Helí; Perspicacia «Helí» y la nota de estudio lo entienden como su yerno.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:23称他为希里的儿子；《洞悉圣经》“希里”和学习注释认为这是他的女婿。'
 links:
 - title: 'Perspicacia: «José»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jos%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约瑟”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%91%9F/'
 - title: Mateo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/1/
   type: bible
+  zh:
+    title: '马太福音 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/1/'
 perspicacia: 1200002515#8
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '约瑟'
+  disambiguation: '马利亚的丈夫，耶稣的养父；不是亚利马太的约瑟，也不是耶稣的异母兄弟约瑟、雅各的儿子约瑟、巴拿巴，或《洞悉圣经》中的其他约瑟。'
+  summary: '拿撒勒的木匠，大卫的后代，马利亚的丈夫，耶稣的养父。他遵照梦中得到的指示：娶了马利亚，逃往埃及，定居拿撒勒。看来他在耶稣之前去世。'
+  reason: '《洞悉圣经》“约瑟”（第8条）讲了他的职业、家庭、梦境，以及约19:26、27暗示他去世的迹象。'
+  checked_on: '2026-11-25'
+  status: pending

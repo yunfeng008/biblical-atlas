@@ -3,6 +3,8 @@ id: zacarias-el-rubenita
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#2
 disambiguation: Zacarías el rubenita (1Cr 5:7, 10); no es ninguno de los otros Zacarías que numera Perspicacia «Zacarías».
 distinct_from:
@@ -45,6 +47,9 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 relations:
 - type: kin
   person: ruben-hijo-de-jacob
@@ -56,5 +61,15 @@ relations:
   reason: Perspicacia «Zacarías», núm. 2, lo llama rubenita; 1Cr 5:7 lo cuenta entre los parientes de Beerá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒迦利亚”第2条称他为流便人；代上5:7把他列在比拉的亲属当中。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 流便人撒迦利亚（代上5:7、10），不是《洞悉圣经》“撒迦利亚”列出的其他撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第2条；代上5:7、10。
+  summary: 流便人，比拉的亲属。《洞悉圣经》认为他可能在扫罗时代和夏甲人作战。
+  checked_on: '2026-11-27'
+  status: pending

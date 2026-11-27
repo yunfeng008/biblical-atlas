@@ -3,6 +3,8 @@ id: imla
 name: Imlá
 names:
 - name: Imlá
+  zh:
+    name: 音拉
 perspicacia: '1200002151'
 summary: Padre de Micaya, el profeta que anunció a Acab su derrota en Ramot-Galaad.
 reason: Perspicacia «Imlá»; 1Re 22:8, 9 y 2Cr 18:7, 8.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Imlá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Iml%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“音拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9F%B3%E6%8B%89/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 音拉
+  reason: 《洞悉圣经》“音拉”；王上22:8、9和代下18:7、8。
+  summary: 米该雅的父亲；米该雅是先知，预告亚哈在基列的拉末要打败仗。
+  checked_on: '2026-11-27'
+  status: pending

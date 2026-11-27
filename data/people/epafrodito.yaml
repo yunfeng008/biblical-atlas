@@ -3,6 +3,8 @@ id: epafrodito
 name: Epafrodito
 names:
 - name: Epafrodito
+  zh:
+    name: '以巴弗提'
 date:
   from: 59
   to: 61
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 59-61 e.c.
+  zh:
+    text: '约公元59–61年'
 disambiguation: El de Filipos. No es Epafras de Colosas.
 distinct_from:
 - epafras
@@ -26,18 +30,28 @@ links:
 - title: 'Perspicacia: «Epafrodito»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Epafrodito/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以巴弗提”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%B7%B4%E5%BC%97%E6%8F%90/'
 - title: Filipenses 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/filipenses/2/
   type: bible
+  zh:
+    title: '腓立比书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%85%93%E7%AB%8B%E6%AF%94%E4%B9%A6/2/'
 perspicacia: '1200001380'
 history:
 - date: '2026-09-29'
   change: La relación con Pablo pasa a decir colaborador en los dos sentidos, como lo llama Flp 2:25; el resto de la lista
     no cambia.
   source: filipenses-2
+  zh:
+    change: '与保罗的关系现在按腓2:25称他为两方面的同工；其余不变。'
 - date: '2026-10-15'
   change: Recibe `congregation_apostle`, el cargo nuevo para el enviado de una congregación, por Flp 2:25 y Perspicacia «Apóstol».
   source: it-apostol
+  zh:
+    change: '他得到 `congregation_apostle` 这个新职务，对应会众差遣的使徒身份，依据腓2:25和《洞悉圣经》“使徒”。'
 checked_on: '2026-10-15'
 status: verified
 relations:
@@ -51,6 +65,8 @@ relations:
   reason: Perspicacia lo sitúa en la congregación de Filipos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》把他定在腓立比会众。'
 - type: accompanies
   person: pablo
   word: fellow_worker
@@ -62,6 +78,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 59-61 e.c. (primer encierro en Roma)
+    zh:
+      text: '约公元59–61年（第一次在罗马被囚）'
   inferred: false
   sources:
   - it-epafrodito
@@ -70,6 +88,8 @@ relations:
   reason: Flp 2:25 lo llama colaborador y compañero de armas de Pablo; está con él en Roma y le sirve en nombre de los filipenses.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '腓2:25称他为保罗的同工和一同当兵的；他在罗马和保罗在一起，代表腓立比人服侍保罗。'
 - type: holds_office
   office: congregation_apostle
   inferred: false
@@ -80,3 +100,12 @@ relations:
     entre los apóstoles de congregaciones.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: '腓2:25：保罗称他为使者（apóstolon）和腓立比人服侍保罗需要的仆人。《洞悉圣经》“使徒”把他列在会众的使徒当中。'
+zh:
+  name: '以巴弗提'
+  disambiguation: '腓立比的那位。他不是歌罗西的以巴弗。'
+  summary: '腓立比的基督徒，带着会众的礼物去罗马看望被囚的保罗。他病得很重，病好后带着腓立比书回去了。'
+  reason: '《洞悉圣经》“以巴弗提”；腓2:25-30和4:18。'
+  checked_on: '2026-11-25'
+  status: pending

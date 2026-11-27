@@ -3,6 +3,8 @@ id: asaf-descendiente-de-cohat
 name: Asaf
 names:
 - name: Asaf
+  zh:
+    name: 亚萨
 perspicacia: 1200000400#2
 disambiguation: El cohatita de cuya casa salieron porteros (1Cr 26:1); no Asaf el músico, hijo de Berekías, ni el padre de
   Joá (Perspicacia «Asaf», núm. 1, 2 y 3).
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Asaf»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asaf/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%90%A8/
 relations:
 - type: kin
   person: cohat
@@ -26,9 +31,19 @@ relations:
   reason: Perspicacia «Asaf», núm. 2, lo hace descendiente de Cohat (1Cr 26:1).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚萨”第2条说他是哥辖的后代（代上26:1）。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - asaf-hijo-de-berekias
 - asaf-padre-de-joa
 - asaf-guarda-del-parque
+
+zh:
+  disambiguation: 哥辖人，圣所守门人出自他的家族（代上26:1）；不是音乐家亚萨（比利家的儿子），也不是约亚的父亲（《洞悉圣经》“亚萨”第1、2、3条）。
+  name: 亚萨
+  reason: 《洞悉圣经》“亚萨”第2条；代上26:1。
+  summary: 哥辖后裔的利未人。大卫时代，圣所的守门人出自他的家族，如米施利米雅。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,9 +3,14 @@ id: arpad
 name: Arpad
 names:
 - name: Arpad
+  zh:
+    name: '亚珥拔'
 - name: Tell Erfad (Tell Rifʽat)
   modern: true
   note: Montículo con el que Perspicacia identifica la ciudad, unos 30 km al nornoroeste de Alepo.
+  zh:
+    name: '特尔艾尔法德（特尔里法特）'
+    note: '《洞悉圣经》认定该城所在的土丘，在阿勒颇北北西约30公里。'
 type: city
 lat: 36.4725
 lon: 37.094722
@@ -28,11 +33,27 @@ links:
 - title: 'Perspicacia: «Arpad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arpad/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚珥拔”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8F%A5%E6%8B%94/'
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: '列王纪下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/'
 - title: Isaías 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/10/
   type: bible
+  zh:
+    title: '以赛亚书 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/10/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '亚珥拔'
+  summary: '阿勒颇以北的王城，常与哈马并列。亚述多次攻击并夺取；西拿基立借拉伯沙基之口以此为例，以赛亚早已预言这种夸口。'
+  reason: '《洞悉圣经》“亚珥拔”；赛10:9；王下18:34。OpenBible：仅取该点。'
+  coord_note: 'OpenBible的点于特尔里法特（特尔艾尔法德），即《洞悉圣经》认定的地点，在阿勒颇以北。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -2,6 +2,8 @@
 id: jehova-desciende-sobre-el-monte-sinai
 title: Jehová desciende sobre el monte Sinaí
 date:
+  zh:
+    text: '公元前1513年三月'
   from: -1512
   to: -1512
   precision: month
@@ -40,5 +42,15 @@ links:
 - title: Éxodo 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/19/
   type: bible
+  zh:
+    title: '出埃及记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/19/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶和华降临在西奈山上'
+  summary: '第三天，有雷声、闪电、密云和角声大作。山冒烟震动；摩西上到山顶，耶和华吩咐他警告百姓不要越过界限。'
+  reason: '《洞悉圣经》“西奈”第1条第7段；叙述在下一章继续讲十诫。公元前1513年第三个月（出19:1、16；研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

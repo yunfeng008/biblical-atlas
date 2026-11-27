@@ -3,8 +3,13 @@ id: ana-hijo-de-zibeon
 name: Aná
 names:
 - name: Aná
+  zh:
+    name: 亚拿
 - name: Anah
   note: Grafía de Perspicacia.
+  zh:
+    name: 亚拿
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200000257'
 disambiguation: Aná hijo de Zibeón, horeo de Seír; no Ana, la madre de Samuel, ni Ana la profetisa.
 summary: Hijo de Zibeón y padre de Disón y de Oholibamá, esposa de Esaú. Fue jeque de los horeos en Seír. Cuidando los burros
@@ -18,9 +23,15 @@ links:
 - title: 'Perspicacia: «Anah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Anah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%BF/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: zibeon
@@ -33,6 +44,8 @@ relations:
   reason: 'Gé 36:24: Aná era hijo de Zibeón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:24：亚拿是洗扁的儿子。
 - type: kin
   person: seir
   inferred: true
@@ -44,6 +57,8 @@ relations:
   checked_on: '2026-10-12'
   word: ancestor
   status: verified
+  zh:
+    reason: 创36:20把他列在西珥的儿子当中；《洞悉圣经》“亚拿”把那里的“儿子”理解为后代。
 - type: lived_in
   place: seir
   inferred: false
@@ -53,7 +68,17 @@ relations:
   reason: 'Gé 36:20, 29, 30: jeque horeo en la tierra de Seír.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:20、29、30：西珥地的何利族长。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - ana-madre-de-samuel
+
+zh:
+  disambiguation: 洗扁的儿子亚拿，西珥的何利人；不是撒母耳的母亲亚拿，也不是女先知亚拿。
+  name: 亚拿
+  reason: 《洞悉圣经》“亚拿”把他当作同一个人；创36:2、24、25、29。
+  summary: 洗扁的儿子，底顺和以扫的妻子阿何利巴玛的父亲。他是西珥的何利族长。看管父亲的驴时，他在旷野发现了温泉。
+  checked_on: '2026-11-27'
+  status: pending

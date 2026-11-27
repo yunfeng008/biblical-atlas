@@ -3,6 +3,8 @@ id: hilquias-padre-de-jeremias
 name: Hilquías
 names:
 - name: Hilquías
+  zh:
+    name: 希勒家
 perspicacia: 1200002026#5
 disambiguation: Sacerdote de Anatot y padre del profeta Jeremías (Perspicacia «Hilquías», núm. 5); no es el sumo sacerdote
   de Josías ni el padre de Eliaquim.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Hilquías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hilqu%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希勒家”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%8B%92%E5%AE%B6/
 - title: Jeremías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/1/
   type: bible
+  zh:
+    title: 耶利米书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/1/
 relations:
 - type: lived_in
   place: anatot
@@ -30,6 +38,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶1:1把他列在亚拿突的祭司之中，亚拿突是便雅悯的城。
 - type: holds_office
   office: priest
   place: anatot
@@ -42,6 +52,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶1:1。《洞悉圣经》“希勒家”第5条称他在亚拿突作祭司，“耶利米”第6条说明他不是大祭司。
 distinct_from:
 - hilquias-hijo-de-salum
 - hilquias-padre-de-eliaquim
@@ -53,3 +65,11 @@ distinct_from:
 - hilquias-sacerdote-de-zorobabel
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 亚拿突的祭司，耶利米先知的父亲（《洞悉圣经》“希勒家”第5条）；不是约西亚的大祭司，也不是以利亚敬的父亲。
+  name: 希勒家
+  reason: 《洞悉圣经》“希勒家”第5条和“耶利米”第6条第1段；耶1:1。
+  summary: 便雅悯地亚拿突的祭司，是耶利米先知的父亲。他不是当时的大祭司：《洞悉圣经》认为他很可能是以他玛一系，也许是亚比亚他的后裔。
+  checked_on: '2026-11-27'
+  status: pending

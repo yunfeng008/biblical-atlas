@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: antes de la batalla de Ebenézer en que muere Elí)'
+  zh:
+    text: 约公元前1173–公元前1117年之间（叙事时间：以利去世的以便以谢之战之前）
 narrative_order:
   series: 1-samuel
   order: 3019
@@ -33,13 +35,28 @@ links:
 - title: 1 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/3/
   type: bible
+  zh:
+    title: 撒母耳记上 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/3/
 - title: 'Perspicacia: «Samuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samuel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒母耳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E6%AF%8D%E8%80%B3/
 history:
 - date: '2026-09-29'
   change: 'Empezaba c. 1180 y se ordenaba antes de Jefté. Ahora empieza c. 1173: Jefté juzga en los primeros años de Samuel,
     y aquí Samuel ya es un profeta conocido.'
   source: it-jefte
+  zh:
+    change: 原来从约1180年开始，排在耶弗他之前。现在从约1173年开始：耶弗他在撒母耳幼年时作士师，这里撒母耳已是众所周知的先知。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 全以色列认撒母耳为耶和华的先知
+  summary: 撒母耳渐渐长大，耶和华使他所说的话都应验。从但到别是巴，百姓都知道他是耶和华的先知，耶和华继续在示罗向他显现，他的话传遍全以色列。
+  reason: 撒上3:19–4:1；《洞悉圣经》“撒母耳”第4段。年代：耶弗他约从1173年起作士师，那时撒母耳还是孩子（“耶弗他”），这里撒母耳已是众所周知的先知；扫罗在1117年受膏（研究3）。
+  checked_on: '2026-11-25'
+  status: pending

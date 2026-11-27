@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 o 32 e.c.
+  zh:
+    text: '公元31年或32年'
 narrative_order:
   series: jesus
   order: 8
@@ -43,6 +45,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 31 o 32 e.c.
+    zh:
+      text: '公元31年或32年'
   note: Enlace con el viaje anterior.
   reason: Mt 9:27-34 no nombra el lugar; la tabla A7-D pone «Capernaúm (?)». Fecha del suceso dos-ciegos-y-un-mudo.
   sources:
@@ -50,6 +54,9 @@ stops:
   - tnm-a7-d
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '和上一次旅程衔接。'
+    reason: '太9:27-34没有写明地点；表A7-D写“迦百农（？）”。日期见“两个瞎子和一个哑巴”事件。'
 - order: 2
   place: nazaret
   reference: Mr 6:1-6; Mt 13:54-58
@@ -61,6 +68,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 31 o 32 e.c.
+    zh:
+      text: '公元31年或32年'
   note: Su tierra; se asombra de su falta de fe.
   reason: Mr 6:1 lo lleva a su tierra con sus discípulos, y la tabla A7-D la llama Nazaret. Fecha del suceso rechazado-otra-vez-en-nazaret.
   sources:
@@ -69,6 +78,9 @@ stops:
   - tnm-a7-d
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '那是他的家乡；他对他们的没有信心感到惊讶。'
+    reason: '可6:1带他和门徒回到家乡，表A7-D称之为拿撒勒。日期见“在拿撒勒再次被拒绝”事件。'
 - order: 3
   place: galilea
   reference: Mr 6:6-13; Mt 9:35–11:1; Lu 9:1-6
@@ -80,6 +92,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 31 o 32 e.c.
+    zh:
+      text: '公元31年或32年'
   note: Aldeas vecinas; envía a los doce de dos en dos.
   reason: 'Mr 6:6, 7: recorre las aldeas de alrededor y envía a los doce. Fecha del suceso tercera-gira-y-envio-de-los-doce.'
   sources:
@@ -90,3 +104,12 @@ stops:
   - tnm-a7-d
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '周围的村庄；他两个两个地差遣十二个人。'
+    reason: '可6:6、7：他走遍周围的村庄，差遣十二个人。日期见“第三次加利利之行与差遣十二人”事件。'
+zh:
+  name: '第三次加利利之行'
+  summary: '他回到家乡拿撒勒，又一次被人拒绝，走遍周围的村庄教导。后来他差遣十二个人两个两个地去，扩展传道工作。'
+  reason: '可6章给出次序。日期见“两个瞎子和一个哑巴”“在拿撒勒再次被拒绝”和“第三次加利利之行与差遣十二人”事件（表A7-D）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -8,6 +8,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 844 y 762 a.e.c. (tiempo narrativo: en los días de Jeroboán II de Israel y de Jotán de Judá)'
+  zh:
+    text: '约公元前844–公元前762年之间（叙事时间：在以色列王耶罗波安二世和犹大王约坦的日子）'
 narrative_order:
   series: 1-cronicas
   order: 5017
@@ -41,3 +43,10 @@ sources:
 checked_on: '2026-10-12'
 status: verified
 id: los-gaditas-se-inscriben-en-el-registro-genealogico
+
+zh:
+  title: '巴珊的迦得人登记在家谱里'
+  summary: '住在基列和巴珊的迦得家族，在耶罗波安二世和约坦的日子按家谱登记。《洞悉圣经》认为这是两份不同的登记。'
+  reason: '代上5:17。耶罗波安二世作王约公元前844–803年，约坦作王公元前777–762年（耶罗波安二世和约坦时期，附录A6表）；《洞悉圣经》“米书兰”第2条说他们没有同时在位。经文没有说地点：没有人能定位。'
+  checked_on: '2026-11-25'
+  status: pending

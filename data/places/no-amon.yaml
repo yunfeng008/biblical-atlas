@@ -3,11 +3,19 @@ id: no-amon
 name: No-Amón
 names:
 - name: No-Amón
+  zh:
+    name: 挪阿蒙
 - name: 'No'
   note: Forma breve de Jer 46:25 y Ez 30:14, 15, según Perspicacia «No, No-amón».
+  zh:
+    name: 挪
+    note: 耶46:25和结30:14、15的简写，按《洞悉圣经》“挪，挪阿蒙”。
 - name: Tebas
   modern: true
   note: Nombre griego, el que se usa hoy; lo da la nota de Na 3:8.
+  zh:
+    name: 底比斯
+    note: 希腊名字，今天用的名字；鸿3:8的注释给出的。
 type: city
 lat: 25.720556
 lon: 32.610278
@@ -28,8 +36,20 @@ links:
 - title: 'Perspicacia: «No, No-amón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/No-No-am%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“挪城，挪阿蒙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8C%AA%E5%9F%8E%E6%8C%AA%E9%98%BF%E8%92%99/
 - title: Nahúm 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nah%C3%BAm/3/
   type: bible
+  zh:
+    title: 那鸿书 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%82%A3%E9%B8%BF%E4%B9%A6/3/
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: 挪阿蒙
+  reason: 《洞悉圣经》“挪，挪阿蒙”第1、4和第5段，和“亚蒙”；鸿3:8-10。OpenBible 的坐标：我们只取这个点。
+  summary: 上尼罗河两岸埃及的古都，在开罗以南约530公里，是敬拜亚蒙的中心。亚述的亚述巴尼拔在公元前7世纪洗劫了它。
+  checked_on: '2026-11-25'
+  status: pending

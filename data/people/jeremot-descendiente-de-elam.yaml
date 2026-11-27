@@ -3,6 +3,8 @@ id: jeremot-descendiente-de-elam
 name: Jeremot
 names:
 - name: Jeremot
+  zh:
+    name: 耶利末
 perspicacia: 1200002423#5
 summary: Israelita de los hijos de Elam. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jeremot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeremot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利摩”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E6%91%A9/
 relations:
 - type: kin
   person: elam-cabeza-de-familia
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:26把他列在以拦的子孙中；《洞悉圣经》“耶利末”第5条。
 checked_on: '2026-10-13'
 status: verified
 disambiguation: El de los hijos de Elam de Esd 10:26; no los demás Jeremot que registra Perspicacia.
@@ -35,3 +42,11 @@ distinct_from:
 - jeremot-hijo-de-berias
 - jeremot-hijo-de-musi
 - jerimot-hijo-de-heman
+
+zh:
+  name: 耶利末
+  disambiguation: 以斯拉记10:26所记以拦的子孙中的那一位；不是《洞悉圣经》所载的其他耶利末。
+  summary: 以色列人，属以拦的子孙。他娶了外族女子，以斯拉整顿这些婚姻时（公元前468至467年），他连同儿女把她们送走。
+  reason: 《洞悉圣经》“耶利末”第5条；拉10:26、44。
+  checked_on: '2026-11-27'
+  status: pending

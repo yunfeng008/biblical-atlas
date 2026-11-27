@@ -3,8 +3,13 @@ id: efes-damim
 name: Efes-Damim
 names:
 - name: Efes-Damim
+  zh:
+    name: 以弗斯达悯
 - name: Pas-Damim
   note: Nombre de 1Cr 11:13; Perspicacia «Efes-damim» cree que es el mismo lugar.
+  zh:
+    name: 巴斯达悯
+    note: 代上11:13的名字；《洞悉圣经》“以弗斯达悯”认为它是同一个地方。
 type: region
 lat: null
 lon: null
@@ -28,6 +33,10 @@ candidates:
   reason: Perspicacia lo sitúa entre Socó y Azecá y añade que hoy no se conoce el sitio exacto.
   note: 'Centro: punto medio entre los puntos de Socó y Azecá en OpenBible. Radio nuestro.'
   coord_source: calculation
+  zh:
+    name: 在梭哥和亚西加之间，在以拉谷
+    reason: 《洞悉圣经》把它放在梭哥和亚西加之间，并说今天不知道确切地点。
+    note: 中心：OpenBible 的梭哥和亚西加点之间的中点。半径是我们定的。
 summary: Campamento filisteo situado entre Socó y Azecá; desde él Goliat salía a desafiar a Israel. Hoy se ignora su sitio
   exacto.
 reason: Perspicacia «Efes-damim»; 1Sa 17:1, 4-10.
@@ -42,8 +51,21 @@ links:
 - title: 'Perspicacia: «Efes-damim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Efes-damim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以弗斯达悯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%BC%97%E6%96%AF%E8%BE%BE%E6%82%AF/
 - title: 1 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记上 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/17/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以弗斯达悯
+  summary: 非利士人安营的地方，在梭哥和亚西加之间；歌利亚从那里出来向以色列叫阵。今天不知道它的确切地点。
+  reason: 《洞悉圣经》“以弗斯达悯”；撒上17:1、4-10。
+  checked_on: '2026-11-25'
+  status: pending

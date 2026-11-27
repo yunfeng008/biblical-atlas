@@ -3,6 +3,8 @@ id: ahitub-hijo-de-amarias
 name: Ahitub
 names:
 - name: Ahitub
+  zh:
+    name: 亚希突
 perspicacia: 1200000170#2
 disambiguation: El padre del sacerdote Sadoc, de la línea de Eleazar; no Ahitub hijo de Finehás y nieto de Elí, ni el sacerdote
   posterior del mismo nombre.
@@ -21,9 +23,15 @@ links:
 - title: 'Perspicacia: «Ahitub»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahitub/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希突”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E7%AA%81/
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: 撒母耳记下 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -36,3 +44,13 @@ relations:
   reason: 1Cr 6:7 lo da como hijo de Amarías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:7说他是亚玛利雅的儿子。
+
+zh:
+  disambiguation: 撒督的父亲亚希突，属以利亚撒一脉；不是非尼哈的儿子、亚希米勒的祖父亚希突，也不是后来同名的祭司。
+  name: 亚希突
+  reason: 《洞悉圣经》“亚希突”第2条；撒下8:17；代上6:3-8。
+  summary: 亚玛利雅的儿子，属亚伦的儿子以利亚撒一脉，是祭司撒督的父亲。没有记载他任过大祭司：当时这个职位仍在以他玛一脉手中。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: después del reparto de 1467 y antes de que se acabara el libro de Josué)'
+  zh:
+    text: '公元前1467年至1450年之间（叙事时间：1467年分地之后、约书亚记写成之前）'
 narrative_order:
   series: josue
   order: 15014
@@ -36,8 +38,21 @@ links:
 - title: Josué 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/15/
   type: bible
+  zh:
+    title: '约书亚记 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/15/'
 - title: 'Perspicacia: «Anaquim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Anaquim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚纳人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%BA%B3%E4%BA%BA/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '迦勒把亚衲的三个儿子赶出希伯仑'
+  summary: '迦勒夺取约书亚给他的城，把亚衲的子孙示筛、亚希幔、达买赶出去。以色列人在别处作战时，亚衲人又占了那城。'
+  reason: '《洞悉圣经》“亚纳人”第2段和“底璧”第2条：迦勒不得不重新夺取那城。界限：希伯仑的交接在公元前1467年（研究3），约书亚记约写成于公元前1450年（书卷表）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

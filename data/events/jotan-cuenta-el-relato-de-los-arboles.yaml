@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de que Jefté empezara a juzgar)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：基甸去世之后、耶弗他开始作士师之前）'
 narrative_order:
   series: jueces
   order: 9007
@@ -36,5 +38,15 @@ links:
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: '士师记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约坦在基利心山上讲树的比喻'
+  summary: '约坦站在基利心山顶上，讲了一个比喻：树木请橄榄树、无花果树和葡萄树作王，只有荆棘接受了。他预言火要在亚比米勒和示剑人之间燃起，然后逃到比珥。'
+  reason: '《洞悉圣经》“约坦”第2条称它为预言性的咒诅，在士9:56、57应验。日期与士9:1-4相同。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: josue-el-betsemita
 name: Josué
 names:
 - name: Josué
+  zh:
+    name: 约书亚
 perspicacia: 1200002523#2
 disambiguation: Josué el betsemita, dueño del campo donde paró el Arca; no Josué hijo de Nun ni el sumo sacerdote Josué (Jesúa).
 distinct_from:
@@ -17,6 +19,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1180 y 1117 a.e.c. (tiempo narrativo: en el siglo XII a.e.c., antes de que Saúl fuera ungido rey)'
+  zh:
+    text: 公元前1180–1117年之间（叙事时间：公元前12世纪，扫罗受膏为王之前）
 summary: Vecino de Bet-Semes. En su campo se detuvo la carreta con el Arca que devolvían los filisteos, y allí quedó la gran
   piedra sobre la que la pusieron.
 reason: 'Perspicacia «Josué», núm. 2; 1Sa 6:14, 18. Fecha: la del suceso, entre c. 1180 y 1117 a.e.c.'
@@ -27,9 +31,15 @@ links:
 - title: 'Perspicacia: «Josué»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Josu%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约书亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E4%B9%A6%E4%BA%9A/
 - title: 1 Samuel 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/6/
   type: bible
+  zh:
+    title: 撒母耳记上 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/6/
 relations:
 - type: lived_in
   place: bet-semes
@@ -40,5 +50,15 @@ relations:
   reason: 1Sa 6:14, 18 lo llama el betsemita y pone su campo en Bet-Semes.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上6:14、18称他为伯·示麦人，把他的田放在伯·示麦。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 约书亚
+  disambiguation: 伯·示麦人约书亚，约柜停在他田里的那位；不是嫩的儿子约书亚，也不是大祭司约书亚（耶书亚）。
+  summary: 伯·示麦的居民。非利士人送回约柜的牛车停在他的田里，大石头留在那里，约柜就放在石头上。
+  reason: 《洞悉圣经》“约书亚”第2条；撒上6:14、18。日期：那件事的日期，约公元前1180–1117年。
+  checked_on: '2026-11-27'
+  status: pending

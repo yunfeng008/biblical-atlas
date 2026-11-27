@@ -3,6 +3,8 @@ id: zacarias-hijo-de-benaya
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#9
 disambiguation: El padre de Jahaziel (2Cr 20:14), Zacarías núm. 9 de Perspicacia; no el hijo de Jehoiadá, el profeta, el rey
   de Israel ni los demás Zacarías.
@@ -47,6 +49,9 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 relations:
 - type: kin
   person: benaya-hijo-de-jeiel
@@ -57,5 +62,15 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下20:14：比拿雅的儿子撒迦利亚。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 雅哈悉的父亲撒迦利亚（代下20:14），《洞悉圣经》第9条，不是耶何耶大的儿子撒迦利亚、先知撒迦利亚、以色列王撒迦利亚，也不是其他撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第9条和“雅哈悉”第4条；代下20:14。
+  summary: 亚萨后代的利未人，比拿雅的儿子。他的儿子雅哈悉向约沙法保证，耶和华会为犹大争战。
+  checked_on: '2026-11-27'
+  status: pending

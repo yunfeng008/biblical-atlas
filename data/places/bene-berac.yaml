@@ -3,11 +3,19 @@ id: bene-berac
 name: Bene-Berac
 names:
 - name: Bene-Berac
+  zh:
+    name: '比尼比拉'
 - name: Bene-beraq
   note: Grafía de Perspicacia.
+  zh:
+    name: '比尼比拉'
+    note: '《洞悉圣经》的拼写。'
 - name: Ibn Ibraq
   modern: true
   note: Sitio con el que Perspicacia identifica la ciudad, también llamado Kheiriyeh (Horvat Bene-beraq), al ESE de Tel Aviv-Yafo.
+  zh:
+    name: '伊本易卜拉克'
+    note: '《洞悉圣经》用以认定该城的遗址，又称凯里耶（霍尔瓦特比尼比拉），位于特拉维夫-雅法东南偏东。'
 type: city
 lat: 32.036675
 lon: 34.827669
@@ -25,8 +33,21 @@ links:
 - title: 'Perspicacia: «Bene-beraq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bene-beraq/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比尼比拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B4%9D%E5%86%85%E8%B4%9D%E6%8B%89/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '比尼比拉'
+  summary: '但的一座城，位于约帕东南偏东约8公里，其名仍见于伊本易卜拉克。西拿基立将其列为他围攻的城之一。'
+  reason: '《洞悉圣经》“比尼比拉”；书19:45。OpenBible：仅取这些点。'
+  coord_note: 'OpenBible的点在凯里耶（霍尔瓦特比尼比拉）。'
+  checked_on: '2026-11-25'
+  status: pending

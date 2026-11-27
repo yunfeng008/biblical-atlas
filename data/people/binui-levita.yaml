@@ -3,6 +3,8 @@ id: binui-levita
 name: Binuí
 names:
 - name: Binuí
+  zh:
+    name: 宾内
 perspicacia: 1200000744#2
 summary: Levita que volvió con Zorobabel en 537 a.e.c. Al parecer, su hijo Noadías se ocupó de los utensilios que Esdras llevó
   al templo en 468.
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Binuí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Binu%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“宾内”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%BE%E5%86%85/
 disambiguation: El levita que volvió con Zorobabel, al parecer padre de Noadías; no el Binuí de los hijos de Pahat-Moab ni
   el antepasado de la familia de Binuí de los días de Esdras.
 checked_on: '2026-10-14'
@@ -36,3 +41,13 @@ relations:
   reason: 'Perspicacia «Binuí», núm. 6: si su descendiente firmó Ne 10:9, quizá sea el núm. 2, el levita que volvió con Zorobabel.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“宾内”第6条：如果他的后代签了尼10:9，他也许就是第2条、和所罗巴伯一起归回的利未人。
+
+zh:
+  disambiguation: 和所罗巴伯一起归回的利未人，看来是挪亚底的父亲；不是巴哈摩押的子孙中的宾内，也不是以斯拉时代宾内家族的祖先。
+  name: 宾内
+  reason: 《洞悉圣经》“宾内”第2条；尼12:8；拉8:33。
+  summary: 和所罗巴伯一起在公元前537年归回的利未人。看来他的儿子挪亚底负责管理以斯拉带到圣殿的器具（468年）。
+  checked_on: '2026-11-27'
+  status: pending

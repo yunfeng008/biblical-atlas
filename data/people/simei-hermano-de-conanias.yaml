@@ -3,6 +3,8 @@ id: simei-hermano-de-conanias
 name: Simeí
 names:
 - name: Simeí
+  zh:
+    name: 示每
 perspicacia: 1200004047#14
 disambiguation: El hermano de Conanías (2Cr 31:12). Perspicacia «Simeí», núm. 14, lo da probablemente por el levita descendiente
   de Hemán del núm. 13 y lo separa de los demás Simeí.
@@ -35,6 +37,9 @@ links:
 - title: 'Perspicacia: «Simeí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示每”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%AF%8F/
 relations:
 - inferred: true
   type: same_as
@@ -47,5 +52,15 @@ relations:
     de Hemán que limpió el templo.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“示每”认为，第14条哥楠雅的兄弟示每（代下31:12）很可能就是第13条洁净圣殿的希幔后代示每。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 哥楠雅的兄弟示每（代下31:12）。《洞悉圣经》“示每”第14条认为他很可能就是第13条希幔的后代示每，并把他和其他示每区分开。
+  name: 示每
+  reason: 《洞悉圣经》“示每”第14条；代下31:12、13。
+  summary: 利未人，哥楠雅的兄弟，在希西家统治时期管理送到圣殿的供物和十分之一，仅次于哥楠雅。
+  checked_on: '2026-11-27'
+  status: pending

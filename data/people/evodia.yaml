@@ -3,6 +3,8 @@ id: evodia
 name: Evodia
 names:
 - name: Evodia
+  zh:
+    name: '友阿爹'
 date:
   from: 60
   to: 61
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 60-61 e.c. (fecha de Filipenses)
+  zh:
+    text: '约公元60–61年（腓立比书的写作日期）'
 summary: Cristiana de Filipos que se esforzó junto a Pablo en las buenas noticias. Pablo le pide que se ponga de
   acuerdo con Síntique.
 reason: Perspicacia «Evodia»; Flp 4:2, 3. La fecha es la de Filipenses, hacia 60-61 según la Tabla de los libros.
@@ -22,9 +26,15 @@ links:
 - title: 'Perspicacia: «Evodia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Evodia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“友阿爹”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%8B%E9%98%BF%E7%88%B9/'
 - title: Filipenses 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/filipenses/4/
   type: bible
+  zh:
+    title: '腓立比书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%85%93%E7%AB%8B%E6%AF%94%E4%B9%A6/4/'
 perspicacia: '1200001445'
 checked_on: '2026-09-29'
 status: verified
@@ -38,6 +48,8 @@ relations:
   reason: Perspicacia la sitúa en la congregación de Filipos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》把她放在腓立比会众里。'
 - type: accompanies
   person: pablo
   word: fellow_worker
@@ -48,6 +60,8 @@ relations:
   reason: 'Flp 4:3: se esforzó con Pablo a favor de las buenas noticias. Perspicacia «Evodia» no dice dónde ni cuándo.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '腓4:3：她和保罗一起为好消息奋斗。《洞悉圣经》“友阿爹”没有说在哪里、什么时候。'
 - type: accompanies
   person: clemente
   word: fellow_worker
@@ -57,3 +71,11 @@ relations:
   reason: 'Flp 4:3: Evodia se esforzó por las buenas noticias junto a Pablo y también junto a Clemente.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '腓4:3：友阿爹和保罗一起为好消息奋斗，革利免也和他们在一起。'
+zh:
+  name: '友阿爹'
+  summary: '腓立比的女基督徒，和保罗一起为好消息奋斗。保罗请她和循都基同心。'
+  reason: '《洞悉圣经》“友阿爹”；腓4:2、3。日期是腓立比书的写作日期，按书卷表约在60–61年。'
+  checked_on: '2026-11-25'
+  status: pending

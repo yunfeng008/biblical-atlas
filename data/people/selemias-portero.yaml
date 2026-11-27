@@ -3,6 +3,8 @@ id: selemias-portero
 name: Selemías
 names:
 - name: Selemías
+  zh:
+    name: 示利米雅
 perspicacia: 1200003990#1
 disambiguation: El portero de la puerta del este (1Cr 26:14); no los Selemías de tiempos de Jeremías y Nehemías (Perspicacia
   «Selemías»).
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Selemías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Selem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示利米雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%88%A9%E7%B1%B3%E9%9B%85/
 - title: 'Perspicacia: «Meselemías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meselem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米施利米雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%96%BD%E5%88%A9%E7%B1%B3%E9%9B%85/
 relations: []
 checked_on: '2026-10-14'
 status: verified
@@ -32,3 +40,11 @@ distinct_from:
 - selemias-descendiente-de-binui-2
 - selemias-padre-de-hananias
 - selemias-encargado-de-los-almacenes
+
+zh:
+  disambiguation: 东门的守门人（代上26:14）；不是耶利米和尼希米时代的示利米雅（《洞悉圣经》“示利米雅”）。
+  name: 示利米雅
+  reason: 《洞悉圣经》“示利米雅”第1条和“米施利米雅”；代上26:14。
+  summary: 大卫时代的利未人守门人，抽签得了东门；北门给了他儿子撒迦利亚。《洞悉圣经》认为他很可能就是米施利米雅。
+  checked_on: '2026-11-27'
+  status: pending

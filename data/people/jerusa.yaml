@@ -3,8 +3,13 @@ id: jerusa
 name: Jerusá
 names:
 - name: Jerusá
+  zh:
+    name: 耶路沙
 - name: Jerusah
   note: Grafía que Perspicacia pone junto a la otra en el título del artículo.
+  zh:
+    name: 耶路沙
+    note: 《洞悉圣经》在条目标题里把两种拼法并列。
 perspicacia: '1200002437'
 summary: Madre del rey Jotán de Judá. Era hija de Sadoc y esposa del rey Uzías.
 reason: Perspicacia «Jerusá, Jerusah»; 2Re 15:33.
@@ -16,9 +21,15 @@ links:
 - title: 'Perspicacia: «Jerusá, Jerusah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerus%C3%A1-Jerusah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶路莎”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E8%B7%AF%E8%8E%8E/
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: 列王纪下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/
 relations:
 - type: kin
   person: sadoc-abuelo-de-jotan
@@ -31,5 +42,14 @@ relations:
   reason: 2Re 15:33 la llama hija de Sadoc.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下15:33称她为撒督的女儿。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶路沙
+  summary: 犹大王约坦的母亲。她是撒督的女儿，乌西雅王的妻子。
+  reason: 《洞悉圣经》“耶路沙”；王下15:33。
+  checked_on: '2026-11-27'
+  status: pending

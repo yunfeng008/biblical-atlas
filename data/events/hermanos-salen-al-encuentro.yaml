@@ -33,8 +33,20 @@ history:
 - date: '2026-09-29'
   change: 'Era narrativa de un solo año; el estudio 3 (párr. 27) pone la llegada a Roma hacia 59: es anclada.'
   source: si-3
+  zh:
+    change: '原来是只跨一年的叙事时间；研究3（第27段）把他到达罗马的时间定在约59年：这是锚定年份的事件。'
 - date: '2026-09-29'
   change: La razón nombra la fuente del año.
   source: si-3
+  zh:
+    change: '原因中点明了给出年份的来源。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '罗马的弟兄出来迎接他'
+  summary: '罗马的弟兄出来迎接他，一直走到三馆和亚比乌市集。保罗看见他们，就感谢上帝，受到鼓励。'
+  reason: '徒28:15及学习注释，注释说这两个地方都在亚壁古道上。研究3（第27段）把他到达罗马的时间定在约59年。'
+  search: '亚比乌市集 三馆'
+  checked_on: '2026-11-25'
+  status: pending

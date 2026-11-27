@@ -11,6 +11,9 @@ date:
   text: 'c. 1473 a.e.c. (tiempo narrativo: en las llanuras de Moab, tras vencer a Sehón y a Og)'
   note: 'Límites: la victoria sobre Og, hacia 1473 a.e.c. (Perspicacia «Basán», párr. 5), y el final de Números en las llanuras
     de Moab, en 1473 (estudio 3), antes de los discursos de Dt 1:3.'
+  zh:
+    text: '约公元前1473年（叙事时间：在摩押平原，战胜西宏和噩之后）'
+    note: '界限：战胜噩，约公元前1473年（《洞悉圣经》“巴珊”第5段）；民数记在摩押平原结束，公元前1473年（研究3），在申1:3的讲话之前。'
 narrative_order:
   series: numeros
   order: 35001
@@ -34,8 +37,21 @@ links:
 - title: Números 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/35/
   type: bible
+  zh:
+    title: '民数记 35（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/35/'
 - title: 'Perspicacia: «Ciudades levitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ciudades-levitas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利未人的城”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%9C%AA%E4%BA%BA%E7%9A%84%E5%9F%8E/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华吩咐把48座城给利未人'
+  summary: '在摩押平原，耶和华吩咐各支派把48座带草场的城给利未人，大支派多给，小支派少给。其中六座是庇护城。'
+  reason: '民35:1说这事在摩押平原、耶利哥对面；摩西在公元前1473年在那里写完了民数记（研究3）。《洞悉圣经》“利未人的城”。'
+  checked_on: '2026-11-25'
+  status: pending

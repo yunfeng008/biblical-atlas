@@ -4,6 +4,9 @@ name: Galim
 names:
 - name: Galim
   note: Perspicacia ve posible que sea la misma Galim que se lamenta ante el ejército asirio en Isa 10:30.
+  zh:
+    name: '迦琳'
+    note: '《洞悉圣经》认为，可能是同一个迦琳——在赛10:30，亚述军队逼近时，那里的居民哀号。'
 type: city
 lat: 31.81544
 lon: 35.25078
@@ -24,8 +27,21 @@ links:
 - title: 'Perspicacia: «Galim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Galim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦琳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E7%90%B3/'
 - title: 1 Samuel 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/25/
   type: bible
+  zh:
+    title: '撒母耳记上 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/25/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '迦琳'
+  summary: '帕提住的地方。扫罗把米甲给了帕提，那时大卫已经在逃亡。几个世纪后，可能是同一个迦琳，在亚述王西拿基立的军队逼近时哀号。'
+  reason: '《洞悉圣经》“迦琳”；撒上25:44；赛10:30。OpenBible：只有一个点。'
+  coord_note: '凯库勒废墟（Khirbet Kakul），OpenBible 的首选认定。这是《洞悉圣经》提到一些学者建议的地点，在圣殿山东北约4.5公里处。'
+  checked_on: '2026-11-25'
+  status: pending

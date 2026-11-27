@@ -3,6 +3,8 @@ id: espana
 name: España
 names:
 - name: España
+  zh:
+    name: '西班牙'
 type: country
 lat: 40.21
 lon: -4.35
@@ -22,8 +24,21 @@ links:
 - title: 'Perspicacia: «España»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Espa%C3%B1a/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西班牙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%8F%AD%E7%89%99/'
 - title: Romanos 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/15/
   type: bible
+  zh:
+    title: '罗马书 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/15/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '西班牙'
+  summary: '伊比利亚半岛上的国家，在欧洲西南，当时由罗马统治。保罗想经罗马去那里；不知道他是否真的去了。'
+  reason: '《洞悉圣经》“西班牙”；罗15:24、28和第24节的学习注释，如果真的去了，这次旅行会在他两次被囚罗马之间。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: 'OpenBible 给出的代表点，代表整个伊比利亚半岛。'
+  checked_on: '2026-11-25'
+  status: pending

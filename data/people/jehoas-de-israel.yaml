@@ -3,8 +3,13 @@ id: jehoas-de-israel
 name: Jehoás
 names:
 - name: Jehoás
+  zh:
+    name: 约阿施
 - name: Joás
   note: Forma abreviada (Os 1:1).
+  zh:
+    name: 约阿施
+    note: 简称（何1:1）。
 disambiguation: Rey de Israel, nieto de Jehú; no es Jehoás de Judá, hijo de Ocozías.
 distinct_from:
 - jehoas-de-juda
@@ -22,6 +27,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 862-844 a.e.c.
+  zh:
+    text: 约公元前862–844年
 summary: Nieto de Jehú. Lloró junto a Eliseo moribundo y golpeó el suelo solo tres veces con las flechas. Derrotó a Amasías
   de Judá y abrió brecha en el muro de Jerusalén.
 reason: Perspicacia «Jehoás», núm. 2, párr. 8-11; 2Re 13:10-25 y 14:8-16.
@@ -35,9 +42,15 @@ links:
 - title: 'Perspicacia: «Jehoás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeho%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约阿施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E9%98%BF%E6%96%BD/
 - title: 2 Reyes 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/13/
   type: bible
+  zh:
+    title: 列王纪下 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/13/
 relations:
 - type: kin
   person: jehoacaz-de-israel
@@ -50,6 +63,8 @@ relations:
   reason: Hijo de Jehoacaz (2Re 13:10).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 约哈斯的儿子（王下13:10）。
 - type: succeeds
   person: jehoacaz-de-israel
   inferred: false
@@ -60,6 +75,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 父亲死后，他登基作王（王下13:9）。
 - type: lived_in
   place: samaria
   inferred: false
@@ -69,6 +86,8 @@ relations:
   reason: '2Re 13:10: reinó dieciséis años en Samaria.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下13:10：他在撒玛利亚作王十六年。
 - type: died_in
   place: samaria
   inferred: true
@@ -80,6 +99,8 @@ relations:
     la ciudad donde reinaba.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下13:13和14:16记载他葬在撒玛利亚，和以色列诸王在一起，没有说他死在哪里；我们取葬地，也就是他作王的城市。
 - type: tie
   person: ben-hadad-hijo-de-hazael
   word: enemy
@@ -91,6 +112,8 @@ relations:
   reason: '2Re 13:25: lo derrotó tres veces y le recuperó las ciudades de Israel.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下13:25：他三次打败便·哈达，夺回以色列的城市。
 - type: kin
   person: jehu-de-israel
   word: grandfather
@@ -101,6 +124,16 @@ relations:
   reason: 2Re 14:8 lo llama hijo de Jehoacaz, hijo de Jehú.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下14:8称他为约哈斯的儿子、耶户的孙子。
 perspicacia: 1200002373#2
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 约阿施
+  disambiguation: 以色列王，耶户的孙子；不是犹大的约阿施（亚哈谢的儿子）。
+  summary: 耶户的孙子。他在垂死的以利沙身旁哭泣，只用箭击打地面三次。他打败了犹大的亚玛谢，在耶路撒冷的城墙上打开缺口。
+  reason: 《洞悉圣经》“约阿施”第2条，第8至11段；王下13:10-25和14:8-16。
+  checked_on: '2026-11-27'
+  status: pending

@@ -39,37 +39,67 @@ links:
 - title: 'Perspicacia: «Samaria»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samaria/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒马利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E9%A9%AC%E5%88%A9%E4%BA%9A/'
 - title: 'Perspicacia: «Ezequías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequ%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希西家”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E8%A5%BF%E5%AE%B6/'
 - title: 'Perspicacia: «Salmanasar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salmanasar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒缦以色”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%BC%A6%E4%BB%A5%E8%89%B2/'
 - title: 2 Reyes 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/17/
   type: bible
+  zh:
+    title: '列王纪下 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/17/'
 search: caída de Samaria 740
 history:
 - date: '2026-09-30'
   change: 'Se decide la duda de Oseas: Salmanasar V sigue presente. Sitió la ciudad (2Re 18:9) y Perspicacia «Sargón» tiene
     por jactancia la toma que Sargón se atribuye.'
   source: it-sargon
+  zh:
+    change: '关于何细亚的疑问有了定论：撒缦以色五世仍留在出席者中。他围攻了这座城（王下18:9），《洞悉圣经》“萨尔贡”认为萨尔贡自称攻取是吹嘘。'
 - date: '2026-09-30'
   change: El vasallaje y la cárcel de Hosea (2Re 17:3, 4) y el destierro (2Re 17:6; 18:11, 12) son ahora sucesos propios;
     este se queda con el sitio y la toma.
   source: 2-reyes-17
+  zh:
+    change: '何细亚的臣服和下狱（王下17:3、4）以及被掳（王下17:6；18:11、12）现在都是单独的事件；这件只留下围城和攻取。'
 - date: '2026-09-30'
   change: El destierro de los israelitas pasa a asiria-destierra-a-israel; el resumen cuenta solo el sitio y la toma.
   source: 2-reyes-17
+  zh:
+    change: '以色列人被掳归入 asiria-destierra-a-israel；概述只讲围城和攻取。'
 - date: '2026-09-30'
   change: 'Ezequías no actúa en la escena: 2Re 18:9, 10 solo fecha el sitio por sus años de reinado.'
   source: 2-reyes-18
+  zh:
+    change: '希西家不在场景中行事：王下18:9、10只是用他作王的年份给围城定年份。'
 - date: '2026-09-30'
   change: Hosea sale de quienes actúan. Salmanasar lo encerró antes de sitiar Samaria (2Re 17:4, 5; Perspicacia «Hosea»),
     y 2Re 17:6 y 18:10 solo fechan la toma por sus años de reinado.
   source: it-hosea
+  zh:
+    change: '何细亚从行事者中去掉。撒缦以色在围攻撒玛利亚之前就把他囚禁了（王下17:4、5；《洞悉圣经》“何细亚”），王下17:6和18:10只是用他作王的年份给攻取定年份。'
 narrative_order:
   series: 2-reyes
   order: 17005
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '撒玛利亚陷落'
+  summary: '经过从公元前742年开始的三年围攻，亚述攻取撒玛利亚。随着它的陷落，十个支派的王国终结了，那王国持续了257年。'
+  reason: '研究3（公元前740年）；《洞悉圣经》“希西家”第10段（围城从公元前742年开始）和“撒缦以色”第15段（257年）。撒缦以色五世围攻（王下18:9）；“萨尔贡”认为攻取很可能是他的功劳。附录A6-B给出同一年。'
+  search: '撒玛利亚陷落 740'
+  checked_on: '2026-11-25'
+  status: pending

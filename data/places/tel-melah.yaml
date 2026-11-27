@@ -3,6 +3,8 @@ id: tel-melah
 name: Tel-Mélah
 names:
 - name: Tel-Mélah
+  zh:
+    name: '提勒米拉'
 type: city
 lat: 32.126111
 lon: 45.230833
@@ -21,5 +23,15 @@ links:
 - title: 'Perspicacia: «Tel-mélah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tel-m%C3%A9lah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提勒米拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%8B%92%E7%B1%B3%E6%8B%89/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '提勒米拉'
+  summary: '巴比伦的一个地方，公元前537年有些从那里出来的人不能证明自己是以色列人的谱系。'
+  reason: '《洞悉圣经》“提勒米拉”；拉2:59。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 把它放在尼普尔不到50公里的地方；jw.org只说它在巴比伦。'
+  checked_on: '2026-11-25'
+  status: pending

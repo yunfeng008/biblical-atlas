@@ -3,6 +3,8 @@ id: berekias-hijo-de-mesezabel
 name: Berekías
 names:
 - name: Berekías
+  zh:
+    name: 比利家
 perspicacia: 1200000650#6
 disambiguation: El padre de Mesulam e hijo de Mesezabel (Ne 3:4), núm. 6 de Perspicacia «Berekías»; no los otros Berekías
   que numera.
@@ -24,6 +26,9 @@ links:
 - title: 'Perspicacia: «Berekías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Berek%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比利基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%88%A9%E5%9F%BA%E9%9B%85/
 relations:
 - type: kin
   person: mesezabel-padre-de-berekias
@@ -35,5 +40,15 @@ relations:
   reason: 'Ne 3:4: Berekías hijo de Mesezabel.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:4：米示萨别的儿子比利家。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 米书兰的父亲、米示萨别的儿子（尼3:4），《洞悉圣经》“比利家”第6条；不是它编号的其他比利家。
+  name: 比利家
+  reason: 《洞悉圣经》“比利家”第6条；尼3:4；6:18。
+  summary: 米示萨别的儿子。他的儿子米书兰在尼希米时代修补耶路撒冷的城墙，他的一个孙女嫁给了多比雅的儿子约哈难。
+  checked_on: '2026-11-27'
+  status: pending

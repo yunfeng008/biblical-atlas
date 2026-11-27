@@ -4,10 +4,19 @@ name: Akéldama
 names:
 - name: Akéldama
   note: Significa «Campo de Sangre».
+  zh:
+    name: '亚革大马'
+    note: '意思是“血田”。'
 - name: Campo del alfarero
   note: Lo que era antes de la compra (Mt 27:7).
+  zh:
+    name: '窑户的田'
+    note: '被买下之前的名字（太27:7）。'
 - name: Campo de Sangre
   note: Así lo llama Mt 27:8; Hch 1:19 da la misma traducción de Akéldama.
+  zh:
+    name: '血田'
+    note: '太27:8这样称呼它；徒1:19给出亚革大马的同样翻译。'
 type: plain
 lat: null
 lon: null
@@ -29,6 +38,9 @@ candidates:
   reason: Perspicacia (párr. 2-3) la da como ubicación probable; B12-B la marca con interrogación. Punto de OpenBible.
   coord_source: openbible:a040ba5
   coord_url: https://www.openbible.info/geo/ancient/a040ba5/akeldama
+  zh:
+    name: '欣嫩谷南部的哈克杜姆'
+    reason: '《洞悉圣经》（第2、3段）认为这是可能的位置；图版B12-B用问号标出。OpenBible 的点。'
 summary: El campo del alfarero que los sacerdotes compraron con las 30 piezas de plata devueltas por Judas, para
   enterrar a extranjeros. Por eso se lo llamó Campo de Sangre.
 reason: Perspicacia «Akéldama» (párr. 2-3); Mt 27:3-10 y Hch 1:18, 19.
@@ -40,9 +52,22 @@ links:
 - title: 'Perspicacia: «Akéldama»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ak%C3%A9ldama/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚革大马”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E9%9D%A9%E5%A4%A7%E9%A9%AC/'
 - title: Mateo 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/27/
   type: bible
+  zh:
+    title: '马太福音 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/27/'
 search: Akéldama
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚革大马'
+  summary: '祭司们用犹大退回的三十块银子买下窑户的田，用来埋葬外乡人。因此那块田被称为血田。'
+  reason: '《洞悉圣经》“亚革大马”（第2、3段）；太27:3-10和徒1:18、19。'
+  search: '亚革大马'
+  checked_on: '2026-11-25'
+  status: pending

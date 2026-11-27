@@ -3,6 +3,8 @@ id: jacob-hijo-de-mattan
 name: Jacob
 names:
 - name: Jacob
+  zh:
+    name: '雅各'
 perspicacia: 1200002279#3
 disambiguation: Jacob padre de José, el esposo de María; no el patriarca, hijo de Isaac.
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Jacob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jacob/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅各”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%90%84/'
 relations:
 - type: kin
   person: mattan
@@ -27,5 +32,14 @@ relations:
   reason: Mt 1:15.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太1:15。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '雅各'
+  disambiguation: '约瑟（马利亚的丈夫）的父亲雅各；不是以撒的儿子、族长雅各。'
+  summary: '约瑟（马利亚的丈夫）的父亲，按马太的家谱是玛坦的儿子。《洞悉圣经》没有提到他的更多资料。'
+  reason: '《洞悉圣经》“雅各”第3条；太1:15、16。'
+  checked_on: '2026-11-25'
+  status: pending

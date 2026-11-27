@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+  zh:
+    text: '公元前1107年至1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
 narrative_order:
   series: 1-samuel
   order: 21001
@@ -39,5 +41,15 @@ links:
 - title: 1 Samuel 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/21/
   type: bible
+  zh:
+    title: '撒母耳记上 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/21/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫在挪伯领受圣饼和歌利亚的刀'
+  summary: '大卫独自来到挪伯，向祭司亚希米勒要饼，祭司把从会幕撤下的圣饼和歌利亚的刀给了他。扫罗的牧人长多益看见了。'
+  reason: '叙事时间：大卫逃亡期间（《洞悉圣经》“大卫”、“逃亡者”），在他出生（公元前1107年，研究3）到扫罗和约拿单去世（公元前1078年，《洞悉圣经》“约拿单”第2条）之间。马太、马可和路加福音：《洞悉圣经》“亚希米勒”第1条。'
+  checked_on: '2026-11-25'
+  status: 'pending'

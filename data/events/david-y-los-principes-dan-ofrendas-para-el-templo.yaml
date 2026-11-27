@@ -35,10 +35,22 @@ links:
 - title: 1 Crónicas 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/29/
   type: bible
+  zh:
+    title: '历代志上 29（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/29/'
 history:
 - date: '2026-10-13'
   change: 'Sin after a salomon-rey: ya va tras 1Cr 22:6-19, que lo lleva. Repetido, cada uno volvía a cerrar el tramo en esa
     fecha y dejaba sin sitio al suceso anterior.'
   source: 1-cronicas-29
+  zh:
+    change: '去掉排在所罗门作王之后的次序：它已排在代上22:6–19之后，由那段经文衔接。重复出现时，每一个都把这段时间收尾在这个日期，让前面的事件没有位置。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '大卫和首领为圣殿奉献礼物'
+  summary: '在会众面前，大卫从自己的宝库中拿出俄斐的金子和精炼的银子为耶和华的殿奉献，请人捐献。首领和负责人奉献金银和宝石，交给耶希尔保管，归入库房。'
+  reason: '代上29:1–9。《洞悉圣经》“所罗门”把这事放在所罗门第一次受膏之后；研究3第4段认为他登基和大卫去世都在公元前1037年。地点：耶路撒冷，大卫在第28章开始召集会众的地方。'
+  checked_on: '2026-11-25'
+  status: 'pending'

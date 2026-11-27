@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y 759 a.e.c. (tiempo narrativo: durante el asedio de Rezín y Pécah)'
+  zh:
+    text: 公元前762–759年（叙事时间：利汛和比加围攻期间）
 narrative_order:
   series: isaias
   order: 8001
@@ -34,8 +36,21 @@ links:
 - title: Isaías 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/8/
   type: bible
+  zh:
+    title: 以赛亚书 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/8/
 - title: 'Perspicacia: «Maher-salal-has-baz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maher-salal-has-baz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛黑珥沙拉勒哈施巴斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E9%BB%91%E7%8F%A5%E6%B2%99%E6%8B%89%E5%8B%92%E5%93%88%E6%96%BD%E5%B7%B4%E6%96%AF/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 以赛亚在见证人面前把“玛黑珥沙拉勒哈施罢斯”写在牌上
+  summary: 耶和华吩咐以赛亚把“玛黑珥沙拉勒哈施罢斯”写在一块大牌上，祭司乌利亚和耶比利家的儿子撒迦利亚两个人作见证。那孩子还没有怀上。
+  reason: 《以赛亚的预言》（一）第9章第23段：联盟当时还在围攻耶路撒冷；《洞悉圣经》“他比勒”把那次企图定在公元前762–759年。按《洞悉圣经》“以赛亚”的说法，这个名字是在孩子怀上之前起的。经文没有说地点。
+  checked_on: '2026-11-25'
+  status: pending

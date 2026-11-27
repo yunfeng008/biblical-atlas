@@ -3,6 +3,8 @@ id: raama
 name: Raamá
 names:
 - name: Raamá
+  zh:
+    name: '拉玛'
 type: region
 lat: 16.128056
 lon: 44.815278
@@ -25,8 +27,23 @@ links:
 - title: 'Perspicacia: «Raamá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Raam%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉阿玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E9%98%BF%E7%8E%9B/'
 - title: Ezequiel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/27/
   type: bible
+  zh:
+    title: '以西结书 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/27/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '拉玛'
+  summary: '古实的儿子拉玛的后代所属支派的土地。他们的商人和示巴的商人一起，用最好的香料、宝石和黄金与推罗交易。'
+  reason: '《洞悉圣经》“拉玛”：不知道该部落定居在哪里，不过可能是拉玛，即靠近马因的一座城。结27:22。OpenBible：仅取该点。'
+  coord_note: 'OpenBible首先列出纳季兰；我们采用其Rgm的考证，位于阿拉伯西南部马因附近，《洞悉圣经》认为拉玛城可能在那里。'
+  not_claimed:
+  - '该支派定居何处：《洞悉圣经》说不得而知，只提出拉玛城。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: joa-hijo-de-zima
 name: Joá
 names:
 - name: Joá
+  zh:
+    name: 约亚
 - name: Joah
   note: Grafía de Perspicacia.
+  zh:
+    name: 约亚
+    note: 《洞悉圣经》的拼法。
 perspicacia: 1200002470#2
 disambiguation: Joá hijo de Zimá (1Cr 6:20, 21); no es ninguno de los otros Joá que numera Perspicacia «Joah».
 distinct_from:
@@ -21,6 +26,9 @@ links:
 - title: 'Perspicacia: «Joah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E4%BA%9A/
 relations:
 - type: kin
   person: zima-hijo-de-jahat
@@ -31,6 +39,8 @@ relations:
   reason: '1Cr 6:20, 21: «su hijo Joá», tras Zimá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:20、21：“他的儿子约亚”，在西玛之后。
 - type: same_as
   person: joa-levita-de-ezequias
   certainty: possible
@@ -41,5 +51,15 @@ relations:
   reason: 'Perspicacia «Joah», núm. 2: quizá es el Joá que con su hijo limpió el templo en días de Ezequías (2Cr 29:12).'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约亚”第2条：他可能就是那个在希西家时代和儿子一起洁净圣殿的约亚（代下29:12）。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 约亚
+  disambiguation: 西玛的儿子约亚（代上6:20、21）；不是《洞悉圣经》“约亚”编号的其他约亚。
+  summary: 革顺的利未人，西玛的儿子，益多的父亲。《洞悉圣经》认为他可能就是那个在希西家时代和儿子一起洁净圣殿的约亚。
+  reason: 《洞悉圣经》“约亚”第2条；代上6:20、21。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: otoño de 58 e.c., pasado el ayuno de Expiación
+  zh:
+    text: '公元58年秋天，赎罪日禁食之后'
 narrative_order:
   series: hechos
   order: 2713
@@ -42,18 +44,36 @@ history:
   change: Los versículos 7-12 (llegada a Bellos Puertos y aviso de Pablo) pasan a su propio suceso, pablo-advierte-en-bellos-puertos;
     este empieza al zarpar (Hch 27:13).
   source: hch-27
+  zh:
+    change: '第7-12节（到达美港和保罗的警告）分到它自己的事件 pablo-advierte-en-bellos-puertos；这件事从启航开始（徒27:13）。'
 - date: '2026-09-29'
   change: El orden sigue al primer versículo, ahora Hch 27:13.
   source: hch-27
+  zh:
+    change: '顺序跟随第一句经文，现在是徒27:13。'
 - date: '2026-09-29'
   change: 'Malta pasa a ser el sitio principal: allí encallan y llegan a tierra los 276 (Hch 27:39-44; 28:1). Bellos Puertos
     es solo el punto de partida; se añaden Creta y el mar de Adria.'
   source: hch-27
+  zh:
+    change: '马耳他改为主地点：他们在那里搁浅，276人上了岸（徒27:39-44；28:1）。美港只是出发点；加上革哩底和亚得里亚海。'
 - date: '2026-09-29'
   change: 'Era narrativa, pero el año 58 lo da el estudio 3 (párr. 27): es anclada.'
   source: si-3
+  zh:
+    change: '原来是叙事日期，但58年由研究3（第27段）给出：这是有锚定的日期。'
 - date: '2026-09-29'
   change: La razón nombra la fuente del año.
   source: si-3
+  zh:
+    change: '理由点明年份的来源。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '暴风雨和沉船'
+  summary: '赎罪日禁食过后，他们不听保罗的劝告，从美港启航。一阵飓风把船刮走，漂了十四夜，船搁浅了；276人都上了岸。'
+  reason: '徒27:9的学习注释把那次禁食定在九月底或十月初；《洞悉圣经》“犹流”。研究3（第27段）把出发定在58年。'
+  search: '沉船 保罗 马耳他'
+  checked_on: '2026-11-25'
+  status: pending

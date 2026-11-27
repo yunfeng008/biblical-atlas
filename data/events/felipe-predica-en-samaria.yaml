@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+  zh:
+    text: '公元33至36年之间（叙事时间：司提反死后、探望哥尼流之前）'
 narrative_order:
   series: hechos
   order: 805
@@ -35,3 +37,12 @@ note: Las fuentes no dan año. Perspicacia lo pone poco después de la muerte de
 search: Felipe en Samaria
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '腓利在撒玛利亚城传道'
+  summary: '腓利下到撒玛利亚城，传讲基督，医治了许多人。众人接受了信息，受了洗，连大受敬仰的行邪术的西门也受了洗。'
+  reason: '《洞悉圣经》“腓利”（第7段）和“西门”（第9段）；“撒玛利亚”（第14段）引用徒8:5作为提到那座城的经文。《为上帝的王国作彻底的见证》第7章，第3、9段。'
+  search: '腓利在撒玛利亚'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '资料没有给出年份。《洞悉圣经》把它定在司提反死后不久（33-34年）、彼得探望哥尼流（36年）之前。'

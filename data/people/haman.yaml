@@ -3,6 +3,8 @@ id: haman
 name: Hamán
 names:
 - name: Hamán
+  zh:
+    name: 哈曼
 summary: Hijo de Hamedata, el agaguita, y primer ministro de Asuero. Tramó exterminar a los judíos del imperio y acabó colgado
   en el madero que había levantado para Mardoqueo.
 reason: 'Perspicacia «Hamán»: agaguita, quizá amalequita de linaje real; decreto contra los judíos y su caída (Est 3:1-11;
@@ -19,9 +21,15 @@ links:
 - title: 'Perspicacia: «Hamán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ham%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈曼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%9B%BC/
 - title: Ester 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/3/
   type: bible
+  zh:
+    title: 以斯帖记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/3/
 not_claimed:
 - 'Que Hamán fuera con seguridad amalequita: Perspicacia dice que el término agaguita tal vez lo indique.'
 relations:
@@ -36,6 +44,8 @@ relations:
   reason: Est 3:15 publica su decreto en Susa y Perspicacia «Hamán» lo pone al servicio de Asuero allí.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯3:15在书珊公布了他的法令，《洞悉圣经》“哈曼”说他在那里为亚哈随鲁效力。
 - type: kin
   person: hamedata
   word: father
@@ -49,6 +59,8 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯3:1、10称他为亚甲族哈米大他的儿子。
 - type: tie
   person: jerjes-i
   word: master
@@ -61,6 +73,8 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯3:1、2：亚哈随鲁把他提升到众首领之上，命令人向他下拜。《洞悉圣经》“哈曼”称他为王的臣仆和首相。
 - type: tie
   person: mardoqueo
   word: enemy
@@ -76,6 +90,8 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯3:5、6：他因末底改不下拜而大怒，要杀他和他的民族；5:9-14他让人竖起木架，要把末底改挂上去。
 - type: kin
   person: zeres
   word: wife
@@ -87,6 +103,8 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯5:10、14：他的妻子细利斯和朋友们建议他为末底改竖起木架。
 - type: died_in
   place: susa
   sources:
@@ -98,6 +116,17 @@ relations:
   inferred: true
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯7:9、10：他被挂在他家竖起的木架上。经文没有说地点；《洞悉圣经》“书珊”把书珊作为这卷书的背景。
 perspicacia: '1200001833'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 哈曼
+  not_claimed:
+  - 哈曼肯定是亚玛力人：《洞悉圣经》说“亚甲族”这个词可能表明这一点。
+  reason: 《洞悉圣经》“哈曼”：亚甲族人，可能是王室血统的亚玛力人；针对犹大人的法令和他的垮台（斯3:1-11；7:9、10）。
+  summary: 哈米大他的儿子，亚甲族人，亚哈随鲁的首相。他图谋灭绝帝国境内的犹大人，最后被挂在他为末底改竖起的木架上。
+  checked_on: '2026-11-27'
+  status: pending

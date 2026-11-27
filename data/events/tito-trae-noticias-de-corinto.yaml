@@ -35,12 +35,26 @@ history:
   change: La parada en Troas y la escritura de 2 Corintios son ahora sucesos propios (pablo-predica-en-troas-y-no-encuentra-a-tito,
     pablo-escribe-2-corintios); el resumen se queda con la llegada de Tito.
   source: 2-corintios-2
+  zh:
+    change: '在特罗亚的停留和哥林多后书的写作现在是各自的事件（pablo-predica-en-troas-y-no-encuentra-a-tito、pablo-escribe-2-corintios）；摘要只保留提多到达的内容。'
 - date: '2026-09-29'
   change: 'Sale 2Co 2:12, 13, que cuenta la parada en Troas: ese pasaje es de pablo-predica-en-troas-y-no-encuentra-a-tito.'
   source: 2-corintios-2
+  zh:
+    change: '林后2:12、13删去，那段讲的是在特罗亚的停留，属于 pablo-predica-en-troas-y-no-encuentra-a-tito 事件。'
 - date: '2026-09-29'
   change: 'Entra en la serie hechos con el número 2003, detrás de Troas: sin orden_relato salía el primero de 55, antes de
     1 Corintios. Perspicacia pone Éfeso, Troas y luego Macedonia, donde llega Tito.'
   source: it-corintios
+  zh:
+    change: '进入使徒行传系列，编号2003，排在特罗亚之后：没有叙事顺序时，它在55年里排在最前面，早于哥林多前书。《洞悉圣经》给出的顺序是以弗所、特罗亚，然后是提多到达的马其顿。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '提多把哥林多的消息带到马其顿'
+  summary: '保罗到了马其顿，遭受攻击，心里惧怕，直到提多带着好消息来到：哥林多人恭敬地接待了他，很想念使徒。这使保罗得了安慰。'
+  reason: '《洞悉圣经》“提多”（第1段）和“保罗”（第17段）。'
+  search: '提多 马其顿 哥林多'
+  checked_on: '2026-11-25'
+  status: pending

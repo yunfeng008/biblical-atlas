@@ -4,9 +4,15 @@ name: Abel-Keramim
 names:
 - name: Abel-Keramim
   note: 'Perspicacia da el significado: cauce de viñedos.'
+  zh:
+    name: '亚伯基拉明'
+    note: '《洞悉圣经》给出含义：葡萄园溪。'
 - name: Khirbet es-Suq
   modern: true
   note: Sitio con el que hoy se suele identificar el lugar, unos 8 km al sur de Ammán, según Perspicacia; otros proponen Naʽur.
+  zh:
+    name: '基尔贝特苏格'
+    note: '今天通常认定该地的地点，据《洞悉圣经》在安曼以南约8公里；其他人提出纳乌尔。'
 type: city
 lat: 31.87606
 lon: 35.928768
@@ -25,8 +31,21 @@ links:
 - title: 'Perspicacia: «Abel-keramim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abel-keramim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚伯基拉明”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BC%AF%E5%9F%BA%E6%8B%89%E6%98%8E/'
 - title: Jueces 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/11/
   type: bible
+  zh:
+    title: '士师记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/11/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚伯基拉明'
+  summary: '希实本与拉巴之间的地方，是耶弗他击败亚扪人后追击到的最远之处。'
+  reason: '《洞悉圣经》“亚伯基拉明”；士11:33。OpenBible坐标：仅取该点。'
+  coord_note: '《洞悉圣经》将其定位于希实本与拉巴之间，并说今天通常认定为基尔贝特苏格；我们采用OpenBible的这一认定。其他人提出纳乌尔。'
+  checked_on: '2026-11-25'
+  status: pending

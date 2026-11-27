@@ -3,6 +3,8 @@ id: elisama-sacerdote-de-jehosafat
 name: Elisamá
 names:
 - name: Elisamá
+  zh:
+    name: 以利沙玛
 perspicacia: 1200001318#5
 summary: Sacerdote que Jehosafat mandó en su año tercero, junto a príncipes y levitas, a instruir al pueblo de Judá con el
   libro de la Ley de Jehová.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Elisamá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elisam%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利沙玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%B2%99%E7%8E%9B/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下17:8把他算在和众首领、利未人同去的两位祭司当中。
 disambiguation: Sacerdote que Jehosafat mandó a instruir en la Ley (Perspicacia «Elisamá», núm. 5); no el secretario de Jehoiaquim
   ni el hijo de Amihud.
 checked_on: '2026-10-13'
@@ -34,3 +41,11 @@ distinct_from:
 - elisama-secretario
 - elisua
 - elisama-hijo-de-jecamias
+
+zh:
+  disambiguation: 约沙法派去教导律法的祭司（《洞悉圣经》“以利沙玛”第5条）；不是约雅敬的书记，也不是亚米忽的儿子。
+  name: 以利沙玛
+  reason: 《洞悉圣经》“以利沙玛”第5条；代下17:7-9。
+  summary: 祭司，约沙法第三年派他和众首领、利未人一起去，用耶和华的律法书教导犹大百姓。
+  checked_on: '2026-11-27'
+  status: pending

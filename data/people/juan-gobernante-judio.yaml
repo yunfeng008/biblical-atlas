@@ -3,6 +3,8 @@ id: juan-gobernante-judio
 name: Juan
 names:
 - name: Juan
+  zh:
+    name: '约翰'
 perspicacia: 1200002489#5
 disambiguation: Gobernante judío del juicio de Hch 4:6, quizá pariente de Anás. No es el apóstol Juan, al que juzgaban, ni
   Juan el Bautista, ni Juan Marcos, ni el padre de Pedro.
@@ -15,6 +17,9 @@ date:
   chronology: tnm
   text: c. 33 e.c.
   note: Solo sale en este juicio, que Perspicacia «Herodes», núm. 2, pone en 33, poco después de Pentecostés.
+  zh:
+    text: '约公元33年'
+    note: '他只出现在这次审讯中，《洞悉圣经》“希律”第2条把审讯放在33年，五旬节后不久。'
 summary: Gobernante judío que, con Anás y Caifás, interrogó a Pedro y a Juan por la curación del cojo. Les prohibieron predicar
   y, sin base para castigarlos, los soltaron con amenazas.
 reason: Perspicacia «Juan», núm. 5; Hch 4:5-22.
@@ -26,6 +31,9 @@ links:
 - title: 'Perspicacia: «Juan»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Juan/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约翰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%BF%B0/'
 distinct_from:
 - juan-apostol
 - juan-el-bautista
@@ -43,5 +51,14 @@ relations:
     era pariente de Anás.
   checked_on: '2026-10-03'
   status: pending
+  zh:
+    reason: '徒4:6把他和大祭司的亲戚列在一起；《洞悉圣经》“约翰”第5条说他可能是亚那的亲戚。'
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '约翰'
+  disambiguation: '徒4:6审讯时的犹太官长，可能是亚那的亲戚。不是使徒约翰（受审的人），不是施洗约翰，不是约翰马可，也不是彼得的父亲。'
+  summary: '犹太官长，和亚那、该亚法一起审问彼得和约翰，因为他们治好了瘸腿的人。他们禁止二人传道，又找不到惩罚的理由，就恐吓一番，把他们放了。'
+  reason: '《洞悉圣经》“约翰”第5条；徒4:5–22。'
+  checked_on: '2026-11-25'
+  status: pending

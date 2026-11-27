@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: cuando Acaz pidió ayuda a Asiria)'
+  zh:
+    text: '公元前762–约公元前758年之间（叙事时间：亚哈斯向亚述求援的时候）'
 narrative_order:
   series: 2-cronicas
   order: 28017
@@ -31,8 +33,21 @@ links:
 - title: 'Perspicacia: «Acaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acaz/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚哈斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88%E6%96%AF/'
 - title: 2 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: '历代志下 28（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/28/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '以东人在亚哈斯的日子攻击犹大'
+  summary: '亚哈斯向亚述求援的时候，以东人再次入侵犹大，掳走了俘虏。'
+  reason: '代下28:16、17；《洞悉圣经》“亚哈斯”第1条：以东从东南进攻，同时叙利亚和以色列从北面进攻。在向亚述求援的时候（acaz-soborna-a-tiglat-pileser）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: basemat-hija-de-ismael
 name: Basemat
 names:
 - name: Basemat
+  zh:
+    name: 巴实抹
 perspicacia: 1200000573#2
 disambiguation: Basemat hija de Ismael; no Basemat hija de Elón el hitita ni Basemat hija de Salomón.
 summary: Hija de Ismael y hermana de Nebayot, prima hermana de Esaú y esposa suya. Fue madre de Reuel. Perspicacia la cree
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Basemat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Basemat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴实抹”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%AE%9E%E6%8A%B9/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: ismael-hijo-de-abrahan
@@ -29,6 +37,8 @@ relations:
   reason: 'Gé 36:3: hija de Ismael.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:3：以实玛利的女儿。
 - type: kin
   person: nebayot
   word: brother
@@ -39,6 +49,8 @@ relations:
   reason: 'Gé 36:3: hermana de Nebayot.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:3：尼拜约的姐妹。
 - type: same_as
   person: mahalat-hija-de-ismael
   inferred: true
@@ -51,8 +63,18 @@ relations:
   checked_on: '2026-09-29'
   certainty: possible
   status: verified
+  zh:
+    reason: 《洞悉圣经》“巴实抹”第2条：她可能就是玛哈拉，同样是以实玛利的女儿、尼拜约的姐妹（创36:3）。
 checked_on: '2026-10-02'
 status: verified
 distinct_from:
 - basemat-hija-de-salomon
 - basemat-hija-de-elon
+
+zh:
+  disambiguation: 以实玛利的女儿巴实抹；不是赫人以伦的女儿巴实抹，也不是所罗门的女儿巴实抹。
+  name: 巴实抹
+  reason: 《洞悉圣经》“巴实抹”第2条；创36:3、4、10、13、17。
+  summary: 以实玛利的女儿，尼拜约的姐妹，是以扫的堂姐妹，也是他的妻子。她是流珥的母亲。《洞悉圣经》认为她可能就是玛哈拉。
+  checked_on: '2026-11-27'
+  status: pending

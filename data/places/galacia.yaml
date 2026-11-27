@@ -3,6 +3,8 @@ id: galacia
 name: Galacia
 names:
 - name: Galacia
+  zh:
+    name: '加拉太'
 type: province
 lat: 39.26667
 lon: 32.98333
@@ -26,9 +28,22 @@ links:
 - title: 'Perspicacia: «Galacia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Galacia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“加拉太”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E6%8B%89%E5%A4%AA/'
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/18/'
 coord_note: Punto representativo de OpenBible para toda la provincia romana; no es una ciudad.
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '加拉太'
+  summary: '小亚细亚中部的罗马行省；一世纪时包括以哥念、路司得、特庇和彼西底的安提阿。'
+  reason: '《洞悉圣经》“加拉太”描述此地；见于徒18:23。坐标来自 OpenBible：只取该点。'
+  coord_note: 'OpenBible 给整个罗马行省的代表点，不是城市。'
+  checked_on: '2026-11-25'
+  status: pending

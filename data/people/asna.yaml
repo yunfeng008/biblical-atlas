@@ -3,6 +3,8 @@ id: asna
 name: Asná
 names:
 - name: Asná
+  zh:
+    name: 亚斯拿
 perspicacia: '1200000435'
 summary: Sus descendientes, siervos del templo o netineos, se cuentan entre los que volvieron de Babilonia en 537 a.e.c. Nehemías
   no lo incluye.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Asná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asn%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚斯拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E6%8B%BF/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 亚斯拿
+  reason: 《洞悉圣经》“亚斯拿”；拉2:50。
+  summary: 他的后代是圣殿仆役或尼提宁人，列在公元前537年从巴比伦回来的人当中。尼希米没有把他列入。
+  checked_on: '2026-11-27'
+  status: pending

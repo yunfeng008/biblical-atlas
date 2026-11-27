@@ -3,6 +3,8 @@ id: naama-hija-de-lamec
 name: Naamá
 names:
 - name: Naamá
+  zh:
+    name: 拿玛
 disambiguation: Naamá hija de Lamec, de la línea de Caín; no Naamá la ammonita, esposa de Salomón, ni la ciudad de Judá.
 perspicacia: 1200003148#1
 summary: Hija de Lamec y Zilá y hermana de Tubal-Caín, de la línea de Caín. Como el resto de esa familia, no sobrevivió al
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Naamá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Naam%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E7%8E%9B/
 - title: Génesis 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/4/
   type: bible
+  zh:
+    title: 创世记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/4/
 relations:
 - type: kin
   person: lamec-hijo-de-metusael
@@ -30,6 +38,8 @@ relations:
   reason: 'Perspicacia «Naamá», núm. 1: hija de Lamec (Gé 4:19, 22).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“拿玛”第1条：拉麦的女儿（创4:19、22）。
 - type: kin
   person: zila
   word: mother
@@ -40,11 +50,23 @@ relations:
   reason: 'Perspicacia «Naamá», núm. 1: hija de Zilá (Gé 4:22).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“拿玛”第1条：洗拉的女儿（创4:22）。
 history:
 - date: '2026-09-30'
   change: La TNM escribe «ammonita» (1Re 14:21, 31); la desambiguación decía «amonita».
   source: 1-reyes-14
+  zh:
+    change: 新世界译本写作“亚扪人”（王上14:21、31）；辨析文字原先写作“亚们人”。
 checked_on: '2026-09-30'
 status: verified
 distinct_from:
 - naama-esposa-de-salomon
+
+zh:
+  disambiguation: 拉麦的女儿拿玛，属该隐一系；不是所罗门的妻子、亚扪人拿玛，也不是犹大的拿玛城。
+  name: 拿玛
+  reason: 《洞悉圣经》“拿玛”第1条和“拉麦”第1条；创4:22。
+  summary: 拉麦和洗拉的女儿，是土八该隐的姐妹，属该隐一系。像那个家族的其他人一样，她没有在洪水中活下来。
+  checked_on: '2026-11-27'
+  status: pending

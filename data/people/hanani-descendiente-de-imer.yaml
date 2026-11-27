@@ -3,6 +3,8 @@ id: hanani-descendiente-de-imer
 name: Hananí
 names:
 - name: Hananí
+  zh:
+    name: 哈拿尼
 perspicacia: 1200001852#3
 summary: Sacerdote de los hijos de Imer. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Hananí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hanan%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拿尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E5%B0%BC/
 relations:
 - type: kin
   person: imer-de-tiempos-de-david
@@ -26,6 +31,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:20把他列在音麦的儿子当中；《洞悉圣经》“哈拿尼”第3条。这里的“儿子”指后代，正如《洞悉圣经》“哈琳”第1条所说。
 - type: holds_office
   office: priest
   sources:
@@ -35,6 +42,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:18-22：他列在祭司儿子的名单里；《洞悉圣经》称他为祭司。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El sacerdote de los hijos de Imer de Esd 10:20; no los demás Hananí que registra Perspicacia.
@@ -43,3 +52,11 @@ distinct_from:
 - hanani-vidente
 - hanani-hermano-de-nehemias
 - hanani-musico-de-la-procesion
+
+zh:
+  disambiguation: 拉10:20音麦子孙中的祭司；不是《洞悉圣经》记录的其他哈拿尼。
+  name: 哈拿尼
+  reason: 《洞悉圣经》“哈拿尼”第3条；拉10:20、44。
+  summary: 音麦子孙中的祭司。他娶了外邦女子，以斯拉纠正这些婚姻时（公元前468-467年），他把妻子和儿女都打发走了。
+  checked_on: '2026-11-27'
+  status: pending

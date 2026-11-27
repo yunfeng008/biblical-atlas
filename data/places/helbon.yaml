@@ -3,9 +3,14 @@ id: helbon
 name: Helbón
 names:
 - name: Helbón
+  zh:
+    name: '赫本'
 - name: Halbun
   modern: true
   note: Aldea actual con la que se la suele identificar.
+  zh:
+    name: '哈尔本'
+    note: '现在一般认为赫本就是这个村子。'
 type: city
 lat: 33.6667
 lon: 36.25
@@ -24,8 +29,21 @@ links:
 - title: 'Perspicacia: «Helbón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Helb%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“赫本”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B5%AB%E6%9C%AC/'
 - title: Ezequiel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/27/
   type: bible
+  zh:
+    title: '以西结书 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/27/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '赫本'
+  summary: '以出产葡萄酒闻名的地方，大马士革用酒在推罗做买卖。它在一个种满梯田葡萄园的狭窄山谷里，亚述、巴比伦和波斯也买它的酒。'
+  reason: '《洞悉圣经》“赫本”；结27:18。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: 'OpenBible 在哈尔本的点，在大马士革北偏西北约20公里，《洞悉圣经》把它放在那里。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -47,6 +47,9 @@ stops:
   - it-teqoa
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '耶和华呼召他时，他是牧羊人，修理桑树。'
+    reason: '摩1:1说他是提哥亚的牧人，摩7:14、15说耶和华在他看守羊群时呼召了他。“阿摩司向以色列发预言”事件。'
 - order: 2
   place: betel
   reference: Am 7:10-17
@@ -58,6 +61,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 829 y 804 a.e.c. (tiempo narrativo: mientras Amós profetizaba, con Jeroboán II en el trono)'
+    zh:
+      text: '公元前829年到804年之间（叙事时间：阿摩司发预言期间，耶罗波安二世在位）'
   note: El texto no cuenta la vuelta a Judá.
   reason: 'Am 7:10-13: Amasías, sacerdote de Betel, lo denuncia y le manda huir. Suceso amasias-intenta-echar-a-amos-de-betel.'
   sources:
@@ -66,3 +71,12 @@ stops:
   - it-amos
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文没有记述他回犹大。'
+    reason: '摩7:10-13：伯特利的祭司亚玛谢告发他，叫他逃走。“亚玛谢企图把阿摩司赶出伯特利”事件。'
+zh:
+  name: '阿摩司在伯特利发预言'
+  summary: '耶和华把阿摩司从犹大提哥亚的羊群中带出来，派他去向以色列发预言。在伯特利，祭司亚玛谢向耶罗波安二世告发他，命令他回犹大去。'
+  reason: '摩1:1和7:10-17给出提哥亚和伯特利。日期见“阿摩司向以色列发预言”（约公元前829–804年，研究3）和“亚玛谢企图把阿摩司赶出伯特利”事件。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: tras la victoria sobre Goliat, en vida de Saúl, Jonatán y Samuel)'
+  zh:
+    text: '公元前1107年至1078年之间（叙事时间：战胜歌利亚之后，在扫罗、约拿单和撒母耳在世时）'
 narrative_order:
   series: 1-samuel
   order: 19018
@@ -34,8 +36,21 @@ links:
 - title: 1 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/19/
   type: bible
+  zh:
+    title: '撒母耳记上 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/19/'
 - title: 'Perspicacia: «Nayot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nayot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拿约”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E7%BA%A6/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫逃到拉玛，与撒母耳同住在拿约'
+  summary: '大卫逃到拉玛，把扫罗怎样待他告诉撒母耳。两人到拿约住下，有人告诉扫罗他们在哪里。'
+  reason: '撒上19:18、19；《洞悉圣经》“撒母耳”、“拿约”和“拉玛”第5条。圣经没有年份：大卫生后（公元前1107年，研究3），约拿单死前（公元前1078年，《洞悉圣经》“约拿单”第2条）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

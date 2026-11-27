@@ -3,6 +3,8 @@ id: zaham
 name: Zaham
 names:
 - name: Zaham
+  zh:
+    name: 撒哈
 perspicacia: '1200004653'
 summary: 'Hijo de Rehoboam, el tercero de los que le dio su esposa Mahalat. No fue el heredero: su padre prefirió a Abías,
   el hijo de Maacá.'
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Zaham»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zaham/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒罕”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%BD%95/
 relations:
 - type: kin
   person: rehoboam
@@ -25,6 +30,8 @@ relations:
   reason: '2Cr 11:19: hijo de Rehoboam.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:19：罗波安的儿子。
 - type: kin
   person: mahalat-hija-de-jerimot
   word: mother
@@ -35,5 +42,14 @@ relations:
   reason: '2Cr 11:19: Mahalat tuvo con Rehoboam a Jeús, Semarías y Zaham.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:19：玛哈拉给罗波安生了耶乌施、示玛利雅和撒哈。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 撒哈
+  reason: 《洞悉圣经》“撒哈”；代下11:18、19、23。
+  summary: 罗波安的儿子，是妻子玛哈拉给他生的三个儿子中最小的一个。他没有成为继承人：父亲更喜欢玛迦的儿子亚比雅。
+  checked_on: '2026-11-27'
+  status: pending

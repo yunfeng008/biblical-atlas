@@ -3,6 +3,8 @@ id: imri-padre-de-zacur
 name: Imrí
 names:
 - name: Imrí
+  zh:
+    name: 音利
 perspicacia: 1200002162#2
 disambiguation: El padre de Zacur (Ne 3:2), núm. 2 de Perspicacia «Imrí»; no el Imrí hijo de Baní.
 distinct_from:
@@ -16,5 +18,16 @@ links:
 - title: 'Perspicacia: «Imrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Imr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尹利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%B9%E5%88%A9/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 撒刻的父亲（尼3:2），《洞悉圣经》“音利”第2条；不是巴尼的儿子音利。
+  name: 音利
+  reason: 《洞悉圣经》“音利”第2条；尼3:2。
+  summary: 尼希米时代在耶路撒冷城墙做工的撒刻的父亲。
+  checked_on: '2026-11-27'
+  status: pending

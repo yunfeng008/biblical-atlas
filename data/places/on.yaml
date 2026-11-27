@@ -3,17 +3,31 @@ id: 'on'
 name: 'On'
 names:
 - name: 'On'
+  zh:
+    name: '安'
 - name: Heliópolis
   note: Nombre griego que da la nota de Gé 41:45, 50.
+  zh:
+    name: '赫利奥波利斯'
+    note: '创41:45、50脚注所给的希腊语名称。'
 - name: Bet-Semes
   note: Nombre de Jer 43:13, que la nota traduce «Casa del Sol» y explica como Heliópolis. Perspicacia «Bet-semes», núm. 4,
     cree que es esta ciudad.
+  zh:
+    name: '伯示麦'
+    note: '耶43:13中的名称，脚注将其译作“太阳之家”，并解释为赫利奥波利斯。《洞悉圣经》“伯示麦”第4条认为就是这座城。'
 - name: Aven
   note: 'Perspicacia «On»: en Eze 30:17 el hebreo vocaliza el nombre como Aven, «algo nocivo», quizá por juego de palabras.
     La TNM pone On. No es Bicat-Aven.'
+  zh:
+    name: '亚文'
+    note: '《洞悉圣经》“安”：在结30:17希伯来语将该名标音为阿文，意为“有害之物”，可能是双关语。新世界译本作安。这不是比卡特阿文。'
 - name: Al-Matariya
   modern: true
   note: Aldea que hoy ocupa parte del terreno de la antigua ciudad, al noreste de El Cairo, según Perspicacia «On».
+  zh:
+    name: '马塔里亚'
+    note: '据《洞悉圣经》“安”，今占古城部分地段的村庄，在开罗东北。'
 type: city
 lat: 30.129444
 lon: 31.3075
@@ -37,8 +51,21 @@ links:
 - title: 'Perspicacia: «On»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/On/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“安”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%89/'
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: '创世记 46（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '安'
+  summary: '埃及古城，在开罗东北，尼罗河东岸，靠近三角洲起点。是太阳崇拜中心；希腊人称之为赫利奥波利斯。波提乏是该地祭司。'
+  reason: '《洞悉圣经》“安”，第2条，第1、2段；创41:45、50。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible对埃及使用同一个点。'
+  checked_on: '2026-11-27'
+  status: pending

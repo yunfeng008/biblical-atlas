@@ -3,8 +3,13 @@ id: elisua
 name: Elisúa
 names:
 - name: Elisúa
+  zh:
+    name: 以利书亚
 - name: Elisamá
   note: Así lo llaman 1Cr 3:6 y la TNM, que sigue al texto masorético; Perspicacia lo ve quizá un error de copia.
+  zh:
+    name: 以利沙玛
+    note: 历代志上3:6和《新世界译本》这样称呼他，《新世界译本》跟随马索拉文本；《洞悉圣经》认为这可能是一个抄写错误。
 perspicacia: '1200001321'
 disambiguation: Elisúa hijo de David; 1Cr 3:6 lo llama Elisamá, pero no es su hermano Elisamá de 2Sa 5:16.
 distinct_from:
@@ -26,6 +31,9 @@ links:
 - title: 'Perspicacia: «Elisúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elis%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利书亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%B9%A6%E4%BA%9A/
 relations:
 - type: kin
   person: david
@@ -38,6 +46,8 @@ relations:
   reason: '2Sa 5:13-16: uno de los hijos que David tuvo en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下5:13-16：他是大卫在耶路撒冷生的儿子之一。
 - type: born_in
   place: jerusalen
   inferred: false
@@ -48,5 +58,15 @@ relations:
   reason: '2Sa 5:13-16: nació en Jerusalén, después de que David dejara Hebrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下5:13-16：他生在耶路撒冷，在大卫离开希伯仑之后。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 大卫的儿子以利书亚；代上3:6称他为以利沙玛，但他不是撒下5:16那位兄弟以利沙玛。
+  name: 以利书亚
+  reason: 《洞悉圣经》“以利书亚”和“以利沙玛”第3条；撒下5:15。历代志：代上14:5。
+  summary: 大卫生在耶路撒冷的儿子。代上3:6称他为以利沙玛；《洞悉圣经》认为以利书亚才是正确的写法，因为这个名字在代上3:8又出现，指另一位兄弟。
+  checked_on: '2026-11-27'
+  status: pending

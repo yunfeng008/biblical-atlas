@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1034 y 1027 a.e.c. (tiempo narrativo: durante la obra del templo)'
+  zh:
+    text: '公元前1034年至公元前1027年之间（叙事时间：建造圣殿期间）'
 narrative_order:
   series: 1-reyes
   order: 7013
@@ -47,10 +49,22 @@ links:
 - title: 1 Reyes 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/7/
   type: bible
+  zh:
+    title: '列王纪上 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/7/'
 history:
 - date: '2026-10-13'
   change: '2Cr 4:1-18 pasa a 2Cr 4:1-6 y 4:10-18: los versículos 7 y 8 son objetos de oro y el 9, los patios; ya están en
     sus sucesos.'
   source: 2-cronicas-4
+  zh:
+    change: '代下4:1-18改成代下4:1-6和4:10-18：第7、8节是金器，第9节是院子；那些已经在各自的事件里了。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '希兰铸造圣殿的铜器'
+  summary: '从推罗请来的希兰在约旦河一带铸造了雅斤和波阿斯两根柱子、立在十二头牛上的铜海、十辆铜盆车和车上的盆，以及耶和华殿里其他的铜器。'
+  reason: '王上7:13-47。《洞悉圣经》“所罗门”说，7:13-51回到圣殿的工程，研究3把工程定在公元前1034年至公元前1027年；《洞悉圣经》“撒利但”说铸造就在那山谷一带。'
+  checked_on: '2026-11-25'
+  status: pending

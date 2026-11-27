@@ -3,6 +3,8 @@ id: cus-hijo-de-cam
 name: Cus
 names:
 - name: Cus
+  zh:
+    name: 古实
 perspicacia: 1200001089#1
 disambiguation: Cus hijo de Cam; no el benjaminita que nombra el encabezamiento de un salmo de David, ni la tierra de Cus.
 summary: Primer hijo de Cam y padre de Sebá, Havilá, Sabtá, Raamá, Sabtecá y Nemrod. Su nombre pasó a sus descendientes y
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Cus»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cus/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“古实”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%A4%E5%AE%9E/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: cam
@@ -30,7 +38,17 @@ relations:
   reason: Gé 10:6 lo nombra el primero de los hijos de Cam.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:6把他列为含的儿子中的长子。
 distinct_from:
 - cus-el-benjaminita
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 含的儿子古实；不是大卫一首诗篇标题中提到的便雅悯人，也不是古实地。
+  name: 古实
+  reason: 《洞悉圣经》“古实”第1、2条；创10:6—8。
+  summary: 含的长子，西巴、哈腓拉、撒弗他、拉玛、撒提迦和宁录的父亲。他的名字传给了他的后代和他的地，圣经几乎把它当作埃塞俄比亚来用。
+  checked_on: '2026-11-27'
+  status: pending

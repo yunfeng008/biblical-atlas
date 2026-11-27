@@ -3,6 +3,8 @@ id: pelatias-hijo-de-hananias
 name: Pelatías
 names:
 - name: Pelatías
+  zh:
+    name: 毗拉提
 perspicacia: 1200003420#3
 disambiguation: Pelatías nieto de Zorobabel (núm. 3 de Perspicacia); no el simeonita hijo de Isí ni el príncipe hijo de Benaya.
 summary: Nieto de Zorobabel por su hijo Hananías. Perspicacia ve posible que sea el cabeza de familia que firmó el pacto en
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Pelatías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pelat%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比拉提”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%89%E6%8F%90/
 relations:
 - type: kin
   person: hananias-hijo-de-zorobabel
@@ -26,9 +31,19 @@ relations:
   reason: '1Cr 3:21: hijo de Hananías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:21：哈拿尼雅的儿子。
 distinct_from:
 - pelatias-hijo-de-isi
 - pelatias-hijo-de-benaya
 - pelatias-cabeza-del-pueblo
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 所罗巴伯的孙子毗拉提（《洞悉圣经》第3条）；不是西缅人以示的儿子毗拉提，也不是比拿雅的儿子、首领毗拉提。
+  name: 毗拉提
+  reason: 《洞悉圣经》“毗拉提”；代上3:21。
+  summary: 所罗巴伯的孙子，是他儿子哈拿尼雅的儿子。《洞悉圣经》认为他可能就是尼希米时代签署盟约的族长。
+  checked_on: '2026-11-27'
+  status: pending

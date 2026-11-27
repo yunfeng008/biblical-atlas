@@ -3,6 +3,8 @@ id: siquem-hijo-de-hamor
 name: Siquem
 names:
 - name: Siquem
+  zh:
+    name: 示剑
 perspicacia: 1200003978#1
 disambiguation: Siquem hijo de Hamor; no la ciudad de Siquem ni los dos Siquem de la tribu de Manasés.
 summary: Hijo del heveo Hamor, el más respetado de la casa de su padre. Violó a Dina, hija de Jacob, y luego quiso casarse
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Siquem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Siquem/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示剑”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%89%91/
 - title: Génesis 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/33/
   type: bible
+  zh:
+    title: 创世记 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/33/
 relations:
 - type: kin
   person: hamor
@@ -33,6 +41,8 @@ relations:
   reason: 'Gé 33:19: Hamor era padre de Siquem.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创33:19：哈抹是示剑的父亲。
 - type: lived_in
   place: siquem
   inferred: false
@@ -42,6 +52,8 @@ relations:
   reason: 'Gé 34:19, 20, 26: vivía en la casa de su padre, en la ciudad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创34:19、20、26：他住在父亲家里，就在城里。
 - type: died_in
   place: siquem
   inferred: false
@@ -51,8 +63,18 @@ relations:
   reason: 'Gé 34:26: Simeón y Leví lo mataron en la ciudad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创34:26：西缅和利未在城里杀了他。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - siquem-hijo-de-galaad
 - siquem-hijo-de-semida
+
+zh:
+  disambiguation: 哈抹的儿子示剑，不是示剑城，也不是玛拿西支派的两个示剑。
+  name: 示剑
+  reason: 《洞悉圣经》“示剑”第1条；创33:19和34:2-26。
+  summary: 希未人哈抹的儿子，是父亲家里最受尊敬的。他强奸了雅各的女儿底拿，后来想娶她为妻。西缅和利未杀了他。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jonatan-hijo-de-abiatar
 name: Jonatán
 names:
 - name: Jonatán
+  zh:
+    name: 约拿单
 perspicacia: 1200002506#3
 disambiguation: Jonatán hijo del sacerdote Abiatar; no Jonatán hijo de Saúl, ni el levita que fue sacerdote de Miqueas y de
   los danitas, ni los demás Jonatán que numera Perspicacia.
@@ -32,12 +34,21 @@ links:
 - title: 'Perspicacia: «Jonatán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jonat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8B%BF%E5%8D%95/
 - title: 2 Samuel 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/15/
   type: bible
+  zh:
+    title: 撒母耳记下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/15/
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记下 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/17/
 relations:
 - type: kin
   person: abiatar
@@ -50,6 +61,8 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 撒下15:27、36称他为亚比亚他的儿子约拿单。
 - type: accompanies
   person: ahimaaz-hijo-de-sadoc
   word: companion
@@ -60,5 +73,15 @@ relations:
   reason: '2Sa 17:17-21: los dos esperan en En-Roguel, se esconden en el mismo pozo y juntos avisan a David.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下17:17-21：他们两个在隐·罗结等候，藏在同一口井里，一起去通知大卫。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约拿单
+  disambiguation: 祭司亚比亚他的儿子约拿单；不是扫罗的儿子约拿单，也不是米迦和但人的利未人约拿单和其他约拿单。
+  summary: 祭司亚比亚他的儿子。押沙龙反叛的时候，他和亚希玛斯一起把耶路撒冷的消息带给大卫。多年后，他看来加入了亚多尼雅。
+  reason: 《洞悉圣经》“约拿单”第3条；撒下15:27、36。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: liqui
 name: Liquí
 names:
 - name: Liquí
+  zh:
+    name: 利基
 - name: Liqhí
   note: Grafía de Perspicacia.
+  zh:
+    name: 利基
+    note: 《洞悉圣经》的拼法。
 perspicacia: '1200002744'
 summary: Manasita, el tercero de los hijos de Semidá que da la lista.
 reason: Perspicacia «Liqhí»; 1Cr 7:14, 19.
@@ -15,6 +20,9 @@ links:
 - title: 'Perspicacia: «Liqhí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Liqh%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“利克希”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E5%85%8B%E5%B8%8C/
 relations:
 - type: kin
   person: semida
@@ -25,5 +33,14 @@ relations:
   reason: 1Cr 7:19 lo cuenta entre los hijos de Semidá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:19把他算在示米大的儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 利基
+  summary: 玛拿西人，名单里示米大的儿子中的第三个。
+  reason: 《洞悉圣经》“利克希”；代上7:14、19。
+  checked_on: '2026-11-27'
+  status: pending

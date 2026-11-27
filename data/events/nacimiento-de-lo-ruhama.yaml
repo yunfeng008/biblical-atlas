@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: '829-740 a.e.c. (tiempo narrativo: después de Jezreel y antes de la caída de Samaria)'
+  zh:
+    text: '公元前829–740年（叙事时间：在耶斯列之后、撒玛利亚陷落之前）'
 narrative_order:
   series: oseas
   order: 1006
@@ -36,5 +38,15 @@ links:
 - title: Oseas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/1/
   type: bible
+  zh:
+    title: '何西阿书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/1/'
 checked_on: '2026-10-03'
 status: verified
+
+zh:
+  title: '罗路哈玛出生'
+  summary: '歌篾生了一个女儿。上帝吩咐给她起名叫罗路哈玛：他不再怜悯以色列，要把他们赶出去，但他要拯救犹大，不用弓、不用刀。'
+  reason: '在耶斯列之后出生。她的名字预示以色列的流放，《守望台》（2005年）把流放定在740年撒玛利亚陷落时；《洞悉圣经》“何西阿书”第2段说这卷书在那一年之前完成。'
+  checked_on: '2026-11-25'
+  status: pending

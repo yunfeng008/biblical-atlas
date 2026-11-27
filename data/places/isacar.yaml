@@ -4,6 +4,9 @@ name: Isacar
 names:
 - name: Isacar
   note: Territorio de la tribu que descendía de Isacar, hijo de Jacob.
+  zh:
+    name: '以萨迦'
+    note: '雅各的儿子以萨迦的后代那个支派的领土。'
 type: region
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
   note: 'Centro calculado por nosotros: media de los puntos de OpenBible de Meguidó, Bet-Seán y el monte Tabor. El radio de
     20 km también es nuestro.'
   coord_source: calculation
+  zh:
+    name: '耶斯列谷，在他泊山、米吉多和伯善之间'
+    reason: '《洞悉圣经》：它的地业主要是耶斯列谷，北面是他泊山，西南是米吉多，东南是伯善。'
+    note: '我们算出来的中心：OpenBible 的米吉多、伯善和他泊山三点的平均值。20公里半径也是我们定的。'
 - name: Valle de Jezreel, entre Jezreel y el Tabor
   geometry:
     type: zone
@@ -41,6 +48,10 @@ candidates:
   reason: Perspicacia dice que su herencia era sobre todo el valle de Jezreel, con el Tabor al norte y el Jordán al este.
   coord_source: calculation
   note: 'Centro calculado por nosotros: punto medio entre Jezreel y el monte Tabor de OpenBible. El radio también es nuestro.'
+  zh:
+    name: '耶斯列谷，在耶斯列和他泊山之间'
+    reason: '《洞悉圣经》说，它的产业主要是耶斯列谷，北面是他泊山，东面是约旦河。'
+    note: '我们算出来的中心：OpenBible 的耶斯列和他泊山两点的中点。半径也是我们定的。'
 not_claimed:
 - No trazamos sus fronteras; la zona del mapa es solo una referencia dentro del territorio.
 summary: Territorio de la tribu de Isacar, casi todo en el fértil valle de Jezreel. Tenía a Zabulón y Neftalí al norte, el
@@ -56,11 +67,28 @@ links:
 - title: 'Perspicacia: «Isacar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isacar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以萨迦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%90%A8%E8%BF%A6/'
 - title: Josué 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/17/
   type: bible
+  zh:
+    title: '约书亚记 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/17/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '以萨迦'
+  summary: '以萨迦支派的领土，几乎全在肥沃的耶斯列谷。北面是西布伦和拿弗他利，东面是约旦河，南面是玛拿西。'
+  reason: '《洞悉圣经》“以萨迦”第2条第4、7段；书17:10、11。我们算出来的区域。'
+  not_claimed:
+  - '我们画出了它的边界；地图上的区域只是在这片领土里的一个参考。'
+  checked_on: '2026-11-25'
+  status: pending

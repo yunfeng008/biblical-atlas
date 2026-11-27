@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1474 a.e.c. (año cuadragésimo del éxodo)
+  zh:
+    text: '公元前1474年（出埃及第四十年）'
 narrative_order:
   series: numeros
   order: 20014
@@ -34,5 +36,15 @@ links:
 - title: Números 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/20/
   type: bible
+  zh:
+    title: '民数记 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/20/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以东拒绝让以色列通过'
+  summary: '摩西从加低斯求没有名字的以东王，让以色列经王道通过，不碰田地和水井。以东拒绝，带着军队出来，以色列就绕道而行。'
+  reason: '《洞悉圣经》“以东”（“从出埃及以来”一节）：在旷野的岁月结束时；“加低斯”第10段：在米利巴之后、何珥山之前，在第四十年。'
+  checked_on: '2026-11-25'
+  status: 'pending'

@@ -4,6 +4,9 @@ name: Mahané-Dan
 names:
 - name: Mahané-Dan
   note: Significa «campamento de Dan», según la nota de Jue 18:12.
+  zh:
+    name: 玛哈尼但
+    note: 按士18:12的注释，意思是“但的营”。
 type: region
 lat: null
 lon: null
@@ -26,6 +29,10 @@ candidates:
     situar.
   coord_source: calculation
   note: 'Centro: unos 3 km al oeste del punto de OpenBible para Quiryat-Jearim (Deir el-ʽAzar). Radio nuestro.'
+  zh:
+    name: 在基列耶琳以西
+    note: 中心：OpenBible 给基列耶琳（代尔·阿扎尔）的点以西约3公里。半径是我们定的。
+    reason: 士18:12把但人的营放在犹大，基列耶琳以西。《洞悉圣经》说今天不能定位。
 - name: Entre Zorá y Estaol
   geometry:
     type: zone
@@ -43,6 +50,10 @@ candidates:
     dos sitios.
   coord_source: calculation
   note: 'Centro: punto medio entre los puntos de OpenBible para Zorá y Estaol. Radio nuestro.'
+  zh:
+    name: 在琐拉和以实陶之间
+    note: 中心：OpenBible 给琐拉和以实陶的点的中点。半径是我们定的。
+    reason: 士13:25提到一个玛哈尼但在琐拉和以实陶之间，在西南几公里外。《洞悉圣经》认为可能是两个地方。
 summary: Sitio cuyo nombre significa «campamento de Dan». Jue 13:25 lo pone entre Zorá y Estaol, donde el espíritu de Jehová
   empezó a mover a Sansón; Jue 18:12, al oeste de Quiryat-Jearim. Quizá fueron dos sitios.
 reason: 'Perspicacia «Mahané-dan»: hoy no se sabe dónde estaba y, como pudo ser un campamento pasajero, el nombre quizá valió
@@ -56,11 +67,26 @@ links:
 - title: 'Perspicacia: «Mahané-dan»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mahan%C3%A9-dan/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛哈尼但”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%93%88%E5%B0%BC%E4%BD%86/
 - title: Jueces 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/18/
   type: bible
+  zh:
+    title: 士师记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/18/
 - title: Jueces 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/13/
   type: bible
+  zh:
+    title: 士师记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/13/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 玛哈尼但
+  reason: 《洞悉圣经》“玛哈尼但”：今天不知道它在哪里，既然可能是一个临时营地，这个名字也许指不止一个地方。士13:25；18:12。区域是我们算的。
+  summary: 名字意思是“但的营”的地方。士13:25把它放在琐拉和以实陶之间，耶和华的灵在那里开始感动参孙；士18:12把它放在基列耶琳以西。可能是两个地方。
+  checked_on: '2026-11-25'
+  status: pending

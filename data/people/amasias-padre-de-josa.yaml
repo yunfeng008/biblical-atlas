@@ -3,6 +3,8 @@ id: amasias-padre-de-josa
 name: Amasías
 names:
 - name: Amasías
+  zh:
+    name: 亚玛谢
 perspicacia: 1200000224#4
 disambiguation: Amasías padre de Josá, simeonita (núm. 4 de Perspicacia); no el rey de Judá ni el sacerdote de Betel.
 summary: Simeonita, padre de Josá, uno de los jefes que en días de Ezequías echaron de junto a Guedor a meunim y camitas.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Amasías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amas%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E8%B0%A2/
 relations: []
 distinct_from:
 - amasias
@@ -21,3 +26,11 @@ distinct_from:
 - amasias-hijo-de-hilquias
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 西缅人亚玛谢，约沙的父亲（《洞悉圣经》第4条）；不是犹大王，也不是伯特利的祭司。
+  name: 亚玛谢
+  reason: 《洞悉圣经》“亚玛谢”；代上4:34-37。
+  summary: 西缅人，约沙的父亲；约沙是希西家时代把米乌尼人和含人赶出基多一带的首领之一。
+  checked_on: '2026-11-27'
+  status: pending

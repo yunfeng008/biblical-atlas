@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+  zh:
+    text: 公元前1473–1467年之间（叙事时间：攻取艾城之后，全面征服结束之前）
 narrative_order:
   series: josue
   order: 9001
@@ -35,5 +37,15 @@ links:
 - title: Josué 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/9/
   type: bible
+  zh:
+    title: 约书亚记 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/9/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 约旦河西的诸王结盟对抗以色列
+  summary: 听说以色列人所做的事，山区、示非拉、大海沿岸和黎巴嫩一带的诸王，六个迦南民族，联合起来要与约书亚争战。
+  reason: 在进入迦南（公元前1473年）和全面征服结束（公元前1467年）之间，研究3。《洞悉圣经》“约书亚”第1条：艾城和以巴路之后。《洞悉圣经》“亚多尼洗德”说这个王是联盟的首领。
+  checked_on: '2026-11-25'
+  status: pending

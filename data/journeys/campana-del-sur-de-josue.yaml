@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+  zh:
+    text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
 companions: []
 summary: Josué sale de noche de Guilgal en ayuda de Gabaón, persigue a los cinco reyes por Bet-Horón hasta Azecá y Maquedá
   y conquista Libná, Lakís, Eglón, Hebrón y Debir. Luego vuelve a Guilgal.
@@ -43,6 +45,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: Los gabaonitas piden ayuda; Josué marcha toda la noche.
   reason: 'Jos 10:7, 9: Josué sube desde Guilgal y marcha de noche. Fecha del suceso «Josué derrota a los cinco reyes en Gabaón».'
   sources:
@@ -51,6 +55,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '基遍人求救；约书亚连夜行军。'
+    reason: '书10:7、9：约书亚从吉甲上去，连夜行军。日期见“约书亚在基遍击败五王”事件。'
 - order: 2
   place: gabaon
   reference: Jos 10:10-14
@@ -62,6 +69,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: Derrota a los cinco reyes amorreos.
   reason: Jos 10:10 cuenta la matanza en Gabaón y 10:12-14 el día en que el sol se detuvo. Fecha de los sucesos «Josué derrota
     a los cinco reyes en Gabaón» y «El sol se detiene sobre Gabaón».
@@ -71,6 +80,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他击败五位亚摩利王。'
+    reason: '书10:10记述在基遍的杀戮，书10:12-14记述日头停住的那天。日期见“约书亚在基遍击败五王”和“日头停在基遍上空”事件。'
 - order: 3
   place: bet-horon-alta
   reference: Jos 10:10
@@ -82,6 +94,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: La subida de Bet-Horón.
   reason: Jos 10:10 nombra la subida de Bet-Horón en la persecución. Que lleve a Bet-Horón Alta es deducción nuestra, por
     la situación que da Perspicacia «Bet-horón». Fecha del suceso «Josué derrota a los cinco reyes en Gabaón».
@@ -90,6 +104,9 @@ stops:
   - it-bet-horon
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '伯和仑的上坡。'
+    reason: '书10:10在追击中提到伯和仑的上坡。说通往上伯和仑是我们根据《洞悉圣经》“伯和仑”条所给位置的推断。日期见“约书亚在基遍击败五王”事件。'
 - order: 4
   place: bet-horon-baja
   reference: Jos 10:11
@@ -101,6 +118,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: En la bajada caen grandes piedras de granizo.
   reason: 'Jos 10:11: en la bajada de Bet-Horón cae el granizo. Perspicacia «Bet-horón» dice que algunos la entienden como
     el camino de la Alta a la Baja. Fecha del suceso «Josué derrota a los cinco reyes en Gabaón».'
@@ -109,6 +128,9 @@ stops:
   - it-bet-horon
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '在下坡时落下大冰雹。'
+    reason: '书10:11：在伯和仑的下坡落下冰雹。《洞悉圣经》“伯和仑”条说有人理解为从上伯和仑到下伯和仑的路。日期见“约书亚在基遍击败五王”事件。'
 - order: 5
   place: azeca
   reference: Jos 10:10, 11
@@ -120,6 +142,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: null
   reason: Jos 10:10, 11 lleva la persecución y el granizo hasta Azecá. Fecha del suceso «Josué derrota a los cinco reyes en
     Gabaón».
@@ -128,6 +152,8 @@ stops:
   - it-azeqa
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '书10:10、11说追击和冰雹直到亚西加。日期见“约书亚在基遍击败五王”事件。'
 - order: 6
   place: maqueda
   reference: Jos 10:16-28
@@ -139,6 +165,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: Los cinco reyes se esconden en la cueva y mueren allí.
   reason: Jos 10:21 pone el campamento en Maquedá y 10:28 cuenta su toma. Fecha de los sucesos «Josué ejecuta a los cinco
     reyes en Maquedá» y «Josué toma Maquedá».
@@ -147,6 +175,9 @@ stops:
   - it-maqueda
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '五王藏在洞里，死在那里。'
+    reason: '书10:21说营地在玛基大，书10:28记述攻取。日期见“约书亚在玛基大处决五王”和“约书亚攻取玛基大”事件。'
 - order: 7
   place: libna
   reference: Jos 10:29, 30
@@ -158,6 +189,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: null
   reason: 'Jos 10:29: de Maquedá pasan a Libná. Fecha del suceso «Josué toma Libná».'
   sources:
@@ -165,6 +198,8 @@ stops:
   - it-libna
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '书10:29：他们从玛基大去立拿。日期见“约书亚攻取立拿”事件。'
 - order: 8
   place: lakis
   reference: Jos 10:31-33
@@ -176,6 +211,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: Horam, rey de Guézer, acude en ayuda de Lakís y cae; Josué no va a Guézer.
   reason: 'Jos 10:31: de Libná van a Lakís y la sitian. Fecha del suceso «Josué toma Lakís y vence a Horam de Guézer».'
   sources:
@@ -183,6 +220,9 @@ stops:
   - it-lakis
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '基色王何兰来帮助拉吉，战死；约书亚没有去基色。'
+    reason: '书10:31：他们从立拿去拉吉，围攻它。日期见“约书亚攻取拉吉，击败基色王何兰”事件。'
 - order: 9
   place: eglon
   reference: Jos 10:34, 35
@@ -194,6 +234,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: null
   reason: 'Jos 10:34: de Lakís pasan a Eglón. Fecha del suceso «Josué toma Eglón».'
   sources:
@@ -201,6 +243,8 @@ stops:
   - it-eglon
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '书10:34：他们从拉吉去伊矶伦。日期见“约书亚攻取伊矶伦”事件。'
 - order: 10
   place: hebron
   reference: Jos 10:36, 37
@@ -212,6 +256,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: null
   reason: 'Jos 10:36: de Eglón suben a Hebrón. Fecha del suceso «Josué toma Hebrón».'
   sources:
@@ -219,6 +265,8 @@ stops:
   - it-hebron
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '书10:36：他们从伊矶伦上去到希伯仑。日期见“约书亚攻取希伯仑”事件。'
 - order: 11
   place: debir
   reference: Jos 10:38, 39
@@ -230,6 +278,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: null
   reason: 'Jos 10:38: Josué se vuelve hacia Debir y la ataca. Fecha del suceso «Josué toma Debir».'
   sources:
@@ -237,6 +287,8 @@ stops:
   - it-debir
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '书10:38：约书亚转回底璧，攻打它。日期见“约书亚攻取底璧”事件。'
 - order: 12
   place: guilgal
   reference: Jos 10:43
@@ -248,6 +300,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: Jos 10:15 anuncia la vuelta antes de tiempo; contamos una sola, la de 10:43.
   reason: 'Jos 10:43: Josué regresa con todo Israel al campamento de Guilgal. Fecha del suceso «Josué conquista el sur de
     Canaán y vuelve a Guilgal».'
@@ -256,3 +310,12 @@ stops:
   - it-guilgal
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '书10:15提前宣告回来；我们只算一次，就是10:43那次。'
+    reason: '书10:43：约书亚和全体以色列人回到吉甲的营地。日期见“约书亚征服迦南南部，回到吉甲”事件。'
+zh:
+  name: '约书亚在南方的战役'
+  summary: '约书亚连夜从吉甲出发援助基遍，沿伯和仑追赶五王，直到亚西加和玛基大，又攻取立拿、拉吉、伊矶伦、希伯仑和底璧。然后回到吉甲。'
+  reason: '书10章按顺序给出各站。没有具体年份：在攻取艾城（公元前1473年）之后、全面征服结束之前，研究3把全面征服的结束定在公元前1467年。'
+  checked_on: '2026-11-25'
+  status: pending

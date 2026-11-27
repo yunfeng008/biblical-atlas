@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 530-522 a.e.c.
+  zh:
+    text: '公元前530–522年'
 places:
 - persia
 person: cambises-ii
@@ -22,3 +24,10 @@ sources:
 search: Cambises
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '冈比西斯二世，波斯王'
+  summary: '居鲁士的儿子，自公元前530年尼散月起为共治者，后来独自作王；征服了埃及，在公元前522年回国途中去世。'
+  reason: '《洞悉圣经》“波斯、波斯人”条和“大流士”第1条；“亚哈随鲁”第2条从他作王的第一年算起，给出公元前529–522年。'
+  search: '冈比西斯'
+  checked_on: '2026-11-27'
+  status: pending

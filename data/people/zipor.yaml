@@ -3,6 +3,8 @@ id: zipor
 name: Zipor
 names:
 - name: Zipor
+  zh:
+    name: 西拨
 perspicacia: '1200004747'
 summary: Padre de Balac, el rey de Moab que mandó llamar a Balaam. La Biblia solo lo nombra como padre de su hijo.
 reason: Perspicacia «Zipor»; Nú 22:2, 4, 10; 23:18.
@@ -13,8 +15,21 @@ links:
 - title: 'Perspicacia: «Zipor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zipor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西坡”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%9D%A1/
 - title: Números 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/22/
   type: bible
+  zh:
+    title: 民数记 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/22/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 西拨
+  reason: 《洞悉圣经》“西拨”；民22:2、4、10；23:18。
+  summary: 巴勒的父亲，巴勒是叫巴兰来的摩押王。圣经提到他只是因为他是巴勒的父亲。
+  checked_on: '2026-11-27'
+  status: pending

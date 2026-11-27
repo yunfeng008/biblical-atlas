@@ -3,6 +3,8 @@ id: asenat
 name: Asenat
 names:
 - name: Asenat
+  zh:
+    name: 亚西纳
 perspicacia: '1200000405'
 summary: Egipcia, hija de Potifera, sacerdote de On. El faraón se la dio por esposa a José, y antes de los años de hambre
   le dio dos hijos, Manasés y Efraín.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Asenat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asenat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚西娜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%A5%BF%E5%A8%9C/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: potifera
@@ -30,6 +38,8 @@ relations:
   reason: Gé 41:45, 50.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创41:45、50。
 - type: lived_in
   place: egipto
   inferred: false
@@ -39,5 +49,14 @@ relations:
   reason: 'Gé 46:20: José tuvo sus hijos con ella en la tierra de Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:20：约瑟在埃及地和她生了儿子。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 亚西纳
+  reason: 《洞悉圣经》“亚西纳”；创41:45、50-52。
+  summary: 埃及人，安城祭司波提非拉的女儿。法老把她许配给约瑟为妻；饥荒之年前她给约瑟生了两个儿子，玛拿西和以法莲。
+  checked_on: '2026-11-27'
+  status: pending

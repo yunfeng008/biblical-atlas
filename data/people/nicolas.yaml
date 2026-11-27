@@ -3,6 +3,8 @@ id: nicolas
 name: Nicolás
 names:
 - name: Nicolás
+  zh:
+    name: '尼哥拉'
 perspicacia: 1200003250#1
 disambiguation: El prosélito de Antioquía de Hch 6:5. Perspicacia no ve base para unirlo a la secta de Nicolás que condena
   Apocalipsis.
@@ -17,6 +19,9 @@ date:
   chronology: tnm
   text: entre 33 y 34 e.c.
   note: 'Orden del relato: después de Pentecostés de 33 y antes de la conversión de Saulo, que el estudio 3 pone en 34.'
+  zh:
+    text: '公元33–34年之间'
+    note: '叙事顺序：33年五旬节之后、扫罗归信之前，研究3把扫罗归信定在34年。'
 summary: 'Prosélito de Antioquía de Siria: no judío que se hizo judío y después cristiano. Fue uno de los siete elegidos en
   Jerusalén para el reparto diario; quizá el único de los siete sin ascendencia judía.'
 reason: Perspicacia «Nicolás»; Hch 6:1-6 y la nota de estudio de Hch 6:5, que comenta los siete nombres griegos.
@@ -35,6 +40,10 @@ relations:
   reason: Hch 6:5 los nombra juntos entre los siete.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒6:5把他们七人一起列出。'
+    caption: '七人中的同伴'
+    inverse_caption: '七人中的同伴'
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -44,6 +53,8 @@ relations:
   reason: 'Hch 6:5-7: lo eligen en la congregación de Jerusalén.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒6:5–7：在耶路撒冷的会众中选出了他。'
 - type: lived_in
   place: antioquia-de-siria
   inferred: false
@@ -53,17 +64,36 @@ relations:
   reason: Hch 6:5 lo llama prosélito de Antioquía; la nota de estudio dice que es la primera vez que la Biblia nombra esa ciudad.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒6:5称他为安提阿的归信者；学习注释说这是圣经第一次提到这座城。'
 links:
 - title: 'Perspicacia: «Nicolás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nicol%C3%A1s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼古拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%8F%A4%E6%8B%89/'
 - title: Hechos 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/6/
   type: bible
+  zh:
+    title: '使徒行传 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/6/'
 history:
 - date: '2026-10-14'
   change: 'Citaba la secta como «Rev 2:6, 15», con la abreviatura inglesa. Se nombra el libro sin versículos: Perspicacia
     descarta que este Nicolás sea el de Apocalipsis 2.'
   source: it-nicolas
+  zh:
+    change: '原来把那个派别引为“启2:6、15”，用的是英文缩写。现在不带经文，只提书名：《洞悉圣经》排除了这位尼哥拉就是启示录第2章那位的可能。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '尼哥拉'
+  disambiguation: '徒6:5的安提阿归信者。《洞悉圣经》认为没有理由把他和启示录谴责的尼哥拉派连在一起。'
+  summary: '叙利亚安提阿的归信者：不是犹太人，后来成了犹太人，再后来成了基督徒。他是耶路撒冷选出的七人之一，负责每天分发食物；他可能是七人中唯一没有犹太血统的人。'
+  reason: '《洞悉圣经》“尼古拉”；徒6:1–6和徒6:5的学习注释，注释了七个希腊名字。'
+  not_claimed:
+  - '他创立了启示录谴责的尼哥拉派：《洞悉圣经》排除了这种可能。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 e.c., tras la Pascua
+  zh:
+    text: '公元31年，逾越节之后'
 narrative_order:
   series: a7
   order: 34
@@ -30,3 +32,10 @@ sources:
 - jy-cap-36
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '医治军官的仆人'
+  summary: '耶稣进了迦百农，犹太人的长老求他医治一位百夫长的仆人，那位百夫长为他们建造了会堂。军官只求他下一道命令，仆人就远远地痊愈了。'
+  reason: '附录A7-C第15行：迦百农。《洞悉圣经》“迦百农”（第8段）提到那位军官建造的会堂。'
+  checked_on: '2026-11-25'
+  status: pending

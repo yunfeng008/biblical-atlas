@@ -3,9 +3,14 @@ id: janoah-de-efrain
 name: Janóah
 names:
 - name: Janóah
+  zh:
+    name: '雅挪亚'
 - name: Khirbet Yanun
   modern: true
   note: Sitio con el que Perspicacia identifica por lo general la localidad, unos 20 km al sureste de Samaria.
+  zh:
+    name: '凯尔贝特·雅农'
+    note: '《洞悉圣经》一般认为就是这个地点，在撒玛利亚东南约20公里。'
 type: city
 lat: 32.15798
 lon: 35.36133
@@ -24,8 +29,21 @@ links:
 - title: 'Perspicacia: «Janóah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jan%C3%B3ah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅挪哈”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%8C%AA%E5%93%88/'
 - title: Josué 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/16/
   type: bible
+  zh:
+    title: '约书亚记 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/16/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '雅挪亚'
+  summary: '以法莲东边界上的地方，在撒玛利亚东南约20公里。不是提革拉·毗列色三世攻取的那个北边的雅挪亚。'
+  reason: '《洞悉圣经》“雅挪哈”第1条；书16:6、7。OpenBible：只有一个点。'
+  coord_note: '凯尔贝特·雅农的点，就是《洞悉圣经》给的地点。'
+  checked_on: '2026-11-25'
+  status: pending

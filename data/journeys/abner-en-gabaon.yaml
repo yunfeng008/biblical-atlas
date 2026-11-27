@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
+  zh:
+    text: '约公元前1077–1075年（叙事时间：伊施波设在位的两年）'
 companions: []
 summary: Abner lleva a los siervos de Is-Bóset de Mahanaim a Gabaón. Vencido junto al estanque, mata a Asahel, pide a Joab
   que pare en la colina de Amá y vuelve de noche por el Arabá y el Jordán.
@@ -42,6 +44,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设在位的两年）'
   note: Capital de Is-Bóset, al otro lado del Jordán.
   reason: '2Sa 2:8, 12: Abner había llevado a Is-Bóset a Mahanaim, y de allí sale hacia Gabaón. Fecha: la del suceso combate-junto-al-estanque-de-gabaon.'
   sources:
@@ -53,6 +57,9 @@ stops:
   - it-is-boset
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '伊施波设的京城，在约旦河对岸。'
+    reason: '撒下2:8、12：押尼珥曾把伊施波设带到玛哈念，又从那里出发去基遍。日期见“基遍池边的战斗”事件。'
 - order: 2
   place: gabaon
   reference: 2Sa 2:12-23
@@ -64,6 +71,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设在位的两年）'
   note: Junto al estanque, en el sitio llamado Helcat-Hazurim. Allí mata a Asahel.
   reason: '2Sa 2:13-23: los dos bandos se encuentran en el estanque de Gabaón. Fecha: la del suceso combate-junto-al-estanque-de-gabaon.'
   sources:
@@ -73,6 +82,9 @@ stops:
   - it-is-boset
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在池边，在叫希利甲哈素林的地方。他在那里杀了亚撒黑。'
+    reason: '撒下2:13-23：双方在基遍的池边相遇。日期见“基遍池边的战斗”事件。'
 - order: 3
   place: colina-de-ama
   reference: 2Sa 2:24-28
@@ -84,6 +96,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设在位的两年）'
   note: Frente a Guíah, camino del desierto de Gabaón. Joab deja de perseguirlo.
   reason: '2Sa 2:24-28: al ponerse el sol llegan a la colina de Amá, y Abner pide a Joab que pare. Fecha: la del suceso abner-pide-a-joab-que-deje-de-perseguirlo.'
   sources:
@@ -94,6 +108,9 @@ stops:
   - it-is-boset
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在基亚对面，往基遍旷野的路上。约押停止追赶他。'
+    reason: '撒下2:24-28：日落时他们到了亚玛山，押尼珥求约押停手。日期见“押尼珥求约押停止追赶”事件。'
 - order: 4
   place: araba
   reference: 2Sa 2:29
@@ -105,6 +122,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设在位的两年）'
   note: Caminan toda la noche.
   reason: '2Sa 2:29: Abner y sus hombres marchan de noche por el Arabá. Fecha: la del suceso abner-vuelve-a-mahanaim.'
   sources:
@@ -114,6 +133,9 @@ stops:
   - it-is-boset
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们走了一整夜。'
+    reason: '撒下2:29：押尼珥和他的人夜间走过亚拉巴。日期见“押尼珥回到玛哈念”事件。'
 - order: 5
   place: rio-jordan
   reference: 2Sa 2:29
@@ -125,6 +147,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设在位的两年）'
   note: null
   reason: '2Sa 2:29: cruzan el Jordán. Fecha: la del suceso abner-vuelve-a-mahanaim.'
   sources:
@@ -134,6 +158,8 @@ stops:
   - it-is-boset
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒下2:29：他们渡过约旦河。日期见“押尼珥回到玛哈念”事件。'
 - order: 6
   place: mahanaim
   reference: 2Sa 2:29
@@ -145,6 +171,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设在位的两年）'
   note: Llegan tras pasar por el barranco (quizás Bitrón, según la nota).
   reason: '2Sa 2:29: recorren el barranco y llegan a Mahanaim; Perspicacia «Abner», párr. 5. Fecha: la del suceso abner-vuelve-a-mahanaim.'
   sources:
@@ -155,3 +183,12 @@ stops:
   - it-is-boset
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '走过山谷（按注释，可能是比伦）后到达。'
+    reason: '撒下2:29：他们走过山谷，到了玛哈念；《洞悉圣经》“押尼珥”条第5段。日期见“押尼珥回到玛哈念”事件。'
+zh:
+  name: '押尼珥从玛哈念到基遍'
+  summary: '押尼珥带着伊施波设的仆人从玛哈念到基遍。在池边战败后，他杀了亚撒黑，在亚玛山上求约押停手，又在夜间经亚拉巴和约旦河回去。'
+  reason: '撒下2:12-29记述了去程和回程。《洞悉圣经》“押尼珥”条第4、5段算出回程超过80公里。发生在伊施波设在位的两年，约公元前1077–1075年。'
+  checked_on: '2026-11-25'
+  status: pending

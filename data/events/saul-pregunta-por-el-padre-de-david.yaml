@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David ya ha nacido y Saúl aún reina)'
+  zh:
+    text: 公元前1107–1078年之间（叙事时间：大卫已经出生，扫罗仍在位）
 narrative_order:
   series: 1-samuel
   order: 17055
@@ -38,8 +40,21 @@ links:
 - title: 1 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记上 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/17/
 - title: 'Perspicacia: «David»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/David/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“大卫”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E5%8D%AB/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 扫罗问押尼珥大卫是谁的儿子
+  summary: 大卫出战歌利亚时，扫罗问押尼珥这少年是谁的儿子。得胜后，押尼珥把大卫带到王面前，他手里拿着非利士人的头，大卫说他是耶西的儿子。
+  reason: 与这场以他获胜告终的战斗同一时期（1107–1078年；研究3和《洞悉圣经》“亚西加”）。《洞悉圣经》“大卫”第11段：梵蒂冈抄本1209的七十士译本删去17:55–18:5，但有证据支持马所拉文本。
+  checked_on: '2026-11-25'
+  status: pending

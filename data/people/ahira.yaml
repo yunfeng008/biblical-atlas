@@ -3,6 +3,8 @@ id: ahira
 name: Ahirá
 names:
 - name: Ahirá
+  zh:
+    name: 亚希拉
 perspicacia: '1200000163'
 summary: Hijo de Enán y jefe de la tribu de Neftalí durante la marcha por el desierto. Ayudó a contar a Israel y mandaba las
   tropas de su tribu, al norte del tabernáculo.
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Ahirá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahir%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E6%8B%89/
 relations:
 - type: kin
   person: enan
@@ -31,6 +36,8 @@ relations:
   reason: Nú 1:15 y 2:29 lo llaman hijo de Enán.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:15和2:29称他为以南的儿子。
 - type: accompanies
   person: moises
   word: companion
@@ -40,6 +47,8 @@ relations:
   reason: 'Nú 1:4, 15, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、15、44：他是与摩西、亚伦一起登记以色列人的十二位首领之一。
 - type: accompanies
   person: aaron
   word: companion
@@ -49,5 +58,14 @@ relations:
   reason: 'Nú 1:4, 15, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、15、44：他是与摩西、亚伦一起登记以色列人的十二位首领之一。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 亚希拉
+  reason: 《洞悉圣经》“亚希拉”；民1:15、16；2:29。
+  summary: 以南的儿子，旷野行进期间拿弗他利支派的首领。他协助数点以色列人，率领本支派的军队，在会幕北边安营。
+  checked_on: '2026-11-27'
+  status: pending

@@ -15,16 +15,22 @@ date:
   text: c. 65 e.c.
 recipients:
   text: '«Los llamados»: todos los cristianos; una carta para circular.'
+  zh:
+    text: '“蒙召的人”：全体基督徒；这是一封供传阅的信。'
 context_origin:
   summary: Judas no nombra el sitio de Cestio Galo a Jerusalén (66) y parece citar 2 Pedro, así que escribe hacia
     65, probablemente desde Palestina.
   sources:
   - it-judas-carta
+  zh:
+    summary: '犹大没有提到塞斯提乌斯·加卢斯在66年围攻耶路撒冷的事，而且看来引用了彼得后书，所以他约在65年写信，很可能是在巴勒斯坦。'
 context_destination:
   summary: Hombres inmorales se habían metido en la congregación. Judas pide luchar por la fe y recuerda juicios
     pasados de Dios.
   sources:
   - it-judas-carta
+  zh:
+    summary: '不道德的人混进了会众。犹大请人竭力为信仰争战，并提醒人记住上帝以往的审判。'
 reason: La Tabla da «Israel (?)» y c. 65; Perspicacia «Judas, Carta de» (párr. 1, 2 y 4).
 note: 'El lugar no es seguro: la Tabla pone «Israel (?)», «Toda Escritura», «Palestina (?)», y Perspicacia, probablemente
   Palestina. La Atalaya de 2008 dice Palestina sin duda, pero la Tabla, más reciente, mantiene la duda.'
@@ -39,19 +45,35 @@ links:
 - title: 'Perspicacia: «Judas, Carta de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Judas-Carta-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹大书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7%E4%B9%A6/'
 - title: Judas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/judas/1/
   type: bible
+  zh:
+    title: '犹大书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%8A%B9%E5%A4%A7%E4%B9%A6/1/'
 history:
 - date: '2026-10-14'
   change: 'El lugar pasa de ninguno a israel, con duda: la nota decía que no había ficha para esa región y ya existe. La Tabla
     da «Israel (?)» y «Toda Escritura», libro 65, «Palestina (?)».'
   source: si-judas
+  zh:
+    change: '地点从没有改为以色列，带疑问：注释曾说没有这个地区的资料卡，现在有了。圣经卷目给出“以色列（？）”，《圣经全部是受上帝感示的，都是有益的》第65卷给出“巴勒斯坦（？）”。'
 - date: '2026-10-14'
   change: 'La nota ya no dice que falte una ficha para la región: existe israel, y la carta la lleva con la duda de la Tabla,
     más reciente que La Atalaya de 2008.'
   source: si-judas
+  zh:
+    change: '注释不再说缺少这个地区的资料卡：已经有了以色列的资料卡，这封信按更新的圣经卷目带疑问地归到那里，圣经卷目比2008年的《守望台》更新。'
 checked_on: '2026-10-14'
 status: verified
 people:
 - santiago-hermano-de-jesus
+zh:
+  book: '犹大书'
+  reason: '圣经卷目给出“以色列（？）”和约65年；《洞悉圣经》“犹大书”（第1、2、4段）。'
+  note: '地点不确定：圣经卷目写“以色列（？）”，《圣经全部是受上帝感示的，都是有益的》写“巴勒斯坦（？）”，《洞悉圣经》写很可能是巴勒斯坦。2008年的《守望台》毫不怀疑地说巴勒斯坦，但更新的圣经卷目仍保留疑问。'
+  checked_on: '2026-11-25'
+  status: pending

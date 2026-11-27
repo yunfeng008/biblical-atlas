@@ -3,6 +3,8 @@ id: sua-suegro-de-juda
 name: Súa
 names:
 - name: Súa
+  zh:
+    name: 书亚
 perspicacia: 1200004087#1
 disambiguation: El cananeo suegro de Judá; no la mujer aserita del mismo nombre, hija de Héber.
 summary: Cananeo cuya hija se casó con Judá. Fue abuelo de Er, Onán y Selá.
@@ -15,7 +17,18 @@ links:
 - title: 'Perspicacia: «Súa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“书雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%A6%E9%9B%85/
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - sua-hija-de-heber
+
+zh:
+  disambiguation: 迦南人书亚，犹大的岳父，不是同名的亚设女子（希百的女儿）。
+  name: 书亚
+  reason: 《洞悉圣经》“书亚”第1条；创38:2、12。
+  summary: 迦南人，他的女儿嫁给了犹大。他是珥、俄南和示拉的祖父。
+  checked_on: '2026-11-27'
+  status: pending

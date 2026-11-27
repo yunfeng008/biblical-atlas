@@ -3,6 +3,8 @@ id: jerahmeel-hijo-de-hezron
 name: Jerahmeel
 names:
 - name: Jerahmeel
+  zh:
+    name: 耶拉篾
 perspicacia: 1200002416#1
 summary: Primogénito de Hezrón, de la tribu de Judá, y hermano de Ram y de Caleb. Tuvo hijos con dos esposas, una de ellas
   Atará. Parte de su familia vivió en el sur de Judá.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jerahmeel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerahmeel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶拉篾”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%8B%89%E7%AF%BE/
 relations:
 - type: kin
   person: hezron-hijo-de-perez
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 2:9, 25: primer hijo de Hezrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:9、25：希斯伦的长子。
 - type: kin
   person: ram-hijo-de-hezron
   word: brother
@@ -33,6 +40,8 @@ relations:
   reason: '1Cr 2:9 nombra a los tres hijos de Hezrón: Jerahmeel, Ram y Kelubái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:9列出希斯伦的三个儿子：耶拉篾、兰和迦勒。
 - type: kin
   person: caleb-hijo-de-hezron
   word: brother
@@ -42,6 +51,8 @@ relations:
   reason: '1Cr 2:9 y 2:42: Caleb, el hermano de Jerahmeel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:9和2:42：迦勒是耶拉篾的兄弟。
 - type: kin
   person: atara
   word: wife
@@ -51,9 +62,19 @@ relations:
   reason: '1Cr 2:26: Jerahmeel tuvo otra esposa, Atará.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:26：耶拉篾另有一个妻子亚他拉。
 checked_on: '2026-10-12'
 status: verified
 disambiguation: Jerahmeel, primogénito de Hezrón, de Judá; no el levita hijo de Quis.
 distinct_from:
 - jerahmeel-hijo-de-quis
 - jerahmeel-hijo-del-rey
+
+zh:
+  name: 耶拉篾
+  disambiguation: 耶拉篾是犹大人希斯伦的长子；他不是基士的儿子、利未人耶拉篾。
+  summary: 犹大支派希斯伦的长子，兰和迦勒的兄弟。他与两个妻子生了儿子，其中一个是亚他拉。他的一部分家族住在犹大南部。
+  reason: 《洞悉圣经》“耶拉篾”第1条；代上2:9、25-33、42。
+  checked_on: '2026-11-27'
+  status: pending

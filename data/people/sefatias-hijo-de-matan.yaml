@@ -3,6 +3,8 @@ id: sefatias-hijo-de-matan
 name: Sefatías
 names:
 - name: Sefatías
+  zh:
+    name: 示法提雅
 perspicacia: 1200004013#5
 disambiguation: El príncipe hijo de Matán que echó a Jeremías a la cisterna; no es Sefatías, hijo de David.
 distinct_from:
@@ -24,9 +26,15 @@ links:
 - title: 'Perspicacia: «Sefatías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sefat%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示法提雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%B3%95%E6%8F%90%E9%9B%85/
 - title: Jeremías 38 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/38/
   type: bible
+  zh:
+    title: 耶利米书 38（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/38/
 relations:
 - type: kin
   person: matan-padre-de-sefatias
@@ -38,6 +46,8 @@ relations:
   reason: Jer 38:1 lo llama Sefatías hijo de Matán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶38:1称他为玛坦的儿子示法提雅。
 - type: tie
   person: jeremias-profeta
   word: enemy
@@ -49,5 +59,15 @@ relations:
   reason: 'Jer 38:1-6: pide la muerte de Jeremías y lo echa a la cisterna; Perspicacia «Matán», núm. 2, lo llama su opositor.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶38:1-6：他要求处死耶利米，把耶利米丢进蓄水池；《洞悉圣经》“玛坦”第2条称他为耶利米的反对者。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 把耶利米丢进蓄水池的玛坦的儿子、首领示法提雅；不是大卫的儿子示法提雅。
+  name: 示法提雅
+  reason: 《洞悉圣经》“示法提雅”第5条；耶38:1-6。
+  summary: 犹大的首领，玛坦的儿子。他和基大利、犹甲、巴施户珥一起求西底家杀死耶利米，并把耶利米丢进玛基雅的蓄水池。
+  checked_on: '2026-11-27'
+  status: pending

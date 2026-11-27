@@ -4,10 +4,19 @@ name: Asia
 names:
 - name: Asia
   note: La provincia romana, no el continente.
+  zh:
+    name: '亚细亚'
+    note: '指罗马行省，不是亚洲大陆。'
 - name: provincia de Asia
   note: Forma de la Biblia de estudio de la Traducción del Nuevo Mundo (Hch 16:6; 19:10; 2Ti 1:15).
+  zh:
+    name: '亚细亚省'
+    note: '《新世界译本》学习版的说法（徒16:6；19:10；提后1:15）。'
 - name: distrito de Asia
   note: Forma que usa Perspicacia «Asia» (Hch 16:6; 19:10; 2Ti 1:15).
+  zh:
+    name: '亚细亚区'
+    note: '《洞悉圣经》“亚细亚”的说法（徒16:6；19:10；提后1:15）。'
 type: province
 lat: 38.4
 lon: 28.3
@@ -32,13 +41,28 @@ links:
 - title: 'Perspicacia: «Asia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚细亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%BB%86%E4%BA%9A/'
 - title: Hechos 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/19/
   type: bible
+  zh:
+    title: '使徒行传 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/19/'
 history:
 - date: '2026-10-13'
   change: Se añade «provincia de Asia», la forma de la Biblia de estudio en Hch 16:6, 19:10 y 2Ti 1:15. «Distrito de Asia»
     no es la de esa edición, sino la de Perspicacia.
   source: 2-timoteo-1
+  zh:
+    change: '补充了“亚细亚省”这个说法，是精读本圣经在徒16:6、19:10和提后1:15用的说法。“亚细亚区”不是那个版本的说法，而是《洞悉圣经》的说法。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '亚细亚'
+  summary: '小亚细亚西部的罗马行省，自奥古斯都起首府在以弗所。第二次旅程中，圣灵阻止保罗在那里传道；第三次旅程中，话语传遍了整个行省。'
+  reason: '《洞悉圣经》“亚细亚”（第1至5段）；徒16:6和19:10。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '该行省的代表点。'
+  checked_on: '2026-11-25'
+  status: pending

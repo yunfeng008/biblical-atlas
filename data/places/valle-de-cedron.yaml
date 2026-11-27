@@ -3,9 +3,14 @@ id: valle-de-cedron
 name: Valle de Cedrón
 names:
 - name: Valle de Cedrón
+  zh:
+    name: '汲沦谷'
 - name: Nahal Qidron
   modern: true
   note: Nombre actual.
+  zh:
+    name: '纳哈尔基德隆'
+    note: '如今的名字。'
 type: valley
 lat: 31.780278
 lon: 35.24
@@ -35,9 +40,23 @@ links:
 - title: 'Perspicacia: «Cedrón, Valle torrencial de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cedr%C3%B3n-Valle-torrencial-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“汲沦溪谷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B1%B2%E6%B2%A6%E6%BA%AA%E8%B0%B7/'
 - title: Juan 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/18/
   type: bible
+  zh:
+    title: '约翰福音 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/18/'
 search: Valle de Cedrón
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '汲沦谷'
+  summary: '深谷，几乎总是干的，把耶路撒冷和橄榄山分开。耶稣在14日尼散月那天夜里和使徒一起过了这条谷，去客西马尼。'
+  reason: '《洞悉圣经》“汲沦溪谷”（第2和第4段）和约18:1的学习注释。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '这个山谷的代表点。它离毕士大池0.4公里，因为据《洞悉圣经》，山谷沿耶路撒冷东面延伸，池子在圣殿范围以北。'
+  search: '汲沦谷'
+  checked_on: '2026-11-25'
+  status: pending

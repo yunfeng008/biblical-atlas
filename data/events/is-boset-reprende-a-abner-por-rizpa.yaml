@@ -11,6 +11,9 @@ date:
   text: 'c. 1077-1075 a.e.c. (tiempo narrativo: en los dos años de reinado de Is-Bóset)'
   note: «David», párr. 20, e «Is-bóset», párr. 3, ponen la muerte de Is-Bóset unos dos años después de 1077; «Hebrón», núm.
     3, párr. 5, pone el paso de Abner a David hacia el final del reinado en Hebrón (1070).
+  zh:
+    text: '约公元前1077–1075年（叙事时间：伊施波设作王的两年期间）'
+    note: '“大卫”第20段和“伊施波设”第3段说，伊施波设死于公元前1077年之后约两年；“希伯仑”第3条第5段说，押尼珥投奔大卫是在他在希伯仑作王快结束的时候（公元前1070年）。'
 narrative_order:
   series: 2-samuel
   order: 3006
@@ -39,5 +42,15 @@ links:
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: '撒母耳记下 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/3/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '伊施波设为利斯巴的事责备押尼珥'
+  summary: '伊施波设指责押尼珥与扫罗的妾利斯巴同寝。押尼珥大怒，发誓要把王国从但到别是巴交给大卫；王害怕了，不再回答他。'
+  reason: '撒下3:6-11。玛哈念是伊施波设的首都（《洞悉圣经》“玛哈念”），但经文没有说这事发生在哪里。日期：《洞悉圣经》“大卫”和“伊施波设”；“希伯仑”会把日期推迟到约公元前1070年。'
+  checked_on: '2026-11-25'
+  status: pending

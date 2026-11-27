@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 628 a.e.c.
+  zh:
+    text: '公元前628年'
 places:
 - jerusalen
 summary: Tres meses en Jerusalén.
@@ -23,3 +25,10 @@ sources:
 search: Jehoacaz rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '约哈斯在犹大作王'
+  summary: '在耶路撒冷作王三个月。'
+  reason: '日期出自附表A6-B；本王在位到继任者登基为止。在位年数见王下23章。'
+  search: '约哈斯 王'
+  checked_on: '2026-11-27'
+  status: pending

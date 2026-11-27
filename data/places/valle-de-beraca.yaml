@@ -3,12 +3,20 @@ id: valle-de-beraca
 name: Valle de Beracá
 names:
 - name: Valle de Beracá
+  zh:
+    name: '比拉迦谷'
 - name: Llanura baja de Beracá
   note: Otra lectura que da la nota al pie de 2Cr 20:26; es el título que usa Perspicacia.
+  zh:
+    name: '比拉迦平原'
+    note: '代下20:26脚注给的另一种读法；也是《洞悉圣经》用的标题。'
 - name: Wadi el-ʽArrub
   modern: true
   note: Uadi con el que Perspicacia identifica la llanura, entre Belén y Hebrón; el cercano Khirbet Bereikut parece conservar
     el nombre.
+  zh:
+    name: '亚鲁卜干河谷'
+    note: '《洞悉圣经》认定这片平原的干河谷，在伯利恒和希伯仑之间；附近的贝雷库特废墟似乎保留了这个名字。'
 type: valley
 lat: 31.60894
 lon: 35.17164
@@ -28,8 +36,21 @@ links:
 - title: 'Perspicacia: «Beracá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Berac%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比拉迦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%89%E8%BF%A6/'
 - title: 2 Crónicas 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/20/
   type: bible
+  zh:
+    title: '历代志下 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/20/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '比拉迦谷'
+  summary: '犹大在伯利恒和希伯仑之间的山谷，连接山区和盐海边的旷野。约沙法在那里集合百姓，在胜过亚扪、摩押和西珥之后赞美耶和华。'
+  reason: '《洞悉圣经》“比拉迦”第2条；代下20:26及其脚注，解释了这个名字（“祝福”）。OpenBible 的坐标：我们只取这个点。'
+  coord_note: 'OpenBible 在亚鲁卜干河谷的点，是《洞悉圣经》认定这片山谷的地方，在伯利恒和希伯仑之间。'
+  checked_on: '2026-11-25'
+  status: pending

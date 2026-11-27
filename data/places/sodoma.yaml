@@ -3,6 +3,8 @@ id: sodoma
 name: Sodoma
 names:
 - name: Sodoma
+  zh:
+    name: '所多玛'
 type: city
 lat: null
 lon: null
@@ -27,6 +29,10 @@ candidates:
   note: 'Centro: punto de OpenBible para el valle de Sidim, al sur de la península de El-Lisan. Radio nuestro.'
   coord_source: openbible:a0aa664
   coord_url: https://www.openbible.info/geo/ancient/a0aa664/sodom
+  zh:
+    name: '死海南端以下（西订谷）'
+    reason: '《洞悉圣经》说，一般认为它在盐海最南端附近，西订谷被盐海淹没（“盐海”第7段；创14:3）。'
+    note: '中心：OpenBible 给西订谷的点，在利桑半岛以南。半径是我们定的。'
 - name: Uadis al este y sureste del mar Muerto
   geometry:
     type: zone
@@ -44,6 +50,10 @@ candidates:
   note: 'Centro: punto de Bab edh-Dhra en OpenBible; Perspicacia no nombra ese sitio. Radio nuestro.'
   coord_source: openbible:a0aa664
   coord_url: https://www.openbible.info/geo/ancient/a0aa664/sodom
+  zh:
+    name: '死海东面和东南面的干河谷'
+    reason: '别人把废墟认定在那些干河谷（“所多玛”第3段）。1996年的《守望台》和《警醒！》收录了东岸和利桑的发现，但没有肯定。'
+    note: '中心：OpenBible 的巴布德拉点；《洞悉圣经》没有提到那个地方。半径是我们定的。'
 summary: La más importante de las ciudades del Distrito, en el límite sureste de Canaán. Allí se estableció Lot, y Dios la
   destruyó con fuego y azufre. Su sitio exacto se discute.
 reason: Perspicacia «Sodoma» (párr. 3-7), «Mar Salado» (párr. 7) y «Gomorra» (párr. 3); Gé 13:10-12 y 19:24. El mapa de «El
@@ -62,11 +72,26 @@ links:
 - title: 'Perspicacia: «Sodoma»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sodoma/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“所多玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%80%E5%A4%9A%E7%8E%9B/'
 - title: 'Perspicacia: «Mar Salado»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mar-Salado/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“盐海”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%90%E6%B5%B7/'
 - title: Génesis 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/19/
   type: bible
+  zh:
+    title: '创世记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/19/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '所多玛'
+  summary: '平原诸城中最重要的一座，在迦南东南边界。罗得在那里定居，上帝用火和硫磺毁灭了它。它的确切位置有争议。'
+  reason: '《洞悉圣经》“所多玛”（第3–7段）、“盐海”（第7段）和“蛾摩拉”（第3段）；创13:10-12和19:24。《族长时代的世界》地图用问号标出它。'
+  checked_on: '2026-11-25'
+  status: pending

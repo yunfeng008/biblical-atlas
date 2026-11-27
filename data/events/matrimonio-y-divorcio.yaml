@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Principios de 33 e.c., antes de la llegada a Betania
+  zh:
+    text: '公元33年初，来到伯大尼之前'
 places:
 - perea
 people:
@@ -38,3 +40,11 @@ narrative_order:
 search: Enseña sobre el matrimonio y el divorcio
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '关于婚姻和离婚的教导'
+  summary: '耶稣离开加利利，到了约旦河对岸。法利赛人问起离婚的事，他提醒他们，上帝把男人和女人配合在一起了。'
+  reason: '附录A7-F给出次序；太19:1的学习注释把那个地区定在比利亚（《耶稣》第95章）。年份：《洞悉圣经》“拉撒路”（第7段）把复活定在33年初，附录A7-G把33年尼散月8日定在伯大尼。'
+  search: '婚姻和离婚的教导'
+  checked_on: '2026-11-25'
+  status: pending

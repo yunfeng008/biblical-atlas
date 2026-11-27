@@ -2,6 +2,8 @@
 id: nehemias-hace-respetar-el-sabado
 title: Nehemías hace respetar el sábado en Jerusalén
 date:
+  zh:
+    text: '公元前443年之后不久'
   from: -442
   to: -442
   precision: year
@@ -28,3 +30,10 @@ sources:
 - it-jerusalen
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '尼希米在耶路撒冷强制遵守安息日'
+  summary: '尼希米见有人在安息日踹葡萄、驮运驴子，推罗人在耶路撒冷卖鱼，就斥责贵族，吩咐天黑时关闭城门，并警告在城墙外露宿的商人。'
+  reason: '尼13:15-22；《洞悉圣经》「尼希米」第3条记载这些措施是在他回来后采取的，「耶路撒冷」条将其定在公元前443年之后不久。顺序113015。'
+  checked_on: '2026-11-25'
+  status: pending

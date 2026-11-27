@@ -4,6 +4,9 @@ name: Queriyot
 names:
 - name: Queriyot
   note: Quiere decir «ciudades»; según Perspicacia, quizá la formaban varios núcleos menores.
+  zh:
+    name: '基略'
+    note: '意思是“众城”；据《洞悉圣经》，它可能由几个较小聚落组成。'
 type: city
 lat: null
 lon: null
@@ -26,6 +29,10 @@ candidates:
   note: Punto de OpenBible para Ar (Khirbet al Balua); solo tomamos el punto.
   coord_source: openbible:a38ad07
   coord_url: https://www.openbible.info/geo/ancient/a38ad07/ar
+  zh:
+    name: '亚珥，亚嫩以南'
+    reason: '《洞悉圣经》“基列亭”认为有一种支持此看法的依据：亚珥和基列亭都很重要，且在摩押城市名录中从未同时出现。'
+    note: 'OpenBible为亚珥（基尔贝特巴卢阿）的点；仅取该点。'
 - name: Saliyá, al ESE de Dibón y al norte del Arnón
   geometry:
     type: zone
@@ -41,6 +48,10 @@ candidates:
   note: 'Centro: 16 km con rumbo 112,5° desde el punto de OpenBible para Dibón (31,5022 N; 35,7766 E), que da 31.4472 N; 35.9323
     E. El radio de 5 km es nuestro.'
   coord_source: calculation
+  zh:
+    name: '底本东南偏东、亚嫩河北的撒利雅'
+    reason: '《洞悉圣经》“基列亭”：一些学者将其定在底本东偏东南约16公里处的萨利耶。'
+    note: '圆心：从OpenBible底本点（北纬31.5022；东经35.7766）沿112.5°方向16公里处，即北纬31.4472；东经35.9323。5公里半径是我们定的。'
 summary: Ciudad de Moab con torres fortificadas, que según la Piedra Moabita tenía un santuario de Kemós. Amós anunció que
   el fuego las consumiría. No se sabe dónde estaba exactamente.
 reason: Perspicacia «Queriyot»; Am 2:2; Jer 48:24. Los dos sitios solo se proponen como posibles.
@@ -55,8 +66,22 @@ links:
 - title: 'Perspicacia: «Queriyot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Queriyot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“加略”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E7%95%A5/'
 - title: Amós 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/2/
   type: bible
+  zh:
+    title: '阿摩司书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/2/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基略'
+  summary: '摩押的一座城，有设防的城楼，据米沙石碑记载，那里有基抹的圣所。阿摩司宣告火要吞灭它。确切位置不详。'
+  reason: '《洞悉圣经》“基列亭”；摩2:2；耶48:24。这两个地点都只是被列为可能位置。'
+  not_claimed:
+  - '肯定是亚珥：《洞悉圣经》说其确切位置不详。'
+  checked_on: '2026-11-27'
+  status: pending

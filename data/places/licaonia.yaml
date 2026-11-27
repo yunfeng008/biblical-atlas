@@ -3,6 +3,8 @@ id: licaonia
 name: Licaonia
 names:
 - name: Licaonia
+  zh:
+    name: '吕高尼'
 type: region
 lat: 38.0
 lon: 33.0
@@ -21,8 +23,21 @@ links:
 - title: 'Perspicacia: «Licaonia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Licaonia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利考尼亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E8%80%83%E5%B0%BC%E4%BA%9A/'
 - title: Hechos 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/14/
   type: bible
+  zh:
+    title: '使徒行传 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/14/'
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '吕高尼'
+  summary: '小亚细亚干燥的平原，在加拉太行省南部，那里说吕高尼语。路司得和特庇就在那里，保罗在头两次旅程中到访过。'
+  reason: '《洞悉圣经》“利考尼亚”；徒14:6-11；16:1。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '该地区的代表点，据 OpenBible；不是一座城市。'
+  checked_on: '2026-11-25'
+  status: pending

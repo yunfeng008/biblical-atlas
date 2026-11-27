@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: acabado el reparto desde Siló y en vida de Josué)'
+  zh:
+    text: '公元前1467年至公元前1450年之间（叙事时间：从示罗分地完成，约书亚还在世）'
 narrative_order:
   series: josue
   order: 22013
@@ -32,5 +34,15 @@ links:
 - title: Josué 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/22/
   type: bible
+  zh:
+    title: '约书亚记 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/22/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '非尼哈为祭坛的事质问东边的支派'
+  summary: '非尼哈和十个首领，每支派一个，来到基列，控告东边的人背叛，想起毗珥的事和亚干的事。他们发誓说，祭坛只是证明他们敬拜耶和华，非尼哈就满意了。'
+  reason: '书22:13-31；《洞悉圣经》“非尼哈”第1条：他领导了调查；“基列”第4条：这里的基列是指约旦河东全部以色列人的领土。日期：全面征服之后（公元前1467年），约书亚去世之前，约公元前1450年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

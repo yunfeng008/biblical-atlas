@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 54-55 e.c. (tiempo narrativo: probablemente en el último año de Pablo en Éfeso)'
+  zh:
+    text: '约公元54–55年（叙事时间：可能在保罗在以弗所的最后一年）'
 narrative_order:
   series: 1-corintios
   order: 1011
@@ -37,8 +39,21 @@ links:
 - title: 1 Corintios 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-corintios/1/
   type: bible
+  zh:
+    title: '哥林多前书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E4%B9%A6/1/'
 - title: 'Perspicacia: «Corintios, Cartas a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Corintios-Cartas-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哥林多书信”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E6%9E%97%E5%A4%9A%E4%B9%A6%E4%BF%A1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '革来氏家的人告诉保罗哥林多的纷争'
+  summary: '保罗在以弗所时，革来氏家的人告诉他，哥林多的会众分党分派：有的说自己属保罗，有的说属亚波罗、属矶法或属基督。'
+  reason: '《洞悉圣经》“哥林多书信”认为，这次报告大概发生在保罗在以弗所的最后一年、写那封信（约55年）之前。研究3第26段：他52-53年冬天到达，55年离开。'
+  checked_on: '2026-11-25'
+  status: pending

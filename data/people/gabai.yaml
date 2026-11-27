@@ -3,8 +3,13 @@ id: gabai
 name: Gabái
 names:
 - name: Gabái
+  zh:
+    name: 迦拜
 - name: Gabai
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 迦拜
+    note: 《洞悉圣经》标题的拼法。
 perspicacia: '1200001580'
 summary: Uno de los jefes del distrito de Benjamín; su nombre está en la lista de los que vivían en Jerusalén en días de Nehemías.
 reason: Perspicacia «Gabai»; Ne 11:8.
@@ -15,6 +20,9 @@ links:
 - title: 'Perspicacia: «Gabai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gabai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦拜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E6%8B%9C/
 relations:
 - type: lived_in
   place: jerusalen
@@ -24,5 +32,14 @@ relations:
   reason: 'Ne 11:7, 8: en la lista de los benjamitas que vivían en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:7、8：他列在住在耶路撒冷的便雅悯人名单里。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 迦拜
+  reason: 《洞悉圣经》“迦拜”；尼11:8。
+  summary: 便雅悯地区的一位首领；他的名字列在尼希米时代住在耶路撒冷的人的名单里。
+  checked_on: '2026-11-27'
+  status: pending

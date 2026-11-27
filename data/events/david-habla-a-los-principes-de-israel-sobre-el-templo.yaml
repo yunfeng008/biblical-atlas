@@ -38,10 +38,22 @@ links:
 - title: 1 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: '历代志上 28（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/28/'
 history:
 - date: '2026-10-13'
   change: 'Sin after a salomon-rey: ya va tras 1Cr 22:6-19, que lo lleva. Repetido, cada uno volvía a cerrar el tramo en esa
     fecha y dejaba sin sitio al suceso anterior.'
   source: 1-cronicas-28
+  zh:
+    change: '去掉排在所罗门作王之后的次序：它已排在代上22:6–19之后，由那段经文衔接。重复出现时，每一个都把这段时间收尾在这个日期，让前面的事件没有位置。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '大卫向以色列的首领讲论圣殿'
+  summary: '大卫在耶路撒冷召集各支派的首领、军队的首领和王室产业的负责人。告诉他们耶和华没有让他建造圣殿，拣选了所罗门来建造；然后勉励儿子。'
+  reason: '代上28:1–10。《洞悉圣经》“所罗门”（“大卫劝勉所罗门”一节）把这次集会与29:1–22连在一起，那时百姓再次膏立所罗门，他已经在基训受过膏；研究3第4段：公元前1037年。'
+  checked_on: '2026-11-25'
+  status: 'pending'

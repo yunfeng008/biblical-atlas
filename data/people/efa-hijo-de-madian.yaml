@@ -3,6 +3,8 @@ id: efa-hijo-de-madian
 name: Efá
 names:
 - name: Efá
+  zh:
+    name: 以法
 perspicacia: 1200001382#1
 disambiguation: Efá hijo de Madián; no la concubina de Caleb ni el hijo de Jahdai.
 summary: Primer hijo de Madián, de la familia de Abrahán por Queturá. Parece que sus descendientes tenían muchos camellos.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Efá, II»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ef%C3%A1-II/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以法”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%B3%95/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: madian
@@ -30,8 +38,18 @@ relations:
   reason: Gé 25:4.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:4。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - efa-concubina-de-caleb
 - efa-hijo-de-jahdai
+
+zh:
+  disambiguation: 米甸的儿子以法；不是迦勒的妾，也不是雅代的儿子。
+  name: 以法
+  reason: 《洞悉圣经》“以法二”第1条；创25:4。
+  summary: 米甸的长子，出自亚伯拉罕和基土拉一家。他的后代看来有很多骆驼。
+  checked_on: '2026-11-27'
+  status: pending

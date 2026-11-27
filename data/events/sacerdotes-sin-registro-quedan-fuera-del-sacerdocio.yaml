@@ -2,6 +2,8 @@
 id: sacerdotes-sin-registro-quedan-fuera-del-sacerdocio
 title: Los sacerdotes sin registro quedan fuera del sacerdocio
 date:
+  zh:
+    text: '公元前538至537年之间（叙事时间：登记从巴比伦回归之人的时候）'
   from: -537
   to: -536
   precision: range
@@ -30,3 +32,10 @@ sources:
 - it-haqoz
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '没有族谱记录的祭司被排除在祭司职任之外'
+  summary: '哈巴雅、哈哥斯和巴西莱的子孙找不到自己的族谱记录。省长禁止他们担任祭司，也不许他们吃至圣之物，直到有祭司用乌陵和土明求问。'
+  reason: '拉2:61-63，在公元前537年回归的名单中（研究3）。《洞悉圣经》“提斯他他”：省长应是所罗巴伯。经文没有说明地点：没有人被定位。'
+  checked_on: '2026-11-25'
+  status: pending

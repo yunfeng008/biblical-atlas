@@ -3,6 +3,8 @@ id: ehud-descendiente-de-benjamin
 name: Ehúd
 names:
 - name: Ehúd
+  zh:
+    name: 以笏
 perspicacia: 1200001268#3
 disambiguation: Ehúd de 1Cr 8:6; no Ehúd hijo de Guerá, el juez que mató a Eglón, ni Ehúd hijo de Bilhán.
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Ehúd»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eh%C3%BAd/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以笏”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E7%AC%8F/
 relations:
 - type: kin
   person: benjamin-hijo-de-jacob
@@ -28,5 +33,15 @@ relations:
   reason: Perspicacia «Ehúd», núm. 3, lo cuenta entre los descendientes de Benjamín de 1Cr 8:1, 6.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以笏”第3条把他算在代上8:1、6的便雅悯后代当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 代上8:6的以笏；不是基拉的儿子以笏（杀死伊矶伦的士师），也不是比勒罕的儿子以笏。
+  name: 以笏
+  reason: 《洞悉圣经》“以笏”第3条；代上8:1、6。
+  summary: 代上8章名单中的便雅悯人。他的儿子们是迦巴家族的首领，被掳到玛拿哈。
+  checked_on: '2026-11-27'
+  status: pending

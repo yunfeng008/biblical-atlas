@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 778 y 746 a.e.c. (tiempo narrativo: antes de que Asiria tomara Damasco en días de Acaz)'
+  zh:
+    text: 公元前778–746年（叙事时间：亚述在亚哈斯的日子攻取大马士革之前）
 narrative_order:
   series: isaias
   order: 17001
@@ -36,8 +38,21 @@ links:
 - title: Isaías 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/17/
   type: bible
+  zh:
+    title: 以赛亚书 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/17/
 - title: 'Perspicacia: «Isaías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isa%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以赛亚书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 以赛亚预言大马士革和以法莲要倾覆
+  summary: 以赛亚宣告，大马士革终要成为废墟，不再是国；她的盟友以法莲要失去坚固城，像被拾过的田地一样。只有少数人会仰望他们的创造者。
+  reason: 赛17章没有给日期。以赛亚约在公元前778年开始传道（研究3），亚述在亚哈斯作王的时候攻取大马士革，亚哈斯死于公元前746年（《洞悉圣经》“以赛亚书”第4和7段；“大马士革”审判一节）。
+  checked_on: '2026-11-25'
+  status: pending

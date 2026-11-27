@@ -11,6 +11,9 @@ date:
   text: 'c. 1473 a.e.c. (tiempo narrativo: en las llanuras de Moab, tras vencer a Sehón y a Og)'
   note: 'Límites: la victoria sobre Og, hacia 1473 a.e.c. (Perspicacia «Basán», párr. 5), y el final de Números en las llanuras
     de Moab, en 1473 (estudio 3), antes de los discursos de Dt 1:3.'
+  zh:
+    text: '约公元前1473年（叙事时间：在摩押平原，战胜西宏和噩之后）'
+    note: '界限：战胜噩，约公元前1473年（《洞悉圣经》“巴珊”第5段）；民数记在摩押平原结束，公元前1473年（研究3），在申1:3的讲话之前。'
 narrative_order:
   series: numeros
   order: 33050
@@ -34,5 +37,15 @@ links:
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华吩咐赶走迦南的居民'
+  summary: '在摩押平原，耶和华吩咐以色列人赶走迦南的居民，毁掉他们的偶像和邱坛，抽签分配土地。留下的人会折磨他们。'
+  reason: '研究3：摩西在公元前1473年在摩押平原写完了民数记。《洞悉圣经》“民数记”把这个命令算在为应许之地的生活所作的安排当中。'
+  checked_on: '2026-11-25'
+  status: pending

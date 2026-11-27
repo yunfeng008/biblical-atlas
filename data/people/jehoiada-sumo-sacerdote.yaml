@@ -3,6 +3,8 @@ id: jehoiada-sumo-sacerdote
 name: Jehoiadá
 names:
 - name: Jehoiadá
+  zh:
+    name: 耶何耶大
 perspicacia: 1200002376#3
 disambiguation: El sumo sacerdote que coronó a Jehoás y derrocó a Atalía; no es Jehoiadá, el padre de Benaya, de tiempos de
   David.
@@ -18,6 +20,8 @@ date:
   type: narrative
   chronology: tnm
   text: '913-858 a.e.c. (tiempo narrativo: sumo sacerdote en los reinados de Jehoram, Ocozías, Atalía y Jehoás de Judá)'
+  zh:
+    text: 公元前913–858年（叙事时间：犹大王约兰、亚哈谢、亚他利雅和约阿施在位期间任大祭司）
 summary: Sumo sacerdote casado con Jehoseba, hija del rey Jehoram. Coronó al niño Jehoás, hizo ejecutar a Atalía, renovó el
   pacto con Jehová y dirigió la reparación del templo. Murió a los 130 años y lo enterraron con los reyes.
 reason: Perspicacia «Jehoiadá», núm. 3; 2Re 11:4-20 y 12:2, 7-10; 2Cr 23 y 24:2-22. Los límites de la fecha son el reinado
@@ -34,12 +38,21 @@ links:
 - title: 'Perspicacia: «Jehoiadá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehoiad%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶何耶大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E8%80%B6%E5%A4%A7/
 - title: 2 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/11/
   type: bible
+  zh:
+    title: 列王纪下 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/11/
 - title: 2 Reyes 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/12/
   type: bible
+  zh:
+    title: 列王纪下 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/12/
 relations:
 - type: kin
   person: jehoseba
@@ -52,6 +65,8 @@ relations:
     Perspicacia «Jehoseba».
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 代下22:11称她为祭司耶何耶大的妻子；王下11:2、3记载她把约阿施藏在耶和华的殿里。《洞悉圣经》“约示巴”。
 - type: holds_office
   place: jerusalen
   office: high_priest
@@ -66,6 +81,8 @@ relations:
     sumo sacerdote. Servía en la casa de Jehová, en Jerusalén.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下11:9和12:7称他为祭司，12:10提到大祭司；《洞悉圣经》“耶何耶大”第3条认为他是大祭司。他在耶路撒冷耶和华的殿里供职。
 - type: tie
   person: azarias-hijo-de-jeroham
   word: ally
@@ -75,6 +92,8 @@ relations:
   reason: '2Cr 23:1: Jehoiadá pactó con los jefes de cien, entre ellos Azarías hijo de Jeroham, para coronar a Jehoás.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下23:1：耶何耶大和百夫长立约，拥立约阿施为王，亚撒利雅（耶罗罕的儿子）也在其中。
 - type: tie
   person: ismael-hijo-de-jehohanan
   word: ally
@@ -84,6 +103,8 @@ relations:
   reason: '2Cr 23:1: Jehoiadá pactó con los jefes de cien, entre ellos Ismael hijo de Jehohanán, para coronar a Jehoás.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下23:1：耶何耶大和百夫长立约，拥立约阿施为王，以实玛利（耶何哈南的儿子）也在其中。
 - type: tie
   person: azarias-hijo-de-obed
   word: ally
@@ -93,6 +114,8 @@ relations:
   reason: '2Cr 23:1: Jehoiadá pactó con los jefes de cien, entre ellos Azarías hijo de Obed, para coronar a Jehoás.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下23:1：耶何耶大和百夫长立约，拥立约阿施为王，亚撒利雅（俄别的儿子）也在其中。
 - type: tie
   person: maaseya-hijo-de-adaya
   word: ally
@@ -102,6 +125,8 @@ relations:
   reason: '2Cr 23:1: Jehoiadá pactó con los jefes de cien, entre ellos Maaseya hijo de Adaya, para coronar a Jehoás.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下23:1：耶何耶大和百夫长立约，拥立约阿施为王，玛西雅（亚大雅的儿子）也在其中。
 - type: tie
   person: elisafat
   word: ally
@@ -111,6 +136,8 @@ relations:
   reason: '2Cr 23:1: Jehoiadá pactó con los jefes de cien, entre ellos Elisafat hijo de Zicrí, para coronar a Jehoás.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下23:1：耶何耶大和百夫长立约，拥立约阿施为王，以利沙法（细基利的儿子）也在其中。
 - type: died_in
   place: jerusalen
   inferred: true
@@ -121,12 +148,26 @@ relations:
     dice dónde murió; se deduce del entierro, como en Reyes.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下24:15、16：他活到一百三十岁，葬在大卫城，也就是耶路撒冷。经文没有说他死在哪里；按列王纪的做法，从葬地推断。
 history:
 - date: '2026-10-13'
   change: El resumen no contaba su muerte a los 130 años ni su entierro con los reyes (2Cr 24:15, 16).
   source: 2-cronicas-24
+  zh:
+    change: 摘要原来没有提到他活到一百三十岁、葬在王陵（代下24:15、16）。
 - date: '2026-10-13'
   change: La razón añade los capítulos de 2 Crónicas que cuentan su obra y su muerte.
   source: 2-cronicas-24
+  zh:
+    change: 理由补上了记载他的事迹和去世的历代志下各章。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶何耶大
+  disambiguation: 给约阿施加冕、推翻亚他利雅的大祭司；不是大卫时代比拿雅的父亲耶何耶大。
+  summary: 大祭司，娶了约兰王的女儿约示巴为妻。他给孩子约阿施加冕，处死了亚他利雅，与耶和华重新立约，督修圣殿。他活到一百三十岁，葬在王陵。
+  reason: 《洞悉圣经》“耶何耶大”第3条；王下11:4-20和12:2、7-10；代下23章和24:2-22。日期的起止是犹大王约兰的统治（自公元前913年起）和约阿施的统治（至公元前858年），按附录A6-A。
+  checked_on: '2026-11-27'
+  status: pending

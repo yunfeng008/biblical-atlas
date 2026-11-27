@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 609 y 607 a.e.c. (tiempo narrativo: durante el último sitio de Jerusalén)'
+  zh:
+    text: '公元前609至607年间（叙事时间：耶路撒冷最后一次被围期间）'
 places:
 - ammon
 - raba
@@ -46,8 +48,21 @@ links:
 - title: Ezequiel 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/25/
   type: bible
+  zh:
+    title: '以西结书 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/25/'
 - title: 'Perspicacia: «Ezequiel, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以西结书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '以西结宣布对亚扪、摩押、以东和非利士的惩罚'
+  summary: '耶和华吩咐以西结向犹大的四个邻国说预言，它们曾因犹大的毁灭而欢喜：亚扪和摩押要归给东方人，以东要荒凉，非利士人要受他的报复。'
+  reason: '结25章没有给日期和地点，所以没有人被定位。2007年《守望台》把这些信息放在围城开始时，公元前609年12月；耶路撒冷在公元前607年陷落。没有叙事次序：没有自己的日期。'
+  checked_on: '2026-11-25'
+  status: pending

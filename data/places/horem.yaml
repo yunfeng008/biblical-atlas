@@ -3,6 +3,8 @@ id: horem
 name: Horem
 names:
 - name: Horem
+  zh:
+    name: '何琏'
 type: city
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   reason: Jos 19:38 la cuenta entre las ciudades fortificadas de Neftalí; Perspicacia no sabe dónde estaba.
   coord_source: calculation
   note: 'La misma zona calculada de la ficha de Neftalí: punto medio entre el mar de Galilea y Quedes de OpenBible.'
+  zh:
+    name: '拿弗他利境内'
+    reason: '书19:38把它列在拿弗他利的设防城市当中；《洞悉圣经》不知道它在哪里。'
+    note: '和拿弗他利条目算出来的同一个区域：加利利海和基低斯两点的中点，都是 OpenBible 的点。'
 summary: Ciudad fortificada de Neftalí de lugar desconocido.
 reason: Perspicacia «Horem»; Jos 19:38. Zona calculada por nosotros.
 sources:
@@ -36,8 +42,20 @@ links:
 - title: 'Perspicacia: «Horem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Horem/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“何琏”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E7%90%8F/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '何琏'
+  summary: '拿弗他利的一座设防城市，位置不知道。'
+  reason: '《洞悉圣经》“何琏”；书19:38。我们算出来的区域。'
+  checked_on: '2026-11-25'
+  status: pending

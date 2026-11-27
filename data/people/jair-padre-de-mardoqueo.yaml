@@ -3,6 +3,8 @@ id: jair-padre-de-mardoqueo
 name: Jaír
 names:
 - name: Jaír
+  zh:
+    name: 睚珥
 perspicacia: 1200002305#3
 disambiguation: Jaír, padre de Mardoqueo (Perspicacia «Jaír», núm. 3); no el que tomó Havot-Jaír, ni el juez galaadita, ni
   el padre de Elhanán.
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Jaír»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ja%C3%ADr/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“崖珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B4%96%E7%8F%A5/
 relations:
 - type: kin
   person: benjamin-hijo-de-jacob
@@ -30,6 +35,8 @@ relations:
   reason: Perspicacia «Jaír», núm. 3, lo hace benjaminita (Est 2:5).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“睚珥”第3条说他是便雅悯人（斯2:5）。
 - type: kin
   person: abihail-padre-de-ester
   word: brother
@@ -39,5 +46,15 @@ relations:
   reason: La nota de Est 2:7 hace a Ester hija del hermano del padre de Mardoqueo, y Est 2:15 da a Abihail como padre de ella.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯2:7的注释说以斯帖是末底改父亲的兄弟的女儿，斯2:15说亚比孩是她的父亲。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 末底改的父亲睚珥（《洞悉圣经》“睚珥”第3条）；不是夺取哈倭特睚珥的睚珥，也不是基列的士师，也不是伊勒哈难的父亲。
+  name: 睚珥
+  reason: 《洞悉圣经》“睚珥”第3条；斯2:5。
+  summary: 便雅悯人，是末底改的父亲。据斯2:7的注释，他的兄弟亚比孩是以斯帖的父亲。
+  checked_on: '2026-11-27'
+  status: pending

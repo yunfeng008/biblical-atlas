@@ -3,6 +3,8 @@ id: datan
 name: Datán
 names:
 - name: Datán
+  zh:
+    name: 大坍
 perspicacia: '1200001127'
 summary: Hijo del rubenita Eliab y hermano de Abiram. Junto con Coré se rebeló en el desierto contra Moisés y Aarón, y la
   tierra se abrió bajo sus tiendas y se lo tragó con su casa.
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Datán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“大坦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E5%9D%A6/
 - title: Salmo 106 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/106/
   type: bible
+  zh:
+    title: 诗篇 106（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/106/
 relations:
 - type: kin
   person: abiram-hijo-de-eliab
@@ -34,6 +42,8 @@ relations:
   reason: 'Perspicacia «Datán» y «Abiram», núm. 1: ambos eran hijos del rubenita Eliab.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“大坍”和“亚比兰”第1条：两人都流便人以利押的儿子。
 - type: kin
   person: eliab-hijo-de-palu
   word: father
@@ -47,5 +57,14 @@ relations:
   reason: 'Nú 16:1, 12: Datán es hijo de Eliab.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民16:1、12：大坍是以利押的儿子。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 大坍
+  reason: 《洞悉圣经》“大坍”；诗106:16、17说地吞了他，因为他嫉妒摩西和亚伦。
+  summary: 流便人以利押的儿子，亚比兰的兄弟。他和可拉一起在旷野反抗摩西和亚伦，地在他们的帐棚下裂开，把他和他全家吞了下去。
+  checked_on: '2026-11-27'
+  status: pending

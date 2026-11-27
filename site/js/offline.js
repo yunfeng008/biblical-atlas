@@ -11,6 +11,7 @@
    - Al volver la red, y al volver a la pestaña (como mucho una vez cada diez minutos), busca una versión nueva. */
 'use strict';
 (() => {
+const BE = window.BE;
 if (location.protocol === 'file:' || !('serviceWorker' in navigator)) return;
 let on = location.protocol === 'https:';
 try { on ||= localStorage.getItem('biblical-atlas:sin-conexion') === '1'; } catch { /* sin almacenamiento */ }
@@ -37,9 +38,9 @@ function notice(worker) {
   box.id = 'nueva-version';
   box.className = 'nueva-version';
   box.setAttribute('role', 'status');
-  box.innerHTML = '<span>Hay una versión nueva del atlas.</span>'
-    + '<button type="button" class="be-btn be-btn--sm be-btn--primary" data-nueva="recargar">Recargar</button>'
-    + '<button type="button" class="be-btn be-btn--sm be-btn--ghost be-btn--icon" data-nueva="luego" aria-label="Más tarde" title="Más tarde">'
+  box.innerHTML = `<span>${BE.t('Hay una versión nueva del atlas.')}</span>`
+    + `<button type="button" class="be-btn be-btn--sm be-btn--primary" data-nueva="recargar">${BE.t('Recargar')}</button>`
+    + `<button type="button" class="be-btn be-btn--sm be-btn--ghost be-btn--icon" data-nueva="luego" aria-label="${BE.t('Más tarde')}" title="${BE.t('Más tarde')}">`
     + '<svg class="be-i be-i--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>';
   box.addEventListener('click', (e) => {
     const b = e.target.closest('[data-nueva]');

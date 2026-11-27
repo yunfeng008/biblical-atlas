@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: acabado el reparto desde Siló y en vida de Josué)'
+  zh:
+    text: '公元前1467年至公元前1450年之间（叙事时间：从示罗分地完成，约书亚还在世）'
 narrative_order:
   series: josue
   order: 22032
@@ -31,5 +33,15 @@ links:
 - title: Josué 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/22/
   type: bible
+  zh:
+    title: '约书亚记 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/22/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '非尼哈向以色列人汇报，避免了战争'
+  summary: '非尼哈和首领们回到迦南，报告了事情的经过。以色列人赞美上帝，打消了开战的念头。吕便人和迦得人给祭坛起了名字，按注释，很可能是“见证坛”。'
+  reason: '书22:32-34和第34节的注释；《洞悉圣经》“示罗”第8段：祭坛的用意弄清楚之后，接着就是和平。日期：全面征服之后（公元前1467年），约书亚去世之前，约公元前1450年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

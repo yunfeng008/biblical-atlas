@@ -3,6 +3,8 @@ id: merayot-familia-sacerdotal
 name: Merayot
 names:
 - name: Merayot
+  zh:
+    name: 米拉约
 perspicacia: 1200002989#3
 summary: Fundador de una casa paterna de sacerdotes que en días de Joiaquim encabezaba Helcái. El nombre podría ser otra forma
   de Meremot, sacerdote del regreso de 537 a.e.c.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Merayot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Merayot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米拉约”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%8B%89%E7%BA%A6/
 relations:
 - type: holds_office
   office: priest
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 12:12: su casa paterna era de sacerdotes; quien la encabezaba en días de Joiaquim era sacerdote.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12：他的父家是祭司家族；在约雅金时代主持这个家族的是祭司。
 - type: same_as
   person: meremot-sacerdote-de-zorobabel
   certainty: possible
@@ -35,6 +42,8 @@ relations:
   reason: 'Perspicacia «Merayot», núm. 3, y «Meremot», núm. 1: es posible que Meremot fundara la casa llamada Merayot.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米拉约”第3条和“米利末”第1条：米利末可能建立了称为米拉约的家族。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -42,3 +51,11 @@ distinct_from:
 - merayot-hijo-de-zerahias
 disambiguation: 'Merayot núm. 3 de Perspicacia: el fundador de la casa sacerdotal de Ne 12:15; no los demás Merayot que registra
   Perspicacia «Merayot».'
+
+zh:
+  disambiguation: 《洞悉圣经》第3条的米拉约：尼12:15祭司家族的创始人；不是《洞悉圣经》“米拉约”所记载的其他米拉约。
+  name: 米拉约
+  reason: 《洞悉圣经》“米拉约”第3条；尼12:12、15。
+  summary: 一个祭司父家的创始人，在约雅金时代由希勒迦主持。这个名字可能是公元前537年归回的祭司米利末的另一种形式。
+  checked_on: '2026-11-27'
+  status: pending

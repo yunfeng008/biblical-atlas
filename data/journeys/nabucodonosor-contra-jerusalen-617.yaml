@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 617 a.e.c.
+  zh:
+    text: '公元前617年'
 companions: []
 summary: Mientras sus siervos cercan Jerusalén, el rey de Babilonia llega en persona. Joaquín se le rinde, y Nabucodonosor
   se lleva a Babilonia al rey, a su corte, a miles de desterrados y los tesoros del templo.
@@ -28,6 +30,8 @@ history:
   change: 'La referencia añade 2Cr 36:6, 7: Nabucodonosor subió contra Jehoiaquim y se llevó utensilios del templo; Perspicacia
     «Nabucodonosor» une 2Cr 36:5-10 a esta conquista.'
   source: 2-cronicas-36
+  zh:
+    change: '出处加上代下36:6、7：尼布甲尼撒上来攻打约雅敬，带走了圣殿的器皿；《洞悉圣经》“尼布甲尼撒”条把代下36:5-10并入这次征服。'
 checked_on: '2026-10-13'
 status: verified
 stops:
@@ -42,6 +46,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 617 a.e.c.
+    zh:
+      text: '公元前617年'
     detail:
       month: adar
   note: Joaquín sale a entregarse con su madre y su corte; el rey saca los tesoros del templo y del palacio. No se nombra de
@@ -55,6 +61,9 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '约雅斤出来投降，带着母亲和朝臣；王拿走圣殿和王宫的宝物。没有说他从哪里出发。'
+    reason: '王下24:11、12：他到了被围的城，接受投降；《洞悉圣经》“尼布甲尼撒”条“征服耶路撒冷”一节第1段把这事定在亚达月。“尼布甲尼撒把约雅斤掳到巴比伦”事件。'
 - order: 2
   place: babilonia
   reference: 2Re 24:15, 16; 2Cr 36:10; Da 1:2
@@ -66,6 +75,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 617 a.e.c.
+    zh:
+      text: '公元前617年'
   note: El mismo convoy que dibujan joaquin-llevado-a-babilonia y daniel-a-babilonia; los objetos del templo van a la casa
     de su dios. 2Cr 36:10 dice que mandó traerlo, y el texto no fija si el rey fue con el convoy.
   reason: '2Re 24:15: se lleva a Joaquín a Babilonia, y 2Cr 36:10 dice que el rey mandó traerlo; Da 1:2 lleva los utensilios
@@ -77,3 +88,12 @@ stops:
   - it-nabucodonosor
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '和约雅斤被掳到巴比伦、但以理到巴比伦是同一批人；圣殿的器皿带到他神的殿里。代下36:10说王派人把他带来，经文没有定王是不是和队伍同行。'
+    reason: '王下24:15：他把约雅斤带到巴比伦，代下36:10说王派人把他带来；但1:2把器皿带到示拿。同一个锚定事件。'
+zh:
+  name: '尼布甲尼撒在617年攻打耶路撒冷'
+  summary: '他的仆人围困耶路撒冷时，巴比伦王亲自来了。约雅斤向他投降，尼布甲尼撒把王、朝臣、几千名被掳者和圣殿的宝物带到巴比伦。'
+  reason: '王下24:11说王到了那城，24:15说他把约雅斤从耶路撒冷带到巴比伦；《洞悉圣经》“约雅斤”条把但1:1、2并入这次围城。“尼布甲尼撒把约雅斤掳到巴比伦”事件的日期。'
+  checked_on: '2026-11-27'
+  status: pending

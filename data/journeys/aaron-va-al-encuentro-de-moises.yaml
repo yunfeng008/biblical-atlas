@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: después de la zarza y antes del éxodo)'
+  zh:
+    text: '公元前1514年到1513年之间（叙事时间：荆棘丛之后、出埃及之前）'
 companions: []
 summary: Jehová manda a Aarón al desierto a recibir a su hermano. Se encuentran en la montaña del Dios verdadero, Moisés le
   explica su encargo y los dos vuelven juntos a Egipto.
@@ -35,6 +37,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: después de la zarza y antes del éxodo)'
+    zh:
+      text: '公元前1514年到1513年之间（叙事时间：荆棘丛之后、出埃及之前）'
   note: Recibe la orden de salir al desierto.
   reason: Éx 4:27 lo manda al desierto a recibir a Moisés, y Perspicacia «Aarón» dice que después volvieron a Egipto. Fecha
     narrativa del suceso «Aarón sale al encuentro de Moisés en la montaña de Dios».
@@ -44,6 +48,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他接到命令，要到旷野去。'
+    reason: '出4:27派他到旷野去迎接摩西，《洞悉圣经》“亚伦”条说他们后来一起回到了埃及。叙事日期见“亚伦在神的山上迎接摩西”事件。'
 - order: 2
   place: monte-sinai
   reference: Éx 4:27, 28
@@ -55,6 +62,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: después de la zarza y antes del éxodo)'
+    zh:
+      text: '公元前1514年到1513年之间（叙事时间：荆棘丛之后、出埃及之前）'
   note: Saluda a Moisés con un beso y escucha lo que Jehová le encargó. Sin punto en el mapa.
   reason: Éx 4:27, 28 pone el encuentro en la montaña del Dios verdadero, que Éx 3:1 llama Horeb. Misma fecha narrativa.
   sources:
@@ -63,6 +72,9 @@ stops:
   - it-aaron
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他用亲吻问候摩西，听摩西讲耶和华所吩咐的事。地图上没有这个点。'
+    reason: '出4:27、28把相见的地方定在真神的山上，出3:1称之为何烈山。叙事日期相同。'
 - order: 3
   place: egipto
   reference: Éx 4:29-31
@@ -74,6 +86,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: después de la zarza y antes del éxodo)'
+    zh:
+      text: '公元前1514年到1513年之间（叙事时间：荆棘丛之后、出埃及之前）'
   note: Habla al pueblo en nombre de Moisés, y las señales convencen a los israelitas.
   reason: Éx 4:29-31 los lleva a reunir a los ancianos de Israel. Fecha narrativa del suceso «Moisés y Aarón muestran las
     señales a los ancianos de Israel».
@@ -83,3 +97,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他替摩西向百姓说话，神迹使以色列人信服。'
+    reason: '出4:29-31记述他们召集了以色列的长老。叙事日期见“摩西和亚伦在以色列长老面前行神迹”事件。'
+zh:
+  name: '亚伦去迎接摩西'
+  summary: '耶和华派亚伦到旷野去接他的兄弟。他们在真神的山上相见，摩西向他说明所受的委派，两人一起回到埃及。'
+  reason: '出4:14预告亚伦会出来迎接他，出4:27-31记述了出发、相见和返回；《洞悉圣经》“亚伦”条说他们一起回到了埃及。没有具体年份：荆棘丛之后、出埃及之前。'
+  checked_on: '2026-11-25'
+  status: pending

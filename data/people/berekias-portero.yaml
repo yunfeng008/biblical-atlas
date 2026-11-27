@@ -3,6 +3,8 @@ id: berekias-portero
 name: Berekías
 names:
 - name: Berekías
+  zh:
+    name: 比利家
 perspicacia: 1200000650#2
 disambiguation: El portero del Arca, quizá el padre de Asaf; no Berekías hijo de Idó, padre del profeta Zacarías (Perspicacia
   «Berekías», núm. 7).
@@ -21,5 +23,16 @@ links:
 - title: 'Perspicacia: «Berekías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Berek%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比利基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%88%A9%E5%9F%BA%E9%9B%85/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 约柜的守门人，也许是亚萨的父亲；不是易多的儿子比利家（先知撒迦利亚的父亲，《洞悉圣经》“比利家”第7条）。
+  name: 比利家
+  reason: 《洞悉圣经》“比利家”第2条；代上15:23。
+  summary: 利未人，和以利加拿一起，在大卫把约柜抬到耶路撒冷时做约柜的守门人。
+  checked_on: '2026-11-27'
+  status: pending

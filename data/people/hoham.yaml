@@ -3,6 +3,8 @@ id: hoham
 name: Hoham
 names:
 - name: Hoham
+  zh:
+    name: 何宏
 perspicacia: '1200002054'
 summary: Rey de Hebrón. Se unió a Adoni-Zédec contra Gabaón por su paz con Israel; tras la derrota se escondió con los otros
   cuatro reyes en la cueva de Maquedá, donde Josué los ejecutó.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Hoham»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hoham/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何咸”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E5%92%B8/
 - title: Josué 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/10/
   type: bible
+  zh:
+    title: 约书亚记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/10/
 relations:
 - type: lived_in
   place: hebron
@@ -27,6 +35,8 @@ relations:
   reason: Jos 10:3 lo llama rey de Hebrón.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书10:3称他为希伯仑王。
 - type: tie
   person: adoni-zedec
   word: ally
@@ -37,6 +47,8 @@ relations:
   reason: 'Jos 10:3-5: respondió a la llamada de Adoni-Zédec y se alió con él contra Gabaón.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 书10:3-5：他响应亚多尼洗德的号召，和他结盟攻打基遍。
 - type: died_in
   place: maqueda
   inferred: false
@@ -47,5 +59,14 @@ relations:
   reason: 'Jos 10:16-27: sacado de la cueva de Maquedá, junto al campamento, Josué lo mató y lo echó en ella.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书10:16-27：他从玛基大洞里被带出来，在营旁，约书亚把他杀了，又把他扔回洞里。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 何宏
+  reason: 《洞悉圣经》“何宏”；书10:3-5、16-27。
+  summary: 希伯仑王。他和亚多尼洗德联合攻打基遍，因为基遍和以色列讲和；战败后，他和其他四位王一起藏在玛基大洞里，约书亚在那里处决了他们。
+  checked_on: '2026-11-27'
+  status: pending

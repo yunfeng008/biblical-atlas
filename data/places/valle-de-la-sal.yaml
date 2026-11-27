@@ -3,6 +3,8 @@ id: valle-de-la-sal
 name: Valle de la Sal
 names:
 - name: Valle de la Sal
+  zh:
+    name: '盐谷'
 type: valley
 lat: null
 lon: null
@@ -23,6 +25,9 @@ candidates:
   reason: 'Perspicacia lo da como una de las dos propuestas: el nombre árabe significa valle de la Sal. Punto de OpenBible.'
   coord_source: openbible:af936bd
   coord_url: https://www.openbible.info/geo/ancient/af936bd/valley-of-salt
+  zh:
+    name: '米勒干河谷，在别是巴以东、尼革夫'
+    reason: '《洞悉圣经》把它作为两个提议之一：阿拉伯语名字的意思就是盐谷。是 OpenBible 的点。'
 - name: Llanura al sur del mar Salado, en tierra de Edom
   geometry:
     type: point
@@ -37,6 +42,9 @@ candidates:
     (Es Sebkha).
   coord_source: openbible:af936bd
   coord_url: https://www.openbible.info/geo/ancient/af936bd/valley-of-salt
+  zh:
+    name: '盐海南边的平原，在以东地'
+    reason: '《洞悉圣经》收录的另一个提议；今天是沼泽地，但当时也许不是。是 OpenBible 的点（Es Sebkha）。'
 summary: 'Valle donde Israel derrotó dos veces a los edomitas: en tiempos de David, con Joab, y siglos después con el rey
   Amasías. No se sabe con certeza dónde estaba.'
 reason: Perspicacia «Sal, Valle de la»; 2Sa 8:13; 2Re 14:7; encabezamiento de Sal 60. Perspicacia no elige entre los dos sitios.
@@ -53,8 +61,20 @@ links:
 - title: 'Perspicacia: «Sal, Valle de la»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sal-Valle-de-la/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“盐谷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%90%E8%B0%B7/'
 - title: Salmo 60 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/60/
   type: bible
+  zh:
+    title: '诗篇 60（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/60/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '盐谷'
+  summary: '以色列人在那里两次打败以东人：大卫时代和约押一起，几个世纪后和亚玛谢王一起。确切位置不明。'
+  reason: '《洞悉圣经》“盐谷”；撒下8:13；王下14:7；诗60篇的题注。《洞悉圣经》没有在两个地点之间选一个。'
+  checked_on: '2026-11-25'
+  status: pending

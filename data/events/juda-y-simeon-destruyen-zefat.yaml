@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1117 a.e.c. (tiempo narrativo: tras el reparto de la tierra y antes del primer rey)'
+  zh:
+    text: '公元前1467年至公元前1117年之间（叙事时间：分地之后、第一位王之前）'
 narrative_order:
   series: jueces
   order: 1017
@@ -30,5 +32,15 @@ links:
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: '士师记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '犹大和西缅毁灭洗法，改名何珥玛'
+  summary: '犹大和西缅攻打洗法的迦南人，把那城交于毁灭。因此它叫何珥玛，不过这个名字也许只是确认了原来就用的名字。'
+  reason: '《洞悉圣经》“何珥玛”：约书亚打败了它的王，却没有攻取那城，后来犹大和西缅毁了它（士1:17）。界限：分地在公元前1467年，和公元前1117年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

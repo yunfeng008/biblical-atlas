@@ -3,6 +3,8 @@ id: sama-de-aser
 name: Samá
 names:
 - name: Samá
+  zh:
+    name: 沙玛
 perspicacia: '1200003941'
 disambiguation: Samá de Aser, de la casa de Zofá; no el hermano de David ni los guerreros de David llamados Samá.
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Samá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sam%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“珊玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8F%8A%E7%8E%9B/
 relations:
 - type: kin
   person: zofa
@@ -30,5 +35,15 @@ relations:
   reason: 1Cr 7:37 lo pone entre los hijos de Zofá; Perspicacia «Samá» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:37把他列在琐法的儿子当中；《洞悉圣经》“沙玛”没有说明他是儿子还是后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚设人沙玛，出自琐法家；不是大卫的兄弟，也不是大卫手下叫沙玛的勇士。
+  name: 沙玛
+  reason: 《洞悉圣经》“沙玛”；代上7:36、37、40。
+  summary: 亚设的重要人物，是琐法的儿子或后代。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: hodias-cabeza-del-pueblo
 name: Hodías
 names:
 - name: Hodías
+  zh:
+    name: 何达雅
 perspicacia: 1200002051#5
 summary: Uno de los jefes del pueblo, o su descendiente, entre los que sellaron la promesa de 455 a.e.c.
 reason: Perspicacia «Hodías», núm. 5; Ne 10:18.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Hodías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hod%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“荷第雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8D%B7%E7%AC%AC%E9%9B%85/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -21,3 +26,11 @@ distinct_from:
 - hodias-levita-que-explico-la-ley
 - hodias-segundo-levita-firmante
 disambiguation: Hodías, cabeza del pueblo en la lista de Ne 10:18 (Perspicacia «Hodías», núm. 5).
+
+zh:
+  disambiguation: 尼10:18名单里的民首领何达雅（《洞悉圣经》“何达雅”第5条）。
+  name: 何达雅
+  reason: 《洞悉圣经》“何达雅”第5条；尼10:18。
+  summary: 民的首领之一（或其后裔），在公元前455年的承诺上签了名。
+  checked_on: '2026-11-27'
+  status: pending

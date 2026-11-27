@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1037 y 1034 a.e.c. (tiempo narrativo: al comienzo del reinado de Salomón, antes de empezar el templo)'
+  zh:
+    text: '公元前1037年至公元前1034年之间（叙事时间：所罗门作王初期，圣殿开工之前）'
 narrative_order:
   series: 1-reyes
   order: 5001
@@ -39,9 +41,21 @@ links:
 - title: 1 Reyes 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/5/
   type: bible
+  zh:
+    title: '列王纪上 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/5/'
 history:
 - date: '2026-10-13'
   change: 'Se añade Jope a los lugares: 2Cr 2:16 dice que la madera llegaba por mar hasta allí.'
   source: 2-cronicas-2
+  zh:
+    change: '加上约帕这个地点：代下2:16说木材从海路运到那里。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '希兰和所罗门约定圣殿用的木材'
+  summary: '希兰听说所罗门已经作王，就派仆人去见他。所罗门请他供应黎巴嫩的香柏木，为耶和华建造圣殿；希兰用木筏把木材运来，换取小麦和油，两王立了和平之约。'
+  reason: '王上5:1-12；代下2:16；《洞悉圣经》“希兰”第1条和“约帕”。在所罗门登基（公元前1037年）之后、工程开始之前，即公元前1034年的西弗月（研究3第4、8段）。他在耶路撒冷执政；木筏到达约帕。'
+  checked_on: '2026-11-25'
+  status: pending

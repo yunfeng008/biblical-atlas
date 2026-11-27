@@ -3,8 +3,13 @@ id: llanuras-deserticas-de-moab
 name: Llanuras desérticas de Moab
 names:
 - name: Llanuras desérticas de Moab
+  zh:
+    name: 摩押的旷野平原
 - name: Llanuras de Moab
   note: Rótulo del mapa B3.
+  zh:
+    name: 摩押平原
+    note: 地图 B3 的标注。
 type: plain
 lat: 31.84018
 lon: 35.67368
@@ -36,20 +41,45 @@ links:
 - title: 'Perspicacia: «Moab, moabitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Moab-moabitas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“摩押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E6%8A%BC/
 - title: Números 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/22/
   type: bible
+  zh:
+    title: 民数记 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/22/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 - title: 'Perspicacia: «Abarim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abarim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚巴琳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B7%B4%E7%90%B3/
 - title: Números 31 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/31/
   type: bible
+  zh:
+    title: 民数记 31（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/31/
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: 民数记 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 给平原的点，跟它给西汀的点相同。这片平原沿着约旦河东岸伸展。
+  name: 摩押的旷野平原
+  reason: 《洞悉圣经》“摩押，摩押人”中关于领土和以色列到达的部分；民22:1。OpenBible：只取这个点。
+  summary: 约旦河东岸的平原，对着耶利哥。属于摩押，直到被亚摩利王西宏夺取。以色列走完旷野之旅后，在那里扎营，然后渡河。
+  checked_on: '2026-11-25'
+  status: pending

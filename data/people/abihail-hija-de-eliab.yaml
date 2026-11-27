@@ -3,7 +3,11 @@ id: abihail-hija-de-eliab
 name: Abihail
 names:
 - name: Abihail
+  zh:
+    name: 亚比亥
 - name: Abiháil
+  zh:
+    name: 亚比亥
 perspicacia: 1200000038#4
 disambiguation: Abihail hija de Eliab, madre de Mahalat (2Cr 11:18); no el levita padre de Zuriel, la esposa de Abisur, el
   gadita hijo de Hurí ni el padre de Ester.
@@ -22,6 +26,9 @@ links:
 - title: 'Perspicacia: «Abiháil»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abih%C3%A1il/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E5%93%88/
 not_claimed:
 - 'Que fuera una segunda esposa de Rehoboam: así leen el versículo algunas versiones, pero Perspicacia lo descarta por los
   pronombres en singular de 2Cr 11:19, 20.'
@@ -37,5 +44,17 @@ relations:
     nieta.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:18称她为以利押的女儿，以利押是耶西的儿子。《洞悉圣经》提醒，希伯来语原词也可以指孙女。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以利押的女儿亚比亥，玛哈拉的母亲（代下11:18）；不是苏列的父亲利未人、不是亚比述的妻子、不是户利的儿子迦得人，也不是以斯帖的父亲。
+  name: 亚比亥
+  not_claimed:
+  - 她是罗波安的第二位妻子：有些译本这样理解这节经文，但《洞悉圣经》根据代下11:19、20的单数代词排除了这种读法。
+  reason: 《洞悉圣经》“亚比亥”第4条；代下11:18。
+  summary: 以利押的女儿，耶西的长子；她是玛哈拉的母亲，玛哈拉是罗波安的妻子。《洞悉圣经》认为这是代下11:18最可能的读法。
+  checked_on: '2026-11-27'
+  status: pending

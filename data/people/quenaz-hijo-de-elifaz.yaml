@@ -3,6 +3,8 @@ id: quenaz-hijo-de-elifaz
 name: Quenaz
 names:
 - name: Quenaz
+  zh:
+    name: '基纳斯'
 perspicacia: 1200002590#1
 disambiguation: Quenaz hijo de Elifaz; no Quenaz, padre de Otniel.
 summary: Nieto de Esaú por su hijo Elifaz. Fue jeque en Edom y su nombre vuelve a salir en la última lista de jeques.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Quenaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quenaz/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基纳斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%BA%B3%E6%96%AF/'
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: '创世记 36（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/36/'
 relations:
 - type: kin
   person: elifaz-hijo-de-esau
@@ -30,6 +38,8 @@ relations:
   reason: 'Gé 36:11: hijo de Elifaz.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '创36:11：以利法的儿子。'
 - type: kin
   person: ada-hija-de-elon
   word: grandmother
@@ -39,6 +49,8 @@ relations:
   reason: 'Gé 36:12: se cuenta entre los hijos de Adá, esposa de Esaú.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创36:12：他列在以扫的妻子亚大的儿子中。'
 - type: lived_in
   place: edom
   inferred: false
@@ -49,6 +61,8 @@ relations:
   reason: 'Gé 36:16: fue jeque en la tierra de Edom.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '创36:16：他是在以东地的族长。'
 - type: holds_office
   place: edom
   office: sheikh
@@ -58,8 +72,17 @@ relations:
   reason: 1Cr 1:51-54 lo cuenta entre los jeques de Edom.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上1:51-54把他列在以东的族长中。'
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - quenaz-padre-de-otniel
 - quenaz-hijo-de-ela
+zh:
+  name: '基纳斯'
+  disambiguation: '以利法的儿子基纳斯；不是俄陀聂的父亲基纳斯。'
+  summary: '以扫的孙子，出自他的儿子以利法。他是在以东的族长，名字又出现在最后的族长名单中。'
+  reason: '《洞悉圣经》“基纳斯”第1条；创36:11、15、42。'
+  checked_on: '2026-11-27'
+  status: pending

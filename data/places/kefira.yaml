@@ -3,9 +3,14 @@ id: kefira
 name: Kefirá
 names:
 - name: Kefirá
+  zh:
+    name: 基非拉
 - name: Khirbet Kefireh
   modern: true
   note: Ruinas con las que Perspicacia identifica la ciudad sin dudas, al OSO de Gabaón.
+  zh:
+    name: 基尔贝特·基菲拉
+    note: 《洞悉圣经》毫无疑问地认为这座城就是这些废墟，在基遍西南偏西。
 type: city
 lat: 31.8309
 lon: 35.106769
@@ -28,11 +33,27 @@ links:
 - title: 'Perspicacia: «Kefirá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kefir%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基非拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E9%9D%9E%E6%8B%89/
 - title: Josué 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/9/
   type: bible
+  zh:
+    title: 约书亚记 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/9/
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: 约书亚记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/
 checked_on: '2026-10-14'
 status: verified
+zh:
+  coord_note: 基尔贝特·基菲拉，《洞悉圣经》给出的地点。
+  name: 基非拉
+  reason: 《洞悉圣经》“基非拉”；书9:17；18:26。据《洞悉圣经》，把它等同于基尔贝特·基菲拉毫无疑问。OpenBible：只取这个点。
+  summary: 山丘顶上的希未人的城，在基遍西南偏西约7公里，从西边守卫基遍。它加入了基遍人与约书亚立的约，后来属于便雅悯。
+  checked_on: '2026-11-25'
+  status: pending

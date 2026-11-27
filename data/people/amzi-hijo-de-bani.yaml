@@ -3,6 +3,8 @@ id: amzi-hijo-de-bani
 name: Amzí
 names:
 - name: Amzí
+  zh:
+    name: 暗西
 perspicacia: 1200000255#1
 summary: Levita merarita, hijo de Baní y antepasado de Etán, cantor de la casa de Jehová.
 reason: Perspicacia «Amzí», núm. 1; 1Cr 6:46.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Amzí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amz%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“安西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%89%E8%A5%BF/
 relations:
 - type: kin
   person: bani-hijo-de-semer
@@ -23,8 +28,18 @@ relations:
   reason: '1Cr 6:46: Amzí, «hijo de Baní».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:46：暗西是“巴尼的儿子”。
 disambiguation: 'Amzí núm. 1 de Perspicacia «Amzí»: levita merarita, hijo de Baní (1Cr 6:46).'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - amzi-hijo-de-zacarias
+
+zh:
+  disambiguation: 《洞悉圣经》“暗西”第1条的暗西：米拉利的利未人，巴尼的儿子（代上6:46）。
+  name: 暗西
+  reason: 《洞悉圣经》“暗西”第1条；代上6:46。
+  summary: 米拉利的利未人，巴尼的儿子，耶和华殿的歌者以探的先祖。
+  checked_on: '2026-11-27'
+  status: pending

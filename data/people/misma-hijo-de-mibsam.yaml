@@ -3,6 +3,8 @@ id: misma-hijo-de-mibsam
 name: Mismá
 names:
 - name: Mismá
+  zh:
+    name: 密斯玛
 perspicacia: 1200003081#2
 disambiguation: Mismá simeonita (núm. 2 de Perspicacia); no el hijo de Ismael.
 summary: Simeonita, hijo de Mibsam y padre de Hamuel.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mismá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mism%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米施玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%96%BD%E7%8E%9B/
 relations:
 - type: kin
   person: mibsam-hijo-de-salum
@@ -25,7 +30,17 @@ relations:
   reason: '1Cr 4:25: Mibsam fue padre de Mismá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:25：米比衫是密斯玛的父亲。
 distinct_from:
 - misma-hijo-de-ismael
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 西缅人密斯玛（《洞悉圣经》第2条）；不是以实玛利的儿子。
+  name: 密斯玛
+  reason: 《洞悉圣经》“密斯玛”；代上4:25、26。
+  summary: 西缅人，是米比衫的儿子、哈姆勒的父亲。
+  checked_on: '2026-11-27'
+  status: pending

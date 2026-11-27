@@ -3,6 +3,8 @@ id: hamutal
 name: Hamutal
 names:
 - name: Hamutal
+  zh:
+    name: 哈慕他
 perspicacia: '1200001848'
 summary: Esposa del rey Josías e hija de Jeremías, un hombre de Libná. Dos de sus hijos, Jehoacaz y Sedequías, llegaron a
   reinar en Judá.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Hamutal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hamutal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈慕塔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%85%95%E5%A1%94/
 - title: 2 Reyes 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/23/
   type: bible
+  zh:
+    title: 列王纪下 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/23/
 relations:
 - type: kin
   person: jeremias-de-libna
@@ -32,5 +40,14 @@ relations:
   reason: 2Re 23:31 y 24:18 la llaman hija de Jeremías de Libná.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下23:31和24:18称她为立拿人耶利米的女儿。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈慕他
+  reason: 《洞悉圣经》“哈慕他”；王下23:31；24:18。
+  summary: 约西亚王的妻子，立拿人耶利米的女儿。她的两个儿子约哈斯和西底家都在犹大作过王。
+  checked_on: '2026-11-27'
+  status: pending

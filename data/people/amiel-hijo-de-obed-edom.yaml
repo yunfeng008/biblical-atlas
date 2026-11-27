@@ -3,6 +3,8 @@ id: amiel-hijo-de-obed-edom
 name: Amiel
 names:
 - name: Amiel
+  zh:
+    name: 亚米利
 perspicacia: 1200000233#4
 disambiguation: El hijo de Obed-Edom, portero (1Cr 26:5); no Amiel el espía danita, ni el padre de Makir, ni el padre de Bat-Seba
   (Perspicacia «Amiel»).
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Amiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚米利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%B1%B3%E5%88%A9/
 relations:
 - type: kin
   person: obed-edom-coreita
@@ -26,9 +31,19 @@ relations:
   reason: '1Cr 26:5: el sexto de los hijos de Obed-Edom.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:5：俄别以东的儿子中第六个。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - amiel-hijo-de-guemali
 - amiel-padre-de-makir
 - eliam-padre-de-bat-seba
+
+zh:
+  disambiguation: 俄别以东的儿子、守门人（代上26:5）；不是但的探子亚米利、不是玛吉的父亲，也不是拔示巴的父亲（《洞悉圣经》“亚米利”）。
+  name: 亚米利
+  reason: 《洞悉圣经》“亚米利”第4条；代上26:5。
+  summary: 利未人，俄别以东的第六个儿子。大卫时代的守门人，也看管圣所的仓库。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Tras la Pascua de 32 e.c.
+  zh:
+    text: '公元32年逾越节之后'
 places:
 - capernaum
 people:
@@ -29,3 +31,11 @@ narrative_order:
 search: Paga el impuesto del templo con una moneda sacada de un pez
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '用鱼口里的钱交圣殿税'
+  summary: '在迦百农，有人问彼得，他的老师交不交圣殿税。耶稣替两个人交了税，用的钱是彼得从一条鱼口中找到的。'
+  reason: '附录A7-E的表格给出了时间和地点。太17:24的学习注释解释了两个德拉克马的税。'
+  search: '鱼口里的钱交圣殿税'
+  checked_on: '2026-11-25'
+  status: pending

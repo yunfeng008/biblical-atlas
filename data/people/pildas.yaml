@@ -3,6 +3,8 @@ id: pildas
 name: Pildás
 names:
 - name: Pildás
+  zh:
+    name: '毗耳达'
 perspicacia: '1200003486'
 summary: Sexto de los hijos de Nacor y Milcá que se nombran, sobrino de Abrahán.
 reason: Perspicacia «Pildás»; Gé 22:20-22.
@@ -13,9 +15,15 @@ links:
 - title: 'Perspicacia: «Pildás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pild%C3%A1s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“毗耳达”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BF%85%E8%BE%BE/'
 - title: Génesis 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/22/
   type: bible
+  zh:
+    title: '创世记 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/22/'
 relations:
 - type: kin
   person: nacor-hijo-de-tare
@@ -27,6 +35,8 @@ relations:
   reason: 'Gé 22:20-23: hijo de Nacor, el hermano de Abrahán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创22:20-23：亚伯拉罕的兄弟拿鹤的儿子。'
 - type: kin
   person: milca-hija-de-haran
   word: mother
@@ -37,5 +47,13 @@ relations:
   reason: 'Gé 22:20-23: uno de los ocho hijos que Milcá dio a Nacor.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创22:20-23：密迦给拿鹤所生的八个儿子之一。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '毗耳达'
+  summary: '拿鹤和密迦所生儿子中列出的第六个，亚伯拉罕的侄子。'
+  reason: '《洞悉圣经》“毗耳达”；创22:20-22。'
+  checked_on: '2026-11-27'
+  status: pending

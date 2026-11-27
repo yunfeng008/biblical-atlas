@@ -3,8 +3,13 @@ id: abrahan
 name: Abrahán
 names:
 - name: Abrahán
+  zh:
+    name: 亚伯拉罕
 - name: Abrán
   note: Nombre anterior; Dios se lo cambió a los 99 años (Gé 17:5).
+  zh:
+    name: 亚伯兰
+    note: 以前的名字；上帝在他99岁时给他改了名字（创17:5）。
 date:
   from: -2017
   to: -1842
@@ -13,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: 2018-1843 a.e.c.
+  zh:
+    text: 公元前2018-1843年
 summary: Hijo de Taré, de Ur. Por fe dejó su tierra y vivió en tiendas en Canaán. Dios pactó con él bendecir a las naciones
   por su descendencia y lo llamó amigo. Padre de Ismael e Isaac; murió con 175 años.
 reason: 'Perspicacia «Abrahán», párr. 3, 4, 8, 13, 14 y 17: nace en 2018 y muere en 1843 a.e.c. El cuadro del estudio 3 da
@@ -53,9 +60,15 @@ links:
 - title: 'Perspicacia: «Abrahán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abrah%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚伯拉罕”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95/
 - title: Génesis 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/11/
   type: bible
+  zh:
+    title: 创世记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/11/
 relations:
 - type: kin
   person: tare
@@ -70,6 +83,8 @@ relations:
   reason: 'Perspicacia «Abrahán», párr. 3: hijo de Taré, que tenía 130 años cuando nació (Gé 11:26, 32; 12:4).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伯拉罕”第3段：他拉的儿子，他拉130岁时生了他（创11:26、32；12:4）。
 - type: born_in
   place: ur
   date:
@@ -80,6 +95,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 2018 a.e.c.
+    zh:
+      text: 公元前2018年
   inferred: false
   sources:
   - it-abrahan
@@ -90,6 +107,8 @@ relations:
     y 15:7.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伯拉罕”第3、4段：公元前2018年出生，是迦勒底的吾珥人，创11:31和15:7说上帝把他从那里带出来。
 - type: lived_in
   place: haran
   inferred: false
@@ -101,6 +120,8 @@ relations:
   reason: 'Perspicacia «Abrahán», párr. 7 y 8: vivió en Harán hasta que murió su padre y salió de allí en 1943 a.e.c.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伯拉罕”第7、8段：他在哈兰住到父亲去世，公元前1943年离开那里。
 - type: lived_in
   place: egipto
   inferred: false
@@ -110,6 +131,8 @@ relations:
   reason: 'Perspicacia «Abrahán», párr. 9: un hambre muy severa lo obligó a vivir un tiempo en Egipto (Gé 12:10).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伯拉罕”第9段：一场很严重的饥荒迫使他在埃及住了一段时间（创12:10）。
 - type: lived_in
   place: hebron
   inferred: false
@@ -121,6 +144,8 @@ relations:
   reason: 'Perspicacia «Abrahán», párr. 10: se estableció junto a los árboles grandes de Mamré, en Hebrón (Gé 13:18).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伯拉罕”第10段：他在希伯仑幔利的大树旁定居下来（创13:18）。
 - type: lived_in
   place: beer-seba
   inferred: false
@@ -132,6 +157,8 @@ relations:
     de Moria (Gé 21:31-33).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“别是巴”第5段：他在那里和亚比米勒立约，栽了一棵垂丝柳树，从摩利亚回来后继续住在那里（创21:31-33）。
 - type: kin
   person: sara
   word: wife
@@ -150,6 +177,8 @@ relations:
     «Sara» dice que se casaron en Ur.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 创11:29：亚伯兰的妻子名叫撒莱。创20:12：她是他父亲的女儿，却不是他母亲的女儿。《洞悉圣经》“撒拉”说他们在吾珥结婚。
 - type: kin
   person: nacor-hijo-de-tare
   word: brother
@@ -162,6 +191,8 @@ relations:
   reason: 'Gé 11:26, 27: Abrán, Nacor y Harán son hijos de Taré. Gé 22:20-23 y 24:15 vuelven a nombrarlo hermano de Abrahán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创11:26、27：亚伯兰、拿鹤和哈兰都是他拉的儿子。创22:20-23和24:15又称拿鹤为亚伯拉罕的兄弟。
 - type: kin
   person: haran-hijo-de-tare
   word: brother
@@ -171,6 +202,8 @@ relations:
   reason: 'Gé 11:26, 27: Abrán, Nacor y Harán son hijos de Taré.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创11:26、27：亚伯兰、拿鹤和哈兰都是他拉的儿子。
 - type: lived_in
   place: ur
   inferred: false
@@ -181,6 +214,8 @@ relations:
   reason: 'Gé 11:31: Taré se lo llevó de Ur de los caldeos.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 创11:31：他拉把他从迦勒底的吾珥带出来。
 - type: lived_in
   place: canaan
   inferred: false
@@ -198,6 +233,8 @@ relations:
   reason: 'Gé 12:5; 13:12; 16:3; 17:8: vivió en la tierra de Canaán como extranjero.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 创12:5；13:12；16:3；17:8：他作为外乡人住在迦南地。
 - type: lived_in
   place: mamre
   inferred: false
@@ -210,6 +247,8 @@ relations:
   reason: 'Gé 13:18 y 14:13: vivía en tiendas entre los árboles grandes de Mamré.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创13:18和14:13：他住在幔利大树之间的帐篷里。
 - type: kin
   person: agar
   word: wife
@@ -220,6 +259,8 @@ relations:
   reason: 'Gé 16:3: Sarái se la dio a Abrán como esposa; Perspicacia «Agar» la llama concubina.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创16:3：撒莱把夏甲给亚伯兰为妻；《洞悉圣经》“夏甲”称她为妾。
 - type: lived_in
   place: negueb
   inferred: false
@@ -229,6 +270,8 @@ relations:
   reason: 'Gé 20:1: llevó su campamento a la tierra del Négueb y se quedó entre Cadés y Sur.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创20:1：他把营地迁到内革地，住在加低斯和书珥之间。
 - type: lived_in
   place: guerar
   inferred: false
@@ -238,6 +281,8 @@ relations:
   reason: 'Gé 20:1, 15: vivió como forastero en Guerar, y Abimélec le ofreció quedarse donde quisiera en su tierra.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创20:1、15：他作为外乡人住在基拉耳，亚比米勒请他在那地随意居住。
 - type: lived_in
   place: filistea
   inferred: false
@@ -247,6 +292,8 @@ relations:
   reason: 'Gé 21:34: vivió como forastero mucho tiempo en la tierra de los filisteos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创21:34：他在非利士人的土地上作为外乡人住了很久。
 - type: kin
   person: quetura
   word: secondary_wife
@@ -258,15 +305,28 @@ relations:
   reason: 'Gé 25:1: Abrahán volvió a casarse con Queturá; 1Cr 1:32 la llama su concubina y Perspicacia «Queturá», esposa secundaria.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:1：亚伯拉罕又娶了基土拉为妻；代上1:32称她为妾，《洞悉圣经》“基土拉”称她为次妻。
 perspicacia: '1200000060'
 history:
 - date: '2026-09-30'
   change: El resumen añade que Jehová lo llama su amigo (Is 41:8), dato que la ficha no tenía; para caber en 40 palabras se
     acorta el origen en Ur.
   source: isaias-41
+  zh:
+    change: 摘要加上耶和华称他为朋友（赛41:8），这是卡片原来没有的资料；为了控制在40个词以内，缩短了吾珥出身的部分。
 - date: '2026-10-12'
   change: 'La relación con Queturá pasa de esposa a esposa secundaria: 1Cr 1:32 la llama concubina y Perspicacia «Queturá»
     dice que fue esposa secundaria. Se añade 1-cronicas-1 a las relaciones que el capítulo repite.'
   source: 1-cronicas-1
+  zh:
+    change: 基土拉的关系从妻子改为次妻：代上1:32称她为妾，《洞悉圣经》“基土拉”说她是次妻。还把代上1加进这一章重复提到的关系来源。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 亚伯拉罕
+  reason: 《洞悉圣经》“亚伯拉罕”第3、4、8、13、14、17段：公元前2018年出生，公元前1843年去世。研究3的年表给出相同的年份。
+  summary: 他拉的儿子，吾珥人。因信心离开家乡，住在迦南的帐篷里。上帝和他立约，要借他的后代赐福万国，并称他为朋友。他是以实玛利和以撒的父亲，享年175岁。
+  checked_on: '2026-11-27'
+  status: pending

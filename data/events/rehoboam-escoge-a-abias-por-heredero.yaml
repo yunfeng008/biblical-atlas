@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 997 y 980 a.e.c. (tiempo narrativo: durante el reinado de Rehoboam, antes de su muerte)'
+  zh:
+    text: '公元前997–980年之间（叙事时间：在罗波安作王期间，他去世之前）'
 narrative_order:
   series: 2-cronicas
   order: 11022
@@ -33,3 +35,10 @@ sources:
 - tnm-a6-a
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '罗波安选亚比雅为继承人，把其他儿子分开安置'
+  summary: '罗波安立玛迦的儿子亚比雅高过他的弟兄，让他以后接续作王。他把其他儿子安置在坚固城里，给他们食物和妻子。'
+  reason: '在他作王期间（公元前997–980年，附录A6-A表）；《洞悉圣经》“罗波安”第8段把它放在他去世之前，“西撒”第1条提到西撒在受优待的人当中。经文没有说他在哪里做的决定。'
+  checked_on: '2026-11-25'
+  status: pending

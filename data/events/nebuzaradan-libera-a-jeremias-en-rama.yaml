@@ -40,13 +40,28 @@ links:
 - title: Jeremías 40 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/40/
   type: bible
+  zh:
+    title: '耶利米书 40（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/40/'
 - title: 'Perspicacia: «Ramá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ram%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E7%8E%9B/'
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 40001 a 940001: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: '叙事顺序从40001改为940001：系列按事件日期排序，因为这卷书是按主题编排的，不是按发生顺序。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '尼布撒拉旦在拉玛释放耶利米'
+  summary: '耶利米带着锁链走在被掳的人当中。在拉玛，尼布撒拉旦给他解开锁链，让他自己选择；给了他食物和礼物，他就回到米斯巴的基大利那里，住在那里。'
+  reason: '耶40:1-6。《洞悉圣经》“拉玛”第1条：看来607年的俘虏在被带到巴比伦之前聚集在那里；“尼布撒拉旦”：他是奉尼布甲尼撒的命令放了他。按日期排序。'
+  checked_on: '2026-11-25'
+  status: pending

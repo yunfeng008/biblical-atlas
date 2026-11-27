@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: poco antes de que los danitas tomaran Lais, en vida de Josué)'
+  zh:
+    text: '公元前1467年至约公元前1450年之间（叙事时间：但人攻取拉亿之前不久，约书亚还在世时）'
 narrative_order:
   series: josue
   order: 19044
@@ -33,5 +35,15 @@ links:
 - title: Jueces 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/18/
   type: bible
+  zh:
+    title: '士师记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/18/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '但人的探子探查拉亿'
+  summary: '五个人来到拉亿，看见那里的百姓安居无虑，离西顿人很远，没有盟友。回到琐拉和以实陶，他们鼓励本支派去征服那片宽阔美好的土地。'
+  reason: '士18把它放在攻取拉亿之前不久，《洞悉圣经》“士师记”，“本书的次序”，把攻取拉亿放在约书亚去世之前，约公元前1450年；全面征服在1467年结束（研究3）。列在约书亚系列中，排在但人攻取利善之前。'
+  checked_on: '2026-11-25'
+  status: pending

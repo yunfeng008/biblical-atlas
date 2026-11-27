@@ -3,8 +3,13 @@ id: baal-zefon
 name: Baal-Zefón
 names:
 - name: Baal-Zefón
+  zh:
+    name: '巴力洗分'
 - name: Baal-zefón
   note: Grafía de Perspicacia.
+  zh:
+    name: '巴力洗分'
+    note: '《洞悉圣经》的拼写。'
 type: mountain
 lat: null
 lon: null
@@ -26,6 +31,9 @@ candidates:
     ya tiene agua profunda.'
   coord_source: openbible:a22663b
   coord_url: https://www.openbible.info/geo/ancient/a22663b/baal-zephon
+  zh:
+    name: '杰贝尔阿塔卡'
+    reason: '《洞悉圣经》采纳一部希伯来语词典的提议：苏伊士西南的阿塔卡山，靠近海湾已有深水的地方。'
 - name: Jebel el-Galala
   geometry:
     type: zone
@@ -40,6 +48,10 @@ candidates:
   reason: Otros lo llevan a este monte, unos 40 km más al sur; Perspicacia lo nombra sin preferirlo.
   coord_source: calculation
   note: 'Centro: 40 km al sur del punto de Jebel ʽAtaqah de OpenBible, la distancia que da Perspicacia. Radio nuestro.'
+  zh:
+    name: '杰贝尔加拉拉'
+    reason: '另一些人把它放在这座山，再往南约40公里；《洞悉圣经》提到但未偏向。'
+    note: '中心：OpenBible阿塔卡山地点以南40公里，《洞悉圣经》给出的距离。半径是我们设定的。'
 summary: Lugar conocido en tiempos del éxodo que servía para situar el campamento de Pihahirot. Frente a él acampó Israel
   y allí lo alcanzó el faraón. Su sitio es incierto.
 reason: Perspicacia «Baal-zefón»; Éx 14:2, 9. Lleva el nombre de Baal, pero es un lugar, no el dios. El mapa B3 lo marca con
@@ -54,8 +66,20 @@ links:
 - title: 'Perspicacia: «Baal-zefón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal-zef%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴力洗分”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8A%9B%E8%90%A8%E5%88%86/'
 - title: Éxodo 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/14/
   type: bible
+  zh:
+    title: '出埃及记 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/14/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '巴力洗分'
+  summary: '出埃及时期已知的一个地方，用来确定比哈希录营地的位置。以色列在它对面安营，法老在那里追上了他们。地点不确定。'
+  reason: '《洞悉圣经》“巴力洗分”；出14:2、9。名字含巴力，但这是个地方，不是神。图版B3以疑问号标出。'
+  checked_on: '2026-11-25'
+  status: pending

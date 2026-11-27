@@ -17,6 +17,11 @@
 'use strict';
 (() => {
 const BE = window.BE;
+/** BE.t cuando existe (navegador); en tests/site/visit-history.test.mjs BE es {} y se sustituyen las variables en la cadena en español. */
+const t = (s, vars) => {
+  if (typeof BE.t !== 'function') { let out = s; for (const [k, v] of Object.entries(vars || {})) out = out.replace(`{${k}}`, v); return out; }
+  return BE.t(s, vars);
+};
 
 const MAX_VISITS = 8;   // the visits of this tab whose names are kept; the oldest goes first
 
@@ -126,30 +131,30 @@ function around(state, visits) {
 // ---------------------------------------------------------------------------
 /** The label (aria-label and title) of a button: «Atrás: Samotracia», «No hay nada adelante». */
 function buttonLabel(dir, { can, name }) {
-  const word = dir === 'back' ? 'Atrás' : 'Adelante';
-  if (!can) return dir === 'back' ? 'No hay nada atrás' : 'No hay nada adelante';
-  return name ? `${word}: ${name}` : `${word}: ${dir === 'back' ? 'la vista anterior' : 'la vista siguiente'}`;
+  const word = dir === 'back' ? t('Atrás') : t('Adelante');
+  if (!can) return dir === 'back' ? t('No hay nada atrás') : t('No hay nada adelante');
+  return name ? t('{word}: {name}', { word, name }) : t('{word}: {vista}', { word, vista: dir === 'back' ? t('la vista anterior') : t('la vista siguiente') });
 }
 /** The name of a view, from what it shows, most specific first. Every field is optional:
     { landing, reading: { chapter, passage }, tour: { name, stop }, connection: [a, b], graph, sync, now, selection, date }. */
 function viewName(v = {}) {
-  if (v.landing) return 'la portada';
+  if (v.landing) return t('la portada');
   // The graph and the connection cover the whole map, so they name the view over a reading or a tour behind them.
-  if (v.graph !== undefined && v.graph !== null) return v.graph ? `Grafo de ${v.graph}` : 'Grafo de personas';
+  if (v.graph !== undefined && v.graph !== null) return v.graph ? t('Grafo de {nombre}', { nombre: v.graph }) : t('Grafo de personas');
   if (v.connection) {
     const [a, b] = v.connection;
-    if (a && b) return `Conexión entre ${a} ${and(b)} ${b}`;
-    return a || b ? `Conexión desde ${a || b}` : 'Conexión entre dos';
+    if (a && b) return t('Conexión entre {a} {y} {b}', { a, y: and(b), b });
+    return a || b ? t('Conexión desde {nombre}', { nombre: a || b }) : t('Conexión entre dos');
   }
   // «Ahora mismo» and the sincronía are opened over whatever is behind, a reading too: they name the view.
-  if (v.sync !== undefined && v.sync !== null) return v.sync ? `Sincronía de ${v.sync}` : 'Sincronía';
-  if (v.now) return v.date ? `Ahora mismo en ${v.date}` : 'Ahora mismo';
-  if (v.reading?.chapter) return `Lectura de ${v.reading.chapter}${v.reading.passage ? `, pasaje ${v.reading.passage}` : ''}`;
-  if (v.tour?.name) return v.tour.stop ? `${v.tour.name}, parada ${v.tour.stop}` : v.tour.name;
+  if (v.sync !== undefined && v.sync !== null) return v.sync ? t('Sincronía de {nombre}', { nombre: v.sync }) : t('Sincronía');
+  if (v.now) return v.date ? t('Ahora mismo en {fecha}', { fecha: v.date }) : t('Ahora mismo');
+  if (v.reading?.chapter) return v.reading.passage ? t('Lectura de {capitulo}, pasaje {pasaje}', { capitulo: v.reading.chapter, pasaje: v.reading.passage }) : t('Lectura de {capitulo}', { capitulo: v.reading.chapter });
+  if (v.tour?.name) return v.tour.stop ? t('{nombre}, parada {parada}', { nombre: v.tour.name, parada: v.tour.stop }) : v.tour.name;
   if (v.selection) return v.selection;
   // A passage link that opened nothing (its notice, passage-link.js).
-  if (v.passage) return `Enlace a ${v.passage}`;
-  return v.date ? `El mapa en ${v.date}` : 'El mapa';
+  if (v.passage) return t('Enlace a {pasaje}', { pasaje: v.passage });
+  return v.date ? t('El mapa en {fecha}', { fecha: v.date }) : t('El mapa');
 }
 /** «y», or «e» before a word that starts with the sound i (Isaac, Hiram), but not before ie, ia… (Hierápolis). */
 function and(word) { return /^h?[ií](?![aeiouáéíóú])/i.test(word || '') ? 'e' : 'y'; }
@@ -157,9 +162,11 @@ function and(word) { return /^h?[ií](?![aeiouáéíóú])/i.test(word || '') ? 
     stays open, the second year after the first) gets the date, so the label and the browser's list tell them apart. A name with the date already in
     it stays as it is. */
 function distinctName(name, previous, date) {
-  if (!name || !date || !previous || name.endsWith(` en ${date}`)) return name;
-  if (previous !== name && !previous.startsWith(`${name} en `)) return name;
-  return `${name} en ${date}`;
+  if (!name || !date || !previous) return name;
+  const suf = BE.idioma?.current === 'zh' ? `（${date}）` : ` en ${date}`;
+  if (name.endsWith(suf)) return name;
+  if (previous !== name && !previous.startsWith(`${name}${BE.idioma?.current === 'zh' ? '（' : ' en '}`)) return name;
+  return `${name}${suf}`;
 }
 /** The tab's title for a view: its name first, so the browser's history list and bookmarks tell entries apart. The
     landing keeps the page's own title. */

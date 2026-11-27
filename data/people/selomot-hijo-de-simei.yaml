@@ -3,6 +3,8 @@ id: selomot-hijo-de-simei
 name: Selomot
 names:
 - name: Selomot
+  zh:
+    name: 示罗摩
 perspicacia: 1200003995#1
 disambiguation: El guersonita hijo de Simeí (1Cr 23:9); no el Selomot izharita, también llamado Selomit (Perspicacia «Selomot»,
   núm. 2).
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Selomot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Selomot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示罗摩”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%BD%97%E6%91%A9/
 relations:
 - type: kin
   person: simei-descendiente-de-ladan
@@ -30,6 +35,8 @@ relations:
   reason: 1Cr 23:9 lo nombra el primero de los tres hijos de Simeí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:9把他列为示每三个儿子中的第一个。
 - type: kin
   person: haziel
   word: brother
@@ -39,6 +46,8 @@ relations:
   reason: 1Cr 23:9 da a Selomot, Haziel y Harán como los tres hijos de Simeí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:9说示罗摩、哈薛和哈兰是示每的三个儿子。
 - type: kin
   person: haran-hijo-de-simei
   word: brother
@@ -48,5 +57,15 @@ relations:
   reason: 1Cr 23:9 da a Selomot, Haziel y Harán como los tres hijos de Simeí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:9说示罗摩、哈薛和哈兰是示每的三个儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 革顺人示每的儿子示罗摩（代上23:9）；不是以斯哈人示罗密，也叫示罗摩（《洞悉圣经》“示罗摩”第2条）。
+  name: 示罗摩
+  reason: 《洞悉圣经》“示罗摩”第1条；代上23:9。
+  summary: 革顺族利未人，是示每三个儿子中的长子，他们在大卫时代率领拉但的各父家。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：大卫作王快结束的时候）'
 narrative_order:
   series: 2-samuel
   order: 24010
@@ -37,5 +39,15 @@ links:
 - title: 2 Samuel 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/24/
   type: bible
+  zh:
+    title: '撒母耳记下 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/24/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '迦得让大卫选择惩罚'
+  summary: '大卫为数点民众的事悔改，承认自己的罪。耶和华派先知迦得去问他：要饥荒、被敌人追赶，还是瘟疫？大卫宁愿落在耶和华手里，因为耶和华有怜悯。'
+  reason: '撒下24:10-14。王仍在耶路撒冷，约押带着数点结果回到了那里（撒下24:8）。在大卫作王快结束的时候（《洞悉圣经》“登记”和“迦得”第3条）：从公元前1070年（他已在耶路撒冷）到约公元前1040年，撒母耳记下结束（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

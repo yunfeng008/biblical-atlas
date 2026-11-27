@@ -2,6 +2,8 @@
 id: sidonios-y-tirios-llevan-cedro-a-jope
 title: Sidonios y tirios llevan cedro del Líbano a Jope
 date:
+  zh:
+    text: '公元前537至536年之间（叙事时间：在公元前537年提斯利月的祭坛之后，在公元前536年以亚月的根基之前）'
   from: -536
   to: -535
   precision: range
@@ -40,5 +42,15 @@ links:
 - title: Esdras 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/3/
   type: bible
+  zh:
+    title: '以斯拉记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/3/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '西顿人和推罗人把黎巴嫩香柏木运到约帕'
+  summary: '归回的人雇用石匠和工匠，并给西顿人和推罗人食物和油，让他们经海路把黎巴嫩的香柏木运到约帕，此事得到居鲁士准许。'
+  reason: '以斯拉记3:7把它放在祭坛（3:6）和根基（3:8）之间，而《洞悉圣经》「所罗巴伯」为这两者定了日期。《洞悉圣经》「圣殿」「推罗」和《以赛亚的预言》（一）把那些香柏木与第二圣殿联系起来。约帕没有有档案的人物。'
+  checked_on: '2026-11-25'
+  status: pending

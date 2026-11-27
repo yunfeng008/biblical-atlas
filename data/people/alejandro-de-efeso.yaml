@@ -3,6 +3,8 @@ id: alejandro-de-efeso
 name: Alejandro
 names:
 - name: Alejandro
+  zh:
+    name: '亚历山大'
 perspicacia: 1200000192#4
 date:
   from: 55
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 55 e.c.
+  zh:
+    text: '约公元55年'
 disambiguation: El judío del motín de Éfeso (Hch 19:33, 34). Perspicacia lo separa del hijo de Simón de Cirene, del pariente
   de Anás y de los de 1 y 2 Timoteo.
 distinct_from:
@@ -35,8 +39,23 @@ links:
 - title: 'Perspicacia: «Alejandro»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Alejandro/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚历山大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7/'
 - title: Hechos 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/19/
   type: bible
+  zh:
+    title: '使徒行传 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/19/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '亚历山大'
+  disambiguation: '以弗所暴动中的犹太人（徒19:33、34）。《洞悉圣经》把他和古利奈人西门的儿子、亚那的亲属以及提摩太前、后书中的人区分开来。'
+  summary: '犹太人，在以弗所暴动期间被其他犹太人推到剧场前面。他举手示意大家安静，想要为自己辩护，但众人看出他是犹太人，就为亚底米喊了两个小时。'
+  reason: '《洞悉圣经》“亚历山大”第4条；徒19:33、34。暴动约在55年，发生在保罗在以弗所停留的末期（《洞悉圣经》“底米丢”第1条；研究3，第26段）。'
+  not_claimed:
+  - '他想对民众说什么：《作彻底的见证》只是推测，他可能是想把犹太人和基督徒区分开来。'
+  checked_on: '2026-11-25'
+  status: pending

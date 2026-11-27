@@ -3,6 +3,8 @@ id: jakin-sacerdote
 name: Jakín
 names:
 - name: Jakín
+  zh:
+    name: 雅斤
 perspicacia: 1200002276#2
 summary: Sacerdote cuya casa paterna tuvo el turno 21 de los que organizó David. Al menos un descendiente suyo, o un sacerdote
   del mismo nombre, vivió en Jerusalén tras el destierro.
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Jakín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jak%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅斤”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%96%A4/
 relations:
 - type: holds_office
   office: priest
@@ -27,6 +32,8 @@ relations:
   reason: 1Cr 9:10 lo nombra entre los sacerdotes; Perspicacia «Jakín», núm. 2, lo llama sacerdote.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:10把他列在祭司之中；《洞悉圣经》“雅斤”第2条称他为祭司。
 - type: kin
   person: aaron
   word: ancestor
@@ -37,8 +44,18 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:17 da a esta casa el vigésimo primero.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:1开始列出亚伦的后裔分班，24:17把第21班给了这个父家。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - jakin-hijo-de-simeon
 disambiguation: 'Jakín núm. 2 de Perspicacia: el sacerdote del turno 21. No el hijo de Simeón.'
+
+zh:
+  disambiguation: 《洞悉圣经》“雅斤”第2条：第二十一班的祭司。不是西缅的儿子。
+  name: 雅斤
+  reason: 《洞悉圣经》“雅斤”第2条；代上9:10。
+  summary: 祭司，他的父家抽中了大卫所设的24班圣职中的第21班。至少他的一个后裔（或同名的祭司）在流亡后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

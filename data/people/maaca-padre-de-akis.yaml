@@ -3,6 +3,8 @@ id: maaca-padre-de-akis
 name: Maacá
 names:
 - name: Maacá
+  zh:
+    name: 玛迦
 perspicacia: 1200002803#8
 disambiguation: El padre de Akís, rey de Gat (1Re 2:39); no Maacá hija de Talmái, madre de Absalón, ni Maacá hijo de Nacor,
   ni el reino de Maacá.
@@ -26,12 +28,21 @@ links:
 - title: 'Perspicacia: «Maacá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maac%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%BF%A6/
 - title: 'Perspicacia: «Maoc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maoc/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛俄”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E4%BF%84/
 - title: 1 Reyes 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/2/
   type: bible
+  zh:
+    title: 列王纪上 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/2/
 relations:
 - type: same_as
   person: maoc
@@ -45,5 +56,15 @@ relations:
     del nombre, sin darlo por seguro.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“玛迦”第8条和“玛俄”认为，王上2:39亚吉的父亲玛迦可能是玛俄，因为名字相近，但没有定下来。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛迦
+  disambiguation: 亚吉的父亲，迦特王（王上2:39）；不是达买的女儿玛迦（押沙龙的母亲），也不是拿鹤的儿子玛迦，也不是玛迦王国。
+  summary: 亚吉的父亲；所罗门初年，示米的两个奴隶逃到迦特王亚吉那里。《洞悉圣经》认为他可能是扫罗时代亚吉的父亲玛俄。
+  reason: 《洞悉圣经》“玛迦”第8条和“玛俄”；王上2:39。
+  checked_on: '2026-11-27'
+  status: pending

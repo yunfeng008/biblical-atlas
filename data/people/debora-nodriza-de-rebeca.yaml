@@ -3,6 +3,8 @@ id: debora-nodriza-de-rebeca
 name: Débora
 names:
 - name: Débora
+  zh:
+    name: 底波拉
 perspicacia: 1200001138#1
 disambiguation: Débora la nodriza de Rebeca; no Débora la profetisa, esposa de Lapidot.
 distinct_from:
@@ -18,12 +20,21 @@ links:
 - title: 'Perspicacia: «Débora»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/D%C3%A9bora/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底波拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E6%B3%A2%E6%8B%89/
 - title: Génesis 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/24/
   type: bible
+  zh:
+    title: 创世记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/24/
 - title: Génesis 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/35/
   type: bible
+  zh:
+    title: 创世记 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/35/
 relations:
 - type: died_in
   place: betel
@@ -35,6 +46,8 @@ relations:
   reason: 'Gé 35:8: murió y la enterraron al pie de la colina de Betel, bajo un roble.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创35:8：她死了，葬在伯特利山脚下的橡树底下。
 - type: tie
   person: rebeca
   word: mistress
@@ -47,5 +60,15 @@ relations:
     Rebeca.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创24:59：乳母随利百加同去，注释说她已经是她的仆人。创35:8称她为利百加的乳母底波拉。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 利百加的乳母底波拉；不是先知底波拉（拉比多的妻子）。
+  name: 底波拉
+  reason: 《洞悉圣经》“底波拉”第1条；创24:59称她为利百加的乳母，没有提名字。
+  summary: 利百加的乳母，从伯土利的家陪她同行。她在以撒家、后来在雅各家服侍多年。死在伯特利，葬在一棵大树下，就是亚伦巴古。
+  checked_on: '2026-11-27'
+  status: pending

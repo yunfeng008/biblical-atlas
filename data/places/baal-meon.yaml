@@ -3,15 +3,29 @@ id: baal-meon
 name: Baal-Meón
 names:
 - name: Baal-Meón
+  zh:
+    name: '巴力免'
 - name: Beón
   note: Nombre de Nú 32:3; Perspicacia cree que designa la misma ciudad.
+  zh:
+    name: '比稳'
+    note: '民32:3中的名称；《洞悉圣经》认为指同一座城。'
 - name: Bet-Baal-Meón
   note: Quizá su nombre completo, en Jos 13:17.
+  zh:
+    name: '伯巴力免'
+    note: '可能是书13:17中的全名。'
 - name: Bet-Meón
   note: Forma breve de Bet-Baal-Meón en Jer 48:23; Perspicacia la cree probablemente la misma ciudad.
+  zh:
+    name: '伯免'
+    note: '耶48:23中伯巴力免的简称；《洞悉圣经》认为很可能是同一座城。'
 - name: Maʽin
   modern: true
   note: Ruinas con las que Perspicacia identifica la ciudad, en la meseta moabita al suroeste de Medebá.
+  zh:
+    name: '马因'
+    note: '《洞悉圣经》用来认定该城的废墟，位于米底巴西南的摩押高原。'
 type: city
 lat: 31.679501
 lon: 35.735321
@@ -36,11 +50,26 @@ links:
 - title: 'Perspicacia: «Baal-meón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal-me%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴力免”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8A%9B%E6%A2%85%E5%AE%89/'
 - title: 'Perspicacia: «Beón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Be%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比稳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%AE%89/'
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: '民数记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '巴力免'
+  summary: '摩押北部高原的一座城，分给了流便；流便重建了这城并给它改了名。摩押王米沙后来把它收回给摩押。'
+  reason: '《洞悉圣经》“巴力免”和“比稳”：死海以东约12公里的马因废墟；民32:3、38。OpenBible：仅取该点。'
+  checked_on: '2026-11-25'
+  status: pending

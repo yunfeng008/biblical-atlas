@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: después de la zarza y antes del éxodo)'
+  zh:
+    text: '公元前1514至1513年（叙事时间：荆棘丛之后、出埃及之前）'
 narrative_order:
   series: exodo
   order: 4018
@@ -37,5 +39,15 @@ links:
 - title: Éxodo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/4/
   type: bible
+  zh:
+    title: '出埃及记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/4/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西离开米甸，回到埃及'
+  summary: '摩西向叶忒罗告假，要回去看自己的弟兄，叶忒罗平平安安地送他走。耶和华告诉他，想要杀他的人都死了；摩西就带着西坡拉和儿子们骑驴出发，手里拿着杖。'
+  reason: '接在荆棘丛之后，研究3把荆棘丛定在约公元前1514年；出埃及在公元前1513年之前。《洞悉圣经》“叶忒罗”和“西坡拉”讲了他带着两个儿子出发。'
+  checked_on: '2026-11-25'
+  status: pending

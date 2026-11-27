@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：押沙龙叛乱之后，大卫已经在耶路撒冷作王）'
 narrative_order:
   series: 2-samuel
   order: 19024
@@ -35,5 +37,15 @@ links:
 - title: 2 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/19/
   type: bible
+  zh:
+    title: '撒母耳记下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/19/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '米非波设出来迎接王'
+  summary: '米非波设自从王逃走之后就没有梳洗过，他向王解释说洗巴欺骗他、诽谤他。大卫吩咐把田地分给他们两个人，米非波设放弃了田地。'
+  reason: '撒下19:24-30。第25节的注释承认“从耶路撒冷来”：会面的地点不确定，没有确定任何人的位置。日期：从1070年（研究3）到约公元前1040年，即撒母耳记下结束的时候（诸书年表）。'
+  checked_on: '2026-11-25'
+  status: pending

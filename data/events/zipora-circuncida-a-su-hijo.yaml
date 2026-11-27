@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: después de la zarza y antes del éxodo)'
+  zh:
+    text: '公元前1514至1513年（叙事时间：荆棘丛之后、出埃及之前）'
 narrative_order:
   series: exodo
   order: 4024
@@ -33,5 +35,15 @@ links:
 - title: Éxodo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/4/
   type: bible
+  zh:
+    title: '出埃及记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/4/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '西坡拉在路上给儿子行割礼'
+  summary: '在夜宿的地方，按《洞悉圣经》的说法，耶和华借天使要置人于死地。西坡拉用石刀给儿子行割礼，用包皮触碰他的脚，说“血郎”。'
+  reason: '路上的住宿地点没有名字，所以这个事件没有给任何人定位。这事在荆棘丛（约公元前1514年，研究3）和公元前1513年出埃及之间。《洞悉圣经》“西坡拉”。'
+  checked_on: '2026-11-25'
+  status: pending

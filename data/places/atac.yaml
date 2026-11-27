@@ -3,6 +3,8 @@ id: atac
 name: Atac
 names:
 - name: Atac
+  zh:
+    name: '亚达'
 type: city
 lat: 31.61593
 lon: 34.8783
@@ -21,8 +23,21 @@ links:
 - title: 'Perspicacia: «Atac»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atac/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚达”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A1%94/'
 - title: 1 Samuel 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/30/
   type: bible
+  zh:
+    title: '撒母耳记上 30（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/30/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚达'
+  summary: '犹大的一座城，大卫击败亚玛力人后，将从他们夺来的部分战利品送至此地。地点不详。'
+  reason: '《洞悉圣经》“亚达”；撒上30:26、30。OpenBible：仅取这些点。'
+  coord_note: '基尔贝特阿特尔的点，OpenBible的第一个认定，将其等同于犹大的以帖。《洞悉圣经》未定位。'
+  checked_on: '2026-11-25'
+  status: pending

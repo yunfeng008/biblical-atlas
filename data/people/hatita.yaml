@@ -3,6 +3,8 @@ id: hatita
 name: Hatitá
 names:
 - name: Hatitá
+  zh:
+    name: 哈提他
 perspicacia: '1200001916'
 summary: De él descendía una familia de porteros levitas; una parte salió del destierro en el grupo de Zorobabel (537 a.e.c.).
 reason: Perspicacia «Hatitá»; Esd 2:42.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Hatitá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hatit%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈提达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8F%90%E8%BE%BE/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 哈提他
+  reason: 《洞悉圣经》“哈提他”；拉2:42。
+  summary: 一个利未守门家族的先祖；其中一部分人跟着所罗巴伯的一群人离开了流亡地（公元前537年）。
+  checked_on: '2026-11-27'
+  status: pending

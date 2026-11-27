@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+  zh:
+    text: 公元前1117–1078年之间（叙事时间：扫罗在位初期）
 narrative_order:
   series: 1-samuel
   order: 14031
@@ -34,5 +36,15 @@ links:
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: 撒母耳记上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 百姓吃带血的肉，扫罗筑起第一座祭坛
+  summary: 追赶非利士人从密抹到亚雅仑之后，疲惫的士兵把掳来的牲畜宰在地上，吃带血的肉。扫罗命人把牲畜宰在大石上，筑起他的第一座祭坛。
+  reason: 撒上14:31-35；《洞悉圣经》“亚雅仑”第1条。没有说那块石头在哪里：不定位任何人。年代：扫罗受膏之后（1117年，研究3），他去世之前（1078年，《洞悉圣经》“约拿单”第2条）。
+  checked_on: '2026-11-25'
+  status: pending

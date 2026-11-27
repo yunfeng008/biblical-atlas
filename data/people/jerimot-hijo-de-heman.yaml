@@ -3,8 +3,13 @@ id: jerimot-hijo-de-heman
 name: Jerimot
 names:
 - name: Jerimot
+  zh:
+    name: 耶利末
 - name: Jeremot
   note: Así se le llama en 1Cr 25:22; Perspicacia «Jeremot», núm. 4, y «Jerimot», núm. 4, lo dan por el mismo.
+  zh:
+    name: 耶利摩
+    note: 代上25:22这样称呼他；《洞悉圣经》"耶利摩"第4条和"耶利末"第4条都认为是同一人。
 perspicacia: 1200002423#4
 disambiguation: El hijo de Hemán (1Cr 25:4, 22); no Jerimot, príncipe de Neftalí, ni Jeremot, hijo de Musí (Perspicacia «Jeremot»
   y «Jerimot»).
@@ -18,9 +23,15 @@ links:
 - title: 'Perspicacia: «Jeremot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeremot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利摩”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E6%91%A9/
 - title: 'Perspicacia: «Jerimot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerimot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利末”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E6%9C%AB/
 relations:
 - type: kin
   person: heman-hijo-de-joel
@@ -32,6 +43,8 @@ relations:
   reason: 1Cr 25:4, 22 lo cuenta entre los hijos de Hemán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:4、22把他列在希幔的儿子之中。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -46,3 +59,11 @@ distinct_from:
 - jeremot-descendiente-de-bani
 - jeremot-descendiente-de-elam
 - jeremot-descendiente-de-zatu
+
+zh:
+  name: 耶利末
+  summary: 利未人，哥辖人，希幔的儿子。又名耶利摩，掣签得了第15签，率领那一班乐师。
+  reason: 《洞悉圣经》"耶利摩"第4条；代上25:4、22。
+  disambiguation: 希幔的儿子（代上25:4、22）；不是拿弗他利的首领耶利末，也不是母示的儿子耶利摩（《洞悉圣经》"耶利摩"和"耶利末"）。
+  checked_on: '2026-11-27'
+  status: pending

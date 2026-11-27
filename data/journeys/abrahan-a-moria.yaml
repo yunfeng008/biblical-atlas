@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1913 y 1881 a.e.c. (tiempo narrativo: después del despido de Ismael y antes de la muerte de Sara)'
+  zh:
+    text: '公元前1913年到1881年之间（叙事时间：打发以实玛利走后、撒拉去世之前）'
 companions:
 - isaac
 summary: Dios pide a Abrahán que ofrezca a Isaac. Tras tres días de camino desde Beer-Seba, en una montaña de Moria el ángel
@@ -44,6 +46,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1913 y 1881 a.e.c. (tiempo narrativo: después del despido de Ismael y antes de la muerte de Sara)'
+    zh:
+      text: '公元前1913年到1881年之间（叙事时间：打发以实玛利走后、撒拉去世之前）'
   note: Sale de madrugada con Isaac, dos siervos, un burro y la leña.
   reason: Gé 21:33 lo pone en Beer-Seba, y Perspicacia «Abrahán» hace salir de allí el viaje a Moria. Fecha narrativa del
     suceso «Abrahán ofrece a Isaac en Moria».
@@ -55,6 +59,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他清早出发，带着以撒、两个仆人、一头驴和柴。'
+    reason: '创21:33说他在别是巴，《洞悉圣经》“亚伯拉罕”条说去摩利亚的旅程从那里出发。叙事日期见“亚伯拉罕在摩利亚献以撒”事件。'
 - order: 2
   place: monte-moria
   reference: Gé 22:4-18
@@ -66,6 +73,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1913 y 1881 a.e.c. (tiempo narrativo: después del despido de Ismael y antes de la muerte de Sara)'
+    zh:
+      text: '公元前1913年到1881年之间（叙事时间：打发以实玛利走后、撒拉去世之前）'
   note: Llega al tercer día. Llama al lugar Jehová-Yiré.
   reason: Gé 22:2-14 pone el sacrificio en un monte de la tierra de Moria. Misma fecha narrativa.
   sources:
@@ -74,6 +83,9 @@ stops:
   - it-jehova-yire
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '第三天到达。他称那地方为耶和华以勒。'
+    reason: '创22:2-14说献祭在摩利亚地的一座山上。叙事日期相同。'
 - order: 3
   place: beer-seba
   reference: Gé 22:19
@@ -85,6 +97,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1913 y 1881 a.e.c. (tiempo narrativo: después del despido de Ismael y antes de la muerte de Sara)'
+    zh:
+      text: '公元前1913年到1881年之间（叙事时间：打发以实玛利走后、撒拉去世之前）'
   note: Abrahán sigue viviendo allí.
   reason: Gé 22:19 dice que volvieron juntos a Beer-Seba. Misma fecha narrativa.
   sources:
@@ -92,3 +106,12 @@ stops:
   - it-beer-seba
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '亚伯拉罕继续住在那里。'
+    reason: '创22:19说他们一起回到了别是巴。叙事日期相同。'
+zh:
+  name: '亚伯拉罕带以撒去摩利亚'
+  summary: '神要求亚伯拉罕献上以撒。从别是巴出发走了三天，在摩利亚的一座山上，天使拦住了他，神用一只公羊代替了他的儿子；大家一起回到别是巴。'
+  reason: '创21:33、34和22:19说亚伯拉罕出发前和回来后都在别是巴，《洞悉圣经》“亚伯拉罕”条说这趟旅程从别是巴到摩利亚。没有具体年份：叙事日期见“亚伯拉罕在摩利亚献以撒”事件。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: igal-hijo-de-jose
 name: Igal
 names:
 - name: Igal
+  zh:
+    name: 以迦
 perspicacia: 1200002140#1
 date:
   from: -1511
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1512 a.e.c.
+  zh:
+    text: 公元前1512年
 disambiguation: Igal hijo de José, espía de Isacar; no el guerrero de David ni el descendiente de David.
 summary: Uno de los jefes de la tribu de Isacar, hijo de José, elegido entre los doce espías que Moisés mandó a Canaán. Fue de los diez
   que desanimaron al pueblo con su informe. Jehová decretó que murieran por ello.
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Igal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Igal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%BF%A6/
 - title: Números 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/13/
   type: bible
+  zh:
+    title: 民数记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/13/
 relations:
 - type: kin
   person: jose-padre-de-igal
@@ -39,8 +49,18 @@ relations:
   reason: Nú 13:7 lo llama hijo de José.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民13:7称他为约瑟的儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - igal-hijo-de-natan
 - igal-hijo-de-semaya
+
+zh:
+  disambiguation: 约瑟的儿子以迦，以萨迦的探子；不是大卫的勇士，也不是大卫的后裔。
+  name: 以迦
+  reason: 《洞悉圣经》“以迦”第1条；民13:7、31-33；14:36-38（只有约书亚和迦勒得以存活）。
+  summary: 以萨迦支派的首领之一，是约瑟的儿子，被选为摩西派往迦南的十二个探子之一。他是十个用报告使百姓灰心的探子之一。耶和华命定他们因此而死。
+  checked_on: '2026-11-27'
+  status: pending

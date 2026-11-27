@@ -3,8 +3,13 @@ id: maaca-hija-de-uriel
 name: Maacá
 names:
 - name: Maacá
+  zh:
+    name: 玛迦
 - name: Micaya
   note: Así la llama 2Cr 13:2, según Perspicacia «Maacá», núm. 9.
+  zh:
+    name: 米该亚
+    note: 代下13:2这样称呼她，据《洞悉圣经》“玛迦”第9条。
 perspicacia: 1200002803#9
 disambiguation: La madre del rey Abiyam y abuela de Asá; no Maacá hija de Talmái, la madre de Absalón, ni las demás Maacá
   de Perspicacia.
@@ -37,9 +42,15 @@ links:
 - title: 'Perspicacia: «Maacá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maac%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%BF%A6/
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: 列王纪上 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/
 relations:
 - type: kin
   person: absalon
@@ -52,6 +63,8 @@ relations:
   reason: '1Re 15:2, 10: nieta de Abisalom, que es Absalón (Perspicacia «Maacá», núm. 9).'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:2、10：押沙龙的孙女（经文写作亚比煞隆，《洞悉圣经》“玛迦”第9条认为是押沙龙）。
 - type: kin
   person: uriel-padre-de-micaya
   word: father
@@ -63,6 +76,8 @@ relations:
   reason: '2Cr 13:2: Micaya, hija de Uriel de Guibeá, madre de Abías; Perspicacia «Maacá», núm. 9, dice que Micaya es Maacá.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下13:2：米该亚，基比亚人乌列的女儿，亚比亚的母亲；《洞悉圣经》“玛迦”第9条说米该亚就是玛迦。
 - type: kin
   person: tamar-hija-de-absalon
   word: mother
@@ -75,5 +90,15 @@ relations:
     lo ve posible.
   checked_on: '2026-10-13'
   status: pending
+  zh:
+    reason: 《洞悉圣经》“乌列”第3条推断她是他玛的女儿，他玛是押沙龙的女儿（代下13:2）；“他玛”第3条只认为可能。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 玛迦
+  disambiguation: 亚比央王的母亲、亚撒的祖母；不是达买的女儿（押沙龙的母亲），也不是《洞悉圣经》其他的玛迦。
+  summary: 押沙龙的孙女，罗波安最宠爱的妻子，亚比央王的母亲。她作太后的时候为圣柱造了一个偶像，孙子亚撒把她从位子上撤下来。
+  reason: 《洞悉圣经》“玛迦”第9条，和“乌列”第3条（说她是乌列的女儿）；王上15:2、10、13。
+  checked_on: '2026-11-27'
+  status: pending

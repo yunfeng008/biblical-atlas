@@ -3,6 +3,8 @@ id: pitom
 name: Pitom
 names:
 - name: Pitom
+  zh:
+    name: '比东'
 type: city
 lat: null
 lon: null
@@ -20,8 +22,20 @@ links:
 - title: 'Perspicacia: «Pitom»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pitom/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比东”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E4%B8%9C/'
 - title: Éxodo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/1/
   type: bible
+  zh:
+    title: '出埃及记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: pending
+zh:
+  name: '比东'
+  summary: '被奴役的以色列人为法老建造的储货城，与兰塞一同建造。地点不详。'
+  reason: '《洞悉圣经》“比东”：没有确定的认定，所提出的认定都以兰塞二世为压迫者为前提，而《洞悉圣经》不接受这一看法。出1:11。'
+  checked_on: '2026-11-27'
+  status: pending

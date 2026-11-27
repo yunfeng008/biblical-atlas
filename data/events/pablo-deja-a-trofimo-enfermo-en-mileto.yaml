@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 61-65 e.c. (tiempo narrativo: orden incierto, fecha aproximada)'
+  zh:
+    text: '约公元61–65年之间（叙事时间：次序不确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 2853
@@ -35,10 +37,23 @@ links:
 - title: 2 Timoteo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-timoteo/4/
   type: bible
+  zh:
+    title: '提摩太后书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%90%8E%E4%B9%A6/4/'
 - title: 'Perspicacia: «Trófimo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tr%C3%B3fimo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“特罗非摩”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E7%BD%97%E9%9D%9E%E6%91%A9/'
 note: Orden 2853 de la serie hechos, antes del segundo encierro (2855). Ninguna fuente ordena esta parada frente a Troas o
   Nicópolis.
 checked_on: '2026-10-13'
 status: pending
+zh:
+  title: '保罗把生病的特罗非摩留在米利都'
+  summary: '特罗非摩在第一次坐监获释后又与保罗同行，但在离他故乡以弗所不远的米利都，他病倒了，保罗只好丢下他继续前行。'
+  reason: '提后4:20。《洞悉圣经》“特罗非摩”和“米利都”：第一次坐监获释后，在某个没有说明的时间，保罗再次来到米利都，把特罗非摩留在那里。在约65年再次坐监之前。'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '使徒行传系列第2853号，在第二次坐监（2855）之前。没有资料确定这一站相对于特罗亚或尼哥波立的次序。'

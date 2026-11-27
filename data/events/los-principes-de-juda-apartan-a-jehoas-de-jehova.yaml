@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 876 y 858 a.e.c. (tiempo narrativo: después de morir Jehoiadá y antes de la muerte del rey)'
+  zh:
+    text: '公元前876–858年之间（叙事时间：在耶何耶大去世之后、王去世之前）'
 narrative_order:
   series: 2-cronicas
   order: 24017
@@ -34,5 +36,15 @@ links:
 - title: 2 Crónicas 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-cronicas/24/
   type: bible
+  zh:
+    title: '历代志下 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/24/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '犹大的首领使约阿施离弃耶和华'
+  summary: '耶何耶大死后，犹大的首领向约阿施屈身下拜，王听从了他们。他们离弃耶和华的殿，去拜神柱和偶像，不听上帝差来的先知。'
+  reason: '代下24:17-19；《洞悉圣经》“约阿施”第1条。在耶何耶大去世之后，他在王第二十三年还活着（公元前876年，《洞悉圣经》“迦特”），在858年之前（附录A6-A表）。众首领去见王，王在耶路撒冷作王（代下24:1）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 647 y 607 a.e.c. (tiempo narrativo: durante la obra de Jeremías en Judá, antes de caer Jerusalén)'
+  zh:
+    text: '公元前647–607年之间（叙事时间：在耶利米在犹大传道期间，耶路撒冷陷落之前）'
 places:
 - monte-moria
 - jerusalen
@@ -37,16 +39,34 @@ links:
 - title: Jeremías 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/19/
   type: bible
+  zh:
+    title: '耶利米书 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/19/'
 - title: Jeremías 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/20/
   type: bible
+  zh:
+    title: '耶利米书 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/20/'
 - title: 'Perspicacia: «Pasjur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pasjur/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴施户珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%96%BD%E6%88%B7%E7%8F%A5/'
 history:
 - date: '2026-10-13'
   change: 'Sale de la serie jeremias (orden 19014): el capítulo no nombra rey ni da año, y el libro va por temas, así que
     nada lo sitúa antes o después de los demás.'
   source: it-jeremias-libro
+  zh:
+    change: '从耶利米系列中移出（顺序19014）：这一章没有提到王，也没有给年份，而且这卷书是按主题编排的，所以没有什么能把它排在其他事件之前或之后。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '巴施户珥把耶利米放在枷里'
+  summary: '耶利米在圣殿的院子里重复陀斐特的警告。圣殿总管巴施户珥打了他，把他放在枷里过了一夜；放他出来后，耶利米宣告他要死在巴比伦流放地，然后耶利米发出哀叹。'
+  reason: '耶20:1：巴施户珥听见耶利米在院子里说的话（19:14、15）。《上帝借耶利米对我们说话》第7章第7-11段把20:7-18的哀叹和这次虐待联系起来。没有王：公元前647至607年之间（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

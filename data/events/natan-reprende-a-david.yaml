@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: con el Arca ya en Jerusalén y antes de terminarse 2 Samuel)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：约柜已经在耶路撒冷，撒母耳记下写完之前）'
 narrative_order:
   series: 2-samuel
   order: 12001
@@ -37,5 +39,15 @@ links:
 - title: 2 Samuel 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/12/
   type: bible
+  zh:
+    title: '撒母耳记下 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/12/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '拿单为拔示巴和乌利亚的事责备大卫'
+  summary: '耶和华差遣拿单，他讲了一个比喻：富人抢了穷人的小母羊。“你就是那个人”：刀剑必不离开他的家。大卫承认自己的罪；他会得到赦免，但孩子要死。'
+  reason: '研究3把约柜到达耶路撒冷放在1070年之后，把撒母耳记下结束放在约公元前1040年。诗篇51篇的标题把它放在这里；《洞悉圣经》“拿单”第2条，和“大卫”。'
+  checked_on: '2026-11-25'
+  status: pending

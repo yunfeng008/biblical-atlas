@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 e.c., tras la Pascua
+  zh:
+    text: '公元31年，逾越节之后'
 narrative_order:
   series: a7
   order: 33
@@ -34,3 +36,10 @@ sources:
 - jy-cap-35
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '山上宝训'
+  summary: '在同一座山的山坡上，面对从犹太、耶路撒冷、推罗和西顿来的人，耶稣医治病人，讲了一篇以谁是快乐的人开头的讲论。'
+  reason: '附录A7-C第14行：迦百农附近。《看看“美地”》（第28页）说迦百农离讲道的地方不远。'
+  checked_on: '2026-11-25'
+  status: pending

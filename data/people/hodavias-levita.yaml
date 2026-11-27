@@ -3,8 +3,14 @@ id: hodavias-levita
 name: Hodavías
 names:
 - name: Hodavías
+  zh:
+    name: 何大维雅
 - name: Hodevá
+  zh:
+    name: 何达瓦
 - name: Judá
+  zh:
+    name: 犹大
 perspicacia: 1200002048#4
 summary: 'Cabeza de una familia de levitas: 74 de sus descendientes volvieron de Babilonia en 537 a.e.c. Nehemías lo llama
   Hodevá, y Esdras 3, Judá.'
@@ -19,6 +25,9 @@ links:
 - title: 'Perspicacia: «Hodavías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hodav%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何达威雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E8%BE%BE%E5%A8%81%E9%9B%85/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -33,3 +42,11 @@ distinct_from:
 - juda-musico-de-la-procesion
 disambiguation: 'Hodavías núm. 4 de Perspicacia, también Hodevá y Judá: el antepasado de los levitas de Esd 2:40, no el patriarca
   hijo de Jacob.'
+
+zh:
+  disambiguation: 《洞悉圣经》“何大维雅”第4条，也叫何达瓦和犹大：拉2:40利未人的先祖，不是雅各的儿子、族长犹大。
+  name: 何大维雅
+  reason: 《洞悉圣经》“何大维雅”第4条；拉2:40。
+  summary: 一个利未家族的首领：他的后裔中有74人在公元前537年从巴比伦回来。尼希米称他为何达瓦，拉3章称他为犹大。
+  checked_on: '2026-11-27'
+  status: pending

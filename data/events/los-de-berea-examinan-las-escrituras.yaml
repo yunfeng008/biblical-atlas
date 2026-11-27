@@ -33,8 +33,19 @@ history:
 - date: '2026-09-29'
   change: 'La fecha pasa de narrativa a anclada: Perspicacia «Berea», párr. 2, pone la llegada a la ciudad hacia 50.'
   source: it-berea
+  zh:
+    change: '日期从叙事时间改为锚定时间：《洞悉圣经》“庇哩亚”第2段说他约在50年到达这座城。'
 - date: '2026-09-29'
   change: La razón nombra la fuente que da el año.
   source: hch-17
+  zh:
+    change: '原因中点明了给出年份的来源。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '庇哩亚人查考圣经'
+  summary: '庇哩亚的犹太人以良好的态度接受了这话，天天查考圣经，核对所听见的是否属实。帖撒罗尼迦来的煽动者赶到，保罗只好离开；西拉和提摩太留了下来。'
+  reason: '《洞悉圣经》“保罗”（第16段）和“西拉、西拉努”（第5段）；“庇哩亚”第2段把这次访问定在约50年。'
+  search: '庇哩亚人 查考 圣经'
+  checked_on: '2026-11-25'
+  status: pending

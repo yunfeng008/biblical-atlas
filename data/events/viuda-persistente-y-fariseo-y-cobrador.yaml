@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Principios de 33 e.c., antes de la llegada a Betania
+  zh:
+    text: '公元33年初，来到伯大尼之前'
 places:
 - galilea
 - region-de-samaria
@@ -37,9 +39,21 @@ history:
 - date: '2026-09-29'
   change: La razón dice ahora que A7-F no decide entre Samaria y Galilea, y por eso el suceso no sitúa a nadie.
   source: lucas-18
+  zh:
+    change: '原因现在说附录A7-F没有在撒玛利亚和加利利之间作决定，所以这件事不定位任何人。'
 - date: '2026-09-29'
   change: A7-F dice «Samaria o Galilea» sin decidir, así que el suceso ya no pone a Jesús en Galilea.
   source: lucas-18
+  zh:
+    change: '附录A7-F说“撒玛利亚或加利利”，没有决定，所以这件事不再把耶稣定位在加利利。'
 present: []
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '坚持不懈的寡妇和法利赛人与税吏的比喻'
+  summary: '耶稣用坚持不懈的寡妇向不义的法官求告的比喻，鼓励人不住地祷告；用法利赛人和税吏的比喻，教导人要谦卑。'
+  reason: '附录A7-F给出时间，说“撒玛利亚或加利利”，没有决定，所以不定位任何人；《耶稣》第94章。年份：《洞悉圣经》“拉撒路”（第7段）把复活定在33年初，附录A7-G把伯大尼定在尼散月8日。'
+  search: '坚持不懈的寡妇'
+  checked_on: '2026-11-25'
+  status: pending

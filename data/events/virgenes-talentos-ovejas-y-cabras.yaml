@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 11
+  zh:
+    text: '公元33年尼散月11日'
 places:
 - monte-de-los-olivos
 people:
@@ -44,5 +46,15 @@ history:
   change: 'Se añaden como presentes Pedro, Santiago, Juan y Andrés: las parábolas continúan la respuesta que Jesús les daba
     en el monte de los Olivos.'
   source: mateo-25
+  zh:
+    change: '加上在场的彼得、雅各、约翰和安得烈：这些比喻继续回答耶稣在橄榄山上给他们的答复。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '十个童女、才干和绵羊山羊的比喻'
+  summary: '他就在那里讲了三个比喻：十个童女、才干，以及绵羊和山羊分开。'
+  reason: '附录A7-G的表格给出了日期和地点。太25:1-46。耶稣继续回答四位使徒在山上问他的记号（《耶稣》第111、112章）。'
+  search: '十个童女 才干 绵羊和山羊'
+  checked_on: '2026-11-25'
+  status: pending

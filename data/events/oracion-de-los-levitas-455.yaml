@@ -3,6 +3,8 @@ id: oracion-de-los-levitas-455
 title: Los levitas repasan en oración la historia de Israel
 type: speech
 date:
+  zh:
+    text: '公元前455年提斯利月24日'
   from: -454
   to: -454
   precision: day
@@ -51,5 +53,15 @@ links:
 - title: Nehemías 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/9/
   type: bible
+  zh:
+    title: '尼希米记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/9/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '利未人在祷告中回顾以色列的历史'
+  summary: '八个利未人请民众赞美耶和华，回顾他与以色列的交往，从亚伯兰到被掳，承认国民的不忠。最后他们宣布一份由首领、利未人和祭司盖章的书面承诺。'
+  reason: '尼9:5列出说话的人；公元前455年提斯利月24日（《洞悉圣经》“以斯拉”第1条；“示利比雅”第3条）。甲篾不列入人物：“甲篾”在这里看作他家族的代表。顺序109005：在禁食之后。'
+  checked_on: '2026-11-25'
+  status: pending

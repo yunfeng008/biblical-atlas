@@ -3,6 +3,8 @@ id: jehozabad-hijo-de-obed-edom
 name: Jehozabad
 names:
 - name: Jehozabad
+  zh:
+    name: 约萨拔
 perspicacia: 1200002399#1
 disambiguation: El hijo de Obed-Edom, portero (1Cr 26:4); no Jehozabad, uno de los que mataron a Jehoás (Perspicacia «Jehozabad»,
   núm. 1 y 3).
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jehozabad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehozabad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约萨拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E8%90%A8%E6%8B%94/
 relations:
 - type: kin
   person: obed-edom-coreita
@@ -26,8 +31,18 @@ relations:
   reason: '1Cr 26:4: el segundo de los hijos de Obed-Edom.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:4：俄别·以东的第二个儿子。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - jehozabad-hijo-de-somer
 - jehozabad-oficial-de-jehosafat
+
+zh:
+  name: 约萨拔
+  disambiguation: 俄别·以东的儿子、守门人约萨拔（代上26:4）；不是杀死约阿施的约萨拔（《洞悉圣经》“约萨拔”第1条和第3条）。
+  summary: 利未人，俄别·以东的次子，大卫时代在圣所当守门人。
+  reason: 《洞悉圣经》“约萨拔”第1条；代上26:4。
+  checked_on: '2026-11-27'
+  status: pending

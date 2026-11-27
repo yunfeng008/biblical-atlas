@@ -3,9 +3,14 @@ id: ciudad-de-la-sal
 name: Ciudad de la Sal
 names:
 - name: Ciudad de la Sal
+  zh:
+    name: 盐城
 - name: Khirbet Qumran (Horvat Qumeran)
   modern: true
   note: Sitio con el que Perspicacia identifica la ciudad, en la orilla noroeste del mar Muerto.
+  zh:
+    name: 库姆兰废墟（霍尔瓦特库梅兰）
+    note: 《洞悉圣经》把这座城定在这里，在死海西北岸。
 type: city
 lat: 31.740833
 lon: 35.458611
@@ -23,5 +28,15 @@ links:
 - title: 'Perspicacia: «Sal, Ciudad de la»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sal-Ciudad-de-la/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“盐城”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%90%E5%9F%8E/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 盐城
+  summary: 犹大在旷野的一座城，被定为库姆兰废墟，在死海西北岸，在耶路撒冷以东约20公里。
+  reason: 《洞悉圣经》“盐城”；书15:62。OpenBible：只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: nergal-sarezer-samgar
 name: Nergal-Sarézer
 names:
 - name: Nergal-Sarézer
+  zh:
+    name: 尼甲沙利薛
 perspicacia: 1200003229#1
 disambiguation: El príncipe al que la TNM da el título de samgar en Jer 39:3; no es el rabmag del mismo nombre que sale en
   ese versículo.
@@ -16,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c.
+  zh:
+    text: 公元前607年
 summary: Príncipe babilonio de Nabucodonosor. Cuando cayó la muralla de Jerusalén en 607 a.e.c., entró en la ciudad con los
   demás príncipes y tomó asiento en la Puerta del Medio.
 reason: Perspicacia «Nergal-sarézer», núm. 1; Jer 39:2, 3. La TNM lo llama el samgar; con la división del hebreo que da la
@@ -29,9 +33,15 @@ links:
 - title: 'Perspicacia: «Nergal-sarézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nergal-sar%C3%A9zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼甲沙利薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E7%94%B2%E6%B2%99%E5%88%A9%E8%96%9B/
 - title: Jeremías 39 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/39/
   type: bible
+  zh:
+    title: 耶利米书 39（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/39/
 relations:
 - type: tie
   person: nabucodonosor-ii
@@ -43,5 +53,15 @@ relations:
   reason: Jer 39:3 lo cuenta entre los príncipes del rey de Babilonia, que Jer 39:1 llama Nabucodonosor.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶39:3把他列在巴比伦王的众首领之中，耶39:1称那王为尼布甲尼撒。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 新世界译本在耶39:3称他为三甲的那位首领；不是同名同节出现的拉墨。
+  name: 尼甲沙利薛
+  reason: 《洞悉圣经》“尼甲沙利薛”第1条；耶39:2、3。新世界译本称他为三甲；按脚注所给的希伯来文分段，《洞悉圣经》把这个头衔当作另一个名字（撒甲尼布）。
+  summary: 尼布甲尼撒的巴比伦首领。公元前607年耶路撒冷城墙倒塌时，他和其他首领一起进城，坐在中门。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jasobeam-el-coreita
 name: Jasobeam
 names:
 - name: Jasobeam
+  zh:
+    name: 雅朔班
 perspicacia: 1200002336#1
 summary: Coreíta que acudió a Ziclag a ayudar a David. Perspicacia ve posible que sea Jasobeam, jefe de los tres guerreros
   principales.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jasobeam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jasobeam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅朔班”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%9C%94%E7%8F%AD/
 relations:
 - type: same_as
   person: joseb-basebet
@@ -27,6 +32,8 @@ relations:
     con un «si».
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“雅朔班”第1条认为代上12:6的可拉人和约设巴设可能是同一个人；“哈摩尼”也用“如果”来提出这个可能。
 - type: kin
   person: core-hijo-de-izhar
   word: ancestor
@@ -38,6 +45,8 @@ relations:
     este pasaje.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:6把他算在可拉人之中；《洞悉圣经》“可拉人”说可拉人是可拉的后裔，并引用这节经文。
 - type: tie
   person: david
   word: master
@@ -47,5 +56,14 @@ relations:
   reason: '1Cr 12:6: se unió a David y lo apoyó en la guerra.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:6：他加入大卫，在战争中支持他。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅朔班
+  reason: 《洞悉圣经》“雅朔班”第1条；代上12:6。
+  summary: 可拉人，来到洗革拉帮助大卫。《洞悉圣经》认为他可能就是三勇士首领雅朔班。
+  checked_on: '2026-11-27'
+  status: pending

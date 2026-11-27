@@ -3,11 +3,19 @@ id: ur
 name: Ur
 names:
 - name: Ur
+  zh:
+    name: '吾珥'
 - name: Ur de los caldeos
   note: Así la llama Gé 11:31.
+  zh:
+    name: '迦勒底的吾珥'
+    note: '创11:31这样称呼它。'
 - name: Al-Muqayyar
   modern: true
   note: Sitio con el que se la identifica por lo general.
+  zh:
+    name: '穆盖亚'
+    note: '一般认定为它的遗址。'
 type: city
 lat: 30.962222
 lon: 46.104444
@@ -27,8 +35,20 @@ links:
 - title: 'Perspicacia: «Ur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ur/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“吾珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%BE%E7%8F%A5/'
 - title: Génesis 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/11/
   type: bible
+  zh:
+    title: '创世记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/11/'
 checked_on: '2026-10-15'
 status: verified
+zh:
+  name: '吾珥'
+  summary: '美索不达米亚的一座城，他拉一家从那里出发往哈兰去。它很繁荣，有城墙和护城河，亚伯拉罕时代幼发拉底河从它的西边流过。'
+  reason: '《洞悉圣经》“吾珥”（第3–6段）一般把它认定为穆盖亚，在巴比伦东南约240公里。《族长时代的世界》（第3段）画出了它。OpenBible：只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

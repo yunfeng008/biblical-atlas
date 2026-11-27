@@ -3,6 +3,8 @@ id: quiryataim
 name: Quiryataim
 names:
 - name: Quiryataim
+  zh:
+    name: '基列亭'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,9 @@ candidates:
     son posteriores al siglo I a.e.c.
   coord_source: openbible:ad54201
   coord_url: https://www.openbible.info/geo/ancient/ad54201/kiriathaim-1
+  zh:
+    name: '底本西北偏西的库拉亚特附近'
+    reason: '《洞悉圣经》说，通常认为它在库拉亚特一带，即底本西北偏西约10公里处，但那里的废墟晚于公元前1世纪。'
 summary: Ciudad al este del Jordán que reconstruyeron los rubenitas. Más tarde fue de Moab, y el rey Mesá dice que la edificó.
 reason: 'Perspicacia «Quiryataim», núm. 1: su sitio es incierto; Nú 32:37. El primer punto de OpenBible cae donde jw.org pone
   Nebo, así que no lo usamos.'
@@ -38,8 +43,20 @@ links:
 - title: 'Perspicacia: «Quiryataim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quiryataim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基烈廷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%83%88%E5%BB%B7/'
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: '民数记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '基列亭'
+  summary: '约旦河东一座由流便人重建的城。后来归摩押，米沙王说是他建造的。'
+  reason: '《洞悉圣经》“基列亭”第1条：其位置不确定；民32:37。OpenBible的第一个点落在jw.org标注尼波的位置，因此我们不采用。'
+  checked_on: '2026-11-27'
+  status: pending

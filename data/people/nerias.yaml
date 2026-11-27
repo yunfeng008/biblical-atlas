@@ -3,6 +3,8 @@ id: nerias
 name: Nerías
 names:
 - name: Nerías
+  zh:
+    name: 尼利雅
 perspicacia: '1200003231'
 summary: 'Hijo de Mahseya y padre de dos hermanos: Baruc, el secretario de Jeremías, y Seraya, que llevó a Babilonia el rollo
   con la sentencia contra esa ciudad.'
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Nerías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ner%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%88%A9%E4%BA%9A/
 relations:
 - type: kin
   person: mahseya
@@ -29,5 +34,14 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶32:12给出巴录的家谱：他的父亲尼利雅是玛西雅的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 尼利雅
+  reason: 《洞悉圣经》“尼利雅”；耶32:12。
+  summary: 玛西雅的儿子，是两个兄弟的父亲：耶利米的书记巴录，和把判巴比伦的书卷带到巴比伦的西莱雅。
+  checked_on: '2026-11-27'
+  status: pending

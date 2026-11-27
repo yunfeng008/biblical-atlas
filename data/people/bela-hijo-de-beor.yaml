@@ -3,6 +3,8 @@ id: bela-hijo-de-beor
 name: Bela
 names:
 - name: Bela
+  zh:
+    name: 比拉
 perspicacia: 1200000622#2
 disambiguation: Bela hijo de Beor, rey de Edom; no Bela hijo de Benjamín ni el antiguo nombre de Zóar.
 summary: Primer rey edomita cuyo nombre conocemos. Era hijo de Beor y gobernó desde Dinhabá, mucho antes de que hubiera reyes
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Bela»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bela/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%89/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: beor-padre-de-bela
@@ -31,6 +39,8 @@ relations:
   reason: 'Gé 36:32: Bela hijo de Beor.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:32：比珥的儿子比拉。
 - type: lived_in
   place: dinhaba
   inferred: false
@@ -41,6 +51,8 @@ relations:
   reason: 'Gé 36:32: su ciudad se llamaba Dinhabá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:32：他的城叫亭哈巴。
 - type: holds_office
   place: edom
   office: king
@@ -51,8 +63,18 @@ relations:
   reason: Gé 36:31, 32 lo pone el primero de los reyes que reinaron en Edom.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:31、32把他列为在以东作王的人中的第一位。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - bela-hijo-de-benjamin
 - bela-hijo-de-azaz
+
+zh:
+  disambiguation: 比珥的儿子比拉，以东王；不是便雅悯的儿子比拉，也不是琐珥的旧名。
+  name: 比拉
+  reason: 《洞悉圣经》“比拉”第2条；创36:31、32。
+  summary: 我们所知的第一位以东王。他是比珥的儿子，在亭哈巴执政，远在以色列有王之前。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: otoño de 58 e.c.
+  zh:
+    text: '公元58年秋天'
   detail:
     season: autumn
 narrative_order:
@@ -40,5 +42,14 @@ links:
 - title: Hechos 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/27/
   type: bible
+  zh:
+    title: '使徒行传 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/27/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '保罗在美港发出警告'
+  summary: '艰难地航行到尼多之后，他们绕过撒摩尼，在革哩底的美港抛锚。保罗警告说继续航行很危险，但犹流听从了舵手和船主的意见，决定尝试到非尼基过冬。'
+  reason: '徒27:7-12。赎罪日已经过去，是九月底或十月初（徒27:9的学习注释）；前往罗马的出发时间是58年（研究3第27段）。'
+  checked_on: '2026-11-25'
+  status: pending

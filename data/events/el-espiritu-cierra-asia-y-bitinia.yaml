@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 49-50 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+  zh:
+    text: '约公元49–50年之间（叙事时间：次序确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 1606
@@ -38,5 +40,15 @@ history:
   change: Asia iba primero y situaba a Pablo, Silas y Timoteo donde el espíritu les prohibió predicar. Van primero Frigia
     y Galacia, que recorren (Hch 16:6), luego Misia y Troas.
   source: hch-16
+  zh:
+    change: '亚西亚原来排在第一位，把保罗、西拉和提摩太定位在圣灵禁止他们传道的地方。顺序改为先走弗吕家和加拉太——他们走过这些地方（徒16:6），然后是每西亚和特罗亚。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '圣灵不让他们在亚西亚传道，也不让他们进入庇推尼'
+  summary: '圣灵禁止他们在亚西亚传道。他们想去庇推尼，也没有得到许可，于是经过每西亚，下到特罗亚。'
+  reason: '《洞悉圣经》“亚西亚”（第4段）和“庇推尼”解释了徒16:6-8的路线。'
+  search: '圣灵 禁止 亚西亚 庇推尼'
+  checked_on: '2026-11-25'
+  status: pending

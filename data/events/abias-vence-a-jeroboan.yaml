@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 980 y 978 a.e.c. (tiempo narrativo: reinado de Abías)'
+  zh:
+    text: '公元前980至978年间（叙事时间：亚比雅在位期间）'
 narrative_order:
   series: 2-cronicas
   order: 13013
@@ -33,3 +35,10 @@ sources:
 - tnm-a6-a
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '犹大虽遭耶罗波安设伏仍得胜'
+  summary: '耶罗波安设伏包围犹大。犹大人向耶和华呼求，祭司吹号，上帝击败以色列人：倒下了五十万人。犹大得胜，是因为信靠耶和华。'
+  reason: '代下13:13-18；《洞悉圣经》“亚比雅”第5条和“耶罗波安”第1条。经文没有点名战场：就在洗玛脸山旁边，他们在那里列阵。亚比雅在位期间，公元前980-978年（附录A6-A）。'
+  checked_on: '2026-11-25'
+  status: pending

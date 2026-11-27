@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 34 e.c. (tiempo narrativo: después de Pentecostés y antes de la conversión de Saulo)'
+  zh:
+    text: '公元33至34年之间（叙事时间：五旬节之后、扫罗归信之前）'
 narrative_order:
   series: hechos
   order: 432
@@ -33,3 +35,12 @@ note: 'Las fuentes no dan año: el tramo sale del orden del relato entre dos suc
 search: Bernabé vende un campo
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '信徒凡物公用；巴拿巴卖了一块田'
+  summary: '许多访客在五旬节后留在耶路撒冷。信徒变卖田地房屋，使徒按需要分给人。塞浦路斯的利未人约瑟（又叫巴拿巴）卖了一块地。'
+  reason: '《洞悉圣经》“亚拿尼亚”（第2段）解释了公用的基金；《为上帝的王国作彻底的见证》第3章的一条注释说这是临时自愿的办法。'
+  search: '巴拿巴卖田'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '资料没有给出年份：这个时间段是按叙事顺序推定的，夹在研究3定过年份的两件事之间（33年五旬节和34年扫罗归信）。'

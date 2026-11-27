@@ -3,6 +3,8 @@ id: baraquias
 name: Baraquías
 names:
 - name: Baraquías
+  zh:
+    name: '巴拉加'
 perspicacia: '1200000558'
 disambiguation: Padre de Zacarías en Mt 23:35; no es Berekías, el padre del profeta Zacarías, cuyo nombre se escribe distinto.
 summary: Padre, según Mateo, del Zacarías al que mataron entre el santuario y el altar. Perspicacia recoge la idea de que
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Baraquías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baraqu%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴拉加”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%8B%89%E5%8A%A0/'
 - title: Mateo 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/23/
   type: bible
+  zh:
+    title: '马太福音 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/23/'
 checked_on: '2026-09-30'
 status: verified
 relations:
@@ -32,5 +40,14 @@ relations:
     24:20 (Mt 23:35).
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“巴拉加”认为，他有可能是大祭司耶何耶大的另一个名字，耶何耶大是代下24:20中撒迦利亚的父亲（太23:35）。'
 distinct_from:
 - berekias-hijo-de-ido
+zh:
+  name: '巴拉加'
+  disambiguation: '太23:35中撒迦利亚的父亲；不是先知撒迦利亚的父亲比利家，两人的名字拼写不同。'
+  summary: '按马太的说法，他是在圣所和祭坛之间被杀的那位撒迦利亚的父亲。《洞悉圣经》提到一种看法，认为他就是耶何耶大的另一个名字；太23:35的学习注释补充说，有人认为他是撒迦利亚的祖父或先祖。'
+  reason: '《洞悉圣经》“巴拉加”和“撒迦利亚”第12和20条；太23:35的学习注释。只有马太提到这个名字。'
+  checked_on: '2026-11-25'
+  status: pending

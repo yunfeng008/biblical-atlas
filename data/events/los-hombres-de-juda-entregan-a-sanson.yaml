@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en vida de Sansón, después de Jefté)'
+  zh:
+    text: '约公元前1173年至公元前1117年之间（叙事时间：参孙在世时，耶弗他之后）'
 narrative_order:
   series: jueces
   order: 15009
@@ -36,8 +38,21 @@ links:
 - title: Jueces 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/15/
   type: bible
+  zh:
+    title: '士师记 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/15/'
 - title: 'Perspicacia: «Sansón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sans%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“参孙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%82%E5%AD%99/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '犹大人把参孙交给非利士人'
+  summary: '非利士人在犹大安营，在利希附近寻找参孙。3000个犹大人下到以坦磐石，责备他所做的事，答应不杀他，用两条新绳子捆住他，把他带走。'
+  reason: '士15:9-13；《洞悉圣经》“以坦”第2条，和“利希”。日期：耶弗他之后（约公元前1173年，“耶弗他”），因为这本书几乎是按顺序写的（《洞悉圣经》“士师记”），在扫罗之前（1117年，研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

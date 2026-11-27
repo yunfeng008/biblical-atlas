@@ -3,6 +3,8 @@ id: ezion-gueber
 name: Ezión-Guéber
 names:
 - name: Ezión-Guéber
+  zh:
+    name: 以旬迦别
 type: port
 lat: 29.547181
 lon: 34.980258
@@ -28,8 +30,22 @@ links:
 - title: 'Perspicacia: «Ezión-guéber»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezi%C3%B3n-gu%C3%A9ber/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以旬迦别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%97%AC%E8%BF%A6%E5%88%AB/
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: 民数记 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 以旬迦别
+  summary: 以色列在旷野四十年快结束时安营的地方，可能在亚喀巴湾顶端。几个世纪后，所罗门在那里造了一支船队。
+  reason: 《洞悉圣经》“以旬迦别”；民33:35、36。OpenBible：只取这个点。
+  coord_note: 特尔赫莱费的点，OpenBible 的第二个定点，就是《洞悉圣经》说大多数地理学家接受的地点。那里没有发现摩西时代的东西。《洞悉圣经》没有提到第一个，法老岛。
+  checked_on: '2026-11-25'
+  status: pending

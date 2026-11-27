@@ -17,6 +17,8 @@ recipients:
   text: Congregación de Filipos
   places:
   - filipos
+  zh:
+    text: '腓立比会众'
 carriers:
 - epafrodito
 people:
@@ -29,10 +31,14 @@ context_origin:
   summary: 'Preso en Roma: toda la guardia pretoriana conoce su caso y mandan saludos cristianos de la casa de César.'
   sources:
   - it-filipenses
+  zh:
+    summary: '在罗马被囚：整个御营都知道他的案件，凯撒家里的基督徒也问候他们。'
 context_destination:
   summary: Congregación fundada por Pablo c. 50 en Macedonia; Epafrodito viajó desde allí para ayudarle.
   sources:
   - it-filipenses
+  zh:
+    summary: '约50年在马其顿由保罗建立的会众；以巴弗提从那里前来帮助他。'
 reason: La Tabla y el estudio 3 dan Roma y c. 60-61; Flp 1:13 y 4:22 hablan de la guardia pretoriana y de la casa
   de César.
 sources:
@@ -48,8 +54,19 @@ links:
 - title: 'Perspicacia: «Filipenses, Carta a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Filipenses-Carta-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“腓立比书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%85%93%E7%AB%8B%E6%AF%94%E4%B9%A6/'
 - title: Filipenses 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/filipenses/1/
   type: bible
+  zh:
+    title: '腓立比书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%85%93%E7%AB%8B%E6%AF%94%E4%B9%A6/1/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  book: '腓立比书'
+  reason: '圣经卷目和研究3给出罗马和约60–61年；腓1:13和4:22提到了御营和凯撒的家。'
+  checked_on: '2026-11-25'
+  status: pending

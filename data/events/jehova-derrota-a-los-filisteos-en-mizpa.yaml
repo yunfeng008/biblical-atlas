@@ -9,11 +9,15 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: durante la reunión de Mizpá, antes de reinar Saúl)'
+  zh:
+    text: '约公元前1173年至公元前1117年之间（叙事时间：在米斯巴聚会期间，扫罗作王之前）'
 narrative_order:
   series: 1-samuel
   order: 7007
   elapsed:
     reason: '1Sa 7:7-10: los filisteos se enteran de la reunión y suben a atacar. El texto no dice cuánto tardan.'
+    zh:
+      reason: '撒上7:7-10：非利士人听说他们聚会，就上来攻打。经文没有说用了多长时间。'
 places:
 - mizpa-de-benjamin
 - bet-car
@@ -39,5 +43,15 @@ links:
 - title: 1 Samuel 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/7/
   type: bible
+  zh:
+    title: '撒母耳记上 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/7/'
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: '耶和华在米斯巴击败非利士人'
+  summary: '非利士人攻打聚集在米斯巴的以色列人。撒母耳献上一只羊羔，祈求耶和华；耶和华打雷攻击他们，以色列人追击他们到伯甲南边，撒母耳立了一块石头，叫以便以谢。以色列人收回了自己的城邑。'
+  reason: '《洞悉圣经》“撒母耳”第4、5段、“非利士”和“以便以谢”第2条。日期：耶弗他约从公元前1173年起审判，那时撒母耳还是个孩子（“耶弗他”）；扫罗在公元前1117年受膏（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

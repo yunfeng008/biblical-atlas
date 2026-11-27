@@ -4,6 +4,9 @@ name: Saaraim
 names:
 - name: Saaraim
   note: Significa «doble puerta» (Perspicacia).
+  zh:
+    name: '沙拉音'
+    note: '意思是“双门”（《洞悉圣经》）。'
 type: city
 lat: 31.7355
 lon: 35.02757
@@ -23,5 +26,15 @@ links:
 - title: 'Perspicacia: «Saaraim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Saaraim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙拉音”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E6%8B%89%E9%9F%B3/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '沙拉音'
+  summary: '犹大低地的一座城，靠近以拉谷和亚西加。歌利亚死后，逃跑的非利士人一直逃到那里，以及迦特和以革伦。'
+  reason: '《洞悉圣经》“沙拉音”第1条；书15:36；撒上17:52。不是西缅的沙拉音。OpenBible：仅取该点。'
+  coord_note: '基尔贝特西拉，OpenBible的第一个认同地点；《洞悉圣经》未给出具体地点。'
+  checked_on: '2026-11-27'
+  status: pending

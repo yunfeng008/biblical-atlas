@@ -3,6 +3,8 @@ id: sobai
 name: Sobái
 names:
 - name: Sobái
+  zh:
+    name: 朔拜
 perspicacia: '1200004076'
 summary: Levita de quien descendía una familia de porteros del templo que volvió del destierro.
 reason: Perspicacia «Sobai»; Esd 2:42.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Sobai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sobai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“朔拜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%94%E6%8B%9C/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 朔拜
+  reason: 《洞悉圣经》“朔拜”；拉2:42。
+  summary: 利未人，一个圣殿守门人家族的先祖，这个家族从流亡中回来了。
+  checked_on: '2026-11-27'
+  status: pending

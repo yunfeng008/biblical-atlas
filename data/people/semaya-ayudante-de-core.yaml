@@ -3,6 +3,8 @@ id: semaya-ayudante-de-core
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#9
 disambiguation: Ayudante de Coré en tiempos de Ezequías (2Cr 31:15). Perspicacia «Semaya», núm. 9, ve posible que sea el descendiente
   de Jedutún del núm. 8; no es ninguno de los demás Semaya.
@@ -42,6 +44,9 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 relations:
 - inferred: false
   type: accompanies
@@ -52,6 +57,8 @@ relations:
   reason: '2Cr 31:15: repartía las porciones en las ciudades de los sacerdotes bajo la dirección de Coré.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:15：他在可拉的督导下，在祭司的各城分发供物。
 - inferred: true
   type: same_as
   person: semaya-levita-de-ezequias
@@ -63,5 +70,15 @@ relations:
     que limpió el templo.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“示玛雅”认为第9条（可拉的助手，代下31:15）可能是第8条，即洁净圣殿的耶杜顿后代。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 希西家时代可拉的助手（代下31:15）。《洞悉圣经》“示玛雅”第9条认为他可能是第8条耶杜顿的后代；不是其他示玛雅。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第9条；代下31:14、15。
+  summary: 利未人，希西家在位时，在守门人可拉的督导下，忠心地在祭司的各城分发弟兄们的供物。
+  checked_on: '2026-11-27'
+  status: pending

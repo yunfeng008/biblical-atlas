@@ -3,9 +3,14 @@ id: siene
 name: Siene
 names:
 - name: Siene
+  zh:
+    name: '色弗尼'
 - name: Asuán
   modern: true
   note: Ciudad egipcia con la que Perspicacia identifica Siene, en la orilla este del Nilo, frente a Elefantina.
+  zh:
+    name: '阿斯旺'
+    note: '埃及的一座城，《洞悉圣经》把它等同于赛伊尼，位于尼罗河东岸，与象岛相对。'
 type: city
 lat: 24.088919
 lon: 32.899731
@@ -31,8 +36,22 @@ links:
 - title: 'Perspicacia: «Siene»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Siene/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“色弗尼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%89%B2%E5%BC%97%E5%B0%BC/'
 - title: Ezequiel 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/29/
   type: bible
+  zh:
+    title: '以西结书 29（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/29/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '色弗尼'
+  summary: '古埃及南端的一座城，位于尼罗河第一瀑布旁，与象岛相对：即今天的阿斯旺。那里是一个集市。以西结把它当作该国的南界。'
+  reason: '《洞悉圣经》“色耶尼”；结29:10；30:6。《洞悉圣经》“密夺”，第2条，以及“埃及，埃及人”将其定在南部边界，与北部的密夺相对。OpenBible坐标：仅取该点。'
+  not_claimed:
+  - '西尼就是以赛亚所说的西尼之地：《洞悉圣经》“西尼地”条目说有些学者相信这一点，但并不接受。'
+  checked_on: '2026-11-27'
+  status: pending

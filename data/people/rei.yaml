@@ -3,6 +3,8 @@ id: rei
 name: Reí
 names:
 - name: Reí
+  zh:
+    name: '利以'
 perspicacia: '1200003685'
 summary: Uno de los hombres poderosos de David. No quiso sumarse a Adonías cuando este intentó hacerse rey. La Biblia solo
   lo nombra en ese momento.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Reí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Re%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利以”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E4%BB%A5/'
 - title: 1 Reyes 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/1/
   type: bible
+  zh:
+    title: '列王纪上 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/列王纪上/1/'
 relations:
 - type: tie
   person: david
@@ -28,5 +36,13 @@ relations:
   reason: 1Re 1:8 lo nombra junto a los guerreros poderosos de David; Perspicacia «Reí» lo cuenta entre ellos.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王上1:8把他与大卫的勇士并列；《洞悉圣经》“利以”把他算在其中。'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '利以'
+  summary: '大卫的勇士之一。亚多尼雅图谋作王时，他没有附和。圣经只在那时提到他。'
+  reason: '《洞悉圣经》“利以”；王上1:8。'
+  checked_on: '2026-11-27'
+  status: pending

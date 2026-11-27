@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: entre c. 34 y 36 e.c. (Gálatas no da la fecha)
+  zh:
+    text: '约公元34–36年之间（加拉太书没有给出日期）'
 places:
 - arabia
 - damasco
@@ -33,5 +35,15 @@ history:
   change: Recibe orden en la serie de Hechos, entre pablo-predica-en-damasco (919) y huida-de-damasco (923), y la razón dice
     por qué.
   source: galatas-1
+  zh:
+    change: '在使徒行传系列中得到编号，排在 pablo-predica-en-damasco（919）和 huida-de-damasco（923）之间，理由说明了为什么。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗去阿拉伯'
+  summary: '归信之后，保罗在阿拉伯待了一段时间，又回到大马士革。不知道他去了阿拉伯的哪一部分，也不知道是在他最初几天传道之前还是期间。'
+  reason: '《洞悉圣经》“保罗”（第6、7段）和“阿拉伯”（关于加1:17）：只有顺序不确定。排在大马士革传道和逃离之间：加1:17的注释认为他可能在前后都传过道。'
+  search: '保罗 在阿拉伯'
+  checked_on: '2026-11-25'
+  status: pending

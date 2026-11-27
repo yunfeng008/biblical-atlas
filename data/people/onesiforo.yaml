@@ -3,6 +3,8 @@ id: onesiforo
 name: Onesíforo
 names:
 - name: Onesíforo
+  zh:
+    name: '阿尼色弗'
 date:
   from: 65
   to: 65
@@ -22,18 +24,28 @@ links:
 - title: 'Perspicacia: «Onesíforo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ones%C3%ADforo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“阿尼色弗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E5%B0%BC%E8%89%B2%E5%BC%97/'
 - title: 2 Timoteo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-timoteo/1/
   type: bible
+  zh:
+    title: '提摩太后书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/提摩太后书/1/'
 perspicacia: '1200003329'
 history:
 - date: '2026-10-13'
   change: 'onesiforo/lived_in/efeso pasa a inferred: true. 2Ti 1:18 solo habla de sus servicios en Éfeso; que viviera allí
     lo deduce Perspicacia «Asia».'
+  zh:
+    change: '阿尼色弗/住在/以弗所改为推断：提后1:18只说他在以弗所的事奉；他住在那里是《洞悉圣经》“亚细亚”推断的。'
   source: it-asia
 - date: '2026-10-13'
   change: Lo daba por cristiano de Éfeso como hecho. 2Ti 1:18 solo habla de sus servicios allí; la residencia la deduce Perspicacia
     «Asia», como ya dice onesiforo/lived_in/efeso.
+  zh:
+    change: '原来把他当作以弗所的基督徒来写，这是事实。提后1:18只说他在那里的事奉；住处是《洞悉圣经》“亚细亚”推断的，阿尼色弗/住在/以弗所已这样写。'
   source: 2-timoteo-1
 checked_on: '2026-10-13'
 status: verified
@@ -49,6 +61,8 @@ relations:
     4:19 saluda a su casa. El texto no lo dice.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“亚细亚”几乎肯定他住在以弗所，保罗在那里记念他的事奉（提后1:16-18），提后4:19问候他的家人。经文没有明说。'
 - type: accompanies
   person: pablo
   date:
@@ -67,3 +81,11 @@ relations:
   reason: Lo busca en Roma y lo encuentra (2Ti 1:17). La Tabla de los libros fecha 2 Timoteo hacia 65.
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: '他在罗马寻找保罗，找到了他（提后1:17）。圣经卷目把提摩太后书定在约65年。'
+zh:
+  name: '阿尼色弗'
+  summary: '基督徒，几乎可以肯定住在以弗所。当亚细亚的其他人离弃保罗时，他到罗马寻找保罗，直到找到他，不以保罗的锁链为耻。'
+  reason: '《洞悉圣经》“阿尼色弗”和“亚细亚”（关于提摩太后书的最后一段）；提后1:15-18；4:19。'
+  checked_on: '2026-11-25'
+  status: pending

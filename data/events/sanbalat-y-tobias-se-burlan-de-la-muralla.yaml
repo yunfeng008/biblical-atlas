@@ -2,6 +2,8 @@
 id: sanbalat-y-tobias-se-burlan-de-la-muralla
 title: Sanbalat y Tobías se burlan de la muralla
 date:
+  zh:
+    text: '公元前455年（阿布月4日至以禄月25日之间）'
   from: -454
   to: -454
   precision: year
@@ -37,5 +39,15 @@ links:
 - title: Nehemías 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/4/
   type: bible
+  zh:
+    title: '尼希米记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/4/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '参巴拉和多比雅嘲笑城墙'
+  summary: '参巴拉大怒，在同伴和撒玛利亚军队面前讥笑犹太人，多比雅说一只狐狸就能把他们的墙推倒。尼希米祷告，城墙修到一半高。'
+  reason: '《洞悉圣经》“尼希米”，第3条：嘲笑在工程期间持续，从公元前455年阿布月4日到以禄月25日。没有说参巴拉在哪里说话；只有尼希米留在耶路撒冷。尼希米系列，按书卷顺序。'
+  checked_on: '2026-11-25'
+  status: pending

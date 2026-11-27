@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元33年尼散月14日'
 places:
 - jerusalen
 people:
@@ -38,5 +40,15 @@ history:
 - date: '2026-09-29'
   change: 'Judas entra en personas: Jn 13:2-11 y Perspicacia «Judas» dicen que Jesús le lavó los pies a él también.'
   source: juan-13
+  zh:
+    change: '犹大列入人物：约13:2-11和《洞悉圣经》“犹大”说，耶稣也给他洗了脚。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '给使徒洗脚'
+  summary: '吃饭的时候，耶稣逐一给使徒洗脚，教导他们要谦卑地彼此服事。'
+  reason: '附录A7-G的表格给出了日期和地点。约13:1-20；附录B12-B。《洞悉圣经》“犹大”第14段说，犹大的脚也洗了。'
+  search: '给使徒洗脚'
+  checked_on: '2026-11-25'
+  status: pending

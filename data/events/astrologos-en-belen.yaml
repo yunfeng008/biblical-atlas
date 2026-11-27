@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: entre 1 a.e.c. y 1 e.c.
+  zh:
+    text: '公元前1年至公元1年之间'
 narrative_order:
   series: a7
   order: 7
@@ -32,5 +34,15 @@ links:
 - title: Mateo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/2/
   type: bible
+  zh:
+    title: '马太福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/2/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '占星家在伯利恒向孩子下拜'
+  summary: '那颗星把他们带到孩子和他母亲所在的房子。他们俯伏下拜，献上黄金、乳香和没药。梦中得到警告，不要回去见希律，他们就从另一条路回自己的地方去了。'
+  reason: '附表A7-A第7行。太2:11的学习注释和《洞悉圣经》“约瑟”第8条认为，住在房子里说明耶稣已不是刚出生的婴儿。'
+  checked_on: '2026-11-25'
+  status: pending

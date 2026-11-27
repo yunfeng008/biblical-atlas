@@ -3,6 +3,8 @@ id: aser-hijo-de-jacob
 name: Aser
 names:
 - name: Aser
+  zh:
+    name: 亚设
 disambiguation: Aser hijo de Jacob; no la tribu que lleva su nombre.
 summary: Octavo hijo de Jacob y segundo de Zilpá, la sierva de Lea. En su bendición final, Jacob le prometió abundancia
   de alimentos.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Aser»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aser/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚设”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%AE%BE/
 - title: Génesis 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/30/
   type: bible
+  zh:
+    title: 创世记 30（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/30/
 relations:
 - type: kin
   person: jacob
@@ -38,6 +46,8 @@ relations:
   reason: 'Perspicacia «Aser», párr. 2: hijo de Jacob y Zilpá (Gé 30:12, 13).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚设”第2段：雅各和悉帕的儿子（创30:12、13）。
 - type: born_in
   place: haran
   inferred: true
@@ -50,6 +60,8 @@ relations:
     junto a Harán (Gé 30:13; 35:26).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“便雅悯”第2段：雅各除了便雅悯以外的儿子都生在巴旦亚兰，雅各住在哈兰附近（创30:13；35:26）。
 - type: kin
   person: zilpa
   word: mother
@@ -62,6 +74,8 @@ relations:
   reason: 'Gé 30:12, 13: hijo que Zilpá le dio a Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创30:12、13：悉帕给雅各生的儿子。
 - type: lived_in
   place: egipto
   inferred: false
@@ -70,6 +84,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: entra en Egipto con la casa de Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他和雅各家一起进入埃及。
 - type: lived_in
   place: gosen
   inferred: false
@@ -80,6 +96,8 @@ relations:
     con su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创47:4-6、11：法老让约瑟的兄弟住在歌珊，就是兰塞地；约瑟把他们和父亲安置在那里。
 - type: died_in
   place: egipto
   inferred: false
@@ -88,13 +106,27 @@ relations:
   reason: 'Éx 1:1, 6: llegó a Egipto con Jacob y allí murió, como sus hermanos y toda aquella generación.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出1:1、6：他和雅各一起到了埃及，在那里去世，和他的兄弟们以及那一代人一样。
 perspicacia: '1200000414'
 history:
 - date: '2026-09-29'
   change: 'Concordancia en la razón de nacio_en: «todos los hijos […] nacieron», no «nació». El dato no cambia.'
   source: genesis-29
+  zh:
+    change: 对 born_in 关系的理由作了统一：“雅各的儿子们都生在……”而不是“他生在……”；数据不变。
 - date: '2026-09-29'
   change: La razón de dónde nació cita Gé 30:13, donde nace, en lugar de Gé 29:4 y 31:41, que no lo nombran.
   source: genesis-30
+  zh:
+    change: 出生地理由引用的创30:13是他出生的那节，而不是没有提到他的创29:4和31:41。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 雅各的儿子亚设；不是以他命名的支派。
+  name: 亚设
+  reason: 《洞悉圣经》“亚设”第1条第2段；创30:12、13和49:20。
+  summary: 雅各的第八个儿子，是利亚的婢女悉帕所生的第二个儿子。雅各在最后的祝福中应许他食物丰盛。
+  checked_on: '2026-11-27'
+  status: pending

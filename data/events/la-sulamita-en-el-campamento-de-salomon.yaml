@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1037 y 1020 a.e.c. (tiempo narrativo: a comienzos del reinado de Salomón, antes de que escribiera el Cantar)'
+  zh:
+    text: '公元前1037年至公元前1020年之间（叙事时间：所罗门统治初期，他写雅歌之前）'
 narrative_order:
   series: cantar-de-los-cantares
   order: 1002
@@ -34,8 +36,21 @@ links:
 - title: El Cantar de los Cantares 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/el-cantar-de-los-cantares/1/
   type: bible
+  zh:
+    title: '雅歌 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%9B%85%E6%AD%8C/1/'
 - title: 'Perspicacia: «Cantar de los Cantares, El»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cantar-de-los-Cantares-El/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅歌”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%AD%8C/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '书拉密女在所罗门的营地'
+  summary: '所罗门把一个乡下姑娘带到他的营地。她只想见她的牧人，向宫里的女子解释自己为什么皮肤黑，不被王的饰物打动。'
+  reason: '《圣经全部是受上帝感示的，都是有益的》第22卷第5-7段，和《洞悉圣经》“雅歌”：所罗门的营地在书念附近。日期：从他登基（1037年，研究3）到这本书（约公元前1020年，诸书年表）之间。'
+  checked_on: '2026-11-25'
+  status: pending

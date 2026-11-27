@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en el siglo XII a.e.c., antes de que Saúl fuera ungido rey)'
+  zh:
+    text: '约公元前1173年至公元前1117年之间（叙事时间：在公元前12世纪，扫罗受膏为王之前）'
 narrative_order:
   series: 1-samuel
   order: 5010
@@ -33,14 +35,30 @@ links:
 - title: 1 Samuel 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/5/
   type: bible
+  zh:
+    title: '撒母耳记上 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/5/'
 - title: 'Perspicacia: «Eqrón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eqr%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以革伦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E9%9D%A9%E4%BC%A6/'
 search: Arca Ecrón
 history:
 - date: '2026-09-29'
   change: 'Empezaba c. 1180 y se ordenaba antes de Jefté. Ahora empieza c. 1173: Jefté juzga en los primeros años de Samuel,
     y aquí Samuel ya es un profeta conocido.'
   source: it-jefte
+  zh:
+    change: '原来从约1180年开始，排在耶弗他之前。现在从约1173年开始：耶弗他在撒母耳幼年时作士师，而在这里撒母耳已经是一位知名的先知。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以革伦人请求送回约柜'
+  summary: '约柜到了以革伦，城里的人喊着说，把约柜带来是要害死他们。他们召集首领，请求把约柜送回原处；一些人死了，其余的人长了痔疮。'
+  reason: '撒上5:10–12；《洞悉圣经》“以革伦”第2段和“痔疮”第6段。日期：耶弗他约从公元前1173年开始作士师，那时撒母耳还是孩子（“耶弗他”）；扫罗在公元前1117年受膏（研究3）。《洞悉圣经》“基列耶琳”：公元前12世纪。'
+  search: '约柜 以革伦'
+  checked_on: '2026-11-25'
+  status: 'pending'

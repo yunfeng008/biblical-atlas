@@ -3,8 +3,13 @@ id: elisa
 name: Elisá
 names:
 - name: Elisá
+  zh:
+    name: 以利沙
 - name: Islas de Elisá
   note: Así la nombra Eze 27:7. El nombre viene de Elisá, hijo de Javán.
+  zh:
+    name: 以利沙群岛
+    note: 结27:7这样称呼它。这个名字来自雅完的儿子以利沙。
 type: region
 lat: null
 lon: null
@@ -29,6 +34,10 @@ candidates:
   coord_source: openbible:a71d65f
   coord_url: https://www.openbible.info/geo/ancient/a71d65f/elishah
   checked_on: '2026-10-13'
+  zh:
+    name: 希腊，包括伊利斯和爱奥尼亚
+    reason: 《洞悉圣经》“伊利沙”：迹象指向希腊，而不是塞浦路斯或北非；伯罗奔尼撒的伊利斯，或小亚细亚的爱奥尼亚，都符合。
+    note: 中心：OpenBible 给希腊的点，是它伊利沙条目的一个定点。350公里的半径是我们定的，涵盖伊利斯和爱奥尼亚。
 - name: Sicilia y el sur de Italia
   geometry:
     type: zone
@@ -45,6 +54,10 @@ candidates:
   coord_source: openbible:a71d65f
   coord_url: https://www.openbible.info/geo/ancient/a71d65f/elishah
   checked_on: '2026-10-13'
+  zh:
+    name: 西西里和意大利南部
+    reason: 《洞悉圣经》“伊利沙”：他尔根称它为意大利的一个省，在西西里和意大利南部有希腊殖民地；那里也出产紫色染料。
+    note: 中心：OpenBible 给西西里的点，是它伊利沙条目的另一个定点。半径是我们定的。
 summary: Islas o costas del Mediterráneo que daban a Tiro hilo azul y lana púrpura para los toldos de sus naves. No se sabe
   dónde estaban; los indicios apuntan a Grecia.
 reason: 'Perspicacia «Elisá»: no hay pruebas concluyentes de su ubicación, y el nombre pudo pasar a zonas distintas con los
@@ -60,8 +73,23 @@ links:
 - title: 'Perspicacia: «Elisá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elis%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊利沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%88%A9%E6%B2%99/
 - title: Ezequiel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/27/
   type: bible
+  zh:
+    title: 以西结书 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/27/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 以利沙
+  summary: 地中海的岛屿或海岸，给推罗提供蓝色线和紫色羊毛，做船篷。不知道它们在哪里；迹象指向希腊。
+  reason: 《洞悉圣经》“伊利沙”：没有确凿证据说明它的位置，这个名字几个世纪里可能传给了不同的地区。结27:7。
+  not_claimed:
+  - 肯定是塞浦路斯或迦太基，像 OpenBible 的其他定点提议的那样：《洞悉圣经》说迹象更指向希腊。
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1173 a.e.c. (comienzo de su judicatura)
+  zh:
+    text: '约公元前1173年（他开始审判以色列）'
 narrative_order:
   series: jueces
   order: 11032
@@ -34,5 +36,15 @@ links:
 - title: Jueces 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/11/
   type: bible
+  zh:
+    title: '士师记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/11/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶弗他战胜亚扪人'
+  summary: '耶和华把亚扪人交在耶弗他手里。他从亚罗珥到米尼特和亚伯基拉琳打败他们，攻取了二十座城，亚扪人就服在以色列人面前。'
+  reason: '《洞悉圣经》“耶弗他”第10段；“米尼特”和“亚伯基拉琳”。《洞悉圣经》“耶弗他”第1段：按士11:26的三百年，他的六年审判期约从公元前1173年开始，在他战胜亚扪人的时候。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,10 +3,18 @@ id: elihu-hijo-de-tohu
 name: Elihú
 names:
 - name: Elihú
+  zh:
+    name: 以利户
 - name: Eliab
   note: Así lo llama 1Cr 6:27, según Perspicacia «Elihú», núm. 2.
+  zh:
+    name: 以利押
+    note: 按《洞悉圣经》“以利户”第2条，代上6:27这样称呼他。
 - name: Eliel
   note: Así lo llama 1Cr 6:34, según la misma entrada de Perspicacia.
+  zh:
+    name: 以利业
+    note: 按同一条《洞悉圣经》，代上6:34这样称呼他。
 perspicacia: 1200001306#2
 disambiguation: Elihú hijo de Tohu, levita antepasado de Samuel, al que Crónicas llama también Eliab; no el joven que habló
   a Job ni los otros Eliab y Elihú.
@@ -39,6 +47,9 @@ links:
 - title: 'Perspicacia: «Elihú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elih%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%88%B7/
 relations:
 - type: kin
   person: tohu
@@ -49,6 +60,8 @@ relations:
   reason: '1Sa 1:1: Elihú era hijo de Tohu.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上1:1：以利户是陀户的儿子。
 - type: kin
   person: nahat-hijo-de-zuf
   word: father
@@ -58,6 +71,8 @@ relations:
   reason: '1Cr 6:26, 27: «su hijo Eliab», tras Náhat. Perspicacia cree que Náhat es Tohu.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:26、27：“他的儿子以利押”，在拿辖之后。《洞悉圣经》认为拿辖就是陀户。
 - type: kin
   person: toah
   word: father
@@ -67,5 +82,15 @@ relations:
   reason: '1Cr 6:34: Eliel, «hijo de Tóah». Perspicacia cree que Tóah es Tohu.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:34：以利业是“陀亚的儿子”。《洞悉圣经》认为陀亚就是陀户。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 陀户的儿子以利户，撒母耳的利未先祖，历代志也称他为以利押；不是对约伯说话的年轻人，也不是其他以利押和以利户。
+  name: 以利户
+  reason: 《洞悉圣经》“以利户”第2条；撒上1:1。
+  summary: 先知撒母耳的利未先祖，陀户的儿子、耶罗罕的父亲。历代志也称他为以利押和以利业。
+  checked_on: '2026-11-27'
+  status: pending

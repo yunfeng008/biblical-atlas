@@ -3,6 +3,8 @@ id: aroer-de-gad
 name: Aroer
 names:
 - name: Aroer
+  zh:
+    name: '亚罗珥'
 type: city
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   coord_source: calculation
   note: 'Centro nuestro: unos 10 km al este del punto de Rabá de OpenBible (31,9547 N; 35,9343 E). El radio de 10 km también
     es nuestro; OpenBible propone sitios al oeste.'
+  zh:
+    name: '拉巴以东'
+    reason: '《洞悉圣经》：地点不确定；“对面”拉巴通常理解为城东。'
+    note: '中心由我们设定：OpenBible拉巴点（北纬31.9547；东经35.9343）以东约10公里。10公里半径也是我们设定的；OpenBible提议的是西面的地点。'
 summary: Ciudad de Gad situada frente a Rabá, la capital ammonita. Quizá sea la Aroer de la victoria de Jefté sobre Ammón.
   Es otra que la Aroer del borde del Arnón.
 reason: Perspicacia «Aroer», núm. 2; Jos 13:25.
@@ -35,8 +41,20 @@ links:
 - title: 'Perspicacia: «Aroer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aroer/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚罗珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%BD%97%E7%8F%A5/'
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: '约书亚记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚罗珥'
+  summary: '迦得的一座城，位于亚扪首都拉巴对面。可能正是耶弗他战胜亚扪后所去的亚罗珥。与亚嫩边界的亚罗珥不同。'
+  reason: '《洞悉圣经》“亚罗珥”第2条；书13:25。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: azarias-hijo-de-maaseya
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#24
 disambiguation: El hijo de Maaseya que reparó la muralla junto a su casa (Ne 3:23), núm. 24 de Perspicacia «Azarías»; no los
   otros Azarías que numera.
@@ -44,6 +46,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: kin
   person: maaseya-hijo-de-ananiah
@@ -56,6 +61,8 @@ relations:
   reason: 'Ne 3:23: Azarías hijo de Maaseya; Perspicacia «Maaseya», núm. 13, lo da como padre o antepasado.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:23：玛西雅的儿子亚撒利雅；《洞悉圣经》“玛西雅”第13条说他是父亲或祖先。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -64,5 +71,15 @@ relations:
   reason: 'Ne 3:23, 24: reparó junto a su casa, y el tramo siguiente empezaba en la casa de Azarías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:23、24：他在自家旁边修补，下一段从亚撒利雅的家开始。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 玛西雅的儿子、修补自家旁边城墙的亚撒利雅（尼3:23），《洞悉圣经》“亚撒利雅”第24条；不是它编号的其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第24条；尼3:23、24。
+  summary: 玛西雅的儿子、亚拿尼亚的孙子。公元前455年，他修补了耶路撒冷城墙靠近他家的一段。
+  checked_on: '2026-11-27'
+  status: pending

@@ -2,6 +2,8 @@
 id: abran-y-lot-se-separan
 title: Abrán y Lot se separan
 date:
+  zh:
+    text: '公元前1943年至1933年之间（叙事时间：亚伯兰在迦南的头十年里）'
   from: -1942
   to: -1932
   precision: range
@@ -35,5 +37,15 @@ links:
 - title: Génesis 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/13/
   type: bible
+  zh:
+    title: '创世记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/13/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚伯兰和罗得分开'
+  summary: '亚伯兰的牧人和罗得的牧人争吵，因为那地容不下这么多牲畜。亚伯兰让罗得先选，罗得选了约旦地区，最后在所多玛附近安营。'
+  reason: '公元前1943年至1933年之间（研究3）。《洞悉圣经》“伯特利”第6段认为，选地是在伯特利东边的高处；“罗得”第2段。'
+  checked_on: '2026-11-25'
+  status: pending

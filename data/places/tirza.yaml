@@ -5,6 +5,9 @@ names:
 - name: Tirzá
   note: Perspicacia le da la raíz «complacerse; aprobar», y la nota de Can 6:4 traduce «Ciudad Placentera». Allí se la pone,
     con Jerusalén, como modelo de belleza.
+  zh:
+    name: '得撒'
+    note: '《洞悉圣经》给出它的词根“喜悦；赞同”，歌6:4的注释翻译为“令人喜悦的城”。在那里，它和耶路撒冷一起被当作美的典范。'
 type: city
 lat: 32.2874
 lon: 35.3378
@@ -27,15 +30,31 @@ links:
 - title: 'Perspicacia: «Tirzá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tirz%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“得撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BE%97%E6%92%92/'
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: '列王纪上 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/'
 history:
 - date: '2026-09-29'
   change: El nombre recibe la nota de su significado, que dan la nota de Can 6:4 y Perspicacia «Tirzá».
   source: cantar-de-los-cantares-6
+  zh:
+    change: '名字加上了意思的注释，来自歌6:4的注释和《洞悉圣经》“得撒”。'
 - date: '2026-09-29'
   change: El resumen añade que Josué venció a su rey cananeo (Jos 12:24; Perspicacia «Tirzá», núm. 2).
   source: josue-12
+  zh:
+    change: '摘要补充了约书亚打败它的迦南王（书12:24；《洞悉圣经》“得撒”第2条）。'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '得撒'
+  summary: '迦南的一座王城，约书亚打败了它的王。几个世纪后，它从耶罗波安起作以色列王国的首都，直到暗利建立撒玛利亚；心利在那里死于焚烧的宫殿。'
+  reason: '《洞悉圣经》“得撒”第2条：看来是特尔法拉，在示剑北东北约10公里；王上14:17和16:15-23。OpenBible：只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

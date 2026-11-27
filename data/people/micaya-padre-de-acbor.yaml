@@ -3,8 +3,13 @@ id: micaya-padre-de-acbor
 name: Micaya
 names:
 - name: Micaya
+  zh:
+    name: 米迦雅
 - name: Miqueas
   note: Así lo llama 2Cr 34:20; Perspicacia «Micaya», núm. 4.
+  zh:
+    name: 米迦
+    note: 代下34:20这样称呼他；《洞悉圣经》“米迦雅”第4条。
 perspicacia: 1200003034#4
 disambiguation: El padre de Acbor; no es Micaya hijo de Imlá, el profeta de los días de Acab.
 distinct_from:
@@ -29,8 +34,22 @@ links:
 - title: 'Perspicacia: «Micaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Micaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米该雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%AF%A5%E9%9B%85/
 - title: 2 Reyes 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/22/
   type: bible
+  zh:
+    title: 列王纪下 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/22/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 押博的父亲；不是亚哈时代的先知、音拉的儿子米迦雅。
+  name: 米迦雅
+  reason: 《洞悉圣经》“米迦雅”第4条；王下22:12。
+  summary: 押博的父亲；押博是约西亚派去通过户勒大求问耶和华的五人之一。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Principios de 33 e.c.
+  zh:
+    text: '公元33年初'
 places:
 - betania
 people:
@@ -38,3 +40,11 @@ narrative_order:
 search: Jesús resucita a Lázaro
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶稣使拉撒路复活'
+  summary: '耶稣来到伯大尼时，拉撒路已经在坟墓里四天了。他和马大谈话，和马利亚一起哭泣，呼叫拉撒路，拉撒路就活着出来了。'
+  reason: '附录A7-F的表格给出了时间和地点。《洞悉圣经》“拉撒路”（第3-7段）把这个神迹定在33年初；约11:17的学习注释解释了四天。'
+  search: '耶稣使拉撒路复活'
+  checked_on: '2026-11-25'
+  status: pending

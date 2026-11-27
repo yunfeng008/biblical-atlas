@@ -2,6 +2,8 @@
 id: abran-rescata-a-lot
 title: Abrán rescata a Lot
 date:
+  zh:
+    text: '公元前1943年至1933年之间（叙事时间：亚伯兰在迦南的头十年里）'
   from: -1942
   to: -1932
   precision: range
@@ -42,5 +44,15 @@ links:
 - title: Génesis 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/14/
   type: bible
+  zh:
+    title: '创世记 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/14/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚伯兰救回罗得'
+  summary: '在幔利接到消息，亚伯兰带着318名训练过的家仆和亚摩利盟友出发。他夜间在但袭击入侵者，追赶他们直到大马士革北边的何巴，救回罗得和一切被掳的财物。'
+  reason: '研究3把救罗得放在公元前1933年之前；亚伯兰自公元前1943年起住在迦南。《洞悉圣经》“基大老玛”第3段说袭击发生在但；“亚乃”第1条。'
+  checked_on: '2026-11-25'
+  status: pending

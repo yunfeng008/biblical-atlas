@@ -3,6 +3,8 @@ id: tahtim-hodsi
 name: Tahtim-Hodsí
 names:
 - name: Tahtim-Hodsí
+  zh:
+    name: '他停合示'
 type: region
 lat: null
 lon: null
@@ -24,6 +26,10 @@ candidates:
   reason: Perspicacia «Tahtim-hodsí» no da el sitio exacto; solo la pone en el norte, entre Galaad y Dan-Jaán.
   coord_source: calculation
   note: 'Centro: punto medio entre los puntos de OpenBible de Galaad y Dan. Radio nuestro, la mitad de esa distancia.'
+  zh:
+    name: '国土北部，在基列和但之间'
+    reason: '《洞悉圣经》“他廷合示”没有给出确切地点；只把它放在北部，基列和但雅安之间。'
+    note: '中心：OpenBible 的基列和但两点的中点。半径是我们定的，是这两点距离的一半。'
 summary: Tierra del norte que recorrieron los hombres de Joab con el censo, entre Galaad y Dan-Jaán. No se sabe dónde estaba
   exactamente.
 reason: Perspicacia «Tahtim-hodsí»; 2Sa 24:6.
@@ -35,5 +41,14 @@ links:
 - title: 'Perspicacia: «Tahtim-hodsí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tahtim-hods%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“他廷合示”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E5%BB%B7%E5%90%88%E7%A4%BA/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '他停合示'
+  summary: '约押带人做人口调查时走过的北方土地，在基列和但雅安之间。确切位置不明。'
+  reason: '《洞悉圣经》“他廷合示”；撒下24:6。'
+  checked_on: '2026-11-25'
+  status: pending

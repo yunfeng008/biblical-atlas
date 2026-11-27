@@ -3,6 +3,8 @@ id: cainan-hijo-de-arpaksad
 name: Cainán
 names:
 - name: Cainán
+  zh:
+    name: '该南'
 perspicacia: 1200000858#2
 disambiguation: El Cainán que Lu 3:36 pone entre Arpaksad y Selá; no Quenán, hijo de Enós, al que Lu 3:37 también llama Cainán.
 distinct_from:
@@ -21,9 +23,15 @@ links:
 - title: 'Perspicacia: «Cainán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cain%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“该南”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%AF%A5%E5%8D%97/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: arpaksad
@@ -36,5 +44,16 @@ relations:
     un añadido de copista.'
   checked_on: '2026-09-29'
   status: pending
+  zh:
+    reason: '路3:36称他为亚法撒的儿子。待核实：希伯来文经文说沙拉是亚法撒的儿子，《洞悉圣经》认为很可能是抄写员添上去的。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '该南'
+  disambiguation: '路3:36放在亚法撒和沙拉之间的该南；不是以挪士的儿子该南，路3:37也称他为该南。'
+  summary: '路加放在亚法撒和沙拉之间的名字。创世记的希伯来文经文和少数路加福音手抄本没有这个名字；多数路加福音抄本都有。'
+  reason: '《洞悉圣经》“该南”第2条和“耶稣基督的家谱”；路3:36的学习注释。'
+  not_claimed:
+  - '亚法撒和沙拉之间真的有过一个该南：《洞悉圣经》提到，许多人认为这是抄写错误，学习注释则根据路加福音的手抄本保留了这个名字。'
+  checked_on: '2026-11-25'
+  status: pending

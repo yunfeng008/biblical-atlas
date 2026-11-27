@@ -3,6 +3,8 @@ id: itream
 name: Itream
 names:
 - name: Itream
+  zh:
+    name: 益特念
 perspicacia: '1200002243'
 summary: Sexto hijo de David, que le dio en Hebrón su esposa Eglá.
 reason: Perspicacia «Itream»; 2Sa 3:5.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Itream»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Itream/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以特念”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E7%89%B9%E5%BF%B5/
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: 撒母耳记下 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/3/
 relations:
 - type: kin
   person: david
@@ -29,6 +37,8 @@ relations:
   reason: '2Sa 3:5: el sexto hijo de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:5：他是大卫的第六个儿子。
 - type: kin
   person: egla
   word: mother
@@ -40,6 +50,8 @@ relations:
   reason: '2Sa 3:5: hijo de Eglá, esposa de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:5：他是以格拉（大卫的妻子）所生的儿子。
 - type: born_in
   place: hebron
   inferred: false
@@ -50,5 +62,14 @@ relations:
   reason: '2Sa 3:5: nacido en Hebrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:5：他生在希伯仑。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 益特念
+  reason: 《洞悉圣经》“益特念”；撒下3:5。
+  summary: 大卫的第六个儿子，是大卫的妻子以格拉在希伯仑所生。
+  checked_on: '2026-11-27'
+  status: pending

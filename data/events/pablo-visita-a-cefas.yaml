@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: quizás 36 e.c.
+  zh:
+    text: '可能是公元36年'
 places:
 - jerusalen
 people:
@@ -35,3 +37,11 @@ narrative_order:
   order: 926
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗在耶路撒冷与彼得同住十五天'
+  summary: '保罗成为基督徒后第一次访问耶路撒冷，去见矶法，和他住了十五天。除了主的兄弟雅各，他没有见过别的使徒。'
+  reason: '《洞悉圣经》“彼得”（第20段）和“保罗”（第9段）给出约36年；研究3（第22段）把加1:18的三年算作34-36年。'
+  search: '保罗 拜访 矶法'
+  checked_on: '2026-11-25'
+  status: pending

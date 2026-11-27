@@ -3,6 +3,8 @@ id: acbor-padre-de-baal-hanan
 name: Acbor
 names:
 - name: Acbor
+  zh:
+    name: 押博
 perspicacia: 1200000076#1
 disambiguation: Acbor el edomita; no Acbor hijo de Micaya, oficial del rey Josías.
 summary: Padre de Baal-Hanán, séptimo rey de Edom de la lista.
@@ -15,10 +17,24 @@ links:
 - title: 'Perspicacia: «Acbor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acbor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚革波”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E9%9D%A9%E6%B3%A2/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - acbor-hijo-de-micaya
+
+zh:
+  disambiguation: 以东人押博；不是米该雅的儿子、约西亚王的官员押博。
+  name: 押博
+  reason: 《洞悉圣经》“押博”第1条；创36:38、39。
+  summary: 巴勒哈难的父亲，巴勒哈难是名单上的第七位以东王。
+  checked_on: '2026-11-27'
+  status: pending

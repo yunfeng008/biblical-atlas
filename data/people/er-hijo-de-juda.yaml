@@ -3,6 +3,8 @@ id: er-hijo-de-juda
 name: Er
 names:
 - name: Er
+  zh:
+    name: 珥
 perspicacia: 1200001411#1
 disambiguation: El hijo mayor de Judá; no su sobrino Er, hijo de Selá, ni el Er de la genealogía de Lucas.
 summary: Primogénito de Judá y de la hija de Súa. Judá lo casó con Tamar, pero su conducta desagradó a Jehová, que le quitó
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Er»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Er/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8F%A5/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: juda-hijo-de-jacob
@@ -35,6 +43,8 @@ relations:
   reason: Gé 38:3, 6, 7.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创38:3、6、7。
 - type: kin
   person: sua-suegro-de-juda
   word: grandfather
@@ -46,6 +56,8 @@ relations:
   reason: 'Gé 38:2, 3: nace de la hija de Súa.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创38:2、3：他是书亚的女儿生的。
 - type: kin
   person: tamar-nuera-de-juda
   word: wife
@@ -55,6 +67,8 @@ relations:
   reason: 'Gé 38:6: Judá le da a Tamar por esposa.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创38:6：犹大给他娶了他玛做妻子。
 - type: kin
   person: onan
   word: brother
@@ -66,6 +80,8 @@ relations:
   reason: Gé 38:3, 4, 8.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创38:3、4、8。
 - type: kin
   person: sela-hijo-de-juda
   word: brother
@@ -76,6 +92,8 @@ relations:
   reason: Gé 38:3-5, 11.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创38:3-5、11。
 - type: died_in
   place: canaan
   inferred: false
@@ -86,8 +104,18 @@ relations:
   reason: 'Gé 46:12: murió en Canaán, antes del traslado a Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:12：他死在迦南，是去埃及之前的事。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - er-hijo-de-jesus
 - er-hijo-de-sela
+
+zh:
+  disambiguation: 犹大的长子珥；不是他的侄子示拉的儿子珥，也不是路加家谱里的珥。
+  name: 珥
+  reason: 《洞悉圣经》“珥”第1条；创38:3、6、7。
+  summary: 犹大和书亚女儿的长子。犹大给他娶了他玛为妻，但他的行为让耶和华不喜悦，耶和华在他生子之前就取了他的性命。
+  checked_on: '2026-11-27'
+  status: pending

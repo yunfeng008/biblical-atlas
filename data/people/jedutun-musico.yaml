@@ -3,6 +3,8 @@ id: jedutun-musico
 name: Jedutún
 names:
 - name: Jedutún
+  zh:
+    name: 耶杜顿
 perspicacia: 1200002360#1
 summary: Músico levita de tiempos de David, al frente de uno de los tres grupos de cantores del santuario; seis hijos suyos
   dirigían turnos de músicos. Tres salmos, entre ellos el 39, lo nombran en su encabezamiento.
@@ -23,12 +25,21 @@ links:
 - title: 'Perspicacia: «Jedutún»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jedut%C3%BAn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶杜顿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%9D%9C%E9%A1%BF/
 - title: Salmo 39 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/39/
   type: bible
+  zh:
+    title: 诗篇 39（新世界译本）
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/39/'
 - title: Salmo 62 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/62/
   type: bible
+  zh:
+    title: 诗篇 62（新世界译本）
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/62/'
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -45,3 +56,16 @@ relations:
   reason: '1Cr 25:6: los tres jefes de los cantores, Asaf, Jedutún y Hemán, dependían del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代上25:6：三位歌唱领袖亚萨、耶杜顿和希幔都听命于王。
+
+zh:
+  name: 耶杜顿
+  disambiguation: 他不是《洞悉圣经》的另一位耶杜顿（第2条），那位利未人的家族出了守门人俄别·以东。
+  summary: 大卫时代的利未乐师，负责圣所三班歌唱者中的一班；他的六个儿子各自带领乐师班次。三篇诗篇的标题提到了他，其中包括诗篇第39篇。
+  reason: 《洞悉圣经》“耶杜顿”第1条，第1至3段；诗篇第39篇的标题。《洞悉圣经》认为他以前叫以探，标题指的是曲调或乐器，不是说他就是作者。
+  not_claimed:
+  - 耶杜顿写了诗篇第39篇：标题把这篇诗归给大卫。
+  - 耶杜顿和以探肯定是同一个人：《洞悉圣经》只说他们似乎是同一个人。
+  checked_on: '2026-11-27'
+  status: pending

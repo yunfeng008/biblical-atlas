@@ -2,6 +2,9 @@
 id: jehova-da-la-ley-de-la-vaca-roja
 title: Jehová da a Moisés y Aarón la ley de la vaca roja
 date:
+  zh:
+    text: '公元前1512年至1474年之间（叙事时间：以色列人在旷野的岁月，可拉叛乱之后、亚伦去世之前）'
+    note: '界限是：公元前1512年离开西奈（民10:11），那是在可拉叛乱之前；亚伦死于公元前1474年，据《洞悉圣经》“亚伦”。《民数记》没有把这几章排除在叙述次序之外。'
   from: -1511
   to: -1473
   precision: range
@@ -40,11 +43,27 @@ links:
 - title: Números 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/19/
   type: bible
+  zh:
+    title: '民数记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/19/'
 - title: 'Perspicacia: «Cenizas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cenizas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“灰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%81%B0/'
 - title: 'Perspicacia: «Eleazar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eleazar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以利亚撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A%E6%92%92/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶和华把红母牛的律法给摩西和亚伦'
+  summary: '耶和华吩咐在营外烧一只红母牛，在祭司以利亚撒面前，把灰保存起来。灰调水后，在第三日和第七日洁净摸过死尸的人。'
+  reason: '《洞悉圣经》“以利亚撒”第1条说他主持了这次赎罪祭；“灰”和“母牛”解释洁净的水（来9:13）。经文没有提到营地。'
+  checked_on: '2026-11-25'
+  status: pending

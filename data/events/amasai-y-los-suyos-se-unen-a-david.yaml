@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1080-1078 a.e.c. (tiempo narrativo: mientras David vivía en Ziclag, antes de morir Saúl)'
+  zh:
+    text: '约公元前1080–1078年（叙事时间：大卫住在洗革拉时，扫罗去世之前）'
 narrative_order:
   series: 1-cronicas
   order: 12016
@@ -34,3 +36,10 @@ sources:
 - it-jonatan
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '亚玛撒和便雅悯、犹大人投奔大卫'
+  summary: '大卫出来迎接一些便雅悯人和犹大人，问他们是不是和平而来。亚玛撒受圣灵感动，向他宣誓效忠；大卫接纳他们，立他们作首领。'
+  reason: '代上12:16只说他的避难所；《洞悉圣经》“亚玛撒”第2条把这次会面放在洗革拉。大卫从约公元前1080年（亚吉把洗革拉给大卫）住在那里，直到扫罗死于公元前1078年（《洞悉圣经》“约拿单”第2条）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

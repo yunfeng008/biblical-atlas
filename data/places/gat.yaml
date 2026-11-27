@@ -3,6 +3,8 @@ id: gat
 name: Gat
 names:
 - name: Gat
+  zh:
+    name: '迦特'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,12 @@ candidates:
     Punto de OpenBible.
   coord_source: openbible:a18873f
   coord_url: https://www.openbible.info/geo/ancient/a18873f/gath-1
+  zh:
+    name: '萨菲废丘（扎菲特遗址），在亚实突东南偏东约18公里'
+    reason: '《洞悉圣经》不知道它在哪里，但提到一些学者更倾向于这个遗址，在以拉谷入口。OpenBible 的点。'
+  zh:
+    name: '萨菲废丘（扎菲特遗址），在亚实突东南偏东约18公里'
+    reason: '《洞悉圣经》不知道它在哪里，但提到一些学者更倾向于这个遗址，在以拉谷入口。OpenBible 的点。'
 summary: Una de las ciudades principales de los filisteos, al este de su llanura, patria de Goliat. David se refugió allí
   huyendo de Saúl y fingió estar loco ante el rey Akís para escapar.
 reason: Perspicacia «Gat», párr. 1 y 6; 1Sa 21:10-15; encabezamiento de Sal 56. Perspicacia no fija el sitio.
@@ -52,8 +60,32 @@ links:
 - title: 'Perspicacia: «Gat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gat/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦特”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E7%89%B9/'
+  zh:
+    title: '《洞悉圣经》“迦特”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E7%89%B9/'
 - title: Salmo 56 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/56/
   type: bible
+  zh:
+    title: '诗篇 56（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/56/'
+  zh:
+    title: '诗篇 56（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/56/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '迦特'
+  summary: '非利士人的主要城市之一，在非利士平原以东，歌利亚的家乡。大卫逃避扫罗时到那里避难，在亚吉王面前装疯才得以逃脱。'
+  reason: '《洞悉圣经》“迦特”第1和第6段；撒上21:10-15；诗篇56篇的题注。《洞悉圣经》没有确定它的位置。'
+  checked_on: '2026-11-25'
+  status: pending
+zh:
+  name: '迦特'
+  summary: '非利士人的主要城市之一，在非利士平原以东，歌利亚的家乡。大卫逃避扫罗时到那里避难，在亚吉王面前装疯才得以逃脱。'
+  reason: '《洞悉圣经》“迦特”第1和第6段；撒上21:10-15；诗篇56篇的题注。《洞悉圣经》没有确定它的位置。'
+  checked_on: '2026-11-25'
+  status: pending

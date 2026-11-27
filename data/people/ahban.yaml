@@ -3,6 +3,8 @@ id: ahban
 name: Ahbán
 names:
 - name: Ahbán
+  zh:
+    name: 亚办
 perspicacia: '1200000146'
 summary: Judaíta de la rama de Jerahmeel; sus padres fueron Abisur y su esposa Abihail.
 reason: Perspicacia «Ahbán»; 1Cr 2:29.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Ahbán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahb%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚办”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%8A%9E/
 relations:
 - type: kin
   person: abisur
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:29: hijo de Abisur y Abihail.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:29：亚比述和亚比亥的儿子。
 - type: kin
   person: abihail-esposa-de-abisur
   word: mother
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 2:29: hijo de Abisur y Abihail.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:29：亚比述和亚比亥的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚办
+  reason: 《洞悉圣经》“亚办”；代上2:29。
+  summary: 耶拉篾支的犹大人；父母是亚比述和他的妻子亚比亥。
+  checked_on: '2026-11-27'
+  status: pending

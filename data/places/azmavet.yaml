@@ -3,11 +3,19 @@ id: azmavet
 name: Azmávet
 names:
 - name: Azmávet
+  zh:
+    name: '亚斯玛弗'
 - name: Bet-Azmávet
   note: Otro nombre que da Perspicacia «Azmávet», núm. 5.
+  zh:
+    name: '伯亚斯玛弗'
+    note: '《洞悉圣经》“亚斯玛弗”第5条给出的另一名称。'
 - name: Hizmeh (Hizma)
   modern: true
   note: Ciudad actual con la que Perspicacia identifica Azmávet, al nornoreste de Jerusalén, entre Gueba y Anatot.
+  zh:
+    name: '希兹梅（希兹玛）'
+    note: '《洞悉圣经》用以鉴定亚斯玛弗的现今城市，在耶路撒冷北北东，迦巴与亚拿突之间。'
 type: city
 lat: 31.835
 lon: 35.261944
@@ -28,5 +36,15 @@ links:
 - title: 'Perspicacia: «Azmávet»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azm%C3%A1vet/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚斯玛弗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E7%8E%9B%E5%BC%97/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '亚斯玛弗'
+  summary: '便雅悯的城市，耶路撒冷北北东约8公里，在迦巴与亚拿突之间。其中一些居民于公元前537年从流放地归来。'
+  reason: '《洞悉圣经》“亚斯玛弗”，第5条；拉2:24。OpenBible：仅取该点。'
+  coord_note: '希兹玛，OpenBible的第一个鉴定；《洞悉圣经》将其鉴定为希兹梅（希兹玛）。'
+  checked_on: '2026-11-25'
+  status: pending

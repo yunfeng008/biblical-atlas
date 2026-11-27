@@ -3,6 +3,8 @@ id: elias-profeta
 name: Elías
 names:
 - name: Elías
+  zh:
+    name: 以利亚
 disambiguation: El profeta del siglo X a.e.c.; Perspicacia registra otros tres hombres con este nombre.
 date:
   from: -939
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 940-906 a.e.c.
+  zh:
+    text: 约公元前940-906年
 summary: Profeta tisbita en tiempos de Acab. Anunció la sequía, venció a los profetas de Baal en el Carmelo y huyó de Jezabel
   al Horeb. Nombró a Eliseo y luego fue llevado en una tempestad.
 reason: Perspicacia «Elías», núm. 1, párr. 1-10; 1Re 17-19 y 2Re 2. Actúa desde que reina Acab (c. 940, A6-A) hasta su carta
@@ -33,9 +37,15 @@ links:
 - title: 'Perspicacia: «Elías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/El%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A/
 - title: 1 Reyes 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/17/
   type: bible
+  zh:
+    title: 列王纪上 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/17/
 relations:
 - type: holds_office
   office: prophet
@@ -47,6 +57,8 @@ relations:
   reason: En el Carmelo se presenta como el único profeta de Jehová que queda (1Re 18:22).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 在迦密，他自称是剩下的唯一一位耶和华的先知（王上18:22）。
 - type: lived_in
   place: galaad
   inferred: false
@@ -56,6 +68,8 @@ relations:
   reason: 1Re 17:1 lo presenta como un habitante de Galaad.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上17:1介绍他是基列的居民。
 - type: lived_in
   place: tisbe
   inferred: true
@@ -68,6 +82,8 @@ relations:
     tisbita (1Re 17:1).'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以利亚”第1条第1段和“提斯比人”：他的家乡应该在提斯比，他被称为提斯比人就是由此而来（王上17:1）。
 - type: lived_in
   place: sarepta
   inferred: false
@@ -77,6 +93,8 @@ relations:
   reason: '1Re 17:9, 10, 19, 20: Jehová lo manda quedarse en Sarepta, y se hospeda en la habitación de la azotea de la viuda.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上17:9、10、19、20：耶和华吩咐他去撒勒法住下，他住在寡妇的楼上房间里。
 perspicacia: 1200001307#1
 checked_on: '2026-10-14'
 status: verified
@@ -84,3 +102,11 @@ distinct_from:
 - elias-hijo-de-jeroham
 - elias-descendiente-de-elam
 - elias-descendiente-de-harim
+
+zh:
+  disambiguation: 公元前10世纪的先知；《洞悉圣经》还记录了另外三个同名的人。
+  name: 以利亚
+  reason: 《洞悉圣经》“以利亚”第1条，第1-10段；王上17-19章和王下2章。从亚哈作王（约公元前940年，A6-A）起一直活动，到他写信给犹大王约兰（代下21:12）；约兰之后是亚哈谢继位（约公元前906年，A6-A）。
+  summary: 亚哈时代的提斯比人先知。他预言旱灾，在迦密胜过巴力的先知，逃避耶洗别来到何烈山。他指定以利沙接续他，后来在旋风中被接去。
+  checked_on: '2026-11-27'
+  status: pending

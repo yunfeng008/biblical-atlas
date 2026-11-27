@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 o 32 e.c.
+  zh:
+    text: '公元31或32年'
 narrative_order:
   series: a7
   order: 47
@@ -31,3 +33,10 @@ sources:
 - jy-cap-48
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '在拿撒勒再次被拒绝'
+  summary: '耶稣又回到拿撒勒的会堂教导人。邻里因认得他是木匠而跌倒；因为他们不信，他在那里只行了很少神迹。'
+  reason: '附录A7-D第6行。《洞悉圣经》“拿撒勒”（第8段）解释为什么这是不同于路4那次的另一次探访，这次他们没有想杀他。'
+  checked_on: '2026-11-25'
+  status: pending

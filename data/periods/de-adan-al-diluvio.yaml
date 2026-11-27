@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 4026-2370 a.e.c.
+  zh:
+    text: '公元前4026–2370年'
 summary: Primera época de la historia humana, de la creación de Adán al comienzo del Diluvio en tiempos de Noé. La cuentan
   los capítulos 1 a 8 de Génesis.
 reason: El estudio 3 (párr. 12) suma 1.656 años entre Adán, en 4026 a.e.c., y el Diluvio, en 2370 a.e.c. El año de paso cierra
@@ -21,3 +23,11 @@ search: Cronología Adán Diluvio
 checked_on: '2026-09-28'
 status: verified
 note: 'El año frontera se repite a propósito: es el último de una época y el primero de la siguiente.'
+zh:
+  name: '从亚当到洪水'
+  summary: '人类历史的第一个时期，从亚当受造到挪亚时代洪水开始。创世记第1至8章记载了这段历史。'
+  reason: '研究3（第12段）把亚当（公元前4026年）到洪水（公元前2370年）之间算为1656年。分界年份既结束这个时期，也开启下一个时期。'
+  search: '年表 亚当 洪水'
+  note: '分界年份是特意重复的：它既是上一个时期的最后一年，也是下一个时期的第一年。'
+  checked_on: '2026-11-27'
+  status: pending

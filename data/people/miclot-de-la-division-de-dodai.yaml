@@ -3,6 +3,8 @@ id: miclot-de-la-division-de-dodai
 name: Miclot
 names:
 - name: Miclot
+  zh:
+    name: 米基罗
 perspicacia: 1200003048#2
 summary: Jefe puesto en la división de Dodái el ahohíta, la que servía al rey David el segundo mes.
 reason: Perspicacia «Miqlot», núm. 2; 1Cr 27:4.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Miqlot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Miqlot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米基罗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%9F%BA%E7%BD%97/
 relations:
 - type: tie
   person: david
@@ -23,8 +28,18 @@ relations:
   reason: '1Cr 27:4: Miclot era el líder en la división del segundo mes, al servicio del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:4：米基罗是二月班次的首领，服侍王。
 checked_on: '2026-10-12'
 status: verified
 disambiguation: Miclot, jefe en la división de Dodái; no el benjamita Miclot, padre de Simeá.
 distinct_from:
 - miclot-padre-de-simea
+
+zh:
+  disambiguation: 朵代班次里的首领米基罗；不是便雅悯人米基罗、西米亚的父亲。
+  name: 米基罗
+  reason: 《洞悉圣经》“米基罗”第2条；代上27:4。
+  summary: 被派在亚何人朵代的班次里作首领，那班在二月服侍大卫王。
+  checked_on: '2026-11-27'
+  status: pending

@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1513-1473 a.e.c.
+  zh:
+    text: '公元前1513–1473年'
 summary: Israel sale de Egipto, recibe la Ley en el Sinaí y anda cuarenta años por el desierto hasta las llanuras de Moab.
   Lo cuentan Éxodo, Levítico, Números y Deuteronomio.
 reason: El estudio 3 fecha la salida en 1513 a.e.c.; Perspicacia «Cronología» cuenta 40 años hasta la entrada en Canaán,
@@ -21,3 +23,11 @@ search: éxodo desierto 40 años
 checked_on: '2026-09-28'
 status: verified
 note: 'El año frontera se repite a propósito: es el último de una época y el primero de la siguiente.'
+zh:
+  name: '出埃及与旷野'
+  summary: '以色列人出埃及，在西奈山接受律法，在旷野漂流四十年，直到摩押平原。出埃及记、利未记、民数记和申命记记载了这段历史。'
+  reason: '研究3把出埃及定在公元前1513年；《洞悉圣经》“年表”条算出四十年，直到公元前1473年进入迦南。'
+  search: '出埃及 旷野 四十年'
+  note: '分界年份是特意重复的：它既是上一个时期的最后一年，也是下一个时期的第一年。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: primavera de 50 e.c.
+  zh:
+    text: '公元50年春天'
   detail:
     season: spring
 narrative_order:
@@ -40,6 +42,17 @@ links:
 - title: Hechos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/16/
   type: bible
+  zh:
+    title: '使徒行传 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/16/'
 search: Troas Samotracia Neápolis Filipos
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '从特罗亚航行到尼阿波里，抵达腓立比'
+  summary: '他们从特罗亚直航萨摩特拉，第二天继续前往尼阿波里。从那里去腓立比——罗马的殖民地、马其顿那一带的主要城市，住了几天。'
+  reason: '研究3（第24段）和《洞悉圣经》“萨摩特拉”：他们大概在50年春天渡到欧洲。《洞悉圣经》“尼阿波里”说那里是他们在欧洲的第一个港口；徒16:10的学习注释把路加放在这里。'
+  search: '特罗亚 萨摩特拉 尼阿波里 腓立比'
+  checked_on: '2026-11-25'
+  status: pending

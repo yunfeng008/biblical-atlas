@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 52-53 e.c. (tiempo narrativo: después de llegar a Éfeso hacia 52)'
+  zh:
+    text: '约公元52–53年（叙事时间：约52年到达以弗所之后）'
 narrative_order:
   series: hechos
   order: 1827
@@ -33,10 +35,22 @@ links:
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/18/'
 history:
 - date: '2026-09-29'
   change: 'Se quita tras: apolos-en-efeso. El orden 1827 del relato ya lo pone después de su llegada a Éfeso (Hch
     18:24).'
   source: hch-18
+  zh:
+    change: '删掉“在亚波罗到以弗所之后”这一项：叙事次序第1827号已经把它排在他到达以弗所（徒18:24）之后。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚波罗帮助亚该亚的信徒'
+  summary: '亚波罗带着以弗所弟兄们的推荐信去了亚该亚。在那里，他当众驳倒犹太人，用圣经证明耶稣就是基督，大大坚固了信徒。'
+  reason: '《洞悉圣经》“亚波罗”第1段：他约在52年到达以弗所，又带着推荐信去了亚该亚；他的工作似乎集中在哥林多。'
+  checked_on: '2026-11-25'
+  status: pending

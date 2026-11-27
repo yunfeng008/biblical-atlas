@@ -3,6 +3,8 @@ id: jehu-hijo-de-josibias
 name: Jehú
 names:
 - name: Jehú
+  zh:
+    name: 耶户
 perspicacia: 1200002401#5
 disambiguation: Jehú hijo de Josibías, simeonita (núm. 5 de Perspicacia); no el rey de Israel ni el profeta hijo de Hananí.
 summary: Simeonita, hijo de Josibías. Fue uno de los jefes de familia que en días de Ezequías se asentaron con sus rebaños
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jehú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeh%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%88%B7/
 relations:
 - type: kin
   person: josibias
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 4:35: Jehú hijo de Josibías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:35：耶户是约示比的儿子。
 - type: lived_in
   place: guedor-de-simeon
   inferred: false
@@ -34,6 +41,8 @@ relations:
   reason: '1Cr 4:41: los jefes de la lista se establecieron en los pastos de Guedor.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:41：名单上的族长们定居在基多的牧场。
 distinct_from:
 - jehu-hijo-de-hanani
 - jehu-de-israel
@@ -41,3 +50,11 @@ distinct_from:
 - jehu-hijo-de-obed
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶户
+  disambiguation: 西缅人约示比的儿子耶户（《洞悉圣经》第5条）；不是以色列王，也不是哈拿尼的儿子先知耶户。
+  summary: 西缅人，约示比的儿子。他是族长之一，在希西家的日子与羊群一同住在基多附近。
+  reason: 《洞悉圣经》“耶户”；代上4:34-41。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras el pacto con David y antes de acabarse 2 Samuel)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：与大卫立约之后、撒母耳记下写成之前）'
 narrative_order:
   series: 2-samuel
   order: 8002
@@ -32,5 +34,15 @@ links:
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: '撒母耳记下 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫打败摩押，叫他进贡'
+  summary: '大卫打败摩押人，叫俘虏躺在地上，用绳子量：两绳长的处死，一绳长的留下。摩押臣服于大卫，向他进贡。'
+  reason: '撒下8:2；代上18:2。在立约（约公元前1070年，图版B7；《洞悉圣经》“大卫”第25段）之后，撒母耳记下写成（约公元前1040年，研究3）之前。'
+  checked_on: '2026-11-25'
+  status: 'pending'

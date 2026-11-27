@@ -3,8 +3,13 @@ id: augusto
 name: César Augusto
 names:
 - name: César Augusto
+  zh:
+    name: '凯撒·奥古斯都'
 - name: Octavio
   note: Nombre propio antes de recibir el título de Augusto.
+  zh:
+    name: '屋大维'
+    note: '在获得“奥古斯都”称号之前的名字。'
 date:
   from: -30
   to: 14
@@ -13,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 a.e.c.-14 e.c.
+  zh:
+    text: '公元前31年–公元14年'
 disambiguation: Primer emperador de Roma. Otros emperadores llevaron después el título de Augusto, como Nerón; esta ficha
   es solo Octavio.
 summary: Octavio, primer emperador romano. En 27 a.e.c. el Senado le dio el título de Augusto. Su decreto de inscripción
@@ -27,9 +34,15 @@ links:
 - title: 'Perspicacia: «Augusto»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Augusto/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“奥古斯都”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A5%A5%E5%8F%A4%E6%96%AF%E9%83%BD/'
 - title: Lucas 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/2/
   type: bible
+  zh:
+    title: '路加福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/2/'
 relations: []
 search: César Augusto
 perspicacia: '1200000468'
@@ -37,7 +50,17 @@ history:
 - date: '2026-09-29'
   change: La desambiguación deja de citar Hch 25:21, donde Augusto es Nerón y no Octavio; no_confundir_con ya enlaza a Nerón.
   source: hch-25
+  zh:
+    change: '辨析部分不再引用徒25:21，那里的“奥古斯都”指尼禄，不是屋大维；“不要混淆”一项已链接到尼禄。'
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
 - neron
+zh:
+  name: '奥古斯都'
+  disambiguation: '第一位罗马皇帝。后来别的皇帝也用“奥古斯都”这个称号，例如尼禄；这个档案只讲屋大维。'
+  summary: '屋大维，第一位罗马皇帝。公元前27年，元老院授予他“奥古斯都”称号。他的户口登记令使耶稣生在伯利恒，正如弥迦所预言。'
+  reason: '《洞悉圣经》“奥古斯都”：从公元前31年9月起独掌大权，公元前27年1月16日获此称号，路2:1的户口登记令下于公元前2年，死于公元14年8月。'
+  search: '凯撒·奥古斯都'
+  checked_on: '2026-11-25'
+  status: pending

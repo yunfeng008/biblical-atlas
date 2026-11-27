@@ -3,6 +3,8 @@ id: berenice
 name: Berenice
 names:
 - name: Berenice
+  zh:
+    name: '百妮基'
 date:
   from: 58
   to: 58
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 58 e.c.
+  zh:
+    text: '约公元58年'
 summary: Hija de Herodes Agripa I, nacida hacia 28 y hermana de Agripa II. En 58 fue con él a Cesarea y asistió
   a la defensa de Pablo.
 reason: Perspicacia «Berenice» (párr. 1); Hch 25:13, 23 y su nota de estudio.
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Berenice»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Berenice/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“百妮基”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%99%BE%E5%A6%AE%E5%9F%BA/'
 - title: Hechos 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/25/
   type: bible
+  zh:
+    title: '使徒行传 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/25/'
 perspicacia: '1200000655'
 checked_on: '2026-09-29'
 status: verified
@@ -42,6 +52,8 @@ relations:
     la hija menor de aquel rey.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '《洞悉圣经》说她是希律·亚基帕一世和居普罗斯的女儿；徒24:24的注释说她是土西拉的姐姐，土西拉是那位王最小的女儿。'
 - type: accompanies
   person: herodes-agripa-ii
   date:
@@ -52,6 +64,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 58 e.c.
+    zh:
+      text: '约公元58年'
   inferred: false
   sources:
   - it-berenice
@@ -60,3 +74,11 @@ relations:
   reason: Llegan juntos a Cesarea y entran juntos en la audiencia (Hch 25:13, 23).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他们一起到达该撒利亚，又一起进入听审（徒25:13、23）。'
+zh:
+  name: '百妮基'
+  summary: '希律·亚基帕一世的女儿，约在28年出生，是亚基帕二世的姐妹。58年她和亚基帕二世一起去该撒利亚，旁听了保罗的申辩。'
+  reason: '《洞悉圣经》“百妮基”（第1段）；徒25:13、23和学习注释。'
+  checked_on: '2026-11-25'
+  status: pending

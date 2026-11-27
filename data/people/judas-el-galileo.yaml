@@ -3,8 +3,13 @@ id: judas-el-galileo
 name: Judas el galileo
 names:
 - name: Judas
+  zh:
+    name: '犹大'
 - name: Judas el galileo
   note: Así lo llama Gamaliel en Hch 5:37.
+  zh:
+    name: '加利利人犹大'
+    note: '迦玛列在徒5:37这样称呼他。'
 perspicacia: 1200002541#2
 disambiguation: El rebelde galileo que recordó Gamaliel ante el Sanedrín. No es Judas Iscariote ni ningún otro Judas del Nuevo
   Testamento.
@@ -16,6 +21,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 6 e.c.
+  zh:
+    text: '约公元6年'
 summary: Galileo que levantó a los judíos contra Roma en el año 6, cuando Quirinio, gobernador de Siria, hizo el censo. Murió
   y sus partidarios se dispersaron; Gamaliel lo puso de ejemplo ante el Sanedrín.
 reason: Perspicacia «Judas», núm. 2, que da el año y el censo de Quirinio; Hch 5:37.
@@ -32,15 +39,30 @@ relations:
   reason: Hch 5:37 lo llama el galileo. Perspicacia añade que Josefo también lo hace, aunque en otro pasaje lo llama gaulanita.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒5:37称他为加利利人。《洞悉圣经》补充说，约瑟夫也这样称呼他，虽然在另一处称他为高兰尼人。'
 links:
 - title: 'Perspicacia: «Judas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Judas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7/'
 - title: Hechos 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/5/
   type: bible
+  zh:
+    title: '使徒行传 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/5/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '加利利人犹大'
+  disambiguation: '迦玛列在公会面前提到的加利利叛乱分子。不是加略人犹大，也不是新约里其他叫犹大的人。'
+  summary: '加利利人，在公元6年叙利亚总督居里扭进行人口普查时，煽动犹太人反抗罗马。他死了，追随者也散了；迦玛列在公会面前拿他作例子。'
+  reason: '《洞悉圣经》“犹大”第2条，给出了年份和居里扭的人口普查；徒5:37。'
+  checked_on: '2026-11-25'
+  status: pending
 distinct_from:
 - judas-iscariote
 - tadeo

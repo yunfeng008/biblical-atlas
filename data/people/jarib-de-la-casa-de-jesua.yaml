@@ -3,6 +3,8 @@ id: jarib-de-la-casa-de-jesua
 name: Jarib
 names:
 - name: Jarib
+  zh:
+    name: 雅立
 perspicacia: 1200002331#3
 summary: Sacerdote de la casa de Jesúa, hijo de Jehozadac. Tenía esposa extranjera; con los demás sacerdotes de su familia
   se comprometió a despedirla y a ofrecer un carnero por su culpa (468 a.e.c.).
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jarib»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jarib/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅立”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E7%AB%8B/
 relations:
 - type: kin
   person: josue-sumo-sacerdote
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:18把他算在耶书亚的儿子或兄弟之中，没有说明是哪一级亲属。
 - type: holds_office
   office: priest
   sources:
@@ -34,9 +41,19 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:18：他列在有外邦妻子的祭司的儿子之中。
 checked_on: '2026-10-13'
 status: verified
 disambiguation: El sacerdote de la casa de Jesúa de Esd 10:18; no los demás Jarib que registra Perspicacia.
 distinct_from:
 - jakin-hijo-de-simeon
 - jarib-enviado-a-casifia
+
+zh:
+  disambiguation: 拉10:18耶书亚家族的祭司；不是《洞悉圣经》记载的其他雅立。
+  name: 雅立
+  reason: 《洞悉圣经》“雅立”第3条；拉10:18、19。
+  summary: 大祭司约萨答的儿子耶书亚家族的祭司。他娶了外邦女子；他和家族里的其他祭司一起答应打发妻子走，并为自己的罪献一只公绵羊（公元前468年）。
+  checked_on: '2026-11-27'
+  status: pending

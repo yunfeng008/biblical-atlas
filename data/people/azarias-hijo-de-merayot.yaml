@@ -3,6 +3,8 @@ id: azarias-hijo-de-merayot
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#18
 disambiguation: Azarías hijo de Merayot (Esd 7:3), núm. 18 de Perspicacia; quizá el hijo de Johanán (núm. 14) y el sacerdote
   que se enfrentó a Uzías, pero no ninguno de los demás Azarías que numera.
@@ -45,6 +47,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: kin
   person: merayot-hijo-de-zerahias
@@ -57,6 +62,8 @@ relations:
   reason: Esd 7:3 lo llama hijo de Merayot; Perspicacia «Azarías», núm. 18, lo recoge así, y «Merayot», núm. 1, cita ese versículo.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉7:3称他为米拉约的儿子；《洞悉圣经》“亚撒利雅”第18条这样记载，“米拉约”第1条引用这节经文。
 - type: same_as
   person: azarias-sacerdote-de-tiempos-de-uzias
   certainty: possible
@@ -69,10 +76,22 @@ relations:
     posible que sea el hijo de Johanán, y a este lo da como probable el que reprendió a Uzías.
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 拉7:3的边注指向希西家时代的亚撒利雅；《洞悉圣经》“大祭司”一览表认为他可能是约哈难的儿子，而这位又很可能是责备乌西雅的那位。
 history:
 - date: '2026-10-15'
   change: Deja de excluir al sacerdote que se enfrentó a Uzías; el cuadro de Perspicacia «Sumo sacerdote» ve posible que el
     Azarías de la referencia de Esd 7:3 sea el hijo de Johanán, probable autor de esa reprensión.
   source: it-sumo-sacerdote
+  zh:
+    change: 不再排除责备乌西雅的祭司；《洞悉圣经》“大祭司”一览表认为，拉7:3边注中的亚撒利雅可能是约哈难的儿子，而这位很可能是那次责备的作者。
 checked_on: '2026-10-15'
 status: verified
+
+zh:
+  disambiguation: 米拉约的儿子亚撒利雅（拉7:3），《洞悉圣经》第18条；也许是约哈难的儿子（第14条）和责备乌西雅的祭司，但不是《洞悉圣经》编号的其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第18条、“亚玛利亚”第4条和“大祭司”一览表；拉7:3及边注。
+  summary: 亚伦一系的祭司，以斯拉的家谱把他列在米拉约和亚玛利亚之间。《洞悉圣经》说他是米拉约的儿子、以斯拉的祖先；也许就是约哈难的儿子亚撒利雅。
+  checked_on: '2026-11-27'
+  status: pending

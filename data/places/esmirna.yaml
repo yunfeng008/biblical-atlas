@@ -3,9 +3,14 @@ id: esmirna
 name: Esmirna
 names:
 - name: Esmirna
+  zh:
+    name: '士每拿'
 - name: Izmir
   modern: true
   note: Nombre actual de la ciudad.
+  zh:
+    name: '伊兹密尔'
+    note: '如今这座城市的名字。'
 type: city
 lat: 38.418889
 lon: 27.137778
@@ -25,8 +30,20 @@ links:
 - title: 'Perspicacia: «Esmirna»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esmirna/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“士每拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A3%AB%E6%AF%8F%E6%8B%BF/'
 - title: Apocalipsis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/apocalipsis/2/
   type: bible
+  zh:
+    title: '启示录 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%90%AF%E7%A4%BA%E5%BD%95/2/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '士每拿'
+  summary: '小亚细亚西海岸的商业城市，有提比略神庙。它的会众虽然贫穷，但在信仰上却富足，是启示录七个会众中的第二个。'
+  reason: '《洞悉圣经》“士每拿”（第2和第3段）；启2:8-11。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

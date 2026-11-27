@@ -3,6 +3,8 @@ id: jesua-hijo-de-cadmiel
 name: Jesúa
 names:
 - name: Jesúa
+  zh:
+    name: 耶书亚
 perspicacia: null
 summary: Uno de los jefes de los levitas en días del sumo sacerdote Joiaquim, al que Ne 12:24 llama hijo de Cadmiel. Perspicacia
   ve probable que sea el levita hijo de Azanías que selló el arreglo fidedigno (Ne 10:9).
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jesúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jes%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶书亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%A6%E4%BA%9A/
 relations:
 - type: kin
   person: cadmiel
@@ -27,6 +32,8 @@ relations:
     un siglo antes de Joiaquim, así que «hijo» vale por descendiente.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 尼12:24称他为甲篾的儿子，《洞悉圣经》“甲篾”把那节经文归入公元前537年回来的甲篾：比约雅金早了近一百年，所以“儿子”是指后代。
 checked_on: '2026-10-15'
 status: verified
 distinct_from:
@@ -39,3 +46,11 @@ distinct_from:
 - josue-sumo-sacerdote
 disambiguation: 'El jefe levita de Ne 12:24, «hijo de Cadmiel», sin número propio en Perspicacia «Jesúa»: el núm. 5 lo da
   como probablemente el firmante hijo de Azanías; no los demás Jesúa que registra.'
+
+zh:
+  name: 耶书亚
+  disambiguation: 尼12:24的利未人首领，“甲篾的儿子”，在《洞悉圣经》“耶书亚”里没有自己的编号：第5条认为他很可能就是盖印的亚撒尼雅的儿子；不是其他耶书亚。
+  summary: 约雅金时代利未人的首领之一，尼12:24称他为甲篾的儿子。《洞悉圣经》认为他很可能就是在忠信的安排上盖印的利未人亚撒尼雅的儿子（尼10:9）。
+  reason: 《洞悉圣经》“耶书亚”第5条和“甲篾”；尼12:24、26。
+  checked_on: '2026-11-27'
+  status: pending

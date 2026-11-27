@@ -3,6 +3,8 @@ id: corinto
 name: Corinto
 names:
 - name: Corinto
+  zh:
+    name: '哥林多'
 type: city
 lat: 37.90579
 lon: 22.87874
@@ -29,17 +31,33 @@ links:
 - title: 'Perspicacia: «Corinto»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Corinto/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哥林多”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E6%9E%97%E5%A4%9A/'
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/18/'
 history:
 - date: '2026-09-29'
   change: El resumen añade que Roma la reconstruyó como colonia y que era conocida por su inmoralidad, dos datos que 1 Corintios
     7 da por sabidos en sus notas.
   source: 1-corintios-7
+  zh:
+    change: '摘要补充：罗马把它重建为殖民地，它以淫乱闻名，这两点是哥林多前书第7章的注释默认读者已知的。'
 - date: '2026-09-29'
   change: 'La razón cita de dónde salen los dos datos nuevos del resumen: Perspicacia «Corinto» y las notas de estudio de
     1 Corintios 7.'
   source: 1-corintios-7
+  zh:
+    change: 'reason 引用了摘要新增两点的出处：《洞悉圣经》“哥林多”和哥林多前书第7章的学习注释。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '哥林多'
+  summary: '连接希腊中部与伯罗奔尼撒的地峡上的城市，罗马重建为殖民地，以淫乱闻名。保罗在那里住了约18个月，写了几封书信。'
+  reason: '《洞悉圣经》“哥林多”描述此地；在“历史”里，尤利乌斯·凯撒于公元前44年把它重建为殖民地。见徒18:1-17；林前7:2和7:22的注释讲到它的淫乱和被释放的奴隶。坐标来自 OpenBible：只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

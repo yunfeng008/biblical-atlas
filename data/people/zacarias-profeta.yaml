@@ -3,6 +3,8 @@ id: zacarias-profeta
 name: Zacarías (profeta)
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 disambiguation: El profeta y escritor del libro de Zacarías; no el padre de Juan el Bautista ni el hijo del sumo sacerdote
   Jehoiadá.
 date:
@@ -13,6 +15,8 @@ date:
   type: anchored
   chronology: tnm
   text: 520-518 a.e.c.
+  zh:
+    text: 公元前520–518年
 distinct_from:
 - zacarias-padre-de-juan
 - zacarias-de-israel
@@ -72,9 +76,15 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 - title: Zacarías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Zacar%C3%ADas/1/
   type: bible
+  zh:
+    title: 撒迦利亚书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/1/
 not_claimed:
 - 'Que naciera en Babilonia: Perspicacia lo da como probable.'
 relations:
@@ -88,6 +98,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 520-518 a.e.c.
+    zh:
+      text: 公元前520–518年
   inferred: true
   sources:
   - it-zacarias
@@ -99,6 +111,8 @@ relations:
     7:1-5 responde a la consulta hecha en el templo, y la tabla de los libros pone allí su libro.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 推断：没有经文说他住在哪里。拉5:1说他向犹大和耶路撒冷的犹太人说话；亚7:1-5中他回答了在圣殿提出的询问，书卷表把他的书放在那里。
 - type: kin
   person: berekias-hijo-de-ido
   word: father
@@ -110,6 +124,8 @@ relations:
   inferred: false
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 亚1:1、7：先知自称比利家的儿子、易多的孙子。
 - type: holds_office
   office: prophet
   date:
@@ -120,6 +136,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 520-518 a.e.c.
+    zh:
+      text: 公元前520–518年
   sources:
   - zacarias-1
   - it-zacarias
@@ -131,6 +149,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 亚1:1、7称他为先知。《洞悉圣经》“撒迦利亚”第20条说，他的信息跨越两年一个月，从大利乌第二年到第四年。
 - type: kin
   person: ido-padre-de-berekias
   word: grandfather
@@ -142,6 +162,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉5:1和6:14称他为易多的孙子；《洞悉圣经》“易多”第4条说易多是比利家的父亲、先知的祖父。
 - type: kin
   person: ido-sacerdote-de-zorobabel
   word: ancestor
@@ -154,11 +176,25 @@ relations:
     «Idó», núm. 5, lo da como cabeza de esa casa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:16：易多家有撒迦利亚；《洞悉圣经》“撒迦利亚”第20条引用这节经文说先知，“易多”第5条说他是这个家族的首领。
 perspicacia: 1200004681#20
 history:
 - date: '2026-09-29'
   change: 'La residencia en Jerusalén pasa a deducida (inferred: true): ningún versículo la afirma. La razón cita ahora Esd
     5:1 y Zac 7:1-5.'
   source: zacarias-7
+  zh:
+    change: '他在耶路撒冷的住处改为推断（inferred: true）：没有经文直接说明。缘由现在引用拉5:1和亚7:1-5。'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 先知撒迦利亚，《撒迦利亚书》的作者，不是施洗约翰的父亲撒迦利亚，也不是大祭司耶何耶大的儿子撒迦利亚。
+  name: 撒迦利亚
+  not_claimed:
+  - 他生在巴比伦：《洞悉圣经》认为这可能属实。
+  reason: 《洞悉圣经》“撒迦利亚”第20条和“哈该”；亚1:1把他定在大利乌第二年八月。书卷表把他的书定在520–518年。
+  summary: 被掳归回后的先知，比利家的儿子、易多的孙子。他在哈该之后约两个月加入，鼓励百姓完成圣殿；他的信息跨越两年一个月。
+  checked_on: '2026-11-27'
+  status: pending

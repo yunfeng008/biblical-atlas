@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1450 y 1173 a.e.c. (tiempo narrativo: después de Abimélec y antes de Jaír y de Jefté)'
+  zh:
+    text: 公元前1450–1173年之间（叙事时间：亚比米勒之后，睚珥和耶弗他之前）
 narrative_order:
   series: jueces
   order: 10001
@@ -32,5 +34,15 @@ links:
 - title: Jueces 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/10/
   type: bible
+  zh:
+    title: 士师记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/10/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 陀拉审断以色列23年
+  summary: 亚比米勒之后，以萨迦人陀拉兴起，拯救以色列。他住在以法莲山区的沙密，审断23年，死后葬在那里。
+  reason: 士10:1把他放在亚比米勒之后。士师记从约公元前1450年开始（各卷书年表）。耶弗他约从公元前1173年开始审断（《洞悉圣经》“耶弗他”第1段），这事在那之前。
+  checked_on: '2026-11-25'
+  status: pending

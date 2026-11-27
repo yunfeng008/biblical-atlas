@@ -3,8 +3,13 @@ id: jadai
 name: Jadái
 names:
 - name: Jadái
+  zh:
+    name: 雅代
 - name: Jadai
   note: Grafía de Perspicacia.
+  zh:
+    name: 雅代
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200002282'
 summary: Israelita de los hijos de Nebo. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -16,6 +21,16 @@ links:
 - title: 'Perspicacia: «Jadai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jadai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅玳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E7%8E%B3/
 relations: []
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 雅代
+  reason: 《洞悉圣经》“雅代”；拉10:43、44。
+  summary: 尼波子孙中的以色列人。他娶了外邦女子；以斯拉纠正这些婚姻时（公元前468-467年），他把妻子和儿女都打发走了。
+  checked_on: '2026-11-27'
+  status: pending

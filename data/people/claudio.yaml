@@ -3,8 +3,13 @@ id: claudio
 name: Claudio
 names:
 - name: Claudio
+  zh:
+    name: '革老丢'
 - name: César
   note: Hch 17:7 lo nombra por el título; la nota de estudio de ese versículo dice que el emperador era Claudio.
+  zh:
+    name: '凯撒'
+    note: '徒17:7用这个称号提到他；该节的学习注释说当时的皇帝是革老丢。'
 perspicacia: '1200000987'
 disambiguation: El emperador romano de Hch 11:28 y 18:2. No es Claudio Lisias, el comandante de Jerusalén, ni Nerón, que lo
   sucedió en el trono; los dos llevaron el título de César.
@@ -17,6 +22,9 @@ date:
   chronology: tnm
   text: 41-54 e.c.
   note: Los años de su reinado.
+  zh:
+    text: '公元41-54年'
+    note: '他在位期间。'
 summary: Cuarto emperador romano, tío y sucesor de Calígula desde 41. Bajo su gobierno llegó hacia 46 el hambre que Ágabo
   anunció, y hacia 49 echó de Roma a los judíos. Murió en 54.
 reason: Perspicacia «Claudio» da su reinado, el hambre de hacia 46 y la expulsión de 49 o 50; Hch 11:28 pone el hambre en sus
@@ -33,14 +41,30 @@ links:
 - title: 'Perspicacia: «Claudio»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Claudio/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“革老丢”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%A9%E8%80%81%E4%B8%A2/'
 - title: Hechos 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/11/
   type: bible
+  zh:
+    title: '使徒行传 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/11/'
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/18/'
 distinct_from:
 - claudio-lisias
 - neron
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '革老丢'
+  disambiguation: '徒11:28和18:2提到的罗马皇帝。不是耶路撒冷的指挥官革老丢·吕西亚，也不是继承他王位的尼禄；两人都用过“凯撒”这个称号。'
+  summary: '第四位罗马皇帝，卡里古拉的叔父和继承人，从41年起执政。在他统治期间，亚迦布预言的饥荒约在46年来到，约在49年他把犹太人逐出罗马。他死于54年。'
+  reason: '《洞悉圣经》“革老丢”讲了他的统治、约46年的饥荒和49或50年的驱逐；徒11:28把饥荒放在他的统治时期。'
+  checked_on: '2026-11-25'
+  status: pending

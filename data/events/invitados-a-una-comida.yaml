@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Después de la Dedicación de 32 e.c. y antes de la Pascua de 33
+  zh:
+    text: '公元32年修殿节之后、公元33年逾越节之前'
 places:
 - perea
 people:
@@ -32,3 +34,11 @@ narrative_order:
 search: Enseña humildad a los invitados
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '教导赴宴的人谦卑；找借口的人'
+  summary: '在一个安息日，在一位法利赛人首领家里，耶稣医治了一个病人。他教导人不要争上座，讲了赴宴的比喻：被邀请的人纷纷推辞。'
+  reason: '附录A7-F的表格给出了时间和地点。表格说“可能在比利亚”；《耶稣》第82、83章。'
+  search: '教导赴宴的人谦卑'
+  checked_on: '2026-11-25'
+  status: pending

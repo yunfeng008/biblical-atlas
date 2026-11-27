@@ -3,6 +3,8 @@ id: noha
 name: Nohá
 names:
 - name: Nohá
+  zh:
+    name: 挪哈
 perspicacia: '1200003272'
 summary: Cuarto hijo de Benjamín en 1Cr 8:2. Falta en la lista de Génesis 46, así que Perspicacia cree que nació después de
   que la familia entrara en Egipto.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Nohá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Noh%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“挪哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8C%AA%E5%93%88/
 relations:
 - type: kin
   person: benjamin-hijo-de-jacob
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 8:2: Nohá fue el cuarto hijo de Benjamín.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:2：挪哈是便雅悯的第四个儿子。
 - type: born_in
   place: egipto
   inferred: true
@@ -34,5 +41,14 @@ relations:
     allí (1Cr 8:2).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“挪哈”：创世记记载进入埃及的人的名单没有他，所以他很可能生在埃及（代上8:2）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 挪哈
+  reason: 《洞悉圣经》“挪哈”；代上8:1、2。
+  summary: 代上8:2说他是便雅悯的第四个儿子。创世记46章的名单没有他，所以《洞悉圣经》认为他出生在全家进入埃及之后。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: invierno de 58-59 e.c.
+  zh:
+    text: '公元58–59年冬天'
 narrative_order:
   series: hechos
   order: 2803
@@ -29,3 +31,11 @@ sources:
 search: víbora Malta Pablo
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '马耳他的毒蛇'
+  summary: '保罗往火里添柴时，一条毒蛇咬住他的手不放。岛上的人等着他倒下死去；见他安然无恙，就说他是神。'
+  reason: '徒28:1-6及学习注释（28:3）；研究3（第27段）说他们在马耳他过冬。'
+  search: '毒蛇 马耳他 保罗'
+  checked_on: '2026-11-25'
+  status: pending

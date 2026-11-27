@@ -2,6 +2,8 @@
 id: israel-celebra-la-pascua-en-el-sinai
 title: Israel celebra la Pascua en el desierto de Sinaí
 date:
+  zh:
+    text: '公元前1512年亚笔月（尼散月）14日'
   from: -1511
   to: -1511
   precision: day
@@ -35,8 +37,21 @@ links:
 - title: Números 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/9/
   type: bible
+  zh:
+    title: '民数记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/9/'
 - title: 'Perspicacia: «Pascua»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pascua/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“逾越节”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%80%BE%E8%B6%8A%E8%8A%82/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人在西奈旷野守逾越节'
+  summary: '在离开埃及后第二年的一月，耶和华吩咐摩西，叫百姓按时守逾越节。以色列人在14日黄昏在西奈附近预备逾越节。'
+  reason: '《洞悉圣经》“逾越节”把逾越节定在公元前1512年尼散月14日，是在旷野守的唯一一次。据“民数记”，民9:1-15发生在第二个月人口调查之前：序号901。'
+  checked_on: '2026-11-25'
+  status: pending

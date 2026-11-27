@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. principios de 2 a.e.c.
+  zh:
+    text: '约公元前2年初'
 narrative_order:
   series: a7
   order: 2
@@ -37,21 +39,38 @@ history:
   change: 'El suceso se parte: el anuncio en Nazaret (Lu 1:26-38) y la visita a Elisabet en Judea (Lu 1:39-56), que cambian
     de lugar y de protagonistas; la visita pasa a maria-visita-a-elisabet.'
   source: lucas-1
+  zh:
+    change: '这件事拆成两件：在拿撒勒报信（路1:26-38）和在犹太地探望以利沙伯（路1:39-56），地点和主要人物都不同；探望以利沙伯归入 maria-visita-a-elisabet。'
 - date: '2026-09-29'
   change: 'El suceso se parte: el anuncio en Nazaret (Lu 1:26-38) y la visita a Elisabet en Judea (Lu 1:39-56), que cambian
     de lugar y de protagonistas; la visita pasa a maria-visita-a-elisabet.'
   source: lucas-1
+  zh:
+    change: '这件事拆成两件：在拿撒勒报信（路1:26-38）和在犹太地探望以利沙伯（路1:39-56），地点和主要人物都不同；探望以利沙伯归入 maria-visita-a-elisabet。'
 - date: '2026-09-29'
   change: 'El suceso se parte: el anuncio en Nazaret (Lu 1:26-38) y la visita a Elisabet en Judea (Lu 1:39-56), que cambian
     de lugar y de protagonistas; la visita pasa a maria-visita-a-elisabet.'
   source: lucas-1
+  zh:
+    change: '这件事拆成两件：在拿撒勒报信（路1:26-38）和在犹太地探望以利沙伯（路1:39-56），地点和主要人物都不同；探望以利沙伯归入 maria-visita-a-elisabet。'
 - date: '2026-09-29'
   change: 'El suceso se parte: el anuncio en Nazaret (Lu 1:26-38) y la visita a Elisabet en Judea (Lu 1:39-56), que cambian
     de lugar y de protagonistas; la visita pasa a maria-visita-a-elisabet.'
   source: lucas-1
+  zh:
+    change: '这件事拆成两件：在拿撒勒报信（路1:26-38）和在犹太地探望以利沙伯（路1:39-56），地点和主要人物都不同；探望以利沙伯归入 maria-visita-a-elisabet。'
 - date: '2026-09-29'
   change: 'El suceso se parte: el anuncio en Nazaret (Lu 1:26-38) y la visita a Elisabet en Judea (Lu 1:39-56), que cambian
     de lugar y de protagonistas; la visita pasa a maria-visita-a-elisabet.'
   source: lucas-1
+  zh:
+    change: '这件事拆成两件：在拿撒勒报信（路1:26-38）和在犹太地探望以利沙伯（路1:39-56），地点和主要人物都不同；探望以利沙伯归入 maria-visita-a-elisabet。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '加百列向马利亚报信，预告耶稣降生'
+  summary: '在拿撒勒，加百列告诉马利亚——她是许配给约瑟的处女——她要靠圣灵怀孕，生一个儿子，名叫耶稣，他要继承大卫的王位。天使以她的亲戚以利沙伯怀孕为记号。'
+  reason: '附录A7-A第2行：约公元前2年。《洞悉圣经》“马利亚”（第1条，“天使来访”一节）把时间定在公元前2年初。同行的探望以利沙伯是下一件事。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jesua-de-juda
 name: Jesúa
 names:
 - name: Jesúa
+  zh:
+    name: '耶书亚'
 type: city
 lat: 31.276389
 lon: 34.990278
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Jesúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jes%C3%BAa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶书亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%A6%E4%BA%9A/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '耶书亚'
+  summary: '犹大南部的一座城，从流放地归来的犹太人住在那里。《洞悉圣经》认为它可能是书15:26的示玛，也许还是书19:2的示巴。'
+  reason: '《洞悉圣经》“耶书亚”，第8条；尼11:25、26。OpenBible：仅取该点。'
+  coord_note: '特尔耶舒亚，OpenBible的首个认定；据《洞悉圣经》，一些研究者把它定在特尔萨韦。'
+  checked_on: '2026-11-27'
+  status: pending

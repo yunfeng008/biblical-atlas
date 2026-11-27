@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 32 e.c., tras la Pascua
+  zh:
+    text: '公元32年，逾越节之后'
 narrative_order:
   series: jesus
   order: 11
@@ -55,6 +57,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 32 e.c., tras la Pascua
+    zh:
+      text: '公元32年，逾越节之后'
   note: Enlace con el viaje anterior.
   reason: Mr 8:13 dice que los deja y vuelve a subir a la barca hacia la otra orilla. Fecha del suceso senal-de-jonas-en-magadan.
   sources:
@@ -63,6 +67,9 @@ stops:
   - tnm-a7-d
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '和上一次旅程衔接。'
+    reason: '可8:13说他离开他们，又上船往对岸去。日期见“在马加丹求约拿的神迹”事件。'
 - order: 2
   place: betsaida
   reference: Mr 8:13-26
@@ -74,6 +81,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 32 e.c., tras la Pascua
+    zh:
+      text: '公元32年，逾越节之后'
   note: Cura a un ciego.
   reason: 'Mr 8:22: llegan a Betsaida y le traen a un ciego. Fecha del suceso levadura-y-ciego-de-betsaida.'
   sources:
@@ -81,6 +90,9 @@ stops:
   - tnm-a7-e
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他治好一个瞎子。'
+    reason: '可8:22：他们到了伯赛大，有人把一个瞎子带来。日期见“酵与伯赛大的瞎子”事件。'
 - order: 3
   place: cesarea-de-filipo
   reference: Mr 8:27–9:1; Mt 16:13-28
@@ -92,6 +104,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 32 e.c., tras la Pascua
+    zh:
+      text: '公元32年，逾越节之后'
   note: Las aldeas de alrededor. Pedro lo reconoce como el Cristo.
   reason: Mr 8:27 lo lleva con los discípulos a los pueblos que rodean Cesarea de Filipo. Fecha del suceso llaves-del-reino.
   sources:
@@ -101,6 +115,9 @@ stops:
   - it-cesarea-de-filipo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '周围的村庄。彼得认他为基督。'
+    reason: '可8:27带他和门徒到该撒利亚·腓立比周围的村镇。日期见“王国的钥匙”事件。'
 - order: 4
   place: monte-de-la-transfiguracion
   reference: Mr 9:2-13; Mt 17:1-13
@@ -112,6 +129,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 32 e.c., tras la Pascua
+    zh:
+      text: '公元32年，逾越节之后'
   note: Seis días después, con Pedro, Santiago y Juan. La tabla A7-E dice que probablemente fue el Hermón.
   reason: Mr 9:2 sube con los tres a una montaña alta. Lugar y fecha del suceso transfiguracion.
   sources:
@@ -122,6 +141,9 @@ stops:
   - it-hermon
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '六天后，他带着彼得、雅各和约翰。表A7-E说那座山可能是黑门山。'
+    reason: '可9:2带着三个人上了一座高山。地点和日期见“改变形像”事件。'
 - order: 5
   place: cesarea-de-filipo
   reference: Mr 9:14-29
@@ -133,6 +155,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 32 e.c., tras la Pascua
+    zh:
+      text: '公元32年，逾越节之后'
   note: Cura a un muchacho endemoniado.
   reason: Mr 9:14 los reúne con los demás discípulos sin nombrar el lugar; la tabla A7-E pone «por Cesarea de Filipo». Fecha
     del suceso cura-al-muchacho-endemoniado.
@@ -141,6 +165,9 @@ stops:
   - tnm-a7-e
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他治好一个被鬼附的孩子。'
+    reason: '可9:14让他们和其他门徒会合，没有写明地点；表A7-E写“在该撒利亚·腓立比一带”。日期见“治好被鬼附的孩子”事件。'
 - order: 6
   place: galilea
   reference: Mr 9:30-32; Mt 17:22, 23
@@ -152,6 +179,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 32 e.c., tras la Pascua
+    zh:
+      text: '公元32年，逾越节之后'
   note: No quiere que nadie lo sepa; anuncia otra vez su muerte.
   reason: 'Mr 9:30: salen de allí y cruzan Galilea. Fecha del suceso segundo-anuncio-de-su-muerte.'
   sources:
@@ -160,6 +189,9 @@ stops:
   - tnm-a7-e
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他不愿让人知道；又一次预言自己的死。'
+    reason: '可9:30：他们离开那里，穿过加利利。日期见“第二次预言自己的死”事件。'
 - order: 7
   place: capernaum
   reference: Mr 9:33-50; Mt 17:24–18:35
@@ -171,6 +203,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 32 e.c., tras la Pascua
+    zh:
+      text: '公元32年，逾越节之后'
   note: La moneda en la boca del pez y quién es el mayor.
   reason: Mr 9:33 y Mt 17:24 los hacen llegar a Capernaúm. Fechas de los sucesos moneda-en-la-boca-del-pez y el-mayor-en-el-reino.
   sources:
@@ -180,3 +214,12 @@ stops:
   - tnm-a7-e
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '鱼口里的钱和谁最大的问题。'
+    reason: '可9:33和太17:24让他们到达迦百农。日期见“鱼口里的钱”和“王国里谁最大”事件。'
+zh:
+  name: '从马加丹到该撒利亚·腓立比再回迦百农'
+  summary: '他渡到伯赛大，往北上到该撒利亚·腓立比周围的村庄，彼得在那里认他为基督。他在一座高山上在三位使徒面前改变形像，然后悄悄穿过加利利回到迦百农。'
+  reason: '可8、9章给出各段路程。日期见“酵与伯赛大的瞎子”“王国的钥匙”“改变形像”“治好被鬼附的孩子”“第二次预言自己的死”“鱼口里的钱”和“王国里谁最大”事件（表A7-D和A7-E）。'
+  checked_on: '2026-11-25'
+  status: pending

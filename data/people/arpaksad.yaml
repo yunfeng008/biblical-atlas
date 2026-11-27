@@ -3,6 +3,8 @@ id: arpaksad
 name: Arpaksad
 names:
 - name: Arpaksad
+  zh:
+    name: 亚法撒
 perspicacia: '1200000384'
 date:
   from: -2367
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 2368-1930 a.e.c.
+  zh:
+    text: 公元前2368-1930年
 summary: Hijo de Sem nacido dos años después del Diluvio. Tuvo a Selá a los 35 años y vivió 438. Por su nieto Éber es antepasado
   de los hebreos.
 reason: 'Perspicacia «Arpaksad»: nació hacia 2368 a.e.c. y murió 438 años después; estudio 3. Gé 10:22, 24 y 11:10-13. Lucas
@@ -27,9 +31,15 @@ links:
 - title: 'Perspicacia: «Arpaksad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arpaksad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚法撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%B3%95%E6%92%92/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: sem
@@ -43,5 +53,14 @@ relations:
   reason: Gé 10:22 lo nombra entre los hijos de Sem; Gé 11:10, cuando Sem tenía 100 años.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:22把他列在闪的儿子当中；创11:10，闪100岁那年。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚法撒
+  reason: 《洞悉圣经》“亚法撒”：生于约公元前2368年，438年后去世；研究3。创10:22、24和11:10-13。路3:36在亚法撒和沙拉之间列出该南。
+  summary: 闪的儿子，生于洪水后两年。他35岁生沙拉，活了438岁。经由孙子希伯，他是希伯来人的先祖。
+  checked_on: '2026-11-27'
+  status: pending

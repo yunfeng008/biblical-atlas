@@ -3,6 +3,8 @@ id: sedeur
 name: Sedeur
 names:
 - name: Sedeur
+  zh:
+    name: 苏叠
 perspicacia: '1200003980'
 summary: Rubenita, padre de Elizur, el hombre que Jehová nombró jefe de Rubén durante la estancia en el desierto.
 reason: Perspicacia «Sedeur»; Nú 1:5; 2:10.
@@ -16,5 +18,15 @@ links:
 - title: 'Perspicacia: «Sedeur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sedeur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示德珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%BE%B7%E7%8F%A5/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 苏叠
+  reason: 《洞悉圣经》“苏叠”；民1:5；2:10。
+  summary: 流便人，以利蓿的父亲，以利蓿是耶和华在旷野期间任命的流便首领。
+  checked_on: '2026-11-27'
+  status: pending

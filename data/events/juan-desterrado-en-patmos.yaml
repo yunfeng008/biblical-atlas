@@ -36,11 +36,26 @@ history:
 - date: '2026-10-14'
   change: 'El suceso queda en el destierro (Ap 1:9): las visiones y la escritura del libro ya son sucesos propios.'
   source: apocalipsis-1
+  zh:
+    change: '这个事件只讲流放（启1:9）：异象和写书已有自己的事件。'
 - date: '2026-10-14'
   change: Ap 1:1, 2 y 10, 11 pasan a juan-escribe-apocalipsis y a la primera visión; queda el versículo del destierro.
   source: apocalipsis-1
+  zh:
+    change: '启1:1、2和10、11归到“约翰写启示录”和第一个异象；只留下讲流放的那节经文。'
 - date: '2026-10-14'
   change: El resumen deja de contar las visiones y el encargo de escribir, que cuentan sus propios sucesos.
   source: apocalipsis-1
+  zh:
+    change: '摘要不再讲异象和写书的吩咐，由各自的事件来讲。'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '约翰被流放到拔摩岛'
+  summary: '使徒约翰年纪已经很大，因传讲上帝的话语、为耶稣作见证，被流放到拔摩岛。'
+  reason: '研究3第29段和圣经卷目给出约96年；《洞悉圣经》“约翰”第31段和“拔摩岛”第2段。'
+  search: '约翰在拔摩岛'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '启示录系列第1001号，由我们排定：流放排在书中异象之前，异象从启1:10开始，也排在写书之前。'

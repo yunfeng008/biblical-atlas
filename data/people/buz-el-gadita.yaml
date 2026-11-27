@@ -3,6 +3,8 @@ id: buz-el-gadita
 name: Buz
 names:
 - name: Buz
+  zh:
+    name: 布斯
 perspicacia: 1200000846#2
 disambiguation: Buz el gadita (1Cr 5:14); no es ninguno de los otros Buz que numera Perspicacia «Buz».
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Buz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Buz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“布斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%83%E6%96%AF/
 relations:
 - type: kin
   person: gad-hijo-de-jacob
@@ -27,5 +32,15 @@ relations:
   reason: Perspicacia «Buz», núm. 2, lo hace descendiente de Gad; 1Cr 5:11 abre la lista de los descendientes de Gad.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“布斯”第2条说他是迦得的后代；代上5:11开始列出迦得的后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 迦得人布斯（代上5:14）；不是《洞悉圣经》“布斯”编号的其他布斯。
+  name: 布斯
+  reason: 《洞悉圣经》“布斯”第2条；代上5:14。
+  summary: 迦得人，一个家族的首领，亚比孩一系中追溯到的最远祖先。
+  checked_on: '2026-11-27'
+  status: pending

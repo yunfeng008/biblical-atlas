@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 620 y 618 a.e.c. (tiempo narrativo: al final del reinado de Jehoiaquim, tras el primer ataque babilonio)'
+  zh:
+    text: 公元前620–618年（叙事时间：约雅敬在位末期，巴比伦第一次进攻之后）
 narrative_order:
   series: jeremias
   order: 335001
@@ -37,13 +39,28 @@ links:
 - title: Jeremías 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/35/
   type: bible
+  zh:
+    title: 耶利米书 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/35/
 - title: 'Perspicacia: «Recabitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Recabitas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“利甲人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E7%94%B2%E4%BA%BA/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 35001 a 335001: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从35001改成335001：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米请利甲人在圣殿里喝酒
+  summary: 耶和华吩咐耶利米把雅撒尼亚和利甲人带到圣殿的一个房间，给他们酒喝。他们拒绝了：约拿达吩咐他们不可喝酒、不可盖房子；只是入侵才把他们带到耶路撒冷。
+  reason: 耶35:1：约雅敬的日子。他们在巴比伦第一次进攻时躲进耶路撒冷（《圣经全部是受上帝感示的，都是有益的》第24卷第26段），就是公元前620年的臣属（《洞悉圣经》“约雅敬”），在公元前618年统治结束之前（“利甲人”）；排在那件事之后。
+  checked_on: '2026-11-25'
+  status: pending

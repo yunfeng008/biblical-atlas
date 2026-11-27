@@ -11,6 +11,8 @@ date:
   text: c. finales de la primavera de 3 a.e.c.
   detail:
     season: spring
+  zh:
+    text: '约公元前3年春末'
 narrative_order:
   series: a7
   order: 1
@@ -40,9 +42,21 @@ history:
 - date: '2026-09-29'
   change: 'Elisabet no estaba en el santuario (Lu 1:8-23): solo Zacarías y Gabriel quedan situados en Jerusalén.'
   source: lucas-1
+  zh:
+    change: '以利沙伯不在圣所里（路1:8-23）：只有撒迦利亚和加百列定位在耶路撒冷。'
 - date: '2026-09-29'
   change: 'El anuncio pasa en el santuario del templo (Lu 1:9-11): el sitio principal es monte-moria, como en los sucesos
     del templo de Mateo, y Jerusalén queda segunda.'
   source: lucas-1
+  zh:
+    change: '报信发生在圣所里（路1:9-11）：主要地点是摩利亚山，和马太福音里圣殿的事件一样，耶路撒冷排第二。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '加百列向撒迦利亚报信，预告约翰出生'
+  summary: '撒迦利亚在圣所里烧香的时候，加百列向他报信说，年纪已经老迈的以利沙伯要生一个儿子，名叫约翰。撒迦利亚因为不信，就成了哑巴，直到孩子出生。'
+  reason: '附录A7-A第1行：公元前3年，耶路撒冷圣殿。《洞悉圣经》“撒迦利亚”（第31条）说亚比雅班次的轮值大约在春末夏初。'
+  search: '撒迦利亚 加百列 圣殿'
+  checked_on: '2026-11-25'
+  status: pending

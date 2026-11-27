@@ -3,18 +3,32 @@ id: israel
 name: Israel
 names:
 - name: Israel
+  zh:
+    name: '以色列'
 - name: Tierra de Israel
   note: Así la llama Mateo al contar el regreso desde Egipto.
+  zh:
+    name: '以色列地'
+    note: '马太讲到从埃及回来时这样称呼它。'
 - name: Efraín
   from: -996
   note: Nombre que Oseas alterna con Israel para el reino de diez tribus, por Efraín, su tribu más influyente (Os 13:1; 14:8).
     Lo usan también Isaías y Jeremías.
+  zh:
+    name: '以法莲'
+    note: '何西阿交替用以色列和以法莲来称呼十个支派的王国，因为以法莲是其中最有影响力的支派（何13:1；14:8）。以赛亚和耶利米也这样用。'
 - name: José
   note: Amós llama así al reino del norte, por José, padre de Efraín y Manasés (Am 5:6, 15; 6:6). Perspicacia «José» dice
     que el nombre designa a veces a todas las tribus.
+  zh:
+    name: '约瑟'
+    note: '阿摩司这样称呼北国，因为约瑟是以法莲和玛拿西的父亲（摩5:6、15；6:6）。《洞悉圣经》“约瑟”说，这个名字有时指所有的支派。'
 - name: Samaria
   note: Nombre de la capital aplicado a todo el reino del norte (Perspicacia «Samaria», núm. 2). Así se lee «el campo de Samaria»
     de Abd 19, cuyas referencias remiten a 2Re 17:24 y Jer 31:5.
+  zh:
+    name: '撒马利亚'
+    note: '首都的名字，用来称呼整个北国（《洞悉圣经》“撒马利亚”第2条）。俄19中“撒马利亚的田野”就是这样理解的，它的出处指向王下17:24和耶31:5。'
 type: country
 lat: null
 lon: null
@@ -38,6 +52,10 @@ candidates:
   note: 'Centro: punto medio de los de OpenBible para Dan (33,249 N; 35,652 E) y Beer-seba (31,2447 N; 34,8408 E), a unos
     236 km uno de otro. El radio de 120 km es nuestro.'
   coord_source: calculation
+  zh:
+    name: '以色列地，从但到别示巴'
+    reason: '《洞悉圣经》“别示巴”（第2和第3段）把但和别示巴作为这个国家天然的南北边界。'
+    note: '中心：OpenBible 中但（北纬33.249度；东经35.652度）和别示巴（北纬31.2447度；东经34.8408度）两点的中点，两点相距约236公里。半径120公里是我们定的。'
 summary: La Tierra Prometida, repartida entre las doce tribus y gobernada por sus reyes. Tras la división del reino el nombre
   designó a veces solo al reino del norte; luego, a la tierra de los judíos.
 reason: Perspicacia «Israel», núm. 3 y 4; Mt 2:20, 21. La zona del mapa es un cálculo nuestro.
@@ -108,5 +126,16 @@ links:
 - title: 'Perspicacia: «Israel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Israel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以色列”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%89%B2%E5%88%97/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '以色列'
+  summary: '应许之地，分给十二个支派，由他们的王统治。王国分裂后，这个名字有时只指北国；后来指犹太人的土地。'
+  reason: '《洞悉圣经》“以色列”第3和第4条；太2:20、21。地图上的区域是我们计算的。'
+  not_claimed:
+  - '我们没有画出它的边界；地图上的点只是在这片土地里的一个参考。'
+  checked_on: '2026-11-25'
+  status: pending

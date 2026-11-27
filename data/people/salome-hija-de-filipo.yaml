@@ -4,6 +4,9 @@ name: Salomé
 names:
 - name: Salomé
   note: La Biblia la llama la hija de Herodías; el nombre lo conserva Josefo, según Perspicacia.
+  zh:
+    name: '撒罗米'
+    note: '圣经称她为希罗底的女儿；她的名字是约瑟夫保存下来的，据《洞悉圣经》。'
 perspicacia: 1200003808#2
 disambiguation: La hija de Herodías que bailó ante Herodes Antipas. No es Salomé, la discípula que estuvo junto al madero
   y fue a la tumba de Jesús.
@@ -15,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 32 e.c.
+  zh:
+    text: '约公元32年'
 distinct_from:
 - salome-discipula
 summary: Hija de Herodes Filipo y de Herodías. En el cumpleaños de Herodes Antipas, ya su padrastro, bailó ante los invitados
@@ -32,6 +37,9 @@ links:
 - title: 'Perspicacia: «Salomé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salom%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒罗米”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%BD%97%E7%B1%B3/'
 relations:
 - type: kin
   person: herodias
@@ -43,6 +51,8 @@ relations:
   reason: 'Mt 14:6, 8 y 11: es la hija de Herodías y le lleva la cabeza a su madre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太14:6、8和11：她是希罗底的女儿，把头送给母亲。'
 - type: kin
   person: filipo-esposo-de-herodias
   word: father
@@ -55,6 +65,8 @@ relations:
     Mt 14:3.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“撒罗米”（第2条）和“希律”（第5条）说她是希律腓力的女儿，就是太14:3提到的希罗底的丈夫。'
 - type: kin
   person: herodes-antipas
   word: stepfather
@@ -65,5 +77,16 @@ relations:
   reason: 'Perspicacia «Salomé» (núm. 2): con la boda de Antipas y Herodías pasó a ser su hijastra (Mt 14:6).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“撒罗米”（第2条）：安提帕和希罗底结婚后，她成了安提帕的继女（太14:6）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '撒罗米'
+  disambiguation: '在希律安提帕面前跳舞的希罗底的女儿。不是在刑柱旁、去过耶稣坟墓的女门徒撒罗米。'
+  summary: '希律腓力和希罗底的女儿。在希律安提帕（那时已是她的继父）的生日宴会上，她在宾客面前跳舞，在希罗底的怂恿下，要求把施洗约翰的头作为奖赏。'
+  reason: '《洞悉圣经》“撒罗米”第2条和“希律”第5条；太14:6–11。《洞悉圣经》把那次宴会放在32年逾越节之前不久。'
+  not_claimed:
+  - '圣经称她为撒罗米：这个名字出自历史学家约瑟夫。'
+  checked_on: '2026-11-25'
+  status: pending

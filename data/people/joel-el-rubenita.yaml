@@ -3,6 +3,8 @@ id: joel-el-rubenita
 name: Joel
 names:
 - name: Joel
+  zh:
+    name: 约珥
 perspicacia: 1200002481#3
 disambiguation: Joel el rubenita (1Cr 5:4-8); no es ninguno de los otros Joel que numera Perspicacia «Joel».
 distinct_from:
@@ -28,6 +30,9 @@ links:
 - title: 'Perspicacia: «Joel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%8F%A5/
 relations:
 - type: kin
   person: ruben-hijo-de-jacob
@@ -39,5 +44,15 @@ relations:
   reason: Perspicacia «Joel», núm. 3, lo llama rubenita; 1Cr 5:1-4 lo pone en la lista de los hijos de Rubén.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约珥”第3条称他为流便人；代上5:1-4把他列在流便的儿子当中。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约珥
+  disambiguation: 流便人约珥（代上5:4-8）；不是《洞悉圣经》“约珥”编号的其他约珥。
+  summary: 代上5章族谱里的流便人。他的后代有比拉——提革拉·毗列色三世掳走的首领，和比拉——住在亚罗珥和尼波之间的人。
+  reason: 《洞悉圣经》“约珥”第3条；代上5:4-8。
+  checked_on: '2026-11-27'
+  status: pending

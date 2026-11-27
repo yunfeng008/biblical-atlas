@@ -3,6 +3,8 @@ id: jeter-de-aser
 name: Jéter
 names:
 - name: Jéter
+  zh:
+    name: 耶帖
 perspicacia: 1200002452#4
 disambiguation: Jéter de Aser; no Jéter el ismaelita, padre de Amasá, ni el hijo de Gedeón ni Jetró.
 distinct_from:
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Jéter»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/J%C3%A9ter/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“益帖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%8A%E5%B8%96/
 relations:
 - type: kin
   person: aser-hijo-de-jacob
@@ -31,5 +36,15 @@ relations:
   reason: 1Cr 7:38, 40 lo cuenta entre los descendientes de Aser.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:38、40把他算在亚设的后代当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶帖
+  disambiguation: 亚设的耶帖；不是以实玛利人、亚玛撒的父亲耶帖，也不是基甸的儿子和叶忒罗。
+  summary: 亚设人。《洞悉圣经》认为他很可能就是第37节的以特兰，因为希伯来文里两个名字很像。
+  reason: 《洞悉圣经》“耶帖”第4条；代上7:30、38。
+  checked_on: '2026-11-27'
+  status: pending

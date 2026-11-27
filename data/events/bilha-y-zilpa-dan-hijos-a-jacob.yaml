@@ -2,6 +2,8 @@
 id: bilha-y-zilpa-dan-hijos-a-jacob
 title: Bilhá y Zilpá dan cuatro hijos a Jacob
 date:
+  zh:
+    text: '公元前1774年至1767年之间（叙事时间：雅各娶利亚之后、约瑟出生之前）'
   from: -1773
   to: -1766
   precision: range
@@ -44,5 +46,15 @@ links:
 - title: Génesis 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/30/
   type: bible
+  zh:
+    title: '创世记 30（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/30/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '辟拉和悉帕给雅各生了四个儿子'
+  summary: '拉结嫉妒姐姐，把婢女辟拉给雅各，生了但和拿弗他利，算作拉结的。利亚也照样把悉帕给他，生了迦得和亚设。'
+  reason: '在婚事（1774年）与约瑟出生（1767年）之间，出自研究3。《洞悉圣经》“迦得”第2段：迦得约生于公元前1770年。'
+  checked_on: '2026-11-25'
+  status: pending

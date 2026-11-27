@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1070 a.e.c. (tiempo narrativo: tras tomar Sion y antes de subir el Arca)'
+  zh:
+    text: 约公元前1070年（叙事时间：攻取锡安之后，运上约柜之前）
 narrative_order:
   series: 2-samuel
   order: 5018
@@ -45,5 +47,15 @@ links:
 - title: 2 Samuel 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/23/
   type: bible
+  zh:
+    title: 撒母耳记下 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/23/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: 三个勇士给大卫带来伯利恒的水
+  summary: 非利士人在利乏音谷和伯利恒，大卫在亚杜兰洞里，渴望喝伯利恒城门旁井里的水。他的三个勇士冒险取水回来，他却把水浇奠在耶和华面前。
+  reason: 撒下23:13-17。《洞悉圣经》“亚杜兰”：大卫已作王，用山洞作基地对抗非利士人（撒下5:17、18）；与第一次利乏音之战同列（约1070年，“巴力毗拉心”）。“雅朔班”第2条和“沙玛”第3条说出三人的名字。
+  checked_on: '2026-11-25'
+  status: pending

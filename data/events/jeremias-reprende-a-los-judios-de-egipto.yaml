@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 607 y 580 a.e.c. (tiempo narrativo: después de la huida a Egipto y antes de que Jeremías acabara su libro)'
+  zh:
+    text: 公元前607–580年（叙事时间：逃往埃及之后，耶利米写完他的书之前）
 narrative_order:
   series: jeremias
   order: 944001
@@ -43,13 +45,28 @@ links:
 - title: Jeremías 44 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/44/
   type: bible
+  zh:
+    title: 耶利米书 44（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/44/
 - title: 'Perspicacia: «Hofrá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hofr%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何弗拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E5%BC%97%E6%8B%89/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 44001 a 944001: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从44001改成944001：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米责备住在埃及的犹大人
+  summary: 耶利米提醒住在埃及的犹大人，犹大因拜偶像而倾覆。他们不肯停止向天后烧香，他就宣告灾祸，并以法老何弗拉的倾覆作为预兆。
+  reason: 耶44:1-30。《洞悉圣经》“何弗拉”把它放在公元前607年逃亡之后（研究3第6段）；《圣经全部是受上帝感示的，都是有益的》第24卷把这卷书的结束定在公元前580年。经文没有说他是在哪座城里说话：埃及排在前面。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

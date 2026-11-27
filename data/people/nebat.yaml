@@ -3,6 +3,8 @@ id: nebat
 name: Nebat
 names:
 - name: Nebat
+  zh:
+    name: 尼八
 perspicacia: '1200003198'
 summary: Efraimita, padre de Jeroboán I, el primer rey del reino de diez tribus. Por lo visto murió cuando su hijo era pequeño,
   pues lo crio su madre, Zeruá, que era viuda.
@@ -19,11 +21,27 @@ links:
 - title: 'Perspicacia: «Nebat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nebat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼百”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E7%99%BE/
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: 列王纪上 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/11/
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: 列王纪上 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 尼八
+  reason: 《洞悉圣经》“尼八”和“耶罗波安”第1条第1段；王上11:26。
+  summary: 以法莲人，是耶罗波安一世的父亲，十个支派王国的第一位王。看来他儿子年幼时就去世了，因为寡母洗鲁雅把儿子养大。
+  checked_on: '2026-11-27'
+  status: pending

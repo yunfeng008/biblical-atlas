@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元33年尼散月14日'
 places:
 - jerusalen
 people:
@@ -46,10 +48,14 @@ history:
 - date: '2026-09-29'
   change: La razón citaba la tabla A7-G, pero este suceso está en A7-H (parte 2), que es la que ya lleva en fuentes.
   source: tnm-a7-h
+  zh:
+    change: '原因原来引用附录A7-G的表格，但这件事在附录A7-H（第二部分），来源里已经有了。'
 - date: '2026-09-29'
   change: Entran Pedro y Juan, que preguntan por el traidor, y Satanás, que entra en Judas (Jn 13:23-27). Presentes deja fuera
     a Satanás.
   source: juan-13
+  zh:
+    change: '约翰、彼得进来，他们问谁是出卖的人；撒但进入犹大（约13:23-27）。在场者不包括撒但。'
 present:
 - jesus
 - judas-iscariote
@@ -57,3 +63,11 @@ present:
 - juan-apostol
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '指出叛徒，打发犹大出去'
+  summary: '耶稣说他们当中有一个人要出卖他，递给犹大一块饼指出他，叫他快去做要做的事。犹大趁黑夜出去了。'
+  reason: '附录A7-H的表格给出了日期和地点。《洞悉圣经》“犹大”（第14-15段）表明他在主的晚餐之前就出去了；“约翰”第3条第26段说约翰挨着耶稣坐（约13:23）。'
+  search: '指出叛徒 犹大出去'
+  checked_on: '2026-11-25'
+  status: pending

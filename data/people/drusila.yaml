@@ -3,6 +3,8 @@ id: drusila
 name: Drusila
 names:
 - name: Drusila
+  zh:
+    name: '土西拉'
 date:
   from: 54
   to: 58
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 54-58 e.c.
+  zh:
+    text: '约公元54–58年'
 summary: Hija menor de Herodes Agripa I, nacida hacia 38. Dejó a su primer marido y se casó con Félix hacia 54;
   quizás estaba presente cuando Pablo le habló de justicia y autodominio.
 reason: Perspicacia «Drusila» y la nota de estudio de Hch 24:24. Festo releva a Félix hacia 58 (estudio 3, párr. 27).
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Drusila»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Drusila/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“土西拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9C%9F%E8%A5%BF%E6%8B%89/'
 - title: Hechos 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/24/
   type: bible
+  zh:
+    title: '使徒行传 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/24/'
 perspicacia: '1200001227'
 checked_on: '2026-09-29'
 status: verified
@@ -40,6 +50,8 @@ relations:
   reason: 'Perspicacia y la nota de Hch 24:24: hija menor de Herodes Agripa I, que tuvo tres.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '《洞悉圣经》和徒24:24的注释：她是希律·亚基帕一世最小的女儿，他共有三个女儿。'
 - type: kin
   person: berenice
   word: sister
@@ -51,3 +63,11 @@ relations:
   reason: Hermana mayor suya, según Perspicacia «Drusila» y la nota de Hch 24:24.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '按《洞悉圣经》“土西拉”和徒24:24的注释，百妮基是她的姐姐。'
+zh:
+  name: '土西拉'
+  summary: '希律·亚基帕一世最小的女儿，约在38年出生。她离开第一任丈夫，约在54年嫁给腓力斯；保罗讲论公义和节制时，她也许在场。'
+  reason: '《洞悉圣经》“土西拉”和徒24:24的学习注释。非斯都约在58年接替腓力斯（研究3，第27段）。'
+  checked_on: '2026-11-25'
+  status: pending

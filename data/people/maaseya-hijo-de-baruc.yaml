@@ -3,6 +3,8 @@ id: maaseya-hijo-de-baruc
 name: Maaseya
 names:
 - name: Maaseya
+  zh:
+    name: 玛西雅
 perspicacia: 1200002811#17
 summary: Judaíta que vivía en Jerusalén después del destierro. Ne 11:5 da su linaje hasta un selanita. Perspicacia ve posible
   que sea el Asaya de 1Cr 9:5.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Maaseya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maaseya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%A5%BF%E9%9B%85/
 relations:
 - type: kin
   person: baruc-hijo-de-colhoze
@@ -26,6 +31,8 @@ relations:
   reason: 'Ne 11:5: Maaseya, hijo de Baruc; Perspicacia «Baruc», núm. 4, lo da como padre o antepasado.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:5：玛西雅，巴录的儿子；《洞悉圣经》“巴录”第4条说他是父亲或先祖。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -34,6 +41,8 @@ relations:
   reason: 'Ne 11:4, 5: de la gente de Judá que vivía en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:4、5：住在耶路撒冷的犹大人之一。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -57,3 +66,11 @@ distinct_from:
 - maaseya-sacerdote-de-la-inauguracion
 - maaseya-trompetista-de-la-inauguracion
 disambiguation: Maaseya, judaíta que vivía en Jerusalén en días de Nehemías (Perspicacia «Maaseya», núm. 17).
+
+zh:
+  name: 玛西雅
+  disambiguation: 玛西雅，尼希米时代住在耶路撒冷的犹大人（《洞悉圣经》“玛西雅”第17条）。
+  summary: 被掳归回后住在耶路撒冷的犹大人。尼11:5把他的家谱上溯到一个示拉人。《洞悉圣经》认为他可能是代上9:5的亚帅雅。
+  reason: 《洞悉圣经》“玛西雅”第17条；尼11:5。
+  checked_on: '2026-11-27'
+  status: pending

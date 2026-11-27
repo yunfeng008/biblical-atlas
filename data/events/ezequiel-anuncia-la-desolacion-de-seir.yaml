@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: 'entre 607 y 593 a.e.c. (tiempo narrativo: tras llegar la noticia de la caída de Jerusalén y antes de la visión del
     templo)'
+  zh:
+    text: '公元前607至593年间（叙事时间：耶路撒冷陷落的消息传来之后、圣殿的异象之前）'
 narrative_order:
   series: ezequiel
   order: 235001
@@ -39,8 +41,21 @@ links:
 - title: Ezequiel 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/35/
   type: bible
+  zh:
+    title: '以西结书 35（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/35/'
 - title: Ezequiel 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/36/
   type: bible
+  zh:
+    title: '以西结书 36（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/36/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '以西结宣布西珥荒凉，以色列的群山结果子'
+  summary: '耶和华借以西结宣布，他要使西珥山区——整个以东荒凉，因为它仇恨以色列，想要夺取它的土地。以色列的群山却要重新结果子，给他的百姓。'
+  reason: '没有日期：在公元前607年陷落的消息传来和公元前593年圣殿的异象之间，按《全部圣经都是受上帝感示而有益的》。2007年《守望台》认为这卷书是按次序的。没有说他在哪里讲。'
+  checked_on: '2026-11-25'
+  status: pending

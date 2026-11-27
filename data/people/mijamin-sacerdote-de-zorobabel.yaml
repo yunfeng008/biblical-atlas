@@ -3,6 +3,8 @@ id: mijamin-sacerdote-de-zorobabel
 name: Mijamín
 names:
 - name: Mijamín
+  zh:
+    name: 米雅民
 perspicacia: 1200003047#2
 summary: Uno de los cabezas de los sacerdotes del regreso con Zorobabel. Quizá dio su nombre a la casa paterna de Miniamín
   de la generación siguiente.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Mijamín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mijam%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米雅敏”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E9%9B%85%E6%95%8F/
 relations:
 - type: holds_office
   office: priest
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 12:1, 7: va entre los jefes de los sacerdotes que subieron con Zorobabel y Jesúa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:1、7：他位列随所罗巴伯和耶书亚上来的祭司首领之中。
 - type: same_as
   person: miniamin-familia-sacerdotal
   certainty: possible
@@ -35,6 +42,8 @@ relations:
   reason: 'Perspicacia «Mijamín», núm. 2, y «Miniamín», núm. 2: quizá fundó la casa de Miniamín (Ne 12:5, 17).'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米雅民”第2条和“米尼雅明”第2条：他可能建立了米尼雅明家族（尼12:5、17）。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -43,3 +52,11 @@ distinct_from:
 - mijamin-sacerdote-firmante
 disambiguation: 'Mijamín núm. 2 de Perspicacia: el cabeza sacerdotal del regreso con Zorobabel (Ne 12:5); no los demás Mijamín
   que registra Perspicacia «Mijamín».'
+
+zh:
+  disambiguation: 《洞悉圣经》第2条的米雅民：随所罗巴伯归回的祭司首领（尼12:5）；不是《洞悉圣经》“米雅民”所记载的其他米雅民。
+  name: 米雅民
+  reason: 《洞悉圣经》“米雅民”第2条；尼12:1、5、17。
+  summary: 随所罗巴伯归回的祭司首领之一。他可能把自己的名字给了下一代的米尼雅明父家。
+  checked_on: '2026-11-27'
+  status: pending

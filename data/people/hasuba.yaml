@@ -3,6 +3,8 @@ id: hasuba
 name: Hasubá
 names:
 - name: Hasubá
+  zh:
+    name: 哈舒巴
 perspicacia: '1200001906'
 summary: Hijo de Zorobabel, el primero del grupo de cinco que la lista separa de los otros dos.
 reason: Perspicacia «Hasubá»; 1Cr 3:19, 20.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Hasubá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hasub%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈舒巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%88%92%E5%B7%B4/
 relations:
 - type: kin
   person: zorobabel
@@ -25,5 +30,14 @@ relations:
   reason: '1Cr 3:19, 20: uno de los hijos de Zorobabel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:19、20：他是所罗巴伯的儿子之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈舒巴
+  reason: 《洞悉圣经》“哈舒巴”；代上3:19、20。
+  summary: 所罗巴伯的儿子，是名单中分开列出的五人组里的第一个，其余两人另列一组。
+  checked_on: '2026-11-27'
+  status: pending

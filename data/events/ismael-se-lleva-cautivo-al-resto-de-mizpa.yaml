@@ -35,13 +35,28 @@ links:
 - title: Jeremías 41 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/41/
   type: bible
+  zh:
+    title: 耶利米书 41（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/41/
 - title: 'Perspicacia: «Ismael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ismael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以实玛利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 41010 a 941010: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从41010改成941010：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 以实玛利把米斯巴剩下的人掳走
+  summary: 以实玛利俘虏了留在米斯巴的人，包括尼布撒拉旦交给基大利的王的女儿们，带着他们往亚扪人的地方去。
+  reason: 耶41:10；《洞悉圣经》“以实玛利”第5条和“米斯巴、米斯巴”第3条。接着公元前607年七月的谋杀（研究3第6段）。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

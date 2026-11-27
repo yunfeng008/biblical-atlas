@@ -3,6 +3,8 @@ id: jeiel-de-gabaon
 name: Jeiel
 names:
 - name: Jeiel
+  zh:
+    name: 耶利
 perspicacia: 1200002406#2
 disambiguation: Jeiel de Gabaón, antepasado de Saúl; no los otros Jeiel que numera Perspicacia, rubenitas, levitas y guerreros
   de David.
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Jeiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9/
 relations:
 - type: lived_in
   place: gabaon
@@ -30,6 +35,8 @@ relations:
   reason: '1Cr 8:29: Jeiel, el padre de Gabaón, vivía en Gabaón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:29：基遍之父耶利住在基遍。
 - type: kin
   person: maaca-esposa-de-jeiel
   word: wife
@@ -40,6 +47,8 @@ relations:
   reason: '1Cr 8:29: la esposa de Jeiel se llamaba Maacá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:29：耶利的妻子名叫玛迦。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -52,3 +61,11 @@ distinct_from:
 - jeiel-levita-de-josias
 - jeiel-descendiente-de-adonicam
 - jeiel-descendiente-de-nebo
+
+zh:
+  name: 耶利
+  disambiguation: 基遍的耶利，扫罗的祖先；不是《洞悉圣经》所列的其他耶利，如流便人、利未人和大卫的勇士。
+  summary: 便雅悯人，与妻子玛迦和儿女定居在基遍。他是扫罗王的祖先；《洞悉圣经》认为，他看来也叫亚别。
+  reason: 《洞悉圣经》“耶利”第2条；代上8:29。
+  checked_on: '2026-11-27'
+  status: pending

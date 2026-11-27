@@ -4,8 +4,14 @@ name: Silas
 names:
 - name: Silas
   note: Forma que usa Lucas en Hechos.
+  zh:
+    name: '西拉'
+    note: '路加在使徒行传里用的形式。'
 - name: Silvano
   note: Forma latina que usan Pablo y Pedro en sus cartas.
+  zh:
+    name: '西拉'
+    note: '保罗和彼得在书信里用的拉丁形式。'
 summary: Profeta de la congregación de Jerusalén, al parecer ciudadano romano. Compañero de Pablo en el segundo viaje. Es
   el Silvano por medio del cual Pedro escribió su primera carta, hacia 62-64.
 reason: Perspicacia «Silas, Silvano» explica los dos nombres y su papel en el segundo viaje (Hch 15:40). La nota de 1Pe 5:12
@@ -27,17 +33,27 @@ links:
 - title: 'Perspicacia: «Silas, Silvano»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Silas-Silvano/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%8B%89/'
 - title: Hechos 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/15/
   type: bible
+  zh:
+    title: '使徒行传 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/15/'
 perspicacia: '1200004118'
 history:
 - date: '2026-10-14'
   change: El resumen no decía nada de 1 Pedro. La nota de 1Pe 5:12 llama Silas al Silvano por medio del cual escribió Pedro.
   source: 1-pedro-5
+  zh:
+    change: '摘要原来没提彼得前书。彼前5:12的注释把彼得藉以写信的西拉称为西拉。'
 - date: '2026-10-14'
   change: 'La razón cita ahora 1Pe 5:12: su nota da a Silvano por Silas, y Perspicacia solo ve posible que fuera el amanuense.'
   source: 1-pedro-5
+  zh:
+    change: 'reason 现在引用彼前5:12：注释认为西拉就是西拉，《洞悉圣经》只认为他可能是代笔人。'
 checked_on: '2026-10-14'
 status: verified
 relations:
@@ -50,6 +66,8 @@ relations:
   reason: Era miembro destacado de la congregación de Jerusalén (Hch 15:22).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他是耶路撒冷会众的重要成员（徒15:22）。'
 - type: accompanies
   person: pablo
   date:
@@ -60,6 +78,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 49-52 e.c. (segundo viaje)
+    zh:
+      text: '约公元49–52年（第二次旅程）'
   inferred: false
   sources:
   - it-silas
@@ -77,6 +97,8 @@ relations:
     (Hch 15:40; 18:5). Segundo viaje, c. 49-52 (estudio 3, párr. 24).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '保罗和巴拿巴分开后选了他；他们一起走过腓立比、帖撒罗尼迦和庇哩亚，又在哥林多重聚（徒15:40；18:5）。第二次旅程，约公元49–52年（研究3，第24段）。'
 - type: accompanies
   person: judas-barsabas
   date:
@@ -94,3 +116,11 @@ relations:
   reason: Jerusalén los envía juntos a Antioquía con la carta (Hch 15:22, 27).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '耶路撒冷派他们一起带着信去安提阿（徒15:22、27）。'
+zh:
+  name: '西拉'
+  summary: '耶路撒冷会众的先知，看来是罗马公民。第二次旅程中保罗的同伴。他就是彼得写第一封书信时藉以传达的西拉，约在62–64年。'
+  reason: '《洞悉圣经》“西拉”解释这两个名字和他在第二次旅程中的角色（徒15:40）。彼前5:12的注释把他认定为彼得的西拉；《洞悉圣经》认为他可能是彼得的代笔人。'
+  checked_on: '2026-11-25'
+  status: pending

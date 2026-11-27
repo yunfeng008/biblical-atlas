@@ -38,11 +38,26 @@ links:
 - title: Judas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/judas/1/
   type: bible
+  zh:
+    title: '犹大书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%8A%B9%E5%A4%A7%E4%B9%A6/1/'
 - title: 'Perspicacia: «Judas, Carta de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Judas-Carta-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹大书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7%E4%B9%A6/'
 search: carta de Judas
 note: 'Orden 2861 en hechos, elegido por nosotros, tras los sucesos de c. 65 (2855 a 2860). Perspicacia ve que Jud 18
   parece citar 2Pe 3:3: va después de pedro-escribe-2-pedro, que trae 2 Pedro. Nada la ordena frente a 2 Timoteo.'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '犹大写信'
+  summary: '犹大是雅各的兄弟，他写信给所有蒙召的人，要他们为信仰竭力争战，提防混进来的不敬虔的人，并提醒他们上帝从前怎样施行审判。'
+  reason: '圣经卷目和研究3：约65年。地点不确定：圣经卷目写“以色列（？）”，《圣经全部是受上帝感示的，都是有益的》写“巴勒斯坦（？）”，《洞悉圣经》认为大概在巴勒斯坦。2008年《守望台》肯定地说在巴勒斯坦，但以较新的圣经卷目为准：在场者一栏是空的。'
+  search: '犹大书信'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '使徒行传系列第2861号，由我们选定，排在约65年的事件（2855至2860）之后。《洞悉圣经》认为犹18似乎引用了彼后3:3：排在“彼得写第二封信”之后，那个事件讲彼得后书。没有资料确定它相对于提摩太后书的次序。'

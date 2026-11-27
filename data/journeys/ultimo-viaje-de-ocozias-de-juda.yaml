@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 906 y c. 905 a.e.c. (tiempo narrativo: de la guerra en Ramot-Galaad a su muerte)'
+  zh:
+    text: '公元前906年到约905年之间（叙事时间：从拉末·基列之战到他死）'
 companions: []
 summary: Ocozías pelea con Jehoram en Ramot-Galaad y baja a Jezreel a verlo herido. Cuando llega Jehú, huye y se esconde en
   Samaria; lo hieren camino de Gur, muere en Meguidó y lo entierran en Jerusalén.
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 906 y 905 a.e.c. (tiempo narrativo: en el único año de Ocozías de Judá)'
+    zh:
+      text: '公元前906年到905年之间（叙事时间：犹大王亚哈谢在位的那一年）'
   note: null
   reason: '2Re 8:28 y 2Cr 22:5: va con Jehoram contra Hazael. Suceso jehoram-y-ocozias-luchan-contra-hazael-en-ramot-galaad.'
   sources:
@@ -47,6 +51,8 @@ stops:
   - 2-cronicas-22
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王下8:28和代下22:5：他和约兰一起去攻打哈薛。“约兰和亚哈谢在拉末·基列攻打哈薛”事件。'
 - order: 2
   place: jezreel
   reference: 2Re 8:29; 9:16-27; 2Cr 22:6, 7
@@ -58,6 +64,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 905 a.e.c.
+    zh:
+      text: '约公元前905年'
   note: Sale en su carro con Jehoram al encuentro de Jehú y huye al ver caer a Jehoram.
   reason: '2Re 8:29 y 9:16-21: baja a Jezreel y sale al encuentro de Jehú. Fecha del suceso jehu-mata-a-jehoram-en-el-terreno-de-nabot,
     c. 905.'
@@ -68,6 +76,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他和约兰乘车出来迎接耶户，看见约兰倒下就逃跑。'
+    reason: '王下8:29和9:16-21：他下到耶斯列，出来迎接耶户。“耶户在拿伯的田里杀约兰”事件的日期，约905年。'
 - order: 3
   place: samaria
   reference: 2Cr 22:9
@@ -79,6 +90,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 905 a.e.c.
+    zh:
+      text: '约公元前905年'
   note: Allí lo encuentran escondido y se lo llevan a Jehú.
   reason: 2Cr 22:9 lo sitúa escondido en Samaria. Que fuera después de Jezreel y antes de Gur es la lectura de Perspicacia
     «Ocozías», núm. 2; el texto no da el orden. Suceso muerte-de-ocozias-de-juda.
@@ -88,6 +101,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他们在那里找到躲藏的他，把他带到耶户面前。'
+    reason: '代下22:9说他躲在撒玛利亚。耶斯列之后、古珥之前，是《洞悉圣经》“亚哈谢”条第2条把两处记载合起来后的读法；经文没有给出顺序。“犹大王亚哈谢之死”事件。'
 - order: 4
   place: gur
   reference: 2Re 9:27
@@ -99,6 +115,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 905 a.e.c.
+    zh:
+      text: '约公元前905年'
   note: Cerca de Ibleam; lo hieren en su carro en la subida.
   reason: 2Re 9:27 nombra la subida a Gur, junto a Ibleam, donde lo hieren. Suceso muerte-de-ocozias-de-juda.
   sources:
@@ -108,6 +126,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '靠近以伯莲；在上坡时，他在车上受了伤。'
+    reason: '王下9:27提到上古珥的坡，靠近以伯莲，他在那里受了伤。“犹大王亚哈谢之死”事件。'
 - order: 5
   place: meguido
   reference: 2Re 9:27
@@ -119,6 +140,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 905 a.e.c.
+    zh:
+      text: '约公元前905年'
   note: Llega huyendo y muere allí.
   reason: '2Re 9:27: sigue huyendo hasta Meguidó y muere allí. Suceso muerte-de-ocozias-de-juda.'
   sources:
@@ -127,6 +150,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他逃到那里，死在那里。'
+    reason: '王下9:27：他继续逃到米吉多，死在那里。“犹大王亚哈谢之死”事件。'
 - order: 6
   place: jerusalen
   reference: 2Re 9:28
@@ -138,6 +164,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 905 a.e.c.
+    zh:
+      text: '约公元前905年'
   note: Sus siervos llevan el cuerpo en un carro; lo entierran en la Ciudad de David.
   reason: '2Re 9:28: lo llevan a Jerusalén y lo entierran con sus antepasados. Suceso muerte-de-ocozias-de-juda.'
   sources:
@@ -145,3 +173,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他的仆人用车运回尸体，葬在大卫城。'
+    reason: '王下9:28：他们把他带到耶路撒冷，和祖先葬在一起。“犹大王亚哈谢之死”事件。'
+zh:
+  name: '犹大王亚哈谢最后一次出行'
+  summary: '亚哈谢和约兰在拉末·基列打仗，又下到耶斯列去看受伤的约兰。耶户一到，他就逃跑，躲在撒玛利亚；在去古珥的路上受了伤，死在米吉多，葬在耶路撒冷。'
+  reason: '王下8:28–9:28和代下22:5-9的各站，按《洞悉圣经》“亚哈谢”条第2条把两处记载合起来的顺序。拉末·基列诸事件（906–905年）和他死的日期（约905年）。'
+  checked_on: '2026-11-27'
+  status: pending

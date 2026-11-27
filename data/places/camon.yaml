@@ -3,8 +3,13 @@ id: camon
 name: Camón
 names:
 - name: Camón
+  zh:
+    name: 加们
 - name: Qamón
   note: Grafía de Perspicacia.
+  zh:
+    name: 加们
+    note: 《洞悉圣经》的拼法。
 type: city
 lat: null
 lon: null
@@ -26,6 +31,9 @@ candidates:
     antes de la época romana.
   coord_source: openbible:a804aeb
   coord_url: https://www.openbible.info/geo/ancient/a804aeb/kamon
+  zh:
+    name: 加姆，在加利利海东南
+    reason: 《洞悉圣经》把它作为提议提到，离加利利海约18公里，虽然那里的废墟不能证明罗马时代以前有人居住。
 - name: Qumeim, 3 km al sur de Qamm
   geometry:
     type: point
@@ -39,6 +47,9 @@ candidates:
   reason: 'La otra propuesta de Perspicacia: ruinas menores y de edad sin determinar.'
   coord_source: openbible:a804aeb
   coord_url: https://www.openbible.info/geo/ancient/a804aeb/kamon
+  zh:
+    name: 库梅姆，在加姆以南3公里
+    reason: 《洞悉圣经》的另一个提议：较小的废墟，年代没有确定。
 summary: Lugar donde enterraron al juez Jaír. Josefo la llama ciudad de Galaad, lo que encaja con que Jaír fuera galaadita.
   No se sabe dónde estaba.
 reason: Perspicacia «Qamón»; Jue 10:5. Dos propuestas al este del Jordán, sin preferencia; puntos de OpenBible.
@@ -50,8 +61,21 @@ links:
 - title: 'Perspicacia: «Qamón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Qam%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“加们”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E4%BB%AC/
 - title: Jueces 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/10/
   type: bible
+  zh:
+    title: 士师记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/10/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 加们
+  summary: 士师睚珥埋葬的地方。约瑟夫称它为基列的一座城，这和睚珥是基列人相符。不知道它在哪里。
+  reason: 《洞悉圣经》“加们”；士10:5。约旦河东有两个提议，没有偏向；都是 OpenBible 的点。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: ela-hijo-de-caleb
 name: Elá
 names:
 - name: Elá
+  zh:
+    name: 以拉
 perspicacia: 1200001273#2
 disambiguation: Elá hijo de Caleb (núm. 2 de Perspicacia «Elah»); no el rey de Israel hijo de Baasá ni el jeque de Edom.
 summary: Judaíta, padre de Quenaz y nacido de Caleb el espía.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Elah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%8B%89/
 relations:
 - type: kin
   person: caleb-hijo-de-jefune
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 4:15: uno de los hijos de Caleb hijo de Jefuné.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:15：探子迦勒的儿子之一。
 distinct_from:
 - ela-padre-de-hosea
 - ela-de-israel
@@ -33,3 +40,11 @@ distinct_from:
 - ela-hijo-de-uzi
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 迦勒的儿子以拉（《洞悉圣经》“以拉”第2条）；不是巴沙的儿子以色列王，也不是以东的族长。
+  name: 以拉
+  reason: 《洞悉圣经》“以拉”；代上4:15。
+  summary: 犹大人，基纳斯的父亲，探子迦勒的儿子。
+  checked_on: '2026-11-27'
+  status: pending

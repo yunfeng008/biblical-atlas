@@ -3,6 +3,8 @@ id: abimelec-hijo-de-gedeon
 name: Abimélec
 names:
 - name: Abimélec
+  zh:
+    name: 亚比米勒
 perspicacia: 1200000045#4
 disambiguation: Hijo de Gedeón y de su concubina de Siquem; no los reyes de Guerar de tiempos de Abrahán e Isaac, ni Akís
   de Gat.
@@ -22,12 +24,21 @@ links:
 - title: 'Perspicacia: «Abimélec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abim%C3%A9lec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比米勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E7%B1%B3%E5%8B%92/
 - title: Jueces 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/8/
   type: bible
+  zh:
+    title: 士师记 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/8/
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: 士师记 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/
 relations:
 - type: kin
   person: gedeon
@@ -41,6 +52,8 @@ relations:
   reason: 'Jue 8:31: la concubina de Gedeón en Siquem le dio este hijo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士8:31：基甸在示剑的妾给他生了这个儿子。
 - type: born_in
   place: siquem
   inferred: true
@@ -51,6 +64,8 @@ relations:
   reason: 'Perspicacia «Abimélec», núm. 4: su madre lo dio a luz en Siquem; Jue 8:31 dice que ella vivía allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚比米勒”第4条：他母亲在示剑生了他；士8:31说她住在那里。
 - type: kin
   person: jotan-hijo-de-gedeon
   word: half_brother
@@ -63,6 +78,8 @@ relations:
     los llama medio hermanos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士9:5、21：耶路巴力最小的儿子约坦逃过了屠杀，因怕哥哥而逃走。《洞悉圣经》称他们为同父异母的兄弟。
 - type: lived_in
   place: aruma
   inferred: false
@@ -73,6 +90,8 @@ relations:
   reason: 'Jue 9:41: seguía viviendo en Arumá mientras Zebul mandaba en Siquem.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士9:41：西布勒在示剑掌权期间，他仍住在亚鲁玛。
 - type: died_in
   place: tebez
   inferred: false
@@ -82,12 +101,26 @@ relations:
   reason: 'Jue 9:50-54: al asaltar la torre de Tebez, una mujer le partió el cráneo y su escudero lo remató.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士9:50-54：他攻打提备斯的塔时，一个女人打碎了他的头骨，他的拿兵器的人把他杀死。
 history:
 - date: '2026-09-29'
   change: El resumen añade su reinado de tres años, la destrucción de Siquem y su muerte en Tebez (Jue 9).
   source: jueces-9
+  zh:
+    change: 摘要加上他三年的统治、示剑的毁灭和他在提备斯的死（士9）。
 - date: '2026-09-29'
   change: La razón cita también Jueces 9, de donde sale lo que añade el resumen.
   source: jueces-9
+  zh:
+    change: 原因也引用士师记9章，摘要新增的内容出自那里。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 基甸和示剑妾生的儿子；不是亚伯拉罕和以撒时代基拉耳的王，也不是迦特的亚吉。
+  name: 亚比米勒
+  reason: 《洞悉圣经》“亚比米勒”第4条；士8:31和9:1-57。
+  summary: 基甸和示剑妾生的儿子，是父亲给他起的名字。他用示剑的钱杀了同父异母的兄弟们，自立为王；统治三年，摧毁示剑，死在提备斯。
+  checked_on: '2026-11-27'
+  status: pending

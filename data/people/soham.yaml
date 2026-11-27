@@ -3,6 +3,8 @@ id: soham
 name: Soham
 names:
 - name: Soham
+  zh:
+    name: 朔含
 perspicacia: '1200004080'
 summary: Levita merarita, hijo de Jaazías, nombrado en la reorganización del servicio de los levitas que hizo David.
 reason: Perspicacia «Soham»; 1Cr 24:27.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Soham»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Soham/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“朔含”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%94%E5%90%AB/
 relations:
 - type: kin
   person: jaazias
@@ -24,5 +29,14 @@ relations:
   reason: 1Cr 24:27 lo cuenta entre los hijos de Jaazías; Perspicacia «Soham» lo llama hijo de Jaazías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:27把他列在雅西雅的儿子们当中；《洞悉圣经》“朔含”称他为雅西雅的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 朔含
+  reason: 《洞悉圣经》“朔含”；代上24:27。
+  summary: 米拉利族利未人，雅西雅的儿子，在大卫重组利未人服侍时被提到。
+  checked_on: '2026-11-27'
+  status: pending

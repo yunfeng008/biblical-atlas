@@ -3,8 +3,13 @@ id: jocteel
 name: Jocteel
 names:
 - name: Jocteel
+  zh:
+    name: 约帖
 - name: Joqteel
   note: Grafía de Perspicacia.
+  zh:
+    name: 约帖
+    note: 《洞悉圣经》的拼法。
 type: city
 lat: null
 lon: null
@@ -26,6 +31,9 @@ candidates:
   reason: El texto la nombra con Lakís en la Sefelá; OpenBible da este radio alrededor de Lakís.
   coord_source: openbible:a45dd20
   coord_url: https://www.openbible.info/geo/ancient/a45dd20/joktheel-1
+  zh:
+    name: 在拉吉周围25公里以内
+    reason: 经文把它和示非拉的拉吉放在一起；OpenBible 给出以拉吉为中心、半径25公里的范围。
 summary: Ciudad de la Sefelá de Judá; hoy no se sabe dónde estaba. No es Sela de Edom, que el rey Amasías llamó Jocteel al
   conquistarla.
 reason: Perspicacia «Joqteel», núm. 1 y 2; Jos 15:38; 2Re 14:7. OpenBible solo la pone a menos de 25 km de Lakís.
@@ -37,5 +45,14 @@ links:
 - title: 'Perspicacia: «Joqteel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joqteel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约帖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%B8%96/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 约帖
+  summary: 犹大示非拉的一座城，今天不知道在哪里。不是以东的西拉，亚玛谢王征服西拉后称它为约帖。
+  reason: 《洞悉圣经》“约帖”第1和第2条；书15:38；王下14:7。OpenBible 只把它放在拉吉周围25公里以内。
+  checked_on: '2026-11-25'
+  status: pending

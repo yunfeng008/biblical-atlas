@@ -2,6 +2,8 @@
 id: el-angel-habla-a-agar
 title: El ángel de Jehová encuentra a Agar junto al pozo
 date:
+  zh:
+    text: '公元前1933年至1932年之间（叙事时间：住在迦南满十年时、以实玛利出生之前）'
   from: -1932
   to: -1931
   precision: range
@@ -34,5 +36,15 @@ links:
 - title: Génesis 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/16/
   type: bible
+  zh:
+    title: '创世记 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/16/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华的天使在井边找到夏甲'
+  summary: '在旷野，通往书珥的路旁一处泉水边，耶和华的天使吩咐夏甲回到女主人那里，并预告她要生一个儿子，就是以实玛利。她给那口井起名叫庇耳拉海莱。'
+  reason: '与把夏甲交给亚伯拉罕的界限相同：公元前1933年至1932年之间（研究3）。《洞悉圣经》“庇耳拉海莱”第2段和“夏甲”第3段。这口井没有确定的地点。'
+  checked_on: '2026-11-25'
+  status: pending

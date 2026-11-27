@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 778 y 716 a.e.c. (tiempo narrativo: durante la obra de Isaías)'
+  zh:
+    text: 公元前778–716年（叙事时间：以赛亚传道期间）
 narrative_order:
   series: isaias
   order: 13001
@@ -40,11 +42,27 @@ links:
 - title: Isaías 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/13/
   type: bible
+  zh:
+    title: 以赛亚书 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/13/
 - title: Isaías 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/14/
   type: bible
+  zh:
+    title: 以赛亚书 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/14/
 - title: 'Perspicacia: «Isaías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isa%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以赛亚书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 以赛亚宣告巴比伦倾覆
+  summary: 以赛亚在异象中看见，耶和华要兴起玛代人对付骄傲的巴比伦，巴比伦要永远荒无人烟，以色列得自由后要嘲笑她的王。耶和华也发誓要打碎亚述人。
+  reason: 《圣经全部是受上帝感示的，都是有益的》第23卷第14段把赛13:1–14:27归在一起。没有日期：以赛亚约在公元前778年开始传道，书的开头把这些信息放在几位王的日子，这些王以希西家（公元前716年，附表A6-B）作结。经文没有说他在哪里看见异象。
+  checked_on: '2026-11-25'
+  status: pending

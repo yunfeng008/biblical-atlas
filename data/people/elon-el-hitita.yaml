@@ -3,6 +3,8 @@ id: elon-el-hitita
 name: Elón
 names:
 - name: Elón
+  zh:
+    name: 以伦
 perspicacia: 1200001333#1
 disambiguation: Elón el hitita, suegro de Esaú; no Elón hijo de Zabulón ni el juez Elón.
 summary: Hitita de Canaán, suegro de Esaú. Gé 26:34 da como hija suya a Basemat y Gé 36:2 a Adá; Perspicacia admite que sean
@@ -16,14 +18,31 @@ links:
 - title: 'Perspicacia: «Elón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/El%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以伦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E4%BC%A6/
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: 创世记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 checked_on: '2026-10-02'
 status: verified
 distinct_from:
 - elon-el-zabulonita
 - elon-hijo-de-zabulon
+
+zh:
+  disambiguation: 赫人以伦，以扫的岳父；不是西布伦的儿子以伦，也不是士师以伦。
+  name: 以伦
+  reason: 《洞悉圣经》“以伦”第1条；创26:34。
+  summary: 迦南的赫人，以扫的岳父。创26:34说他的女儿是巴实抹，创36:2说是亚大；《洞悉圣经》认为可能是同一个人。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: abda-padre-de-adoniram
 name: Abdá
 names:
 - name: Abdá
+  zh:
+    name: 押大
 perspicacia: 1200000012#1
 disambiguation: Abdá, padre de Adoniram; no el levita descendiente de Jedutún que volvió de Babilonia (Perspicacia, núm. 2).
 summary: Padre de Adoniram, el jefe de los reclutados para trabajo obligatorio. Perspicacia deduce que vivió en tiempos del
@@ -15,7 +17,18 @@ links:
 - title: 'Perspicacia: «Abdá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abd%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚布大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%83%E5%A4%A7/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - abdias-hijo-de-semaya
+
+zh:
+  disambiguation: 亚多尼兰的父亲押大；不是从巴比伦回来的、耶杜顿后裔的利未人押大（《洞悉圣经》第2条）。
+  name: 押大
+  reason: 《洞悉圣经》“押大”第1条；王上4:6。
+  summary: 亚多尼兰的父亲，亚多尼兰是征召劳役的负责人。《洞悉圣经》推断他生活在大卫王时代。
+  checked_on: '2026-11-27'
+  status: pending

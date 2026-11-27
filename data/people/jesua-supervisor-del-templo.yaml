@@ -3,6 +3,8 @@ id: jesua-supervisor-del-templo
 name: Jesúa
 names:
 - name: Jesúa
+  zh:
+    name: 耶书亚
 perspicacia: 1200002446#6
 disambiguation: El levita que supervisó la obra del templo en Esd 3:9 (Perspicacia «Jesúa», núm. 6); no el sumo sacerdote
   del regreso ni el sacerdote de los días de David.
@@ -27,6 +29,9 @@ links:
 - title: 'Perspicacia: «Jesúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jes%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶书亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%A6%E4%BA%9A/
 relations:
 - type: accompanies
   person: cadmiel
@@ -39,6 +44,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 536 a.e.c.
+    zh:
+      text: 公元前536年
   sources:
   - esdras-3
   - it-jesua
@@ -49,5 +56,15 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉3:9：耶书亚和甲篾带着儿子们，一起监督圣殿的工人。立根基的年份按《洞悉圣经》“所罗巴伯”。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 耶书亚
+  disambiguation: 在拉3:9监督圣殿工程的利未人（《洞悉圣经》“耶书亚”第6条）；不是回归的大祭司，也不是大卫时代的祭司。
+  summary: 利未人，公元前536年圣殿立根基的时候，他和儿子们、弟兄们一起，和甲篾一起，指挥在神的殿里做工的人。
+  reason: 《洞悉圣经》“耶书亚”第6条；拉3:9。年份是立根基的年份（《洞悉圣经》“所罗巴伯”）。
+  checked_on: '2026-11-27'
+  status: pending

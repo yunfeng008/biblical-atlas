@@ -5,6 +5,9 @@ names:
 - name: Madmén
   note: Quizá significa estiércol. Muchos eruditos ven en la m inicial una letra repetida por error; sin ella, el nombre coincide
     con Dimón.
+  zh:
+    name: 玛得缅
+    note: 可能意思是粪肥。许多学者认为开头的 m 是一个抄错重复的字母；去掉它，这个名字就跟底们一样。
 type: city
 lat: 31.291821
 lon: 35.704811
@@ -28,5 +31,18 @@ links:
 - title: 'Perspicacia: «Madmén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Madm%C3%A9n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛得缅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%BE%97%E7%BC%85/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  coord_note: 底姆纳，OpenBible 的“玛得缅”条目的第一个定点。《洞悉圣经》只把它当作可能，在卡拉克以北约10公里。
+  name: 玛得缅
+  not_claimed:
+  - 它是一个地名：《洞悉圣经》收录了七十士译本、佩西塔译本和武加大译本读作一句没有专有名词的话。
+  - 它肯定在底姆纳：《洞悉圣经》只把它当作可能。
+  reason: 《洞悉圣经》“玛得缅”和“底们”第3段；耶48:2。OpenBible：只取这个点。
+  summary: 看来是摩押的一个地方，耶利米预言刀剑要临到它（耶48:2）。一般认为它就是底们，虽然希伯来文可能根本没有提到一个地方。
+  checked_on: '2026-11-25'
+  status: pending

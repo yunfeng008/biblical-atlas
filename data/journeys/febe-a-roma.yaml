@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: principios de 56 e.c.
+  zh:
+    text: '公元56年初'
 companions: []
 summary: Pablo presenta a Febe, ministra de la congregación de Cencreas, y pide a los cristianos de Roma que la acojan y la
   ayuden en lo que necesite. Quizá fue ella quien llevó la carta.
@@ -34,6 +36,8 @@ stops:
     type: anchored
     chronology: tnm
     text: principios de 56 e.c.
+    zh:
+      text: '公元56年初'
   note: Cencreas era el puerto oriental de Corinto, desde donde escribe Pablo.
   reason: Ro 16:1 la presenta como ministra de la congregación de Cencreas. Fecha del suceso pablo-escribe-romanos.
   sources:
@@ -42,6 +46,9 @@ stops:
   - it-cencreas
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '坚革里是哥林多的东港，保罗在那里写信。'
+    reason: '罗16:1介绍她是坚革里会众的女执事。日期见“保罗写罗马书”事件。'
 - order: 2
   place: roma
   reference: Ro 16:2
@@ -53,6 +60,8 @@ stops:
     type: anchored
     chronology: tnm
     text: principios de 56 e.c.
+    zh:
+      text: '公元56年初'
   note: Que llegara con la carta es solo una posibilidad.
   reason: Ro 16:2 pide que la reciban en Roma; Perspicacia «Febe» dice que es posible que llevara la carta. El texto no narra
     el viaje.
@@ -60,4 +69,13 @@ stops:
   - romanos-16
   - it-febe
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '她是不是带着信到的，只是一种可能。'
+    reason: '罗16:2请他们在罗马接待她；《洞悉圣经》“非比”说她可能带了那封信。经文没有叙述这次旅程。'
+zh:
+  name: '非比从坚革里到罗马'
+  summary: '保罗介绍非比，她是坚革里会众的女执事，请罗马的基督徒接待她，在她有需要的事上帮助她。也许就是她把那封信带去的。'
+  reason: '见“保罗写罗马书”事件，56年初。《洞悉圣经》“非比”认为她可能带了那封信，或者和带信的人同去。'
+  checked_on: '2026-11-25'
   status: pending

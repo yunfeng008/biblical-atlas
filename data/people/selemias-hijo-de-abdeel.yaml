@@ -3,6 +3,8 @@ id: selemias-hijo-de-abdeel
 name: Selemías
 names:
 - name: Selemías
+  zh:
+    name: 示利米雅
 perspicacia: 1200003990#5
 disambiguation: Uno de los enviados de Jehoiaquim contra Jeremías; no Selemías el abuelo de Jehudí, ni el padre de Jehucal,
   ni el padre de Iriya.
@@ -25,9 +27,15 @@ links:
 - title: 'Perspicacia: «Selemías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Selem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示利米雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%88%A9%E7%B1%B3%E9%9B%85/
 - title: Jeremías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/36/
   type: bible
+  zh:
+    title: 耶利米书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/36/
 relations:
 - type: kin
   person: abdeel
@@ -40,6 +48,8 @@ relations:
   reason: Jer 36:26 lo llama Selemías hijo de Abdeel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶36:26称他为亚伯叠的儿子示利米雅。
 - type: tie
   person: jehoiaquim
   word: master
@@ -51,5 +61,15 @@ relations:
     Jehoiaquim.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶36:26：王命令他逮捕巴录和耶利米；《洞悉圣经》“示利米雅”第5条称他为约雅敬的使者。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 约雅敬派去对付耶利米的人之一；不是耶胡底的祖父示利米雅，也不是耶甲的父亲示利米雅，也不是以利雅的父亲示利米雅。
+  name: 示利米雅
+  reason: 《洞悉圣经》“示利米雅”第5条；耶36:26。
+  summary: 亚伯叠的儿子。约雅敬派他和耶拉篾、西莱雅一起去逮捕耶利米和他的书记巴录，但耶和华把他们藏了起来。
+  checked_on: '2026-11-27'
+  status: pending

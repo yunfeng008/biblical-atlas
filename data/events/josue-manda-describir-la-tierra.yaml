@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: tras la conquista general y antes de la muerte de Josué)'
+  zh:
+    text: '公元前1467年至约公元前1450年之间（叙事时间：全面征服之后、约书亚去世之前）'
 places:
 - silo
 people:
@@ -27,8 +29,18 @@ links:
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 narrative_order:
   series: josue
   order: 18002
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约书亚叫人把那地分成七份记录下来'
+  summary: '七个支派还没有分得产业。约书亚责备他们拖延，派每支派三个人去走遍那地；他们回到示罗的营地，带着一本把那地分成七份的书册回来。'
+  reason: '研究3把全面征服结束定在公元前1467年，把约书亚去世定在约公元前1450年；在示罗的分地就在两者之间（《洞悉圣经》“示罗”第3段）。书18:2-9。'
+  checked_on: '2026-11-25'
+  status: pending

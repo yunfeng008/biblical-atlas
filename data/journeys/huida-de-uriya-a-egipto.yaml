@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 628 a.e.c. (al principio del reinado de Jehoiaquim)
+  zh:
+    text: '约公元前628年（约雅敬统治初期）'
 companions: []
 summary: Uriya, profeta de Quiryat-Jearim, anuncia contra Jerusalén lo mismo que Jeremías. Cuando Jehoiaquim decide matarlo,
   huye a Egipto, pero los hombres del rey lo traen de vuelta y el rey lo ejecuta.
@@ -26,12 +28,18 @@ history:
 - date: '2026-10-12'
   change: La fecha abarcaba todo el reinado de Jehoiaquim; la huida y la muerte de Uriya son anteriores al juicio de Jeremías,
     al principio del reinado (Perspicacia «Jehoiaquim», párr. 3).
+  zh:
+    change: '日期原来涵盖约雅敬整个统治时期；乌利亚的逃亡和死亡在审判耶利米之前，统治初期（《洞悉圣经》“约雅敬”第3段）。'
   source: jeremias-26
 - date: '2026-10-12'
   change: Las dos paradas toman la fecha nueva del viaje, c. 628 a.e.c., y su razón ya no dice que falte suceso.
+  zh:
+    change: '两站采用这次行程的新日期，约公元前628年，理由不再说缺少事件。'
   source: jeremias-26
 - date: '2026-10-12'
   change: La razón decía que no había suceso y fechaba con todo el reinado; ahora remite al suceso nuevo y a la fecha c. 628.
+  zh:
+    change: '理由原来没有提到事件，用整个统治时期来定日期；现在指向新事件和约公元前628年的日期。'
   source: jeremias-26
 checked_on: '2026-10-12'
 status: verified
@@ -47,6 +55,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 628 a.e.c. (al principio del reinado de Jehoiaquim)
+    zh:
+      text: '约公元前628年（约雅敬统治初期）'
   note: El texto no dice de qué lugar salió; Quiryat-Jearim era su ciudad.
   reason: 'Jer 26:21: al saber que el rey quería matarlo, huye a Egipto. Fecha: antes del juicio de Jeremías, al principio
     del reinado de Jehoiaquim (Perspicacia «Jehoiaquim», párr. 3; tabla A6-B).'
@@ -57,6 +67,9 @@ stops:
   - it-jehoiaquim
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    note: '经文没有说他从哪个地方出发；基列耶琳是他的家乡。'
+    reason: '耶26:21：听说王想杀他，他逃往埃及。日期：在审判耶利米之前，约雅敬统治初期（《洞悉圣经》“约雅敬”第3段；附表A6-B）。'
 - order: 2
   place: jerusalen
   reference: Jer 26:22, 23
@@ -68,6 +81,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 628 a.e.c. (al principio del reinado de Jehoiaquim)
+    zh:
+      text: '约公元前628年（约雅敬统治初期）'
   note: Lo traen Elnatán hijo de Acbor y otros hombres; su cuerpo acaba en la fosa de la gente común.
   reason: 'Jer 26:22, 23: lo sacan de Egipto y lo llevan ante Jehoiaquim, que lo mata. El texto no nombra la ciudad; el rey
     reinaba en Jerusalén (periodo jehoiaquim). Fecha como la parada 1.'
@@ -77,4 +92,13 @@ stops:
   - tnm-a6-b
   - it-jehoiaquim
   checked_on: '2026-10-12'
+  status: pending
+  zh:
+    note: '以利拿单、亚革波的儿子，和其他人把他带回来；他的尸体被扔在平民的墓地。'
+    reason: '耶26:22、23：他们把他从埃及带出来，带到约雅敬面前，王杀了他。经文没有提到那座城；王在耶路撒冷统治（约雅敬时期）。日期和第1站一样。'
+zh:
+  name: '先知乌利亚逃往埃及，死去'
+  summary: '基列耶琳的先知乌利亚宣告关于耶路撒冷的事，和耶利米说的一样。约雅敬决定杀他，他逃往埃及，但王派人把他带回来，处死了他。'
+  reason: '日期：在审判耶利米之前，约雅敬统治初期，约雅敬于公元前628年开始统治（《洞悉圣经》“约雅敬”第3段；附表A6-B）。他的事件是“约雅敬派人从埃及把先知乌利亚捉回来杀掉”（耶26:20-23）。'
+  checked_on: '2026-11-25'
   status: pending

@@ -3,6 +3,8 @@ id: sofonias-hijo-de-maaseya
 name: Sofonías
 names:
 - name: Sofonías
+  zh:
+    name: 西番雅
 disambiguation: El sacerdote hijo de Maaseya muerto en Riblá; no es el profeta Sofonías.
 date:
   from: -616
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 617-607 a.e.c.
+  zh:
+    text: 公元前617–607年
 perspicacia: 1200004696#3
 summary: Sacerdote destacado en la última década de Judá, hijo de Maaseya. Sedequías lo mandó dos veces a Jeremías. Cuando
   cayó Jerusalén era el segundo sacerdote, y lo mataron en Riblá.
@@ -28,9 +32,15 @@ links:
 - title: 'Perspicacia: «Sofonías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sofon%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西番雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%95%AA%E9%9B%85/
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: 列王纪下 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/
 relations:
 - type: holds_office
   place: jerusalen
@@ -46,6 +56,8 @@ relations:
   reason: '2Re 25:18: el segundo sacerdote, por debajo del sacerdote principal Seraya.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下25:18：他是副祭司，仅次于祭司长西莱雅。
 - type: died_in
   place: ribla
   inferred: false
@@ -56,6 +68,8 @@ relations:
   reason: '2Re 25:18, 20, 21: Nebuzaradán lo llevó a Riblá y allí lo mató el rey de Babilonia.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下25:18、20、21：尼布撒拉旦把他带到利比拉，巴比伦王在那里杀了他。
 - type: kin
   person: maaseya-padre-de-sofonias
   word: father
@@ -68,6 +82,8 @@ relations:
   reason: Jer 21:1 lo llama hijo de Maaseya.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶21:1称他为玛西雅的儿子。
 - type: succeeds
   person: jehoiada-de-tiempos-de-jeremias
   office: priest
@@ -78,9 +94,19 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶29:26：他被立为祭司，接替耶何耶大祭司。《洞悉圣经》“耶何耶大”第4条说他是接替者。
 distinct_from:
 - sofonias-profeta
 - sofonias-padre-de-josias
 - sofonias-hijo-de-tahat
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 祭司玛西雅的儿子西番雅，死在利比拉，不是先知西番雅。
+  name: 西番雅
+  reason: 《洞悉圣经》“西番雅”第3条；王下25:18-21；耶21:1；29:25、29；37:3；52:24-27。
+  summary: 犹大末十年地位显赫的祭司，玛西雅的儿子。西底家两次派他去见耶利米。耶路撒冷陷落时他是副祭司，在利比拉被杀。
+  checked_on: '2026-11-27'
+  status: pending

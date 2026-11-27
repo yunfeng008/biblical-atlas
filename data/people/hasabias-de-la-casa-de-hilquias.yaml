@@ -3,6 +3,8 @@ id: hasabias-de-la-casa-de-hilquias
 name: Hasabías
 names:
 - name: Hasabías
+  zh:
+    name: 哈沙比雅
 perspicacia: 1200001900#9
 summary: Con Joiaquim de sumo sacerdote, estaba al frente de la casa sacerdotal de Hilquías. Perspicacia ve posible que sea
   el jefe sacerdotal de Esd 8:24.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Hasabías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hasab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈沙比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%B2%99%E6%AF%94%E9%9B%85/
 relations:
 - type: kin
   person: hilquias-familia-sacerdotal
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 12:12-21: Hasabías encabezaba la casa paterna que llevaba el nombre de este sacerdote.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12-21：哈沙比雅是这个祭司父家的首领，父家以这位祭司的名字命名。
 - type: holds_office
   office: priest
   inferred: false
@@ -32,6 +39,8 @@ relations:
   reason: 'Ne 12:12: los jefes de las casas paternas de días de Joiaquim eran sacerdotes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12：约雅金时代各父家的首领都是祭司。
 - type: same_as
   person: hasabias-jefe-de-los-sacerdotes
   certainty: possible
@@ -42,6 +51,8 @@ relations:
   reason: 'Perspicacia «Hasabías», núm. 9: posiblemente es el núm. 7, jefe sacerdotal en el viaje de Esdras.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哈沙比雅”第9条：他有可能是第7条，即以斯拉旅途中任祭司首领的那位。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -58,3 +69,11 @@ distinct_from:
 - hasabias-principe-de-queila
 disambiguation: 'Hasabías núm. 9 de Perspicacia: el cabeza de la casa de Hilquías (Ne 12:21); no los demás Hasabías que registra
   Perspicacia «Hasabías».'
+
+zh:
+  disambiguation: 《洞悉圣经》“哈沙比雅”第9条：希勒家家族的首领（尼12:21）；不是《洞悉圣经》“哈沙比雅”记载的其他哈沙比雅。
+  name: 哈沙比雅
+  reason: 《洞悉圣经》“哈沙比雅”第9条；尼12:10、12、21。
+  summary: 约雅金作大祭司时，他是希勒家祭司家族的首领。《洞悉圣经》认为他有可能是拉8:24的祭司首领。
+  checked_on: '2026-11-27'
+  status: pending

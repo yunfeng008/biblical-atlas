@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1740 y 1739 a.e.c. (tiempo narrativo: unos once años después de la venta y dos años completos antes de 1737)'
+  zh:
+    text: '公元前1740至1739年（叙事时间：被卖约十一年后、公元前1737年之前整整两年）'
 narrative_order:
   series: genesis
   order: 40001
@@ -34,5 +36,15 @@ links:
 - title: Génesis 40 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/40/
   type: bible
+  zh:
+    title: '创世记 40（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/40/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约瑟解释酒政和膳长的梦'
+  summary: '法老的酒政长和膳长与约瑟一同坐牢。两人同一夜各做一梦；约瑟说解梦是上帝的事，并预言了各人的结局。'
+  reason: '《洞悉圣经》“约瑟”第13段和第15段：被卖约十一年后，卖于公元前1750年（研究3），比公元前1737年受任命早两年。《洞悉圣经》“波提乏”第3段：护卫长就是波提乏。'
+  checked_on: '2026-11-25'
+  status: pending

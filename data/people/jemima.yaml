@@ -3,6 +3,8 @@ id: jemima
 name: Jemimá
 names:
 - name: Jemimá
+  zh:
+    name: 耶米玛
 perspicacia: '1200002411'
 summary: Primera de las tres hijas que tuvo Job después de su prueba. Ella y sus hermanas eran las mujeres más bellas del
   país, y su padre les dio herencia junto con sus hermanos.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Jemimá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jemim%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶米玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%B1%B3%E7%8E%9B/
 - title: Job 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/42/
   type: bible
+  zh:
+    title: 约伯记 42（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/42/
 relations:
 - type: kin
   person: job
@@ -27,6 +35,8 @@ relations:
   reason: 'Job 42:13, 14: la primera de las hijas que Job tuvo tras su prueba.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 伯42:13、14：约伯受试炼后所生女儿中的长女。
 - type: kin
   person: quesias
   word: sister
@@ -36,6 +46,8 @@ relations:
   reason: 'Job 42:14 nombra a las tres hijas de Job: Jemimá, Quesías y Querén-Hapuc.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 伯42:14记约伯三个女儿的名字：耶米玛、基洗亚、基连哈朴。
 - type: kin
   person: queren-hapuc
   word: sister
@@ -45,5 +57,14 @@ relations:
   reason: 'Job 42:14 nombra a las tres hijas de Job: Jemimá, Quesías y Querén-Hapuc.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 伯42:14记约伯三个女儿的名字：耶米玛、基洗亚、基连哈朴。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 耶米玛
+  summary: 约伯受试炼后所生三个女儿中的长女。她和妹妹们是当地最美的女子，父亲让她们和兄弟们一同承受产业。
+  reason: 《洞悉圣经》“耶米玛”；伯42:13-15。
+  checked_on: '2026-11-27'
+  status: pending

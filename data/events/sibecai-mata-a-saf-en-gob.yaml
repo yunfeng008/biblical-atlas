@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: después de tomar Rabá, en los últimos años del reinado de David)'
+  zh:
+    text: 公元前1070–约公元前1040年之间（叙事时间：攻取拉巴之后，大卫在位最后几年）
 narrative_order:
   series: 2-samuel
   order: 21018
@@ -39,5 +41,15 @@ links:
 - title: 2 Samuel 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/21/
   type: bible
+  zh:
+    title: 撒母耳记下 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/21/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: 西比该在迦布杀死沙弗
+  summary: 在迦布与非利士人再次交战时，户沙人西比该杀死另一个利乏音巨人沙弗。
+  reason: 撒下21:18；代上20:4说基色和西比（《洞悉圣经》“迦布”和“沙弗”）。年代：攻取拉巴之后（代上20:4），在位末期的事（《洞悉圣经》“撒母耳记”）；撒母耳记下约写到公元前1040年。
+  checked_on: '2026-11-25'
+  status: pending

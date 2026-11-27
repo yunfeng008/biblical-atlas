@@ -3,7 +3,11 @@ id: judas-iscariote
 name: Judas Iscariote
 names:
 - name: Judas Iscariote
+  zh:
+    name: '加略人犹大'
 - name: Judas
+  zh:
+    name: '犹大'
 disambiguation: El apóstol que traicionó a Jesús; no es Judas Tadeo, el otro apóstol, ni Judas, el medio hermano de Jesús,
   ni los demás Judas que numera Perspicacia.
 distinct_from:
@@ -33,6 +37,8 @@ relations:
   reason: Lu 6:16 lo nombra entre los doce apóstoles, el último.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路6:16把他列在十二使徒中，是最后一位。'
 - type: kin
   person: simon-iscariote
   word: father
@@ -45,6 +51,8 @@ relations:
   reason: Jn 6:71 lo llama Judas hijo de Simón Iscariote.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约6:71称他为加略人西门的儿子犹大。'
 - type: died_in
   place: jerusalen
   inferred: true
@@ -55,6 +63,8 @@ relations:
     de Jerusalén (Hch 1:18).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“犹大”第4条“他的死”一节：比较两处记载，他是从耶路撒冷附近的一处悬崖上掉下来的（徒1:18）。'
 - type: holds_office
   office: apostle
   inferred: false
@@ -64,6 +74,8 @@ relations:
   reason: Mt 10:2-4 lo nombra entre los doce apóstoles; Hch 1:25 habla del apostolado que abandonó.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太10:2–4把他列在十二使徒中；徒1:25提到他离弃的使徒职位。'
 summary: Apóstol, hijo de Simón Iscariote, que guardaba la caja del dinero y robaba de ella. Vendió a Jesús por
   30 piezas de plata, lo entregó en Getsemaní y después se quitó la vida.
 reason: Perspicacia «Judas», apartado 4 (párr. 6-18); Jn 12:6, Mt 26:14-16, 47-50 y 27:3-5.
@@ -87,14 +99,33 @@ links:
 - title: 'Perspicacia: «Judas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Judas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7/'
 - title: Mateo 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/26/
   type: bible
+  zh:
+    title: '马太福音 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/26/'
 search: Judas Iscariote
 perspicacia: 1200002541#4
 history:
 - date: '2026-09-29'
   change: La relación con Jesús pasa a llevar relacion maestro, como la de los otros once apóstoles (Mr 3:14-19).
   source: marcos-3
+  zh:
+    change: '和耶稣的关系改成“老师”，和其他十一位使徒一样（可3:14–19）。'
 checked_on: '2026-10-01'
 status: verified
+zh:
+  name: '加略人犹大'
+  search: '加略人犹大'
+  disambiguation: '出卖耶稣的使徒；不是使徒达太（另一位使徒），不是耶稣同母异父的兄弟犹大，也不是《洞悉圣经》列举的其他犹大。'
+  summary: '使徒，加略人西门的儿子，管钱袋，却从里面偷钱。他以30块银子出卖耶稣，在客西马尼把耶稣交出来，后来上吊自杀。'
+  reason: '《洞悉圣经》“犹大”第4部分（第6–18段）；约12:6，太26:14–16、47–50和27:3–5。'
+  not_claimed:
+  - '犹大注定要出卖耶稣。'
+  - '犹大参加了主的晚餐：耶稣设立主的晚餐之前，他已经离开了。'
+  checked_on: '2026-11-25'
+  status: pending

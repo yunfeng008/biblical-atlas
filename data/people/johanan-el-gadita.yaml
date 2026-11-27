@@ -3,6 +3,8 @@ id: johanan-el-gadita
 name: Johanán
 names:
 - name: Johanán
+  zh:
+    name: 约哈难
 perspicacia: 1200002488#2
 disambiguation: Johanán el gadita, octavo de los once (1Cr 12:12); no el benjaminita de 1Cr 12:4, el hijo de Caréah ni el
   sumo sacerdote.
@@ -24,6 +26,9 @@ links:
 - title: 'Perspicacia: «Johanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Johan%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%93%88%E5%8D%97/
 relations:
 - type: tie
   person: david
@@ -34,5 +39,15 @@ relations:
   reason: '1Cr 12:8, 12, 14: gadita que se pasó a David y llegó a ser jefe de su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:8、12、14：迦得人约哈难归顺大卫，成了他军队的首领。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约哈难
+  disambiguation: 迦得人约哈难，十一个人中的第八个（代上12:12）；不是代上12:4的便雅悯人，也不是加利亚的儿子和大祭司。
+  summary: 迦得人，是渡过涨水的约旦河、在旷野归顺大卫的十一个迦得勇士中的第八个，扫罗追赶大卫的时候。
+  reason: 《洞悉圣经》“约哈难”第2条；代上12:8-15。
+  checked_on: '2026-11-27'
+  status: pending

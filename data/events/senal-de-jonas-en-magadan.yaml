@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 32 e.c., tras la Pascua
+  zh:
+    text: '公元32年，逾越节之后'
 narrative_order:
   series: a7
   order: 55
@@ -35,5 +37,14 @@ history:
   change: El resumen daba por seguro que Dalmanuta es Magadán; la nota de Mr 8:10 y Perspicacia «Dalmanuta» solo lo dan como
     posible.
   source: marcos-8
+  zh:
+    change: '概述原来肯定地说达玛努他就是马加丹；可8:10的学习注释和《洞悉圣经》“达玛努他”只说可能。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在马加丹，只给约拿的记号'
+  summary: '耶稣乘船到马加丹；马可写的是达玛努他，可能是同一个地方的另一个名字。法利赛人和撒都该人求他显一个天上的记号，他再次说，他们只会得到约拿的记号。'
+  reason: '附录A7-D第14行：马加丹。太15:39和可8:10的学习注释解释了两个名字和西岸。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: artajerjes-bardiya-o-gaumata
 name: Artajerjes (Bardiya o Gaumata)
 names:
 - name: Artajerjes
+  zh:
+    name: 亚达薛西
 perspicacia: 1200000389#1
 disambiguation: El Artajerjes de Esd 4:7-23, que Perspicacia identifica con Bardiya o con el mago Gaumata; no Artajerjes Longímano,
   el que envió a Esdras y a Nehemías.
@@ -16,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: 522 a.e.c. (siete meses)
+  zh:
+    text: 公元前522年（七个月）
 summary: Rey persa que gobernó siete meses en 522 a.e.c., tras Cambises. Movido por cartas de los enemigos de los judíos,
   mandó parar la reconstrucción en Jerusalén.
 reason: Perspicacia «Artajerjes», núm. 1, «Persia, persas» y «Darío», núm. 2; Esd 4:7-23.
@@ -28,6 +32,9 @@ links:
 - title: 'Perspicacia: «Artajerjes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Artajerjes/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚达薛西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%BE%BE%E8%96%9B%E8%A5%BF/
 not_claimed:
 - 'Si era Bardiya, hermano de Cambises, o el mago Gaumata que se hizo pasar por él: Perspicacia recoge las dos versiones.'
 relations:
@@ -42,6 +49,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 522 a.e.c.
+    zh:
+      text: 公元前522年
   inferred: true
   sources:
   - it-dario
@@ -52,5 +61,17 @@ relations:
     lugar. Esd 4:6, 7 nombra a Artajerjes después de Asuero.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“大流士”第2条和“波斯人”：冈比西斯于522年去世后，巴尔迪亚登上王位，或由高墨达代替他。拉4:6、7在亚哈随鲁之后提到亚达薛西。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 拉4:7-23的亚达薛西，《洞悉圣经》认为他是巴尔迪亚或术士高墨达；不是长手亚达薛西，就是派以斯拉和尼希米去的那位。
+  name: 亚达薛西
+  not_claimed:
+  - 他是冈比西斯的兄弟巴尔迪亚，还是冒充他的术士高墨达：《洞悉圣经》收录了两种说法。
+  reason: 《洞悉圣经》“亚达薛西”第1条、“波斯人”和“大流士”第2条；拉4:7-23。
+  summary: 波斯王，冈比西斯之后于公元前522年统治了七个月。受犹太人敌人的信件煽动，他下令停止耶路撒冷的重建工程。
+  checked_on: '2026-11-27'
+  status: pending

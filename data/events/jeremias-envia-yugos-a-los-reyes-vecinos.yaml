@@ -44,13 +44,28 @@ links:
 - title: Jeremías 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/27/
   type: bible
+  zh:
+    title: 耶利米书 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/27/
 - title: 'Perspicacia: «Sedequías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sedequ%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西底家”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%BA%95%E5%AE%B6/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 27001 a 527001: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从27001改成527001：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米把轭送给邻国的王
+  summary: 耶和华吩咐耶利米把绳子和轭套在脖子上，交给来见西底家的使者送去：以东、摩押、亚扪、推罗和西顿要顺服尼布甲尼撒，不然就要遭遇刀剑、饥荒和瘟疫。
+  reason: 耶28:1把这件事放在西底家第四年，公元前614年，见《洞悉圣经》“西莱雅”第5条。27:1的“约雅敬”可能是抄写错误（《洞悉圣经》“西底家”第4条）。五个王国没有定位。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

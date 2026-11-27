@@ -3,6 +3,8 @@ id: baana-padre-de-sadoc
 name: Baaná
 names:
 - name: Baaná
+  zh:
+    name: 巴拿
 perspicacia: 1200000524#3
 disambiguation: El padre de Sadoc (Ne 3:4), núm. 3 de Perspicacia «Baaná»; no los dos comisarios de Salomón.
 distinct_from:
@@ -21,5 +23,16 @@ links:
 - title: 'Perspicacia: «Baaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%8B%BF/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 撒督的父亲（尼3:4），《洞悉圣经》“巴拿”第3条；不是所罗门手下的两个督办官。
+  name: 巴拿
+  reason: 《洞悉圣经》“巴拿”第3条；尼3:4。
+  summary: 撒督的父亲；撒督在公元前455年和尼希米一起修补耶路撒冷的城墙。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: el-paran
 name: El-Parán
 names:
 - name: El-Parán
+  zh:
+    name: 伊勒巴兰
 type: region
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
   note: 'Centro: punto de Elat en OpenBible. Radio nuestro.'
   coord_source: openbible:a738bf1
   coord_url: https://www.openbible.info/geo/ancient/a738bf1/el-paran
+  zh:
+    name: 巴兰旷野东边边缘
+    reason: 创14:6把它放在旷野旁边，《洞悉圣经》把它放在巴兰旷野东边的边缘，在被征服地区的南边。
+    note: 中心：OpenBible 的以拉特点。半径是我们定的。
 - name: Elat
   geometry:
     type: point
@@ -38,6 +44,9 @@ candidates:
   reason: Algunos eruditos creen que El-Parán fue el nombre antiguo de Elat.
   coord_source: openbible:a738bf1
   coord_url: https://www.openbible.info/geo/ancient/a738bf1/el-paran
+  zh:
+    name: 以拉特
+    reason: 有些学者认为伊勒巴兰就是以拉特的古名。
 summary: Lugar junto al desierto, en el límite sur de las tierras que arrasaron Kedorlaomer y sus aliados. Al parecer quedaba
   en el borde este del desierto de Parán.
 reason: Perspicacia «El-parán» y «Parán», párr. 4; Gé 14:6. Su sitio exacto no se conoce.
@@ -50,5 +59,15 @@ links:
 - title: 'Perspicacia: «El-parán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/El-par%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊勒帕兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%8B%92%E5%B8%95%E5%85%B0/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 伊勒巴兰
+  summary: 旷野边上的一座地方，在基大老玛和他的盟友蹂躏的土地的最南端。它似乎在巴兰旷野东边的边缘上。
+  reason: 《洞悉圣经》“伊勒帕兰”和“帕兰”第4段；创14:6。它的确切地点不知道。
+  checked_on: '2026-11-25'
+  status: pending

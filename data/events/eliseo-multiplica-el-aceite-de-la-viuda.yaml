@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 917 y c. 844 a.e.c. (tiempo narrativo: durante la obra de Eliseo como sucesor de Elías)'
+  zh:
+    text: '约公元前917至约公元前844年间（叙事时间：以利沙接续以利亚工作期间）'
 narrative_order:
   series: 2-reyes
   order: 4001
@@ -30,8 +32,21 @@ links:
 - title: 2 Reyes 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/4/
   type: bible
+  zh:
+    title: '列王纪下 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/4/'
 - title: 'Perspicacia: «Eliseo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliseo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以利沙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%B2%99/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '以利沙使寡妇的油增多'
+  summary: '债主要把一位先知门徒的寡妇的两个儿子带去作奴仆。以利沙叫她去借器皿；她那瓶油倒满了所有的器皿，她卖了油还了债。'
+  reason: '《洞悉圣经》“以利沙”提醒说，列王纪下不按严格的顺序：这事在他接续以利亚（约公元前917年）到他在以色列王约阿施手下去世（到约公元前844年，附录A6-A）之间。经文没有说寡妇住在哪里。'
+  checked_on: '2026-11-25'
+  status: pending

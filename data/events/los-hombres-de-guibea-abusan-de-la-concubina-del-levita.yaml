@@ -9,12 +9,16 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+  zh:
+    text: '约公元前1450年至约公元前1400年之间（叙事时间：约书亚去世几年之后，非尼哈任大祭司时）'
 narrative_order:
   series: jueces-apendice
   order: 19022
   elapsed:
     days: 0
     reason: 'Jue 19:22-26: pasa esa misma noche; la dejan ir al amanecer.'
+    zh:
+      reason: '士19:22-26：这件事发生在同一天晚上；天亮时他们放她走。'
 places:
 - guibea-de-benjamin
 people: []
@@ -35,10 +39,22 @@ links:
 - title: Jueces 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/19/
   type: bible
+  zh:
+    title: '士师记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/19/'
 history:
 - date: '2026-09-29'
   change: 'Pasa de la serie jueces a jueces-apendice. Perspicacia «Jueces, Libro de», «Orden del libro», pone los capítulos
     19 a 21 poco después de morir Josué, aparte de los jueces; en su serie adelantaban Jue 1:8-11:3.'
   source: it-jueces
+  zh:
+    change: '从士师系列移到士师附录系列。《洞悉圣经》“士师记”，“本书的次序”一节，把19至21章放在约书亚去世后不久，与士师分开；在该系列里，它们排在士1:8-11:3之前。'
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: '基比亚人凌辱利未人的妾'
+  summary: '城里有些人围住房子，向利未人要人。老人把女儿和妾交出去；利未人把妾交给他们，她受了一夜的凌辱，死在门口。'
+  reason: '《洞悉圣经》“基比亚”第2条：她在那天早上死了。日期：《洞悉圣经》“士师记”，“本书的次序”，很可能在约书亚去世后不久（约公元前1450年，研究3）；最后的界限，即一代人的时间：非尼哈仍任大祭司（《洞悉圣经》“非尼哈”）。'
+  checked_on: '2026-11-25'
+  status: pending

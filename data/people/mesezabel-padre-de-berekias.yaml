@@ -3,6 +3,8 @@ id: mesezabel-padre-de-berekias
 name: Mesezabel
 names:
 - name: Mesezabel
+  zh:
+    name: 米示萨别
 perspicacia: 1200003010#2
 summary: Padre de Berekías y abuelo de Mesulam, uno de los que repararon la muralla de Jerusalén con Nehemías.
 reason: Perspicacia «Mesezabel», núm. 2; Ne 3:4.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Mesezabel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesezabel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米示萨别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%A4%BA%E8%90%A8%E5%88%AB/
 disambiguation: 'Mesezabel núm. 2 de Perspicacia «Mesezabel»: padre de Berekías y antepasado del Mesulam que trabajó en el
   muro (Ne 3:4).'
 checked_on: '2026-10-14'
@@ -20,3 +25,11 @@ status: verified
 distinct_from:
 - mesezabel-cabeza-del-pueblo
 - mesezabel-padre-de-petahias
+
+zh:
+  disambiguation: 《洞悉圣经》第2条的米示萨别：比利家的父亲，修城墙的米书兰的先祖（尼3:4）。
+  name: 米示萨别
+  reason: 《洞悉圣经》“米示萨别”第2条；尼3:4。
+  summary: 比利家的父亲，是米书兰的祖父；米书兰和尼希米一起修耶路撒冷的城墙。
+  checked_on: '2026-11-27'
+  status: pending

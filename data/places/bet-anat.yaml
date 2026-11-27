@@ -3,6 +3,8 @@ id: bet-anat
 name: Bet-Anat
 names:
 - name: Bet-Anat
+  zh:
+    name: '伯亚纳'
 type: city
 lat: 33.20028
 lon: 35.43306
@@ -22,8 +24,21 @@ links:
 - title: 'Perspicacia: «Bet-anat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-anat/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯亚纳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%AE%89%E7%BA%B3%E7%89%B9/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伯亚纳'
+  summary: '拿弗他利的设防城。他们没有赶出迦南人，而是使其服劳役。可能是提尔东南偏东约24公里的萨费德巴提赫。'
+  reason: '《洞悉圣经》“伯亚纳”；书19:38；士1:33。OpenBible：仅取这些点。'
+  coord_note: 'OpenBible的点在萨费德巴提赫。'
+  checked_on: '2026-11-25'
+  status: pending

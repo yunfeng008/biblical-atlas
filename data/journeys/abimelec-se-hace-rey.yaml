@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+  zh:
+    text: '约公元前1450年到约公元前1173年之间（叙事时间：基甸死后、耶弗他之前）'
 companions: []
 summary: Muerto Gedeón, su hijo Abimélec busca en Siquem el apoyo de la familia de su madre, vuelve a Ofrá para matar a sus
   hermanos y regresa a Siquem, donde lo proclaman rey.
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+    zh:
+      text: '约公元前1450年到约公元前1173年之间（叙事时间：基甸死后、耶弗他之前）'
   note: Salida. Los parientes de su madre le ganan a los líderes de la ciudad.
   reason: 'Jue 9:1-4: Abimélec va a Siquem, habla con la familia de su madre y recibe plata del templo de Baal-Berit. Suceso
     ancla: abimelec-gana-el-apoyo-de-siquem (entre Gedeón y Jefté, c. 1173, según Perspicacia «Jefté»).'
@@ -50,6 +54,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发站。他母亲的亲属为他争取了城里领袖的支持。'
+    reason: '士9:1-4：亚比米勒去示剑，和母亲的家族说话，从巴力比利土庙里得了银子。锚定事件：“亚比米勒赢得示剑人的支持”（基甸与耶弗他之间，约1173年，据《洞悉圣经》“耶弗他”条）。'
 - order: 2
   place: ofra-de-gedeon
   reference: Jue 9:5
@@ -61,6 +68,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+    zh:
+      text: '约公元前1450年到约公元前1173年之间（叙事时间：基甸死后、耶弗他之前）'
   note: En la casa de su padre mata a sus hermanos; solo escapa Jotán.
   reason: 'Jue 9:5 dice que va a la casa paterna en Ofrá y mata a los 70 hijos de Jerubaal sobre una piedra. Suceso ancla:
     abimelec-mata-a-sus-hermanos-en-ofra (entre Gedeón y Jefté, c. 1173, según Perspicacia «Jefté»).'
@@ -71,6 +80,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在父亲家里杀了兄弟，只有约坦逃了出来。'
+    reason: '士9:5说他到父亲在俄弗拉的家，把耶路巴力的七十个儿子杀在一块石头上。锚定事件：“亚比米勒在俄弗拉杀害兄弟”（基甸与耶弗他之间，约1173年，据《洞悉圣经》“耶弗他”条）。'
 - order: 3
   place: siquem
   reference: Jue 9:6
@@ -82,6 +94,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de Jefté)'
+    zh:
+      text: '约公元前1450年到约公元前1173年之间（叙事时间：基甸死后、耶弗他之前）'
   note: Llegada. Lo proclaman rey junto al árbol grande.
   reason: 'Jue 9:6: los líderes de Siquem y Bet-Miló lo hacen rey junto a la columna de la ciudad. Suceso ancla: abimelec-es-hecho-rey-en-siquem
     (entre Gedeón y Jefté, c. 1173, según Perspicacia «Jefté»).'
@@ -92,3 +106,12 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达站。他们在高大的树旁立他为王。'
+    reason: '士9:6：示剑和伯米罗的领袖在城里的柱子旁立他为王。锚定事件：“亚比米勒在示剑被立为王”（基甸与耶弗他之间，约1173年，据《洞悉圣经》“耶弗他”条）。'
+zh:
+  name: '亚比米勒在示剑作王'
+  summary: '基甸死后，他的儿子亚比米勒到示剑争取母亲家族的支持，回到俄弗拉杀了兄弟，又回到示剑，在那里被人立为王。'
+  reason: '士9:1-6给出三个站点。jw.org 上没有年份：从士师记开始约1450年（研究3）到耶弗他约1173年（《洞悉圣经》“耶弗他”条）之间。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 740 y 661 a.e.c. (tiempo narrativo: desde la caída de Samaria hasta Esar-Hadón, que tuvo por vasallo a Manasés)'
+  zh:
+    text: '公元前740至661年间（叙事时间：从撒玛利亚陷落到以撒哈顿，以撒哈顿曾让玛拿西作臣属）'
 narrative_order:
   series: 2-reyes
   order: 17024
@@ -39,5 +41,15 @@ links:
 - title: 2 Reyes 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/17/
   type: bible
+  zh:
+    title: '列王纪下 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/17/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '亚述用外邦人重新住满撒玛利亚各城'
+  summary: '亚述把古他、巴比伦、亚瓦、哈马和西法瓦音的人迁到以色列人留下的城里。各族的人继续拜自己的神，同时也敬拜耶和华。'
+  reason: '从公元前740年被掳之后开始（《洞悉圣经》“希西家”、“撒玛利亚人”）。王下17:24没有点名君王；拉4:2和“以撒哈顿”把迁徙延长到以撒哈顿，他的儿子还让玛拿西进贡。玛拿西作王到公元前661年（附录A6-B）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 920 a.e.c.
+  zh:
+    text: '约公元前920年'
 narrative_order:
   series: acab
   order: 2
@@ -29,6 +31,8 @@ history:
 - date: '2026-10-13'
   change: Se añade el relato paralelo de 2 Crónicas 18, que cuenta la misma salida de Samaria y la muerte en Ramot-Galaad.
   source: 2-cronicas-18
+  zh:
+    change: '加上代下18章的平行记载，讲的是同一次从撒玛利亚出发，在拉末·基列阵亡。'
 checked_on: '2026-10-13'
 status: verified
 stops:
@@ -43,6 +47,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 920 a.e.c.
+    zh:
+      text: '约公元前920年'
   note: Los profetas hablan ante los dos reyes en la puerta de la ciudad.
   reason: 1Re 22:10 sienta a Acab en la era de la puerta de Samaria. Fecha del suceso acab-y-jehosafat-consultan-a-los-profetas.
   sources:
@@ -51,6 +57,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '众先知在城门口、当着两位王的面说话。'
+    reason: '王上22:10说亚哈坐在撒玛利亚城门口的禾场上。“亚哈和约沙法求问众先知”事件的日期。'
 - order: 2
   place: ramot-galaad
   reference: 1Re 22:29-36
@@ -62,6 +71,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 920 a.e.c.
+    zh:
+      text: '约公元前920年'
   note: Herido, lo sostienen en el carro hasta que muere.
   reason: 1Re 22:29-35 lo lleva a la batalla de Ramot-Galaad. Fecha del suceso muerte-de-acab.
   sources:
@@ -70,6 +81,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他受了伤，靠在车上撑到死。'
+    reason: '王上22:29-35说他去拉末·基列打仗。“亚哈之死”事件的日期。'
 - order: 3
   place: samaria
   reference: 1Re 22:37, 38
@@ -81,6 +95,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 920 a.e.c.
+    zh:
+      text: '约公元前920年'
   note: Los perros lamen su sangre junto al estanque.
   reason: 1Re 22:37 dice que lo trajeron muerto a Samaria y lo enterraron. Fecha del suceso muerte-de-acab.
   sources:
@@ -89,3 +105,12 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '狗在他旁边的池里舔他的血。'
+    reason: '王上22:37说他们把死去的他带回撒玛利亚，葬在那里。“亚哈之死”事件的日期。'
+zh:
+  name: '亚哈最后一次出征'
+  summary: '亚哈从撒玛利亚出发，要从亚兰人手里夺回拉末·基列。他乔装进入战场，一支流箭射伤了他，傍晚时死了。他们把他带回撒玛利亚，葬在那里。'
+  reason: '王上22:10-38给出出发、战斗和运回尸体。“亚哈和约沙法求问众先知”和“亚哈之死”事件的日期。'
+  checked_on: '2026-11-27'
+  status: pending

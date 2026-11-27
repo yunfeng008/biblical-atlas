@@ -4,6 +4,9 @@ name: Ritmá
 names:
 - name: Ritmá
   note: Significa «retama» (Perspicacia).
+  zh:
+    name: '利提玛'
+    note: '意思是“金雀花”（《洞悉圣经》）。'
 type: region
 lat: null
 lon: null
@@ -26,6 +29,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: sitio de Ritmá en el mapa B3, calculado ajustando la imagen a dieciséis lugares del mapa con punto de OpenBible.
     Radio nuestro.'
+  zh:
+    name: '哈洗录以北，按地图B3'
+    reason: '《洞悉圣经》不知道它在哪里；B3地图以存疑符号将其标在从哈洗录到临门帕烈的路线上。'
+    note: '中心：地图B3中利提玛地点，通过将图像与地图上十六个带OpenBible点的地点拟合计算得出。半径是我们定的。'
 - name: El mismo sitio que Cadés
   geometry:
     type: zone
@@ -40,6 +47,10 @@ candidates:
     Cadés tras Hazerot.
   coord_source: calculation
   note: 'Centro y radio: los de la zona de los tres manantiales de la ficha de Cadés.'
+  zh:
+    name: '与加低斯同一地点'
+    reason: '《洞悉圣经》“加低斯”收录一种古老观点，认为利提玛和加低斯是同一地方，因为该名录在哈洗录之后没有提到加低斯。'
+    note: '圆心和半径：加低斯条目三泉区域的圆心和半径。'
 summary: Campamento de Israel en el desierto, el siguiente a Hazerot. Hoy no se sabe dónde estaba; una opinión antigua lo
   identifica con Cadés.
 reason: Perspicacia «Ritmá» y «Qadés»; Nú 33:18, 19.
@@ -52,8 +63,20 @@ links:
 - title: 'Perspicacia: «Ritmá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ritm%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利提玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%8F%90%E7%8E%9B/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '利提玛'
+  summary: '以色列人在旷野的营地，在哈洗录之后。今不知其址；一种古老观点将其等同于加低斯。'
+  reason: '《洞悉圣经》“利提玛”和“加低斯”；民33:18、19。'
+  checked_on: '2026-11-27'
+  status: pending

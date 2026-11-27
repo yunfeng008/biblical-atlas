@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+  zh:
+    text: '约公元47–48年之间（叙事时间：次序确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 1314
@@ -36,11 +38,25 @@ history:
 - date: '2026-09-29'
   change: El suceso acaba en 13:43; lo del sábado siguiente (13:44-52) pasa a su propio suceso, expulsados-de-antioquia-de-pisidia.
   source: hch-13
+  zh:
+    change: '这件事到13:43为止；下一个安息日的事（13:44-52）归到自己的事件 expulsados-de-antioquia-de-pisidia。'
 - date: '2026-09-29'
   change: El resumen se ciñe a 13:14-43; la expulsión se cuenta en el suceso nuevo.
   source: hch-13
+  zh:
+    change: '摘要只讲13:14-43；被赶出去的事在新事件中讲述。'
 - date: '2026-09-29'
   change: La razón cita ahora los versículos y las notas del suceso recortado.
   source: hch-13
+  zh:
+    change: '原因现在引用这段截取部分的经文和学习注释。'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '保罗在彼西底的安提阿会堂讲话'
+  summary: '一个安息日，在宣读律法和先知书之后，保罗回顾以色列的历史，直到被杀又复活的耶稣。散会时，众人请他们再来讲，许多犹太人和皈依者都跟从他们。'
+  reason: '徒13:14-43及学习注释（13:15、13:20、13:43）；《洞悉圣经》“保罗”（第12段）。'
+  search: '彼西底的安提阿 会堂 保罗'
+  checked_on: '2026-11-25'
+  status: pending

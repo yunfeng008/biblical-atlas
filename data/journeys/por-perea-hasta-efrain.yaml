@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: de finales de 32 e.c. a principios de 33
+  zh:
+    text: '公元32年底到33年初'
 narrative_order:
   series: jesus
   order: 14
@@ -54,6 +56,8 @@ stops:
     type: anchored
     chronology: tnm
     text: después de la Dedicación de 32 e.c. y antes de la Pascua de 33
+    zh:
+      text: '公元32年献殿节之后、33年逾越节之前'
   note: Enlace con el viaje anterior. Se queda dos días más tras saber que Lázaro está enfermo.
   reason: Jn 10:40 y 11:6 lo mantienen al otro lado del Jordán. Fecha del suceso va-a-betania-del-otro-lado-del-jordan.
   sources:
@@ -62,6 +66,9 @@ stops:
   - tnm-a7-f
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '和上一次旅程衔接。听说拉撒路病了，他又多住了两天。'
+    reason: '约10:40和11:6让他留在约旦河对岸。日期见“去约旦河对岸的伯大尼”事件。'
 - order: 2
   place: perea
   reference: Lu 13:22–17:10
@@ -73,6 +80,8 @@ stops:
     type: anchored
     chronology: tnm
     text: después de la Dedicación de 32 e.c. y antes de la Pascua de 33
+    zh:
+      text: '公元32年献殿节之后、33年逾越节之前'
   note: Enseña por ciudades y pueblos mientras se dirige a Jerusalén.
   reason: Lu 13:22 lo muestra enseñando por ciudades y aldeas camino de Jerusalén; la tabla A7-F pone Perea para 13:22-35
     y probablemente Perea para 14:1–17:10. Lugar y fecha del suceso ensena-en-perea.
@@ -81,6 +90,9 @@ stops:
   - tnm-a7-f
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '他去耶路撒冷的路上，在各城各乡教导。'
+    reason: '路13:22说他走遍各城各乡，往耶路撒冷去；表A7-F把13:22-35定在比利亚，14:1–17:10也可能是比利亚。地点和日期见“在比利亚教导”事件。'
 - order: 3
   place: betania
   reference: Jn 11:7-46
@@ -92,6 +104,8 @@ stops:
     type: anchored
     chronology: tnm
     text: principios de 33 e.c.
+    zh:
+      text: '公元33年初'
   note: Resucita a Lázaro, muerto hacía cuatro días.
   reason: 'Jn 11:7, 17, 18: vuelve a Judea y llega a Betania, cerca de Jerusalén. Fecha del suceso resurreccion-de-lazaro.'
   sources:
@@ -100,6 +114,9 @@ stops:
   - it-lazaro
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他使死了四天的拉撒路复活。'
+    reason: '约11:7、17、18：他回到犹太，到了靠近耶路撒冷的伯大尼。日期见“拉撒路复活”事件。'
 - order: 4
   place: efrain
   reference: Jn 11:54
@@ -111,6 +128,8 @@ stops:
     type: anchored
     chronology: tnm
     text: principios de 33 e.c., antes de la llegada a Betania
+    zh:
+      text: '公元33年初，到伯大尼之前'
   note: Una ciudad cerca del desierto.
   reason: 'Jn 11:54: deja de andar en público y se va con sus discípulos a Efraín. Fecha del suceso complot-y-retiro-a-efrain.'
   sources:
@@ -119,3 +138,12 @@ stops:
   - it-efrain
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '一座靠近旷野的城。'
+    reason: '约11:54：他不再公开露面，带着门徒去以法莲。日期见“密谋与退到以法莲”事件。'
+zh:
+  name: '经比利亚、伯大尼到以法莲'
+  summary: '他去耶路撒冷的路上，在比利亚的各城各乡教导。听说拉撒路病了，他上伯大尼使他复活；公会决定杀他，他就退到靠近旷野的以法莲。'
+  reason: '约10、11章和路13到17章给出各站；次序见表A7-F。日期见“去约旦河对岸的伯大尼”“在比利亚教导”“拉撒路复活”和“密谋与退到以法莲”事件。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: meremot-sacerdote-de-zorobabel
 name: Meremot
 names:
 - name: Meremot
+  zh:
+    name: 米利末
 perspicacia: 1200002996#1
 summary: Uno de los jefes de los sacerdotes que acompañaron a Zorobabel desde Babilonia en 537 a.e.c. Quizá fundó la casa
   paterna que en la generación siguiente se llamaba Merayot.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Meremot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meremot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米利末”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%88%A9%E6%9C%AB/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 12:1, 7: va entre los jefes de los sacerdotes que subieron con Zorobabel y Jesúa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:1、7：他位列随所罗巴伯和耶书亚上来的祭司首领之中。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -31,3 +38,11 @@ distinct_from:
 - meremot-sacerdote-firmante
 disambiguation: 'Meremot núm. 1 de Perspicacia: el jefe sacerdotal del regreso con Zorobabel (Ne 12:3); no los demás Meremot
   que registra Perspicacia «Meremot».'
+
+zh:
+  disambiguation: 《洞悉圣经》第1条的米利末：随所罗巴伯归回的祭司首领（尼12:3）；不是《洞悉圣经》“米利末”所记载的其他米利末。
+  name: 米利末
+  reason: 《洞悉圣经》“米利末”第1条；尼12:1-7、15。
+  summary: 公元前537年随所罗巴伯从巴比伦回来的祭司首领之一。他可能建立了下一代称为米拉约的父家。
+  checked_on: '2026-11-27'
+  status: pending

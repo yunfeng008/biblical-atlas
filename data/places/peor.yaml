@@ -3,6 +3,8 @@ id: peor
 name: Peor
 names:
 - name: Peor
+  zh:
+    name: '毗珥'
 type: mountain
 lat: 31.777021
 lon: 35.738498
@@ -24,14 +26,33 @@ links:
 - title: 'Perspicacia: «Peor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Peor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“琵珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%90%B5%E7%8F%A5/'
 - title: Números 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/23/
   type: bible
+  zh:
+    title: '民数记 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/23/'
 - title: 'Perspicacia: «Baal de Peor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal-de-Peor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“琵珥山的巴力神”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%90%B5%E7%8F%A5%E5%B1%B1%E7%9A%84%E5%B7%B4%E5%8A%9B%E7%A5%9E/'
 - title: Números 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/25/
   type: bible
+  zh:
+    title: '民数记 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/25/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '毗珥'
+  summary: '摩押一座朝耶示门方向的山顶，在毗斯迦以北，可能是巴力毗珥的崇拜中心。这是巴兰第三个不去咒诅以色列反而祝福它的地方。'
+  reason: '《洞悉圣经》“毗珥”；民23:28。OpenBible：仅取该点。'
+  coord_note: 'OpenBible将其定位于距伯毗珥不到1公里处。《洞悉圣经》认为它是瓦迪胡斯班周围、毗斯迦以北的山峰之一。'
+  checked_on: '2026-11-27'
+  status: pending

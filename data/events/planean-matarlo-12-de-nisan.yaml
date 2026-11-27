@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 12
+  zh:
+    text: '公元33年尼散月12日'
 places:
 - jerusalen
 people:
@@ -40,3 +42,11 @@ narrative_order:
 search: Los líderes judíos planean matarlo
 checked_on: '2026-10-01'
 status: verified
+
+zh:
+  title: '犹太领袖图谋杀他'
+  summary: '祭司长和长老聚集在该亚法家的院子里，决定用诡计逮捕耶稣并杀死他，但不在节期期间。'
+  reason: '附录A7-G的表格给出了日期和地点，太26:3-5说聚会在该亚法家的院子里。耶稣不在那里：附录B12-B说那天他和门徒在一起。'
+  search: '犹太领袖图谋杀他'
+  checked_on: '2026-11-25'
+  status: pending

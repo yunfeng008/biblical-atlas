@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1117-607 a.e.c.
+  zh:
+    text: '公元前1117–607年'
 summary: Reinan Saúl, David y Salomón. En 997 a.e.c. el reino se parte en dos; Asiria acaba con Israel y Babilonia destruye
   Jerusalén. Va de 1 Samuel a 2 Crónicas.
 reason: 'Cuadro del estudio 3: Samuel unge a Saúl en 1117 a.e.c. y el templo es arrasado en 607 a.e.c. Los párr. 6 y 7 explican
@@ -20,3 +22,11 @@ search: reyes de Judá e Israel cronología
 checked_on: '2026-09-28'
 status: verified
 note: 'El año frontera se repite a propósito: es el último de una época y el primero de la siguiente.'
+zh:
+  name: '以色列与犹大列王'
+  summary: '扫罗、大卫和所罗门作王。公元前997年王国分裂为二；亚述灭了以色列，巴比伦毁灭耶路撒冷。从撒母耳记上到历代志下就是这段时期。'
+  reason: '研究3的图表：撒母耳在公元前1117年膏扫罗，圣殿在公元前607年被夷为平地。第6、7段解释如何得出公元前607年和公元前997年。'
+  search: '犹大和以色列列王 年表'
+  note: '分界年份是特意重复的：它既是上一个时期的最后一年，也是下一个时期的第一年。'
+  checked_on: '2026-11-27'
+  status: pending

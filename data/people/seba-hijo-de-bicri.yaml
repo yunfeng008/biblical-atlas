@@ -3,6 +3,8 @@ id: seba-hijo-de-bicri
 name: Seba
 names:
 - name: Seba
+  zh:
+    name: 示巴
 perspicacia: 1200003970#4
 disambiguation: Seba hijo de Bicrí, el benjaminita que se sublevó contra David; no los Seba de Génesis, el gadita de 1Cr 5:13
   ni el reino de Seba.
@@ -22,9 +24,15 @@ links:
 - title: 'Perspicacia: «Seba»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seba/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%B7%B4/
 - title: 2 Samuel 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/20/
   type: bible
+  zh:
+    title: 撒母耳记下 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/20/
 relations:
 - type: kin
   person: bicri
@@ -36,6 +44,8 @@ relations:
   inferred: false
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下20:1称他为比基利的儿子；《洞悉圣经》“比基利”承认比基利可能是他父亲或先祖。
 - type: lived_in
   place: region-montanosa-de-efrain
   sources:
@@ -44,6 +54,8 @@ relations:
   inferred: false
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下20:21：约押说他来自以法莲山区。
 - type: died_in
   place: abel-de-bet-maaca
   sources:
@@ -54,5 +66,15 @@ relations:
   inferred: false
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下20:22：城里的人砍下他的头，扔给约押。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 比基利的儿子示巴，起来反抗大卫的便雅悯人；不是创世记的示巴，也不是代上5:13的迦得人示巴，也不是示巴王国。
+  name: 示巴
+  reason: 《洞悉圣经》“示巴”第4条；撒下20:1-22。
+  summary: 挑起事端的便雅悯人，押沙龙叛乱后，他煽动北方各支派反抗大卫。约押追捕他，他躲进亚伯伯玛迦，城里的人砍下了他的头。
+  checked_on: '2026-11-27'
+  status: pending

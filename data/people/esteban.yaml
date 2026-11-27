@@ -3,6 +3,8 @@ id: esteban
 name: Esteban
 names:
 - name: Esteban
+  zh:
+    name: '司提反'
 date:
   from: 33
   to: 34
@@ -13,6 +15,9 @@ date:
   text: entre 33 y 34 e.c.
   note: 'Orden del relato: después de Pentecostés de 33 y antes de la conversión de Saulo, que el estudio 3 pone
     en 34.'
+  zh:
+    text: '公元33到34年之间'
+    note: '叙事顺序：公元33年五旬节之后、扫罗归信之前，研究3把扫罗归信定在34年。'
 summary: 'Discípulo de nombre griego, uno de los siete nombrados en Jerusalén para el reparto de comida. Hizo milagros,
   se defendió ante el Sanedrín y murió apedreado fuera de la ciudad: el primer mártir cristiano.'
 reason: Perspicacia «Esteban» (párr. 2 a 6) y el capítulo 6 del libro «Testimonio completo»; Hch 7:58 dice que lo
@@ -36,6 +41,10 @@ relations:
   reason: Hch 6:5 los nombra juntos entre los siete.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    caption: '七人中的同伴'
+    inverse_caption: '七人中的同伴'
+    reason: '徒6:5把他们一起列在七人当中。'
 - type: died_in
   place: jerusalen
   date:
@@ -46,6 +55,8 @@ relations:
     type: narrative
     chronology: tnm
     text: entre 33 y 34 e.c.
+    zh:
+      text: '公元33到34年之间'
   inferred: false
   sources:
   - hechos-7
@@ -53,6 +64,8 @@ relations:
   reason: 'Hch 7:58: lo sacaron de la ciudad y lo apedrearon; murió a las afueras de Jerusalén.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒7:58：他们把他带出城，用石头打他；他死在耶路撒冷城外。'
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -62,13 +75,27 @@ relations:
   reason: 'Hch 6:5-8: lo eligen en la congregación de Jerusalén, donde hace milagros y predica.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒6:5-8：耶路撒冷会众选了他，他在那里行神迹、传道。'
 links:
 - title: 'Perspicacia: «Esteban»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esteban/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“司提反”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%B8%E6%8F%90%E5%8F%8D/'
 - title: Hechos 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/7/
   type: bible
+  zh:
+    title: '使徒行传 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/7/'
 perspicacia: '1200004230'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '司提反'
+  summary: '希腊名字的门徒，是耶路撒冷为分发食物选出的七人之一。他行神迹，在公会面前申辩，在城外被人用石头打死：第一位殉道的基督徒。'
+  reason: '《洞悉圣经》“司提反”（第2到6段）和《作彻底的见证》第6章；徒7:58说他们把他带到城外。'
+  checked_on: '2026-11-25'
+  status: pending

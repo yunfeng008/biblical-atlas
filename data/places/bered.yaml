@@ -3,8 +3,13 @@ id: bered
 name: Béred
 names:
 - name: Béred
+  zh:
+    name: '比列'
 - name: Bered
   note: Grafía de Perspicacia.
+  zh:
+    name: '比列'
+    note: '《洞悉圣经》的拼写。'
 type: region
 lat: null
 lon: null
@@ -21,5 +26,14 @@ links:
 - title: 'Perspicacia: «Bered»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bered/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比列”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%88%97/'
 checked_on: '2026-09-29'
 status: pending
+zh:
+  name: '比列'
+  summary: '巴勒斯坦南部的一个地方。天使对夏甲说话的水井位于比列与加低斯之间，在通往疏珥的路上。'
+  reason: '《洞悉圣经》“比列”第2条；创16:14。jw.org和文本均未定位，因此我们不给点或区域。'
+  checked_on: '2026-11-25'
+  status: pending

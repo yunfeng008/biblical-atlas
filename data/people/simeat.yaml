@@ -3,6 +3,8 @@ id: simeat
 name: Simeat
 names:
 - name: Simeat
+  zh:
+    name: 示米押
 perspicacia: '1200004045'
 summary: Mujer ammonita, madre de Jozacar, uno de los dos siervos que asesinaron al rey Jehoás de Judá.
 reason: Perspicacia «Simeat»; 2Re 12:21 y 2Cr 24:26, que la llama la ammonita.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Simeat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Simeat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示米押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%B1%B3%E6%8A%BC/
 - title: 2 Reyes 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/12/
   type: bible
+  zh:
+    title: 列王纪下 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/12/
 checked_on: '2026-10-13'
 status: verified
 relations:
@@ -29,3 +37,12 @@ relations:
   reason: 2Cr 24:26 la llama Simeat la ammonita; el gentilicio de un pueblo extranjero da su origen.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下24:26称她为亚扪人示米押；来自外国民族的称呼说明了她的出身。
+
+zh:
+  name: 示米押
+  reason: 《洞悉圣经》“示米押”；王下12:21和代下24:26，代下称她为亚扪人。
+  summary: 亚扪女子，约撒甲的母亲，约撒甲是刺杀犹大王约阿施的两个仆人之一。
+  checked_on: '2026-11-27'
+  status: pending

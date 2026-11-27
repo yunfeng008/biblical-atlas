@@ -3,6 +3,8 @@ id: elnaam
 name: Elnaam
 names:
 - name: Elnaam
+  zh:
+    name: 以利年
 perspicacia: '1200001330'
 summary: Padre de Jeribái y Josavías, dos guerreros poderosos de David.
 reason: Perspicacia «Elnaam»; 1Cr 11:46.
@@ -13,6 +15,16 @@ links:
 - title: 'Perspicacia: «Elnaam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elnaam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊利拿安”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%88%A9%E6%8B%BF%E5%AE%89/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以利年
+  reason: 《洞悉圣经》“以利年”；代上11:46。
+  summary: 耶利拜和约沙未雅的父亲，这两人都是大卫的大能勇士。
+  checked_on: '2026-11-27'
+  status: pending

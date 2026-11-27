@@ -3,9 +3,16 @@ id: santiago-hermano-de-jesus
 name: Santiago, hermano de Jesús
 names:
 - name: Santiago
+  zh:
+    name: '雅各'
 - name: Santiago, hermano de Jesús
+  zh:
+    name: '雅各，耶稣的兄弟'
 - name: Santiago el hermano del Señor
   note: Así lo llama Pablo (Gál 1:19).
+  zh:
+    name: '主的兄弟雅各'
+    note: '保罗这样称呼他（加1:19）。'
 disambiguation: El medio hermano de Jesús, no apóstol de los doce. No es Santiago hijo de Zebedeo ni Santiago hijo
   de Alfeo.
 date:
@@ -17,6 +24,8 @@ date:
   chronology: tnm
   text: c. 33-62 e.c.
   note: Desde que ora con los apóstoles en 33 hasta antes de 62, fecha límite de su carta.
+  zh:
+    note: '从33年和使徒一起祷告，到62年之前，这是他书信的最晚日期。'
 summary: Medio hermano de Jesús, hijo de José y María, y casado. No creía durante el ministerio, pero antes de Pentecostés
   oraba con los apóstoles. Fue columna de la congregación de Jerusalén y escribió la carta de Santiago.
 reason: Perspicacia «Santiago», apartado 4 (párr. 10 a 14; en el 10 lee en 1Co 9:5 que estaba casado), y «Santiago, Carta de»,
@@ -57,6 +66,8 @@ relations:
   reason: 'Perspicacia, párr. 10: hijo de José y María (Mt 13:55).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》第10段：约瑟和玛利亚的儿子（太13:55）。'
 - type: kin
   person: judas-hermano-de-jesus
   word: brother
@@ -69,6 +80,8 @@ relations:
   reason: Mt 13:55 los nombra a los dos entre los hermanos de Jesús, y en Jud 1 el escritor se presenta como hermano de Santiago.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:55把雅各和犹大都列在耶稣的兄弟当中，犹1的作者自称是雅各的兄弟。'
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -81,6 +94,8 @@ relations:
   reason: Perspicacia «Santiago, Carta de» dice que residía en Jerusalén (Gál 1:18, 19).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“雅各书”说他住在耶路撒冷（加1:18、19）。'
 - type: kin
   person: jose-esposo-de-maria
   word: father
@@ -92,6 +107,8 @@ relations:
   reason: Perspicacia «Santiago», núm. 4, lo da como hijo de José y María; en Mt 13:55 Jesús es el hijo del carpintero.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“雅各”第4条说他是约瑟和玛利亚的儿子；太13:55说耶稣是木匠的儿子。'
 - type: kin
   person: jose-hijo-de-jose
   word: brother
@@ -102,6 +119,8 @@ relations:
   reason: Mt 13:55 nombra juntos a Santiago, José, Simón y Judas como hermanos de Jesús.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:55把雅各、约瑟、西门、犹大一起列为耶稣的兄弟。'
 - type: kin
   person: simon-hijo-de-jose
   word: brother
@@ -112,6 +131,8 @@ relations:
   reason: Mt 13:55 nombra juntos a Santiago, José, Simón y Judas como hermanos de Jesús.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:55把雅各、约瑟、西门、犹大一起列为耶稣的兄弟。'
 - type: lived_in
   place: nazaret
   inferred: true
@@ -120,6 +141,8 @@ relations:
   reason: La nota de Mt 13:54 dice que de Nazaret era la familia cercana de Jesús; 13:56 pone allí a sus hermanas.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:54的注释说耶稣的近亲住在拿撒勒；13:56把他的姐妹放在那里。'
 - type: holds_office
   office: elder
   inferred: true
@@ -131,6 +154,8 @@ relations:
     otros ancianos.
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“雅各”第4条说他想必是耶路撒冷会众的监督（徒12:17），“长老”解释说监督和长老是同一职务，并把他和保罗、彼得一起列为监督其他长老的人。'
 - type: holds_office
   office: congregation_apostle
   inferred: true
@@ -142,30 +167,58 @@ relations:
     núm. 4, lo ven, al parecer, apóstol en sentido amplio, enviado de la congregación de Jerusalén; no fue de los doce.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: '加1:19：保罗把他列在使徒当中。《洞悉圣经》“使徒”（会众中的使徒职分）和“雅各”第4条认为，他看来是广义的使徒，是耶路撒冷会众差派的人；他不是十二使徒之一。'
 links:
 - title: 'Perspicacia: «Santiago»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Santiago/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅各”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%90%84/'
 - title: 'Perspicacia: «Santiago, Carta de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Santiago-Carta-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅各书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%90%84%E4%B9%A6/'
 - title: Gálatas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A1latas/1/
   type: bible
+  zh:
+    title: '加拉太书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/加拉太书/1/'
 perspicacia: 1200002313#4
 history:
 - date: '2026-09-29'
   change: 'La relación con Judas pasa a deducido: false, porque la afirman Mt 13:55 y Jud 1; la inversa ya lo decía así.'
+  zh:
+    change: '和犹大的关系改为非推断：太13:55和犹1肯定这一点；反向关系已这样写。'
   source: mateo-13
 - date: '2026-09-29'
   change: 'El resumen añade que estaba casado: Perspicacia «Santiago», apartado 4, lo lee en 1Co 9:5.'
+  zh:
+    change: '摘要加上他已婚：《洞悉圣经》“雅各”第4部分从林前9:5看出这一点。'
   source: 1-corintios-9
 - date: '2026-09-29'
   change: La razón cita de dónde sale que estaba casado.
+  zh:
+    change: 'reason 引用他已婚的出处。'
   source: 1-corintios-9
 - date: '2026-10-15'
   change: El cargo pasa de pregunta abierta a `congregation_apostle`, el sentido amplio que Perspicacia «Apóstol» distingue de los
     doce y de Pablo, con Gál 1:19 y «Santiago», núm. 4.
+  zh:
+    change: '职务从开放问题改为会众使徒，《洞悉圣经》“使徒”把这广义和十二使徒、保罗区分开，依据是加1:19和“雅各”第4条。'
   source: it-apostol
 checked_on: '2026-10-15'
 status: verified
+zh:
+  name: '雅各，耶稣的兄弟'
+  disambiguation: '耶稣同母异父的兄弟，不是十二使徒之一。他不是西庇太的儿子雅各，也不是亚勒腓的儿子雅各。'
+  summary: '耶稣同母异父的兄弟，约瑟和玛利亚的儿子，已婚。在耶稣传道期间他不信，但在五旬节之前和使徒一起祷告。他是耶路撒冷会众的柱石，写了雅各书。'
+  reason: '《洞悉圣经》“雅各”第4部分（第10–14段；第10段从林前9:5看出他已婚），和“雅各书”，认定他是作者。'
+  not_claimed:
+  - '他怎样死、何时死：圣经没有记载；《洞悉圣经》收录了历史学家约瑟夫的说法，但不把它当作圣经资料。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 740 y 732 a.e.c. (tiempo narrativo: reinado de Sargón, entre la caída de Samaria y la invasión de Senaquerib)'
+  zh:
+    text: '公元前740–732年之间（叙事时间：撒珥根在位期间，在撒玛利亚陷落和西拿基立入侵之间）'
 narrative_order:
   series: isaias
   order: 20001
@@ -34,5 +36,15 @@ links:
 - title: Isaías 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/20/
   type: bible
+  zh:
+    title: '以赛亚书 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/20/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '撒珥根派他珥探攻取亚实突'
+  summary: '亚述王撒珥根派他的元帅他珥探去攻打非利士人的城市亚实突，激战后城陷落了。这样一来，沿海通往埃及的路就打开了。'
+  reason: '《洞悉圣经》“撒珥根”：他从撒玛利亚陷落（740年，研究3）开始作王，他的儿子西拿基立在732年入侵犹大。《以赛亚的预言》第一册认为针对亚实突叛乱的战役很可能发生。没有他珥探的人物卡片，就没有人能定位。'
+  checked_on: '2026-11-25'
+  status: pending

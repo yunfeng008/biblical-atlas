@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Pentecostés de 56 e.c.
+  zh:
+    text: '公元56年五旬节'
 narrative_order:
   series: hechos
   order: 2117
@@ -32,9 +34,20 @@ history:
   change: La llegada (Hch 21:15-17) y la purificación en el templo (Hch 21:26) pasan a sucesos propios; aquí queda la reunión
     del día siguiente.
   source: hch-21
+  zh:
+    change: '到达（徒21:15-17）和在圣殿里的洁净（徒21:26）另立事件；这里只保留第二天的聚会。'
 - date: '2026-09-29'
   change: El resumen deja la acogida de los hermanos, que ahora es parte de pablo-se-hospeda-con-mnason, y dice que la reunión
     fue al día siguiente (Hch 21:18).
   source: hch-21
+  zh:
+    change: '摘要删去弟兄们的接待（现属“保罗住在拿孙家里”事件），并说明聚会是在第二天（徒21:18）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '保罗向雅各和长老们汇报'
+  summary: '到达的第二天，保罗向雅各和所有长老讲述上帝在列国中所做的事。因为关于他的谣言，他们请他与四个有愿在身的人一起洁净自己。'
+  reason: '研究3第26段把到达时间定在56年的五旬节；徒21:17-26。'
+  search: '保罗 雅各 长老 耶路撒冷'
+  checked_on: '2026-11-25'
+  status: pending

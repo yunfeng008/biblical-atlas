@@ -11,6 +11,8 @@ date: &id001
   type: anchored
   chronology: tnm
   text: 537 a.e.c.
+  zh:
+    text: '公元前537年'
 companions:
 - josue-sumo-sacerdote
 - nehemias-repatriado
@@ -71,6 +73,8 @@ history:
   change: 'Las notas de las paradas ya no dicen que faltan las fichas de los jefes de Esd 2:2 y de los lugares de Esd 2:59,
     y siguen a la nota de Esd 1:8: Sesbazar es solo posiblemente Zorobabel.'
   source: esdras-2
+  zh:
+    change: '各站的注释不再说缺少拉2:2众首领和拉2:59众地方的档案，按拉1:8的注释：设巴萨只是可能就是所罗巴伯。'
 checked_on: '2026-10-14'
 status: verified
 stops:
@@ -85,6 +89,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 537 a.e.c.
+    zh:
+      text: '公元前537年'
   note: 'Sesbazar lleva los utensilios; la nota de Esd 1:8 ve posible que sea Zorobabel, y Perspicacia «Sesbazar» lo veía
     más probable. Según Esd 2:59, algunos salen de otros sitios de Babilonia: Imer, Adón, Kerub, Tel-Harsá y Tel-Mélah.'
   reason: 'Esd 1:11 y 2:1: los desterrados salen de Babilonia. El suceso regreso-de-537 lo fecha en 537 a.e.c. (estudio 3).'
@@ -95,6 +101,9 @@ stops:
   - si-3
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    note: '设巴萨带着器皿；拉1:8的注释认为他可能是所罗巴伯，《洞悉圣经》“设巴萨”条认为可能性更大。按拉2:59，有些人从巴比伦的其他地方出来：音麦、亚顿、基绿、特·哈萨和特·米拉。'
+    reason: '拉1:11和2:1：被掳的人从巴比伦出发。“537年回归”事件把这事定在公元前537年（研究3）。'
 - order: 2
   place: jerusalen
   reference: Esd 2:68–3:1
@@ -106,6 +115,8 @@ stops:
     type: anchored
     chronology: tnm
     text: tisri de 537 a.e.c.
+    zh:
+      text: '公元前537年提斯利月'
     detail:
       month: tisri
   note: Con ellos suben los otros nueve jefes de Esd 2:2, de Nehemías a Baaná. Cada familia se instala en su ciudad y en el
@@ -119,3 +130,12 @@ stops:
   - lbt-regreso
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '拉2:2的另外九位首领和他们同去，从尼希米到巴拿。各家住在自己的城里，到了七月，他们聚在耶路撒冷。'
+    reason: '拉2:68和3:1：他们到了耶和华的殿，七月在那里聚集。“537年回归”和“537年重建祭坛”事件的日期：公元前537年提斯利月。'
+zh:
+  name: '和所罗巴伯一起回归'
+  summary: '居鲁士下诏后，所罗巴伯和大祭司约书亚率领四万二千多名被掳者从巴比伦回来，带着圣殿的器皿。到了七月，他们已经住在自己的城里。'
+  reason: '研究3把回归定在公元前537年（“537年回归”和“537年重建祭坛”事件）。拉2:1、2说他们是这群人的首领，拉3:1说他们在七月聚在耶路撒冷。'
+  checked_on: '2026-11-27'
+  status: pending

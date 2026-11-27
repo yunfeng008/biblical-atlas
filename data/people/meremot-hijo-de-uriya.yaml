@@ -3,6 +3,8 @@ id: meremot-hijo-de-uriya
 name: Meremot
 names:
 - name: Meremot
+  zh:
+    name: 米利末
 perspicacia: 1200002996#2
 summary: Sacerdote destacado, hijo de Uriya. En 468 a.e.c., pasados tres días de la llegada de Esdras, recibió en el templo
   los donativos ya pesados. Más tarde reparó tramos del muro.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Meremot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meremot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米利末”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%88%A9%E6%9C%AB/
 relations:
 - type: kin
   person: uriya-hijo-de-hacoz
@@ -27,6 +32,8 @@ relations:
   reason: 'Esd 8:33: el sacerdote Meremot hijo de Uriya.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 拉8:33：祭司米利末是乌利亚的儿子。
 - type: holds_office
   office: priest
   inferred: false
@@ -36,6 +43,8 @@ relations:
   reason: Esd 8:33 lo llama el sacerdote Meremot.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:33称他为祭司米利末。
 disambiguation: El sacerdote hijo de Uriya de los días de Esdras y Nehemías; no el Meremot de los hijos de Baní que despidió
   a su esposa extranjera.
 checked_on: '2026-10-14'
@@ -44,3 +53,11 @@ distinct_from:
 - meremot-descendiente-de-bani
 - meremot-sacerdote-firmante
 - meremot-sacerdote-de-zorobabel
+
+zh:
+  disambiguation: 以斯拉和尼希米时代的祭司、乌利亚的儿子；不是巴尼子孙中休了外邦妻子的米利末。
+  name: 米利末
+  reason: 《洞悉圣经》“米利末”第2条；拉8:33、34；尼3:4、21。
+  summary: 杰出的祭司，乌利亚的儿子。公元前468年，以斯拉到达三天后，他在圣殿里接收了已经称过重的捐献。后来他修了几段城墙。
+  checked_on: '2026-11-27'
+  status: pending

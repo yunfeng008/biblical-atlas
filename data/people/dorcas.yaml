@@ -4,8 +4,14 @@ name: Dorcas
 names:
 - name: Dorcas
   note: 'Nombre griego: «gacela».'
+  zh:
+    name: '多加'
+    note: '希腊名字：意思是“羚羊”。'
 - name: Tabita
   note: Nombre arameo con el mismo sentido.
+  zh:
+    name: '大比大'
+    note: '亚兰名字，意思相同。'
 date:
   from: 36
   to: 36
@@ -14,6 +20,8 @@ date:
   type: anchored
   chronology: tnm
   text: 36 e.c.
+  zh:
+    text: '公元36年'
 summary: 'Discípula de la congregación de Jope conocida por sus buenas obras y por hacer ropa para viudas. Murió
   en 36 y Pedro la resucitó: es la primera resurrección que la Biblia atribuye a un apóstol.'
 reason: Perspicacia «Dorcas» (párr. 2 a 4) da la muerte en 36; la nota de estudio de Hch 9:40 señala que es la primera
@@ -32,13 +40,27 @@ relations:
   reason: Hch 9:36.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒9:36。'
 links:
 - title: 'Perspicacia: «Dorcas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dorcas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“多加”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%9A%E5%8A%A0/'
 - title: Hechos 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/9/
   type: bible
+  zh:
+    title: '使徒行传 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/9/'
 perspicacia: '1200001214'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '多加'
+  summary: '约帕会众的女门徒，以善行著称，常为寡妇做衣服。她死于36年，彼得使她复活：这是圣经记载的使徒所行的第一次复活。'
+  reason: '《洞悉圣经》“多加”（第2至4段）给出她死于36年；徒9:40的学习注释指出，这是圣经记载的使徒所行的第一次复活。'
+  checked_on: '2026-11-25'
+  status: pending

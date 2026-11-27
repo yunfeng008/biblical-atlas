@@ -3,6 +3,8 @@ id: petahias-de-tiempos-de-david
 name: Petahías
 names:
 - name: Petahías
+  zh:
+    name: '毗他希雅'
 perspicacia: 1200003453#1
 summary: Sacerdote cuya casa paterna, que Perspicacia trata como tal, recibió el decimonoveno de los 24 turnos que organizó
   David.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Petahías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Petah%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“毗他希雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E4%BB%96%E5%B8%8C%E9%9B%85/'
 relations:
 - type: kin
   person: aaron
@@ -25,6 +30,8 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:16 da a esta casa el decimonoveno.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上24:1开始列出亚伦的后代分班，24:16把第19班给了这个宗族。'
 - type: holds_office
   office: priest
   inferred: false
@@ -34,6 +41,8 @@ relations:
   reason: '1Cr 24:16: encabeza una de las casas sacerdotales de 24:4-6; Perspicacia «Petahías» lo trata como sacerdote.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上24:16：他领导24:4-6中一个祭司宗族；《洞悉圣经》“毗他希雅”把他视为祭司。'
 disambiguation: El cabeza del turno sacerdotal 19 (1Cr 24:16); no el levita Petahías de los días de Esdras.
 checked_on: '2026-10-14'
 status: verified
@@ -41,3 +50,10 @@ distinct_from:
 - petahias-levita-de-tiempos-de-esdras
 - petahias-levita-de-la-confesion
 - petahias-hijo-de-mesezabel
+zh:
+  name: '毗他希雅'
+  disambiguation: '第19祭司班的首领（代上24:16）；不是以斯拉日子里的利未人毗他希雅。'
+  summary: '一位祭司，他的宗族（《洞悉圣经》如此看待）得到大卫所组织的24班次中的第19班。'
+  reason: '《洞悉圣经》“毗他希雅”第1条；代上24:16。'
+  checked_on: '2026-11-27'
+  status: pending

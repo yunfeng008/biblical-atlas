@@ -3,8 +3,13 @@ id: paso-de-heres
 name: Paso de Heres
 names:
 - name: Paso de Heres
+  zh:
+    name: '希烈坡'
 - name: Heres
   note: Jue 8:13 habla del paso que sube a Heres. No es el monte Heres de la tribu de Dan (Perspicacia «Heres», núm. 1).
+  zh:
+    name: '希烈'
+    note: '士8:13提到上到希列斯的隘口。这不是但支派的希列斯山（《洞悉圣经》“希列斯”第1条）。'
 type: mountain
 lat: null
 lon: null
@@ -28,6 +33,10 @@ candidates:
   coord_source: calculation
   note: 'Centro nuestro: punto medio entre Jogbehá (32,0135 N; 35,8558 E) y Sucot (32,1966 N; 35,6212 E) de OpenBible. Radio
     nuestro.'
+  zh:
+    name: '约旦河以东，在约比哈和疏割之间'
+    reason: '士8:13、14：基甸从战场经该隘口返回疏割时，捉住了城中的一个少年。此外没有其他资料确定其位置。'
+    note: '我们定的圆心：OpenBible约比哈（北纬32.0135；东经35.8558）与疏割（北纬32.1966；东经35.6212）之间的中点。半径是我们定的。'
 summary: Paso que sube a Heres, por donde volvió Gedeón tras vencer a los reyes de Madián, poco antes de atrapar a un joven
   de Sucot. No sale en ningún otro pasaje.
 reason: 'Perspicacia «Heres», núm. 2: única mención, y hay eruditos que leen ahí otra frase y no un lugar. Es un paso: «monte»
@@ -39,8 +48,20 @@ links:
 - title: 'Perspicacia: «Heres»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Heres/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希烈山，希烈”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E7%83%88%E5%B1%B1%E5%B8%8C%E7%83%88/'
 - title: Jueces 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/8/
   type: bible
+  zh:
+    title: '士师记 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/8/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '希烈坡'
+  summary: '基甸击败米甸诸王后，在抓住一个疏割青年之前不久，经此坡返回。此名不见于其他经文。'
+  reason: '《洞悉圣经》“希列斯”，第2条：唯一提及之处，有学者在那里读作另一短语而非地名。这是一个通道：“山”是最近似的类型。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: utai-descendiente-de-bigvai
 name: Utái
 names:
 - name: Utái
+  zh:
+    name: 乌太
 perspicacia: 1200004526#2
 disambiguation: El de los hijos de Bigvái que volvió con Esdras (Esd 8:14); no el judaíta hijo de Amihud.
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Utai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Utai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌泰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E6%B3%B0/
 relations:
 - type: kin
   person: bigvai-cabeza-de-familia
@@ -27,6 +32,8 @@ relations:
   reason: 'Esd 8:14: de los hijos de Bigvái.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:14：属毕威的子孙。
 - type: accompanies
   person: esdras
   date:
@@ -37,6 +44,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -44,5 +53,15 @@ relations:
   reason: 'Esd 8:1, 14: subió con Esdras con Zabbud y 70 varones.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:1、14：他和撒拔及七十个男子一起随以斯拉上去。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 毕威子孙中的乌太，随以斯拉回来（拉8:14），不是亚米忽的儿子犹大人乌太。
+  name: 乌太
+  reason: 《洞悉圣经》“乌太”第2条；拉8:1、14。
+  summary: 毕威的子孙之一。他和撒拔一起带领本家七十个男子参加公元前468年以斯拉的旅程。
+  checked_on: '2026-11-27'
+  status: pending

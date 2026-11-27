@@ -3,6 +3,8 @@ id: secanias-hijo-de-jahaziel
 name: Secanías
 names:
 - name: Secanías
+  zh:
+    name: 西迦尼
 perspicacia: 1200003977#5
 disambiguation: El hijo de Jahaziel que volvió con Esdras (Esd 8:5), núm. 5 de Perspicacia; no los otros Secanías que numera.
 distinct_from:
@@ -24,6 +26,9 @@ links:
 - title: 'Perspicacia: «Secanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Secan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“舍迦尼雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%88%8D%E8%BF%A6%E5%B0%BC%E9%9B%85/
 relations:
 - type: kin
   person: jahaziel-padre-de-secanias
@@ -35,6 +40,8 @@ relations:
   reason: 'Esd 8:5: Secanías hijo de Jahaziel.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:5：雅哈悉的儿子西迦尼。
 - type: kin
   person: zatu
   word: ancestor
@@ -46,6 +53,8 @@ relations:
   reason: 'Esd 8:5: de los hijos de Zatú; Perspicacia «Secanías», núm. 5, lo hace cabeza de esa casa.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:5：他属于萨土的子孙；《洞悉圣经》“西迦尼”第5条说他是那个家族的首领。
 - type: accompanies
   person: esdras
   date:
@@ -56,6 +65,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -63,5 +74,15 @@ relations:
   reason: 'Esd 8:1, 5: subió con Esdras con 300 varones.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:1、5：他和以斯拉一起上来，带着300个男丁。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 雅哈悉的儿子西迦尼，和以斯拉一起回来（拉8:5），《洞悉圣经》第5条；不是《洞悉圣经》列出的其他西迦尼。
+  name: 西迦尼
+  reason: 《洞悉圣经》“西迦尼”第5条；拉8:1、5。
+  summary: 雅哈悉的儿子，萨土家族的首领。他和以斯拉一起在公元前468年回来，带着300个男丁。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: bet-hogla
 name: Bet-Hoglá
 names:
 - name: Bet-Hoglá
+  zh:
+    name: '伯曷拉'
 type: city
 lat: 31.828056
 lon: 35.512222
@@ -23,8 +25,21 @@ links:
 - title: 'Perspicacia: «Bet-hoglá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-hogl%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯曷拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E8%8D%B7%E6%8B%89/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伯曷拉'
+  summary: '便雅悯的一座城，位于其东南端，在便雅悯与犹大的边界线上。通常定在隐哈吉拉附近，耶利哥东南约8公里。'
+  reason: '《洞悉圣经》“伯曷拉”；书15:6；18:19、21。OpenBible：仅取该点。'
+  coord_note: '隐哈吉拉的点，OpenBible的第二个认定：即《洞悉圣经》所提的地点。第一种是代尔哈吉拉，相距很近。'
+  checked_on: '2026-11-25'
+  status: pending

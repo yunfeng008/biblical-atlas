@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: después del reparto de 1467 y antes de que se acabara el libro de Josué)'
+  zh:
+    text: '公元前1467年至1450年之间（叙事时间：1467年分地之后、约书亚记写成之前）'
 narrative_order:
   series: josue
   order: 15018
@@ -37,8 +39,21 @@ links:
 - title: Josué 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/15/
   type: bible
+  zh:
+    title: '约书亚记 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/15/'
 - title: 'Perspicacia: «Acsá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acs%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“押莎”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E8%8E%8E/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '押撒向迦勒求水泉'
+  summary: '在去新家的路上，押撒坚持请俄陀聂求一块田地，下了驴，求父亲赐福：除了南地的田地，还求水泉。迦勒把上泉和下泉给了她。'
+  reason: '《洞悉圣经》“押莎”和“古拉泉”。事发在路上，经文没有提到地名：这个事件没有把任何人定位在某地。与攻取底璧的界限相同。'
+  checked_on: '2026-11-25'
+  status: 'pending'

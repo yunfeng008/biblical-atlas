@@ -3,8 +3,13 @@ id: carea
 name: Caréah
 names:
 - name: Caréah
+  zh:
+    name: 加利亚
 - name: Qaréah
   note: Grafía de Perspicacia.
+  zh:
+    name: 加利亚
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200002573'
 summary: Hombre de Judá, padre de Johanán y de Jonatán, jefes militares que seguían en la tierra cuando Nabucodonosor puso
   a Guedalías al frente de los que quedaron.
@@ -16,9 +21,22 @@ links:
 - title: 'Perspicacia: «Qaréah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Qar%C3%A9ah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“加利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E5%88%A9%E4%BA%9A/
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: 列王纪下 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/
 relations: []
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 加利亚
+  reason: 《洞悉圣经》“加利亚”；王下25:23；耶40:8。
+  summary: 犹大人，约哈难和约拿单的父亲；尼布甲尼撒立基大利管理留下来的人时，这两位军事首领仍在国内。
+  checked_on: '2026-11-27'
+  status: pending

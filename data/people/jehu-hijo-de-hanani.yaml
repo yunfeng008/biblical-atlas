@@ -3,6 +3,8 @@ id: jehu-hijo-de-hanani
 name: Jehú
 names:
 - name: Jehú
+  zh:
+    name: 耶户
 perspicacia: 1200002401#2
 disambiguation: El profeta hijo de Hananí; no Jehú, el rey de Israel hijo de Jehosafat, ni los demás Jehú de Perspicacia.
 distinct_from:
@@ -22,9 +24,15 @@ links:
 - title: 'Perspicacia: «Jehú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeh%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%88%B7/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 relations:
 - type: kin
   person: hanani-vidente
@@ -39,6 +47,8 @@ relations:
     Asá.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上16:1、7：哈拿尼的儿子耶户。《洞悉圣经》“哈拿尼”第2条认为，他看来就是亚撒时期的那位先见。
 - type: holds_office
   office: prophet
   inferred: false
@@ -49,10 +59,22 @@ relations:
   reason: 1Re 16:7 lo llama el profeta Jehú.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上16:7称他为先知耶户。
 history:
 - date: '2026-10-13'
   change: El resumen añade que la historia de Jehosafat quedó escrita entre las palabras de Jehú, que pasaron al Libro de
     los Reyes de Israel (2Cr 20:34; Perspicacia «Jehú», núm. 2).
   source: 2-cronicas-20
+  zh:
+    change: 摘要补充说，约沙法的事迹记在耶户的书上，并载入《以色列诸王记》（代下20:34；《洞悉圣经》“耶户”第2条）。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶户
+  disambiguation: 先知哈拿尼的儿子；不是以色列王约沙法的儿子耶户，也不是《洞悉圣经》中提到的其他耶户。
+  summary: 先知，哈拿尼的儿子。他向巴沙宣告，他的家必像耶罗波安的家一样灭亡。后来，一个同名先知（或许就是他本人）责备约沙法帮助亚哈，并记下了他的事迹。
+  reason: 《洞悉圣经》“耶户”第2条；王上16:1-7、12。
+  checked_on: '2026-11-27'
+  status: pending

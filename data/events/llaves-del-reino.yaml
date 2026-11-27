@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Tras la Pascua de 32 e.c.
+  zh:
+    text: '公元32年逾越节之后'
 places:
 - cesarea-de-filipo
 people:
@@ -38,3 +40,11 @@ narrative_order:
 search: Pedro reconoce al Cristo
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '彼得认出基督；王国的钥匙'
+  summary: '在该撒利亚·腓立比附近，彼得认出耶稣就是基督。耶稣应许把王国的钥匙给他，第一次预告自己会被杀害并复活。'
+  reason: '附录A7-E的表格给出了时间和地点。太16:13的学习注释说那座城在黑门山脚下，在加利利海以北约40公里。'
+  search: '彼得认出基督'
+  checked_on: '2026-11-25'
+  status: pending

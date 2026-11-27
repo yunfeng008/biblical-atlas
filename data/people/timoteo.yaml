@@ -3,6 +3,8 @@ id: timoteo
 name: Timoteo
 names:
 - name: Timoteo
+  zh:
+    name: '提摩太'
 summary: Hijo de madre judía y padre griego, al parecer de Listra. Se unió a Pablo en el segundo viaje, entre finales de 49
   y principios de 50. Hacia 61-65 fue superintendente en Éfeso, donde al parecer recibió sus dos cartas.
 reason: Perspicacia «Timoteo» da su familia y fecha su encuentro con Pablo en Listra (Hch 16:1-3). La nota de estudio de 1Ti
@@ -44,25 +46,39 @@ links:
 - title: 'Perspicacia: «Timoteo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Timoteo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提摩太”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E6%91%A9%E5%A4%AA/'
 - title: Hechos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/16/
   type: bible
+  zh:
+    title: '使徒行传 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/16/'
 perspicacia: '1200004416'
 history:
 - date: '2026-10-13'
   change: El resumen añade su servicio en Éfeso hacia 61-64, que da la nota de estudio de 1Ti 1:3.
   source: 1-timoteo-1
+  zh:
+    change: '摘要补充他在以弗所约61–64年的服侍，来自提前1:3的学习注释。'
 - date: '2026-10-13'
   change: La razón nombra la nota de 1Ti 1:3, de donde sale lo nuevo del resumen.
   source: 1-timoteo-1
+  zh:
+    change: 'reason 提到提前1:3的注释，摘要新增内容就出自那里。'
 - date: '2026-10-13'
   change: 'timoteo/accompanies/pablo lleva la palabra fellow_worker: Ro 16:21 lo llama colaborador de Pablo, como se hizo
     con Epafrodito y Clemente. Lo pedía entre-libros para 1 Timoteo.'
   source: romanos-16
+  zh:
+    change: 'timoteo/accompanies/pablo 带有 fellow_worker：罗16:21称他为保罗的同工，和以巴弗提、革利免一样。这是为提摩太前书跨书卷核对时要求的。'
 - date: '2026-10-15'
   change: 'El cargo elder cita también 1 Timoteo 1: la nota de 1Ti 1:3 lo llama superintendente en Éfeso, y Perspicacia
     «Anciano» da superintendente y anciano por la misma función.'
   source: 1-timoteo-1
+  zh:
+    change: '长老职务也引用提摩太前书第1章：提前1:3的注释称他在以弗所任监督，《洞悉圣经》“长老”说监督和长老是同一职务。'
 checked_on: '2026-10-15'
 status: verified
 relations:
@@ -76,6 +92,8 @@ relations:
   reason: Perspicacia «Loida» y la nota de 2Ti 1:5 dicen que, al parecer, la familia vivía en Listra (Hch 16:1, 2).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“罗以”和提后1:5的注释说，他们一家看来住在路司得（徒16:1、2）。'
 - type: accompanies
   person: pablo
   word: fellow_worker
@@ -117,6 +135,8 @@ relations:
     trabajaron juntos muchos años. La Tabla de los libros fecha 2 Timoteo hacia 65.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '他在路司得加入，和保罗一起旅行；罗16:21称他为同工。《作彻底的见证》（第15章，第18段）说他们一起工作多年。圣经卷目把提摩太后书定在约65年。'
 - type: accompanies
   person: erasto-colaborador-de-pablo
   date:
@@ -136,6 +156,8 @@ relations:
     3, párr. 26).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '保罗派他们一起从亚细亚去马其顿（徒19:22）。在保罗离开以弗所前不久，55年初（研究3，第26段）。'
 - type: kin
   person: eunice
   word: mother
@@ -148,6 +170,8 @@ relations:
   reason: Hch 16:1 lo hace hijo de una judía creyente y de un griego; 2Ti 1:5 da el nombre de ella, Eunice.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒16:1说他是一位信主的犹太妇人和一位希腊人的儿子；提后1:5给出他母亲的名字，友尼基。'
 - type: lived_in
   place: roma
   date:
@@ -158,6 +182,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 60-61 e.c. (con Pablo en su primer encierro)
+    zh:
+      text: '约公元60–61年（与保罗一起在他第一次被囚期间）'
   inferred: true
   sources:
   - it-timoteo
@@ -169,6 +195,8 @@ relations:
     saludo de Filipenses, Colosenses y Filemón.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“提摩太”第5段和腓1:1的学习注释：他在罗马和保罗在一起，保罗在腓立比书、歌罗西书和腓利门书的问候中提到他。'
 - type: kin
   person: loida
   word: grandmother
@@ -179,6 +207,8 @@ relations:
   reason: '2Ti 1:5: Pablo recuerda la fe de Loida, la abuela de Timoteo, y la de su madre Eunice.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '提后1:5：保罗记起提摩太祖母罗以的信心，和他母亲友尼基的信心。'
 - type: lived_in
   place: efeso
   date:
@@ -189,6 +219,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 61-65 e.c. (al cuidado de la congregación por encargo de Pablo)
+    zh:
+      text: '约公元61–65年（受保罗委托照管会众）'
   inferred: false
   sources:
   - it-timoteo
@@ -203,6 +235,8 @@ relations:
     4:19, 22 lo siguen viendo en Éfeso al escribirse la última carta, hacia el 65.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '提前1:3：保罗请他留在以弗所；《洞悉圣经》“提摩太”第6段把他放在那里约61–64年。提后2:14、23和4:19、22的注释在写最后一封信时（约65年）仍认为他在以弗所。'
 - type: holds_office
   office: elder
   inferred: true
@@ -214,3 +248,11 @@ relations:
     son la misma función. La nota de estudio de 1Ti 1:3 lo pone de superintendente en Éfeso.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“长老”说，他虽然年轻，却被承认为长老（提前4:12），长老和监督是同一职务。提前1:3的学习注释说他在以弗所任监督。'
+zh:
+  name: '提摩太'
+  summary: '犹太母亲和希腊父亲的儿子，看来生于路司得。在第二次旅程中加入保罗，约在49年底到50年初。约在61–65年任以弗所的监督，在那里看来收到他的两封书信。'
+  reason: '《洞悉圣经》“提摩太”给出他的家庭，并把他和保罗在路司得的相遇定在（徒16:1-3）。提前1:3的学习注释说他在以弗所任监督。'
+  checked_on: '2026-11-25'
+  status: pending

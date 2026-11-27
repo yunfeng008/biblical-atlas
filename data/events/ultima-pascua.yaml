@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元33年尼散月14日'
 places:
 - jerusalen
 people:
@@ -39,3 +41,11 @@ narrative_order:
 search: Celebra la Pascua con los apóstoles
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '和使徒一起过逾越节'
+  summary: '尼散月14日一开始，耶稣和使徒一起过逾越节，告诉他们自己多么想在受苦之前和他们一起吃这顿饭。'
+  reason: '附录A7-G的表格给出了日期和地点。《洞悉圣经》“耶稣基督”（第43段）把他受难的逾越节定在尼散月14日；附录B12-B。'
+  search: '和使徒一起过逾越节'
+  checked_on: '2026-11-25'
+  status: pending

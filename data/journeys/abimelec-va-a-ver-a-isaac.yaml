@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1843 y 1818 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Esaú se case)'
+  zh:
+    text: '公元前1843年到1818年之间（叙事时间：亚伯拉罕死后、以扫结婚之前）'
 companions:
 - ahuzat
 - ficol-de-tiempos-de-isaac
@@ -38,6 +40,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1843 y 1818 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Esaú se case)'
+    zh:
+      text: '公元前1843年到1818年之间（叙事时间：亚伯拉罕死后、以扫结婚之前）'
   note: Salida. Sin punto en el mapa.
   reason: 'Gé 26:26: Abimélec sale de Guerar, su ciudad, para ir a ver a Isaac. Fecha del suceso pacto-de-isaac-con-abimelec.'
   sources:
@@ -46,6 +50,9 @@ stops:
   - it-guerar
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '出发站。地图上没有这个点。'
+    reason: '创26:26：亚比米勒离开他的城基拉耳，去见以撒。日期见“以撒与亚比米勒立约”事件。'
 - order: 2
   place: beer-seba
   reference: Gé 26:26-31
@@ -57,6 +64,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1843 y 1818 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Esaú se case)'
+    zh:
+      text: '公元前1843年到1818年之间（叙事时间：亚伯拉罕死后、以扫结婚之前）'
   note: Isaac les reprocha que lo echaran; comen juntos, juran el pacto al amanecer y se van en paz. El texto no nombra adónde
     vuelven.
   reason: Isaac había subido a Beer-Seba (Gé 26:23) y el pozo Sibá da nombre a la ciudad ese mismo día (26:33). Suceso
@@ -67,3 +76,12 @@ stops:
   - it-beer-seba
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '以撒责备他们把他赶走；他们一起吃饭，清晨起誓立约，和平离去。经文没有说他们回哪里去了。'
+    reason: '以撒曾上到别是巴（创26:23），那天因示巴井给城起了名字（创26:33）。“以撒与亚比米勒立约”事件。'
+zh:
+  name: '亚比米勒去见以撒'
+  summary: '基拉耳王带着谋士亚户撒和将军非各，前往以撒居住的别是巴。他看出耶和华祝福以撒，便求与他立约；宴席之后，他们起誓，和平回去。'
+  reason: '创26:26提到出发地基拉耳和同行的人；创26:23和26:33说以撒住在别是巴。日期见“以撒与亚比米勒立约”事件。'
+  checked_on: '2026-11-25'
+  status: pending

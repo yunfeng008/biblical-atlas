@@ -3,6 +3,8 @@ id: tubal-cain
 name: Tubal-Caín
 names:
 - name: Tubal-Caín
+  zh:
+    name: 土八·该隐
 perspicacia: '1200004489'
 summary: Hijo de Lamec y Zilá y medio hermano de Jabal y Jubal. Trabajaba el cobre y el hierro para hacer herramientas, quizás
   como inventor o como el mejor de su oficio.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Tubal-caín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tubal-ca%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“杜巴该隐”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9D%9C%E5%B7%B4%E8%AF%A5%E9%9A%90/
 - title: Génesis 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/4/
   type: bible
+  zh:
+    title: 创世记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/4/
 relations:
 - type: kin
   person: lamec-hijo-de-metusael
@@ -27,6 +35,8 @@ relations:
   reason: 'Gé 4:19, 22: hijo de Lamec y de su esposa Zilá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创4:19、22：拉麦和他的妻子洗拉的儿子。
 - type: kin
   person: zila
   word: mother
@@ -36,6 +46,8 @@ relations:
   reason: 'Gé 4:22: Zilá dio a luz a Tubal-Caín.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创4:22：洗拉生了土八·该隐。
 - type: kin
   person: naama-hija-de-lamec
   word: sister
@@ -45,5 +57,14 @@ relations:
   reason: 'Gé 4:22: Naamá era su hermana.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创4:22：拿玛是他的姐妹。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 土八·该隐
+  reason: 《洞悉圣经》“土八·该隐”；创4:22。
+  summary: 拉麦和洗拉的儿子，雅八和犹八同父异母的兄弟。他打造铜器铁器，可能是发明者，也可能是当时手艺最好的人。
+  checked_on: '2026-11-27'
+  status: pending

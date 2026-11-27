@@ -52,6 +52,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他用亚比亚他带来的以弗得求问耶和华。'
+    reason: '撒上30:1-8：在被洗劫的洗革拉，大卫问耶和华是否要追赶那伙人。日期见“亚玛力人洗劫洗革拉”事件。'
 - order: 2
   place: torrente-de-besor
   reference: 1Sa 30:9, 10
@@ -71,6 +74,9 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '二百人太累了，过不了溪，留了下来。'
+    reason: '撒上30:9、10：他到了比梭溪，带着四百人继续追。日期见“大卫把二百人留在比梭溪旁”事件。'
 - order: 3
   place: negueb
   reference: 1Sa 30:11-20
@@ -92,6 +98,9 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '亚玛力人的营地，经文没有提名字。'
+    reason: '撒上30:11-20没有说战场在哪里；《洞悉圣经》“比梭”条说洗劫的人回南方去，回到他们来自的南地。日期见“大卫击败亚玛力人，夺回俘虏”事件。'
 - order: 4
   place: torrente-de-besor
   reference: 1Sa 30:21-25
@@ -111,6 +120,9 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他也把一部分战利品分给留下来的人。'
+    reason: '撒上30:21：大卫回到那二百人等候的地方。日期见“大卫平分战利品”事件。'
 - order: 5
   place: ziclag
   reference: 1Sa 30:26-31
@@ -130,3 +142,12 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他把夺来的东西分一部分给犹大的长老。'
+    reason: '撒上30:26：大卫回到洗革拉。日期见“大卫把战利品送给犹大的长老”事件。'
+zh:
+  name: '大卫追赶亚玛力人'
+  summary: '洗革拉被烧后，大卫求问耶和华，带着六百人出发。二百个疲乏的人留在比梭溪旁，一个埃及人带他找到洗劫的人，他夺回了一切。回来后，他平分了战利品。'
+  reason: '撒上30:1-26按顺序给出各站；《洞悉圣经》“比梭溪”条和“大卫”条第18段。都在1078年，基利波那年（《洞悉圣经》“约拿单”条第2条）。'
+  checked_on: '2026-11-25'
+  status: pending

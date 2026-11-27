@@ -3,11 +3,19 @@ id: jocneam
 name: Jocneam
 names:
 - name: Jocneam
+  zh:
+    name: '约念'
 - name: Joqneam
   note: Grafía de Perspicacia.
+  zh:
+    name: '约念'
+    note: '《洞悉圣经》的拼写。'
 - name: Tell Qeimun (Tel Yoqneʽam)
   modern: true
   note: Montículo con el que Perspicacia suele identificar hoy la ciudad, al pie del Carmelo y al NO de Meguidó.
+  zh:
+    name: '特尔凯蒙（特尔约念）'
+    note: '《洞悉圣经》今天通常用来认定该城的一个土丘，位于迦密山脚下、米吉多西北。'
 type: city
 lat: 32.664099
 lon: 35.108266
@@ -27,15 +35,34 @@ links:
 - title: 'Perspicacia: «Joqneam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joqneam/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约念”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%BF%B5/'
 - title: Josué 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/12/
   type: bible
+  zh:
+    title: '约书亚记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/12/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: '约书亚记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/'
 checked_on: '2026-09-29'
 status: verified
 coord_note: Punto de OpenBible en Tell Qeimun (Tel Yoqneʽam).
+zh:
+  name: '约念'
+  summary: '迦密山脚、耶斯列谷旁的一座城。约书亚击败了它的王；这城原属西布伦，后来归给米拉利的利未人。'
+  reason: '《洞悉圣经》“约克尼暗”：特尔凯蒙（特尔约克尼暗），在米吉多西北约11公里处；书12:22。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在特尔凯蒙（特尔约克尼暗）的地点。'
+  checked_on: '2026-11-27'
+  status: pending

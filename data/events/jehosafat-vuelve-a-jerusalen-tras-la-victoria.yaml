@@ -9,11 +9,15 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 920 y c. 917 a.e.c. (tiempo narrativo: tras Ramot-Galaad y antes de la alianza con Ocozías de Israel)'
+  zh:
+    text: 约公元前920–约公元前917年（叙事时间：拉末·基列之后，在与以色列王亚哈谢结盟之前）
 narrative_order:
   series: 2-cronicas
   order: 20027
   elapsed:
     reason: '2Cr 20:27: vuelven después de la reunión en Beracá; el texto no dice cuándo.'
+    zh:
+      reason: 代下20:27：他们在比拉迦聚会之后回来；经文没有说什么时候。
 places:
 - jerusalen
 - monte-moria
@@ -33,5 +37,15 @@ links:
 - title: 2 Crónicas 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/20/
   type: bible
+  zh:
+    title: 历代志下 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/20/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 约沙法获胜后带着音乐回耶路撒冷
+  summary: 约沙法率领，犹大人欢欢喜喜地回耶路撒冷，带着竖琴、号和其他弦乐器到耶和华的殿。邻国都敬畏上帝，王国有了平安。
+  reason: 代下20章在从拉末·基列回来之后，在与亚哈谢结盟（20:35）之前。和约沙法出征亚扪和摩押是同一个日期：在亚哈之死和约沙法的船在以旬迦别失事之间（附表A6-A）。
+  checked_on: '2026-11-25'
+  status: pending

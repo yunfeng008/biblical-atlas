@@ -3,8 +3,13 @@ id: janai
 name: Janái
 names:
 - name: Janái
+  zh:
+    name: 雅乃
 - name: Janai
   note: Grafía de Perspicacia.
+  zh:
+    name: 雅乃
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200002318'
 disambiguation: Janái el gadita de Basán (1Cr 5:12); no Janaí, el antepasado de Jesús que nombra Lucas, que Perspicacia trata
   en otro artículo.
@@ -19,6 +24,9 @@ links:
 - title: 'Perspicacia: «Janai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Janai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅乃”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E4%B9%83/
 relations:
 - type: lived_in
   place: basan
@@ -28,6 +36,8 @@ relations:
   reason: '1Cr 5:11, 12: los gaditas vivían en Basán, hasta Salecá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:11、12：迦得人住在巴珊，直到撒迦。
 - type: kin
   person: gad-hijo-de-jacob
   word: ancestor
@@ -37,5 +47,15 @@ relations:
   reason: '1Cr 5:11, 12: está entre los descendientes de Gad.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:11、12：他列在迦得的后裔之中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 住在巴珊的迦得人雅乃（代上5:12）；不是路加提到的耶稣的先祖雅乃，《洞悉圣经》在另一条目里讲他。
+  name: 雅乃
+  reason: 《洞悉圣经》“雅乃”；代上5:12。
+  summary: 住在巴珊的迦得人，在约珥和沙番之后被提到。
+  checked_on: '2026-11-27'
+  status: pending

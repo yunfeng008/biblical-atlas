@@ -3,8 +3,13 @@ id: ittai-hijo-de-ribai
 name: Ittái
 names:
 - name: Ittái
+  zh:
+    name: 以太
 - name: Itái
   note: Así lo llama 1Cr 11:31.
+  zh:
+    name: 以太
+    note: 代上11:31这样称呼他。
 perspicacia: 1200002245#2
 disambiguation: Ittái hijo de Ribái, benjaminita de Guibeá; no Ittái el guitita que acompañó a David al huir de Absalón.
 summary: Benjaminita, hijo de Ribái de Guibeá, y uno de los treinta guerreros de David.
@@ -18,9 +23,15 @@ links:
 - title: 'Perspicacia: «Ittai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ittai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊泰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%B3%B0/
 - title: 'Perspicacia: «Itai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Itai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以泰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%B3%B0/
 relations:
 - type: kin
   person: ribai
@@ -32,6 +43,8 @@ relations:
   reason: '2Sa 23:29: Ittái, hijo de Ribái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:29：以太是利拜的儿子。
 - type: tie
   person: david
   word: master
@@ -42,11 +55,23 @@ relations:
   reason: '2Sa 23:29: uno de los treinta guerreros de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:29：大卫三十勇士之一。
 history:
 - date: '2026-10-12'
   change: «Itai» pasa a «Itái», la grafía de la TNM en 1Cr 11.
   source: 1-cronicas-11
+  zh:
+    change: “Itai”改为“Itái”，即新世界译本在代上11章的拼写。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - ittai-el-guitita
+
+zh:
+  disambiguation: 利拜的儿子以太，基比亚的便雅悯人；不是大卫逃离押沙龙时陪伴他的迦特人以太。
+  name: 以太
+  reason: 《洞悉圣经》“以太”第2条和“以太”；撒下23:29。
+  summary: 便雅悯人，是基比亚人利拜的儿子，是大卫三十勇士之一。
+  checked_on: '2026-11-27'
+  status: pending

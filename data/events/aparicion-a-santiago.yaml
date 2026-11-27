@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Entre el 17 de nisán y el 25 de iyar de 33 e.c.
+  zh:
+    text: '公元33年尼散月17日至以珥月25日之间'
 places: []
 people:
 - jesus
@@ -34,9 +36,22 @@ history:
   change: 'Hch 1:14 no narra la aparición: solo pone a los hermanos de Jesús entre los discípulos que oran. Sale de pasajes
     y sigue en fuentes como apoyo.'
   source: hechos-1
+  zh:
+    change: '徒1:14没有讲述这次显现：只说耶稣的弟弟们在祷告的门徒当中。这节经文从经文段落中去掉，只作为来源保留。'
 - date: '2026-09-29'
   change: 'orden 125 la ponía entre las apariciones del 16 de nisán, aunque su fecha empieza el 17. 1Co 15:6, 7 la pone tras
     la de los 500 (el mandato, 132) y antes de la de todos los apóstoles: 133.'
   source: 1-corintios-15
+  zh:
+    change: '次序125把它放在尼散月16日的显现之间，可是它的日期从17日才开始。林前15:6、7把它放在五百人那次（使命，第132位）之后、全体使徒那次之前：第133位。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '向雅各显现'
+  summary: '保罗说，复活的耶稣先向雅各显现，然后才向全体使徒显现。《洞悉圣经》认为这位雅各是耶稣同母异父的弟弟，他此前还不信耶稣。经文没有说在哪里。'
+  reason: '《洞悉圣经》“雅各”，第4节（第3段），认定这位雅各就是同母异父的弟弟。附录A7-H的表格把林前15:5-7的显现放在尼散月16日之后、升天之前。'
+  search: '耶稣显现 雅各'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '保罗只写了“雅各”：说他是耶稣同母异父的弟弟，这是《洞悉圣经》的看法（“想必是”），不是经文本身的说法。'

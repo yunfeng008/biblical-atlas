@@ -3,8 +3,13 @@ id: beer-lahai-roi
 name: Beer-Lahái-Roí
 names:
 - name: Beer-Lahái-Roí
+  zh:
+    name: '比耳拉哈义'
 - name: Beer-lahai-roí
   note: Grafía de Perspicacia.
+  zh:
+    name: '比耳拉哈义'
+    note: '《洞悉圣经》的拼写。'
 type: well
 lat: null
 lon: null
@@ -26,6 +31,9 @@ candidates:
     dónde estaba Béred.
   coord_source: openbible:a70e842
   coord_url: https://www.openbible.info/geo/ancient/a70e842/beer-lahai-roi
+  zh:
+    name: '隐穆韦利赫'
+    reason: '一个贝都因传统将其定位于隐基德西北约19公里处；《洞悉圣经》认为此说不可确定，因为不知道比列在哪里。'
 summary: Pozo entre Cadés y Béred, en el camino hacia Sur, donde el ángel de Jehová habló a Agar. Su nombre quiere decir,
   posiblemente, pozo del Viviente que me ve.
 reason: Perspicacia «Beer-lahai-roí», párr. 2 y 4; Gé 16:7, 13, 14. Su ubicación es incierta.
@@ -39,8 +47,20 @@ links:
 - title: 'Perspicacia: «Beer-lahai-roí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beer-lahai-ro%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比耳拉哈义”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E7%8F%A5%E6%8B%89%E6%B5%B7%E8%8E%B1/'
 - title: Génesis 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/24/
   type: bible
+  zh:
+    title: '创世记 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/24/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '比耳拉哈义'
+  summary: '位于加低斯与比列之间、通往疏珥路上的水井，耶和华的使者曾在那里对夏甲说话。其名字的意思可能是“看顾我的永活者的井”。'
+  reason: '《洞悉圣经》“比耳拉哈义”第2、4段；创16:7、13、14。其位置不确定。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: samua-de-la-casa-de-bilga
 name: Samúa
 names:
 - name: Samúa
+  zh:
+    name: 沙母亚
 perspicacia: 1200003945#4
 summary: Sacerdote que en días de Joiaquim, sucesor de Jesúa, dirigía la casa paterna de Bilgá.
 reason: Perspicacia «Samúa», núm. 4; Ne 12:12, 18.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Samúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sam%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙慕亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E6%85%95%E4%BA%9A/
 relations:
 - type: kin
   person: bilga-sacerdote-de-zorobabel
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 12:12-21: Samúa encabezaba la casa paterna que llevaba el nombre de este sacerdote.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12-21：沙母亚率领以这位祭司命名的父家。
 - type: holds_office
   office: priest
   inferred: false
@@ -31,6 +38,8 @@ relations:
   reason: 'Ne 12:12: los jefes de las casas paternas de días de Joiaquim eran sacerdotes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12：约雅金时代各父家的首领都是祭司。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -39,3 +48,11 @@ distinct_from:
 - semaya-hijo-de-galal
 disambiguation: 'Samúa núm. 4 de Perspicacia: el cabeza de la casa de Bilgá (Ne 12:18); no los demás Samúa que registra Perspicacia
   «Samúa».'
+
+zh:
+  disambiguation: 《洞悉圣经》“沙母亚”第4条：璧迦家的首领（尼12:18）；不是《洞悉圣经》“沙母亚”记载的其他沙母亚。
+  name: 沙母亚
+  reason: 《洞悉圣经》“沙母亚”第4条；尼12:12、18。
+  summary: 祭司，在约雅金（耶书亚的继承人）时代率领璧迦父家。
+  checked_on: '2026-11-27'
+  status: pending

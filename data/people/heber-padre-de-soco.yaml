@@ -3,6 +3,8 @@ id: heber-padre-de-soco
 name: Héber
 names:
 - name: Héber
+  zh:
+    name: 希伯
 perspicacia: 1200001950#3
 disambiguation: Héber padre de Socó, de Judá (núm. 3 de Perspicacia); no el quenita esposo de Jael ni el nieto de Aser.
 summary: 'Hombre de Judá, padre de Socó: quizá tuvo un descendiente con ese nombre o fundó la ciudad de Socó.'
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Héber»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/H%C3%A9ber/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%88%AB/
 relations: []
 distinct_from:
 - heber-hijo-de-berias
@@ -22,3 +27,11 @@ distinct_from:
 - heber-descendiente-de-elpaal
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 梭哥的父亲希伯，属犹大（《洞悉圣经》第3条）；不是基尼人雅亿的丈夫，也不是亚设的孙子。
+  name: 希伯
+  reason: 《洞悉圣经》“希伯”；代上4:18。
+  summary: 犹大人，梭哥的父亲：也许他有一个名叫梭哥的后裔，或创建了梭哥城。
+  checked_on: '2026-11-27'
+  status: pending

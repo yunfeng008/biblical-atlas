@@ -3,6 +3,8 @@ id: caleb-hijo-de-jefune
 name: Caleb
 names:
 - name: Caleb
+  zh:
+    name: 迦勒
 disambiguation: Caleb hijo de Jefuné, compañero de Josué entre los espías; no Caleb hijo de Hezrón.
 summary: Quenizita de la tribu de Judá y tío de Otniel. A los 40 años fue uno de los doce espías y, con Josué, animó a entrar
   en Canaán. Recibió Hebrón como herencia.
@@ -31,9 +33,15 @@ links:
 - title: 'Perspicacia: «Caleb»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Caleb/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%8B%92/
 - title: Josué 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/14/
   type: bible
+  zh:
+    title: 约书亚记 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/14/
 relations:
 - type: accompanies
   person: josue-hijo-de-nun
@@ -48,6 +56,8 @@ relations:
   checked_on: '2026-09-29'
   word: companion
   status: verified
+  zh:
+    reason: 《洞悉圣经》“迦勒”第3段：十二个探子中只有他和约书亚带回了有利的报告（民14:6—9）。
 - type: lived_in
   place: hebron
   inferred: false
@@ -59,6 +69,8 @@ relations:
   reason: 'Jos 14:13, 14: Josué le dio Hebrón como herencia; Perspicacia «Caleb», párr. 4.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书14:13、14：约书亚把希伯仑给他作产业；《洞悉圣经》“迦勒”第4段。
 - type: kin
   person: jefune-padre-de-caleb
   word: father
@@ -80,6 +92,8 @@ relations:
   reason: Nú 13:6 y 14:6, 30, 38 lo llaman Caleb hijo de Jefuné.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 民13:6和14:6、30、38称他为耶孚尼的儿子迦勒。
 perspicacia: 1200000863#2
 date:
   from: -1511
@@ -89,18 +103,34 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1512 y c. 1450 a.e.c. (tiempo narrativo: de su misión de espía a la toma de Hebrón y de Debir)'
+  zh:
+    text: 在公元前1512年到约公元前1450年之间（叙事时间：从作探子到夺取希伯仑和底璧）
 history:
 - date: '2026-09-29'
   change: Se añade su fecha de actividad, de 1512 a 1467 a.e.c., con Jos 14:7, 10 y el estudio 3.
   source: josue-14
+  zh:
+    change: 补充他的活动日期，从公元前1512年到1467年，依据书14:7、10和研究3。
 - date: '2026-09-29'
   change: 'Jos 15:13-19 lo muestra echando a los anaquim y casando a Acsá después de 1467 a.e.c.: el rango llega hasta c.
     1450 (tabla de libros).'
   source: josue-15
+  zh:
+    change: 书15:13—19显示他在1467年后赶走亚衲族人、嫁押撒：范围到约1450年（书卷表）。
 - date: '2026-09-29'
   change: La razón explica el nuevo final del rango, con Jos 15:13-19 y la tabla de libros.
   source: josue-15
+  zh:
+    change: 原因解释范围新的终点，依据书15:13—19和书卷表。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - caleb-hijo-de-hezron
+
+zh:
+  disambiguation: 耶孚尼的儿子迦勒，探子中约书亚的同伴；不是希斯仑的儿子迦勒。
+  name: 迦勒
+  reason: 《洞悉圣经》“迦勒”第2条第3、4段；民13:6、30；书14:6—15；15:13—19。1512年作探子（《洞悉圣经》“探子”）；1467年后夺取希伯仑、嫁押撒（研究3），约1450年前（书卷表）。
+  summary: 犹大支派的基尼洗人，俄陀聂的叔叔。40岁时他是十二个探子之一，和约书亚一起鼓励百姓进入迦南。他得了希伯仑作产业。
+  checked_on: '2026-11-27'
+  status: pending

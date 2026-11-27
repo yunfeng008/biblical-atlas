@@ -3,6 +3,8 @@ id: elisafat
 name: Elisafat
 names:
 - name: Elisafat
+  zh:
+    name: 以利沙法
 perspicacia: '1200001319'
 date:
   from: -897
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 898 a.e.c.
+  zh:
+    text: 公元前898年
 summary: Hijo de Zicrí y uno de los cinco jefes de cien que pactaron con Jehoiadá. Recorrieron Judá para reunir a los levitas
   y a los jefes de familia, y apoyaron la coronación de Jehoás.
 reason: Perspicacia «Elisafat»; 2Cr 23:1, 2. Año de la coronación de Jehoás, 898 a.e.c., según el estudio 3.
@@ -23,6 +27,9 @@ links:
 - title: 'Perspicacia: «Elisafat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elisafat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利沙法”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%B2%99%E6%B3%95/
 relations:
 - type: kin
   person: zicri-padre-de-elisafat
@@ -34,5 +41,14 @@ relations:
   reason: 2Cr 23:1 lo llama Elisafat hijo de Zicrí.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下23:1说他是以利沙法、细基利的儿子。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 以利沙法
+  reason: 《洞悉圣经》“以利沙法”；代下23:1、2。约阿施登基的年份是公元前898年，按研究3。
+  summary: 细基利的儿子，是和耶何耶大立约的五位百夫长之一。他们走遍犹大，把利未人和各家族的首领召集起来，支持约阿施登基。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: salai-familia-sacerdotal
 name: Salái
 names:
 - name: Salái
+  zh:
+    name: '撒莱'
 - name: Salai
   note: Grafía del título de Perspicacia.
+  zh:
+    name: '撒来'
+    note: '《洞悉圣经》标题的拼写。'
 perspicacia: 1200003802#2
 summary: Casa paterna de sacerdotes de días de Joiaquim, encabezada por Calái. Probablemente es el Salú de Ne 12:7.
 reason: Perspicacia «Salai», núm. 2; Ne 12:12, 20.
@@ -15,6 +20,9 @@ links:
 - title: 'Perspicacia: «Salai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙莱”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E6%9D%A5/'
 relations:
 - type: holds_office
   office: priest
@@ -24,6 +32,8 @@ relations:
   reason: 'Ne 12:12: su casa paterna era de sacerdotes; quien la encabezaba en días de Joiaquim era sacerdote.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '尼12:12：他的父家是祭司；在约雅敬时期作首领的是祭司。'
 - type: same_as
   person: salu-sacerdote-de-zorobabel
   certainty: probable
@@ -34,9 +44,18 @@ relations:
   reason: 'Perspicacia «Salai», núm. 2: Ne 12:7 probablemente da este mismo nombre como Salú.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“撒莱”第2项：尼12:7很可能把这个名字写作撒路。'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - salai-benjaminita
 disambiguation: 'Salái núm. 2 de Perspicacia: la casa sacerdotal de Ne 12:20; no los demás Salái que registra Perspicacia
   «Salai».'
+zh:
+  name: '撒莱'
+  disambiguation: '《洞悉圣经》撒莱第2项：尼12:20的祭司家族；不是《洞悉圣经》“撒莱”所载的其他撒莱。'
+  summary: '约雅敬时期祭司的父家，由迦莱作首领。很可能就是尼12:7的撒路。'
+  reason: '《洞悉圣经》“撒莱”第2项；尼12:12、20。'
+  checked_on: '2026-11-27'
+  status: pending

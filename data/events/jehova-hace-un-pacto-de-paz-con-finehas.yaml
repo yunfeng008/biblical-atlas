@@ -11,6 +11,9 @@ date:
   text: 'c. 1473 a.e.c. (tiempo narrativo: en las llanuras de Moab, tras vencer a Sehón y a Og)'
   note: 'Límites: la victoria sobre Og, hacia 1473 a.e.c. (Perspicacia «Basán», párr. 5), y el final de Números en las llanuras
     de Moab, en 1473 (estudio 3), antes de los discursos de Dt 1:3.'
+  zh:
+    text: '约公元前1473年（叙事时间：在摩押平原，战胜西宏和噩之后）'
+    note: '界限：战胜噩，约公元前1473年（《洞悉圣经》“巴珊”第5段）；民数记在摩押平原结束，公元前1473年（研究3），在申1:3的讲话之前。'
 narrative_order:
   series: numeros
   order: 25010
@@ -35,5 +38,15 @@ links:
 - title: Números 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/25/
   type: bible
+  zh:
+    title: '民数记 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/25/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华与非尼哈立和平之约'
+  summary: '耶和华告诉摩西，非尼哈因为不容忍以色列中有与上帝为敌的人，平息了他的怒气。因此他与非尼哈立约，祭司的职分要永远留在他的后代当中。'
+  reason: '民25:10-13；《洞悉圣经》“非尼哈”第1条。在毗珥的瘟疫之后。日期：战胜噩之后，约公元前1473年（《洞悉圣经》“巴珊”）；民数记在公元前1473年结束之前（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

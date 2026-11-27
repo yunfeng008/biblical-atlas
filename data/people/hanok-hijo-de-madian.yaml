@@ -3,6 +3,8 @@ id: hanok-hijo-de-madian
 name: Hanok
 names:
 - name: Hanok
+  zh:
+    name: 哈诺
 perspicacia: 1200001864#1
 disambiguation: Hanok hijo de Madián; no Hanok hijo de Rubén.
 summary: Hijo de Madián, uno de los nietos de Abrahán y Queturá.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Hanok»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hanok/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈诺”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%AF%BA/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: madian
@@ -30,7 +38,17 @@ relations:
   reason: Gé 25:4.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:4。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - hanok-hijo-de-ruben
+
+zh:
+  disambiguation: 米甸的儿子哈诺；不是流便的儿子哈诺。
+  name: 哈诺
+  reason: 《洞悉圣经》“哈诺”第1条；创25:4。
+  summary: 米甸的儿子，是亚伯拉罕和基土拉的孙子之一。
+  checked_on: '2026-11-27'
+  status: pending

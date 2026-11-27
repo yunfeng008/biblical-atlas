@@ -12,6 +12,8 @@ date:
   detail:
     month: iyar
     day: 25
+  zh:
+    text: '公元33年以珥月25日'
 places:
 - monte-de-los-olivos
 - betania
@@ -63,21 +65,40 @@ links:
 - title: 'Perspicacia: «Ascensión»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ascensi%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“升天”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8D%87%E5%A4%A9/'
 search: Ascensión de Jesús
 history:
 - date: '2026-09-29'
   change: Hch 1:13 nombra a Bartolomé entre los once; sale natanael, que tiene ficha aparte con mismo_que pendiente.
   source: mateo-10
+  zh:
+    change: '徒1:13在十一位使徒中点名巴多罗买；拿但业去掉，他另有单独档案，同为一人的判定待定。'
 - date: '2026-09-29'
   change: orden 126 pasa a 131, tras las apariciones renumeradas (125-130).
   source: tnm-a7-h
+  zh:
+    change: '次序126改为131，排在重新编号的显现（125-130）之后。'
 - date: '2026-09-29'
   change: orden 131 pasa a 133, tras las tres apariciones que siguen al 16 de nisán, ahora numeradas 130-132 en el orden de
     Jn 21:14 y de jy, cap. 135-137.
   source: juan-21
+  zh:
+    change: '次序131改为133，排在尼散月16日之后的三次显现之后，现在按约21:14的次序和《耶稣》一书第135-137章编号为130-132。'
 - date: '2026-09-29'
   change: orden 133 pasa a 134 para dejar sitio a la aparición a Santiago, que 1Co 15:7 pone tras la de los 500 y antes de
     la de todos los apóstoles.
   source: 1-corintios-15
+  zh:
+    change: '次序133改为134，给向雅各显现留出位置，林前15:7把它放在五百人那次之后、全体使徒那次之前。'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶稣升天'
+  summary: '复活后四十天，耶稣带着使徒来到橄榄山，靠近伯大尼。门徒注视的时候，他上升了，一朵云把他遮住，看不见了。'
+  reason: '附录A7-H的表格给出了日期和地点；研究3也是同一天。《洞悉圣经》“升天”（第1-4段）和“伯大尼”（第6段）。徒1:13点名了看见他升天的十一位使徒。'
+  search: '耶稣升天'
+  checked_on: '2026-11-25'
+  status: pending

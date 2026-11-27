@@ -3,6 +3,8 @@ id: meteg-ama
 name: Meteg-Amá
 names:
 - name: Meteg-Amá
+  zh:
+    name: 米特亚玛
 type: city
 lat: null
 lon: null
@@ -25,6 +27,9 @@ candidates:
   coord_source: openbible:a0a52ec
   coord_url: https://www.openbible.info/geo/ancient/a0a52ec/metheg-ammah
   checked_on: '2026-09-29'
+  zh:
+    name: 迦特，代上18:1的平行记载在那里提到了迦特
+    reason: 《洞悉圣经》认为这个名字可能用比喻指一个主要的非利士城市，历代志说的是迦特。OpenBible 给这个认定的点，就是迦特的点。
 summary: 'Lugar que David arrebató a los filisteos. Ningún sitio conocido lleva ese nombre: quizá sea una manera figurada
   de llamar a una ciudad filistea principal. Crónicas habla de Gat y sus pueblos.'
 reason: 'Perspicacia «Meteg-amá»; 2Sa 8:1; 1Cr 18:1. No tomamos el punto: Perspicacia no la identifica.'
@@ -36,8 +41,20 @@ links:
 - title: 'Perspicacia: «Meteg-amá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meteg-am%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米特亚玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%89%B9%E4%BA%9A%E7%8E%9B/
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: 撒母耳记下 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 米特亚玛
+  reason: 《洞悉圣经》“米特亚玛”；撒下8:1；代上18:1。我们不取这个点：《洞悉圣经》没有认定它。
+  summary: 大卫从非利士人手里夺来的地方。没有已知的地方叫这个名字：也许是用比喻的方式称呼一个主要的非利士城市。历代志讲的是迦特和它的村子。
+  checked_on: '2026-11-25'
+  status: pending

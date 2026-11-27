@@ -3,13 +3,21 @@ id: adulam
 name: Adulam
 names:
 - name: Adulam
+  zh:
+    name: '亚杜兰'
 - name: Tell esh-Sheikh Madhkur (Horvat ʽAdullam)
   modern: true
   note: Sitio con el que Perspicacia relaciona la ciudad, unos 26 km al OSO de Jerusalén.
+  zh:
+    name: '特尔谢赫马德库尔（霍尔瓦特亚杜兰）'
+    note: '《洞悉圣经》与该城关联的遗址，位于耶路撒冷西南西约26公里。'
 parts:
 - name: Cueva de Adulam
   near: true
   note: Cueva cercana a la ciudad donde David se refugió de Saúl y reunió a unos 400 hombres (Perspicacia «Adulam» y «Cueva»).
+  zh:
+    name: '亚杜兰洞'
+    note: '城附近的洞穴，大卫躲避扫罗并聚集约400人之处（《洞悉圣经》“亚杜兰”和“洞穴”）。'
 type: city
 lat: 31.651667
 lon: 35.001667
@@ -38,9 +46,20 @@ links:
 - title: 'Perspicacia: «Adulam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adulam/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚杜兰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%9D%9C%E5%85%B0/'
 history:
 - date: '2026-09-29'
   change: Perspicacia «Adulam», párr. 3, identifica con este lugar el refugio al que baja David en 2Sa 5:17.
   source: 2-samuel-5
+  zh:
+    change: '《洞悉圣经》“亚杜兰”第3段认定，撒下5:17中大卫下到的避难所就是此地。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '亚杜兰'
+  summary: '犹大示非拉的一座城，位于伯利恒和拉吉之间。犹大的朋友希拉来自那里。数世纪后大卫藏在该地区的一个洞穴里，后来作王时以此作为对抗非利士人的基地。'
+  reason: '《洞悉圣经》“亚杜兰”，第1至3段：特尔谢赫马德库尔，耶路撒冷西南西约26公里；创38:1、12。OpenBible坐标：仅取该点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,10 +3,18 @@ id: simea-hijo-de-miclot
 name: Simeá
 names:
 - name: Simeá
+  zh:
+    name: 示米亚
 - name: Simeah
   note: Otra grafía, según la nota de 1Cr 8:32; es el título de su artículo en Perspicacia.
+  zh:
+    name: Simeah
+    note: 按代上8:32注释的另一种写法；这是《洞悉圣经》里他的文章标题。
 - name: Simeam
   note: Así lo llama 1Cr 9:38; Perspicacia «Simeam» lo identifica con el Simeah de la lista paralela.
+  zh:
+    name: Simeam
+    note: 代上9:38这样称呼他；《洞悉圣经》“示米暗”认为他就是平行名单里的示米亚。
 perspicacia: 1200004043#1
 disambiguation: Simeá hijo de Miclot, benjamita; no Simeá (Samá), hermano de David, ni Simeá (Samúa), hijo de David, ni los
   levitas de ese nombre.
@@ -26,6 +34,9 @@ links:
 - title: 'Perspicacia: «Simeah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Simeah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示米亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%B1%B3%E4%BA%9A/
 relations:
 - type: kin
   person: miclot-padre-de-simea
@@ -37,6 +48,8 @@ relations:
   reason: '1Cr 8:32: Miclot fue padre de Simeá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:32：米基罗生了示米亚。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -47,5 +60,15 @@ relations:
   reason: '1Cr 8:32: vivía en Jerusalén con sus parientes.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:32：他和亲属一起住在耶路撒冷。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 米基罗的儿子示米亚，便雅悯人；不是大卫的兄弟示米亚（撒玛），也不是大卫的儿子示米亚（沙母亚），也不是同名的利未人。
+  name: 示米亚
+  reason: 《洞悉圣经》“示米亚”第1条；代上8:32。
+  summary: 便雅悯人，米基罗的儿子，出自基遍的耶利家。代上9:38称他为示米暗。
+  checked_on: '2026-11-27'
+  status: pending

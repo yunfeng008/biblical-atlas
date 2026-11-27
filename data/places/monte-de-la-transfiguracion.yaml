@@ -3,10 +3,18 @@ id: monte-de-la-transfiguracion
 name: Monte de la transfiguración
 names:
 - name: Monte de la transfiguración
+  zh:
+    name: '变像山'
 - name: Montaña alta
   note: Así la describen Mt 17:1 y Mr 9:2, sin darle nombre.
+  zh:
+    name: '高山'
+    note: '太17:1和可9:2这样描述它，没有给它起名字。'
 - name: Santa montaña
   note: Así la llama Pedro en 2Pe 1:18 al recordar la transfiguración.
+  zh:
+    name: '圣山'
+    note: '彼得在彼后1:18回忆改变形像时这样称呼它。'
 type: mountain
 lat: null
 lon: null
@@ -32,6 +40,10 @@ candidates:
   note: 'Centro: punto del monte Hermón en OpenBible. Radio nuestro.'
   coord_source: openbible:a341fe8
   coord_url: https://www.openbible.info/geo/ancient/a341fe8/mount-hermon
+  zh:
+    name: '黑门山的山麓'
+    reason: '离耶稣不久前所在的腓立比的凯撒里亚约25公里，高2814米。《洞悉圣经》、太17:1的学习注释和《效法他们的信心》都认为有可能。'
+    note: '中心：OpenBible 中黑门山的点。半径是我们定的。'
 - name: Monte Tabor
   geometry:
     type: point
@@ -46,6 +58,9 @@ candidates:
     lo ve improbable (Transfiguración, párr. 3; Tabor, párr. 7).
   coord_source: openbible:acd63ee
   coord_url: https://www.openbible.info/geo/ancient/acd63ee/mount-tabor
+  zh:
+    name: '他泊山'
+    reason: '从公元4世纪起的传统，但离腓立比的凯撒里亚约70公里，山顶还有一座城。《洞悉圣经》认为不太可能（“改变形貌”第3段；“他泊”第7段）。'
 summary: Montaña donde Pedro, Santiago y Juan vieron a Jesús transfigurado, al parecer de noche, después de la Pascua del
   32 e.c. La Biblia no la nombra; lo más probable es un saliente del Hermón.
 reason: Perspicacia «Transfiguración» (párr. 2-5), «Hermón» (párr. 8) y «Tabor» (párr. 7); nota de estudio de Mt 17:1; libro
@@ -63,11 +78,26 @@ links:
 - title: 'Perspicacia: «Transfiguración»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Transfiguraci%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“改变形貌”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%94%B9%E5%8F%98%E5%BD%A2%E8%B2%8C/'
 - title: 'Perspicacia: «Hermón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Herm%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“黑门山”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BB%91%E9%97%A8%E5%B1%B1/'
 - title: Mateo 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/17/
   type: bible
+  zh:
+    title: '马太福音 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/17/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '变像山'
+  summary: '彼得、雅各和约翰看见耶稣改变形像的山，似乎是在夜里，在32年的逾越节之后。圣经没有给它起名字；最可能的是黑门山的一条山脊。'
+  reason: '《洞悉圣经》“改变形貌”（第2–5段）、“黑门山”（第8段）和“他泊”（第7段）；太17:1的学习注释；《耶稣》第60章（第6、7段）。'
+  checked_on: '2026-11-25'
+  status: pending

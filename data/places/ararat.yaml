@@ -3,12 +3,23 @@ id: ararat
 name: Ararat
 names:
 - name: Ararat
+  zh:
+    name: '亚拉腊'
 - name: Montañas de Ararat
   note: Donde se detuvo el arca (Gé 8:4).
+  zh:
+    name: '亚拉腊群山'
+    note: '方舟停下的地方（创8:4）。'
 - name: Tierra de Ararat
   note: Adonde huyeron los hijos de Senaquerib (2Re 19:37).
+  zh:
+    name: '亚拉腊地'
+    note: '西拿基立的儿子们逃往之地（王下19:37）。'
 - name: Urartu
   note: Nombre que le dan inscripciones de reyes asirios de los siglos IX-VIII a.e.c.
+  zh:
+    name: '乌拉尔图'
+    note: '公元前9至8世纪亚述君王铭文中所用的名称。'
 type: region
 lat: null
 lon: null
@@ -32,6 +43,10 @@ candidates:
   note: 'Centro: punto de OpenBible para Urartu, que cae sobre el monte Ararat. El radio de 250 km es nuestro.'
   coord_source: openbible:ab89be9
   coord_url: https://www.openbible.info/geo/ancient/ab89be9/ararat
+  zh:
+    name: '凡湖山区（乌拉尔图）'
+    reason: '《洞悉圣经》根据亚述铭文和耶利米书推断，亚拉腊地位于凡湖山区，在底格里斯河源头与高加索之间（第4段）。'
+    note: '中心：OpenBible为乌拉尔图所设的点，落在亚拉腊山上。250公里半径是我们设定的。'
 - name: Monte Ararat (Agri Dagi)
   geometry:
     type: point
@@ -46,6 +61,9 @@ candidates:
     m (párr. 5).
   coord_source: openbible:ab89be9
   coord_url: https://www.openbible.info/geo/ancient/ab89be9/ararat
+  zh:
+    name: '亚拉腊山（阿格里山）'
+    reason: '创8:4说的是群山，而非某一山峰。传统将方舟置于该地区最高的山上，海拔约5,165米（第5段）。'
 summary: Cadena de montañas y región al norte de Asiria donde se posó el arca después del Diluvio. La Biblia habla de montañas
   en plural; la tradición elige el monte más alto.
 reason: Perspicacia «Ararat» (párr. 3-5), Gé 8:4, 2Re 19:37 y Jer 51:27.
@@ -60,8 +78,20 @@ links:
 - title: 'Perspicacia: «Ararat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ararat/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚拉腊”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%89%E8%85%8A/'
 - title: Génesis 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/8/
   type: bible
+  zh:
+    title: '创世记 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/8/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '亚拉腊'
+  summary: '亚述以北的山脉和地区，洪水后方舟停于此。圣经用复数说“群山”；传统选择最高的山峰。'
+  reason: '《洞悉圣经》“亚拉腊”（第3-5段），创8:4、王下19:37和耶51:27。'
+  checked_on: '2026-11-25'
+  status: pending

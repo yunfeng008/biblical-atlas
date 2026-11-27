@@ -3,6 +3,8 @@ id: semaya-jefe-de-la-casa-de-elizafan
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#3
 disambiguation: El jefe de la casa de Elizafán en tiempos de David; no Semaya el profeta de los días de Rehoboam (Perspicacia
   «Semaya», núm. 6).
@@ -43,6 +45,9 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 relations:
 - type: kin
   person: elizafan-hijo-de-uziel
@@ -54,5 +59,15 @@ relations:
   reason: 1Cr 15:8 lo pone al frente de los descendientes de Elizafán; Perspicacia «Elizafán», núm. 1, cita este versículo.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上15:8说他率领以利撒番的子孙；《洞悉圣经》“以利撒番”第1条引用了这节经文。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 大卫时代以利撒番家的首领；不是罗波安时代的先知示玛雅（《洞悉圣经》“示玛雅”第6条）。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第3条；代上15:8、11-14。
+  summary: 大卫时代以利撒番家的利未人首领。他分别为圣，和二百个兄弟一起参加了把约柜抬上耶路撒冷的队伍。
+  checked_on: '2026-11-27'
+  status: pending

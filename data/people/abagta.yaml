@@ -3,6 +3,8 @@ id: abagta
 name: Abagtá
 names:
 - name: Abagtá
+  zh:
+    name: 亚拔他
 perspicacia: '1200000008'
 summary: 'Uno de los siete funcionarios que servían a Asuero en el palacio de Susa. Para Perspicacia quizá no eran eunucos
   de verdad: la palabra hebrea significa ante todo oficial de la corte.'
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Abagtá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abagt%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚拔他”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%94%E4%BB%96/
 relations:
 - type: tie
   person: jerjes-i
@@ -25,5 +30,14 @@ relations:
   reason: 'Est 1:10: uno de los siete funcionarios de la corte que servían en persona al rey Asuero.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:10：亲自服侍亚哈随鲁王的七个朝廷臣仆之一。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 亚拔他
+  reason: 《洞悉圣经》“亚拔他”；斯1:10。
+  summary: 在书珊王宫服侍亚哈随鲁王的七个臣仆之一。《洞悉圣经》认为他们未必真是太监：希伯来语原词首先指朝廷官员。
+  checked_on: '2026-11-27'
+  status: pending

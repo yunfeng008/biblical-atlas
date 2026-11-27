@@ -32,13 +32,28 @@ links:
 - title: 2 Reyes 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/23/
   type: bible
+  zh:
+    title: 列王纪下 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/23/
 - title: 'Perspicacia: «Josías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jos%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约西亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E8%A5%BF%E4%BA%9A/
 history:
 - date: '2026-10-13'
   change: 2Cr 34:30 nombra a los levitas entre los que oyeron la lectura; 2Re 23:2 nombra a los profetas. El resumen recoge
     los dos.
   source: 2-cronicas-34
+  zh:
+    change: 代下34:30提到利未人在听读的人之中；王下23:2提到先知。摘要把两处都收进来了。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 约西亚宣读约书，与耶和华重新立约
+  summary: 约西亚把长老、祭司、利未人、先知和百姓聚集在耶和华的殿里，给他们读找到的书，站在柱子旁边，承诺遵行书上的话。百姓都支持他。
+  reason: 《洞悉圣经》“约西亚”第1条把宣读放在找到书之后；“伯特利”把约西亚第十八年定在公元前642年，那一年的逾越节接着举行（王下23:23）。
+  checked_on: '2026-11-25'
+  status: pending

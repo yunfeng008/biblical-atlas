@@ -3,6 +3,8 @@ id: noadias-hijo-de-binui
 name: Noadías
 names:
 - name: Noadías
+  zh:
+    name: 挪亚底
 perspicacia: 1200003265#1
 summary: Levita, hijo de Binuí. En 468 a.e.c., días después de que llegara Esdras, estuvo entre los que contaron y pesaron
   en el templo los donativos traídos de Babilonia.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Noadías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Noad%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“挪第雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8C%AA%E7%AC%AC%E9%9B%85/
 relations:
 - type: kin
   person: binui-levita
@@ -27,9 +32,19 @@ relations:
   reason: 'Esd 8:33: el levita Noadías hijo de Binuí.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:33：利未人挪亚底，比努伊的儿子。
 disambiguation: 'Noadías núm. 1 de Perspicacia: el levita hijo de Binuí de los días de Esdras, no la profetisa que intimidó
   a Nehemías.'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - noadias-profetisa
+
+zh:
+  disambiguation: 《洞悉圣经》“挪亚底”第1条：以斯拉时代比努伊的儿子、利未人挪亚底，不是恐吓尼希米的女先知。
+  name: 挪亚底
+  reason: 《洞悉圣经》“挪亚底”第1条；拉8:33。
+  summary: 利未人，比努伊的儿子。公元前468年，以斯拉到达后几天，他参与在圣殿里清点、称量从巴比伦带来的捐献。
+  checked_on: '2026-11-27'
+  status: pending

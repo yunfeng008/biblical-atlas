@@ -3,6 +3,8 @@ id: hesmon
 name: Hesmón
 names:
 - name: Hesmón
+  zh:
+    name: '希实蒙'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,9 @@ candidates:
   reason: El texto la nombra entre Hazar-Gadá y Bet-Pélet; OpenBible da este radio alrededor de Bet-Pélet.
   coord_source: openbible:ad2d29f
   coord_url: https://www.openbible.info/geo/ancient/ad2d29f/heshmon
+  zh:
+    name: '在伯毗列不到30公里处'
+    reason: '经文把它列在哈萨迦大和伯毗列之间；OpenBible 以伯毗列为中心给出这个半径。'
 summary: Ciudad del sur de Judá. Hoy no se puede señalar dónde estaba.
 reason: Perspicacia «Hesmón»; Jos 15:27. OpenBible solo la pone a menos de 30 km de Bet-Pélet.
 sources:
@@ -34,5 +39,14 @@ links:
 - title: 'Perspicacia: «Hesmón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hesm%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希实蒙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%AE%9E%E8%92%99/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '希实蒙'
+  summary: '犹大南部的一座城。今天不能指出它在哪里。'
+  reason: '《洞悉圣经》“希实蒙”；书15:27。OpenBible 只把它放在伯毗列不到30公里处。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: arauna
 name: Arauna
 names:
 - name: Arauna
+  zh:
+    name: 亚劳拿
 - name: Ornán
   note: Así lo llama 1 Crónicas, según Perspicacia «Arauna».
+  zh:
+    name: 阿珥楠
+    note: 按《洞悉圣经》“亚劳拿”，历代志上这样称呼他。
 perspicacia: '1200000339'
 summary: Jebuseo dueño de la era que David le compró para levantar un altar a Jehová y detener la epidemia. En ese lugar se
   construyó después el templo.
@@ -19,6 +24,16 @@ links:
 - title: 'Perspicacia: «Arauna»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arauna/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚劳拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%8A%B3%E6%8B%BF/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚劳拿
+  reason: 《洞悉圣经》“亚劳拿”和“摩利亚”；撒下24:16-25。
+  summary: 耶布斯人，大卫向他买下禾场，在那里为耶和华筑坛、止住瘟疫。圣殿后来就建在那个地方。
+  checked_on: '2026-11-27'
+  status: pending

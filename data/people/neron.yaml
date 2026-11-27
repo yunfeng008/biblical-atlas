@@ -3,10 +3,18 @@ id: neron
 name: Nerón
 names:
 - name: Nerón
+  zh:
+    name: '尼禄'
 - name: César
   note: Título con que lo nombran Hch 25:10-12, 27:24 y 28:19; Perspicacia «César» dice que ese César es Nerón.
+  zh:
+    name: '该撒'
+    note: '徒25:10–12、27:24和28:19这样称呼他的头衔；《洞悉圣经》“凯撒”说这位该撒就是尼禄。'
 - name: Augusto
   note: Título que Hch 25:21, 25 le da; Perspicacia «César» lo aplica a Nerón.
+  zh:
+    name: '奥古斯都'
+    note: '徒25:21、25给他的头衔；《洞悉圣经》“凯撒”把这个头衔用在尼禄身上。'
 perspicacia: '1200003232'
 date:
   from: 54
@@ -16,6 +24,8 @@ date:
   type: anchored
   chronology: tnm
   text: 54-68 e.c.
+  zh:
+    text: '公元54–68年'
 disambiguation: El César y el Augusto de Hch 25 a 28, según las notas de estudio de Hch 25:8, 21 y 26:32. No es Octavio, el
   primer César Augusto, ni Claudio, el César anterior.
 distinct_from:
@@ -41,14 +51,36 @@ links:
 - title: 'Perspicacia: «Nerón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ner%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼禄”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E7%A6%84/'
 - title: 'Perspicacia: «César»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/C%C3%A9sar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“凯撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%87%AF%E6%92%92/'
 - title: Hechos 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/25/
   type: bible
+  zh:
+    title: '使徒行传 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/25/'
 - title: Hechos 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/27/
   type: bible
+  zh:
+    title: '使徒行传 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/27/'
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '尼禄'
+  disambiguation: '徒25–28章的该撒和奥古斯都，按徒25:8、21和26:32的学习注释。不是屋大维，第一位该撒奥古斯都，也不是革老丢，前一位该撒。'
+  summary: '罗马皇帝，54–68年在位，是屋大维之后的第四位皇帝。约58年，保罗从该撒利亚向他上诉。64年罗马大火之后，他迫害基督徒。'
+  reason: '《洞悉圣经》“尼禄”指向“该撒”，“该撒”条定了他的统治时期，并说他就是保罗上诉的那位该撒；徒25:8、21和26:32的学习注释。'
+  not_claimed:
+  - '保罗是奉他的命令被处死的：《洞悉圣经》“凯撒”只说可能。'
+  - '尼禄亲自审问了保罗：徒28:30的学习注释说可能是他，也可能是他的一位代表。'
+  checked_on: '2026-11-25'
+  status: pending

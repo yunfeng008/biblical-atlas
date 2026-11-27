@@ -3,9 +3,14 @@ id: lahmam
 name: Lahmam
 names:
 - name: Lahmam
+  zh:
+    name: 拉曼
 - name: Khirbet el-Lahm (Horvat Lehem)
   modern: true
   note: Sitio con el que se identifica hoy por lo general la población, unos 5 km al este de Lakís, según Perspicacia «Lahmam».
+  zh:
+    name: 基尔贝特·拉赫姆（霍尔瓦特·利恒）
+    note: 按《洞悉圣经》“拉曼”的说法，今天一般认为这个居民点就是这里，在拉吉以东约5公里。
 type: city
 lat: 31.57183
 lon: 34.896
@@ -23,5 +28,14 @@ links:
 - title: 'Perspicacia: «Lahmam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lahmam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉曼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E6%9B%BC/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 拉曼
+  reason: 《洞悉圣经》“拉曼”；书15:40。OpenBible：只取这个点。
+  summary: 犹大示非拉的居民点，一般认为就是基尔贝特·拉赫姆（霍尔瓦特·利恒），在拉吉以东约5公里。
+  checked_on: '2026-11-25'
+  status: pending

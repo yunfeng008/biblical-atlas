@@ -3,6 +3,8 @@ id: escol
 name: Escol
 names:
 - name: Escol
+  zh:
+    name: 以实各
 perspicacia: '1200001423'
 disambiguation: Escol, aliado de Abrán; no el valle de Escol de donde los espías trajeron el racimo.
 summary: Hermano de Mamré el amorreo y de Aner. Aliado de Abrán, fue con él tras los reyes que se habían llevado a Lot y recibió
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Escol»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Escol/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以实各”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%AE%9E%E5%90%84/
 relations:
 - type: tie
   person: abrahan
@@ -25,5 +30,15 @@ relations:
   reason: 'Gé 14:13, 24: aliado de Abrán, fue con él a rescatar a Lot.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:13、24：他是亚伯兰的盟友，和亚伯兰一起去救罗得。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 亚伯兰的盟友以实各；不是探子带回葡萄的那条以实各谷。
+  name: 以实各
+  reason: 《洞悉圣经》“以实各”第1条；创14:13、24。
+  summary: 亚摩利人幔利的兄弟，也是亚乃的兄弟。他是亚伯兰的盟友，和亚伯兰一起追赶掳走罗得的众王，分得了夺回的财物。
+  checked_on: '2026-11-27'
+  status: pending

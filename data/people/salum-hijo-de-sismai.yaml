@@ -3,6 +3,8 @@ id: salum-hijo-de-sismai
 name: Salum
 names:
 - name: Salum
+  zh:
+    name: 沙龙
 perspicacia: 1200003933#3
 summary: Hijo de Sismái y padre de Jecamías, de la rama de Jerahmeel en la tribu de Judá.
 reason: Perspicacia «Salum», núm. 3; 1Cr 2:40, 41.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Salum»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salum/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙龙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E9%BE%99/
 relations:
 - type: kin
   person: sismai
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:40: Sismái fue su padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:40：示米是他的父亲。
 disambiguation: Salum hijo de Sismái, de Judá; no Salum, el rey de Israel de un mes, ni el esposo de Huldá, ni el rey Jehoacaz
   de Judá.
 distinct_from:
@@ -41,3 +48,11 @@ distinct_from:
 - salum-hijo-de-halohes
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 示米的儿子沙龙，属犹大；不是作王一个月的以色列王沙龙，也不是户勒大的丈夫，也不是犹大王约哈斯。
+  name: 沙龙
+  reason: 《洞悉圣经》“沙龙”第3条；代上2:40、41。
+  summary: 示米的儿子、耶加米雅的父亲，出自犹大支派耶拉篾的一支。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: mica-levita-firmante
 name: Micá
 names:
 - name: Micá
+  zh:
+    name: 米迦
 perspicacia: 1200003031#2
 summary: Levita, o antepasado de uno, entre los que sellaron la promesa de 455 a.e.c. en Jerusalén.
 reason: Perspicacia «Micá», núm. 2; Ne 10:11.
@@ -13,9 +15,19 @@ links:
 - title: 'Perspicacia: «Micá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mic%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%BF%A6/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - mica-hijo-de-mefiboset
 - mica-hijo-de-zicri
 disambiguation: Micá, levita que, él o un antepasado, selló la promesa de Ne 10 (Perspicacia «Micá», núm. 2).
+zh:
+  disambiguation: 利未人米迦，他本人或一位先祖，在尼10所记的约上盖了印（《洞悉圣经》“米迦”第2条）。
+  name: 米迦
+  reason: 《洞悉圣经》“米迦”第2条；尼10:11。
+  summary: 利未人，或是一位利未人的先祖，在公元前455年耶路撒冷的约上盖了印。
+  checked_on: '2026-11-27'
+  status: pending

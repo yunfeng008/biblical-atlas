@@ -3,6 +3,8 @@ id: onesimo
 name: Onésimo
 names:
 - name: Onésimo
+  zh:
+    name: '阿尼西谋'
 date:
   from: 60
   to: 61
@@ -25,12 +27,21 @@ links:
 - title: 'Perspicacia: «Onésimo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/On%C3%A9simo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“阿尼西谋”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E5%B0%BC%E8%A5%BF%E8%B0%8B/'
 - title: Filemón 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Filem%C3%B3n/1/
   type: bible
+  zh:
+    title: '腓利门书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/腓利门书/1/'
 - title: Colosenses 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/colosenses/4/
   type: bible
+  zh:
+    title: '歌罗西书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/歌罗西书/4/'
 perspicacia: '1200003328'
 checked_on: '2026-10-14'
 status: verified
@@ -44,6 +55,8 @@ relations:
   reason: Col 4:9 lo llama «uno de ustedes»; era siervo de un colosense.
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: '西4:9称他为“你们那里的人”；他是歌罗西人的仆人。'
 - type: accompanies
   person: pablo
   date:
@@ -63,6 +76,8 @@ relations:
   reason: Pablo lo llama su hijo y le es muy útil en Roma (Flm 10-13). La Tabla de los libros fecha Filemón hacia 60-61.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '保罗称他为儿子，说他在罗马对保罗很有用（门10-13）。圣经卷目把腓利门书定在约60–61年。'
 - type: accompanies
   person: tiquico
   date:
@@ -81,6 +96,8 @@ relations:
   reason: Vuelve a Colosas con Tíquico (Col 4:7-9). La Tabla de los libros fecha Colosenses hacia 60-61.
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: '他和推基古一起回歌罗西（西4:7-9）。圣经卷目把歌罗西书定在约60–61年。'
 - type: tie
   person: filemon
   word: master
@@ -93,3 +110,11 @@ relations:
     que había sido su siervo y huyó de Colosas.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '门15、16：他离开腓利门，回来时不再是奴隶，而是弟兄。《洞悉圣经》“阿尼西谋”说他曾是腓利门的仆人，从歌罗西逃走。'
+zh:
+  name: '阿尼西谋'
+  summary: '腓利门的奴隶，从歌罗西逃到罗马。他在那里认识了保罗，成为基督徒；他和推基古带着两封信回到主人那里。'
+  reason: '《洞悉圣经》“阿尼西谋”（第1、2段）；西4:9；门10-19。歌罗西书和腓利门书的日期，按圣经卷目约在60–61年。'
+  checked_on: '2026-11-25'
+  status: pending

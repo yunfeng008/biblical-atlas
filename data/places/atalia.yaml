@@ -3,9 +3,14 @@ id: atalia
 name: Atalia
 names:
 - name: Atalia
+  zh:
+    name: '亚大利'
 - name: Antalya
   modern: true
   note: Nombre actual de la ciudad.
+  zh:
+    name: '安塔利亚'
+    note: '该城市现在的名字。'
 type: port
 lat: 36.88127
 lon: 30.70361
@@ -24,8 +29,20 @@ links:
 - title: 'Perspicacia: «Atalia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atalia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚大利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A4%A7%E5%88%A9/'
 - title: Hechos 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/14/
   type: bible
+  zh:
+    title: '使徒行传 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/14/'
 checked_on: '2026-09-27'
 status: verified
+zh:
+  name: '亚大利'
+  summary: '旁非利亚的港口，由亚大利二世建立；保罗和巴拿巴从这里乘船返回叙利亚的安提阿。'
+  reason: '《洞悉圣经》“亚大利”描述此地；见徒14:25。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

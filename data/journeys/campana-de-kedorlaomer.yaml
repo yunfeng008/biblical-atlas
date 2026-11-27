@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+  zh:
+    text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
 companions:
 - amrafel
 - arioc-de-elasar
@@ -47,6 +49,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Vencen a los refaím.
   reason: Gé 14:5 abre la campaña en Asterot-Carnaim. Fecha narrativa del suceso «Kedorlaomer y sus aliados arrasan la región».
   sources:
@@ -55,6 +59,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们击败利乏音人。'
+    reason: '创14:5以亚斯他录加宁为战役的起点。叙事日期见“基大老玛和盟军横扫那一带”事件。'
 - order: 2
   place: cam
   reference: Gé 14:5
@@ -66,6 +73,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Vencen a los zuzim.
   reason: Gé 14:5 nombra Cam como segunda victoria. Misma fecha narrativa.
   sources:
@@ -73,6 +82,9 @@ stops:
   - it-cam
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们击败苏西人。'
+    reason: '创14:5提到哈姆是第二次胜利。同一叙事日期。'
 - order: 3
   place: save-quiryataim
   reference: Gé 14:5
@@ -84,6 +96,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Vencen a los emim.
   reason: Gé 14:5 nombra Savé-Quiryataim como tercera victoria. Misma fecha narrativa.
   sources:
@@ -91,6 +105,9 @@ stops:
   - it-save-quiryataim
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们击败以米人。'
+    reason: '创14:5提到沙微基列亭是第三次胜利。同一叙事日期。'
 - order: 4
   place: seir
   reference: Gé 14:6
@@ -102,6 +119,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Vencen a los horeos en sus montañas.
   reason: Gé 14:6 lleva la campaña a las montañas de Seír. Misma fecha narrativa.
   sources:
@@ -109,6 +128,9 @@ stops:
   - it-seir
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们在西珥山上击败何利人。'
+    reason: '创14:6说战役到了西珥山。同一叙事日期。'
 - order: 5
   place: el-paran
   reference: Gé 14:6
@@ -120,6 +142,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: El punto más al sur, junto al desierto. Sin punto en el mapa.
   reason: Gé 14:6 dice que llegaron hasta El-Parán. Misma fecha narrativa.
   sources:
@@ -127,6 +151,9 @@ stops:
   - it-el-paran
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '最南边的点，在旷野旁边。地图上没有这个点。'
+    reason: '创14:6说他们到了以琳巴兰。同一叙事日期。'
 - order: 6
   place: cades
   reference: Gé 14:7
@@ -138,6 +165,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: El texto la llama también En-Mispat. Desde allí dominan el territorio amalequita. Sin punto en el mapa.
   reason: Gé 14:7 dice que dieron la vuelta y llegaron a En-Mispat, que es Cadés. Misma fecha narrativa.
   sources:
@@ -145,6 +174,9 @@ stops:
   - it-qades
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文也称之为隐密帕。他们从那里征服亚玛力人的领土。地图上没有这个点。'
+    reason: '创14:7说他们转回来，到了隐密帕，就是加低斯。同一叙事日期。'
 - order: 7
   place: en-guedi
   reference: Gé 14:7
@@ -156,6 +188,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: El texto dice Hazazón-Tamar, que 2Cr 20:2 iguala con En-Guedí; Perspicacia admite otro sitio más al sur. Vencen a
     los amorreos.
   reason: Gé 14:7 nombra Hazazón-Tamar tras Cadés. Misma fecha narrativa.
@@ -164,6 +198,9 @@ stops:
   - it-hazazon-tamar
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文说哈洗逊他玛，代下20:2说那就是隐基底；《洞悉圣经》认为也可能在更南边。他们击败亚摩利人。'
+    reason: '创14:7提到加低斯之后的哈洗逊他玛。同一叙事日期。'
 - order: 8
   place: valle-de-sidim
   reference: Gé 14:8-12
@@ -175,6 +212,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Derrotan a los cinco reyes, saquean Sodoma y Gomorra y capturan a Lot. Sin punto en el mapa.
   reason: Gé 14:8-12 pone la batalla en el valle de Sidim. Fecha narrativa del suceso «Batalla del valle de Sidim y captura
     de Lot».
@@ -183,6 +222,9 @@ stops:
   - it-sidim
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们打败五王，洗劫所多玛和蛾摩拉，掳走罗得。地图上没有这个点。'
+    reason: '创14:8-12说战场在西订谷。叙事日期见“西订谷之战，罗得被掳”事件。'
 - order: 9
   place: dan
   reference: Gé 14:14, 15
@@ -194,6 +236,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Abrán los sorprende de noche.
   reason: Gé 14:14 dice que Abrán los alcanzó en Dan. Fecha narrativa del suceso «Abrán rescata a Lot».
   sources:
@@ -201,6 +245,9 @@ stops:
   - it-dan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '亚伯兰夜间突袭他们。'
+    reason: '创14:14说亚伯兰在但追上了他们。叙事日期见“亚伯兰救回罗得”事件。'
 - order: 10
   place: hoba
   reference: Gé 14:15
@@ -212,6 +259,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Huyen hasta allí, al norte de Damasco. Sin punto en el mapa.
   reason: Gé 14:15 dice que Abrán los persiguió hasta Hobá. Misma fecha narrativa.
   sources:
@@ -220,3 +269,12 @@ stops:
   - it-kedorlaomer
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们逃到那里，在大马士革北边。地图上没有这个点。'
+    reason: '创14:15说亚伯兰追赶他们，直到何巴。同一叙事日期。'
+zh:
+  name: '基大老玛的战役'
+  summary: '平原的城市反叛后，基大老玛和其他三王横扫约旦河东和南边的村庄，在西订打败诸王，掳走罗得，直到亚伯兰在但袭击他们。'
+  reason: '创14:5-15按顺序给出各站。所有事件都在亚伯兰进迦南后的头十年（研究3），没有具体年份。'
+  checked_on: '2026-11-25'
+  status: pending

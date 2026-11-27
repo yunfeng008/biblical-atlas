@@ -3,6 +3,8 @@ id: jehuba
 name: Jehubá
 names:
 - name: Jehubá
+  zh:
+    name: 耶户巴
 perspicacia: '1200002402'
 summary: Aserita destacado, hijo de Sémer.
 reason: Perspicacia «Jehubá»; 1Cr 7:34, 40.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jehubá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehub%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶户巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%88%B7%E5%B7%B4/
 relations:
 - type: kin
   person: somer-hijo-de-heber
@@ -23,5 +28,14 @@ relations:
   reason: 1Cr 7:34 lo nombra entre los hijos de Sémer, el Somer del versículo 32.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:34把他列在朔默的子孙中（第32节的朔默是同一人）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶户巴
+  summary: 亚设人中的杰出人物，朔默的儿子。
+  reason: 《洞悉圣经》“耶户巴”；代上7:34、40。
+  checked_on: '2026-11-27'
+  status: pending

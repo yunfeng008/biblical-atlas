@@ -3,6 +3,8 @@ id: ofir
 name: Ofir
 names:
 - name: Ofir
+  zh:
+    name: '俄斐'
 type: region
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
   note: 'Centro: punto de OpenBible para el suroeste de Arabia. Radio nuestro.'
   coord_source: openbible:a104820
   coord_url: https://www.openbible.info/geo/ancient/a104820/ophir
+  zh:
+    name: '阿拉伯西南部，今也门附近'
+    reason: '《洞悉圣经》称之为普遍观点，依据是约坍的后代和示巴女王（第9段）。2010年的《守望台》则把它列为另一种可能。'
+    note: '中心：OpenBible中阿拉伯西南部点。半径是我们定的。'
 - name: Noreste de África, junto a Somalia
   geometry:
     type: zone
@@ -42,6 +48,10 @@ candidates:
   note: 'Centro: punto que OpenBible da para Punt, en el extremo sur del mar Rojo. Radio nuestro.'
   coord_source: openbible:a104820
   coord_url: https://www.openbible.info/geo/ancient/a104820/ophir
+  zh:
+    name: '非洲东北部，靠近索马里'
+    reason: '支持者指出，船队带来的所有货物都可能出自那里，比印度近得多（第8段）。'
+    note: '中心：OpenBible给朋特的点，在红海南端。半径是我们定的。'
 - name: India
   geometry:
     type: zone
@@ -58,6 +68,10 @@ candidates:
   note: 'Centro: punto de Sopara en OpenBible; Perspicacia habla de la India sin nombrar un sitio. Radio nuestro.'
   coord_source: openbible:a104820
   coord_url: https://www.openbible.info/geo/ancient/a104820/ophir
+  zh:
+    name: '印度'
+    reason: '所罗门和希兰的船队运来的所有货物都可以在那里得到；七十士译本、约瑟夫和耶柔米都支持这个说法（第8段）。'
+    note: '中心：OpenBible中苏帕拉点；《洞悉圣经》提到印度但未指名地点。半径是我们定的。'
 summary: Tierra famosa por su oro fino, adonde iban desde Ezión-Guéber las naves de Salomón. De allí llegaban también madera
   de sándalo y piedras preciosas. Hoy no se sabe dónde estaba.
 reason: Perspicacia «Ofir» (párr. 4-9), La Atalaya «¿Lo sabía?» de 2010 (párr. 5-8) y 1Re 9:26-28. Las tres opciones eran accesibles
@@ -77,9 +91,15 @@ links:
 - title: 'Perspicacia: «Ofir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ofir/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“俄斐”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E6%96%90/'
 - title: 1 Reyes 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/9/
   type: bible
+  zh:
+    title: '列王纪上 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/9/'
 checked_on: '2026-10-13'
 status: verified
 history:
@@ -87,7 +107,17 @@ history:
   change: Perspicacia llama opinión general al suroeste de Arabia; La Atalaya de 2010 da Arabia, las costas de África y la
     India como posibles sin preferir ninguna. Seguimos la más reciente.
   source: w10-ofir
+  zh:
+    change: '《洞悉圣经》称其为阿拉伯西南部的普遍看法；2010年《守望台》则把阿拉伯、非洲海岸和印度列为可能地点，但不偏向任何一个。我们采用最新的资料。'
 - date: '2026-09-30'
   change: «Madera de algum» pasa a «madera de sándalo», como dice la TNM en 1Re 10:11, 12; Perspicacia «Algum» recoge esa
     identificación tradicional. Ezión-Guéber, con la grafía de la TNM.
   source: 1-reyes-10
+  zh:
+    change: '“亚谷木”改为“檀香木”，如《新世界译本》王上10:11、12所说；《洞悉圣经》“亚谷木”收录了这个传统认定。以旬迦别采用《新世界译本》的拼写。'
+zh:
+  name: '俄斐'
+  summary: '以精金闻名之地，所罗门的船队从以旬迦别出发前往那里。从那里还运来檀香木和宝石。今天不知道它在哪里。'
+  reason: '《洞悉圣经》“俄斐”（第4至9段），《守望台》“你知道吗？”2010年（第5至8段）和王上9:26-28。三个选项都可从以旬迦别经海路到达。'
+  checked_on: '2026-11-27'
+  status: pending

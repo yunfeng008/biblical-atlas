@@ -2,6 +2,8 @@
 id: primer-mensaje-de-ageo
 title: Ageo da su primer mensaje sobre el templo
 date:
+  zh:
+    text: '公元前520年以禄月1日'
   from: -519
   to: -519
   precision: day
@@ -37,8 +39,21 @@ links:
 - title: 'Perspicacia: «Ageo, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ageo-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈该书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%AF%A5%E4%B9%A6/'
 - title: Ageo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ageo/1/
   type: bible
+  zh:
+    title: '哈该书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%88%E8%AF%A5%E4%B9%A6/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '哈该就圣殿发出第一个信息'
+  summary: '耶和华借哈该责备省长所罗巴伯、大祭司约书亚和百姓只顾自己的房屋，而圣殿仍然荒废，并吩咐他们取木料建造圣殿。'
+  reason: '《洞悉圣经》「哈该书」：四个信息都在公元前520年、大利乌·希斯塔斯普斯第二年于耶路撒冷发出。该1:1把这个信息定在六月一日，即以禄月。'
+  checked_on: '2026-11-25'
+  status: pending

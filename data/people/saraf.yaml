@@ -3,6 +3,8 @@ id: saraf
 name: Saraf
 names:
 - name: Saraf
+  zh:
+    name: 沙拉
 perspicacia: '1200003838'
 summary: Descendiente de Selá, de Judá, que se casó con mujer moabita. Otras lecturas dicen que gobernó en Moab o para Moab.
 reason: Perspicacia «Saraf»; 1Cr 4:22.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Saraf»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Saraf/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“萨拉非”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%90%A8%E6%8B%89%E9%9D%9E/
 relations:
 - type: kin
   person: sela-hijo-de-juda
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 4:21, 22: entre los «hijos» de Selá; Perspicacia lo da como descendiente suyo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:21、22：他被列在示拉的“儿子”当中；《洞悉圣经》认为他是示拉的后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 沙拉
+  reason: 《洞悉圣经》“沙拉”；代上4:22。
+  summary: 示拉的后代，属犹大，娶了摩押女子为妻。有的读法说他在摩押作过统治者，或是为摩押统治。
+  checked_on: '2026-11-27'
+  status: pending

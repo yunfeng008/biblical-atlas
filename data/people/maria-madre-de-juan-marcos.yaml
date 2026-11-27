@@ -3,6 +3,8 @@ id: maria-madre-de-juan-marcos
 name: María, madre de Juan Marcos
 names:
 - name: María
+  zh:
+    name: '马利亚'
 disambiguation: Madre de Juan Marcos; en su casa de Jerusalén se reunían los discípulos a orar (Hch 12:12). No es María, la
   madre de Jesús, ni otra de las Marías.
 summary: Cristiana de Jerusalén en cuya casa, grande y con sirvienta, se reunía la congregación. Allí fue Pedro
@@ -26,13 +28,28 @@ relations:
   reason: 'Hch 12:12: su casa estaba en Jerusalén.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒12:12：她的家在耶路撒冷。'
 links:
 - title: 'Perspicacia: «María»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mar%C3%ADa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“马利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%A9%AC%E5%88%A9%E4%BA%9A/'
 - title: Hechos 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/12/
   type: bible
+  zh:
+    title: '使徒行传 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/12/'
 perspicacia: 1200002918#5
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '约翰马可的母亲马利亚'
+  disambiguation: '约翰马可的母亲；耶路撒冷的门徒在她家聚会祷告（徒12:12）。不是耶稣的母亲马利亚，也不是其他马利亚。'
+  summary: '耶路撒冷的基督徒，她的家又大又有女仆，会众在那里聚会。44年彼得出狱后到了她家。她可能是寡妇，是巴拿巴的姨妈。'
+  reason: '《洞悉圣经》“马利亚”第5部分（第30段）和徒12:12的学习注释。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -2,6 +2,8 @@
 id: angeles-toman-esposas
 title: Ángeles toman esposas humanas
 date:
+  zh:
+    text: '公元前2970年至2370年之间（叙事时间：挪亚的日子，大洪水之前）'
   from: -2969
   to: -2369
   precision: range
@@ -35,17 +37,34 @@ links:
 - title: 'Perspicacia: «Nefilim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nefilim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巨人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%A8%E4%BA%BA/'
 - title: Génesis 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/6/
   type: bible
+  zh:
+    title: '创世记 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/6/'
 history:
 - date: '2026-10-14'
   change: 'El resumen no decía lo que cuentan 1Pe 3:19, 20: esos espíritus desobedientes están en prisión. Perspicacia «Tártaro»
     pone su reclusión, al parecer, en días de Noé. Se reescribe para caber en 40 palabras.'
   source: 1-pedro-3
+  zh:
+    change: '摘要没有提到彼前3:19、20所说的：那些悖逆的灵被囚禁了。《洞悉圣经》“他尔塔鲁斯”把他们的囚禁放在看来是挪亚的日子。重写摘要，控制在40个词以内。'
 - date: '2026-10-14'
   change: 'La razón explica por qué la fecha sigue siendo todos los días de Noé hasta el Diluvio: 1Pe 3:20 los ve desobedientes
     durante el arca, pero «Nefilim» ya pone a sus hijos en 2490.'
   source: 1-pedro-3
+  zh:
+    change: '原因解释了日期为什么仍然是直到大洪水的整个挪亚时期：彼前3:20说他们在造方舟期间还在悖逆，但“巨人”已经把他们的儿子放在2490年。'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '天使娶了人的女子'
+  summary: '天使，就是真神的儿子们，娶了他们选中的女子，生了拿非林，就是强暴出名的人，使邪恶蔓延。上帝最终把他们关进地狱里，看来是在挪亚的日子。'
+  reason: '创6:2的注释：他们是天使。《洞悉圣经》：他们的儿子在2490年给出的期限时还活着（“巨人”），在造方舟期间还在悖逆（“他尔塔鲁斯”，彼前3:20）。开始的年份没有定：这个范围是叙事时间，是挪亚的日子。'
+  checked_on: '2026-11-25'
+  status: pending

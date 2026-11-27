@@ -39,11 +39,23 @@ history:
   change: El resumen cuenta ahora lo que narra Dt 34:1-8 (la vista desde Pisgá, la edad, el entierro y el duelo); el pacto
     de Moab tiene su propio suceso.
   source: deuteronomio-34
+  zh:
+    change: '摘要现在讲述申34:1-8的内容（从毗斯迦眺望、年龄、埋葬和哀悼）；摩押之约另有专门的事件。'
 - date: '2026-09-29'
   change: La razón añade el entierro y el duelo de Perspicacia «Moisés», que ahora recoge el resumen.
   source: it-moises
+  zh:
+    change: '原因加上了《洞悉圣经》“摩西”中的埋葬和哀悼，摘要现在也收录了这些。'
 narrative_order:
   series: numeros
   order: 134001
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西死在尼波山'
+  summary: '耶和华从尼波山的毗斯迦顶上把应许给列祖的地指给摩西看。摩西死在那里，在摩押，120岁；耶和华把他埋在伯毗珥对面，以色列人为他哀悼30天。'
+  reason: '研究3把他的死定在公元前1473年尼波山。《洞悉圣经》“摩西”第32、33段：耶和华把他埋在一个从未被人找到的地方，以色列人守了30天的丧。排在民数记之后。'
+  search: '摩西之死'
+  checked_on: '2026-11-25'
+  status: pending

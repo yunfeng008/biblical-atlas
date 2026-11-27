@@ -3,6 +3,8 @@ id: tamar
 name: Tamar
 names:
 - name: Tamar
+  zh:
+    name: '他玛'
 type: city
 lat: 30.8087
 lon: 35.2459
@@ -25,16 +27,33 @@ links:
 - title: 'Perspicacia: «Tamar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tamar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“塔玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A1%94%E7%8E%9B/'
 - title: 1 Reyes 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/9/
   type: bible
+  zh:
+    title: '列王纪上 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/9/'
 history:
 - date: '2026-10-13'
   change: 'El resumen añade que Eze 47:19 y 48:28 la ponen al principio de la frontera sur, como recuerda Perspicacia «Tamar»,
     núm. 4, y corrige el rumbo: está al sudsudoeste del mar Muerto.'
   source: ezequiel-47
+  zh:
+    change: '摘要补充了结47:19和48:28把它放在南界起点的话，按《洞悉圣经》“塔玛”第4条的提醒，并纠正了方向：它在死海南西南。'
 - date: '2026-10-13'
   change: La razón cita Eze 47:19 y 48:28, que Perspicacia «Tamar», núm. 4, usa para la identificación de Aharoni.
   source: ezequiel-47
+  zh:
+    change: '理由引用了结47:19和48:28，《洞悉圣经》“塔玛”第4条用这两节经文支持亚哈罗尼的认定。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '他玛'
+  summary: '旷野中的一座城，在以色列境内，所罗门重建或设防；以西结把它放在南界的起点。亚哈罗尼把它认定为因哈谢瓦，在死海南西南。不是历代志下那座他摩。'
+  reason: '《洞悉圣经》“塔玛”第4条；王上9:17-19；结47:19；48:28。《洞悉圣经》认为代下8:4讲的是另一座城，他摩。OpenBible：只取这个点。'
+  coord_note: '因哈谢瓦（因胡斯卜）的点，OpenBible 的第一个认定。《洞悉圣经》只收录了亚哈罗尼把它放在那里的说法。'
+  checked_on: '2026-11-25'
+  status: pending

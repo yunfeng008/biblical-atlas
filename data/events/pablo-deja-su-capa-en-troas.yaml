@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 61-65 e.c. (tiempo narrativo: orden incierto, fecha aproximada)'
+  zh:
+    text: '约公元61–65年之间（叙事时间：次序不确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 2852
@@ -36,10 +38,23 @@ links:
 - title: 2 Timoteo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-timoteo/4/
   type: bible
+  zh:
+    title: '提摩太后书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%90%8E%E4%B9%A6/4/'
 - title: 'Perspicacia: «Troas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Troas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“特洛阿斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E6%B4%9B%E9%98%BF%E6%96%AF/'
 note: Orden 2852 de la serie hechos, tras pablo-escribe-1-timoteo (2850) y antes del segundo encierro (2855). Ninguna fuente
   ordena esta visita frente a Nicópolis o Mileto.
 checked_on: '2026-10-13'
 status: pending
+zh:
+  title: '保罗把外衣和书卷留在特罗亚'
+  summary: '在一次访问特罗亚期间，大概是61年获释之后，保罗把外衣、一些书卷，尤其是一批羊皮纸留在加布家里。从监狱里，他会请提摩太给他带去。'
+  reason: '提后4:13。《洞悉圣经》“特罗亚”：这次访问大概是在61年获释之后，因为他不可能在九年后还要这些东西。使徒行传结尾的学习注释把特罗亚列为他可能到访的地方之一。在约65年坐监之前。'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '使徒行传系列第2852号，在《保罗写提摩太前书》（2850）之后、第二次坐监（2855）之前。没有资料确定这次访问相对于尼哥波立或米利都的次序。'

@@ -3,13 +3,20 @@ id: mica-hijo-de-zicri
 name: Micá
 names:
 - name: Micá
+  zh:
+    name: 米迦
 - name: Miqueas
   note: Así lo llama Ne 11:17 (Perspicacia «Miqueas», núm. 6).
+  zh:
+    name: 米迦
+    note: 尼11:17这样称呼他（《洞悉圣经》“米迦”第6条）。
 - name: Micaya
   note: Así lo llama Ne 12:35; Perspicacia «Micaya», núm. 6, dice que también se le llama Micá.
+  zh:
+    name: 米迦雅
+    note: 尼12:35这样称呼他；《洞悉圣经》“米迦雅”第6条说，他也被称为米迦。
 perspicacia: 1200003031#3
-summary: Levita descendiente de Asaf, hijo de Zicrí y padre de Matanías, que vivió después del destierro. Otras listas lo
-  llaman Miqueas y Micaya.
+summary: Levita descendiente de Asaf, hijo de Zicrí y padre de Matanías, que vivió después del destierro. Otras listas lo llaman Miqueas y Micaya.
 reason: Perspicacia «Micá», núm. 3; 1Cr 9:15.
 sources:
 - it-mica
@@ -21,6 +28,9 @@ links:
 - title: 'Perspicacia: «Micá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mic%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%BF%A6/
 relations:
 - type: kin
   person: zicri-hijo-de-asaf
@@ -35,6 +45,8 @@ relations:
   reason: '1Cr 9:15: Micá, hijo de Zicrí.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:15：米迦是西基利的儿子。
 - type: kin
   person: zacur-hijo-de-asaf
   word: ancestor
@@ -43,10 +55,11 @@ relations:
   - nehemias-12
   - it-zacur
   - it-zicri
-  reason: 'Ne 12:35: Micaya, hijo de Zacur, hijo de Asaf. Perspicacia «Micá», núm. 3, y «Zacur», núm. 4: Zacur sería otro
-    nombre de Zicrí, su padre, y el Zacur hijo de Asaf vivió en días de David.'
+  reason: 'Ne 12:35: Micaya, hijo de Zacur, hijo de Asaf. Perspicacia «Micá», núm. 3, y «Zacur», núm. 4: Zacur sería otro nombre de Zicrí, su padre, y el Zacur hijo de Asaf vivió en días de David.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:35：米迦雅是撒刻的儿子、亚萨的儿子。《洞悉圣经》“米迦”第3条和“撒刻”第4条：撒刻可能是西基利的另一个名字，即他的父亲；而亚萨的儿子撒刻活在大卫时代。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -63,3 +76,10 @@ distinct_from:
 - micaya-principe-de-jehosafat
 - micaya-trompetista-de-la-inauguracion
 disambiguation: 'Micá núm. 3 de Perspicacia: levita de la línea de Asaf, hijo de Zicrí. No el hijo de Mefibóset.'
+zh:
+  disambiguation: 《洞悉圣经》第3条的米迦：亚萨一系的利未人，西基利的儿子。不是米非波设的儿子。
+  name: 米迦
+  reason: 《洞悉圣经》“米迦”第3条；代上9:15。
+  summary: 亚萨后代的利未人，是西基利的儿子、玛他尼雅的父亲，活在被掳归回之后。其他名单称他为米迦和米迦雅。
+  checked_on: '2026-11-27'
+  status: pending

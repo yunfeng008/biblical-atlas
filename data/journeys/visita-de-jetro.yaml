@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1513 a.e.c.
+  zh:
+    text: '公元前1513年'
 companions: []
 summary: Jetró se entera de lo que Jehová hizo por Israel y lleva a Ziporá y a sus dos nietos hasta el campamento de Moisés.
   Le aconseja repartir el trabajo de juzgar y después vuelve a su tierra.
@@ -36,6 +38,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1513 a.e.c.
+    zh:
+      text: '公元前1513年'
   note: Sale con Ziporá, Guersom y Eliezer, a quienes Moisés había mandado antes a casa de Jetró.
   reason: 'Éx 18:1 lo presenta como sacerdote de Madián y 18:6 lo pone en camino. El versículo no nombra el punto de salida:
     lo deducimos. Fecha del suceso «Jetró lleva a Moisés su esposa y sus hijos».'
@@ -45,6 +49,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他带着西坡拉、革舜和以利以谢出发，摩西之前把他们送回叶忒罗家去了。'
+    reason: '出18:1说他是米甸的祭司，18:6说他在路上。那节经文没有提到出发点：是我们推断的。“叶忒罗把摩西的妻子儿女带来”事件的日期。'
 - order: 2
   place: desierto-de-sinai
   reference: Éx 18:5-26
@@ -56,6 +63,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1513 a.e.c.
+    zh:
+      text: '公元前1513年'
   note: Perspicacia «Refidim» cree, por el lugar del relato en el libro, que el campamento seguía en Refidim, a unos 13 km.
     «Sinaí», núm. 2, y «Jetró» lo ponen en el desierto de Sinaí, junto a Horeb.
   reason: Éx 18:5 sitúa el encuentro en el desierto, junto a la montaña de Dios. Perspicacia «Sinaí», núm. 2, dice que Jetró
@@ -68,6 +77,9 @@ stops:
   - si-3
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '《洞悉圣经》“利非订”条认为，按记载在书里的位置，营地还在利非订，约13公里外。“西奈”条第2条和“叶忒罗”条把它放在西奈旷野、何烈山旁边。'
+    reason: '出18:5说会面在旷野、上帝的山旁边。《洞悉圣经》“西奈”条第2条说叶忒罗把西坡拉和孩子们带到西奈旷野，“叶忒罗”条说带到何烈。“叶忒罗探望摩西”事件的日期。'
 - order: 3
   place: madian
   reference: Éx 18:27
@@ -79,6 +91,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1513 a.e.c.
+    zh:
+      text: '公元前1513年'
   note: El texto no dice que Ziporá y los hijos se vayan con él.
   reason: 'Éx 18:27: Moisés lo despide y él vuelve a su tierra, que por 18:1 es Madián; el nombre no sale en el versículo.
     Fecha del suceso «Moisés nombra jefes para juzgar al pueblo».'
@@ -87,4 +101,13 @@ stops:
   - it-jetro
   - si-3
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '经文没有说西坡拉和孩子们和他一起走。'
+    reason: '出18:27：摩西送他走，他回自己的地，按18:1那就是米甸；那节经文里没有出现这个名字。“摩西任命首领审理百姓”事件的日期。'
+zh:
+  name: '叶忒罗探望摩西'
+  summary: '叶忒罗听说耶和华怎样对待以色列，就带着西坡拉和两个外孙到摩西的营地。他建议分担审理的工作，之后回到自己的地方。'
+  reason: '出埃及记18章记述去、住和回。研究3把出埃及和到西奈定在公元前1513年，这章的诸事件都在那一年。'
+  checked_on: '2026-11-27'
   status: pending

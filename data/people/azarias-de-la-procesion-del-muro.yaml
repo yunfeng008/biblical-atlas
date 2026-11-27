@@ -3,6 +3,8 @@ id: azarias-de-la-procesion-del-muro
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#25
 summary: Uno de los que Nehemías puso a marchar con Esdras sobre el muro reconstruido de Jerusalén el día de su inauguración.
   Perspicacia ve posible que sea el sacerdote de Ne 10:2.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: same_as
   person: azarias-sacerdote-firmante
@@ -25,6 +30,8 @@ relations:
   reason: 'Perspicacia «Azarías», núm. 25: tal vez sea el núm. 27, el sacerdote que selló el arreglo fidedigno.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚撒利雅”第25条：他也许就是第27条、在可靠的约定上签名的祭司。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -56,3 +63,11 @@ distinct_from:
 - uzias
 disambiguation: 'Azarías núm. 25 de Perspicacia: el de la procesión del muro (Ne 12:33); no los demás Azarías que registra
   Perspicacia «Azarías».'
+
+zh:
+  disambiguation: 《洞悉圣经》第25条亚撒利雅：城墙游行的人（尼12:33）；不是《洞悉圣经》“亚撒利雅”记载的其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第25条；尼12:31—36。
+  summary: 尼希米安排在耶路撒冷重建的城墙上与以斯拉同行的人之一，时值城墙落成之日。《洞悉圣经》认为他可能就是尼10:2的祭司。
+  checked_on: '2026-11-27'
+  status: pending

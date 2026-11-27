@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 18 a c. 36 e.c.
+  zh:
+    text: '约公元18年到约公元36年'
 places:
 - jerusalen
 summary: Caifás ocupó el cargo más tiempo que sus predecesores inmediatos; en ese tramo cae la muerte de Jesús,
@@ -26,3 +28,10 @@ sources:
 search: Caifás
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '该亚法，大祭司'
+  summary: '该亚法任职的时间比紧接在他之前的几位都长；耶稣在33年去世，就在他任职期间。'
+  reason: '《洞悉圣经》“该亚法”（第2段）和太26:3、约18:13的注释。《洞悉圣经》提到，有些人把他的任命定在26年。'
+  search: '该亚法'
+  checked_on: '2026-11-25'
+  status: pending

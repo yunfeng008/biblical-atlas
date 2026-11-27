@@ -3,6 +3,8 @@ id: onan
 name: Onán
 names:
 - name: Onán
+  zh:
+    name: 俄南
 perspicacia: '1200003327'
 summary: Segundo hijo de Judá. Obligado a casarse con Tamar, la viuda de su hermano, evitó darle descendencia a Er, y Jehová
   le quitó también la vida.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Onán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/On%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E5%8D%97/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: juda-hijo-de-jacob
@@ -34,6 +42,8 @@ relations:
   reason: Gé 38:4, 8.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创38:4、8。
 - type: kin
   person: sua-suegro-de-juda
   word: grandfather
@@ -45,6 +55,8 @@ relations:
   reason: Gé 38:2-4.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创38:2-4。
 - type: kin
   person: tamar-nuera-de-juda
   word: wife
@@ -55,6 +67,8 @@ relations:
   reason: 'Gé 38:8, 9: la toma en matrimonio de cuñado.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创38:8、9：他按弟娶嫂的规矩娶了她。
 - type: died_in
   place: canaan
   inferred: false
@@ -65,5 +79,14 @@ relations:
   reason: 'Gé 46:12: murió en Canaán, antes del traslado a Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:12：他死在迦南，是在全家迁往埃及之前。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 俄南
+  reason: 《洞悉圣经》“俄南”；创38:4、8-10。
+  summary: 犹大的第二个儿子。他被迫娶了哥哥的遗孀他玛，却不肯给珥留后代，耶和华也取了他的性命。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: azarias-hijo-de-johanan
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#14
 disambiguation: Azarías hijo de Johanán (1Cr 6:9, 10), núm. 14 de Perspicacia; quizá el mismo que el Azarías de Esd 7:3 (núm.
   18), y no ninguno de los demás Azarías que numera.
@@ -46,6 +48,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: kin
   person: johanan-hijo-de-azarias
@@ -56,6 +61,8 @@ relations:
   reason: 1Cr 6:10 lo da como hijo de Johanán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:10说他是约哈难的儿子。
 - type: holds_office
   place: jerusalen
   office: priest
@@ -65,6 +72,8 @@ relations:
   reason: '1Cr 6:10: ejerció de sacerdote en el templo que levantó Salomón en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:10：他在所罗门于耶路撒冷建造的圣殿里担任祭司。
 - type: holds_office
   office: high_priest
   inferred: true
@@ -75,6 +84,8 @@ relations:
   reason: Perspicacia «Azarías», núm. 14, lo llama sumo sacerdote (1Cr 6:10).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚撒利雅”第14条称他为大祭司（代上6:10）。
 - type: same_as
   person: azarias-sacerdote-de-tiempos-de-uzias
   certainty: probable
@@ -87,6 +98,8 @@ relations:
     reprendió a Uzías (2Cr 26:17-20); «Azarías», núm. 14, lo deja en un quizás.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“大祭司”一览表把约哈难的儿子亚撒利雅二世和他并列，认为很可能就是他责备了乌西雅（代下26:17—20）；“亚撒利雅”第14条只说也许。
 - inferred: false
   type: kin
   person: sadoc-hijo-de-ahitub
@@ -98,6 +111,8 @@ relations:
     para la línea de sumos sacerdotes que salió de él.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:10：他是撒督家祭司的首领。《洞悉圣经》“撒督”第1条引用这节经文，说明从撒督而出的大祭司一系。
 - type: same_as
   person: azarias-hijo-de-merayot
   certainty: possible
@@ -111,22 +126,40 @@ relations:
     ve posible que sea este; «Amarías», núm. 4, une su Amarías con el de Esd 7:3.
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 拉7:3的亚撒利雅所指的那位，指向希西家时代的人，《洞悉圣经》“大祭司”一览表认为他可能是这位；“亚玛利亚”第4条把它的亚玛利亚和拉7:3的那位连在一起。
 history:
 - date: '2026-10-13'
   change: El resumen añade lo que Perspicacia «Azarías», núm. 14, le atribuye en el primer año de Ezequías, aunque admite
     que fuera otro con el mismo nombre.
   source: 2-cronicas-31
+  zh:
+    change: 摘要补充了《洞悉圣经》“亚撒利雅”第14条归于他的、希西家元年的事，虽然承认可能是另一个同名的人。
 - date: '2026-10-14'
   change: 'Deja de excluir al Azarías de Esd 7:3: la referencia de ese versículo lleva a 2Cr 31:10 y Perspicacia «Amarías»,
     núm. 4, une los dos pasajes.'
   source: esdras-7
+  zh:
+    change: 不再排除拉7:3的亚撒利雅：那节经文的边注指向代下31:10，《洞悉圣经》“亚玛利亚”第4条把两处经文连在一起。
 - date: '2026-10-15'
   change: El same_as con el Azarías de Esd 7:3 cita también el cuadro de Perspicacia «Sumo sacerdote»; la certeza sigue en
     possible.
   source: it-sumo-sacerdote
+  zh:
+    change: 与拉7:3的亚撒利雅的 same_as 现在也引用《洞悉圣经》“大祭司”一览表；确定程度仍是 possible。
 - date: '2026-10-15'
   change: 'El same_as con el sacerdote que se enfrentó a Uzías sube de possible a probable: el cuadro de Perspicacia «Sumo
     sacerdote» lo da como probable, y la regla de fundir o separar sigue a la fuente que lo dice.'
   source: it-sumo-sacerdote
+  zh:
+    change: 与责备乌西雅的祭司的 same_as 从 possible 升为 probable：《洞悉圣经》“大祭司”一览表说很可能就是他，合并或分开的规则跟从说这话的来源。
 checked_on: '2026-10-15'
 status: verified
+
+zh:
+  disambiguation: 约哈难的儿子亚撒利雅（代上6:9、10），《洞悉圣经》第14条；也许就是拉7:3的亚撒利雅（第18条），不是《洞悉圣经》编号的其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第14条；代上6:9、10。
+  summary: 祭司，约哈难的儿子，在所罗门的圣殿里供职。《洞悉圣经》称他为大祭司，认为他很可能把乌西雅赶出圣殿，并有保留地把他对希西家关于奉献的答复（代下31:10）归于他。
+  checked_on: '2026-11-27'
+  status: pending

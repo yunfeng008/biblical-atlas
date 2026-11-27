@@ -3,6 +3,8 @@ id: eglon
 name: Eglón
 names:
 - name: Eglón
+  zh:
+    name: 伊矶伦
 perspicacia: 1200001264#1
 disambiguation: Eglón, el rey moabita del tiempo de los jueces; no la ciudad cananea de Eglón que tomó Josué (Perspicacia,
   núm. 2).
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Eglón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Egl%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊矶伦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E7%9F%B6%E4%BC%A6/
 - title: Jueces 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/3/
   type: bible
+  zh:
+    title: 士师记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/3/
 relations:
 - type: lived_in
   place: moab
@@ -30,6 +38,8 @@ relations:
   reason: 'Jue 3:12, 14, 17: era el rey de Moab.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士3:12、14、17：他是摩押王。
 - type: lived_in
   place: jerico
   inferred: true
@@ -39,6 +49,8 @@ relations:
   reason: Tras tomar la ciudad de las palmeras (Jue 3:13), dice La Atalaya del 15 de marzo de 1997, levantó allí su palacio.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 夺了棕树城之后（士3:13），1997年3月15日的《守望台》说，他在那里建了王宫。
 - type: died_in
   place: jerico
   inferred: true
@@ -48,5 +60,15 @@ relations:
   reason: 'Jue 3:20-25: Ehúd lo mata en la cámara de la azotea de su palacio, que esa Atalaya pone en Jericó.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士3:20—25：以笏在王宫顶楼的凉房里杀了他；那期《守望台》说王宫在耶利哥。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 士师时代的摩押王伊矶伦；不是约书亚攻取的迦南城伊矶伦（《洞悉圣经》第2条）。
+  name: 伊矶伦
+  reason: 《洞悉圣经》“伊矶伦”第1条；士3:12—25。1997年3月15日的《守望台》说他的王宫在耶利哥。
+  summary: 摩押王，和亚扪人、亚玛力人一起夺了棕树城，让以色列向他进贡十八年。他非常胖。以笏在凉楼上单独杀了他。
+  checked_on: '2026-11-27'
+  status: pending

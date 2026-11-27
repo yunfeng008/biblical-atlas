@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: '829-740 a.e.c. (tiempo narrativo: después de Jezreel y antes de la caída de Samaria)'
+  zh:
+    text: '公元前829–740年（叙事时间：在耶斯列之后、撒玛利亚陷落之前）'
 narrative_order:
   series: oseas
   order: 1008
@@ -35,5 +37,15 @@ links:
 - title: Oseas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/1/
   type: bible
+  zh:
+    title: '何西阿书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/1/'
 checked_on: '2026-10-03'
 status: verified
+
+zh:
+  title: '罗阿米出生'
+  summary: '歌篾给罗路哈玛断奶后，又生了一个儿子。上帝吩咐给他起名叫罗阿米，因为以色列不再是他的子民，他也不再是他们的上帝。'
+  reason: '在给罗路哈玛断奶之后出生。《洞悉圣经》“何西阿书”第2段说这卷书在公元前745至740年之间完成，在撒玛利亚陷落之前。'
+  checked_on: '2026-11-25'
+  status: pending

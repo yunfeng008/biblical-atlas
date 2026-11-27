@@ -3,6 +3,8 @@ id: jahaziel-guerrero-de-david
 name: Jahaziel
 names:
 - name: Jahaziel
+  zh:
+    name: 雅哈悉
 perspicacia: 1200002291#2
 disambiguation: Jahaziel de 1Cr 12:4, guerrero con David en Ziclag; no el levita hijo de Hebrón, el sacerdote trompetista
   ni el levita de Jehosafat.
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Jahaziel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jahaziel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅哈悉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%93%88%E6%82%89/
 relations:
 - type: tie
   person: david
@@ -30,5 +35,15 @@ relations:
   reason: '1Cr 12:4: se unió a David y lo apoyó en la guerra.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:4：他加入大卫，在战争中支持他。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 代上12:4的雅哈悉，是在洗革拉跟随大卫的勇士；不是希伯仑的儿子（利未人）、吹号的祭司，也不是约沙法的利未人。
+  name: 雅哈悉
+  reason: 《洞悉圣经》“雅哈悉”第2条；代上12:4。
+  summary: 勇士，在大卫逃避扫罗时来到洗革拉支持大卫。
+  checked_on: '2026-11-27'
+  status: pending

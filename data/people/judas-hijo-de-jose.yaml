@@ -3,6 +3,8 @@ id: judas-hijo-de-jose
 name: Judas
 names:
 - name: Judas
+  zh:
+    name: '犹大'
 perspicacia: 1200002541#1
 disambiguation: Judas hijo de José en la lista de Lucas (Lu 3:30); no Judas, medio hermano de Jesús, ni los apóstoles de ese
   nombre.
@@ -22,9 +24,15 @@ links:
 - title: 'Perspicacia: «Judas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Judas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: jose-hijo-de-jonam
@@ -35,5 +43,14 @@ relations:
   reason: 'Lu 3:30: Judas, hijo de José.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:30：犹大是约瑟的儿子。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '犹大'
+  disambiguation: '路加家谱里的犹大，约瑟的儿子（路3:30）；不是耶稣同母异父的兄弟犹大，也不是名叫犹大的使徒。'
+  summary: '耶稣的祖先，属马利亚一系。他是拿单（大卫的儿子）往下第七代，生活在被掳之前。'
+  reason: '《洞悉圣经》“犹大”第1条；路3:30。'
+  checked_on: '2026-11-25'
+  status: pending

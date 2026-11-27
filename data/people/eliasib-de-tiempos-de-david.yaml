@@ -3,6 +3,8 @@ id: eliasib-de-tiempos-de-david
 name: Eliasib
 names:
 - name: Eliasib
+  zh:
+    name: 以利亚实
 perspicacia: 1200001298#1
 disambiguation: El sacerdote de la undécima división (1Cr 24:12); no el descendiente de David ni los demás Eliasib que numera
   Perspicacia.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Eliasib»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliasib/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利雅实”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E9%9B%85%E5%AE%9E/
 relations:
 - type: kin
   person: aaron
@@ -26,6 +31,8 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:12 da a esta casa el undécimo.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:1开始列出亚伦后代分成的班次，24:12把第十一班给了这个家族。
 - type: holds_office
   office: priest
   inferred: false
@@ -35,6 +42,8 @@ relations:
   reason: '1Cr 24:12: encabeza una de las casas sacerdotales de 24:4-6; Perspicacia «Eliasib» lo trata como sacerdote.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:12：他率领24:4-6中一个祭司家族；《洞悉圣经》“以利亚实”把他看作祭司。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -44,3 +53,11 @@ distinct_from:
 - eliasib-descendiente-de-zatu
 - eliasib-padre-de-jehohanan
 - eliasib-sumo-sacerdote
+
+zh:
+  disambiguation: 第十一班的祭司（代上24:12）；不是大卫的后代，也不是《洞悉圣经》编号的其他以利亚实。
+  name: 以利亚实
+  reason: 《洞悉圣经》“以利亚实”第1条；代上24:12。
+  summary: 亚伦后代中的祭司，大卫组织祭司工作时轮到他的是第十一班。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: zabulon-hijo-de-jacob
 name: Zabulón
 names:
 - name: Zabulón
+  zh:
+    name: 西布伦
 disambiguation: Zabulón hijo de Jacob; no la tribu ni su territorio.
 summary: Sexto hijo que Lea le dio a Jacob. Lea esperaba que con él su esposo la tolerara. Fue padre de Séred, Elón y Jahleel.
 reason: Perspicacia «Zabulón», núm. 1, párr. 2; Gé 30:19, 20 y 46:14.
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Zabulón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zabul%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西布伦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%B8%83%E4%BC%A6/
 - title: Génesis 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/30/
   type: bible
+  zh:
+    title: 创世记 30（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/30/
 relations:
 - type: kin
   person: jacob
@@ -36,6 +44,8 @@ relations:
   reason: 'Perspicacia «Zabulón», párr. 2: Lea le dio a Jacob este sexto hijo (Gé 30:19, 20).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西布伦”第2段：利娅给雅各生了第六个儿子（创30:19、20）。
 - type: kin
   person: lea
   word: mother
@@ -48,6 +58,8 @@ relations:
   reason: 'Perspicacia «Zabulón», párr. 2: Lea le dio a Jacob este sexto hijo (Gé 30:19, 20).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西布伦”第2段：利娅给雅各生了第六个儿子（创30:19、20）。
 - type: born_in
   place: haran
   inferred: true
@@ -61,6 +73,8 @@ relations:
     junto a Harán (Gé 30:20; 35:26).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“便雅悯”第2段：雅各所有的儿子除了便雅悯，都出生在巴旦·亚兰，雅各当时住在哈兰附近（创30:20；35:26）。
 - type: lived_in
   place: egipto
   inferred: false
@@ -69,6 +83,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: entra en Egipto con la casa de Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他随雅各一家进入埃及。
 - type: lived_in
   place: gosen
   inferred: false
@@ -79,6 +95,8 @@ relations:
     con su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创47:4-6、11：法老让约瑟的兄弟们住在歌珊，就是兰塞地，约瑟把他们和父亲安顿在那里。
 - type: died_in
   place: egipto
   inferred: false
@@ -87,13 +105,27 @@ relations:
   reason: 'Éx 1:1, 6: llegó a Egipto con Jacob y allí murió, como sus hermanos y toda aquella generación.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出1:1、6：他随雅各到了埃及，在那里去世，他的兄弟们和那一代人也都如此。
 perspicacia: '1200004679'
 history:
 - date: '2026-09-29'
   change: 'Concordancia en la razón de nacio_en: «todos los hijos […] nacieron», no «nació». El dato no cambia.'
   source: genesis-29
+  zh:
+    change: “出生于”缘由的表述统一为“所有的儿子……都出生”，而不是“出生”。数据不变。
 - date: '2026-09-29'
   change: La razón de dónde nació cita Gé 30:20, donde nace, en lugar de Gé 29:4 y 31:41, que no lo nombran.
   source: genesis-30
+  zh:
+    change: 出生地缘由改引创30:20（西布伦出生之处），不再引创29:4和31:41，那两处没有提到他。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 雅各的儿子西布伦，不是西布伦支派，也不是它的领土。
+  name: 西布伦
+  reason: 《洞悉圣经》“西布伦”第1条，第2段；创30:19、20和46:14。
+  summary: 利娅给雅各生的第六个儿子。利娅希望有了他，丈夫会看重她。他是西烈、以伦和雅利的父亲。
+  checked_on: '2026-11-27'
+  status: pending

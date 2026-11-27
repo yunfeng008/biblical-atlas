@@ -3,6 +3,8 @@ id: hazaya
 name: Hazaya
 names:
 - name: Hazaya
+  zh:
+    name: 哈赛亚
 perspicacia: '1200001924'
 summary: Judaíta descendiente de Selá, el hijo de Judá; antepasado de Maaseya, que vivía en Jerusalén tras el destierro.
 reason: Perspicacia «Hazaya»; Ne 11:5.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Hazaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hazaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈赛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%B5%9B%E9%9B%85/
 relations:
 - type: kin
   person: adaya-hijo-de-joiarib
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 11:5: Hazaya, hijo de Adaya.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:5：哈赛亚是亚大雅的儿子。
 - type: kin
   person: sela-hijo-de-juda
   word: ancestor
@@ -33,5 +40,14 @@ relations:
   reason: Perspicacia «Hazaya» lo da como descendiente de Selá, hijo de Judá (Ne 11:5).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哈赛亚”说他是示拉的后裔，示拉是犹大的儿子（尼11:5）。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 哈赛亚
+  reason: 《洞悉圣经》“哈赛亚”；尼11:5。
+  summary: 犹大人，是示拉（犹大的儿子）的后裔；玛西雅的先祖，玛西雅被掳归回后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

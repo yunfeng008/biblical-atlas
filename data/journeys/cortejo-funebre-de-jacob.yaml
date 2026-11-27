@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1711 y 1710 a.e.c. (tiempo narrativo: después de los 70 días de luto en Egipto por Jacob, muerto en 1711)'
+  zh:
+    text: '公元前1711年到1710年之间（叙事时间：为雅各在埃及守丧70天之后，雅各死于1711年）'
 companions:
 - ruben-hijo-de-jacob
 - simeon-hijo-de-jacob
@@ -52,6 +54,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1711 y 1710 a.e.c. (tiempo narrativo: después de los 70 días de luto en Egipto por Jacob, muerto en 1711)'
+    zh:
+      text: '公元前1711年到1710年之间（叙事时间：为雅各在埃及守丧70天之后，雅各死于1711年）'
   note: Los niños y el ganado se quedan en Gosén; van carros y jinetes.
   reason: Gé 50:7-9 dice que José subió con la corte del faraón y con su familia. Fecha narrativa del suceso «Duelo por Jacob
     en la era de Atad».
@@ -61,6 +65,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '孩子和牲畜留在歌珊；同去的有车和马兵。'
+    reason: '创50:7-9说约瑟和法老的朝臣、家人一起上去。叙事日期见“在亚达禾场为雅各举哀”事件。'
 - order: 2
   place: atad
   reference: Gé 50:10, 11
@@ -72,6 +79,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1711 y 1710 a.e.c. (tiempo narrativo: después de los 70 días de luto en Egipto por Jacob, muerto en 1711)'
+    zh:
+      text: '公元前1711年到1710年之间（叙事时间：为雅各在埃及守丧70天之后，雅各死于1711年）'
   note: En la región del Jordán; por el duelo, los cananeos la llaman Abel-Mizraim. Sin punto en el mapa.
   reason: Gé 50:10, 11 pone siete días de duelo en la era de Atad. Misma fecha narrativa.
   sources:
@@ -80,6 +89,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在约旦河一带；因这场哀悼，迦南人称之为亚伯麦西。地图上没有这个点。'
+    reason: '创50:10、11说他们在亚达禾场哀悼七天。同一叙事日期。'
 - order: 3
   place: macpela
   reference: Gé 50:12, 13
@@ -91,6 +103,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1711 y 1710 a.e.c. (tiempo narrativo: después de los 70 días de luto en Egipto por Jacob, muerto en 1711)'
+    zh:
+      text: '公元前1711年到1710年之间（叙事时间：为雅各在埃及守丧70天之后，雅各死于1711年）'
   note: La cueva del campo que Abrahán compró, frente a Mamré.
   reason: Gé 50:13 dice que lo enterraron en la cueva de Macpelá, en Canaán. Fecha narrativa del suceso «Entierran a Jacob
     en la cueva de Macpelá».
@@ -100,6 +114,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '亚伯拉罕买的那块田里的洞，在幔利对面。'
+    reason: '创50:13说他们把他葬在迦南的麦比拉洞里。叙事日期见“把雅各葬在麦比拉洞里”事件。'
 - order: 4
   place: egipto
   reference: Gé 50:14
@@ -111,6 +128,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1711 y 1710 a.e.c. (tiempo narrativo: después de los 70 días de luto en Egipto por Jacob, muerto en 1711)'
+    zh:
+      text: '公元前1711年到1710年之间（叙事时间：为雅各在埃及守丧70天之后，雅各死于1711年）'
   note: Vuelven todos los que habían subido con él.
   reason: Gé 50:14 hace volver a José a Egipto con sus hermanos tras el entierro. Misma fecha narrativa.
   sources:
@@ -118,3 +137,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '所有和他一起上去的人都回来了。'
+    reason: '创50:14说安葬后约瑟和兄弟们回到埃及。同一叙事日期。'
+zh:
+  name: '约瑟上迦南安葬雅各'
+  summary: '守丧期满，约瑟求法老许可，带着兄弟和大批埃及随从上去。他们在亚达禾场哀悼七天，把雅各葬在麦比拉洞里，回到埃及。'
+  reason: '创50:4-14给出出发、哀悼、安葬和与兄弟们一起回来。雅各死于公元前1711年，旅程在70天守丧（创50:3）之后，没有具体年份。'
+  checked_on: '2026-11-25'
+  status: pending

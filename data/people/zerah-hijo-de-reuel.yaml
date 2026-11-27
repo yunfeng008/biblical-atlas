@@ -3,6 +3,8 @@ id: zerah-hijo-de-reuel
 name: Zérah
 names:
 - name: Zérah
+  zh:
+    name: 谢拉
 perspicacia: 1200004704#1
 disambiguation: Zérah hijo de Reuel; no Zérah hijo de Judá, ni Zóhar hijo de Simeón, llamado también Zérah, ni Zérah el etíope.
 summary: Nieto de Esaú y Basemat por Reuel, y jeque en Edom. Perspicacia no descarta que sea el Zérah de Bozrá cuyo hijo Jobab
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Zérah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Z%C3%A9rah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“谢拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B0%A2%E6%8B%89/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: reuel-hijo-de-esau
@@ -31,6 +39,8 @@ relations:
   reason: 'Gé 36:13: hijo de Reuel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:13：流珥的儿子。
 - type: kin
   person: basemat-hija-de-ismael
   word: grandmother
@@ -40,6 +50,8 @@ relations:
   reason: 'Gé 36:13: se cuenta entre los hijos de Basemat, esposa de Esaú.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:13：他列在以扫的妻子巴实抹的儿子们当中。
 - type: lived_in
   place: edom
   inferred: false
@@ -49,6 +61,8 @@ relations:
   reason: 'Gé 36:17: fue jeque en la tierra de Edom.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:17：他是以东地的族长。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -57,3 +71,11 @@ distinct_from:
 - zerah-hijo-de-adaya
 - zerah-hijo-de-ido
 - zerah-el-etiope
+
+zh:
+  disambiguation: 流珥的儿子谢拉，不是犹大的儿子谢拉、西缅的儿子琐辖（也叫谢拉），也不是古实人谢拉。
+  name: 谢拉
+  reason: 《洞悉圣经》“谢拉”第1和第2条；创36:13、17。
+  summary: 以扫和巴实抹的孙子，经流珥所生，是以东的一个族长。《洞悉圣经》认为他可能就是波斯拉的谢拉，他的儿子约巴在以东作王。
+  checked_on: '2026-11-27'
+  status: pending

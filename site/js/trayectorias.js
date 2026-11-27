@@ -77,8 +77,7 @@ function inicioMes(y, mes, esAnioHebreo = false) {
   const A = anioHebreo(!esAnioHebreo && m.orden >= 11 ? y - 1 : y);
   const k = Math.min(m.orden, A.meses.length + 1) - 1;
   if (k < A.meses.length) return A.meses[k].a;
-  BE.avisar?.(`Según nuestro cálculo, aproximado, el año hebreo que empezó en ${BE.fmtAnio(A.anio)} no tuvo ${m.nombre}: `
-    + `la fecha cae en ${nombreMes(c.porOrden.get(1), A.anio + 1).nombre || 'nisán'}.`, 8000);
+  BE.avisar?.(BE.t('Según nuestro cálculo, aproximado, el año hebreo que empezó en {anio} no tuvo {mes}: la fecha cae en {siguiente}.', { anio: BE.fmtAnio(A.anio), mes: m.nombre, siguiente: nombreMes(c.porOrden.get(1), A.anio + 1).nombre || (BE.idioma?.current === 'zh' ? '尼散月' : 'nisán') }), 8000);
   return A.meses.at(-1).b;
 }
 /** Nombre del mes en la época del año hebreo y (desde/hasta de `nombres`, como los lugares). Si ningún nombre es de
@@ -954,7 +953,7 @@ function edad(persona, t) {
   const n = Math.floor(t - (v[0] + v[1]) / 2);
   if (n < 0 || n > 130) return null;
   const f = r ? r.fecha : ev.fecha;
-  return { n, texto: `c. ${n} ${n === 1 ? 'año' : 'años'}`, nacimiento: f.texto || '', fuentes: (r || ev).fuentes || [] };
+  return { n, texto: BE.idioma?.current === 'zh' ? `约${n}岁` : `c. ${n} ${n === 1 ? 'año' : 'años'}`, nacimiento: f.texto || '', fuentes: (r || ev).fuentes || [] };
 }
 
 // ---------------------------------------------------------------------------

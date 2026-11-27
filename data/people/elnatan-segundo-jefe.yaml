@@ -3,6 +3,8 @@ id: elnatan-segundo-jefe
 name: Elnatán
 names:
 - name: Elnatán
+  zh:
+    name: 以利拿单
 perspicacia: 1200001331#3
 disambiguation: El segundo Elnatán de la lista de jefes de Esd 8:16; no el primero ni el maestro del mismo versículo, ni el
   padre de Nehustá.
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Elnatán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elnat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%8B%BF%E5%8D%95/
 relations:
 - type: accompanies
   person: esdras
@@ -32,6 +37,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: true
   sources:
   - esdras-8
@@ -40,5 +47,15 @@ relations:
     que iban con Esdras.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:15、16：他在亚哈瓦河边的营地，以斯拉派他去找利未人；《洞悉圣经》把他算在随以斯拉同行的人当中。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 拉8:16首领名单上的第二位以利拿单；不是第一位，也不是同一节经文里的教师，更不是尼护施她的父亲。
+  name: 以利拿单
+  reason: 《洞悉圣经》“以利拿单”第2、3和4条；拉8:16、17。
+  summary: 两位名叫以利拿单的首领中的第二位，以斯拉在亚哈瓦河边派他们去迦西斐雅见易多，请他派利未人和圣殿仆役来。
+  checked_on: '2026-11-27'
+  status: pending

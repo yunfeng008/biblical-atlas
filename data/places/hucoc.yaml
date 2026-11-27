@@ -3,11 +3,19 @@ id: hucoc
 name: Hucoc
 names:
 - name: Hucoc
+  zh:
+    name: '胡各'
 - name: Huqqoq
   note: Grafía de la nota de Jos 19:34 y de Perspicacia.
+  zh:
+    name: '胡割'
+    note: '书19:34的注释和《洞悉圣经》用的拼法。'
 - name: Huqoq
   modern: true
   note: Población actual con la que Perspicacia identifica la ciudad, aunque algunos la creen demasiado al norte y al este.
+  zh:
+    name: '胡戈'
+    note: '《洞悉圣经》认为这座城就是现在这个居民点，不过有人认为它太偏北、太偏东了。'
 type: city
 lat: 32.8847
 lon: 35.4789
@@ -26,8 +34,21 @@ links:
 - title: 'Perspicacia: «Huqqoq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Huqqoq/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“胡割”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%83%A1%E5%89%B2/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '胡各'
+  summary: '拿弗他利边界上的城市，被认为是现代胡戈，在加利利海北端以西约7公里。有人认为它太偏北、太偏东了。'
+  reason: '《洞悉圣经》“胡割”；书19:34。OpenBible：只有一个点。'
+  coord_note: '雅库克的点，是 OpenBible 的第二认定，就是《洞悉圣经》提到的现代胡戈。'
+  checked_on: '2026-11-25'
+  status: pending

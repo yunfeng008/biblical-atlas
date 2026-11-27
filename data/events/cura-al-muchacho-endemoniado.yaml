@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Tras la Pascua de 32 e.c.
+  zh:
+    text: '公元32年逾越节之后'
 places:
 - cesarea-de-filipo
 people:
@@ -35,5 +37,15 @@ history:
 - date: '2026-09-29'
   change: 'Se añade lo que cuenta Marcos: Jesús dice que esa clase de espíritu solo sale con oración (Mr 9:29).'
   source: marcos-9
+  zh:
+    change: '加上马可记载的内容：耶稣说这种鬼只有靠祷告才能赶出去（可9:29）。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '医治一个被鬼附的男孩'
+  summary: '从山上下来，耶稣赶出了一个男孩身上的鬼，门徒却治不好他。耶稣告诉他们，他们缺少信心，这种鬼只有靠祷告才能赶出去。'
+  reason: '附录A7-E的表格给出了时间和地点。《耶稣》第61章。'
+  search: '医治被鬼附的男孩'
+  checked_on: '2026-11-25'
+  status: pending

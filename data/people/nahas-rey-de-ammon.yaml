@@ -3,6 +3,8 @@ id: nahas-rey-de-ammon
 name: Nahás
 names:
 - name: Nahás
+  zh:
+    name: 拿哈施
 perspicacia: 1200003167#1
 disambiguation: El rey ammonita que sitió Jabés al empezar el reinado de Saúl y el padre de Hanún (Perspicacia, núm. 1); no
   el padre de Abigaíl ni el de Sobí (núm. 2 y 3).
@@ -25,9 +27,15 @@ links:
 - title: 'Perspicacia: «Nahás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nah%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿辖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E8%BE%96/
 - title: 1 Samuel 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/11/
   type: bible
+  zh:
+    title: 撒母耳记上 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/11/
 relations:
 - type: lived_in
   place: ammon
@@ -40,6 +48,8 @@ relations:
   reason: 1Sa 11:1 lo llama el ammonita y 1Sa 12:12 lo presenta como rey de los ammonitas.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上11:1称他为亚扪人，撒上12:12说他是亚扪人的王。
 - type: tie
   person: david
   caption: le mostró amor leal
@@ -53,22 +63,45 @@ relations:
     «Hanún», núm. 1, da ese trato como el motivo del envío.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 大卫派人安慰哈嫩，因为拿哈施、他的父亲，曾以忠贞之爱待他（撒下10:2；代上19:2）；《洞悉圣经》“哈嫩”第1条说，这种对待是派人去的缘故。
+    caption: 向他显出忠贞之爱
+    inverse_caption: 从他领受了忠贞之爱
 history:
 - date: '2026-09-29'
   change: La ficha cubre también al Nahás de 2Sa 10, padre de Hanún, porque Perspicacia lo pone en la misma entrada núm. 1.
   source: 2-samuel-10
+  zh:
+    change: 本卡也涵盖撒下10章的拿哈施、哈嫩的父亲，因为《洞悉圣经》把他放在同一条第1条。
 - date: '2026-09-29'
   change: El resumen añade al Nahás de 2Sa 10:1, 2, que fue leal a David y cuya muerte llevó a la guerra con Hanún, su hijo.
   source: 2-samuel-10
+  zh:
+    change: 摘要补上撒下10:1、2的拿哈施，他忠于大卫，他的死导致与他的儿子哈嫩开战。
 - date: '2026-09-29'
   change: 'La ficha ya es la del padre de Hanún (misma entrada de Perspicacia): lo que no afirmamos es que sean un solo hombre
     y no padre e hijo.'
   source: 2-samuel-10
+  zh:
+    change: 本卡就是哈嫩的父亲那位（《洞悉圣经》同一条）：我们没有断言的是他们是同一个人而不是父子。
 - date: '2026-09-29'
   change: La entrada núm. 1 incluye al padre de Hanún (2Sa 10:1, 2).
   source: 2-samuel-10
+  zh:
+    change: 第1条包括哈嫩的父亲（撒下10:1、2）。
 checked_on: '2026-10-15'
 status: verified
 distinct_from:
 - nahas-padre-de-abigail
 - nahas-de-raba
+
+zh:
+  disambiguation: 围攻雅比的亚扪王（扫罗作王之初）和哈嫩的父亲（《洞悉圣经》第1条）；不是亚比该的父亲，也不是朔比的父亲（第2、3条）。
+  name: 拿哈施
+  not_claimed:
+  - 他死在雅比之战：这是约瑟夫的说法，圣经没有这样说。
+  - 撒上11章那位王和哈嫩的父亲是同一个人：假如拿哈施死于与扫罗的战斗（如约瑟夫所说），《洞悉圣经》认为后者是他的儿子和继位者。
+  reason: 《洞悉圣经》“拿哈施”第1条和“撒母耳”；撒上11:1-11；12:12。同一条也包括撒下10:1、2的拿哈施、哈嫩的父亲，不过认为他可能是前者的儿子。
+  summary: 扫罗开始作王时的亚扪王。他的威胁促使以色列求立王，扫罗在雅比打散了他的军队。这个名字也涵盖忠于大卫的那位拿哈施，他的死引发了与哈嫩的战争。
+  checked_on: '2026-11-27'
+  status: pending

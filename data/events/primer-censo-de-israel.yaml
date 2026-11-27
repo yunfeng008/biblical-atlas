@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1 de ziv (iyar) de 1512 a.e.c.
+  zh:
+    text: '公元前1512年西弗月（以珥月）1日'
   detail:
     month: iyar
     day: 1
@@ -49,8 +51,21 @@ links:
 - title: Números 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/1/
   type: bible
+  zh:
+    title: '民数记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/1/'
 - title: 'Perspicacia: «Inscripción»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Inscripci%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“人口登记”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%BA%E5%8F%A3%E7%99%BB%E8%AE%B0/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西和亚伦进行以色列第一次人口登记'
+  summary: '耶和华吩咐按支派登记20岁以上能上阵打仗的男子。摩西和亚伦与各支派的首领一起，数出603,550人。利未人不算在内：他们要照管会幕。'
+  reason: '民1:1、18：出埃及后第二年第二个月的第一天，研究3把出埃及定在公元前1513年。《洞悉圣经》“亚米忽”和“亚米沙代”把人口登记定在公元前1512年。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: antotiya
 name: Antotiya
 names:
 - name: Antotiya
+  zh:
+    name: 安多提雅
 perspicacia: '1200000289'
 summary: Benjamita, uno de los hijos de Sasac.
 reason: Perspicacia «Antotiya»; 1Cr 8:24, 25, 28.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Antotiya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Antotiya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“安陀提雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%89%E9%99%80%E6%8F%90%E9%9B%85/
 relations:
 - type: kin
   person: sasac
@@ -23,6 +28,8 @@ relations:
   reason: 1Cr 8:25 lo cuenta entre los hijos de Sasac.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:25把他列在沙煞的儿子当中。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -31,5 +38,14 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单上的父系家族首领住在耶路撒冷。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 安多提雅
+  reason: 《洞悉圣经》“安多提雅”；代上8:24、25、28。
+  summary: 便雅悯人，沙煞的儿子之一。
+  checked_on: '2026-11-27'
+  status: pending

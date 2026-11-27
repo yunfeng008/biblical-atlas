@@ -3,6 +3,8 @@ id: dedan-hijo-de-raama
 name: Dedán
 names:
 - name: Dedán
+  zh:
+    name: 底但
 perspicacia: 1200001143#1
 disambiguation: El cusita hijo de Raamá; no Dedán, descendiente de Abrahán por Joqsán.
 summary: Hijo de Raamá, de la línea de Cus. Su descendencia al parecer pobló una parte de Arabia.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Dedán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ded%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底但”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E4%BD%86/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: raama
@@ -29,7 +37,17 @@ relations:
   reason: 'Gé 10:7: Raamá tuvo dos hijos, Seba y Dedán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:7：拉玛生了两个儿子，西巴和底但。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - dedan-hijo-de-jocsan
+
+zh:
+  disambiguation: 拉玛的儿子、古实人底但；不是亚伯拉罕经约珊的后代底但。
+  name: 底但
+  reason: 《洞悉圣经》“底但”第1条；创10:7。
+  summary: 拉玛的儿子，古实一系。他的后代看来住在阿拉伯的一部分。
+  checked_on: '2026-11-27'
+  status: pending

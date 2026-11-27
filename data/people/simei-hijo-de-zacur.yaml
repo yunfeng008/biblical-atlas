@@ -3,6 +3,8 @@ id: simei-hijo-de-zacur
 name: Simeí
 names:
 - name: Simeí
+  zh:
+    name: 示每
 perspicacia: 1200004047#6
 disambiguation: Simeí hijo de Zacur, de Simeón (núm. 6 de Perspicacia); no el hermano de Zorobabel ni el benjaminita que maldijo
   a David.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Simeí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示每”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%AF%8F/
 relations:
 - type: kin
   person: zacur-hijo-de-hamuel
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 4:26: su hijo Simeí; Perspicacia «Simeí», núm. 6, lo llama hijo de Zacur.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:26：他的儿子示每；《洞悉圣经》“示每”第6条称他为撒刻的儿子。
 distinct_from:
 - simei-partidario-de-david
 - simei-hijo-de-guera
@@ -48,3 +55,11 @@ distinct_from:
 - simei-levita-de-tiempos-de-esdras
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 撒刻的儿子示每，属西缅（《洞悉圣经》第6条），不是所罗巴伯的兄弟，也不是咒骂大卫的便雅悯人。
+  name: 示每
+  reason: 《洞悉圣经》“示每”；代上4:26、27。
+  summary: 西缅人，撒刻的儿子。他生了十六个儿子、六个女儿，比他的兄弟们多得多。
+  checked_on: '2026-11-27'
+  status: pending

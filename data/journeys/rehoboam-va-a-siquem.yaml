@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 997 a.e.c.
+  zh:
+    text: '公元前997年'
 companions: []
 summary: Rehoboam va a Siquem para que Israel lo proclame rey. No quiere aligerar la carga del pueblo, y diez tribus se separan.
   Matan a pedradas a Adoram y él escapa en su carro a Jerusalén.
@@ -35,6 +37,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 997 a.e.c.
+    zh:
+      text: '公元前997年'
   note: null
   reason: '1Re 12:1: Rehoboam va a Siquem. Fecha del suceso division-del-reino.'
   sources:
@@ -44,6 +48,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王上12:1：罗波安去示剑。“王国分裂”事件的日期。'
 - order: 2
   place: jerusalen
   reference: 1Re 12:18-24; 2Cr 10:18; 11:1-4
@@ -55,6 +61,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 997 a.e.c.
+    zh:
+      text: '公元前997年'
   note: Reúne a Judá y a Benjamín para la guerra, pero Semaya se lo impide.
   reason: 1Re 12:18, 21 lo lleva a Jerusalén. Fecha del suceso israel-mata-a-pedradas-a-adoram.
   sources:
@@ -63,3 +71,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他召集犹大和便雅悯去打仗，但示玛雅拦住了他。'
+    reason: '王上12:18、21说他到了耶路撒冷。“以色列人用石头打死亚多兰”事件的日期。'
+zh:
+  name: '罗波安去示剑'
+  summary: '罗波安去示剑，要以色列人立他为王。他不肯减轻百姓的重担，十个支派就分出去了。他们用石头打死亚多兰，他坐车逃回耶路撒冷。'
+  reason: '王上12:1-24和代下10:1-11:4记述出发、分裂和逃跑。“王国分裂”和“以色列人用石头打死亚多兰”事件的日期。'
+  checked_on: '2026-11-27'
+  status: pending

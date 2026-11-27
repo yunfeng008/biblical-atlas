@@ -3,6 +3,8 @@ id: johanan-hijo-de-azarias
 name: Johanán
 names:
 - name: Johanán
+  zh:
+    name: 约哈难
 perspicacia: 1200002488#3
 disambiguation: Johanán hijo de Azarías (1Cr 6:9, 10); no es ninguno de los otros Johanán que numera Perspicacia «Johanán».
 distinct_from:
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Johanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Johan%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%93%88%E5%8D%97/
 relations:
 - type: kin
   person: azarias-hijo-de-ahimaaz
@@ -33,6 +38,8 @@ relations:
   reason: 1Cr 6:9 lo da como hijo de Azarías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:9说他是亚撒利雅的儿子。
 - type: holds_office
   office: high_priest
   inferred: true
@@ -42,5 +49,15 @@ relations:
   reason: Perspicacia «Johanán», núm. 3, lo llama sumo sacerdote (1Cr 6:9, 10).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约哈难”第3条称他为大祭司（代上6:9、10）。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约哈难
+  disambiguation: 亚撒利雅的儿子约哈难（代上6:9、10）；不是《洞悉圣经》“约哈难”编号的其他约哈难。
+  summary: 大祭司，亚撒利雅的儿子，另一个亚撒利雅的父亲；《洞悉圣经》认为他很可能就是乌西雅擅自行事的时候在任的那位。
+  reason: 《洞悉圣经》“约哈难”第3条；代上6:9、10。
+  checked_on: '2026-11-27'
+  status: pending

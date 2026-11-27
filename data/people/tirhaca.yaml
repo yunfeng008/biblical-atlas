@@ -3,8 +3,13 @@ id: tirhaca
 name: Tirhacá
 names:
 - name: Tirhacá
+  zh:
+    name: 特哈加
 - name: Tirhaqá
   note: Grafía de Perspicacia.
+  zh:
+    name: 特哈加
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200004422'
 summary: Rey etíope que gobernaba Egipto en tiempos de Ezequías y salió a luchar contra Senaquerib cuando este atacaba Libná.
   «Las profecías de Isaías I» lo da como el faraón del que se burla el rabsaqué.
@@ -20,12 +25,21 @@ links:
 - title: 'Perspicacia: «Tirhaqá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tirhaq%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“特哈加”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E5%93%88%E5%8A%A0/
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: 列王纪下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/
 - title: Isaías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/36/
   type: bible
+  zh:
+    title: 以赛亚书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/36/
 relations:
 - type: holds_office
   office: king
@@ -39,8 +53,19 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛37:9称他为古实王；《洞悉圣经》“特哈加”补充说，他是统治埃及的古实君主。
 checked_on: '2026-09-30'
 status: verified
 not_claimed:
 - 'Que sea con seguridad el Taharka de los historiadores: Perspicacia dice que las fechas que ellos le dan no cuadran con
   la cronología bíblica.'
+
+zh:
+  name: 特哈加
+  not_claimed:
+  - 他肯定就是历史学家的塔哈卡：《洞悉圣经》说，历史学家给他的年代和圣经年表对不上。
+  reason: 《洞悉圣经》“特哈加”；赛37:9；王下19:9。《以赛亚的预言（一）》第29章第8段，关于赛36:6。
+  summary: 古实王，在希西家时代统治埃及。西拿基立攻打立拿时，他出兵迎战。《以赛亚的预言（一）》认为，拉伯沙基嘲笑的法老就是他。
+  checked_on: '2026-11-27'
+  status: pending

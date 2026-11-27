@@ -3,6 +3,8 @@ id: ulam-de-manases
 name: Ulam
 names:
 - name: Ulam
+  zh:
+    name: 乌兰
 perspicacia: 1200004503#1
 disambiguation: Ulam de Manasés, padre de Bedán; no Ulam hijo de Éshec, el benjamita descendiente de Saúl.
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Ulam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ulam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E5%85%B0/
 relations:
 - type: kin
   person: makir-hijo-de-manases
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 7:16, 17: hijo de Peres o de Seres, que eran hijos de Makir.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:16、17：比勒斯或示利施的儿子，他们是玛吉的儿子。
 - type: kin
   person: requem-de-manases
   word: brother
@@ -35,5 +42,15 @@ relations:
   reason: 1Cr 7:16 los nombra juntos como hijos del mismo padre.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:16把他们并列为同一个父亲的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 玛拿西的乌兰，比但的父亲，不是扫罗后代便雅悯人以设的儿子乌兰。
+  name: 乌兰
+  reason: 《洞悉圣经》“乌兰”第1条；代上7:14、16、17。
+  summary: 玛拿西人，玛吉的后代，比但的父亲。
+  checked_on: '2026-11-27'
+  status: pending

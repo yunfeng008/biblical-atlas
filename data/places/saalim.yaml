@@ -3,6 +3,8 @@ id: saalim
 name: Saalim
 names:
 - name: Saalim
+  zh:
+    name: '沙琳'
 type: region
 lat: null
 lon: null
@@ -24,6 +26,10 @@ candidates:
   reason: Perspicacia dice que lo que mejor encaja con el relato es el territorio de Efraín.
   coord_source: calculation
   note: 'Centro y radio de la ficha territorio-de-efrain: punto medio entre Siló y Siquem de OpenBible; el radio es nuestro.'
+  zh:
+    name: '以法莲领地'
+    reason: '《洞悉圣经》说，与记载最吻合的是以法莲领地。'
+    note: '以法莲领地条目的圆心和半径：OpenBible示罗与示剑之间的中点；半径是我们定的。'
 - name: Tierra de Sual
   geometry:
     type: point
@@ -37,6 +43,9 @@ candidates:
   reason: Perspicacia recoge que algunos la toman por la tierra de Sual de 1Sa 13:17, sin darlo por bueno.
   coord_source: openbible:ab6f1f0
   coord_url: https://www.openbible.info/geo/ancient/ab6f1f0/shaalim
+  zh:
+    name: '书亚地'
+    reason: '《洞悉圣经》记载，有人将其等同于撒上13:17中的书亚地，但并未认可此说。'
 summary: Tierra o distrito por el que pasó Saúl buscando los burros de su padre. No se sabe dónde estaba, porque su ruta es
   difícil de seguir.
 reason: 'Perspicacia «Saalim»; 1Sa 9:4. Sin punto seguro: dos candidatos.'
@@ -48,8 +57,20 @@ links:
 - title: 'Perspicacia: «Saalim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Saalim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙琳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E7%90%B3/'
 - title: 1 Samuel 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/9/
   type: bible
+  zh:
+    title: '撒母耳记上 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/9/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '沙琳'
+  summary: '扫罗寻找父亲的驴时经过的土地或地区。不知道它在哪里，因为他的路线难以追踪。'
+  reason: '《洞悉圣经》“沙琳”；撒上9:4。无确定地点：有两个候选地点。'
+  checked_on: '2026-11-27'
+  status: pending

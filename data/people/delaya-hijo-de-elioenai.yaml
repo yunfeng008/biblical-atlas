@@ -3,6 +3,8 @@ id: delaya-hijo-de-elioenai
 name: Delayá
 names:
 - name: Delayá
+  zh:
+    name: 第莱雅
 perspicacia: 1200001148#5
 summary: Uno de los siete hijos de Elioenái, de la línea de David por Salomón.
 reason: Perspicacia «Delayá»; 1Cr 3:24.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Delayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Delay%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“第莱雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%AC%AC%E8%8E%B1%E9%9B%85/
 relations:
 - type: kin
   person: elioenai-hijo-de-nearias
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 3:24: uno de los siete hijos de Elioenái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:24：以利约乃的七个儿子之一。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: Delayá, hijo de Elioenái y descendiente de David; no el sacerdote que dio nombre a un turno en días de David.
@@ -32,3 +39,11 @@ distinct_from:
 - delaya-hijo-de-semaya
 - delaya-sin-registro
 - delaya-hijo-de-mehetabel
+
+zh:
+  disambiguation: 以利约乃的儿子第莱雅，大卫的后代；不是大卫时代给祭司班命名的祭司。
+  name: 第莱雅
+  reason: 《洞悉圣经》“第莱雅”；代上3:24。
+  summary: 以利约乃的七个儿子之一，出自大卫经所罗门一系。
+  checked_on: '2026-11-27'
+  status: pending

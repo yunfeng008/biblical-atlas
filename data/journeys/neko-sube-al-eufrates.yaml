@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 628 a.e.c.
+  zh:
+    text: '公元前628年'
 companions: []
 summary: Nekó sube desde Egipto hacia el Éufrates para ayudar al rey de Asiria. En Meguidó mata a Josías; después encarcela
   a Jehoacaz en Riblá, pone a Jehoiaquim en el trono y se lleva a Jehoacaz a Egipto.
@@ -40,6 +42,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 628 a.e.c.
+    zh:
+      text: '公元前628年'
   note: Salida.
   reason: 2Re 23:29 lo llama rey de Egipto y 2Cr 35:20 dice que subió. Fecha del suceso muerte-de-josias.
   sources:
@@ -48,6 +52,9 @@ stops:
   - it-neko
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发。'
+    reason: '王下23:29称他为埃及王，代下35:20说他上去了。“约西亚之死”事件的日期。'
 - order: 2
   place: meguido
   reference: 2Re 23:29; 2Cr 35:22-24
@@ -59,6 +66,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 628 a.e.c.
+    zh:
+      text: '公元前628年'
   note: Iba hacia Carquemis, junto al Éufrates (2Cr 35:20), pero el texto no dice que llegara. Antes de la batalla manda
     mensajeros a Josías.
   reason: '2Re 23:29 y 2Cr 35:22: se enfrenta a Josías en Meguidó. Suceso muerte-de-josias.'
@@ -68,6 +77,9 @@ stops:
   - it-meguido
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他正往幼发拉底河边的迦基米施去（代下35:20），但经文没有说他到了。开战之前，他派使者去见约西亚。'
+    reason: '王下23:29和代下35:22：他在米吉多迎战约西亚。“约西亚之死”事件。'
 - order: 3
   place: ribla
   reference: 2Re 23:33
@@ -79,6 +91,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 628 a.e.c.
+    zh:
+      text: '公元前628年'
   note: En la tierra de Hamat; allí encarcela a Jehoacaz.
   reason: '2Re 23:33: mete en prisión a Jehoacaz en Riblá; Perspicacia «Nekó» lo pone unos tres meses después de Meguidó.
     Suceso neko-destrona-a-jehoacaz.'
@@ -88,6 +102,9 @@ stops:
   - it-neko
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在哈马地；他在那里囚禁约哈斯。'
+    reason: '王下23:33：他在利比拉囚禁约哈斯；《洞悉圣经》“尼哥”条说那是米吉多之后约三个月。“尼哥废黜约哈斯”事件。'
 - order: 4
   place: egipto
   reference: 2Re 23:34; 2Cr 36:4
@@ -99,6 +116,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 628 a.e.c.
+    zh:
+      text: '公元前628年'
   note: Se lleva preso a Jehoacaz.
   reason: '2Re 23:34 y 2Cr 36:4: se lleva a Jehoacaz a Egipto. Suceso neko-destrona-a-jehoacaz.'
   sources:
@@ -107,3 +126,12 @@ stops:
   - it-neko
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他把约哈斯带去囚禁。'
+    reason: '王下23:34和代下36:4：他把约哈斯带到埃及。“尼哥废黜约哈斯”事件。'
+zh:
+  name: '尼哥上幼发拉底河去'
+  summary: '尼哥从埃及上去，往幼发拉底河去帮助亚述王。他在米吉多杀了约西亚；之后把约哈斯囚在利比拉，立约雅敬为王，又把约哈斯带到埃及。'
+  reason: '王下23:29-35和代下35:20-36:4给出各站。“约西亚之死”和“尼哥废黜约哈斯”事件的日期，都是公元前628年。'
+  checked_on: '2026-11-27'
+  status: pending

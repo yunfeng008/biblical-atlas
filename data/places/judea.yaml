@@ -3,6 +3,8 @@ id: judea
 name: Judea
 names:
 - name: Judea
+  zh:
+    name: '犹太'
 type: region
 lat: 31.77667
 lon: 35.23417
@@ -41,19 +43,38 @@ links:
 - title: 'Perspicacia: «Judea»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Judea/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹太”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%AA/'
 - title: Mateo 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/24/
   type: bible
+  zh:
+    title: '马太福音 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/24/'
 history:
 - date: '2026-09-29'
   change: 'La razón citaba Heb 13:24, pero Judea no sale en Hebreos 13: ese versículo nombra Italia. Se quita la cita y se
     pone Mt 24:16.'
   source: mateo-24
+  zh:
+    change: '理由原来引用来13:24，但犹太没有出现在希伯来书13章：那节经文提到的是意大利。去掉这个引用，改成太24:16。'
 - date: '2026-09-29'
   change: 'Sale hebreos-13 de fuentes: Judea no aparece en Hebreos 13 (Heb 13:24 nombra Italia). Entra Mt 24:16.'
   source: mateo-24
+  zh:
+    change: '来源去掉希伯来书13章：犹太没有出现在希伯来书13章（来13:24提到意大利）。加上太24:16。'
 - date: '2026-09-29'
   change: Sale el enlace a Hebreos 13, que no nombra Judea; entra Mateo 24.
   source: mateo-24
+  zh:
+    change: '去掉希伯来书13章的链接，那章没有提到犹太；加上马太福音24章。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '犹太'
+  summary: '巴勒斯坦的地区，在撒玛利亚以南，有耶路撒冷；确切的边界不得而知。'
+  reason: '《洞悉圣经》“犹太”：边界见第1段；公元66年，基督徒按耶稣在太24:16的命令，从那里逃到山上。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: 'OpenBible 给出的代表点，与耶路撒冷相同；该地区要大得多。'
+  checked_on: '2026-11-25'
+  status: pending

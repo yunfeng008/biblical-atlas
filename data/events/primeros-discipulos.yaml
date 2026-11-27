@@ -11,6 +11,8 @@ date:
   text: otoño de 29 e.c.
   detail:
     season: autumn
+  zh:
+    text: '公元29年秋天'
 narrative_order:
   series: a7
   order: 13
@@ -41,5 +43,14 @@ history:
   change: Jn 1:19-28, los enviados de Jerusalén que interrogan a Juan, pasa a juan-niega-ser-el-cristo. Aquí queda desde que
     Juan señala al Cordero de Dios.
   source: juan-1
+  zh:
+    change: '约1:19-28，耶路撒冷来的人盘问约翰，归入 juan-niega-ser-el-cristo。这里从约翰指出上帝的羔羊开始。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约翰指出上帝的羔羊；头几位门徒'
+  summary: '约翰指着耶稣说他是上帝的羔羊。约翰的两个门徒——安得烈和很可能是使徒约翰——跟从了耶稣；安得烈带来自己的兄弟西门，第二天腓力和拿但业也加入了。'
+  reason: '附录A7-B第3行：约旦河对岸的伯大尼。《洞悉圣经》“安得烈”（第3段）把它定在29年秋天；“约翰”（第3条）确认另一个门徒是谁。'
+  checked_on: '2026-11-25'
+  status: pending

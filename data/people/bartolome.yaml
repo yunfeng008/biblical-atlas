@@ -4,6 +4,9 @@ name: Bartolomé
 names:
 - name: Bartolomé
   note: 'Patronímico: significa «hijo de Tolmai» (Perspicacia).'
+  zh:
+    name: '巴多罗买'
+    note: '父名：意思是“多买的儿子”（《洞悉圣经》）。'
 perspicacia: '1200000569'
 summary: Uno de los doce apóstoles. Mateo y Lucas lo nombran junto a Felipe, y por eso Perspicacia y la nota de Mt 10:3 ven
   en él, sin darlo por seguro, al Natanael del Evangelio de Juan.
@@ -19,9 +22,15 @@ links:
 - title: 'Perspicacia: «Bartolomé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bartolom%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴多罗买”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%A4%9A%E7%BD%97%E4%B9%B0/'
 - title: Mateo 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/10/
   type: bible
+  zh:
+    title: '马太福音 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/10/'
 relations:
 - type: disciple_of
   person: jesus
@@ -33,6 +42,8 @@ relations:
   reason: Mt 10:3 lo pone entre los doce apóstoles.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太10:3把他列在十二使徒当中。'
 - type: same_as
   person: natanael
   inferred: true
@@ -46,5 +57,13 @@ relations:
   checked_on: '2026-09-29'
   certainty: probable
   status: verified
+  zh:
+    reason: '前三本福音书把巴多罗买和腓力放在一起，约翰福音则把拿但业和腓力放在一起；《洞悉圣经》认为这很可能，但不肯定。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '巴多罗买'
+  summary: '十二使徒之一。马太和路加把他和腓力放在一起，因此《洞悉圣经》和太10:3的学习注释认为，他很可能就是约翰福音中的拿但业，但不肯定。'
+  reason: '《洞悉圣经》“巴多罗买”和“拿但业”（第1段）；太10:3的学习注释。'
+  checked_on: '2026-11-25'
+  status: pending

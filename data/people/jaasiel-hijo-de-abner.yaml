@@ -3,6 +3,8 @@ id: jaasiel-hijo-de-abner
 name: Jaasiel
 names:
 - name: Jaasiel
+  zh:
+    name: 雅西业
 perspicacia: 1200002262#2
 disambiguation: Jaasiel hijo de Abner, príncipe de Benjamín con David; no el guerrero mezobaíta de la lista de los poderosos.
 summary: Hijo de Abner, el que había mandado el ejército de Saúl. En días del rey David encabezaba a los benjaminitas como
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Jaasiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jaasiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅西业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E8%A5%BF%E4%B8%9A/
 - title: 'Perspicacia: «Abner»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abner/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“押尼珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E5%B0%BC%E7%8F%A5/
 relations:
 - type: kin
   person: abner
@@ -30,6 +38,8 @@ relations:
   reason: '1Cr 27:21: Jaasiel hijo de Abner; Perspicacia «Abner» lo da como su único hijo registrado.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:21：雅西业是押尼珥的儿子；《洞悉圣经》“押尼珥”说他是押尼珥唯一有记载的儿子。
 - type: holds_office
   office: leader
   inferred: false
@@ -38,7 +48,17 @@ relations:
   reason: '1Cr 27:21, 22: era el líder de Benjamín, uno de los príncipes de las tribus de Israel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:21、22：他是便雅悯的首领，是以色列各支派的首领之一。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - jaasiel-el-mezobaita
+
+zh:
+  disambiguation: 押尼珥的儿子雅西业，大卫时代便雅悯的首领；不是大能勇士名单里的米锁巴人。
+  name: 雅西业
+  reason: 《洞悉圣经》“雅西业”第2条和“押尼珥”；代上27:21。
+  summary: 押尼珥的儿子；押尼珥曾统领扫罗的军队。在大卫王时代，他是便雅悯人的首领。
+  checked_on: '2026-11-27'
+  status: pending

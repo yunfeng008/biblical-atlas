@@ -3,6 +3,8 @@ id: silsa
 name: Silsá
 names:
 - name: Silsá
+  zh:
+    name: 西勒撒
 perspicacia: '1200004041'
 summary: Aserita valiente, uno de los principales de la tribu, hijo o descendiente de Zofá.
 reason: Perspicacia «Silsá»; 1Cr 7:36, 37, 40.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Silsá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sils%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“施沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%96%BD%E6%B2%99/
 relations:
 - type: kin
   person: zofa
@@ -24,5 +29,14 @@ relations:
   reason: 1Cr 7:37 lo pone entre los hijos de Zofá; Perspicacia «Silsá» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:37把他列在琐法的儿子当中；《洞悉圣经》“西勒撒”没有说清他是儿子还是后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 西勒撒
+  reason: 《洞悉圣经》“西勒撒”；代上7:36、37、40。
+  summary: 亚设的勇士，支派中的首领之一，是琐法的儿子或后代。
+  checked_on: '2026-11-27'
+  status: pending

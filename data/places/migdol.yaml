@@ -5,6 +5,9 @@ names:
 - name: Migdol
   note: Significa «torre». Perspicacia separa este Migdol del éxodo (núm. 1) del que nombran Jeremías y Ezequiel (núm. 2),
     aunque podrían ser el mismo.
+  zh:
+    name: 密多
+    note: 意思是“塔”。《洞悉圣经》把出埃及的这个密多（第1条）跟耶利米和以西结提到的那个（第2条）分开，虽然可能是同一个。
 type: region
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
   coord_source: openbible:a22663b
   coord_url: https://www.openbible.info/geo/ancient/a22663b/baal-zephon
   note: Punto de Jebel ʽAtaqah en la ficha «Baal-zephon» de OpenBible.
+  zh:
+    name: 杰贝勒·阿塔卡的高处，在苏伊士湾顶上
+    note: OpenBible 的“巴力洗分”条目中杰贝勒·阿塔卡的点。
+    reason: 《洞悉圣经》把它提议为边境瞭望塔可能的位置，虽然承认没有什么把这座山跟这个名字联系起来。
 summary: Lugar de la frontera de Egipto que sirvió de referencia para el campamento de Pihahirot, entre Migdol y el mar. Quizá
   era una atalaya; no se sabe dónde estaba.
 reason: Perspicacia «Migdol», núm. 1; Éx 14:2. OpenBible lo pone en Tell el-Heir, que Perspicacia relaciona con el Migdol de
@@ -41,8 +48,20 @@ links:
 - title: 'Perspicacia: «Migdol»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Migdol/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“密多”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AF%86%E5%A4%9A/
 - title: Éxodo 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/14/
   type: bible
+  zh:
+    title: 出埃及记 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/14/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 密多
+  reason: 《洞悉圣经》“密多”第1条；出14:2。OpenBible 把它放在特尔·海尔，《洞悉圣经》把特尔·海尔跟耶利米的密多联系起来，我们不取。地图 B3 用疑问标记它。
+  summary: 埃及边界上的地方，是比哈希录营地的参照点，在密多和海之间。可能是一座瞭望塔；不知道在哪里。
+  checked_on: '2026-11-25'
+  status: pending

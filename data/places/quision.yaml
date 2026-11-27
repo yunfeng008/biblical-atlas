@@ -3,9 +3,14 @@ id: quision
 name: Quisión
 names:
 - name: Quisión
+  zh:
+    name: '基顺'
 - name: Quedes
   note: Parece ser otro nombre de la ciudad (1Cr 6:72; Jos 12:22), según Perspicacia. No es la Quedes de Neftalí, ciudad
     de refugio.
+  zh:
+    name: '基低斯'
+    note: '根据《洞悉圣经》，这似乎是该城的另一个名称（代上6:72；书12:22）。不是拿弗他利的基低斯，即逃城。'
 type: city
 lat: 32.661389
 lon: 35.393056
@@ -30,19 +35,40 @@ links:
 - title: 'Perspicacia: «Quisión»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quisi%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基示安”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%A4%BA%E5%AE%89/'
 - title: Josué 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/12/
   type: bible
+  zh:
+    title: '约书亚记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/12/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: '约书亚记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/'
 history:
 - date: '2026-09-29'
   change: Se funde con la ficha de Quedes de Isacar, que era el mismo lugar según Perspicacia «Quedes», núm. 3; su cita de
     Jos 12:22 pasa aquí.
   source: it-quedes
+  zh:
+    change: '与以萨迦的基低斯条目合并，据《洞悉圣经》“基低斯”第3条，两者是同一地点；书12:22的引文移到这里。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基顺'
+  summary: '以萨迦边界的一座城，给了革顺人。看来就是代上6:72的基低斯；如果它位于米吉多附近，也会是约书亚击败其王的那座基低斯。'
+  reason: '《洞悉圣经》“基顺”和“基低斯”第3条；书19:20；21:28；代上6:72。书12:22只是有条件地归入此处：《洞悉圣经》接受这一说法，前提是基低斯就是特尔阿布盖代斯。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在特尔基西翁的点。《洞悉圣经》没有给基顺立址；对于代上6:72的基低斯，它提到特尔阿布盖代斯。'
+  checked_on: '2026-11-27'
+  status: pending

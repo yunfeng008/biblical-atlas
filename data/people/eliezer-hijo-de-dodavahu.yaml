@@ -3,6 +3,8 @@ id: eliezer-hijo-de-dodavahu
 name: Eliezer
 names:
 - name: Eliezer
+  zh:
+    name: 以利以谢
 perspicacia: 1200001304#6
 disambiguation: El profeta hijo de Dodavahu (2Cr 20:37); no el siervo de Abrahán, el hijo de Moisés ni los demás Eliezer de
   Perspicacia.
@@ -27,6 +29,9 @@ links:
 - title: 'Perspicacia: «Eliezer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliezer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BB%A5%E8%B0%A2/
 relations:
 - type: kin
   person: dodavahu
@@ -38,6 +43,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下20:37：以利以谢是多大瓦户的儿子。
 - type: holds_office
   office: prophet
   sources:
@@ -47,5 +54,15 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下20:37：他针对约沙法说预言；《洞悉圣经》“以利以谢”第6条称他为先知。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 先知、多大瓦户的儿子以利以谢（代下20:37）；不是亚伯拉罕的仆人、摩西的儿子，也不是《洞悉圣经》的其他以利以谢。
+  name: 以利以谢
+  reason: 《洞悉圣经》“以利以谢”第6条；代下20:35-37。
+  summary: 先知，玛利沙人多大瓦户的儿子。他向约沙法宣布，因为约沙法和亚哈谢结盟，耶和华要败坏他的工程，于是船只都破损了。
+  checked_on: '2026-11-27'
+  status: pending

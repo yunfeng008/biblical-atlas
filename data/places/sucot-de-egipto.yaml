@@ -4,6 +4,9 @@ name: Sucot
 names:
 - name: Sucot
   note: 'No es el Sucot de Jacob, al este del Jordán (ficha sucot). Perspicacia los separa: este es el núm. 2.'
+  zh:
+    name: '疏割'
+    note: '不是约旦河东雅各的疏割（“疏割”条目）。《洞悉圣经》把它们分开：这是第2条。'
 type: region
 lat: null
 lon: null
@@ -26,6 +29,10 @@ candidates:
     salida cerca de Menfis hacia el golfo de Suez.
   coord_source: calculation
   note: 'Centro: unos 40 km al oeste del centro de la zona de Ezam (30,12; 32,48), hacia Menfis. Radio nuestro.'
+  zh:
+    name: '从孟斐斯到苏伊士湾顶的路'
+    reason: '《洞悉圣经》只说它离以倘旷野有一天的路程，32到48公里。“出埃及”一文更倾向于从孟斐斯附近出发，往苏伊士湾去。'
+    note: '中心：以倘地区中心（30,12；32,48）以西约40公里，往孟斐斯方向。半径是我们定的。'
 - name: Tell el-Maskhuta, en el uadi Tumilat
   geometry:
     type: point
@@ -40,6 +47,9 @@ candidates:
     para lo que pasó la noche de la salida.'
   coord_source: openbible:aa28709
   coord_url: https://www.openbible.info/geo/ancient/aa28709/succoth-2
+  zh:
+    name: '特尔马斯库塔，在土米拉特干河谷'
+    reason: '这是 OpenBible 的点。《洞悉圣经》“出埃及”排除了土米拉特干河谷的路线：离孟斐斯太偏北，不符合出埃及那一夜发生的事。'
 summary: Primera parada de los israelitas al salir de Ramesés camino del mar Rojo. No se sabe dónde estaba, porque tampoco
   se conocen los sitios de Ramesés ni de Ezam.
 reason: Perspicacia «Sucot», núm. 2, y «Éxodo», apartado «Ruta del éxodo»; Éx 12:37 y 13:20. El mapa B3 la marca con signo
@@ -56,8 +66,20 @@ links:
 - title: 'Perspicacia: «Sucot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sucot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“疏割”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%96%8F%E5%89%B2/'
 - title: Éxodo 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/12/
   type: bible
+  zh:
+    title: '出埃及记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/12/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '疏割'
+  summary: '以色列人从兰塞出发往红海去的第一站。不知道它在哪里，因为兰塞和以倘的位置也不知道。'
+  reason: '《洞悉圣经》“疏割”第2条和“出埃及”一文“出埃及的路线”一节；出12:37和13:20。B3地图用问号标出它。'
+  checked_on: '2026-11-25'
+  status: pending

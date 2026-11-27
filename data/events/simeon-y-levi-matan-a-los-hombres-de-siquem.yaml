@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1761 y 1751 a.e.c. (tiempo narrativo: tras la vuelta de Jacob a Canaán y antes de nacer Benjamín)'
+  zh:
+    text: '公元前1761至1751年（叙事时间：雅各回到迦南之后、便雅悯出生之前）'
 narrative_order:
   series: genesis
   order: 34025
@@ -43,5 +45,15 @@ links:
 - title: Génesis 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/34/
   type: bible
+  zh:
+    title: '创世记 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/34/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '西缅和利未杀了示剑的男人'
+  summary: '第三天，西缅和利未杀了所有的男人，包括哈抹和示剑，带走了底拿。他们的哥哥们洗劫了那城。雅各责备他们使自己陷入危险。'
+  reason: '研究3：雅各于公元前1761年回到迦南。便雅悯在雅各于公元前1711年去世时四五十岁，他出生在后面的记载里（《洞悉圣经》“便雅悯”第1条）。《洞悉圣经》“底拿”：她当时已不是小孩子。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: tel-abib
 name: Tel-Abib
 names:
 - name: Tel-Abib
+  zh:
+    name: '提勒亚毕'
 - name: Tel-abib
   note: Grafía de Perspicacia.
+  zh:
+    name: '提勒亚毕'
+    note: '《洞悉圣经》的写法。'
 type: city
 lat: null
 lon: null
@@ -29,6 +34,10 @@ candidates:
   note: 'Centro y radio de la primera identificación de OpenBible para Tel-abib: 50 km alrededor de Nippur.'
   coord_source: openbible:a10147d
   coord_url: https://www.openbible.info/geo/ancient/a10147d/tel-abib
+  zh:
+    name: '在迦巴鲁河边，靠近尼普尔'
+    reason: '《洞悉圣经》“提勒亚笔”把它放在迦巴鲁河边，没有给出地点；“迦巴鲁”第2段收录了几乎所有地理学家都认为那条河就是沙特尼尔河、经过尼普尔的说法。'
+    note: 'OpenBible 给提勒亚毕的第一个认定的中心和半径：尼普尔周围50公里。'
 summary: Población de la tierra de los caldeos, a orillas del río Kebar, donde vivían judíos desterrados. Ezequiel se quedó
   a vivir entre ellos. Su sitio exacto se desconoce.
 reason: 'Perspicacia «Tel-abib» y «Kebar», párr. 1 y 3; Eze 3:15. Sin punto seguro: una zona alrededor de la identificación
@@ -42,5 +51,14 @@ links:
 - title: 'Perspicacia: «Tel-abib»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tel-abib/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提勒亚笔”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%8B%92%E4%BA%9A%E7%AC%94/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '提勒亚毕'
+  summary: '迦勒底地的一个居民点，在迦巴鲁河边，住着被掳的犹太人。以西结留下来住在他们中间。确切位置不明。'
+  reason: '《洞悉圣经》“提勒亚笔”和“迦巴鲁”第1和第3段；结3:15。没有可靠的点：以迦巴鲁最常见的认定为中心的一片区域。'
+  checked_on: '2026-11-25'
+  status: pending

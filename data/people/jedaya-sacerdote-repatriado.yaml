@@ -3,6 +3,8 @@ id: jedaya-sacerdote-repatriado
 name: Jedayá
 names:
 - name: Jedayá
+  zh:
+    name: 耶大雅
 perspicacia: 1200002356#4
 summary: Sacerdote que vivió en Jerusalén al volver de Babilonia. Perspicacia no descarta que el nombre aluda a toda la casa
   paterna de Jedayá de tiempos de David.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jedayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeday%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶大雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%A4%A7%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 9:10 lo pone entre los sacerdotes.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:10把他列在祭司当中。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -34,6 +41,8 @@ relations:
   reason: '1Cr 9:2, 3, 10: de los sacerdotes que volvieron y vivían en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:2、3、10：他是归回后住在耶路撒冷的祭司之一。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -46,3 +55,11 @@ distinct_from:
 - jedaya-antepasado-de-uzi
 disambiguation: 'Jedayá núm. 4 de Perspicacia: sacerdote que vivió en Jerusalén al volver. Perspicacia no lo identifica con
   el Jedayá de la corona.'
+
+zh:
+  name: 耶大雅
+  disambiguation: 《洞悉圣经》第4条耶大雅：从被掳归回后住在耶路撒冷的祭司。《洞悉圣经》没有把他认定为冠冕耶大雅。
+  summary: 从巴比伦归回后住在耶路撒冷的祭司。《洞悉圣经》不排除这个名字指整个大卫时代耶大雅的父家。
+  reason: 《洞悉圣经》“耶大雅”第4条；代上9:10。
+  checked_on: '2026-11-27'
+  status: pending

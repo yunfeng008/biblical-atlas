@@ -3,8 +3,13 @@ id: core-hijo-de-imna
 name: Coré
 names:
 - name: Coré
+  zh:
+    name: 可拉
 - name: Qoré
   note: Otra grafía que da la nota de 2Cr 31:14; es la de Perspicacia.
+  zh:
+    name: 可利
+    note: 代下31:14注释给的另一种拼写；也是《洞悉圣经》的拼写。
 perspicacia: 1200002650#2
 disambiguation: El portero levita hijo de Imná (2Cr 31:14), Perspicacia «Qoré», núm. 2. No es Coré el rebelde del desierto,
   ni el hijo de Esaú, ni el de Hebrón, ni el padre de Meselemías.
@@ -23,6 +28,9 @@ links:
 - title: 'Perspicacia: «Qoré»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Qor%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“可利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%AF%E5%88%A9/
 relations:
 - inferred: false
   type: kin
@@ -33,5 +41,15 @@ relations:
   reason: '2Cr 31:14: Coré hijo de Imná.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:14：音拿的儿子可拉。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 守门人利未人、音拿的儿子可拉（代下31:14），《洞悉圣经》“可利”第2条。不是旷野反抗的可拉，也不是以扫的儿子、希伯仑的儿子或米施利米雅的父亲。
+  name: 可拉
+  reason: 《洞悉圣经》“可利”第2条；代下31:14—16。
+  summary: 利未人，音拿的儿子，希西家在位时东边的守门人。他管理自愿献的供物，把至圣之物分给祭司，在祭司各城有六个利未人听他调遣。
+  checked_on: '2026-11-27'
+  status: pending

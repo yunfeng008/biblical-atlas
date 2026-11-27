@@ -3,6 +3,8 @@ id: husam
 name: Husam
 names:
 - name: Husam
+  zh:
+    name: 户珊
 perspicacia: '1200002115'
 summary: Rey edomita procedente de Temán, tierra de los temanitas. Ocupó el trono al morir Jobab, antes de que Israel tuviera
   rey.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Husam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Husam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“户珊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%88%B7%E7%8F%8A/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: succeeds
   person: jobab-hijo-de-zerah
@@ -30,6 +38,8 @@ relations:
   checked_on: '2026-10-12'
   office: king
   status: verified
+  zh:
+    reason: 创36:34：他接替约巴作王。
 - type: lived_in
   place: teman
   inferred: false
@@ -40,6 +50,8 @@ relations:
   reason: 'Gé 36:34: era de la tierra de los temanitas.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:34：他来自提幔人的地方。
 - type: holds_office
   place: edom
   office: king
@@ -50,5 +62,14 @@ relations:
   reason: Reinó en Edom tras Jobab (Gé 36:31, 34).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 约巴死后，他在以东作王（创36:31、34）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 户珊
+  reason: 《洞悉圣经》“户珊”和“提幔人”；创36:34、35。
+  summary: 以东王，来自提幔（提幔人的地方）。约巴死后，他登上王位，那时以色列还没有王。
+  checked_on: '2026-11-27'
+  status: pending

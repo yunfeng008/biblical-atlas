@@ -4,10 +4,16 @@ name: Gat-Rimón
 names:
 - name: Gat-Rimón
   note: Gat-Rimón de Dan (Perspicacia, núm. 1); no la de Manasés de Jos 21:25.
+  zh:
+    name: '迦特临门'
+    note: '但支派的迦特临门（《洞悉圣经》“迦特琳门”第1条）；不是书21:25那个玛拿西支派的迦特临门。'
 - name: Tell Jerisheh (Tel Gerisa)
   modern: true
   note: Sitio con el que suele identificarse la ciudad, al nordeste de Tel Aviv-Yafo, según Perspicacia «Gat-rimón», núm.
     1.
+  zh:
+    name: '耶里谢废丘（格里萨遗址）'
+    note: '《洞悉圣经》“迦特琳门”第1条认为这座城市一般就是这个遗址，在特拉维夫—雅法东北。'
 type: city
 lat: 32.0917
 lon: 34.8075
@@ -28,11 +34,27 @@ links:
 - title: 'Perspicacia: «Gat-rimón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gat-rim%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦特琳门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E7%89%B9%E7%90%B3%E9%97%A8/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: '约书亚记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '迦特临门'
+  summary: '但支派分给哥辖族利未人的城市，在特拉维夫—雅法东北约8公里。历代志上把这座城列在以法莲的城市当中，可能是那段经文缺了一部分。'
+  reason: '《洞悉圣经》“迦特琳门”第1条；书19:45；代上6:69。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 在耶里谢废丘（格里萨遗址）的点。'
+  checked_on: '2026-11-25'
+  status: pending

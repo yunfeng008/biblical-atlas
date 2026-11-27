@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1070 a.e.c. (tiempo narrativo: tras tomar Sion y antes de subir el Arca)'
+  zh:
+    text: '约公元前1070年（叙事时间：攻取锡安之后、抬约柜上耶路撒冷之前）'
 companions: []
 summary: Cuando los filisteos se despliegan en el valle de Refaím, David baja al refugio y los vence en Baal-Perazim. La segunda
   vez los rodea, cae sobre ellos por la espalda y los persigue desde Gueba hasta Guézer.
@@ -41,6 +43,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1070 a.e.c. (tiempo narrativo: tras tomar Sion y antes de subir el Arca)'
+    zh:
+      text: '约公元前1070年（叙事时间：攻取锡安之后、抬约柜上耶路撒冷之前）'
   note: Ya vive en la Ciudad de David.
   reason: '2Sa 5:17 no nombra la salida; ya reinaba en Jerusalén (2Sa 5:9-16). Es deducción nuestra. Fecha: la del suceso
     david-vence-a-los-filisteos-en-baal-perazim.'
@@ -50,6 +54,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他已经住在大卫城。'
+    reason: '撒下5:17没有提到出发；他已经在耶路撒冷作王（撒下5:9-16）。是我们推断的。日期见“大卫在巴力毗拉心击败非利士人”事件。'
 - order: 2
   place: adulam
   reference: 2Sa 5:17
@@ -61,6 +68,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1070 a.e.c. (tiempo narrativo: tras tomar Sion y antes de subir el Arca)'
+    zh:
+      text: '约公元前1070年（叙事时间：攻取锡安之后、抬约柜上耶路撒冷之前）'
   note: El refugio adonde baja; Perspicacia lo relaciona con Adulam.
   reason: '2Sa 5:17 dice que bajó al refugio; Perspicacia «Adulam», párr. 3, cita este pasaje y dice que usó Adulam como base
     contra los filisteos. Fecha: la del suceso david-vence-a-los-filisteos-en-baal-perazim.'
@@ -70,6 +79,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他下去藏身的地方；《洞悉圣经》把它和亚杜兰联系起来。'
+    reason: '撒下5:17说他下到藏身的地方；《洞悉圣经》“亚杜兰”条第3段引用这段经文，说他以亚杜兰为基地攻打非利士人。日期见“大卫在巴力毗拉心击败非利士人”事件。'
 - order: 3
   place: baal-perazim
   reference: 2Sa 5:18-21
@@ -81,6 +93,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1070 a.e.c. (tiempo narrativo: tras tomar Sion y antes de subir el Arca)'
+    zh:
+      text: '约公元前1070年（叙事时间：攻取锡安之后、抬约柜上耶路撒冷之前）'
   note: Los filisteos dejan allí sus ídolos.
   reason: '2Sa 5:20 y 1Cr 14:11: David va a Baal-Perazim y los derrota. Fecha: la del suceso david-vence-a-los-filisteos-en-baal-perazim.'
   sources:
@@ -90,6 +104,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '非利士人把偶像丢在那里。'
+    reason: '撒下5:20和代上14:11：大卫去巴力毗拉心，击败他们。日期见“大卫在巴力毗拉心击败非利士人”事件。'
 - order: 4
   place: valle-de-refaim
   reference: 2Sa 5:22-25
@@ -101,6 +118,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1070 a.e.c. (tiempo narrativo: tras tomar Sion y antes de subir el Arca)'
+    zh:
+      text: '约公元前1070年（叙事时间：攻取锡安之后、抬约柜上耶路撒冷之前）'
   note: Da la vuelta y los ataca desde atrás.
   reason: '2Sa 5:22-25: los filisteos vuelven al valle de Refaím y David los sorprende por la espalda. Fecha: la del suceso
     david-vence-otra-vez-a-los-filisteos-en-el-valle-de-refaim.'
@@ -110,6 +129,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他绕过去，从背后袭击他们。'
+    reason: '撒下5:22-25：非利士人又回到利乏音谷，大卫从背后突袭他们。日期见“大卫在利乏音谷再次击败非利士人”事件。'
 - order: 5
   place: gueba
   reference: 2Sa 5:25
@@ -121,6 +143,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1070 a.e.c. (tiempo narrativo: tras tomar Sion y antes de subir el Arca)'
+    zh:
+      text: '约公元前1070年（叙事时间：攻取锡安之后、抬约柜上耶路撒冷之前）'
   note: 1Cr 14:16 dice «desde Gabaón», y Perspicacia «Baal-perazim» lee la huida por el camino de Gabaón y Guézer. «Guibeah»
     advierte que Gueba y Guibeá se escriben casi igual en hebreo.
   reason: '2Sa 5:25: la persecución empieza en Gueba. Fecha: la del suceso david-vence-otra-vez-a-los-filisteos-en-el-valle-de-refaim.'
@@ -133,6 +157,9 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '代上14:16说“从基遍”，《洞悉圣经》“巴力毗拉心”条认为逃跑走的是基遍和基色之间的路。“基比亚”条提醒，迦巴和基比亚在希伯来文里写法几乎一样。'
+    reason: '撒下5:25：追击从迦巴开始。日期见“大卫在利乏音谷再次击败非利士人”事件。'
 - order: 6
   place: guezer
   reference: 2Sa 5:25
@@ -144,6 +171,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1070 a.e.c. (tiempo narrativo: tras tomar Sion y antes de subir el Arca)'
+    zh:
+      text: '约公元前1070年（叙事时间：攻取锡安之后、抬约柜上耶路撒冷之前）'
   note: Fin de la persecución.
   reason: '2Sa 5:25 y 1Cr 14:16: la persecución llega hasta Guézer; Perspicacia «Guézer». Fecha: la del suceso david-vence-otra-vez-a-los-filisteos-en-el-valle-de-refaim.'
   sources:
@@ -153,3 +182,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '追击的终点。'
+    reason: '撒下5:25和代上14:16：追击直到基色；《洞悉圣经》“基色”条。日期见“大卫在利乏音谷再次击败非利士人”事件。'
+zh:
+  name: '大卫在利乏音谷两次击败非利士人'
+  summary: '非利士人在利乏音谷布阵时，大卫下到藏身的地方，在巴力毗拉心击败他们。第二次他绕过去，从背后袭击他们，从迦巴一直追到基色。'
+  reason: '撒下5:17-25和代上14:8-17。《洞悉圣经》“大卫”条第22段说两次战役在攻取锡安之后、抬约柜之前；“亚杜兰”条第3段说那是他在这些战争中的基地。'
+  checked_on: '2026-11-25'
+  status: pending

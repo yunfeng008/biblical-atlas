@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+  zh:
+    text: '公元前1117年至公元前1078年之间（叙事时间：扫罗统治初期）'
 narrative_order:
   series: 1-samuel
   order: 14036
@@ -35,5 +37,15 @@ links:
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: '撒母耳记上 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '抽签指出约拿单，百姓把他救出来'
+  summary: '扫罗问上帝是否该在夜间追击非利士人，上帝没有回答。土明和抽签指出了约拿单，他承认了吃蜂蜜的事；扫罗判他死刑，但百姓把他救出来，追击就停止了。'
+  reason: '撒上14:36-46；《洞悉圣经》“约拿单”第2条。祭司是亚希亚（撒上14:18、19）。没有点名的地点：不能确定任何人的位置。日期：扫罗受膏（1117年，研究3）之后、他去世（1078年，《洞悉圣经》“约拿单”第2条）之前。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: arquipo
 name: Arquipo
 names:
 - name: Arquipo
+  zh:
+    name: '亚基布'
 date:
   from: 60
   to: 61
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 60-61 e.c.
+  zh:
+    text: '约公元60-61年'
 summary: Cristiano de Colosas o de sus cercanías. Pablo le pide cumplir su ministerio y lo llama compañero de armas.
 reason: Perspicacia «Arquipo»; Col 4:17 y Flm 2.
 sources:
@@ -21,18 +25,28 @@ links:
 - title: 'Perspicacia: «Arquipo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arquipo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚基布”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%9F%BA%E5%B8%83/'
 - title: Colosenses 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/colosenses/4/
   type: bible
+  zh:
+    title: '歌罗西书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%AD%8C%E7%BD%97%E8%A5%BF%E4%B9%A6/4/'
 perspicacia: '1200000348'
 history:
 - date: '2026-09-29'
   change: 'La relación con Filemón decía «quizás hijo», que en esta ficha hacía a Filemón hijo de Arquipo. Perspicacia «Filemón»
     ve posible lo contrario: pasa a «quizás padre». La de Colosas cita Col 4:17.'
   source: it-filemon
+  zh:
+    change: '与腓利门的关系原来写“可能是儿子”，按这个档案的意思就是腓利门是亚基布的儿子。《洞悉圣经》“腓利门”认为反过来才有可能：改成“可能是父亲”。歌罗西那条引用西4:17。'
 - date: '2026-10-15'
   change: Nueva relación con Pablo de 60-61 con el texto «compañero de armas», como lo llama Flm 2. El resto no cambia.
   source: filemon-1
+  zh:
+    change: '新增与保罗在60–61年的关系，经文是门2称他为“同当兵的”。其余不变。'
 checked_on: '2026-10-15'
 status: verified
 relations:
@@ -46,6 +60,8 @@ relations:
   reason: Perspicacia deduce de las dos cartas que vivía en Colosas o cerca (Col 4:17; Flm 2).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '《洞悉圣经》从两封信推断，他住在歌罗西或附近（西4:17；门2）。'
 - type: kin
   person: filemon
   inferred: true
@@ -57,6 +73,8 @@ relations:
   checked_on: '2026-10-14'
   word: father
   status: pending
+  zh:
+    reason: '《洞悉圣经》“腓利门”认为，亚基布有可能是腓利门的父亲（门2）。经文和资料都没有肯定这一点：仍是推断，待核实。'
 - type: accompanies
   person: pablo
   caption: compañero de armas
@@ -69,6 +87,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 60-61 e.c.
+    zh:
+      text: '约公元60-61年'
   inferred: false
   sources:
   - filemon-1
@@ -78,3 +98,13 @@ relations:
     valiente a Cristo. Perspicacia «Arquipo» y la Tabla de los libros fechan la carta hacia 60-61.
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    caption: '同当兵的'
+    inverse_caption: '同当兵的'
+    reason: '门2称他为保罗同当兵的；学习注释从中看出他们关系密切，忠心勇敢地服侍基督。《洞悉圣经》“亚基布”和书卷表把这封信定在约60–61年。'
+zh:
+  name: '亚基布'
+  summary: '歌罗西或附近的基督徒。保罗请他完成自己的职分，并称他为同当兵的。'
+  reason: '《洞悉圣经》“亚基布”；西4:17和门2。'
+  checked_on: '2026-11-25'
+  status: pending

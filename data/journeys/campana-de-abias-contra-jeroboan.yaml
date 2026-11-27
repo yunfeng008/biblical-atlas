@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 980 y 978 a.e.c. (tiempo narrativo: reinado de Abías)'
+  zh:
+    text: '公元前980年到978年之间（叙事时间：亚比雅在位期间）'
 companions: []
 summary: Abías habla a Jeroboán y a su ejército desde el monte Zemaraim. Pese a una emboscada, Judá vence, y Abías, en la
   persecución, le quita Betel, Jesaná y Efrén con sus pueblos.
@@ -28,9 +30,13 @@ history:
 - date: '2026-10-13'
   change: Las paradas citan los sucesos de 2Cr 13 que ya existen en vez de decir que no los hay.
   source: 2-cronicas-13
+  zh:
+    change: '各站引用代下13章已有的事件，不再说没有这些事件。'
 - date: '2026-10-13'
   change: 'La razón ya no dice que falte el suceso: 2Cr 13 crea los tres de la campaña.'
   source: 2-cronicas-13
+  zh:
+    change: '原因不再说缺少事件：代下13章为这次战役建立了三个事件。'
 checked_on: '2026-10-13'
 status: verified
 stops:
@@ -45,6 +51,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 980 y 978 a.e.c. (tiempo narrativo: reinado de Abías)'
+    zh:
+      text: '公元前980年到978年之间（叙事时间：亚比雅在位期间）'
   note: La ciudad de Benjamín del mismo nombre es otra ficha, zemaraim.
   reason: '2Cr 13:4 sitúa el discurso en el monte Zemaraim, dentro de la región montañosa de Efraín. Fecha: el reinado de
     Abías (periodo abias-de-juda, tabla A6-A), como el suceso abias-habla-a-israel-desde-el-monte-zemaraim.'
@@ -54,6 +62,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '同名的便雅悯城是另一个档案，洗玛脸。'
+    reason: '代下13:4说讲话在以法莲山地的洗玛脸山上。日期：亚比雅在位期间（亚比雅作犹大王时期，表A6-A），和“亚比雅在洗玛脸山上向以色列人讲话”事件一样。'
 - order: 2
   place: betel
   reference: 2Cr 13:19
@@ -65,6 +76,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 980 y 978 a.e.c. (tiempo narrativo: reinado de Abías)'
+    zh:
+      text: '公元前980年到978年之间（叙事时间：亚比雅在位期间）'
   note: null
   reason: '2Cr 13:19: primera ciudad que toma en la persecución. Fecha: el reinado de Abías (periodo abias-de-juda, tabla
     A6-A), como el suceso abias-toma-betel-jesana-y-efren.'
@@ -73,6 +86,8 @@ stops:
   - tnm-a6-a
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    reason: '代下13:19：追击中攻取的第一座城。日期：亚比雅在位期间（亚比雅作犹大王时期，表A6-A），和“亚比雅攻取伯特利、耶沙拿和以法拉音”事件一样。'
 - order: 3
   place: jesana
   reference: 2Cr 13:19
@@ -84,6 +99,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 980 y 978 a.e.c. (tiempo narrativo: reinado de Abías)'
+    zh:
+      text: '公元前980年到978年之间（叙事时间：亚比雅在位期间）'
   note: null
   reason: '2Cr 13:19: segunda ciudad tomada. Fecha: el reinado de Abías (periodo abias-de-juda, tabla A6-A), como el suceso
     abias-toma-betel-jesana-y-efren.'
@@ -93,6 +110,8 @@ stops:
   - tnm-a6-a
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    reason: '代下13:19：攻取的第二座城。日期：亚比雅在位期间（亚比雅作犹大王时期，表A6-A），和“亚比雅攻取伯特利、耶沙拿和以法拉音”事件一样。'
 - order: 4
   place: efrain
   reference: 2Cr 13:19
@@ -104,6 +123,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 980 y 978 a.e.c. (tiempo narrativo: reinado de Abías)'
+    zh:
+      text: '公元前980年到978年之间（叙事时间：亚比雅在位期间）'
   note: Efrén. Perspicacia cree que quizás sea la Efraín de Jn 11:54, la ficha que ya existe.
   reason: '2Cr 13:19 nombra Efrén; Perspicacia «Efrén» y «Efrón», núm. 3, la relacionan con Efraín. Fecha: el reinado de Abías
     (periodo abias-de-juda, tabla A6-A), como el suceso abias-toma-betel-jesana-y-efren.'
@@ -113,4 +134,13 @@ stops:
   - it-efrain
   - tnm-a6-a
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '以法拉音。《洞悉圣经》认为它可能就是约11:54的以法莲，那个档案已经存在。'
+    reason: '代下13:19提到以法拉音；《洞悉圣经》“以法拉音”和“以弗仑”条第3条把它和以法莲联系起来。日期：亚比雅在位期间（亚比雅作犹大王时期，表A6-A），和“亚比雅攻取伯特利、耶沙拿和以法拉音”事件一样。'
+zh:
+  name: '亚比雅迎战耶罗波安'
+  summary: '亚比雅在洗玛脸山上向耶罗波安和他的军队讲话。虽然遭遇伏击，犹大还是得了胜利，亚比雅在追击中夺取了伯特利、耶沙拿和以法拉音及所属的村庄。'
+  reason: '代下13:4-19给出次序：在洗玛脸山讲话、交战和追击。日期：亚比雅在位期间，经文提到了（代下13:1、2），按表A6-A，和他的事件一样。'
+  checked_on: '2026-11-25'
   status: pending

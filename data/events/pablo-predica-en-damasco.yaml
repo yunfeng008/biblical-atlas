@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 34 y 36 e.c. (tiempo narrativo: de la conversión a la huida de Damasco)'
+  zh:
+    text: '约公元34–36年之间（叙事时间：从归信到逃离大马士革）'
 narrative_order:
   series: hechos
   order: 919
@@ -34,6 +36,17 @@ links:
 - title: Hechos 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/9/
   type: bible
+  zh:
+    title: '使徒行传 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/9/'
 search: Pablo predica en Damasco
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗在大马士革的会堂里传道'
+  summary: '保罗在大马士革的门徒那里住了几天后，就在会堂里宣告耶稣是上帝的儿子，是基督。听的人都惊讶他的改变，犹太人也驳不倒他。'
+  reason: '《洞悉圣经》“保罗”（第6、7段）和“大马士革”（最后一段）。不知道去阿拉伯是在这之前还是在这期间。界限：归信和逃离大马士革，34年和36年（研究3第22段）。'
+  search: '保罗 在大马士革传道'
+  checked_on: '2026-11-25'
+  status: pending

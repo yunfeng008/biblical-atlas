@@ -3,6 +3,8 @@ id: sague
 name: Sagué
 names:
 - name: Sagué
+  zh:
+    name: '沙基'
 perspicacia: '1200003928'
 summary: Hararita, padre de Jonatán, uno de los guerreros de David. Se cree que es otro nombre de Samá hijo de Agué.
 reason: Perspicacia «Sagué» y «Samah», núm. 3; 1Cr 11:34.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Sagué»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sagu%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙基”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E5%9F%BA/'
 relations:
 - type: same_as
   person: sama-hijo-de-ague
@@ -26,5 +31,13 @@ relations:
     era otro nombre de Samá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“沙基”和“沙玛”第3项：将代上11:34与撒母耳记的平行名单比较，一般认为沙基是沙玛的另一个名字。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '沙基'
+  summary: '哈拉人，约拿单的父亲，约拿单是大卫的勇士之一。一般认为他是亚合的儿子沙玛的另一个名字。'
+  reason: '《洞悉圣经》“沙基”和“沙玛”第3项；代上11:34。'
+  checked_on: '2026-11-27'
+  status: pending

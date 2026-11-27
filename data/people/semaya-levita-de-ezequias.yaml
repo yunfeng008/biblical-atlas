@@ -3,6 +3,8 @@ id: semaya-levita-de-ezequias
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#8
 summary: Levita descendiente de Jedutún al que Ezequías encargó en su primer año limpiar el templo; llevó con los demás lo
   impuro al Cedrón. Quizá sea el Semaya de 2Cr 31:15.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 disambiguation: El descendiente de Jedutún de los días de Ezequías (Perspicacia «Semaya», núm. 8); no el profeta de Rehoboam,
   ni el levita de Jehosafat, ni los demás Semaya.
 distinct_from:
@@ -53,5 +58,15 @@ relations:
   reason: 2Cr 29:14 lo cuenta entre los hijos de Jedutún; Perspicacia «Semaya», núm. 8, lo llama su descendiente.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下29:14把他算在耶杜顿的儿子当中；《洞悉圣经》“示玛雅”第8条称他为耶杜顿的后代。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 希西家时代耶杜顿的后代（《洞悉圣经》“示玛雅”第8条）；不是罗波安时代的先知，也不是约沙法的利未人，也不是其他示玛雅。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第8条；代下29:14-16。
+  summary: 利未人，耶杜顿的后代，希西家即位第一年派他洁净圣殿；他和众人一起把不洁的东西搬到汲沦溪。也许他就是代下31:15的那位示玛雅。
+  checked_on: '2026-11-27'
+  status: pending

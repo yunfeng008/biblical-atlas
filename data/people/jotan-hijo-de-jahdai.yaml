@@ -3,6 +3,8 @@ id: jotan-hijo-de-jahdai
 name: Jotán
 names:
 - name: Jotán
+  zh:
+    name: 约坦
 perspicacia: 1200002529#1
 summary: Descendiente de Judá, hijo de Jahdái, de la rama de Caleb.
 reason: Perspicacia «Jotán», núm. 1; 1Cr 2:47.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jotán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jot%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约坦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%9D%A6/
 relations:
 - type: kin
   person: jahdai
@@ -23,9 +28,19 @@ relations:
   reason: '1Cr 2:47: uno de los hijos de Jahdái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:47：雅代的儿子之一。
 disambiguation: Jotán hijo de Jahdái, de Judá; no Jotán hijo de Gedeón ni Jotán, el rey de Judá.
 distinct_from:
 - jotan-hijo-de-gedeon
 - jotan
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 约坦
+  disambiguation: 雅代的儿子约坦，犹大人；不是基甸的儿子约坦，也不是犹大王约坦。
+  summary: 犹大的后代，雅代的儿子，属迦勒一支。
+  reason: 《洞悉圣经》“约坦”第1条；代上2:47。
+  checked_on: '2026-11-27'
+  status: pending

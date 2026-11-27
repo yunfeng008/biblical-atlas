@@ -3,6 +3,8 @@ id: amasa-hijo-de-hadlai
 name: Amasá
 names:
 - name: Amasá
+  zh:
+    name: 亚玛撒
 perspicacia: 1200000220#2
 disambiguation: Amasá hijo de Hadlái, jefe de Efraín en días de Acaz; no el sobrino de David que mandó el ejército de Absalón.
 distinct_from:
@@ -15,6 +17,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 760 a.e.c.
+  zh:
+    text: 约公元前760年
 summary: Uno de los jefes de Efraín que, tras oír al profeta Oded, no dejaron entrar en Samaria a los cautivos de Judá. Los
   vistieron, les dieron de comer y los devolvieron.
 reason: Perspicacia «Amasá», núm. 2; 2Cr 28:12-15. Fecha según Perspicacia «Jehohanán», núm. 4.
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Amasá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amas%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E6%92%92/
 - title: 2 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: 历代志下 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/28/
 relations:
 - type: kin
   person: hadlai
@@ -40,6 +50,8 @@ relations:
   reason: '2Cr 28:12: Amasá hijo de Hadlái.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:12：亚玛撒是哈第莱的儿子。
 - type: holds_office
   office: leader
   inferred: false
@@ -49,5 +61,15 @@ relations:
   reason: 2Cr 28:12 lo cuenta entre los jefes de los efraimitas que se enfrentaron al ejército.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:12把他列在起来反对军队的以法莲首领当中。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 哈第莱的儿子亚玛撒，亚哈斯时代以法莲的首领；不是大卫的外甥、押沙龙军队的元帅亚玛撒。
+  name: 亚玛撒
+  reason: 《洞悉圣经》“亚玛撒”第2条；代下28:12-15。年代按《洞悉圣经》“约哈难”第4条。
+  summary: 以法莲的首领之一；听了先知俄德的话，他们没有让犹大的俘虏进入撒玛利亚。他们给俘虏穿衣、供他们吃饭，把他们送了回去。
+  checked_on: '2026-11-27'
+  status: pending

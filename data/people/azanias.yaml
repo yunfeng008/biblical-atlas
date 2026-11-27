@@ -3,6 +3,8 @@ id: azanias
 name: Azanías
 names:
 - name: Azanías
+  zh:
+    name: 亚撒尼雅
 perspicacia: '1200000484'
 summary: Levita, padre del Jesúa que encabeza la lista de los levitas que sellaron la promesa de 455 a.e.c.
 reason: Perspicacia «Azanías»; Ne 10:9.
@@ -13,5 +15,15 @@ links:
 - title: 'Perspicacia: «Azanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒尼”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒尼/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 亚撒尼雅
+  reason: 《洞悉圣经》“亚撒尼雅”；尼10:9。
+  summary: 利未人，耶书亚的父亲；耶书亚带头列出在公元前455年签约守约的利未人。
+  checked_on: '2026-11-27'
+  status: pending

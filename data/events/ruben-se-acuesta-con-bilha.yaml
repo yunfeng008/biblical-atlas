@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1761 y 1750 a.e.c. (tiempo narrativo: tras nacer Benjamín y antes de la venta de José)'
+  zh:
+    text: '公元前1761至1750年（叙事时间：便雅悯出生之后、约瑟被卖之前）'
 narrative_order:
   series: genesis
   order: 35021
@@ -35,5 +37,15 @@ links:
 - title: Génesis 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/35/
   type: bible
+  zh:
+    title: '创世记 35（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/35/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '流便与辟拉同寝'
+  summary: '雅各在以得塔那边安营。住在那里的时候，流便与父亲的妾辟拉同寝，雅各知道了。'
+  reason: '在便雅悯出生之后（公元前1761至1751年，《洞悉圣经》“便雅悯”），在雅各已回到希伯仑、派约瑟去看哥哥们之前（公元前1750年，研究3）。经文说营地在塔那边，没有点名。'
+  checked_on: '2026-11-25'
+  status: pending

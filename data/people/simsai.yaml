@@ -3,8 +3,13 @@ id: simsai
 name: Simsái
 names:
 - name: Simsái
+  zh:
+    name: 伸帅
 - name: Simsai
   note: Así, sin tilde, titula Perspicacia su artículo.
+  zh:
+    name: 伸帅
+    note: 《洞悉圣经》给文章起标题时就是这样写的，不带重音符号。
 perspicacia: '1200004057'
 date:
   from: -521
@@ -14,6 +19,8 @@ date:
   type: anchored
   chronology: tnm
   text: 522 a.e.c.
+  zh:
+    text: 公元前522年
 summary: Escriba al servicio de Rehúm en la provincia persa al oeste del Éufrates. Firmó con él la carta contra Jerusalén
   y lo acompañó a detener la reconstrucción.
 reason: Perspicacia «Simsai»; Esd 4:8, 9, 17, 23. Fecha del suceso obra-del-templo-prohibida-522 (estudio 3).
@@ -25,9 +32,15 @@ links:
 - title: 'Perspicacia: «Simsai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Simsai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“申筛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%94%B3%E7%AD%9B/
 - title: Esdras 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/4/
   type: bible
+  zh:
+    title: 以斯拉记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/4/
 relations:
 - type: accompanies
   person: rehum-funcionario-persa
@@ -40,6 +53,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 522 a.e.c.
+    zh:
+      text: 公元前522年
   inferred: false
   sources:
   - esdras-4
@@ -47,6 +62,8 @@ relations:
   reason: 'Esd 4:8, 17 y 23 lo nombran siempre junto a Rehúm: escriben juntos al rey y juntos van a Jerusalén.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 拉4:8、17和23总是把他和利宏并列：他们一起给王写信，一起去耶路撒冷。
 - type: lived_in
   place: samaria
   inferred: true
@@ -56,6 +73,8 @@ relations:
   reason: 'Esd 4:17: la respuesta del rey va a Rehúm, a Simsái y a sus compañeros de Samaria. Lo deducimos de ese versículo.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 拉4:17：王的回信是给利宏、伸帅和他们在撒玛利亚的同伴的。由此推断他住在那里。
 - type: tie
   person: artajerjes-bardiya-o-gaumata
   word: master
@@ -67,6 +86,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 522 a.e.c.
+    zh:
+      text: 公元前522年
   sources:
   - esdras-4
   - si-3
@@ -75,5 +96,14 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉4:11、14：给王写信的人自称王的仆人，说他们吃王的盐。这是研究3的年份。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 伸帅
+  reason: 《洞悉圣经》“伸帅”；拉4:8、9、17、23。“圣殿工程被禁-522”事件的日期（研究3）。
+  summary: 波斯河西省利宏手下的书记。他和利宏一起签署了反对耶路撒冷的信，并陪他去阻止重建工作。
+  checked_on: '2026-11-27'
+  status: pending

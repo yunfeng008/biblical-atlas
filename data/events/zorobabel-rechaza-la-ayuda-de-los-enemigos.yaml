@@ -2,6 +2,8 @@
 id: zorobabel-rechaza-la-ayuda-de-los-enemigos
 title: Zorobabel y Jesúa rechazan la ayuda de los enemigos de Judá
 date:
+  zh:
+    text: '公元前536至522年之间（叙事时间：圣殿根基立定之后、工程被禁止之前）'
   from: -535
   to: -521
   precision: range
@@ -33,5 +35,15 @@ links:
 - title: Esdras 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/4/
   type: bible
+  zh:
+    title: '以斯拉记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/4/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '所罗巴伯和耶书亚拒绝犹大敌人的帮助'
+  summary: '犹大和便雅悯的敌人请求与他们一同建造圣殿；所罗巴伯、耶书亚和宗族首领拒绝了。从那时起，他们使犹大人灰心，并雇请谋士，直到大利乌的日子。'
+  reason: '《洞悉圣经》「所罗巴伯」：拒绝发生在公元前536年圣殿开工之后，反对持续到公元前522年工程被禁止。《洞悉圣经》「圣殿」主要指撒玛利亚人。耶路撒冷是工程的所在地。'
+  checked_on: '2026-11-25'
+  status: pending

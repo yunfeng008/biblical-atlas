@@ -3,6 +3,8 @@ id: pedaya-encargado-de-los-almacenes
 name: Pedaya
 names:
 - name: Pedaya
+  zh:
+    name: 毗大雅
 perspicacia: 1200003414#7
 summary: Levita fiel al que Nehemías, en su segunda visita, encargó con Selemías y Sadoc de la contribución del diezmo guardada
   en los almacenes.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Pedaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pedaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比大雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%A4%A7%E9%9B%85/
 relations:
 - type: accompanies
   person: selemias-encargado-de-los-almacenes
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 13:13: Nehemías los puso juntos al cargo de los almacenes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼13:13：尼希米把他们一起派去管理库房。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -35,3 +42,11 @@ distinct_from:
 - pedaya-padre-de-zebida
 disambiguation: 'Pedaya núm. 7 de Perspicacia: el levita de los almacenes (Ne 13:13); no los demás Pedaya que registra Perspicacia
   «Pedaya».'
+
+zh:
+  disambiguation: 《洞悉圣经》“毗大雅”第7条：管理库房的利未人（尼13:13）；不是《洞悉圣经》“毗大雅”记载的其他毗大雅。
+  name: 毗大雅
+  reason: 《洞悉圣经》“毗大雅”第7条；尼13:6、7、12、13。
+  summary: 忠心的利未人，尼希米第二次来访时，把他和示利米雅、撒督一起派去管理存放在库房里的十分之一捐献。
+  checked_on: '2026-11-27'
+  status: pending

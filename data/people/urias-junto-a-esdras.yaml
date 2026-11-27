@@ -3,6 +3,8 @@ id: urias-junto-a-esdras
 name: Urías
 names:
 - name: Urías
+  zh:
+    name: 乌利亚
 perspicacia: 1200004521#3
 disambiguation: El Urías que acompañó a Esdras en la lectura de la Ley (Ne 8:4); no Urías el hitita ni el sacerdote Uriya
   de los días de Acaz.
@@ -19,5 +21,16 @@ links:
 - title: 'Perspicacia: «Urías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ur%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E5%88%A9%E4%BA%9A/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 陪以斯拉宣读律法的乌利亚（尼8:4），不是赫人乌利亚，也不是亚哈斯时代的祭司乌利亚。
+  name: 乌利亚
+  reason: 《洞悉圣经》“乌利亚”第3条；尼8:4。
+  summary: 一个人，可能是祭司，在水门前的广场上，回国的人听律法时，他站在以斯拉右边的台上。
+  checked_on: '2026-11-27'
+  status: pending

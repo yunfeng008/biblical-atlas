@@ -3,6 +3,8 @@ id: jehiel-hijo-de-hacmoni
 name: Jehiel
 names:
 - name: Jehiel
+  zh:
+    name: 耶歇
 perspicacia: 1200002366#3
 disambiguation: Jehiel hijo de Hacmoní, tutor de los hijos de David; no los levitas, sacerdotes y príncipes de ese nombre.
 summary: Hijo o descendiente de Hacmoní. Estaba con los hijos del rey David, quizá como su maestro.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jehiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶希伊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%B8%8C%E4%BC%8A/
 relations:
 - type: kin
   person: hacmoni-padre-de-jehiel
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 27:32: Jehiel hijo de Hacmoní; Perspicacia «Jehiel», núm. 3, deja abierto si era hijo o descendiente.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:32：哈革摩尼的儿子耶歇；《洞悉圣经》“耶歇”第3条没有确定他是儿子还是后裔。
 - type: tie
   person: david
   word: master
@@ -34,6 +41,8 @@ relations:
   reason: '1Cr 27:32: era tutor de los hijos del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:32：他是众王子的老师。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -47,3 +56,11 @@ distinct_from:
 - jehiel-descendiente-de-elam
 - jehiel-descendiente-de-harim
 - jehiel-padre-de-secanias
+
+zh:
+  name: 耶歇
+  disambiguation: 哈革摩尼的儿子耶歇，大卫众子的老师；不是那些同名的利未人、祭司和首领。
+  summary: 哈革摩尼的儿子或后裔。他和大卫王的众子在一起，也许是他们的老师。
+  reason: 《洞悉圣经》“耶歇”第3条；代上27:32。
+  checked_on: '2026-11-27'
+  status: pending

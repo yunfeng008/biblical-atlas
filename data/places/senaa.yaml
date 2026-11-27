@@ -3,8 +3,13 @@ id: senaa
 name: Senaá
 names:
 - name: Senaá
+  zh:
+    name: '西拿'
 - name: Hasenaá
   note: Perspicacia «Senaá» ve posible que sea el mismo nombre con el artículo hebreo.
+  zh:
+    name: '哈西拿'
+    note: '《洞悉圣经》“西拿”认为可能是同一名称带希伯来语冠词。'
 type: city
 lat: 31.96618
 lon: 35.47177
@@ -25,10 +30,22 @@ links:
 - title: 'Perspicacia: «Senaá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sena%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西拿雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%8B%BF%E9%9B%85/'
 history:
 - date: '2026-10-14'
   change: El resumen daba como hecho la cifra de Esd 2; Ne 7:38 da otra. Perspicacia «Nehemías, Libro de» ve posible que las
     dos listas salgan de registros distintos.
   source: nehemias-7
+  zh:
+    change: '摘要将拉2的数目当作事实；尼7:38给出另一个数目。《洞悉圣经》“尼希米记”认为两份名单可能出自不同的记录。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '西拿'
+  summary: '许多人认为它是耶利哥以北的一个地方。其子孙按拉2为3,630人，按尼7为3,930人，他们参加了由所罗巴伯带领的回归（公元前537年）。'
+  reason: '《洞悉圣经》“西拿”；拉2:35。OpenBible：仅取该点。'
+  coord_note: '贝尤达特遗址（基尔贝特贝尤达特），《洞悉圣经》有所保留地提出的地点；在OpenBible中是与玛革提施拿认同的一个点。'
+  checked_on: '2026-11-27'
+  status: pending

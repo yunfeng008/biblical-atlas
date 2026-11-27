@@ -3,6 +3,8 @@ id: uri-padre-de-gueber
 name: Urí
 names:
 - name: Urí
+  zh:
+    name: 乌利
 perspicacia: 1200004520#2
 disambiguation: Urí, padre de Guéber; no el padre de Bezalel ni el portero levita de tiempos de Esdras.
 distinct_from:
@@ -17,5 +19,16 @@ links:
 - title: 'Perspicacia: «Urí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ur%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E5%88%A9/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 基别的父亲乌利，不是比撒列的父亲乌利，也不是以斯拉时代的利未守门人乌利。
+  name: 乌利
+  reason: 《洞悉圣经》“乌利”第2条；王上4:19。
+  summary: 基别的父亲，基别是所罗门在基列地的官员。
+  checked_on: '2026-11-27'
+  status: pending

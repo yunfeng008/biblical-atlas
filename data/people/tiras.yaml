@@ -3,6 +3,8 @@ id: tiras
 name: Tirás
 names:
 - name: Tirás
+  zh:
+    name: 提拉
 perspicacia: '1200004420'
 summary: Último de los siete hijos de Jafet. Hoy se suele identificar a sus descendientes con los tirsenos, marinos que vivían
   en las costas y las islas del mar Egeo.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Tirás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tir%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“提拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E6%8B%89/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: jafet
@@ -29,5 +37,14 @@ relations:
   reason: Gé 10:2 lo nombra entre los hijos de Jafet.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:2把他列在雅弗的儿子们当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 提拉
+  reason: 《洞悉圣经》“提拉”；创10:2、5。
+  summary: 雅弗七个儿子中最小的一个。今天一般认为他的后代就是第勒尼安人，是住在爱琴海沿岸和岛屿的航海民族。
+  checked_on: '2026-11-27'
+  status: pending

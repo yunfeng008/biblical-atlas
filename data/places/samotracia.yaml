@@ -3,9 +3,14 @@ id: samotracia
 name: Samotracia
 names:
 - name: Samotracia
+  zh:
+    name: '萨摩特拉'
 - name: Samothráki
   modern: true
   note: Nombre actual de la isla.
+  zh:
+    name: '萨莫色雷基'
+    note: '该岛如今的名字。'
 type: island
 lat: 40.45
 lon: 25.58333
@@ -23,8 +28,20 @@ links:
 - title: 'Perspicacia: «Samotracia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samotracia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“萨莫色雷斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%90%A8%E8%8E%AB%E8%89%B2%E9%9B%B7%E6%96%AF/'
 - title: Hechos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/16/
   type: bible
+  zh:
+    title: '使徒行传 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/16/'
 checked_on: '2026-09-27'
 status: verified
+zh:
+  name: '萨摩特拉'
+  summary: '爱琴海北部多山的岛；保罗的船约在50年经过这里，没有迹象表明他登岸。'
+  reason: '《洞悉圣经》“萨莫色雷斯”描述此地；见徒16:11。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: amal
 name: Amal
 names:
 - name: Amal
+  zh:
+    name: 亚末
 perspicacia: '1200000215'
 summary: Aserita, el último de los cuatro hijos de Hélem de la lista, contado entre los jefes escogidos de la tribu.
 reason: Perspicacia «Amal»; 1Cr 7:35, 40.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Amal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚抹”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8A%B9/
 relations:
 - type: kin
   person: helem-de-aser
@@ -23,5 +28,14 @@ relations:
   reason: 1Cr 7:35 lo cuenta entre los hijos de Hélem.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:35把他列在希连的儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚末
+  reason: 《洞悉圣经》“亚末”；代上7:35、40。
+  summary: 亚设人，是名单上希连四个儿子中的最后一个，列在被拣选的支派首领当中。
+  checked_on: '2026-11-27'
+  status: pending

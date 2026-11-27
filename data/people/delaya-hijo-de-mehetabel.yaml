@@ -3,6 +3,8 @@ id: delaya-hijo-de-mehetabel
 name: Delayá
 names:
 - name: Delayá
+  zh:
+    name: 第莱雅
 perspicacia: 1200001148#4
 summary: Hijo de Mehetabel y padre del Semaya al que Sanbalat y Tobías pagaron para intimidar a Nehemías.
 reason: Perspicacia «Delayá», núm. 4; Ne 6:10.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Delayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Delay%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“第莱雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%AC%AC%E8%8E%B1%E9%9B%85/
 relations:
 - type: kin
   person: mehetabel-antepasado-de-semaya
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 6:10: Delayá hijo de Mehetabel.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼6:10：米希大别的儿子第莱雅。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -32,3 +39,11 @@ distinct_from:
 - delaya-hijo-de-semaya
 - delaya-sin-registro
 disambiguation: 'Delayá núm. 4 de Perspicacia: el padre de Semaya, el que intimidó a Nehemías (Ne 6:10), no los demás Delayá.'
+
+zh:
+  disambiguation: 《洞悉圣经》第4条第莱雅：示玛雅的父亲（就是恐吓尼希米的那位，尼6:10），不是其他第莱雅。
+  name: 第莱雅
+  reason: 《洞悉圣经》“第莱雅”第4条；尼6:10。
+  summary: 米希大别的儿子，示玛雅的父亲；参巴拉和多比雅收买示玛雅恐吓尼希米。
+  checked_on: '2026-11-27'
+  status: pending

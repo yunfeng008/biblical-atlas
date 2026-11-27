@@ -3,8 +3,13 @@ id: talmai-hijo-de-amihud
 name: Talmái
 names:
 - name: Talmái
+  zh:
+    name: 他买
 - name: Talmai
   note: Grafía de Perspicacia.
+  zh:
+    name: 他买
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200004311#2
 disambiguation: Talmái el rey de Guesur, abuelo de Absalón; no Talmái el anaquita de Hebrón.
 distinct_from:
@@ -21,12 +26,21 @@ links:
 - title: 'Perspicacia: «Talmai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Talmai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“达迈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BE%BE%E8%BF%88/
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: 撒母耳记下 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/3/
 - title: 2 Samuel 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/13/
   type: bible
+  zh:
+    title: 撒母耳记下 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/13/
 relations:
 - type: holds_office
   place: guesur
@@ -40,6 +54,8 @@ relations:
   reason: 2Sa 3:3 lo llama rey de Guesur.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:3称他为基述王。
 - type: kin
   person: amihud-padre-de-talmai
   word: father
@@ -50,5 +66,15 @@ relations:
   reason: '2Sa 13:37: Talmái hijo de Amihud.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下13:37：亚米忽的儿子他买。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 基述王他买，押沙龙的外祖父，不是希伯仑的亚衲人他买。
+  name: 他买
+  reason: 《洞悉圣经》“他买”第2条；撒下3:3。
+  summary: 基述王，亚米忽的儿子。他的女儿玛迦嫁给大卫，生了押沙龙，押沙龙多年后逃到外祖父那里避难。
+  checked_on: '2026-11-27'
+  status: pending

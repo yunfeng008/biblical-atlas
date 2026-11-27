@@ -3,6 +3,8 @@ id: mesec
 name: Mesec
 names:
 - name: Mesec
+  zh:
+    name: 米设
 perspicacia: 1200003008#1
 disambiguation: El hijo de Jafet; no el Mesec que el texto masorético de Crónicas pone entre los hijos de Sem, donde Génesis
   dice Mas.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Mesec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米设”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%AE%BE/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: jafet
@@ -31,9 +39,21 @@ relations:
   reason: Gé 10:2 lo nombra entre los hijos de Jafet.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:2把他列在雅弗的儿子中。
 history:
 - date: '2026-09-29'
   change: La clave apunta a la entrada 1 del artículo, que trata dos entradas.
   source: it-mesec
+  zh:
+    change: 条目编号指向文章的第1条，该条涉及两个条目。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 雅弗的儿子；不是马索拉文本的历代志放在闪的儿子中、创世记作“玛施”的米设。
+  name: 米设
+  reason: 《洞悉圣经》“米设”第1条，第1、2段；创10:2。
+  summary: 雅弗的儿子，生在洪水之后。他的名字传给了后代和他们的土地，在巴勒斯坦以北；《洞悉圣经》把他们和亚述铭文中的穆斯库人联系起来。
+  checked_on: '2026-11-27'
+  status: pending

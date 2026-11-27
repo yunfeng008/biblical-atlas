@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1473 y 1301 a.e.c. (tiempo narrativo: en tiempos de los jueces y en vida de Boaz)'
+  zh:
+    text: 公元前1473–1301年之间（叙事时间：士师时代，波阿斯在世时）
 narrative_order:
   series: rut
   order: 1006
@@ -36,5 +38,15 @@ links:
 - title: Rut 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/rut/1/
   type: bible
+  zh:
+    title: 路得记 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%BE%97%E8%AE%B0/1/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 俄珥巴回去，路得留在拿俄米身边
+  summary: 拿俄米带着两个儿媳离开摩押回犹大去，请她们回娘家去。俄珥巴告别而去；路得却许诺跟随她至死，以她的民族为自己的民族，以她的上帝为自己的上帝。
+  reason: 得1:6-18：在路上某处，经文没有指明地点，所以不定位任何人。士师时代，在公元前1473年之后（研究3），波阿斯在世时：按《洞悉圣经》“波阿斯”第1条，是公元前14世纪。
+  checked_on: '2026-11-25'
+  status: pending

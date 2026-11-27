@@ -11,6 +11,8 @@ date:
   text: Fiesta de la Dedicación de 32 e.c.
   detail:
     month: kislev
+  zh:
+    text: '公元32年修殿节'
 places:
 - jerusalen
 - monte-moria
@@ -37,5 +39,15 @@ history:
   change: Juan solo sitúa en el templo lo de 10:22-39; el discurso del pastor (10:1-21) no tiene lugar en el texto y jy cap.
     80 lo pone en Judea. La marcha al Jordán es otro suceso.
   source: juan-10
+  zh:
+    change: '约翰只把10:22-39的事定位在圣殿；好牧人的讲论（10:1-21）在经文里没有地点，《耶稣》第80章把它放在犹太。往约旦河去是另一件事。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '修殿节：好牧人；众人想用石头打他'
+  summary: '耶稣说自己是为羊舍命的好牧人。在修殿节，他在圣殿的所罗门廊散步，说他和父原为一；众人想用石头打他，他就离开了。'
+  reason: '附录A7-E的表格给出了时间和地点。约10:22的学习注释说节期从基斯流月25日开始；约10:23提到所罗门廊。'
+  search: '修殿节 好牧人'
+  checked_on: '2026-11-25'
+  status: pending

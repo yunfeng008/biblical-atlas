@@ -3,6 +3,8 @@ id: sostenes
 name: Sóstenes
 names:
 - name: Sóstenes
+  zh:
+    name: '所提尼'
 date:
   from: 51
   to: 52
@@ -24,37 +26,57 @@ links:
 - title: 'Perspicacia: «Sóstenes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%B3stenes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“所提尼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%80%E6%8F%90%E5%B0%BC/'
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/18/'
 perspicacia: '1200004190'
 history:
 - date: '2026-09-29'
   change: 'El resumen añade lo que dicen la nota de 1Co 1:1 y Perspicacia «Corintios, Cartas a los»: estaba con
     Pablo en Éfeso y quizá escribió la carta que él dictaba.'
+  zh:
+    change: '摘要加上林前1:1的注释和《洞悉圣经》“哥林多前书、后书”的内容：他和保罗一起在以弗所，也许写下了保罗口授的书信。'
   source: 1-corintios-1
 - date: '2026-09-29'
   change: La fecha acababa en 52 y sus relaciones con Pablo y con Éfeso son de c. 55. Llega hasta 1 Corintios, porque la nota
     de 1Co 1:1 ve posible que sea el mismo Sóstenes.
+  zh:
+    change: '日期原来只到52年，他和保罗、以弗所的关系是约55年。日期到哥林多前书，因为林前1:1的注释认为他可能是同一位所提尼。'
   source: 1-corintios-1
 - date: '2026-09-29'
   change: La razón explica que el final de la fecha depende de una identificación que Perspicacia y la nota de 1Co 1:1 solo
     dan como posible.
+  zh:
+    change: 'reason 解释说，日期的末尾取决于一个认定，《洞悉圣经》和林前1:1的注释只把它当作可能。'
   source: 1-corintios-1
 - date: '2026-09-29'
   change: La fecha vuelve a 51-52, los años de Galión. El hermano de 1Co 1:1 tiene ficha aparte, sostenes-companero-de-pablo,
     porque que sea este Sóstenes solo es posible.
+  zh:
+    change: '日期回到51–52年，即迦流在任的年份。林前1:1的弟兄另有卡片：所提尼——保罗的同伴，因为他是不是这位所提尼只是可能。'
   source: it-sostenes
 - date: '2026-09-29'
   change: 'La razón ya no alarga la fecha hasta 1 Corintios: esa identificación solo es posible y el hermano de 1Co 1:1 va
     en su propia ficha.'
+  zh:
+    change: 'reason 不再把日期延长到哥林多前书：这个认定只是可能，林前1:1的弟兄放在自己的卡片里。'
   source: 1-corintios-1
 - date: '2026-09-29'
   change: Sale la Tabla de los libros, que solo servía para fechar 1 Corintios; esa fecha es ahora de sostenes-companero-de-pablo.
+  zh:
+    change: '去掉圣经卷目，它只用来定哥林多前书的日期；那个日期现在属于所提尼——保罗的同伴。'
   source: 1-corintios-1
 - date: '2026-09-29'
   change: Las relaciones con Pablo y con Éfeso, de c. 55, pasan a sostenes-companero-de-pablo, el hermano de 1Co 1:1, que
     Perspicacia y la nota de estudio solo ven posible que sea este.
+  zh:
+    change: '和保罗、以弗所约55年的关系移到所提尼——保罗的同伴，即林前1:1的弟兄，《洞悉圣经》和学习注释只认为他可能是这位。'
   source: it-sostenes
 disambiguation: El presidente de la sinagoga de Corinto golpeado ante Galión (Hch 18:17). Perspicacia ve posible que sea el
   hermano Sóstenes de 1Co 1:1, que tiene ficha aparte.
@@ -70,6 +92,8 @@ relations:
   reason: Presidía la sinagoga de Corinto cuando Pablo estaba allí (Hch 18:17).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '保罗在哥林多时，他主持那里的会堂（徒18:17）。'
 - type: same_as
   person: sostenes-companero-de-pablo
   certainty: possible
@@ -81,3 +105,12 @@ relations:
     y sea el hermano que saluda con Pablo; el nombre era poco común.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“所提尼”和林前1:1的注释认为，在哥林多被打的会堂主管可能成为基督徒，就是和保罗一起问候的弟兄；这个名字不常见。'
+zh:
+  name: '所提尼'
+  disambiguation: '哥林多的会堂主管，在迦流面前被殴打（徒18:17）。《洞悉圣经》认为他可能是林前1:1的弟兄所提尼，另有卡片。'
+  summary: '哥林多的会堂主管，也许是基利司布的继任者。众人在迦流面前殴打他。也许他就是和保罗一起在以弗所的弟兄所提尼，可能为保罗口授了哥林多前书。'
+  reason: '《洞悉圣经》“所提尼”（第1、2段）；徒18:12-17。日期是迦流任总督的时期，从51年夏天到52年夏天（研究3，第25段）。林前1:1的弟兄另有卡片。'
+  checked_on: '2026-11-25'
+  status: pending

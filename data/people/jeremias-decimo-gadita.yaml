@@ -3,6 +3,8 @@ id: jeremias-decimo-gadita
 name: Jeremías
 names:
 - name: Jeremías
+  zh:
+    name: 耶利米
 perspicacia: 1200002421#3
 disambiguation: Jeremías, décimo de los once gaditas (1Cr 12:13); no el quinto gadita, el benjaminita de 1Cr 12:4 ni el profeta.
 distinct_from:
@@ -25,6 +27,9 @@ links:
 - title: 'Perspicacia: «Jeremías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3/
 relations:
 - type: tie
   person: david
@@ -35,5 +40,15 @@ relations:
   reason: '1Cr 12:8, 13, 14: gadita que se pasó a David y llegó a ser jefe de su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:8、13、14：投奔大卫的迦得人，后来成为他军队的统领。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 耶利米
+  disambiguation: 耶利米，十一个迦得人中的第十个（代上12:13）；不是第五个迦得人、代上12:4的便雅悯人，也不是先知。
+  summary: 迦得人，当扫罗追捕大卫时，渡过涨溢的约旦河到旷野投奔大卫的十一个迦得勇士中的第十个。
+  reason: 《洞悉圣经》“耶利米”第3条；代上12:8-15。
+  checked_on: '2026-11-27'
+  status: pending

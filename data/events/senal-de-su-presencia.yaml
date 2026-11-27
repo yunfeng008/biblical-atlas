@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 11
+  zh:
+    text: '公元33年尼散月11日'
 places:
 - monte-de-los-olivos
 - monte-moria
@@ -49,8 +51,20 @@ history:
   change: La predicción sobre el templo la hizo al salir de él (Mt 24:1, 2; Mr 13:1, 2), antes de sentarse en el monte. Se
     corrige el resumen y se añade el monte Moria, donde estaba el templo, a los lugares.
   source: mateo-24
+  zh:
+    change: '关于圣殿的预言是他离开圣殿时说的（太24:1、2；可13:1、2），在坐到山上之前。概述已改正，并把圣殿所在的摩利亚山列入地点。'
 - date: '2026-09-29'
   change: La razón explica ahora por qué el monte Moria (el templo) es el segundo lugar del suceso.
   source: mateo-24
+  zh:
+    change: '原因现在解释为什么摩利亚山（圣殿）是这件事的第二地点。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在橄榄山上预告他同在的记号'
+  summary: '离开圣殿的时候，耶稣预言圣殿要被彻底拆毁。随后，他坐在橄榄山上，向四位使徒解释什么记号表明他的同在和制度的终结。'
+  reason: '附录A7-G的表格给出了日期和地点。太24:1、2把预言定在他离开圣殿的时候，在摩利亚山上；太24:3的学习注释点名安得烈、彼得、雅各和约翰（可13:3）；附录B12-A。'
+  search: '他同在的记号'
+  checked_on: '2026-11-25'
+  status: pending

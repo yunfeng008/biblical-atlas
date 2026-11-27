@@ -3,6 +3,8 @@ id: dibla
 name: Diblá
 names:
 - name: Diblá
+  zh:
+    name: 第伯拉
 type: city
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
   coord_source: openbible:ab2bde8
   coord_url: https://www.openbible.info/geo/ancient/ab2bde8/riblah-1
   checked_on: '2026-10-13'
+  zh:
+    name: 利比拉，在奥龙特斯河边
+    reason: 《洞悉圣经》“第伯拉”收录了许多学者的看法：他们认为这是抄写错误，应该是利比拉，因为希伯来文的 r 和 d 很像；如果是这样，那片旷野就是叙利亚的旷野，在利比拉以南。
+    note: OpenBible 给利比拉（拉布莱）的点；我们只取这个点。
 summary: 'Lugar que Ezequiel usa como medida de la ruina: la tierra de Israel quedaría más desolada que el desierto próximo
   a Diblá. No se conoce ningún sitio antiguo con este nombre.'
 reason: 'Perspicacia «Diblá»; Eze 6:14. El candidato solo es posible: el Índice de las publicaciones lo da como «Riblá, posiblemente».'
@@ -40,8 +46,23 @@ links:
 - title: 'Perspicacia: «Diblá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dibl%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“第伯拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%AC%AC%E4%BC%AF%E6%8B%89/
 - title: Ezequiel 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/6/
   type: bible
+  zh:
+    title: 以西结书 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/6/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 第伯拉
+  summary: 以西结用来衡量荒凉的地方：以色列地要比第伯拉附近的旷野更加荒凉。没有已知的古地点叫这个名字。
+  reason: 《洞悉圣经》“第伯拉”；结6:14。这个候选地点只是可能：《出版物索引》把它写成“利比拉，可能是”。
+  not_claimed:
+  - 肯定第伯拉就是利比拉：jw.org 只把这个读法收为可能。
+  checked_on: '2026-11-25'
+  status: pending

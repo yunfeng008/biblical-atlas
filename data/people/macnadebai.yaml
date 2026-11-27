@@ -3,8 +3,13 @@ id: macnadebai
 name: Macnadebái
 names:
 - name: Macnadebái
+  zh:
+    name: 抹拿第拜
 - name: Macnadebai
   note: Grafía de Perspicacia.
+  zh:
+    name: 抹拿第拜
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200002821'
 summary: Israelita de los hijos de Binuí. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Macnadebai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Macnadebai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛拿底拜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8B%BF%E5%BA%95%E6%8B%9C/
 relations:
 - type: kin
   person: binui-cabeza-de-familia
@@ -27,5 +35,14 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:40把他列在比努伊的子孙中；《洞悉圣经》“抹拿第拜”。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 抹拿第拜
+  reason: 《洞悉圣经》“抹拿第拜”；拉10:40、44。
+  summary: 比努伊子孙中的以色列人。他娶了外邦女子为妻，以斯拉纠正这些婚姻时（公元前468—467年），他把妻子和儿女都休了。
+  checked_on: '2026-11-27'
+  status: pending

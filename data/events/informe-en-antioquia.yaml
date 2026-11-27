@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: otoño de 48 a primavera de 49 e.c.
+  zh:
+    text: '公元48年秋天到49年春天'
 narrative_order:
   series: hechos
   order: 1426
@@ -29,3 +31,11 @@ sources:
 search: puerta de la fe naciones Antioquía
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '保罗和巴拿巴在安提阿报告上帝的作为'
+  summary: '回到叙利亚的安提阿后，他们召集会众，讲述上帝怎样给外邦人开了信心的门。他们在那里住了很长一段时间。'
+  reason: '研究3（第21段）把他们返回的时间定在48年秋天，接下来那个冬天在安提阿度过。'
+  search: '信心的门 外邦人 安提阿'
+  checked_on: '2026-11-25'
+  status: pending

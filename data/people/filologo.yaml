@@ -3,6 +3,8 @@ id: filologo
 name: Filólogo
 names:
 - name: Filólogo
+  zh:
+    name: '非罗罗古'
 perspicacia: '1200003470'
 date:
   from: 56
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 56 e.c. (fecha de Romanos)
+  zh:
+    text: '约公元56年（罗马书的写作日期）'
 summary: Cristiano de Roma saludado por Pablo junto con Julia, quizá su esposa o su hermana. El mismo nombre aparece en inscripciones
   de la casa de César.
 reason: Perspicacia «Filólogo»; Ro 16:15. Lo de Julia sale de Perspicacia «Julia». La fecha es la de Romanos, hacia 56 según
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Filólogo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Fil%C3%B3logo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“非罗罗古”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%9E%E7%BD%97%E7%BD%97%E5%8F%A4/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/16/'
 relations:
 - type: lived_in
   place: roma
@@ -38,6 +48,8 @@ relations:
   reason: Pablo lo saluda entre los cristianos de Roma (Ro 16:15).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '保罗在罗马的基督徒中间向他问安（罗16:15）。'
 - type: kin
   person: julia
   inferred: true
@@ -47,5 +59,13 @@ relations:
   reason: Perspicacia «Julia» ve posible que fuera su esposa o su hermana; Ro 16:15 solo los saluda juntos.
   checked_on: '2026-09-29'
   status: pending
+  zh:
+    reason: '《洞悉圣经》“犹利亚”认为，她有可能是他的妻子或姊妹；罗16:15只是把两人放在一起问安。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '非罗罗古'
+  summary: '罗马的基督徒，保罗和犹利亚一起向他问安，犹利亚可能是他的妻子或姊妹。同样的名字也出现在凯撒家的铭文上。'
+  reason: '《洞悉圣经》“非罗罗古”；罗16:15。关于犹利亚的内容出自《洞悉圣经》“犹利亚”。日期是罗马书的写作日期，按书卷表约在56年。'
+  checked_on: '2026-11-25'
+  status: pending

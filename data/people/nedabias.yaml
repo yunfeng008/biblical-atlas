@@ -3,6 +3,8 @@ id: nedabias
 name: Nedabías
 names:
 - name: Nedabías
+  zh:
+    name: 尼大比雅
 perspicacia: '1200003206'
 summary: Último hijo de Jeconías que se nombra, nacido en el destierro. Era tío del gobernador Zorobabel.
 reason: Perspicacia «Nedabías»; 1Cr 3:17, 18.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Nedabías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nedab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼大比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%A4%A7%E6%AF%94%E9%9B%85/
 relations:
 - type: kin
   person: joaquin
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 3:17, 18: uno de los hijos de Jeconías el prisionero.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:17、18：耶哥尼雅囚徒的儿子之一。
 - type: born_in
   place: babilonia
   inferred: true
@@ -33,5 +40,14 @@ relations:
   reason: 1Cr 3:17, 18 lo cuenta entre los hijos de Jeconías el prisionero; Perspicacia «Nedabías» dice que nació en el destierro.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:17、18把他列在耶哥尼雅囚徒的儿子中；《洞悉圣经》“尼大比雅”说他生在被掳之地。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 尼大比雅
+  reason: 《洞悉圣经》“尼大比雅”；代上3:17、18。
+  summary: 耶哥尼雅有名可查的最后一个儿子，生在被掳之地。他是总督所罗巴伯的叔叔。
+  checked_on: '2026-11-27'
+  status: pending

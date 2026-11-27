@@ -3,6 +3,8 @@ id: elead
 name: Elead
 names:
 - name: Elead
+  zh:
+    name: 以列
 perspicacia: '1200001283'
 summary: Efraimita, posiblemente hijo de Efraín, al que los hombres de Gat mataron con Ézer por bajar a quitarles el ganado.
 reason: Perspicacia «Elead»; 1Cr 7:20-22.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Elead»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elead/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%97/
 relations:
 - type: kin
   person: efrain
@@ -25,5 +30,14 @@ relations:
   reason: 1Cr 7:21, 22 llama a Efraín su padre; Perspicacia «Elead» y «Efraín», núm. 1, lo dan por posible o probable.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:21、22称以法莲为他的父亲；《洞悉圣经》“以列”和“以法莲”第1条认为这可能或很可能属实。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以列
+  reason: 《洞悉圣经》“以列”；代上7:20-22。
+  summary: 以法莲人，可能是以法莲的儿子，因为下去夺迦特人的牲畜，被迦特人杀死，和以谢一起遇害。
+  checked_on: '2026-11-27'
+  status: pending

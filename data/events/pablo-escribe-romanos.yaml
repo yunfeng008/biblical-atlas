@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: principios de 56 e.c.
+  zh:
+    text: '公元56年年初'
 narrative_order:
   series: hechos
   order: 2002
@@ -50,17 +52,33 @@ links:
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/16/'
 - title: 'Perspicacia: «Romanos, Carta a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Romanos-Carta-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“罗马书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E9%A9%AC%E4%B9%A6/'
 history:
 - date: '2026-09-29'
   change: 'La serie romanos la ponía detrás del arresto y del juicio ante Félix, porque tras no ordena. Pasa a la serie hechos
     con el número de Hch 20:2, la llegada a Grecia.'
   source: si-3
+  zh:
+    change: '罗马书系列把它排在被捕和在腓力斯面前受审之后，因为“之后”字段不排序。改为使徒行传系列，编号与徒20:2到达希腊相同。'
 - date: '2026-09-29'
   change: 'El invierno de 56 empieza al final de ese año: la ponía tras el arresto. El estudio 3 (párr. 26) da el anterior,
     antes de la Pascua de 56: queda el año y la sitúa la parada de Corinto.'
   source: si-3
+  zh:
+    change: '56年的冬天在那年年底开始：原先把它排在被捕之后。研究3第26段给出的是前一个冬天，在56年逾越节之前：保留年份，并把它定在哥林多的停留期间。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '保罗口授、德丢笔录罗马书'
+  summary: '在哥林多，保罗在第三次旅行结束时住在该犹家里，口授书信，由德丢笔录。提摩太、路求、耶孙、索西帕特、以拉都和括土随信向罗马问候。'
+  reason: '《洞悉圣经》“罗马书”：德丢在哥林多约56年写了这封信。研究3第26段：他在那里过了三个月冬天，是离开以弗所之后、56年逾越节之前。耶孙没有定位：《洞悉圣经》没有肯定他就是帖撒罗尼迦的耶孙。'
+  checked_on: '2026-11-25'
+  status: pending

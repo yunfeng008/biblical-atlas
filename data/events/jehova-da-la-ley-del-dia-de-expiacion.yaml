@@ -2,6 +2,9 @@
 id: jehova-da-la-ley-del-dia-de-expiacion
 title: Jehová da a Moisés la ley del Día de Expiación
 date:
+  zh:
+    text: '公元前1512年亚笔月（尼散月）'
+    note: '月份是约数，是最可能的一个。利未记涵盖的时间介于尼散月1日（出40:17）与西弗月1日（民1:1）之间；只有利8-10章有确切的日子。'
   from: -1511
   to: -1511
   precision: month
@@ -39,8 +42,21 @@ links:
 - title: Levítico 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Lev%C3%ADtico/16/
   type: bible
+  zh:
+    title: '利未记 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%A9%E6%9C%AA%E8%AE%B0/16/'
 - title: 'Perspicacia: «Día de Expiación»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/D%C3%ADa-de-Expiaci%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“赎罪日”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B5%8E%E7%BD%AA%E6%97%A5/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶和华把赎罪日的律法给摩西'
+  summary: '拿答和亚比户死后，耶和华定了亚伦每年如何带着香和血进入幔内，以及一只活公山羊如何把百姓认的罪带到旷野去。'
+  reason: '利16:1把这事放在拿答和亚比户死后。《洞悉圣经》“利未记”把整本书安排在公元前1512年的一个月里，介于支搭圣幕和第二个月的人口调查之间。'
+  checked_on: '2026-11-25'
+  status: pending

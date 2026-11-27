@@ -3,6 +3,8 @@ id: dalila
 name: Dalila
 names:
 - name: Dalila
+  zh:
+    name: 大利拉
 perspicacia: '1200001149'
 summary: Mujer del valle de Sorec de la que Sansón se enamoró al final de su judicatura. A cambio de plata de los gobernantes
   filisteos le sacó el secreto de su fuerza y lo entregó. No vuelve a aparecer.
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Dalila»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dalila/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“大利拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E5%88%A9%E6%8B%89/
 relations:
 - type: lived_in
   place: valle-de-sorec
@@ -30,5 +35,17 @@ relations:
     en su casa.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士16:4称她为梭烈谷的女子；《洞悉圣经》“大利拉”说她住在那里，把非利士人藏在她家里。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 大利拉
+  not_claimed:
+  - 大利拉就是士16:1迦萨的妓女：《洞悉圣经》说那女子住在迦萨，大利拉住在梭烈谷。
+  - 她是非利士人：《洞悉圣经》认为她很可能是以色列人，因为他们收买她背叛，而不是诉诸她的祖国。
+  reason: 《洞悉圣经》“大利拉”；士16:4—21。每位首领答应给她1100块银子（士16:5）。
+  summary: 梭烈谷的女子，参孙在作士师末期爱上的女子。她收了非利士首领的银子，套出了他力气的秘密，把他交了出去。此后不再出现。
+  checked_on: '2026-11-27'
+  status: pending

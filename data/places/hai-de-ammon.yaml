@@ -3,6 +3,8 @@ id: hai-de-ammon
 name: Hai
 names:
 - name: Hai
+  zh:
+    name: '艾城'
 type: city
 lat: null
 lon: null
@@ -22,5 +24,16 @@ links:
 - title: 'Perspicacia: «Hai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“艾城”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%89%BE%E5%9F%8E/'
 checked_on: '2026-10-12'
 status: pending
+zh:
+  name: '艾城'
+  summary: '耶利米在针对亚扪人的信息中，和希实本一起提到的城市，说它已经被毁。不知道它在哪里。不是伯特利附近的迦南艾城。'
+  reason: '《洞悉圣经》“艾城”第2条；耶49:3。jw.org 和经文都不允许给它定位，所以不给点也不给区域。'
+  not_claimed:
+  - '它是伯特利以东的迦南艾城（hai）：《洞悉圣经》把它们当作两座城。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: arioc-jefe-de-la-guardia
 name: Arioc
 names:
 - name: Arioc
+  zh:
+    name: 亚略
 perspicacia: 1200000363#2
 disambiguation: El jefe de la guardia de Nabucodonosor en tiempos de Daniel; no Arioc, rey de Elasar y aliado de Kedorlaomer
   en días de Abrán.
@@ -14,6 +16,8 @@ date:
   type: anchored
   chronology: tnm
   text: 606-605 a.e.c.
+  zh:
+    text: 公元前606-605年
 summary: Jefe de la guardia personal de Nabucodonosor, encargado de matar a los sabios de Babilonia. Cuando Daniel le dijo
   que podía interpretar el sueño del rey, lo llevó enseguida ante él.
 reason: 'Perspicacia «Arioc», núm. 2; Da 2:14, 15, 24, 25. El año es el del sueño: dp, cap. 4, párr. 2.'
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Arioc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arioc/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚略”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%95%A5/
 - title: Daniel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/2/
   type: bible
+  zh:
+    title: 但以理书 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/2/
 relations:
 - type: tie
   person: nabucodonosor-ii
@@ -39,6 +49,8 @@ relations:
   reason: 'Da 2:14, 15: oficial del rey al mando de su escolta, recibe la orden de matar a los sabios.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但2:14、15：王的官员，统领王的卫队，接到处死智者的命令。
 - type: lived_in
   place: babilonia
   inferred: true
@@ -48,7 +60,17 @@ relations:
   reason: 'Da 2:14, 24: servía al rey en Babilonia, donde busca a los sabios de la ciudad para ejecutarlos.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但2:14、24：他在巴比伦服侍王，在城里寻找智者，要处死他们。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - arioc-de-elasar
+
+zh:
+  disambiguation: 但以理时代尼布甲尼撒的护卫长；不是以拉撒王亚略、基大老玛的盟友、亚伯兰时代的人。
+  name: 亚略
+  reason: 《洞悉圣经》“亚略”第2条；但2:14、15、24、25。年份是做梦那一年：《要留意但以理的预言！》第4章第2段。
+  summary: 尼布甲尼撒的贴身护卫长，负责处死巴比伦的智者。但以理告诉他自己能解王的梦后，他立刻把但以理带到王面前。
+  checked_on: '2026-11-27'
+  status: pending

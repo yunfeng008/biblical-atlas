@@ -3,8 +3,13 @@ id: azarias-sacerdote-repatriado
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 - name: Seraya
   note: Nombre que le da la lista paralela de Ne 11:11, según Perspicacia «Azarías», núm. 23.
+  zh:
+    name: 西莱雅
+    note: 按《洞悉圣经》“亚撒利雅”第23条，尼11:11的平行名单这样称呼他。
 perspicacia: 1200000486#23
 summary: Sacerdote que vivió en Jerusalén después del destierro, descendiente del sumo sacerdote Hilquías. La lista de Nehemías
   lo llama Seraya.
@@ -17,6 +22,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92%E5%88%A9%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -26,6 +34,8 @@ relations:
   reason: 1Cr 9:10, 11 lo pone entre los sacerdotes.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:10、11把他列在祭司当中。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -36,6 +46,8 @@ relations:
   reason: '1Cr 9:2, 3, 10, 11: de los sacerdotes que vivían en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:2、3、10、11：他是住在耶路撒冷的祭司之一。
 - type: kin
   person: hilquias-hijo-de-salum
   word: ancestor
@@ -49,6 +61,8 @@ relations:
     el destierro: lo tomamos por descendiente.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:11称他为希勒家的儿子。《洞悉圣经》把他和那位大祭司的儿子（第19条）区分开来，放在被掳归回之后：我们把他看作后代。
 - type: same_as
   person: seraya-repatriado
   certainty: possible
@@ -59,6 +73,8 @@ relations:
   reason: Perspicacia «Azarías», núm. 23, ve posible que sea el núm. 22, el que Esd 2:2 llama Seraya.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚撒利雅”第23条认为他可能是第22条、拉2:2称之为西莱雅的那位。
 - type: same_as
   person: seraya-sacerdote-repatriado
   certainty: possible
@@ -71,6 +87,8 @@ relations:
     23, lo iguala con este Azarías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西莱雅”第9条：尼11:11的西莱雅属于这位祭司的家，或者是同名的人；“亚撒利雅”第23条把他等同于这位亚撒利雅。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -109,3 +127,11 @@ distinct_from:
 - azarias-de-la-procesion-del-muro
 disambiguation: 'Azarías núm. 23 de Perspicacia: sacerdote de Jerusalén tras el destierro, llamado Seraya en Nehemías. No
   el rey Uzías, Abednego ni los demás Azarías.'
+
+zh:
+  disambiguation: 《洞悉圣经》第23条亚撒利雅：被掳归回后耶路撒冷的祭司，在尼希米书中叫西莱雅。不是乌西雅王、亚伯尼歌，也不是其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第23条；代上9:11。
+  summary: 被掳归回后住在耶路撒冷的祭司，大祭司希勒家的后代。尼希米的名单称他为西莱雅。
+  checked_on: '2026-11-27'
+  status: pending

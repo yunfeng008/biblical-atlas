@@ -265,10 +265,12 @@ new_keys:
   periods: [office]
   journeys: [repeats]
 
-# Mapas cuyas claves son ids o números y no cambian. `events.roles` es nuevo y también lo es.
+# Mapas cuyas claves son ids o números y no cambian. `events.roles` es nuevo y también lo es: sus claves son ids
+# de persona y se pasan tal cual, sin traducir (build.py las trata como <id> al compilar la capa de idioma).
 id_maps:
   - fuentes
   - cobertura.capitulos
+  - eventos.roles
   - libros.libros[].omitidos
   - videos.videos[].terminos
   - videos-personas.videos[].terminos

@@ -3,11 +3,19 @@ id: gedeon
 name: Gedeón
 names:
 - name: Gedeón
+  zh:
+    name: 基甸
 - name: Jerubaal
   note: Nombre que le dio su padre Joás cuando derribó el altar de Baal (Jue 6:32).
+  zh:
+    name: 耶路巴力
+    note: 他拆毁巴力的祭坛后，父亲约阿施给他起的名字（士6:32）。
 - name: Jerubéset
   note: Así lo llama 2Sa 11:21. Perspicacia «Jerubéset» lo toma por una variante de Jerubaal; quizá el escritor cambió Baal
     por la palabra hebrea para «vergüenza».
+  zh:
+    name: 耶路比设
+    note: 撒下11:21这样称呼他。《洞悉圣经》“耶路比设”认为这是耶路巴力的变体；作者可能把巴力换成了希伯来语“羞耻”一词。
 summary: Juez de la tribu de Manasés, hijo de Joás, que vivía en Ofrá. Derribó el altar de Baal de su padre y con pocos
   hombres libró a Israel de Madián. Hubo paz los cuarenta años que juzgó.
 reason: Perspicacia «Gedeón», párr. 2, 5, 6 y 16; Jue 6:11 a 8:28.
@@ -22,12 +30,21 @@ links:
 - title: 'Perspicacia: «Gedeón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gede%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基甸”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%94%B8/
 - title: Jueces 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/6/
   type: bible
+  zh:
+    title: 士师记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/6/
 - title: 'Perspicacia: «Jerubéset»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerub%C3%A9set/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶路比设”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E8%B7%AF%E6%AF%94%E8%AE%BE/
 perspicacia: '1200001685'
 checked_on: '2026-09-29'
 status: verified
@@ -43,6 +60,8 @@ relations:
   reason: 'Jue 6:11, 29, 30: Gedeón es hijo de Joás el abí-ezrita.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士6:11、29、30：基甸是亚比以谢人约阿施的儿子。
 - type: kin
   person: abi-ezer-hijo-de-galaad
   word: ancestor
@@ -54,6 +73,8 @@ relations:
     de Gedeón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士6:11、34：他的父亲是亚比以谢人，亚比以谢人跟随他。《洞悉圣经》“亚比以谢”第1条说亚比以谢是基甸的先祖。
 - type: lived_in
   place: ofra-de-gedeon
   inferred: false
@@ -66,6 +87,8 @@ relations:
     Perspicacia «Gedeón», párr. 1.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士6:11、27：天使在俄弗拉找到他，他正在父亲的地里打麦子，又害怕城里的人。《洞悉圣经》“基甸”第1段。
 - type: died_in
   place: ofra-de-gedeon
   inferred: true
@@ -75,3 +98,12 @@ relations:
   reason: Perspicacia «Ofrá», núm. 3, habla de su muerte y entierro en Ofrá; Jue 8:32 da solo la tumba de Joás allí.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“俄弗拉”第3条讲到他死在俄弗拉、葬在那里；士8:32只说约阿施的墓在那里。
+
+zh:
+  name: 基甸
+  reason: 《洞悉圣经》“基甸”第2、5、6和16段；士6:11到8:28。
+  summary: 玛拿西支派的士师，约阿施的儿子，住在俄弗拉。他拆毁父亲的巴力祭坛，带着少数人从米甸人手里拯救了以色列。他做士师的四十年间享有太平。
+  checked_on: '2026-11-27'
+  status: pending

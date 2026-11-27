@@ -3,6 +3,8 @@ id: abias-hijo-de-beker
 name: Abías
 names:
 - name: Abías
+  zh:
+    name: 亚比雅
 perspicacia: 1200000041#1
 disambiguation: Abías hijo de Béker; no el hijo de Samuel, el sacerdote, el rey de Judá ni los demás Abías.
 distinct_from:
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Abías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E9%9B%85/
 relations:
 - type: kin
   person: beker-hijo-de-benjamin
@@ -33,6 +38,8 @@ relations:
   reason: 1Cr 7:8 lo cuenta entre los hijos de Béker.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:8把他列在比结的儿子当中。
 - type: born_in
   place: egipto
   inferred: true
@@ -43,5 +50,15 @@ relations:
     Jacob en 1728 a.e.c.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚利米”第1条：代上7:8提到的比结的九个儿子都生在埃及，是雅各于公元前1728年到达之后生的。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 比结的儿子亚比雅；不是撒母耳的儿子、不是祭司、不是犹大王，也不是其他亚比雅。
+  name: 亚比雅
+  reason: 《洞悉圣经》“亚比雅”第1条；代上7:6、8。
+  summary: 便雅悯的孙子，比结九个儿子中的第七个。
+  checked_on: '2026-11-27'
+  status: pending

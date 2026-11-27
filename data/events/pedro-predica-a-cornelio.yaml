@@ -11,6 +11,8 @@ date:
   text: otoño de 36 e.c.
   detail:
     season: autumn
+  zh:
+    text: '公元36年秋天'
 narrative_order:
   series: hechos
   order: 1024
@@ -41,5 +43,15 @@ history:
 - date: '2026-09-29'
   change: 'Los pasajes empiezan en 10:23: allí Pedro sale de Jope hacia Cesarea con los hermanos que el resumen ya nombra.'
   source: hechos-10
+  zh:
+    change: '经文从徒10:23开始：彼得在那里带着摘要已提到的弟兄们，从约帕出发前往该撒利亚。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '彼得向哥尼流传道：第三把钥匙'
+  summary: '彼得带着六位从约帕来的弟兄进了哥尼流的家。他讲话的时候，圣灵降在聚集的外邦人身上，他们受了洗：会众中第一批未受割礼的人。'
+  reason: '研究3（日期表）把这次拜访定在36年；《洞悉圣经》“哥尼流”（第3至6段）和“彼得”第19段；《为上帝的王国作彻底的见证》第9章第11、13段。'
+  search: '彼得拜访哥尼流'
+  checked_on: '2026-11-25'
+  status: pending

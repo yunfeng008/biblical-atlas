@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: en tiempos de los jueces, antes de Jefté)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：在士师时代，耶弗他之前）'
 narrative_order:
   series: jueces
   order: 7023
@@ -47,9 +49,23 @@ links:
 - title: Jueces 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/7/
   type: bible
+  zh:
+    title: '士师记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/7/'
 - title: 'Perspicacia: «Oreb»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Oreb/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“俄立”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E7%AB%8B/'
 search: Oreb Zeeb efraimitas Bet-bará Jordán
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以法莲人捉住并杀死俄立和西伊伯'
+  summary: '拿弗他利、亚设和玛拿西追击米甸人。基甸一叫，以法莲人就封锁约旦河的渡口，直到伯巴拉，在俄立磐石和西伊伯酒榨那里杀了俄立和西伊伯两个首领，把他们的头带来。'
+  reason: '《洞悉圣经》“俄立”第1、2条、“西伊伯”和“伯巴拉”；士7:23-25。磐石和酒榨没有已知的位置：这件事不能确定任何人的位置。界限：士师记大约从公元前1450年开始（诸书年表）；耶弗他从约公元前1173年开始（《洞悉圣经》“耶弗他”）。'
+  search: '俄立 西伊伯 以法莲人 伯巴拉 约旦河'
+  checked_on: '2026-11-25'
+  status: pending

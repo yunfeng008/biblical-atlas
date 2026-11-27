@@ -3,11 +3,19 @@ id: pibeset
 name: Pibéset
 names:
 - name: Pibéset
+  zh:
+    name: '比贝瑟'
 - name: Bubastis
   note: Así la llama la Septuaginta, según Perspicacia «Pibéset».
+  zh:
+    name: '布巴斯提斯'
+    note: '《七十子译本》这样称呼它，见《洞悉圣经》“毗伯设”。'
 - name: Tell Basta
   modern: true
   note: Sitio de las ruinas de Bubastis según Perspicacia «Pibéset», junto a la actual ciudad de Zagazig.
+  zh:
+    name: '特尔巴斯塔'
+    note: '据《洞悉圣经》“比贝瑟”，这是布巴斯提斯废墟的地点，在今扎加齐格附近。'
 type: city
 lat: 30.572778
 lon: 31.51
@@ -26,8 +34,21 @@ links:
 - title: 'Perspicacia: «Pibéset»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pib%C3%A9set/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比伯实”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E4%BC%AF%E5%AE%9E/'
 - title: Ezequiel 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/30/
   type: bible
+  zh:
+    title: '以西结书 30（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/30/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '比贝瑟'
+  summary: '尼罗河三角洲的一座城，在开罗以北，是猫头女神芭斯泰特崇拜的中心，也是下埃及一个地区的首府。以西结预言说，其中的青年必倒在刀下。'
+  reason: '《洞悉圣经》“比伯实”第1至3段；结30:17。OpenBible坐标：仅取该点。'
+  coord_note: '特尔巴斯塔，在今扎加齐格附近，《洞悉圣经》把布巴斯提斯的废墟定在那里。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 34 e.c. (tiempo narrativo: de la muerte de Esteban a la conversión de Saulo)'
+  zh:
+    text: '公元33–34年之间（叙事时间：从司提反殉道到扫罗归信）'
 narrative_order:
   series: hechos
   order: 801
@@ -44,11 +46,25 @@ history:
   change: 'Pasa de c. 34 a un tramo 33-34: una fecha narrativa va en rango, y la persecución arranca el día de la muerte de
     Esteban (Hch 8:1) y dura hasta la conversión.'
   source: hechos-8
+  zh:
+    change: '从约34年改为33-34年的范围：叙事日期要用范围表示，迫害从司提反死的那天（徒8:1）开始，一直持续到归信。'
 - date: '2026-09-29'
   change: La razón explica el nuevo tramo de fechas.
   source: hechos-8
+  zh:
+    change: '理由解释了新的日期范围。'
 - date: '2026-09-29'
   change: El versículo 2 es el entierro de Esteban, que tiene su propio suceso.
   source: hechos-8
+  zh:
+    change: '第2节是司提反的埋葬，有它自己的事件。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '扫罗迫害会众'
+  summary: '扫罗赞同处死司提反之后，就闯进耶路撒冷门徒的家，把他们送进监狱。后来他向大祭司要文书，要到大马士革继续迫害。'
+  reason: '《洞悉圣经》“保罗”中“迫害、归信”一节讲述了这次迫害行动。迫害从司提反死时开始（徒8:1），在33-34年之间，一直持续到约34年归信（研究3第22段）。'
+  search: '扫罗 迫害 基督徒'
+  checked_on: '2026-11-25'
+  status: pending

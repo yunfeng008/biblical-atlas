@@ -3,6 +3,8 @@ id: tobias-sin-registro
 name: Tobías
 names:
 - name: Tobías
+  zh:
+    name: 多比雅
 perspicacia: 1200004437#1
 summary: Antepasado de unos repatriados que no pudieron demostrar su ascendencia israelita al volver a Jerusalén.
 reason: Perspicacia «Tobías», núm. 1; Esd 2:60.
@@ -14,8 +16,19 @@ links:
 - title: 'Perspicacia: «Tobías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tob%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“多比亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%9A%E6%AF%94%E4%BA%9A/
 checked_on: '2026-10-14'
 status: verified
 disambiguation: 'Tobías núm. 1 de Perspicacia: antepasado de los que no probaron su origen (Esd 2:60), no el opositor de Nehemías.'
 distinct_from:
 - tobias-el-ammonita
+
+zh:
+  disambiguation: 《洞悉圣经》第1条的多比雅：回国后不能证明出身的那些人的先祖（拉2:60），不是反对尼希米的多比雅。
+  name: 多比雅
+  reason: 《洞悉圣经》“多比雅”第1条；拉2:60。
+  summary: 一些回国的人的先祖，他们回到耶路撒冷时不能证明自己的以色列血统。
+  checked_on: '2026-11-27'
+  status: pending

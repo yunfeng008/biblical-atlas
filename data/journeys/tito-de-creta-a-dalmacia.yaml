@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 61-65 e.c.
+  zh:
+    text: '约公元61–65年'
 narrative_order:
   series: tito
   order: 2
@@ -39,6 +41,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 61-64 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元61–64年之间（叙事时间：次序确定，日期约略）'
   note: Una tarea pasajera, según Perspicacia.
   reason: 'Tit 1:5: Pablo lo dejó en Creta para nombrar ancianos. Suceso tito-queda-en-creta, dentro de 61-64.'
   sources:
@@ -46,6 +50,9 @@ stops:
   - it-tito-persona
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '按《洞悉圣经》的说法，那是一项短暂的任务。'
+    reason: '多1:5：保罗把他留在克里特任命长老。见“提多留在克里特”事件，在61–64年之间。'
 - order: 2
   place: nicopolis
   reference: Tit 3:12
@@ -57,6 +64,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 61-64 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元61–64年之间（叙事时间：次序确定，日期约略）'
   note: Pablo pensaba pasar allí el invierno.
   reason: 'Tit 3:12 solo le pide que vaya. La nota de estudio sobre 2Ti 4:10 cree que estuvo allí con Pablo: deducción de jw.org
     (regla 2a).'
@@ -66,6 +75,9 @@ stops:
   - it-nicopolis
   checked_on: '2026-10-01'
   status: pending
+  zh:
+    note: '保罗打算在那里过冬。'
+    reason: '多3:12只是请他去。提后4:10的学习注释认为他曾和保罗一起在那里：这是jw.org的推断（规则2a）。'
 - order: 3
   place: ilirico
   reference: 2Ti 4:10
@@ -77,6 +89,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 65 e.c.
+    zh:
+      text: '约公元65年'
   note: Dalmacia, la parte sur de Ilírico; quizá siguió allí como misionero.
   reason: '2Ti 4:10: Tito se ha ido a Dalmacia. Perspicacia «Tito» lo sitúa en el segundo encierro de Pablo, suceso segundo-encierro-en-roma,
     c. 65.'
@@ -86,3 +100,12 @@ stops:
   - it-dalmacia
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '达马太是亚得里亚海东岸以利里古的南部；他也许留在那里继续做传道工作。'
+    reason: '提后4:10：提多去了达马太。《洞悉圣经》“提多”把这件事定在保罗第二次坐监期间，见“第二次在罗马坐监”事件，约65年。'
+zh:
+  name: '提多从克里特到尼哥波立和达马太'
+  summary: '保罗把提多留在克里特，补上缺少的事，任命长老，后来请他到尼哥波立见他。保罗第二次坐监时，提多去了达马太。'
+  reason: '《洞悉圣经》“提多”把克里特定在61到64年之间（见“提多留在克里特”事件），去达马太定在约65年（见“第二次在罗马坐监”事件）。'
+  checked_on: '2026-11-25'
+  status: pending

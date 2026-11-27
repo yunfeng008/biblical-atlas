@@ -3,6 +3,8 @@ id: semaya-sacerdote-repatriado
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#14
 summary: Sacerdote, quizá fundador de una familia, que volvió con Zorobabel en 537 a.e.c.; Jonatán encabezó su casa en la
   generación siguiente. Su representante, o un homónimo, selló la promesa de 455.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -25,6 +30,8 @@ relations:
   reason: 'Ne 10:8 cierra la lista: «esos son los sacerdotes».'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼10:8结尾说：“这些是祭司。”
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -56,3 +63,11 @@ distinct_from:
 - semaya-simeonita
 disambiguation: Semaya, sacerdote que volvió con Zorobabel; su casa selló la promesa de Ne 10 (Perspicacia «Semaya», núm.
   14).
+
+zh:
+  disambiguation: 和所罗巴伯一起回来的祭示玛雅；他的家签署了尼10章的约定（《洞悉圣经》“示玛雅”第14条）。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第14条；尼10:8；12:6、18。
+  summary: 祭司，也许是一家的始祖，公元前537年和所罗巴伯一起回来；下一代由约拿单率领他的家。他的代表，或一位同名者，签署了公元前455年的约定。
+  checked_on: '2026-11-27'
+  status: pending

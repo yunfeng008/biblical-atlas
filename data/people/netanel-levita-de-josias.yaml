@@ -3,6 +3,8 @@ id: netanel-levita-de-josias
 name: Netanel
 names:
 - name: Netanel
+  zh:
+    name: 拿坦业
 perspicacia: 1200003236#7
 summary: Levita, hermano de Conanías y jefe de los levitas en tiempos de Josías. Aportó con los otros jefes los animales que
   los levitas ofrecieron en la Pascua del año 18.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Netanel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Netanel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿坦业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%9D%A6%E4%B8%9A/
 disambiguation: Jefe levita de la Pascua de Josías (2Cr 35:9; Perspicacia «Netanel», núm. 7); no el hijo de Zuar ni los demás
   Netanel.
 relations:
@@ -25,6 +30,8 @@ relations:
   reason: 2Cr 35:9 lo cuenta entre los jefes de los levitas.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下35:9把他列在利未人的首领之中。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -37,3 +44,11 @@ distinct_from:
 - netanel-descendiente-de-pasjur
 - netanel-de-la-casa-de-jedaya
 - netanel-musico-de-la-procesion
+
+zh:
+  disambiguation: 约西亚逾越节的利未人首领（代下35:9；《洞悉圣经》“拿坦业”第7条）；不是琐珥的儿子，也不是其他拿坦业。
+  name: 拿坦业
+  reason: 《洞悉圣经》“拿坦业”第7条；代下35:9、18、19。
+  summary: 利未人，是哥楠雅的兄弟，约西亚时代利未人的首领。他和其他首领一起，拿出利未人在第十八年逾越节所献的牲畜。
+  checked_on: '2026-11-27'
+  status: pending

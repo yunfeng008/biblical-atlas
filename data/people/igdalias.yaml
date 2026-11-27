@@ -3,6 +3,8 @@ id: igdalias
 name: Igdalías
 names:
 - name: Igdalías
+  zh:
+    name: 益大利雅
 perspicacia: '1200002141'
 summary: Padre de Hanán. En días de Jehoiaquim un comedor del templo de Jerusalén tomaba nombre de los hijos de su hijo.
 reason: Perspicacia «Igdalías»; Jer 35:4.
@@ -13,8 +15,21 @@ links:
 - title: 'Perspicacia: «Igdalías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Igdal%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊基达利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%9F%BA%E8%BE%BE%E5%88%A9/
 - title: Jeremías 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/35/
   type: bible
+  zh:
+    title: 耶利米书 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/35/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 益大利雅
+  reason: 《洞悉圣经》“益大利雅”；耶35:4。
+  summary: 哈难的父亲。约雅敬时代，耶路撒冷圣殿里有一间屋子以他儿子的众子命名。
+  checked_on: '2026-11-27'
+  status: pending

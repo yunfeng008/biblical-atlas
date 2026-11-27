@@ -3,6 +3,8 @@ id: rehobot-del-rio
 name: Rehobot del Río
 names:
 - name: Rehobot del Río
+  zh:
+    name: '河边的利河伯'
 type: city
 lat: null
 lon: null
@@ -23,6 +25,9 @@ candidates:
   reason: Perspicacia recoge que varios geógrafos lo buscan en Edom, junto a un río cercano. Punto de OpenBible.
   coord_source: openbible:a17e154
   coord_url: https://www.openbible.info/geo/ancient/a17e154/rehoboth-2
+  zh:
+    name: '在以东，靠近撒烈溪'
+    reason: '《洞悉圣经》记载，多位地理学家在以东靠近一条河流的地方寻找它。OpenBible的点。'
 - name: Junto a la confluencia del Jabur y el Éufrates
   geometry:
     type: zone
@@ -36,6 +41,10 @@ candidates:
   reason: Perspicacia recoge que «el Río» suele ser el Éufrates y que algunos lo ponen junto a esa confluencia.
   coord_source: calculation
   note: Centro en la confluencia del Jabur con el Éufrates, en torno a 35,16 N y 40,43 E; radio que cubre sus orillas.
+  zh:
+    name: '哈布尔河与幼发拉底河交汇处附近'
+    reason: '《洞悉圣经》记载，“大河”通常指幼发拉底河，有人将其定位于该汇流处附近。'
+    note: '以哈布尔河与幼发拉底河交汇处为圆心，约北纬35.16、东经40.43；半径覆盖其两岸。'
 summary: Ciudad de origen de Shaúl, rey de Edom, de ubicación desconocida. El Río puede ser el Éufrates o un río de Edom,
   como el Zered.
 reason: Perspicacia «Rehobot», núm. 2; Gé 36:37.
@@ -48,8 +57,20 @@ links:
 - title: 'Perspicacia: «Rehobot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rehobot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利荷博”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E8%8D%B7%E5%8D%9A/'
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: '创世记 36（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '河边的利河伯'
+  summary: '以东王扫罗的家乡城，位置不明。那条河可能是幼发拉底河，也可能是以东的一条河，如撒烈溪。'
+  reason: '《洞悉圣经》“利河伯”第2条；创36:37。'
+  checked_on: '2026-11-27'
+  status: pending

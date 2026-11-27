@@ -3,6 +3,8 @@ id: zicri-descendiente-de-simei
 name: Zicrí
 names:
 - name: Zicrí
+  zh:
+    name: 细基利
 perspicacia: 1200004728#2
 disambiguation: Zicrí de la casa de Simeí; no los Zicrí de las casas de Sasac y de Jeroham, el levita hijo de Izhar ni los
   demás Zicrí.
@@ -27,6 +29,9 @@ links:
 - title: 'Perspicacia: «Zicrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zicr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“齐基利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BD%90%E5%9F%BA%E5%88%A9/
 relations:
 - type: kin
   person: simei-padre-de-jaquim
@@ -38,6 +43,8 @@ relations:
   reason: 1Cr 8:21 lo pone entre los hijos de Simeí; Perspicacia «Zicrí» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:21把他列在示每的儿子们当中；《洞悉圣经》“细基利”没有说明他是儿子还是后代。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -46,5 +53,15 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单中的族长都住在耶路撒冷。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 示每家族的细基利，不是沙煞家族和耶罗罕家族的细基利，也不是以斯哈的儿子利未人细基利和其他细基利。
+  name: 细基利
+  reason: 《洞悉圣经》“细基利”第2条；代上8:19、21、28。
+  summary: 便雅悯人，示每的儿子或后代，是耶路撒冷的家族首领。
+  checked_on: '2026-11-27'
+  status: pending

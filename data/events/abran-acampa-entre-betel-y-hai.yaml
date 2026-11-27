@@ -2,6 +2,8 @@
 id: abran-acampa-entre-betel-y-hai
 title: Abrán acampa entre Betel y Hai
 date:
+  zh:
+    text: '公元前1943年至1933年之间（叙事时间：亚伯兰在迦南的头十年里）'
   from: -1942
   to: -1932
   precision: range
@@ -33,5 +35,15 @@ links:
 - title: Génesis 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/12/
   type: bible
+  zh:
+    title: '创世记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/12/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚伯兰在伯特利和艾城之间安营'
+  summary: '亚伯兰从示剑动身，移到伯特利东边的山区，在伯特利和艾城之间支搭帐篷。他又筑了一座坛，呼求耶和华的名，然后一站一站往尼革夫去。'
+  reason: '在公元前1943年到达迦南之后、住满十年之前，研究3把十年之限定在公元前1933年。《洞悉圣经》“伯特利”第6段。'
+  checked_on: '2026-11-25'
+  status: pending

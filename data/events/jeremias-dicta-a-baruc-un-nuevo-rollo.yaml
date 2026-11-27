@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 624 y 618 a.e.c. (tiempo narrativo: tras la quema del rollo, en el reinado de Jehoiaquim)'
+  zh:
+    text: 公元前624–618年（叙事时间：烧书卷之后，约雅敬在位期间）
 narrative_order:
   series: jeremias
   order: 236027
@@ -36,13 +38,28 @@ links:
 - title: Jeremías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/36/
   type: bible
+  zh:
+    title: 耶利米书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/36/
 - title: 'Perspicacia: «Baruc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baruc/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴录”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%BD%95/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 36027 a 236027: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从36027改成236027：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米口授巴录写一卷新书
+  summary: 耶和华吩咐耶利米再写一卷书，内容相同，并宣告约雅敬没有人能坐在大卫的宝座上，他的尸首要被抛在外面。巴录写下来，又加了更多的话。
+  reason: 耶36:27：在烧书卷之后，《洞悉圣经》“巴录”第1条把烧书卷定在公元前624年；约雅敬的统治在公元前618年结束（附表A6）。他们仍然躲藏着：经文没有说地点。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

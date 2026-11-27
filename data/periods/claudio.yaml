@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 41-54 e.c.
+  zh:
+    text: '公元41–54年'
 places:
 - roma
 summary: Cuarto emperador de Roma. En su reinado hubo la gran hambre que predijo Ágabo y expulsó a los judíos de
@@ -21,3 +23,10 @@ search: Claudio
 person: claudio
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '革老丢，罗马皇帝'
+  summary: '罗马的第四位皇帝。在他统治期间发生了亚迦布预言的大饥荒，他在49年或50年初把犹太人赶出罗马。'
+  reason: '《洞悉圣经》“革老丢”说他41年继卡利古拉位，在位第14年，即54年去世。'
+  search: '革老丢'
+  checked_on: '2026-11-25'
+  status: pending

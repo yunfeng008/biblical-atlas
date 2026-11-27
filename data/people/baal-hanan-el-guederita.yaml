@@ -3,6 +3,8 @@ id: baal-hanan-el-guederita
 name: Baal-Hanán
 names:
 - name: Baal-Hanán
+  zh:
+    name: 巴力哈南
 perspicacia: 1200000513#2
 disambiguation: Baal-Hanán el guederita, funcionario de David; no el rey de Edom hijo de Acbor.
 distinct_from:
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Baal-hanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal-han%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴力哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8A%9B%E5%93%88%E5%8D%97/
 - title: 'Perspicacia: «Guederita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guederita/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基德人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%BE%B7%E4%BA%BA/
 relations:
 - type: tie
   person: david
@@ -32,5 +40,15 @@ relations:
     rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:28、31：他照管谢非拉的橄榄园和桑树，是管理王的产业的人之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 基德人巴力哈南，大卫的官员；不是押波的儿子、以东王巴力哈南。
+  name: 巴力哈南
+  reason: 《洞悉圣经》“巴力哈南”第2条和“基德人”；代上27:28。
+  summary: 基德人，负责管理大卫王在谢非拉的橄榄园和桑树。他的族名指向基德或基底拉。
+  checked_on: '2026-11-27'
+  status: pending

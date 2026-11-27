@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 e.c., tras la Pascua
+  zh:
+    text: '公元31年，逾越节之后'
 narrative_order:
   series: a7
   order: 31
@@ -41,3 +43,10 @@ sources:
 - jy-cap-33
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '在安息日医治枯干的手'
+  summary: '在一个会堂里，耶稣在安息日医治了一个右手枯干的人。法利赛人和希律党人图谋杀他；他退到海边，众人跟随他，他医治了他们。'
+  reason: '附录A7-C第12行：加利利和加利利海。《耶稣》一书（第32、33章）把这次医治和退到湖边以及以赛亚的预言联系起来。'
+  checked_on: '2026-11-25'
+  status: pending

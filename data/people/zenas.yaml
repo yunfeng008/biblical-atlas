@@ -3,6 +3,8 @@ id: zenas
 name: Zenas
 names:
 - name: Zenas
+  zh:
+    name: '西纳'
 perspicacia: '1200004695'
 date:
   from: 61
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 61-64 e.c.
+  zh:
+    text: '约公元61–64年'
 summary: Cristiano conocido de Pablo, experto en la Ley, al parecer la de Moisés. Hacia 61-64 estaría en Creta, y Pablo pidió
   a Tito que lo proveyera, a él y a Apolos, para un viaje de destino desconocido.
 reason: 'Perspicacia «Zenas»; Tit 3:13 y su nota de estudio, que lee «jurista» como experto en la Ley mosaica. Sería judío
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Zenas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zenas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“芝纳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8A%9D%E7%BA%B3/'
 - title: Tito 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/tito/3/
   type: bible
+  zh:
+    title: '提多书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E5%A4%9A%E4%B9%A6/3/'
 relations:
 - type: accompanies
   person: apolos
@@ -39,6 +49,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 61-64 e.c.
+    zh:
+      text: '约公元61–64年'
   inferred: false
   sources:
   - tito-3
@@ -47,5 +59,13 @@ relations:
     «Zenas» no sabe si iban a Nicópolis o a otro sitio.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '多3:13：保罗请提多供给西纳和亚波罗旅行所需，他们一起旅行。《洞悉圣经》“芝纳”不知道他们是去尼哥波立还是别处。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '西纳'
+  summary: '保罗认识的基督徒，是律法专家，看来是指摩西的律法。约61–64年他在克里特，保罗请提多供给他和亚波罗去旅行，目的地不明。'
+  reason: '《洞悉圣经》“芝纳”；多3:13和那节经文的学习注释，注释把“精通律法的人”理解为摩西律法的专家。他可能是犹太人或归信者；他的希腊名字倾向于后者，但不能证明。信的日期：圣经卷目。'
+  checked_on: '2026-11-25'
+  status: pending

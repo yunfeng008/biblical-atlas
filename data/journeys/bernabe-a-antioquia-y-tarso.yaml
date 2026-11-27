@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 36 y c. 46 e.c. (tiempo narrativo: después de Cornelio y antes del socorro a Jerusalén)'
+  zh:
+    text: '公元36年到约46年之间（叙事时间：哥尼流之后、送救济到耶路撒冷之前）'
 narrative_order:
   series: bernabe
   order: 1
@@ -38,6 +40,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 36 y 44 e.c. (tiempo narrativo: después de Cornelio y antes de la profecía de Ágabo)'
+    zh:
+      text: '公元36–44年之间（叙事时间：哥尼流之后、亚迦布预言之前）'
   note: null
   reason: 'Hch 11:22: la congregación de Jerusalén envía a Bernabé. Fecha del suceso buenas-noticias-en-antioquia.'
   sources:
@@ -45,6 +49,8 @@ stops:
   - it-bernabe
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '徒11:22：耶路撒冷会众派巴拿巴去。日期见“好消息传到安提阿”事件。'
 - order: 2
   place: antioquia-de-siria
   reference: Hch 11:22-24
@@ -56,6 +62,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 36 y 44 e.c. (tiempo narrativo: después de Cornelio y antes de la profecía de Ágabo)'
+    zh:
+      text: '公元36–44年之间（叙事时间：哥尼流之后、亚迦布预言之前）'
   note: Anima a los nuevos creyentes.
   reason: 'Hch 11:22, 23: llega a Antioquía y se alegra de lo que ve. Fecha del suceso buenas-noticias-en-antioquia.'
   sources:
@@ -63,6 +71,9 @@ stops:
   - it-antioquia
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他鼓励新信的人。'
+    reason: '徒11:22、23：他到了安提阿，看见那里的情形就欢喜。日期见“好消息传到安提阿”事件。'
 - order: 3
   place: tarso
   reference: Hch 11:25
@@ -74,6 +85,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 36 y c. 46 e.c. (tiempo narrativo: antes del año en Antioquía)'
+    zh:
+      text: '公元36年到约46年之间（叙事时间：在安提阿那一年之前）'
   note: Busca a Saulo por todas partes.
   reason: 'Hch 11:25: se va a Tarso a buscar a Saulo. Fecha del suceso cristianos-en-antioquia.'
   sources:
@@ -81,6 +94,9 @@ stops:
   - it-tarso
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他到处找扫罗。'
+    reason: '徒11:25：他往大数去找扫罗。日期见“在安提阿被称为基督徒”事件。'
 - order: 4
   place: antioquia-de-siria
   reference: Hch 11:26
@@ -92,6 +108,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'antes de c. 46 e.c.: un año entero en Antioquía (Hch 11:26)'
+    zh:
+      text: '约公元46年之前：在安提阿整整一年（徒11:26）'
   note: Con Saulo, un año. Allí llaman cristianos a los discípulos por primera vez.
   reason: 'Hch 11:26: lo lleva a Antioquía y enseñan un año con la congregación. Fecha del suceso cristianos-en-antioquia.'
   sources:
@@ -100,3 +118,12 @@ stops:
   - it-antioquia
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他和扫罗一起一年。门徒在那里第一次被称为基督徒。'
+    reason: '徒11:26：他把扫罗带到安提阿，和会众一起教导了一年。日期见“在安提阿被称为基督徒”事件。'
+zh:
+  name: '巴拿巴奉派去安提阿，到大数找扫罗'
+  summary: '耶路撒冷会众听说许多希腊人相信了，就派巴拿巴去安提阿。看见这么多人，他去大数找扫罗，把他带来，两人在那里一起教导了整整一年。'
+  reason: '徒11:22-26按顺序给出各站。日期见“好消息传到安提阿”和“在安提阿被称为基督徒”事件，都在“送救济到耶路撒冷”之前。'
+  checked_on: '2026-11-25'
+  status: pending

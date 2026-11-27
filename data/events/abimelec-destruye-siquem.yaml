@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de que Jefté empezara a juzgar)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：基甸死后、耶弗他开始作士师之前）'
 narrative_order:
   series: jueces
   order: 9042
@@ -32,5 +34,15 @@ links:
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: '士师记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚比米勒毁灭示剑，撒上盐'
+  summary: '第二天，亚比米勒带着三队人袭击出城到田里的人，守在城门口。经过一天的战斗攻下城，杀了城里的人，拆毁城墙，撒上盐。'
+  reason: '《洞悉圣经》“示剑”第4条：撒盐也许表示他要这城永远荒凉。日期与士9:1–4相同。'
+  checked_on: '2026-11-25'
+  status: 'pending'

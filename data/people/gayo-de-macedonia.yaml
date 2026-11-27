@@ -3,6 +3,8 @@ id: gayo-de-macedonia
 name: Gayo de Macedonia
 names:
 - name: Gayo
+  zh:
+    name: '该犹'
 date:
   from: 55
   to: 55
@@ -30,21 +32,33 @@ links:
 - title: 'Perspicacia: «Gayo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gayo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“该犹”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%AF%A5%E7%8A%B9/'
 - title: Hechos 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/19/
   type: bible
+  zh:
+    title: '使徒行传 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/19/'
 perspicacia: 1200001592#1
 history:
 - date: '2026-09-29'
   change: 'Pasa de c. 55-56 a c. 55: el viaje de 56 (Hch 20:4) es del Gayo de Derbe, núm. 2 de Perspicacia «Gayo», que ahora
     tiene ficha propia.'
+  zh:
+    change: '从约55–56年改为约55年：56年的旅程（徒20:4）属于特庇人该犹，即《洞悉圣经》“该犹”第2条，现在他有自己的卡片。'
   source: hch-20
 - date: '2026-09-29'
   change: 'Deja de citar Hch 20:4 como suyo: ese Gayo es el de Derbe (Perspicacia «Gayo», núm. 2), que solo quizá sea el mismo.'
+  zh:
+    change: '不再引用徒20:4作为他的经文：那位该犹是特庇人（《洞悉圣经》“该犹”第2条），和他可能只是同一个人。'
   source: hch-20
 - date: '2026-10-14'
   change: Decía que no es el Gayo de 3 Juan. Perspicacia «Juan, Cartas de» y «Toda Escritura», libro 64, párr. 1, solo dicen
     que no se sabe quién era y que nada lo muestra.
+  zh:
+    change: '原来写他不是约翰三书的该犹。《洞悉圣经》“约翰书信”和《圣经全部是受上帝感示的，都是有益的》第64卷第1段只说不知道他是谁，也没有任何证据表明他就是那个人。'
   source: si-3-juan
 checked_on: '2026-10-14'
 status: verified
@@ -59,6 +73,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 52-56 e.c. (tercer viaje)
+    zh:
+      text: '约公元52–56年（第三次旅程）'
   inferred: false
   sources:
   - it-gayo
@@ -67,6 +83,8 @@ relations:
   reason: Compañero de viaje de Pablo en Éfeso (Hch 19:29). El tercer viaje va de c. 52 a 56 (estudio 3, párr. 26).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '保罗在以弗所的旅伴（徒19:29）。第三次旅程约从52年到56年（研究3，第26段）。'
 - type: accompanies
   person: aristarco
   date:
@@ -86,6 +104,8 @@ relations:
     3, párr. 26).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '两人一起被拖进剧场（徒19:29）。保罗离开以弗所之前不久，55年初（研究3，第26段）。'
 - type: lived_in
   place: macedonia
   inferred: false
@@ -95,3 +115,12 @@ relations:
   reason: Hch 19:29 lo llama macedonio, igual que Perspicacia «Gayo», núm. 1.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒19:29称他为马其顿人，《洞悉圣经》“该犹”第1条也这样称呼他。'
+zh:
+  name: '马其顿人该犹'
+  disambiguation: '徒19:29的马其顿人。《洞悉圣经》认为他可能是徒20:4的特庇人该犹；他不是哥林多的该犹，也没有证据表明他是约翰三书的该犹。'
+  summary: '在第三次旅程中陪伴保罗的马其顿人。众人把他和亚里达古一起拖进以弗所的剧场。'
+  reason: '《洞悉圣经》“该犹”第1条；徒19:29。以弗所骚乱约在55年，保罗离开那里之前不久（研究3，第26段）。'
+  checked_on: '2026-11-25'
+  status: pending

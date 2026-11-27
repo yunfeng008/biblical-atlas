@@ -3,6 +3,8 @@ id: mesulam-levita-de-josias
 name: Mesulam
 names:
 - name: Mesulam
+  zh:
+    name: 米书兰
 perspicacia: 1200003014#5
 disambiguation: El cohatita que supervisó las obras del templo con Josías; no el abuelo de Safán ni los demás Mesulam de Perspicacia.
 distinct_from:
@@ -36,6 +38,17 @@ links:
 - title: 'Perspicacia: «Mesulam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesulam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米书兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E4%B9%A6%E5%85%B0/
 relations: []
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 和约西亚一起监督修殿工程的哥辖人；不是沙番的祖父，也不是《洞悉圣经》其他的米书兰。
+  name: 米书兰
+  reason: 《洞悉圣经》“米书兰”第5条；代下34:12。
+  summary: 哥辖族的利未人。约西亚十八年、公元前642年，他和撒迦利亚及其他两位利未人一起，被派去管理修殿的工人。
+  checked_on: '2026-11-27'
+  status: pending

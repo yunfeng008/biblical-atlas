@@ -3,6 +3,8 @@ id: jorqueam
 name: Jorqueam
 names:
 - name: Jorqueam
+  zh:
+    name: 约干
 type: city
 lat: 31.461967
 lon: 35.118489
@@ -21,5 +23,15 @@ links:
 - title: 'Perspicacia: «Jorqueam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jorqueam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约干”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%B9%B2/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  coord_note: 基尔贝特·拉卡，OpenBible 的第一个定点，它把约干当作约甸的另一个名字，给出了它的点。《洞悉圣经》没有给它定位，也没有把它等同于约甸。
+  name: 约干
+  reason: 《洞悉圣经》“约干”；代上2:44。OpenBible：只取这个点。
+  summary: 犹大的一个居民点，它的“父亲”拉罕，可能是创建者的意思。
+  checked_on: '2026-11-25'
+  status: pending

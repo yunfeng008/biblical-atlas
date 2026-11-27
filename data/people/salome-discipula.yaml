@@ -3,6 +3,8 @@ id: salome-discipula
 name: Salomé
 names:
 - name: Salomé
+  zh:
+    name: '撒罗米'
 perspicacia: 1200003808#1
 disambiguation: La discípula que vio la ejecución de Jesús; no es Salomé, la hija de Herodías.
 distinct_from:
@@ -22,9 +24,15 @@ links:
 - title: 'Perspicacia: «Salomé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salom%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒罗米”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%BD%97%E7%B1%B3/'
 - title: Marcos 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/marcos/15/
   type: bible
+  zh:
+    title: '马可福音 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%8F%AF%E7%A6%8F%E9%9F%B3/15/'
 relations:
 - type: disciple_of
   person: jesus
@@ -36,5 +44,17 @@ relations:
     de los hijos de Zebedeo.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '可15:40、41把她算在从加利利跟随耶稣的妇女当中；太27:55、56对西庇太儿子的母亲也是这样说的。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '撒罗米'
+  disambiguation: '目睹耶稣被处死的女门徒；不是希罗底的女儿撒罗米。'
+  summary: '曾在加利利跟随、服侍耶稣的女门徒。她目睹了耶稣的死，尼散月16日去了坟墓。她很可能是西庇太的儿子雅各和约翰的母亲。'
+  reason: '《洞悉圣经》“撒罗米”第1条，和可15:40的注释，注释把那节经文和太27:56比较。'
+  not_claimed:
+  - '她是雅各和约翰的母亲：jw.org比较太27:56和可15:40，认为很可能，但经文没有明说。'
+  - '她是耶稣母亲的姐妹：jw.org只根据约19:25认为可能。'
+  checked_on: '2026-11-25'
+  status: pending

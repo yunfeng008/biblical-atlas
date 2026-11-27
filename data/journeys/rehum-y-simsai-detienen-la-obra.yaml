@@ -11,6 +11,8 @@ date: &id001
   type: anchored
   chronology: tnm
   text: 522 a.e.c.
+  zh:
+    text: '公元前522年'
 companions:
 - simsai
 summary: Con la respuesta de Artajerjes en la mano, el alto funcionario persa Rehúm y el escriba Simsái acuden deprisa a Jerusalén
@@ -39,6 +41,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '经文说他的同伴住在撒玛利亚。'
+    reason: '拉4:17没有说他们从哪里出发。《洞悉圣经》（“利宏”条第3条）认为利宏很可能住在撒玛利亚：出发是推断的。“圣殿工程在522年被禁止”事件的年份。'
 - order: 2
   place: jerusalen
   reference: Esd 4:23, 24
@@ -51,3 +56,11 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '拉4:23、24：他们急忙赶到耶路撒冷，叫圣殿的工程停下来。“圣殿工程在522年被禁止”事件的日期（研究3）。'
+zh:
+  name: '利宏和伸帅叫工程停下来'
+  summary: '波斯高官利宏和文士伸帅拿着亚达薛西的回信，急忙赶到耶路撒冷，用武力叫重建停下来，工程一直停到大利乌第二年。'
+  reason: '研究3把禁止工程定在公元前522年（“圣殿工程在522年被禁止”事件）。拉4:23说，王的信一念给他们听，他们就去了耶路撒冷。'
+  checked_on: '2026-11-27'
+  status: pending

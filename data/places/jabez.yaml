@@ -3,6 +3,8 @@ id: jabez
 name: Jabez
 names:
 - name: Jabez
+  zh:
+    name: '雅比斯'
 type: city
 lat: 31.704306
 lon: 35.207639
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Jabez»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jabez/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅比斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%AF%94%E6%96%AF/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '雅比斯'
+  summary: '犹大的一处地方，住着三个基尼文士家族。《洞悉圣经》认为，可能是代上4:9那个雅比斯创建了它。'
+  reason: '《洞悉圣经》“雅比斯”第2条；代上2:55。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 给伯利恒周围5公里范围的点，就是伯利恒的那个点。《洞悉圣经》说不知道它的位置。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jerimot-comisionado-de-ezequias
 name: Jerimot
 names:
 - name: Jerimot
+  zh:
+    name: 耶利末
 perspicacia: 1200002429#7
 disambiguation: Comisionado de Ezequías (2Cr 31:13). Perspicacia «Jerimot», núm. 7; no es ninguno de los otros Jerimot ni
   Jeremot.
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Jerimot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerimot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利末”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E6%9C%AB/
 relations:
 - inferred: false
   type: accompanies
@@ -33,6 +38,8 @@ relations:
   reason: '2Cr 31:13: uno de los diez levitas que ayudaban a Conanías con las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:13：奉王命协助歌楠雅管理奉献的十个利未人之一。
 - inferred: false
   type: accompanies
   person: simei-hermano-de-conanias
@@ -42,5 +49,15 @@ relations:
   reason: '2Cr 31:12, 13: ayudante de Simeí, el segundo encargado de las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:12、13：奉王命协助示每——第二位管理奉献的人。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶利末
+  summary: 利未人，希西家王任命他和其他九人协助歌楠雅和他的兄弟示每，管理百姓送进圣殿的奉献。
+  reason: 《洞悉圣经》"耶利末"第7条；代下31:12、13。
+  disambiguation: 希西家所委派的人（代下31:13）。《洞悉圣经》"耶利末"第7条；不是其他任何耶利末或耶列末。
+  checked_on: '2026-11-27'
+  status: pending

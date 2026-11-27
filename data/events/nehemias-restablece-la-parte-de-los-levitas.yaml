@@ -2,6 +2,8 @@
 id: nehemias-restablece-la-parte-de-los-levitas
 title: Nehemías hace que se dé su parte a los levitas
 date:
+  zh:
+    text: '公元前443年之后不久'
   from: -442
   to: -442
   precision: year
@@ -35,3 +37,10 @@ sources:
 - it-jerusalen
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '尼希米使人给利未人当得的份'
+  summary: '由于没有当得的份，利未人和歌手都回自己的田地去了。尼希米斥责官长，使他们回来；犹大人送来十分之一，他就把库房交给示利米雅、撒督、毗大雅和哈难管理。'
+  reason: '尼13:10-14；《洞悉圣经》“示利米雅”第9条和“毗大雅”第7条把它定在他第二次到访时，“耶路撒冷”则定在公元前443年之后不久。顺序113010。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1913 a.e.c. (Ismael vive después en Parán, antes de 1843 a.e.c.)
+  zh:
+    text: '公元前1913年（以实玛利之后住在巴兰，直到公元前1843年之前）'
 companions:
 - ismael-hijo-de-abrahan
 summary: Abrahán despide a Agar y a Ismael con pan y un odre de agua. Perdidos en el desierto de Beer-Seba, Dios les muestra
@@ -43,6 +45,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1913 a.e.c.
+    zh:
+      text: '公元前1913年'
   note: Se acaba el agua; Dios oye al muchacho y le hace ver a Agar un pozo.
   reason: Gé 21:14 hace vagar a Agar por el desierto de Beer-Seba. Fecha del suceso «Abrahán despide a Agar e Ismael; Dios
     los salva en el desierto».
@@ -53,6 +57,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '水喝完了；上帝听见孩子的声音，让夏甲看见一口井。'
+    reason: '创21:14说夏甲在别是巴旷野飘流。日期见“亚伯拉罕打发夏甲和以实玛利走；上帝在旷野拯救他们”事件。'
 - order: 2
   place: desierto-de-paran
   reference: Gé 21:20, 21
@@ -64,6 +71,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1913 y 1843 a.e.c. (tiempo narrativo: tras el despido y antes del entierro de Abrahán)'
+    zh:
+      text: '公元前1913年到1843年之间（叙事时间：被打发走之后、亚伯拉罕安葬之前）'
   note: Ismael se hace arquero y su madre le busca una esposa egipcia.
   reason: 'Gé 21:21 instala a Ismael en el desierto de Parán. Sin año propio: después del despido y antes de que Abrahán muriera
     (1843 a.e.c.), cuando reaparece.'
@@ -74,3 +83,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '以实玛利成为弓箭手，母亲给他娶了一个埃及妻子。'
+    reason: '创21:21说以实玛利住在巴兰旷野。没有确切年份：在被打发走之后、亚伯拉罕去世（公元前1843年）之前，那时他再次出现。'
+zh:
+  name: '夏甲和以实玛利被打发到旷野'
+  summary: '亚伯拉罕打发夏甲和以实玛利走，给他们饼和一皮袋水。他们在别是巴旷野迷了路，上帝给他们看一口井；孩子长大，成为弓箭手，住在巴兰旷野。'
+  reason: '创21:14-21给出两个阶段。研究3把打发走的日子定在公元前1913年；住在巴兰没有年份，创25:9又提到以实玛利出席亚伯拉罕的葬礼。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,9 @@ date:
   text: 'entre 1077 y c. 1040 a.e.c. (cálculo nuestro: en el reinado de David)'
   note: 'Cuenta nuestra: 1Cr 11:10 los presenta como quienes apoyaron a David en su reinado, y 2Sa 23:9, 11 muestran al ejército
     de Israel en campaña. Desde 1077, David rey (estudio 3), hasta el fin de 2 Samuel (c. 1040).'
+  zh:
+    text: '公元前1077年至约公元前1040年之间（我们的推算：在大卫作王期间）'
+    note: '我们的推算：代上11:10说他们是在大卫作王期间支持大卫的人，撒下23:9、11说以色列军队当时在出征。从公元前1077年大卫作王（研究3）起，到撒母耳记下结束（约公元前1040年）。'
 narrative_order:
   series: 2-samuel
   order: 23009
@@ -40,5 +43,15 @@ links:
 - title: 2 Samuel 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/23/
   type: bible
+  zh:
+    title: '撒母耳记下 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/23/'
 checked_on: '2026-09-29'
 status: pending
+
+zh:
+  title: '以利亚撒在帕斯达闵击败非利士人'
+  summary: '以色列人被非利士人打退的时候，以利亚撒坚守阵地，奋勇杀敌，直到手粘在剑上。耶和华使他们大获全胜。'
+  reason: '代上11:13和《洞悉圣经》“以利亚撒”第3条把撒下23:9没有指明地点的地方定在帕斯达闵（以弗达闵）。没有具体年份：按代上11:10，是在大卫作王期间；推算写在日期的注释里。'
+  checked_on: '2026-11-25'
+  status: pending

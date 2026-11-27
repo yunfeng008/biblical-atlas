@@ -3,6 +3,8 @@ id: hen
 name: Hen
 names:
 - name: Hen
+  zh:
+    name: 亨
 perspicacia: '1200001984'
 date:
   from: -518
@@ -12,6 +14,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 519 y 518 a.e.c. (tiempo narrativo: tras las visiones del 24 de sebat de 519)'
+  zh:
+    text: 公元前519至518年之间（叙事时间：公元前519年细罢特月二十四日的异象之后）
 summary: Hijo de un Sofonías que no es el profeta. La corona de Josué quedó en el templo como recuerdo de él y de otros tres
   hombres. Perspicacia lo ve probablemente como el Josías de Zac 6:10.
 reason: Perspicacia «Hen»; Zac 6:14.
@@ -22,9 +26,15 @@ links:
 - title: 'Perspicacia: «Hen»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hen/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希因”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%9B%A0/
 - title: Zacarías 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Zacar%C3%ADas/6/
   type: bible
+  zh:
+    title: 撒迦利亚书 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/6/
 not_claimed:
 - 'Que Hen y Josías hijo de Sofonías sean con certeza el mismo hombre: Perspicacia solo lo da como probable.'
 relations:
@@ -38,6 +48,8 @@ relations:
   reason: Zac 6:14 lo llama Hen hijo de Sofonías.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 亚6:14称他为西番雅的儿子亨。
 - type: same_as
   person: josias-hijo-de-sofonias
   certainty: probable
@@ -49,5 +61,16 @@ relations:
   reason: Perspicacia «Hen» y «Josías», núm. 2, lo dan como probablemente el Josías hijo de Sofonías de Zac 6:10.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亨”和“约西亚”第2条认为，他很可能就是亚6:10西番雅的儿子约西亚。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 亨
+  not_claimed:
+  - 亨和西番雅的儿子约西亚肯定是同一个人：《洞悉圣经》只说有可能。
+  reason: 《洞悉圣经》“亨”；亚6:14。
+  summary: 一位西番雅的儿子，这位西番雅不是先知。约书亚的冠冕留在圣殿里，作为对他和其他三个人的纪念。《洞悉圣经》认为他很可能就是亚6:10的约西亚。
+  checked_on: '2026-11-27'
+  status: pending

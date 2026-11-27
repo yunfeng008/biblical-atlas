@@ -39,17 +39,73 @@
 
 <script src="js/volver.js"></script>
 <script src="js/data-chunks.js"></script>
+<script src="js/language.js"></script>
 <script>
 /* biblical-atlas · página «El calendario»: la explicación y la tabla de los meses salen de los datos (calendario.explicacion
    y calendario.meses), que van en el núcleo, y los títulos y enlaces de sus fuentes, del detalle. Los carga
    js/data-chunks.js, como en index.html: pide los dos a la vez, pinta con el núcleo en cuanto llega y otra vez con las
    fuentes cuando llega el detalle. Sin conexión basta el núcleo, que el service worker guarda al instalarse; si el
-   detalle no llega, la lista de fuentes lo dice. Script clásico, sin módulos: la página también abre desde file://,
-   donde carga data.js. */
+   detalle no llega, la lista de fuentes lo dice. El idioma (js/language.js) se aplica sobre los datos antes de pintar,
+   como en index.html, y las cadenas fijas de la página van por BE.t (con el mapa T_ZH para las que aún no tienen clave
+   en i18n/zh.js). Script clásico, sin módulos: la página también abre desde file://, donde carga data.js. */
 'use strict';
 (() => {
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-const fmtAnio = (y) => (y > 0 ? `${y} e.c.` : `${1 - y} a.e.c.`);
+/** El idioma de quien lee (js/language.js, BE.idioma.current): sin él, español, como siempre. */
+const esChino = () => window.BE?.idioma?.current === 'zh';
+/** Las cadenas fijas de esta página que aún no tienen clave en site/i18n/zh.js: mientras no la tengan, BE.t las
+    dejaría en español y este mapa las pone en chino. Cuando zh.js gane la clave, manda ella y la entrada de aquí sobra
+    (t() mira BE.t primero). No se toca zh.js: otro grupo puede estar editando los ficheros de interfaz. */
+const T_ZH = {
+  'Volver al mapa': '回到地图',
+  'Acerca de biblical-atlas': '关于 biblical-atlas',
+  'biblical-atlas, volver al mapa': 'biblical-atlas，回到地图',
+  'Modo reunión: fondo oscuro, sin animaciones': '会议模式：深色背景，无动画',
+  'Cómo se contaban los meses y los años en la Biblia, qué nombres tenían en cada época y cómo los pone la línea de tiempo de biblical-atlas. Cada dato enlaza a su fuente.': '圣经里月份和年份是怎么算的，每个时代月份叫什么，biblical-atlas 的时间线又是怎么标的。每条数据都链向来源。',
+  'Para leer las fechas': '读懂日期',
+  'Los meses de la Biblia no son los nuestros. Empezaban con la luna nueva, cambiaron de nombre con el tiempo y el día empezaba al ponerse el sol. Aquí lo explicamos, con cada dato enlazado a su fuente.': '圣经的月份不是我们的月份。它们从新月开始，名字随时代而变，一天从日落开始。这里一一解释，每条数据都链向来源。',
+  'En esta página': '本页内容',
+  'Cargando los datos…': '正在加载数据…',
+  'Cargando las fuentes…': '正在加载来源…',
+  'El mes y el año': '月与年',
+  'Otras naciones de la Biblia': '圣经中的其他国家',
+  'Los meses, uno a uno': '逐月细看',
+  'Cómo los pone la línea de tiempo': '时间线是怎么标的',
+  'En el orden del año sagrado, que empezaba en Nisán. El año civil empezaba en Tisri, el séptimo mes del sagrado: en el civil, Tisri es el 1 y Nisán el 7. Veadar solo existía en los años que llevaban un mes de más.': '按圣年的顺序排列，圣年从尼散月开始。民用年从提斯利月开始，提斯利是圣年的第七个月：按民用年算，提斯利是1月，尼散是7月。闰亚达只出现在有十三个月的年份。',
+  'Nadie sabe hoy en qué día exacto empezó cada mes de la Biblia. La línea de tiempo los pone con un cálculo nuestro, y por eso sus fechas de mes y de día llevan «c.».': '今天没人知道圣经时代每个月到底是哪一天开始的。时间线按我们自己的推算来标，所以月份和日子都带“约”。',
+  'Cada mes empieza con una luna nueva media, una cada 29 días, 12 horas y 44 minutos, lo que dura de media una lunación según Perspicacia «Calendario».': '每个月从一个平均新月开始，平均每29天12小时44分钟一个朔望月，据《洞悉圣经》〈历法〉。',
+  'Nisán empieza con la luna nueva más cercana al equinoccio de primavera, hacia el 21 de marzo, como explica Perspicacia «Nisán», párr. 3. Si hasta el Nisán siguiente caben trece lunas, ese año lleva Veadar.': '尼散月从最接近春分（约3月21日）的那个新月开始，如《洞悉圣经》〈尼散月〉第3段所解释。如果到下一个尼散月之间能容下十三个月亮，那一年就有闰亚达。',
+  'El día hebreo empieza a las seis de la tarde, hacia la puesta del sol (Perspicacia «Día»). En la escala de días, la franja sombreada son las horas entre la puesta del sol y nuestra medianoche: ya son el día hebreo siguiente.': '希伯来的一天从下午六点左右、日落时开始（《洞悉圣经》〈日〉）。在按天显示的比例尺上，阴影部分是从日落到我们午夜之间的时间：那已经是希伯来的第二天。',
+  'Los nombres siguen la época. Hasta el regreso del exilio, en 537 a.e.c., la línea usa Abib, Ziv, Etanim y Bul. Los meses que la Biblia de entonces nombra solo por su número llevan su nombre posterior en cursiva.': '名字随时代而变。在公元前537年流亡归回之前，时间线用亚笔、西弗、以他念和布勒。那个时代的圣经只按数字称呼的月份，在这里用流亡之后的名字以斜体标出。',
+  'Cuando un mes no cabe, la línea escribe su inicial. Al tocarlo, o al tocar un nombre en cursiva, un aviso da el nombre entero y su época.': '月份写不下时，时间线只写首字母。点一下首字母，或点一下斜体名字，就会弹出提示，给出全名和所属时代。',
+  'Nuestros meses son el calendario gregoriano aplicado hacia atrás, sin años bisiestos. Solo sirven para orientarse.': '我们的月份是把格里历往前套用，不设闰年，只供参考。',
+  'Cada fiesta sale solo desde el año en que se instituyó: la Pascua desde la salida de Egipto, la Dedicación desde 165 a.e.c. La tabla de arriba da ese año con sus fuentes.': '每个节期只从它设立的那一年开始出现：逾越节从出埃及起，献殿节从公元前165年起。上表给出了各节期的设立年份和来源。',
+  'El selector «Meses» de la línea elige qué se ve: los dos calendarios, solo el nuestro o solo el hebreo.': '时间线上的“月份”选择器可以切换显示内容：两种日历都显示、只显示我们的，或只显示希伯来的。',
+  'Cada dato de esta página enlaza a una de estas publicaciones. Pulsa una para leerla entera.': '本页每条数据都链向下面这些出版物中的一篇。点一下可以通读全文。',
+  'No se pudieron cargar los enlaces a las fuentes: {error}. Con conexión, vuelve a abrir la página.': '来源链接没能加载：{error}。有网络时请重新打开本页。',
+  'Mira site/README.md para abrir el sitio en local.': '本地打开本站请看 site/README.md。',
+  'Sagrado': '圣年',
+  'Civil': '民用年',
+  'Mes y sus nombres': '月份及名称',
+  'Más o menos': '大约在',
+  'Tiempo y campo': '气候与农事',
+  'Año sagrado': '圣年',
+  'Año civil': '民用年',
+  'Año sagrado, desde Nisán': '圣年，从尼散月开始',
+  'Año civil, desde Tisri': '民用年，从提斯利月开始',
+  'Veadar no tiene número en el año civil': '闰亚达在民用年里没有编号',
+};
+const sust = (x, vars) => (vars ? x.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m)) : x);
+/** La cadena `s` en el idioma de quien lee: BE.t cuando tiene la clave, T_ZH cuando no, el español si no hay chino. */
+const t = (s, vars) => {
+  const out = (typeof window.BE?.t === 'function') ? window.BE.t(s, vars) : sust(s, vars);
+  if (esChino() && out === sust(s, vars) && T_ZH[s]) return sust(T_ZH[s], vars);
+  return out;
+};
+/** Como fmtAnio de js/base.js: en chino, «公元33年» / «公元前607年». */
+const fmtAnio = (y) => (esChino()
+  ? (y > 0 ? `公元${y}年` : `公元前${1 - y}年`)
+  : (y > 0 ? `${y} e.c.` : `${1 - y} a.e.c.`));
 const EXTERNO = 'target="_blank" rel="noopener"';
 
 // «Volver al mapa» vuelve a la vista desde la que se llegó (#desde=…) y con los mismos datos de prueba (?datos=…). Con
@@ -63,9 +119,11 @@ document.querySelectorAll('[data-acerca]').forEach((a) => {
   if (desde) q.set('desde', desde);
   a.href = `acerca.html${String(q) ? `?${q}` : ''}`;
 });
+ponerBotonIdioma();
 
-// Los hechos de calendario.explicacion, por temas. Un id que no esté aquí va al primer tema.
-const TEMAS = [
+// Los hechos de calendario.explicacion, por temas. Un id que no esté aquí va al primer tema. Se construye al pintar:
+// los títulos pasan por t() y las cadenas del idioma no llegan hasta el primer apply().
+const TEMAS_IDS = [
   ['el-mes-y-el-ano', 'El mes y el año', ['mes-lunar', 'mes-anadido', 'ciclo-de-19-anos', 'anio-sagrado', 'anio-civil', 'antes-del-exodo', 'nombres-por-epoca', 'dia-hebreo', 'en-tiempos-de-jesus']],
   ['nuestros-meses', 'Nuestros meses', ['equivalencias', 'calendario-juliano', 'calendario-gregoriano']],
   ['otras-naciones', 'Otras naciones de la Biblia', ['egipto', 'babilonia']],
@@ -77,64 +135,76 @@ function pintar(D, fuentes) {
   const cal = D.calendario || {};
   const F = D.fuentes || {};
   const usadas = new Set();
-  const nombreFuente = (f) => (/^Perspicacia/.test(f.obra || '') ? `Perspicacia «${f.titulo}»` : f.titulo);
+  const nombreFuente = (f) => (/^Perspicacia/.test(f.obra || '') ? `Perspicacia «${f.titulo}»`
+    : (esChino() && /^《洞悉/.test(f.obra || '') ? `《洞悉圣经》〈${f.titulo}〉` : f.titulo));
   const enlaces = (ids) => (ids || []).filter((id) => F[id]?.url).map((id) => { usadas.add(id); return `<a href="${esc(F[id].url)}" ${EXTERNO}>${esc(nombreFuente(F[id]))}</a>`; }).join(' · ');
 
   const hechos = cal.explicacion || [];
+  const TEMAS = TEMAS_IDS.map(([id, titulo, ids]) => [id, t(titulo), ids]);
   const temas = TEMAS.map(([id, titulo, ids]) => ({ id, titulo, hechos: ids.map((x) => hechos.find((h) => h.id === x)).filter(Boolean) }));
   for (const h of hechos) if (!TEMAS.some(([, , ids]) => ids.includes(h.id))) temas[0].hechos.push(h);
   const hecho = (h) => `<article class="cal-hecho" id="${esc(h.id)}">
-      <h3>${esc(h.titulo)}${h.estado === 'pendiente' ? ' <span class="be-tier be-tier--unverified">Sin verificar</span>' : ''}</h3>
+      <h3>${esc(h.titulo)}${h.estado === 'pendiente' ? ` <span class="be-tier be-tier--unverified">${esc(t('Sin verificar'))}</span>` : ''}</h3>
       <p>${esc(h.texto)}</p>
       <p class="cal-fuentes">${enlaces(h.fuentes)}</p>
-      ${h.razon ? `<details class="cal-por-que"><summary>Por qué lo decimos</summary><p>${esc(h.razon)}</p></details>` : ''}
+      ${h.razon ? `<details class="cal-por-que"><summary>${esc(t('Por qué lo decimos'))}</summary><p>${esc(h.razon)}</p></details>` : ''}
     </article>`;
 
   // La tabla de los meses: año sagrado desde Nisán (Éx 12:2) y civil desde Tisri, siete meses después.
   const meses = [...(cal.meses || [])].sort((a, b) => a.orden - b.orden);
-  const civil = (o) => (o > 12 ? '<span class="cal-nada" title="Veadar no tiene número en el año civil">·</span>' : String(o >= 7 ? o - 6 : o + 6));
-  const epoca = (n) => (n.hasta != null && n.desde == null ? `hasta c. ${fmtAnio(n.hasta)}` : n.desde != null && n.hasta == null ? `desde c. ${fmtAnio(n.desde)}` : n.desde != null ? `c. ${fmtAnio(n.desde)} - ${fmtAnio(n.hasta)}` : '');
+  const civil = (o) => (o > 12 ? `<span class="cal-nada" title="${esc(t('Veadar no tiene número en el año civil'))}">·</span>` : String(o >= 7 ? o - 6 : o + 6));
+  const epoca = (n) => {
+    const c = esChino() ? '约' : 'c. ';
+    if (n.hasta != null && n.desde == null) return esChino() ? `截至${c}${fmtAnio(n.hasta)}` : `hasta c. ${fmtAnio(n.hasta)}`;
+    if (n.desde != null && n.hasta == null) return esChino() ? `自${c}${fmtAnio(n.desde)}起` : `desde c. ${fmtAnio(n.desde)}`;
+    return n.desde != null ? (esChino() ? `${c}${fmtAnio(n.desde)}-${fmtAnio(n.hasta)}` : `c. ${fmtAnio(n.desde)} - ${fmtAnio(n.hasta)}`) : '';
+  };
   const fila = (m) => {
     const nombres = (m.nombres && m.nombres.length ? m.nombres : [{ nombre: m.nombre }]);
     const ids = [...new Set([...(m.fuentes || []), ...nombres.flatMap((n) => n.fuentes || []), ...(m.fiestas || []).flatMap((f) => f.fuentes || [])])];
-    const fiestas = (m.fiestas || []).map((f) => `<li><b>${f.desde}${f.hasta != null && f.hasta !== f.desde ? `-${f.hasta}` : ''}</b> ${esc(f.nombre)}${f.instituida != null ? ` <span class="cal-epoca" title="${esc(f.razon || '')}">desde ${f.estado === 'pendiente' ? 'c. ' : ''}${esc(fmtAnio(f.instituida))}</span>` : ''}</li>`).join('');
+    const fiestas = (m.fiestas || []).map((f) => {
+      const desde = f.instituida != null
+        ? (esChino() ? `自${f.estado === 'pendiente' ? '约' : ''}${esc(fmtAnio(f.instituida))}起` : `desde ${f.estado === 'pendiente' ? 'c. ' : ''}${esc(fmtAnio(f.instituida))}`)
+        : '';
+      return `<li><b>${f.desde}${f.hasta != null && f.hasta !== f.desde ? `-${f.hasta}` : ''}</b> ${esc(f.nombre)}${desde ? ` <span class="cal-epoca" title="${esc(f.razon || '')}">${desde}</span>` : ''}</li>`;
+    }).join('');
     return `<tr role="row" id="mes-${esc(m.id)}"${m.id === 'veadar' ? ' class="cal-anadido"' : ''}>
-      <td role="cell" class="cal-num" data-t="Año sagrado">${m.orden > 12 ? '13' : m.orden}</td>
-      <td role="cell" class="cal-num" data-t="Año civil">${civil(m.orden)}</td>
-      <td role="cell" class="cal-nombres" data-t="Mes">${nombres.map((n) => `<div class="cal-nombre"><b>${esc(n.nombre)}</b>${epoca(n) ? ` <span class="cal-epoca">${esc(epoca(n))}</span>` : ''}${n.nota ? `<small>${esc(n.nota)}</small>` : ''}</div>`).join('')}${m.nota ? `<small>${esc(m.nota)}</small>` : ''}</td>
-      <td role="cell" data-t="Más o menos">${esc(m.equivale || '')}</td>
-      <td role="cell" data-t="Fiestas">${fiestas ? `<ul class="cal-fiestas">${fiestas}</ul>` : '<span class="cal-nada">·</span>'}</td>
-      <td role="cell" data-t="Tiempo y campo">${m.clima ? `<div>${esc(m.clima)}</div>` : ''}${m.campo ? `<div class="cal-campo">${esc(m.campo)}</div>` : ''}</td>
-      <td role="cell" class="cal-fuentes" data-t="Fuentes">${enlaces(ids)}</td>
+      <td role="cell" class="cal-num" data-t="${t('Año sagrado')}">${m.orden > 12 ? '13' : m.orden}</td>
+      <td role="cell" class="cal-num" data-t="${t('Año civil')}">${civil(m.orden)}</td>
+      <td role="cell" class="cal-nombres" data-t="${t('Mes')}">${nombres.map((n) => `<div class="cal-nombre"><b>${esc(n.nombre)}</b>${epoca(n) ? ` <span class="cal-epoca">${esc(epoca(n))}</span>` : ''}${n.nota ? `<small>${esc(n.nota)}</small>` : ''}</div>`).join('')}${m.nota ? `<small>${esc(m.nota)}</small>` : ''}</td>
+      <td role="cell" data-t="${t('Más o menos')}">${esc(m.equivale || '')}</td>
+      <td role="cell" data-t="${t('Fiestas')}">${fiestas ? `<ul class="cal-fiestas">${fiestas}</ul>` : '<span class="cal-nada">·</span>'}</td>
+      <td role="cell" data-t="${t('Tiempo y campo')}">${m.clima ? `<div>${esc(m.clima)}</div>` : ''}${m.campo ? `<div class="cal-campo">${esc(m.campo)}</div>` : ''}</td>
+      <td role="cell" class="cal-fuentes" data-t="${t('Fuentes')}">${enlaces(ids)}</td>
     </tr>`;
   };
 
   const secciones = [
     ...temas.filter((t) => t.hechos.length).map((t) => ({ id: t.id, titulo: t.titulo, html: `<div class="cal-hechos">${t.hechos.map(hecho).join('')}</div>` })),
-    { id: 'los-meses', titulo: 'Los meses, uno a uno', html: `
-      <p>En el orden del año sagrado, que empezaba en Nisán. El año civil empezaba en Tisri, el séptimo mes del sagrado: en el civil, Tisri es el 1 y Nisán el 7. Veadar solo existía en los años que llevaban un mes de más.</p>
+    { id: 'los-meses', titulo: t('Los meses, uno a uno'), html: `
+      <p>${esc(t('En el orden del año sagrado, que empezaba en Nisán. El año civil empezaba en Tisri, el séptimo mes del sagrado: en el civil, Tisri es el 1 y Nisán el 7. Veadar solo existía en los años que llevaban un mes de más.'))}</p>
       <div class="cal-tabla-marco"><table class="cal-tabla" role="table">
-        <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader" title="Año sagrado, desde Nisán">Sagrado</th><th scope="col" role="columnheader" title="Año civil, desde Tisri">Civil</th><th scope="col" role="columnheader">Mes y sus nombres</th><th scope="col" role="columnheader">Más o menos</th><th scope="col" role="columnheader">Fiestas</th><th scope="col" role="columnheader">Tiempo y campo</th><th scope="col" role="columnheader">Fuentes</th></tr></thead>
+        <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader" title="${esc(t('Año sagrado, desde Nisán'))}">${esc(t('Sagrado'))}</th><th scope="col" role="columnheader" title="${esc(t('Año civil, desde Tisri'))}">${esc(t('Civil'))}</th><th scope="col" role="columnheader">${esc(t('Mes y sus nombres'))}</th><th scope="col" role="columnheader">${esc(t('Más o menos'))}</th><th scope="col" role="columnheader">${esc(t('Fiestas'))}</th><th scope="col" role="columnheader">${esc(t('Tiempo y campo'))}</th><th scope="col" role="columnheader">${esc(t('Fuentes'))}</th></tr></thead>
         <tbody role="rowgroup">${meses.map(fila).join('')}</tbody>
       </table></div>` },
-    { id: 'en-la-linea', titulo: 'Cómo los pone la línea de tiempo', html: `
-      <p>Nadie sabe hoy en qué día exacto empezó cada mes de la Biblia. La línea de tiempo los pone con un cálculo nuestro, y por eso sus fechas de mes y de día llevan «c.».</p>
+    { id: 'en-la-linea', titulo: t('Cómo los pone la línea de tiempo'), html: `
+      <p>${esc(t('Nadie sabe hoy en qué día exacto empezó cada mes de la Biblia. La línea de tiempo los pone con un cálculo nuestro, y por eso sus fechas de mes y de día llevan «c.».'))}</p>
       <ul class="cal-reglas">
-        <li>Cada mes empieza con una luna nueva media, una cada 29 días, 12 horas y 44 minutos, lo que dura de media una lunación según Perspicacia «Calendario».</li>
-        <li>Nisán empieza con la luna nueva más cercana al equinoccio de primavera, hacia el 21 de marzo, como explica Perspicacia «Nisán», párr. 3. Si hasta el Nisán siguiente caben trece lunas, ese año lleva Veadar.</li>
-        <li>El día hebreo empieza a las seis de la tarde, hacia la puesta del sol (Perspicacia «Día»). En la escala de días, la franja sombreada son las horas entre la puesta del sol y nuestra medianoche: ya son el día hebreo siguiente.</li>
-        <li>Los nombres siguen la época. Hasta el regreso del exilio, en 537 a.e.c., la línea usa Abib, Ziv, Etanim y Bul. Los meses que la Biblia de entonces nombra solo por su número llevan su nombre posterior en cursiva.</li>
-        <li>Cuando un mes no cabe, la línea escribe su inicial. Al tocarlo, o al tocar un nombre en cursiva, un aviso da el nombre entero y su época.</li>
-        <li>Nuestros meses son el calendario gregoriano aplicado hacia atrás, sin años bisiestos. Solo sirven para orientarse.</li>
-        <li>Cada fiesta sale solo desde el año en que se instituyó: la Pascua desde la salida de Egipto, la Dedicación desde 165 a.e.c. La tabla de arriba da ese año con sus fuentes.</li>
+        <li>${esc(t('Cada mes empieza con una luna nueva media, una cada 29 días, 12 horas y 44 minutos, lo que dura de media una lunación según Perspicacia «Calendario».'))}</li>
+        <li>${esc(t('Nisán empieza con la luna nueva más cercana al equinoccio de primavera, hacia el 21 de marzo, como explica Perspicacia «Nisán», párr. 3. Si hasta el Nisán siguiente caben trece lunas, ese año lleva Veadar.'))}</li>
+        <li>${esc(t('El día hebreo empieza a las seis de la tarde, hacia la puesta del sol (Perspicacia «Día»). En la escala de días, la franja sombreada son las horas entre la puesta del sol y nuestra medianoche: ya son el día hebreo siguiente.'))}</li>
+        <li>${esc(t('Los nombres siguen la época. Hasta el regreso del exilio, en 537 a.e.c., la línea usa Abib, Ziv, Etanim y Bul. Los meses que la Biblia de entonces nombra solo por su número llevan su nombre posterior en cursiva.'))}</li>
+        <li>${esc(t('Cuando un mes no cabe, la línea escribe su inicial. Al tocarlo, o al tocar un nombre en cursiva, un aviso da el nombre entero y su época.'))}</li>
+        <li>${esc(t('Nuestros meses son el calendario gregoriano aplicado hacia atrás, sin años bisiestos. Solo sirven para orientarse.'))}</li>
+        <li>${esc(t('Cada fiesta sale solo desde el año en que se instituyó: la Pascua desde la salida de Egipto, la Dedicación desde 165 a.e.c. La tabla de arriba da ese año con sus fuentes.'))}</li>
       </ul>
-      <p>El selector «Meses» de la línea elige qué se ve: los dos calendarios, solo el nuestro o solo el hebreo.</p>` },
+      <p>${esc(t('El selector «Meses» de la línea elige qué se ve: los dos calendarios, solo el nuestro o solo el hebreo.'))}</p>` },
   ];
-  const lista = [...usadas].map((id) => F[id]).sort((a, b) => nombreFuente(a).localeCompare(nombreFuente(b), 'es'));
+  const lista = [...usadas].map((id) => F[id]).sort((a, b) => nombreFuente(a).localeCompare(nombreFuente(b), esChino() ? 'zh' : 'es'));
   const aviso = fuentes === 'listas' ? ''
-    : fuentes ? `<p class="be-muted" role="status">No se pudieron cargar los enlaces a las fuentes: ${esc(fuentes.message)}. Con conexión, vuelve a abrir la página.</p>`
-      : '<p class="be-muted" role="status" aria-busy="true">Cargando las fuentes…</p>';
-  secciones.push({ id: 'fuentes', titulo: 'Fuentes', html: `<p>Cada dato de esta página enlaza a una de estas publicaciones. Pulsa una para leerla entera.</p>${aviso}
+    : fuentes ? `<p class="be-muted" role="status">${esc(t('No se pudieron cargar los enlaces a las fuentes: {error}. Con conexión, vuelve a abrir la página.', { error: fuentes.message }))}</p>`
+      : `<p class="be-muted" role="status" aria-busy="true">${esc(t('Cargando las fuentes…'))}</p>`;
+  secciones.push({ id: 'fuentes', titulo: t('Fuentes'), html: `<p>${esc(t('Cada dato de esta página enlaza a una de estas publicaciones. Pulsa una para leerla entera.'))}</p>${aviso}
     <ul class="cal-lista-fuentes">${lista.map((f) => `<li><a href="${esc(f.url)}" ${EXTERNO}>${esc(f.titulo)}</a><span>${esc(f.obra)}</span></li>`).join('')}</ul>` });
 
   document.getElementById('indice').innerHTML = secciones.map((s) => `<li><a href="#${s.id}">${esc(s.titulo)}</a></li>`).join('');
@@ -151,17 +221,76 @@ function pintar(D, fuentes) {
 }
 let llevado = scrollY;
 
+// Sin base.js en esta página, BE.tipo no existe: apply() lo usa para marcar las fichas sin traducir (aquí no hay
+// fichas) y sin él fallaría antes de traducir la barra. Un stub basta.
+if (!window.BE.tipo) window.BE.tipo = () => undefined;
+/** Pone la capa del idioma sobre D y deja el título de esta página (traducirBarra pone el del mapa). */
+async function aplicarIdioma(D) {
+  await window.BE.idioma?.apply(D);
+  if (window.BE.t) document.title = `${t('El calendario de la Biblia')} · biblical-atlas`;
+}
+/** Los textos fijos del HTML (título, cabecera, entrada, pie): con el idioma puesto, en ese idioma. Corre tras el
+    primer apply(), que es cuando BE.t ya tiene las cadenas. */
+function traducirEstatico() {
+  document.title = `${t('El calendario de la Biblia')} · biblical-atlas`;
+  const meta = document.querySelector('meta[name="description"]');
+  if (meta) meta.setAttribute('content', t('Cómo se contaban los meses y los años en la Biblia, qué nombres tenían en cada época y cómo los pone la línea de tiempo de biblical-atlas. Cada dato enlaza a su fuente.'));
+  const h1 = document.querySelector('h1');
+  if (h1) h1.textContent = t('El calendario de la Biblia');
+  const eyebrow = document.querySelector('.cal-eyebrow');
+  if (eyebrow) eyebrow.textContent = t('Para leer las fechas');
+  const entrada = document.querySelector('.cal-entrada');
+  if (entrada) entrada.textContent = t('Los meses de la Biblia no son los nuestros. Empezaban con la luna nueva, cambiaron de nombre con el tiempo y el día empezaba al ponerse el sol. Aquí lo explicamos, con cada dato enlazado a su fuente.');
+  document.querySelector('nav[aria-label]')?.setAttribute('aria-label', t('En esta página'));
+  const logo = document.querySelector('.be-logo');
+  if (logo) logo.setAttribute('aria-label', t('biblical-atlas, volver al mapa'));
+  const reunion = document.getElementById('reunion-boton');
+  if (reunion) {
+    reunion.setAttribute('aria-label', t('Modo reunión: fondo oscuro, sin animaciones'));
+    reunion.setAttribute('title', t('Modo reunión: fondo oscuro, brillo bajo y sin animaciones'));
+  }
+  document.querySelectorAll('[data-volver]').forEach((a) => { if (a.childNodes.length === 1 && a.childNodes[0].nodeType === 3) a.textContent = t('Volver al mapa'); });
+  document.querySelectorAll('[data-acerca]').forEach((a) => { a.textContent = t('Acerca de biblical-atlas'); });
+  const cargando = document.querySelector('.cal-cargando');
+  if (cargando) cargando.textContent = t('Cargando los datos…');
+}
+/** El cambio de idioma, como en index.html (js/language.js): solo se ve cuando no se está en español (o el sitio ya
+    se lanzó). Va en la cabecera, antes de «Volver al mapa». language.js no lo pone aquí porque no hay #acerca. */
+function ponerBotonIdioma() {
+  const idioma = window.BE?.idioma;
+  if (!idioma || !(idioma.launched || idioma.current !== 'es') || document.getElementById('idioma-boton')) return;
+  const ORDEN = ['es', 'zh', 'en'];
+  const otro = ORDEN[(ORDEN.indexOf(idioma.current) + 1) % ORDEN.length];
+  const etiqueta = { en: 'Read in English', zh: '阅读中文版', es: 'Leer en español' }[otro] || 'Leer en español';
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.id = 'idioma-boton';
+  b.className = 'be-btn be-btn--sm be-btn--ghost idioma-boton';
+  b.lang = otro;
+  b.title = etiqueta;
+  b.setAttribute('aria-label', etiqueta);
+  b.innerHTML = `<span aria-hidden="true">${otro.toUpperCase()}</span>`;
+  b.addEventListener('click', () => idioma.switchTo(otro));
+  document.querySelector('header a[data-volver]')?.before(b);
+}
+
 // Los datos, como en index.html (?datos=_local/…, file:// y una carpeta sin núcleo incluidos). load() pide el detalle a
 // la vez que el núcleo; desde file:// o sin núcleo, los datos ya vienen enteros y load() no espera a nada.
 const { chunks } = window.BE;
 const detalle = chunks.load();
-chunks.loadCore().then((D) => {
+chunks.loadCore().then(async (D) => {
+  // El idioma va antes de pintar: la capa china traduce los meses, la explicación y las fuentes, y BE.t ya tiene las
+  // cadenas para los textos fijos. Sin language.js (o en español), apply() no hace nada y todo sigue en español.
+  await aplicarIdioma(D);
+  traducirEstatico();
   let llego = false;
-  detalle.then(() => pintar(D, 'listas'), (err) => pintar(D, err)).finally(() => { llego = true; });
+  // El detalle puede traer textos en español por encima de la capa (las fuentes): se vuelve a aplicar el idioma
+  // antes de pintar con él.
+  detalle.then(async () => { await aplicarIdioma(D); pintar(D, 'listas'); }, (err) => pintar(D, err)).finally(() => { llego = true; });
   // Si el detalle ya está (file://, sin núcleo), una tarea después ya se ha pintado con él: nada que pintar dos veces.
   setTimeout(() => { if (!llego) pintar(D, null); });
 }, (err) => {
-  document.getElementById('contenido').innerHTML = `<section><h2>No se pudieron cargar los datos</h2><p>${esc(err.message)} Mira site/README.md para abrir el sitio en local.</p></section>`;
+  document.getElementById('contenido').innerHTML = `<section><h2>${t('No se pudieron cargar los datos')}</h2><p>${esc(err.message)} ${t('Mira site/README.md para abrir el sitio en local.')}</p></section>`;
 });
 })();
 </script>

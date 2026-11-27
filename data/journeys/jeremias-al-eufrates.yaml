@@ -11,6 +11,8 @@ date: &id001
   type: narrative
   chronology: tnm
   text: 'entre 647 y 607 a.e.c. (tiempo narrativo: dentro del ministerio de Jeremías)'
+  zh:
+    text: '公元前647年到607年之间（叙事时间：耶利米事工期间）'
 narrative_order:
   series: jeremias-profeta
   order: 1
@@ -31,6 +33,8 @@ history:
   change: 'Jer 13:6, 7 cuenta un segundo viaje: se añaden la vuelta a Jerusalén, que deduce jw.org, y la segunda llegada al
     Éufrates. La parada 2 ya no dice que Perspicacia sitúe el escondite al sur de Carquemis.'
   source: jeremias-13
+  zh:
+    change: '耶13:6、7记述了第二次旅程：加上了返回耶路撒冷的一站（这是 jw.org 的推断）和第二次到达幼发拉底河。第2站不再说《洞悉圣经》把藏腰带的地方定在迦基米施以南。'
 checked_on: '2026-10-12'
 status: verified
 stops:
@@ -45,6 +49,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 647 y 607 a.e.c. (tiempo narrativo: dentro del ministerio de Jeremías)'
+    zh:
+      text: '公元前647年到607年之间（叙事时间：耶利米事工期间）'
   note: null
   reason: El texto no nombra la salida. «Dios nos habla mediante Jeremías», cap. 4, párr. 17, y la guía de marzo de 2017 lo
     hacen volver a Jerusalén tras esconderlo; Perspicacia «Éufrates» mide el viaje desde allí.
@@ -55,6 +61,8 @@ stops:
   - mwb17-03-israel-olvido-a-jehova
   checked_on: '2026-10-12'
   status: pending
+  zh:
+    reason: '经文没有提到出发。《上帝通过耶利米对我们说话》第4章第17段和2017年3月的那期聚会手册都说，他藏好腰带后回到了耶路撒冷；《洞悉圣经》“幼发拉底河”条从那里算这趟旅程。'
 - order: 2
   place: rio-eufrates
   reference: Jer 13:4, 5
@@ -66,6 +74,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 647 y 607 a.e.c. (tiempo narrativo: dentro del ministerio de Jeremías)'
+    zh:
+      text: '公元前647年到607年之间（叙事时间：耶利米事工期间）'
   note: 'Primer viaje: lo esconde en la grieta de una roca. Perspicacia descarta que sea el pueblo de Pará, junto a Anatot;
     solo calcula más de 500 km hasta el punto más próximo del río, al sur de Carquemis.'
   reason: 'Jer 13:4, 5: va al Éufrates y esconde allí el cinturón. Perspicacia «Éufrates» defiende que es el río. Fecha narrativa
@@ -76,6 +86,9 @@ stops:
   - jr-4
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    note: '第一次旅程：他把腰带藏在岩石的裂缝里。《洞悉圣经》排除那是亚拿突附近的巴拉村；只算出到河边最近的点（迦基米施以南）有500多公里。'
+    reason: '耶13:4、5：他去幼发拉底河，把腰带藏在那里。《洞悉圣经》“幼发拉底河”条坚持那就是那条河。耶利米事工的叙事日期。'
 - order: 3
   place: jerusalen
   reference: Jer 13:6
@@ -87,6 +100,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 647 y 607 a.e.c. (tiempo narrativo: dentro del ministerio de Jeremías)'
+    zh:
+      text: '公元前647年到607年之间（叙事时间：耶利米事工期间）'
   note: Vuelve sin el cinturón y pasan muchos días hasta la segunda orden.
   reason: 'El texto no cuenta la vuelta, pero 13:6 pide un segundo viaje. «Dios nos habla mediante Jeremías», cap. 4, párr.
     17 y 18, dice que regresó a Jerusalén entre uno y otro: deducción de jw.org.'
@@ -96,6 +111,9 @@ stops:
   - mwb17-03-israel-olvido-a-jehova
   checked_on: '2026-10-12'
   status: pending
+  zh:
+    note: '他没有带腰带就回去了，过了许多日子才接到第二次命令。'
+    reason: '经文没有记述返回，但13:6要求第二次旅程。《上帝通过耶利米对我们说话》第4章第17和18段说，他在两次旅程之间回到了耶路撒冷：这是 jw.org 的推断。'
 - order: 4
   place: rio-eufrates
   reference: Jer 13:6, 7
@@ -107,6 +125,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 647 y 607 a.e.c. (tiempo narrativo: dentro del ministerio de Jeremías)'
+    zh:
+      text: '公元前647年到607年之间（叙事时间：耶利米事工期间）'
   note: 'Segundo viaje: desentierra el cinturón y lo encuentra echado a perder.'
   reason: 'Jer 13:6, 7: Jehová lo manda de nuevo al Éufrates y saca el cinturón del escondite. «Dios nos habla mediante Jeremías»,
     cap. 4, párr. 18.'
@@ -116,3 +136,12 @@ stops:
   - jr-4
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    note: '第二次旅程：他把腰带挖出来，发现已经腐烂了。'
+    reason: '耶13:6、7：耶和华再次派他去幼发拉底河，他从藏处取出腰带。《上帝通过耶利米对我们说话》第4章第18段。'
+zh:
+  name: '耶利米把腰带藏在幼发拉底河边'
+  summary: '耶和华吩咐耶利米把一条麻布腰带藏在幼发拉底河边的岩石裂缝里，过了很久再回去取出来。腰带已经腐烂了，说明犹大和耶路撒冷的骄傲会落到什么地步。'
+  reason: '没有人给这件事定年份：它在耶利米受任（公元前647年）到耶路撒冷陷落（公元前607年）之间，即“耶利米受任”和“耶路撒冷在607年被毁”事件（研究3）。'
+  checked_on: '2026-11-27'
+  status: pending

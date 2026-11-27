@@ -3,6 +3,8 @@ id: marta
 name: Marta
 names:
 - name: Marta
+  zh:
+    name: '马大'
 not_claimed:
 - Marta era esposa, viuda o hija de Simón el leproso.
 relations:
@@ -14,6 +16,8 @@ relations:
   reason: Jn 11:1 llama a Betania la aldea de María y de Marta.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约11:1称伯大尼为马利亚和马大的村庄。'
 - type: tie
   person: jesus
   word: friend
@@ -25,6 +29,8 @@ relations:
     sus amigos íntimos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约11:5说耶稣爱她和她的兄弟姐妹；《洞悉圣经》“伯大尼”第1条第2段称他们三人是耶稣的密友。'
 summary: Hermana de Lázaro y de María, de Betania. Acogió a Jesús en su casa y, tras la muerte de su hermano, expresó
   su fe en la resurrección y en que Jesús era el Cristo.
 reason: Perspicacia «Marta» (párr. 2-6); Lu 10:38-42 y Jn 11:19-27.
@@ -37,10 +43,25 @@ links:
 - title: 'Perspicacia: «Marta»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Marta/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“马大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%A9%AC%E5%A4%A7/'
 - title: Juan 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/11/
   type: bible
+  zh:
+    title: '约翰福音 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/11/'
 search: Marta
 perspicacia: '1200002917'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '马大'
+  search: '马大'
+  summary: '拉撒路和马利亚的姐妹，伯大尼人。她接待耶稣到家里，兄弟死后，她表达了对复活的信心，相信耶稣就是基督。'
+  reason: '《洞悉圣经》“马大”（第2–6段）；路10:38–42和约11:19–27。'
+  not_claimed:
+  - '马大是长大麻风的西门的妻子、寡妇或女儿。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: isaias
 name: Isaías
 names:
 - name: Isaías
+  zh:
+    name: 以赛亚
 date:
   from: -777
   to: -731
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 778-732 a.e.c.
+  zh:
+    text: 约公元前778-732年
 summary: Profeta hijo de Amoz, en Judá y Jerusalén bajo Uzías, Jotán, Acaz y Ezequías. Su esposa era profetisa. Animó a Ezequías
   frente a Senaquerib.
 reason: Perspicacia «Isaías», párr. 1, 3 y 4; Is 1:1. Profetizó desde c. 778 hasta poco después de 732.
@@ -42,9 +46,15 @@ links:
 - title: 'Perspicacia: «Isaías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isa%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以赛亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%B5%9B%E4%BA%9A/
 - title: Isaías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/1/
   type: bible
+  zh:
+    title: 以赛亚书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/1/
 relations:
 - type: lived_in
   place: jerusalen
@@ -56,6 +66,8 @@ relations:
   reason: 'Actuaba en Jerusalén: allí salió al encuentro de Acaz (Is 7:3) y lo consultó Ezequías (Is 37:2).'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 他在耶路撒冷活动：在那里迎接亚哈斯（赛7:3），希西家也在那里求问他（赛37:2）。
 - type: kin
   person: amoz
   word: father
@@ -74,6 +86,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 赛1:1和2:1称他为亚摩斯的儿子以赛亚。
 - type: holds_office
   office: prophet
   date:
@@ -84,6 +98,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 778-732 a.e.c.
+    zh:
+      text: 约公元前778-732年
   inferred: false
   sources:
   - isaias-1
@@ -102,10 +118,21 @@ relations:
     «Isaías» fecha su obra de c. 778 a poco después de 732.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 赛6:8、9：耶和华派他去对百姓说话；赛37:2、38:1、39:3和王下19:2、20:1称他为先知。《洞悉圣经》“以赛亚”把他的工作定在约公元前778年到公元前732年之后不久。
 perspicacia: '1200002204'
 history:
 - date: '2026-09-30'
   change: Su cargo de profeta, que 2 Reyes apuntó por segunda vez sin fecha, queda en una sola relación con 2Re 19:2 y 20:1.
   source: 2-reyes-19
+  zh:
+    change: 他作先知的职务，王下第二次提到时没有注明日期，现合并为一条关系，依据王下19:2和20:1。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 以赛亚
+  reason: 《洞悉圣经》“以赛亚”第1、3、4段；赛1:1。他从约公元前778年作先知，直到公元前732年之后不久。
+  summary: 先知，是亚摩斯的儿子，在乌西雅、约坦、亚哈斯和希西家统治时期，在犹大和耶路撒冷活动。他的妻子是女先知。他鼓励希西家对抗西拿基立。
+  checked_on: '2026-11-27'
+  status: pending

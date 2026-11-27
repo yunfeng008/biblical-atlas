@@ -3,9 +3,14 @@ id: chipre
 name: Chipre
 names:
 - name: Chipre
+  zh:
+    name: '塞浦路斯'
 - name: Kitim
   note: 'Perspicacia «Kitim»: los entendidos suelen darla por Chipre, y en Is 23:1, 12 la ve probable. El nombre pudo abarcar
     también otras islas del Mediterráneo.'
+  zh:
+    name: '基提'
+    note: '《洞悉圣经》“基提”：学者们通常认为就是塞浦路斯，赛23:1、12也认为可能。这个名字也可能包括地中海的其他岛屿。'
 type: island
 lat: 35.0
 lon: 33.0
@@ -30,13 +35,28 @@ links:
 - title: 'Perspicacia: «Chipre»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Chipre/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“塞浦路斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF/'
 - title: Hechos 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/13/
   type: bible
+  zh:
+    title: '使徒行传 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/13/'
 history:
 - date: '2026-09-30'
   change: La nota de Kitim daba la identificación con Chipre como segura. Perspicacia «Kitim» dice que los entendidos suelen
     aceptarla, la da como probable en Is 23 y admite un sentido más amplio.
   source: isaias-23
+  zh:
+    change: '基提的注释原来把与塞浦路斯的对应说得很肯定。《洞悉圣经》“基提”说，学者们通常接受这种对应，在赛23章把它看作可能，还承认有更广的含义。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '塞浦路斯'
+  summary: '地中海最东端的岛屿，巴拿巴的家乡。这是第一次旅程的第一站：从撒拉米到帕弗，总督士求·保罗在那里信了。'
+  reason: '《洞悉圣经》“塞浦路斯”（第1、4、5段）；徒4:36；13:4-12。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '该岛的代表点。'
+  checked_on: '2026-11-25'
+  status: pending

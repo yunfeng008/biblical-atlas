@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 862 y c. 844 a.e.c. (tiempo narrativo: reinando Jehoás en Israel, tras la muerte de Hazael)'
+  zh:
+    text: 约公元前862–约公元前844年（叙事时间：约阿施在以色列作王期间，在哈薛去世之后）
 narrative_order:
   series: 2-reyes
   order: 13024
@@ -39,8 +41,21 @@ links:
 - title: 2 Reyes 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/13/
   type: bible
+  zh:
+    title: 列王纪下 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/13/
 - title: 'Perspicacia: «Ben-hadad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ben-hadad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“便哈达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BE%BF%E5%93%88%E8%BE%BE/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 约阿施三次打败便哈达，收复以色列的城市
+  summary: 哈薛死后，他的儿子便哈达作王。约阿施三次打败他，夺回亚兰从他父亲约哈斯手里夺去的城市，正如以利沙所说的。
+  reason: 王下13:19、24、25；《洞悉圣经》“便哈达”第3条和“亚弗”第5条，认为亚弗很可能就是预言中提到的战场。约阿施在位期间，约公元前862–844年（附表A6-A）。
+  checked_on: '2026-11-25'
+  status: pending

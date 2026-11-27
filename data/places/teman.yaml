@@ -3,8 +3,13 @@ id: teman
 name: Temán
 names:
 - name: Temán
+  zh:
+    name: '提幔'
 - name: Tierra de los temanitas
   note: Así la llama Gé 36:34.
+  zh:
+    name: '提幔人之地'
+    note: '创36:34这样称呼它。'
 type: region
 lat: 30.745843
 lon: 35.603919
@@ -36,21 +41,45 @@ links:
 - title: 'Perspicacia: «Temán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tem%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提幔”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%B9%94/'
 - title: 'Perspicacia: «Temanita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Temanita/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提幔人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%B9%94%E4%BA%BA/'
 - title: Job 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/2/
   type: bible
+  zh:
+    title: '约伯记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/2/'
 - title: Job 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/42/
   type: bible
+  zh:
+    title: '约伯记 42（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/42/'
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: '创世记 36（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/'
 history:
 - date: '2026-09-29'
   change: 'Errata: la ciudad edomita se escribe Bozrá en la TNM (Am 1:12) y en su propia ficha.'
   source: amos-1
+  zh:
+    change: '错字：以东的这座城在新世界译本里写作波斯拉（摩1:12），它自己的条目也这样写。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '提幔'
+  summary: '以东的一座城或地区，提幔的子孙住在那里，提幔是以扫的孙子。那里的人以智慧出名。约伯的朋友以利法是提幔人。'
+  reason: '《洞悉圣经》“提幔”第2条和“提幔人”；伯2:11。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 给以东波斯拉周围约30公里地区的点，也是给乌斯的点。《洞悉圣经》收录了许多学者把它放在佩特拉附近的塔威兰的说法。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: safan
 name: Safán
 names:
 - name: Safán
+  zh:
+    name: '沙番'
 perspicacia: '1200003949'
 summary: Secretario del rey Josías, hijo de Azalías. En 642 a.e.c. recibió de Hilquías el libro de la Ley, se lo leyó al rey
   y fue con los enviados a consultar a Huldá.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Safán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Saf%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙番”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E7%95%AA/'
 - title: 2 Reyes 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/22/
   type: bible
+  zh:
+    title: '列王纪下 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/列王纪下/22/'
 relations:
 - type: kin
   person: azalias
@@ -32,6 +40,8 @@ relations:
   reason: 2Re 22:3 lo llama Safán, hijo de Azalías.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '王下22:3称他为亚萨利的儿子沙番。'
 - type: tie
   person: josias
   word: master
@@ -43,5 +53,13 @@ relations:
   reason: '2Re 22:3, 9, 10: el secretario al que Josías envía al templo y que le rinde cuentas.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '王下22:3、9、10：约西亚派往圣殿并向他复命的书记。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '沙番'
+  summary: '约西亚王的书记，亚萨利的儿子。公元前642年，他从希勒家那里接到律法书，读给王听，并与奉派的人一起去求问户勒大。'
+  reason: '《洞悉圣经》“沙番”；王下22:3-14。'
+  checked_on: '2026-11-27'
+  status: pending

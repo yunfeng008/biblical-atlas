@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 700 y 601 a.e.c. (tiempo narrativo: el siglo VII a.e.c., cuando Asnapar tomó Susa)'
+  zh:
+    text: '公元前700至601年间（叙事时间：公元前七世纪，亚斯纳帕攻取书珊的时候）'
 places:
 - region-de-samaria
 - erec
@@ -34,5 +36,15 @@ links:
 - title: Esdras 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/4/
   type: bible
+  zh:
+    title: '以斯拉记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/4/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '亚斯纳帕把以力、巴比伦和书珊的人迁到撒玛利亚'
+  summary: '利宏的信中提到，亚述王亚斯纳帕把以力、巴比伦和书珊（在以拦）的人掳走，安置在撒玛利亚各城。'
+  reason: '《洞悉圣经》“书珊”把亚斯纳帕攻取书珊、把那地的人迁到撒玛利亚定在公元前七世纪；“以力”和“以拦”又补充了以力人和以拦人。'
+  checked_on: '2026-11-25'
+  status: pending

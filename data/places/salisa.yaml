@@ -3,6 +3,8 @@ id: salisa
 name: Salisá
 names:
 - name: Salisá
+  zh:
+    name: '沙利沙'
 type: region
 lat: 32.1525
 lon: 35.044167
@@ -22,8 +24,21 @@ links:
 - title: 'Perspicacia: «Salisá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salis%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙利沙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E5%88%A9%E6%B2%99/'
 - title: 1 Samuel 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/9/
   type: bible
+  zh:
+    title: '撒母耳记上 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/9/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '沙利沙'
+  summary: '扫罗寻找父亲的驴时经过的土地或地区。《洞悉圣经》认为它是巴力沙利沙地区，认定为卡夫尔图勒特。'
+  reason: '《洞悉圣经》“沙利沙”；撒上9:4。OpenBible：仅取该点。'
+  coord_note: 'OpenBible为巴力沙利沙周边地区的点，《洞悉圣经》把它定在卡夫尔图勒特。代表整个区域。'
+  checked_on: '2026-11-27'
+  status: pending

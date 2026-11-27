@@ -3,6 +3,8 @@ id: mesa-rey-de-moab
 name: Mesá
 names:
 - name: Mesá
+  zh:
+    name: 米沙
 perspicacia: 1200003006#2
 disambiguation: Rey de Moab en días de Acab y Jehoram de Israel. No es el primogénito de Caleb ni el benjaminita hijo de Saharaim,
   ni el lugar Mesá de la tabla de las naciones.
@@ -14,6 +16,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 940 y 913 a.e.c. (tiempo narrativo: reinaba en Moab desde Acab hasta la campaña de Jehoram y Jehosafat)'
+  zh:
+    text: 约公元前940年到公元前913年之间（叙事时间：从亚哈到约兰和约沙法出征期间，他一直在摩押作王）
 summary: Rey de Moab y criador de ovejas que pagaba a Israel un tributo enorme de corderos y carneros. Se rebeló al morir
   Acab; cercado por Israel, Judá y Edom, sacrificó a su primogénito sobre la muralla.
 reason: Perspicacia «Mesá», núm. 2, y «Moab, moabitas», apartado «Hasta el exilio de Judá», párr. 2 y 3; 2Re 3:4-27. La fecha
@@ -31,9 +35,15 @@ links:
 - title: 'Perspicacia: «Mesá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mes%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%B2%99/
 - title: 2 Reyes 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/3/
   type: bible
+  zh:
+    title: 列王纪下 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/3/
 relations:
 - type: holds_office
   place: moab
@@ -45,6 +55,8 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下3:4：摩押王米沙。
 - type: lived_in
   place: moab
   sources:
@@ -54,6 +66,8 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下3:4、26：摩押王，在那里放牧羊群。
 - type: tie
   person: acab
   word: master
@@ -66,8 +80,20 @@ relations:
     Acab quien lo recibía.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下3:4、5：他向以色列王纳贡，亚哈死后反叛；《洞悉圣经》“米沙”第2条说，收贡的是亚哈。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - mesa-hijo-de-caleb
 - mesa-hijo-de-saharaim
+
+zh:
+  disambiguation: 亚哈和以色列王约兰时代的摩押王。不是迦勒的长子，也不是沙哈连的儿子、便雅悯人，也不是万国表中的米沙地方。
+  name: 米沙
+  not_claimed:
+  - 他献的是以东王的儿子：《洞悉圣经》“米沙”和“摩押、摩押人”认为不太可能，虽然有人按摩2:1这样理解。
+  reason: 《洞悉圣经》“米沙”第2条和“摩押、摩押人”（“直到犹大被掳”部分）第2、3段；王下3:4-27。日期从亚哈在位时（A6-A）到那次战役，按“以利沙”条，在公元前917年到913年之间。
+  summary: 摩押王和牧羊人，向以色列缴纳大批羊羔和公绵羊作为贡物。亚哈死后他反叛；被以色列、犹大和以东围困时，他在城墙上献了自己的长子为祭。
+  checked_on: '2026-11-27'
+  status: pending

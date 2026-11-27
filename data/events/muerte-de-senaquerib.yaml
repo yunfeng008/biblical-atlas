@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 732 y 684 a.e.c. (tiempo narrativo: después de volver a Nínive y antes de que su nieto Asurbanipal tomara Tebas)'
+  zh:
+    text: '公元前732–684年之间（叙事时间：在回到尼尼微之后、他的孙子亚述巴尼拔攻取底比斯之前）'
 narrative_order:
   series: 2-reyes
   order: 19037
@@ -50,16 +52,34 @@ links:
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: '列王纪下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/'
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: '以赛亚书 37（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/'
 - title: 'Perspicacia: «Senaquerib»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Senaquerib/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西拿基立”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%8B%BF%E5%9F%BA%E7%AB%8B/'
 history:
 - date: '2026-09-30'
   change: 'Se funde con el suceso igual de 2 Reyes, dueño del relato: toma su título, su resumen y su orden en la serie de
     2 Reyes. La fecha sigue hasta 684, que sostiene Perspicacia «Cus»; 712 no tenía fuente.'
   source: 2-reyes-19
+  zh:
+    change: '与列王纪下相同的事件合并，由列王纪下那件主导叙述：采用它的标题、摘要和在王下系列中的顺序。日期仍到684年，《洞悉圣经》“古实”支持这个年份；712年没有来源。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '亚得米勒和沙利色在尼尼微杀死西拿基立'
+  summary: '西拿基立在他神尼斯洛的庙里跪拜的时候，他的儿子亚得米勒和沙利色用刀杀了他，逃往亚拉腊地。另一个儿子以撒哈顿接续他作王。'
+  reason: '《洞悉圣经》“西拿基立”：圣经没有说他一回来就死了，亚述的记录不大可靠，说大约二十年。他的孙子亚述巴尼拔约在公元前684年攻取了底比斯（《洞悉圣经》“古实”）。'
+  checked_on: '2026-11-25'
+  status: pending

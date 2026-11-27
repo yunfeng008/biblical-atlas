@@ -3,6 +3,8 @@ id: azarias-segundo-hijo-de-jehosafat
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#7
 disambiguation: Hijo de Jehosafat nombrado primero entre los hermanos de Jehoram (2Cr 21:2); Perspicacia lo cuenta segundo
   de los siete hijos. Tuvo un hermano del mismo nombre y no es ninguno de los otros Azarías.
@@ -45,6 +47,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92%E5%88%A9%E9%9B%85/
 relations:
 - type: kin
   person: jehosafat
@@ -56,6 +61,8 @@ relations:
   reason: '2Cr 21:2: uno de los hijos del rey Jehosafat.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：约沙法王的儿子之一。
 - type: kin
   person: jehiel-hijo-de-jehosafat
   word: brother
@@ -65,6 +72,8 @@ relations:
   reason: '2Cr 21:2: los dos están entre los hijos de Jehosafat, hermanos de Jehoram.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：两人都列在约沙法的儿子中，是约兰的兄弟。
 - type: kin
   person: zacarias-hijo-de-jehosafat
   word: brother
@@ -74,6 +83,8 @@ relations:
   reason: '2Cr 21:2: los dos están entre los hijos de Jehosafat, hermanos de Jehoram.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：两人都列在约沙法的儿子中，是约兰的兄弟。
 - type: kin
   person: azarias-quinto-hijo-de-jehosafat
   word: brother
@@ -83,6 +94,8 @@ relations:
   reason: '2Cr 21:2: los dos están entre los hijos de Jehosafat, hermanos de Jehoram.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：两人都列在约沙法的儿子中，是约兰的兄弟。
 - type: kin
   person: miguel-hijo-de-jehosafat
   word: brother
@@ -92,6 +105,8 @@ relations:
   reason: '2Cr 21:2: los dos están entre los hijos de Jehosafat, hermanos de Jehoram.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：两人都列在约沙法的儿子中，是约兰的兄弟。
 - type: kin
   person: sefatias-hijo-de-jehosafat
   word: brother
@@ -101,5 +116,15 @@ relations:
   reason: '2Cr 21:2: los dos están entre los hijos de Jehosafat, hermanos de Jehoram.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：两人都列在约沙法的儿子中，是约兰的兄弟。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 约兰的兄弟中按次序排第一的约沙法之子（代下21:2）；《洞悉圣经》把他算作七个儿子中的第二个。他有一个同名的兄弟，不是其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第7条：约沙法的两个儿子同名，希伯来文的写法略有不同；代下21:1—4。
+  summary: 犹大王约沙法的儿子。父亲给了他金银和坚固城，但长子约兰夺取王位后把他杀了。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: ahiya-hijo-de-ahitub
 name: Ahíya
 names:
 - name: Ahíya
+  zh:
+    name: 亚希雅
 perspicacia: 1200000153#3
 disambiguation: Ahíya bisnieto de Elí, de tiempos de Saúl; no el profeta Ahíya de Siló ni los otros siete Ahíya de Perspicacia.
 summary: Sacerdote, bisnieto de Elí por su padre Ahitub. En la guerra de Micmash llevaba el efod en el campamento de Saúl, y
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Ahíya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ah%C3%ADya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E9%9B%85/
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: 撒母耳记上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/
 relations:
 - type: kin
   person: ahitub-hijo-de-finehas
@@ -29,6 +37,8 @@ relations:
   reason: '1Sa 14:3: Ahíya, hijo de Ahitub.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上14:3：亚希雅是亚希突的儿子。
 - type: holds_office
   place: silo
   office: high_priest
@@ -40,6 +50,8 @@ relations:
     en Siló mientras reinaba Saúl.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上14:3、18说他在扫罗的营中带着以弗得；《洞悉圣经》“亚希雅”第3条认为他在扫罗作王时任示罗的大祭司。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -51,3 +63,11 @@ distinct_from:
 - ahiya-el-pelonita
 - ahiya-tesorero
 - ahiya-cabeza-del-pueblo
+
+zh:
+  disambiguation: 以利的曾孙亚希雅，扫罗时代的人；不是示罗的先知亚希雅，也不是《洞悉圣经》记载的其他七位亚希雅。
+  name: 亚希雅
+  reason: 《洞悉圣经》“亚希雅”第3条；撒上14:3、18、19。
+  summary: 祭司，以利的曾孙，父亲是亚希突。在密抹战役中，他在扫罗的营中带着以弗得，扫罗王请他把约柜拿来。有人认为他就是亚希米勒或是亚希米勒的兄弟。
+  checked_on: '2026-11-27'
+  status: pending

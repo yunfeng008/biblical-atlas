@@ -3,6 +3,8 @@ id: semaya-padre-de-delaya
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#12
 disambiguation: El padre del príncipe Delayá; no el profeta de los días de Rehoboam, ni el nehelamita que escribió desde Babilonia,
   ni el padre del profeta Uriya.
@@ -42,8 +44,22 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 - title: Jeremías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/36/
   type: bible
+  zh:
+    title: 耶利米书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/36/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 首领第来雅的父亲；不是罗波安时代的先知，也不是从巴比伦写信的尼希兰人，也不是先知乌利亚的父亲。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第12条；耶36:12。
+  summary: 第来雅的父亲，第来雅是约雅敬在位时犹大的首领之一。圣经只在耶36:12提到他。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: janim
 name: Janim
 names:
 - name: Janim
+  zh:
+    name: '雅宁'
 type: city
 lat: 31.51591
 lon: 35.16416
@@ -20,5 +22,15 @@ links:
 - title: 'Perspicacia: «Janim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Janim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅宁”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%AE%81/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '雅宁'
+  summary: '犹大山区的一座城，试探性地认定为伯尼·纳伊姆，在希伯仑东南偏东约5公里。'
+  reason: '《洞悉圣经》“雅宁”；书15:53。OpenBible：只有一个点。'
+  coord_note: '伯尼·纳伊姆，是 OpenBible 的首选认定，《洞悉圣经》认为只是试探性的。'
+  checked_on: '2026-11-25'
+  status: pending

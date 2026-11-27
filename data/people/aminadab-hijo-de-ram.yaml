@@ -3,6 +3,8 @@ id: aminadab-hijo-de-ram
 name: Aminadab
 names:
 - name: Aminadab
+  zh:
+    name: 亚米拿达
 perspicacia: 1200000235#1
 disambiguation: Aminadab hijo de Ram, de Judá; no el levita del tiempo de David ni el posible otro nombre de Izhar.
 summary: Hijo de Ram, de la tribu de Judá. Su hijo Nahsón fue principal de Judá en el desierto, y Aarón tomó por esposa a
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Aminadab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aminadab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚米拿达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%B1%B3%E6%8B%BF%E8%BE%BE/
 relations:
 - type: kin
   person: ram-hijo-de-hezron
@@ -34,8 +39,18 @@ relations:
   reason: Rut 4:19.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 得4:19。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - aminadab-hijo-de-cohat
 - aminadab-jefe-de-los-uzielitas
+
+zh:
+  disambiguation: 兰的儿子亚米拿达，属犹大；不是大卫时代的利未人，也不是可能为以斯哈另一个名字的那位。
+  name: 亚米拿达
+  reason: 《洞悉圣经》“亚米拿达”第1条；得4:19、20。
+  summary: 兰的儿子，属犹大支派。他的儿子拿顺是旷野中犹大的首领，亚伦娶了他的女儿以利沙巴为妻。
+  checked_on: '2026-11-27'
+  status: pending

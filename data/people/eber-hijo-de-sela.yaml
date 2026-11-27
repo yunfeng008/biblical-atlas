@@ -3,6 +3,8 @@ id: eber-hijo-de-sela
 name: Éber
 names:
 - name: Éber
+  zh:
+    name: 希伯
 perspicacia: 1200001249#1
 disambiguation: Éber hijo de Selá; no los otros cuatro Éber de Crónicas y Nehemías.
 summary: Hijo de Selá y antepasado de Abrahán; padre de Péleg y de Joctán. Sobrevivió a Péleg unos 191 años. Sem es llamado
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Éber»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89ber/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希伯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E4%BC%AF/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: sela-hijo-de-arpaksad
@@ -34,6 +42,8 @@ relations:
   reason: 'Gé 10:24: Selá fue padre de Éber; Gé 11:14, a los 30 años.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:24：沙拉生希伯；创11:14，他30岁时生的。
 - type: kin
   person: sem
   word: ancestor
@@ -43,6 +53,8 @@ relations:
   reason: 'Gé 10:21: Sem es antepasado de todos los descendientes de Éber.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创10:21：闪是希伯所有后代的祖先。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -50,3 +62,11 @@ distinct_from:
 - eber-hijo-de-elpaal
 - eber-hijo-de-sasac
 - eber-de-la-casa-de-amoc
+
+zh:
+  disambiguation: 沙拉的儿子希伯；不是历代志和尼希米记中的其他四位希伯。
+  name: 希伯
+  reason: 《洞悉圣经》“希伯”第1条；创10:21、24、25和11:14—17。
+  summary: 沙拉的儿子，亚伯拉罕的祖先；法勒和约坍的父亲。他比法勒多活约191年。闪被称为他所有儿子的祖先。
+  checked_on: '2026-11-27'
+  status: pending

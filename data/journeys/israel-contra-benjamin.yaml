@@ -12,6 +12,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+  zh:
+    text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
 companions: []
 summary: Las tribus se reúnen en Mizpá contra Guibeá. Entre Betel, donde consultan a Dios, y Guibeá pierden dos batallas;
   en la tercera vencen, persiguen a Benjamín y queman sus ciudades. Lloran en Betel y acampan en Siló.
@@ -44,6 +46,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Salida. Son 400.000, de Dan a Beer-Seba y de Galaad, y deciden no volver a casa hasta castigar a Guibeá.
   reason: Jue 20:1-11. Suceso israel-se-reune-en-mizpa-contra-guibea; Perspicacia «Mizpá, Mizpé», núm. 3.
   sources:
@@ -51,6 +55,9 @@ stops:
   - it-mizpa
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '出发地。他们有四十万人，从但到别是巴和基列来，决定不回家，直到惩罚基比亚。'
+    reason: '士20:1-11。事件见“以色列人在米斯巴聚集，攻打基比亚”；《洞悉圣经》“米斯巴、米斯比”第3条。'
 - order: 2
   place: betel
   reference: Jue 20:18
@@ -62,6 +69,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Preguntan a Dios quién irá primero; la respuesta es Judá.
   reason: Jue 20:18. Suceso israel-pierde-la-primera-batalla-contra-benjamin; Perspicacia «Betel».
   sources:
@@ -69,6 +78,9 @@ stops:
   - it-betel
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们求问上帝谁先上去；回答是犹大。'
+    reason: '士20:18。事件见“以色列人第一次输给便雅悯人”；《洞悉圣经》“伯特利”条。'
 - order: 3
   place: guibea-de-benjamin
   reference: Jue 20:19-22
@@ -80,6 +92,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: 'Primera batalla: caen 22.000 israelitas.'
   reason: Jue 20:19-21. Suceso israel-pierde-la-primera-batalla-contra-benjamin.
   sources:
@@ -87,6 +101,9 @@ stops:
   - it-guibeah
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '第一场仗：两万二千以色列人倒下。'
+    reason: '士20:19-21。事件见“以色列人第一次输给便雅悯人”。'
 - order: 4
   place: betel
   reference: Jue 20:23
@@ -98,6 +115,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Lloran hasta la tarde y vuelven a preguntar.
   reason: Jue 20:23. Suceso israel-pierde-la-segunda-batalla-contra-benjamin.
   sources:
@@ -105,6 +124,9 @@ stops:
   - it-betel
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们哭到晚上，再次求问。'
+    reason: '士20:23。事件见“以色列人第二次输给便雅悯人”。'
 - order: 5
   place: guibea-de-benjamin
   reference: Jue 20:24, 25
@@ -116,6 +138,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: 'Segunda batalla: caen 18.000.'
   reason: Jue 20:24, 25. Suceso israel-pierde-la-segunda-batalla-contra-benjamin.
   sources:
@@ -123,6 +147,9 @@ stops:
   - it-guibeah
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '第二场仗：一万八千人倒下。'
+    reason: '士20:24、25。事件见“以色列人第二次输给便雅悯人”。'
 - order: 6
   place: betel
   reference: Jue 20:26-28
@@ -134,6 +161,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Ayunan y ofrecen sacrificios ante el Arca, que sirve Finehás. Dios les promete la victoria.
   reason: Jue 20:26-28. Suceso israel-ayuna-en-betel-y-consulta-a-jehova; Perspicacia «Betel».
   sources:
@@ -142,6 +171,9 @@ stops:
   - it-finehas
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们在约柜面前禁食献祭，非尼哈在那里供职。上帝应许他们胜利。'
+    reason: '士20:26-28。事件见“以色列人在伯特利禁食求问耶和华”；《洞悉圣经》“伯特利”条。'
 - order: 7
   place: guibea-de-benjamin
   reference: Jue 20:29-32
@@ -153,6 +185,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Ponen una emboscada y fingen huir por los caminos de Betel y de Guibeá.
   reason: Jue 20:29-32. Suceso israel-vence-a-benjamin-y-quema-guibea.
   sources:
@@ -160,6 +194,9 @@ stops:
   - it-guibeah
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们设下埋伏，假装沿着伯特利和基比亚的路逃跑。'
+    reason: '士20:29-32。事件见“以色列人打败便雅悯人，烧毁基比亚”。'
 - order: 8
   place: baal-tamar
   reference: Jue 20:33-41
@@ -171,6 +208,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Forman aquí mientras la emboscada toma y quema Guibeá; entonces se vuelven contra Benjamín.
   reason: Jue 20:33. Suceso israel-vence-a-benjamin-y-quema-guibea; Perspicacia «Baal-tamar».
   sources:
@@ -178,6 +217,9 @@ stops:
   - it-baal-tamar
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们在这里列阵，同时埋伏的人攻取基比亚，放火烧城；然后他们转身攻打便雅悯人。'
+    reason: '士20:33。事件见“以色列人打败便雅悯人，烧毁基比亚”；《洞悉圣经》“巴力他玛”条。'
 - order: 9
   place: guidom
   reference: Jue 20:42-46
@@ -189,6 +231,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Persiguen a los que huyen hacia el desierto hasta aquí. Mueren 25.000 benjaminitas ese día.
   reason: Jue 20:45. Suceso israel-persigue-a-los-benjaminitas-hasta-guidom; Perspicacia «Guidom».
   sources:
@@ -196,6 +240,9 @@ stops:
   - it-guidom
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们追击逃往旷野的人到这里。那天有两万五千便雅悯人死去。'
+    reason: '士20:45。事件见“以色列人追击便雅悯人到基多姆”；《洞悉圣经》“基多姆”条。'
 - order: 10
   place: benjamin
   reference: Jue 20:48
@@ -207,6 +254,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Matan a quien queda en las ciudades y les prenden fuego.
   reason: Jue 20:48. Suceso israel-quema-las-ciudades-de-benjamin.
   sources:
@@ -214,6 +263,9 @@ stops:
   - it-benjamin
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们杀死各城剩下的人，放火烧城。'
+    reason: '士20:48。事件见“以色列人烧毁便雅悯的城邑”。'
 - order: 11
   place: betel
   reference: Jue 21:2-4
@@ -225,6 +277,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Lloran porque falta una tribu y al día siguiente levantan un altar.
   reason: Jue 21:2-4. Suceso israel-llora-en-betel-por-la-tribu-de-benjamin; Perspicacia «Betel».
   sources:
@@ -232,6 +286,9 @@ stops:
   - it-betel
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们哀哭，因为少了一个支派，第二天筑起一座坛。'
+    reason: '士21:2-4。事件见“以色列人在伯特利为便雅悯支派哀哭”；《洞悉圣经》“伯特利”条。'
 - order: 12
   place: silo
   reference: Jue 21:12-24
@@ -243,6 +300,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Llegada. Desde el campamento se buscan esposas para los benjaminitas que quedan.
   reason: Jue 21:12 pone el campamento en Siló, y 21:24 dice que de allí se va cada uno a su tierra. Sucesos israel-castiga-a-jabes-galaad
     y los-benjaminitas-se-llevan-a-las-jovenes-de-silo; Perspicacia «Siló», núm. 2.
@@ -251,3 +310,13 @@ stops:
   - it-silo
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '到达。他们从营地出发，为剩下的便雅悯人寻找妻子。'
+    reason: '士21:12说营地在示罗，21:24说各人从那里回自己的地方去。事件见“以色列人惩罚基列雅比”和“便雅悯人抢走示罗的年轻女子”；《洞悉圣经》“示罗”第2条。'
+zh:
+  name: '以色列攻打便雅悯'
+  group: '以色列各支派的军队'
+  summary: '各支派在米斯巴聚集，攻打基比亚。他们在伯特利求问上帝和基比亚之间往返，输了两场仗；第三场打赢了，追击便雅悯人，烧毁他们的城市。他们在伯特利哀哭，在示罗安营。'
+  reason: '士师记20和21章按次序给出各站，三次上伯特利去。《洞悉圣经》“伯特利”条认为约柜因这场战争在那里。日期见相关事件（研究3；“士师记”条“本书的次序”一节）。'
+  checked_on: '2026-11-25'
+  status: pending

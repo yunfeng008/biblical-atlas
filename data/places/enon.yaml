@@ -3,6 +3,8 @@ id: enon
 name: Enón
 names:
 - name: Enón
+  zh:
+    name: '哀嫩'
 type: city
 lat: null
 lon: null
@@ -25,6 +27,9 @@ candidates:
     con Salim. Centro: punto de OpenBible para Umm el Umdan.'
   coord_source: openbible:a112fe3
   coord_url: https://www.openbible.info/geo/ancient/a112fe3/aenon
+  zh:
+    name: '约旦河谷，伯善以南约12公里'
+    reason: '优西比乌的提议，《洞悉圣经》（第2段）收录了它：在特尔里德加附近的泉水，那里一般被认为是撒冷。中心：OpenBible 给出的乌姆乌姆丹的点。'
 summary: Localidad con mucha agua, cerca de Salim, donde Juan el Bautista bautizaba después de la Pascua de 30. No se sabe
   con exactitud dónde estaba.
 reason: Perspicacia «Enón» (párr. 2) y la nota de Jn 3:23 dicen que no se puede ubicar con exactitud; solo recogen la propuesta
@@ -36,8 +41,20 @@ links:
 - title: 'Perspicacia: «Enón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/En%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“艾嫩”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%89%BE%E5%AB%A9/'
 - title: Juan 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/3/
   type: bible
+  zh:
+    title: '约翰福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/3/'
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '哀嫩'
+  summary: '水多的地方，靠近撒冷，约翰在30年逾越节后在那里施洗。确切位置不得而知。'
+  reason: '《洞悉圣经》“艾嫩”（第2段）和约3:23的学习注释说，无法精确定位；只收录了优西比乌的提议。'
+  checked_on: '2026-11-25'
+  status: pending

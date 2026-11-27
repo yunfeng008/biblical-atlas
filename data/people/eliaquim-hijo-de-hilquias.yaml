@@ -3,6 +3,8 @@ id: eliaquim-hijo-de-hilquias
 name: Eliaquim
 names:
 - name: Eliaquim
+  zh:
+    name: 以利亚敬
 perspicacia: 1200001295#1
 disambiguation: Eliaquim hijo de Hilquías, mayordomo de Ezequías; no el rey Jehoiaquim, ni el sacerdote trompetista de la
   inauguración del muro, ni los antepasados de Jesús de Mateo y Lucas.
@@ -27,12 +29,21 @@ links:
 - title: 'Perspicacia: «Eliaquim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliaquim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利亚敬”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A%E6%95%AC/
 - title: 2 Reyes 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/18/
   type: bible
+  zh:
+    title: 列王纪下 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/18/
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: 列王纪下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/
 relations:
 - type: kin
   person: hilquias-padre-de-eliaquim
@@ -46,6 +57,8 @@ relations:
   reason: Is 22:20 lo llama Eliaquim hijo de Hilquías.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛22:20说他是以利亚敬、希勒家的儿子。
 - type: tie
   person: ezequias
   word: master
@@ -61,6 +74,8 @@ relations:
     de Sebná sobre la casa.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛37:2、5：希西家派他去见以赛亚，经文把他算在王的仆人当中。赛22:20-22把舍伯那管理王室的职位给了他。
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -73,5 +88,15 @@ relations:
     rabsaqué (2Re 18:17, 18).'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛22:21：他要做耶路撒冷居民的父亲；按《洞悉圣经》，他出城去和拉伯沙基谈判（王下18:17、18）。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 希勒家的儿子以利亚敬，希西家的管家；不是约雅敬王，也不是城墙落成仪式上吹号的祭司，也不是马太福音和路加福音里耶稣的先祖。
+  name: 以利亚敬
+  reason: 《洞悉圣经》“以利亚敬”第1条；赛22:20-24；王下18:18、26、37；赛36:3。
+  summary: 耶和华的仆人，接替舍伯那管理希西家王的王室，掌管大卫王室的钥匙。公元前732年，他带领使者去和拉伯沙基谈判。
+  checked_on: '2026-11-27'
+  status: pending

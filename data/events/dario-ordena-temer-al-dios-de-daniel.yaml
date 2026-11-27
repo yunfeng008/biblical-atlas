@@ -2,6 +2,8 @@
 id: dario-ordena-temer-al-dios-de-daniel
 title: Darío ordena a todo su reino temer al Dios de Daniel
 date:
+  zh:
+    text: '约公元前539-538年（叙事时间：在玛代人大利乌统治期间，巴比伦陷落之后）'
   from: -538
   to: -537
   precision: range
@@ -35,5 +37,15 @@ links:
 - title: 'Perspicacia: «Darío»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dar%C3%ADo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“大流士”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E6%B5%81%E5%A3%AB/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '大利乌下令全国敬畏但以理的上帝'
+  summary: '但以理获救后，大利乌写信给他国中的各族，吩咐他们要在但以理的上帝面前战兢恐惧；他是永活的上帝，他的国永不败坏，他用神迹拯救人。'
+  reason: '但6:25-27；《洞悉圣经》「大流士」第1条。他在坑之后于巴比伦宫廷写下此事，就在诏令之后不久；根据《洞悉圣经》「居鲁士」，把此事定在公元前538年尼散月，即居鲁士元年，是我们的推断。'
+  checked_on: '2026-11-25'
+  status: pending

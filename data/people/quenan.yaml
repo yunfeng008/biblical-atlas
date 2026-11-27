@@ -3,8 +3,13 @@ id: quenan
 name: Quenán
 names:
 - name: Quenán
+  zh:
+    name: '该南'
 - name: Cainán
   note: Así lo llama la genealogía de Jesús en el Evangelio de Lucas, según Perspicacia.
+  zh:
+    name: '该南'
+    note: '据《洞悉圣经》，路加福音中耶稣的家谱这样称呼他。'
 perspicacia: '1200002588'
 summary: Hijo de Enós; Set era su abuelo y Adán, su bisabuelo. A los 70 años fue padre de Mahalalel; tuvo más hijos e hijas
   y murió con 910 años.
@@ -18,9 +23,15 @@ links:
 - title: 'Perspicacia: «Quenán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quen%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“该南”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%AF%A5%E5%8D%97/'
 - title: Génesis 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/5/
   type: bible
+  zh:
+    title: '创世记 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/5/'
 relations:
 - type: kin
   person: enos
@@ -34,8 +45,17 @@ relations:
   reason: 'Gé 5:9: Enós fue padre de Quenán a los 90 años.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '创5:9：以挪士90岁时生了该南。'
 disambiguation: Quenán hijo de Enós, al que Lucas llama Cainán; no el otro Cainán que Lucas pone entre Arpaksad y Selá.
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - cainan-hijo-de-arpaksad
+zh:
+  name: '该南'
+  disambiguation: '以挪士的儿子该南，路加称他为该南；不是路加放在亚法撒和沙拉之间的另一个该南。'
+  summary: '以挪士的儿子；塞特是他的祖父，亚当是他的曾祖父。他70岁时生了玛勒列；又生了别的儿女，共活910年。'
+  reason: '《洞悉圣经》“该南”第1段；创5:9-14。'
+  checked_on: '2026-11-27'
+  status: pending

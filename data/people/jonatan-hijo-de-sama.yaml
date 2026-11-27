@@ -3,6 +3,8 @@ id: jonatan-hijo-de-sama
 name: Jonatán
 names:
 - name: Jonatán
+  zh:
+    name: 约拿单
 perspicacia: 1200002506#4
 disambiguation: Jonatán sobrino de David, hijo de su hermano Samá (Simeí en 2Sa 21:21), entrada núm. 4 de Perspicacia «Jonatán»;
   no el hijo de Saúl ni el levita de Miqueas.
@@ -31,6 +33,9 @@ links:
 - title: 'Perspicacia: «Jonatán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jonat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8B%BF%E5%8D%95/
 relations:
 - type: kin
   person: sama-hijo-de-jese
@@ -43,6 +48,8 @@ relations:
   reason: '2Sa 21:21: Jonatán hijo de Simeí, el hermano de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下21:21：示米亚的儿子约拿单，示米亚是大卫的兄弟。
 - type: kin
   person: david
   word: uncle
@@ -54,6 +61,8 @@ relations:
   reason: 2Sa 21:21 hace a su padre hermano de David; Perspicacia «Jonatán», núm. 4, lo llama sobrino del rey.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下21:21说他父亲是大卫的兄弟；《洞悉圣经》“约拿单”第4条称他为王的侄子。
 - type: tie
   person: david
   word: master
@@ -65,6 +74,8 @@ relations:
   reason: '2Sa 21:22: los gigantes cayeron a manos de David y de sus siervos, entre ellos Jonatán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下21:22：巨人倒在大卫和他臣仆的手下，约拿单也在其中。
 - type: same_as
   person: jonatan-sobrino-de-david
   certainty: probable
@@ -76,5 +87,15 @@ relations:
     mismo Jonatán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约拿单”第7条：如果代上27:32的谋士是大卫的侄子（看来很可能），那就是这个约拿单。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约拿单
+  disambiguation: 大卫的侄子约拿单，他兄弟沙玛（撒下21:21叫示米亚）的儿子，《洞悉圣经》“约拿单”第4条；不是扫罗的儿子，也不是米迦的利未人。
+  summary: 大卫的侄子，他兄弟示米亚的儿子，也叫沙玛和示米亚。他在迦特打仗的时候，杀了一个有二十四个指头的利乏音巨人，那巨人一直向以色列骂阵。
+  reason: 《洞悉圣经》“约拿单”第4条；撒下21:20-22。
+  checked_on: '2026-11-27'
+  status: pending

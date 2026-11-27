@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 613 y 612 a.e.c. (tiempo narrativo: tras representar el asedio y antes de la visión del año sexto)'
+  zh:
+    text: '公元前613至612年间（叙事时间：演出围城之后、第六年的异象之前）'
 narrative_order:
   series: ezequiel
   order: 6001
@@ -34,5 +36,15 @@ links:
 - title: Ezequiel 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/6/
   type: bible
+  zh:
+    title: '以西结书 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/6/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '以西结向以色列的群山说预言'
+  summary: '耶和华借以西结宣布刀剑临到这地：它的邱坛、祭坛和偶像要倒下，死人要倒在它们旁边。剩下的人逃脱后，在被掳之地要为自己的不忠羞愧。'
+  reason: '没有自己的日期：在以西结公元前613年开始（研究3）和公元前612年第六年的异象之间。2007年《守望台》把结6:3应用在犹大身上，经文没有点名犹大。没有说他在哪里讲。'
+  checked_on: '2026-11-25'
+  status: pending

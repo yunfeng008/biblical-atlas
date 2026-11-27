@@ -4,8 +4,14 @@ name: Afec
 names:
 - name: Afec
   note: La de 1Sa 29:1 (Perspicacia «Afeq», núm. 4).
+  zh:
+    name: '亚弗'
+    note: '撒上29:1中的亚弗（《洞悉圣经》“亚弗”第4条）。'
 - name: Afeq
   note: Grafía de Perspicacia.
+  zh:
+    name: '亚弗'
+    note: '《洞悉圣经》的拼写。'
 type: city
 lat: null
 lon: null
@@ -29,6 +35,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: punto medio entre los puntos de OpenBible de Sunem (Sulam) y Jezreel (Tel Yizreʽel), a unos 5 km uno de otro.
     Radio nuestro.'
+  zh:
+    name: '耶斯列平原，书念与耶斯列之间'
+    reason: '《洞悉圣经》“亚弗”第4条：可能在耶斯列平原，书念与耶斯列之间，但未给出地点。'
+    note: '中心：书念（苏拉姆）和耶斯列（特尔伊兹雷尔）OpenBible两点的中点，两者相距约5公里。半径为我们设定。'
 - name: Ras el-ʽAin (Tel Afeq), en la llanura de Sarón
   geometry:
     type: point
@@ -43,6 +53,9 @@ candidates:
     fuera de orden. Punto de OpenBible.
   coord_source: openbible:a7b2e63
   coord_url: https://www.openbible.info/geo/ancient/a7b2e63/aphek-2
+  zh:
+    name: '沙仑平原的拉斯艾因（特尔亚弗）'
+    reason: '《洞悉圣经》“亚弗”第4条记载，有些学者因不按顺序解读记载而将其等同于沙仑的亚弗（第3条）。OpenBible的点。'
 summary: Ciudad donde los filisteos juntaron su ejército antes de la batalla en que murió Saúl. Allí sus gobernantes vieron
   a David con Akís y lo mandaron de vuelta. No se sabe dónde estaba.
 reason: 'Perspicacia «Afeq», núm. 4; 1Sa 29:1-11. No es la de Aser (núm. 2) ni la de Sarón, luego Antípatris (núm. 3). Sin
@@ -55,8 +68,20 @@ links:
 - title: 'Perspicacia: «Afeq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Afeq/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚弗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E9%9D%9E%E5%85%8B/'
 - title: 1 Samuel 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/29/
   type: bible
+  zh:
+    title: '撒母耳记上 29（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/29/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚弗'
+  summary: '非利士人在扫罗阵亡的那场战役前集结军队的城。在那里，非利士首领看见大卫与亚吉在一起，就打发他回去。地点不详。'
+  reason: '《洞悉圣经》“亚弗”第4条；撒上29:1-11。这不是亚设的亚弗（第2条），也不是沙仑的亚弗，即后来的安提帕特里斯（第3条）。无确切地点：两个候选。'
+  checked_on: '2026-11-25'
+  status: pending

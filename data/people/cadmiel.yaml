@@ -3,7 +3,11 @@ id: cadmiel
 name: Cadmiel
 names:
 - name: Cadmiel
+  zh:
+    name: 甲篾
 - name: Qadmiel
+  zh:
+    name: 甲篾
 perspicacia: '1200002565'
 summary: Levita que volvió a Jerusalén con Zorobabel junto con parte de su familia. Perspicacia escribe Qadmiel.
 reason: Perspicacia «Qadmiel»; Esd 2:40.
@@ -20,6 +24,9 @@ links:
 - title: 'Perspicacia: «Qadmiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Qadmiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“甲篾”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%94%B2%E7%AF%BE/
 relations:
 - type: kin
   person: hodavias-levita
@@ -34,6 +41,8 @@ relations:
   reason: 'Esd 2:40: los hijos de Jesúa y de Cadmiel son de los hijos de Hodavías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 拉2:40：耶书亚和甲篾的子孙属于何达威雅的子孙。
 - type: lived_in
   place: juda
   inferred: true
@@ -44,5 +53,14 @@ relations:
   reason: 'Esd 2:1, 40: Perspicacia «Qadmiel» dice que volvió con Zorobabel; los que volvían iban a sus ciudades de Judá.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 拉2:1、40：《洞悉圣经》“甲篾”说他和所罗巴伯一起归回；归回的人各自回到犹大的城。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 甲篾
+  reason: 《洞悉圣经》“甲篾”；拉2:40。
+  summary: 和所罗巴伯一起回到耶路撒冷的利未人，部分家人同行。《洞悉圣经》写作 Qadmiel。
+  checked_on: '2026-11-27'
+  status: pending

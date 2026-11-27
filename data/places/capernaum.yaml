@@ -3,12 +3,20 @@ id: capernaum
 name: Capernaúm
 names:
 - name: Capernaúm
+  zh:
+    name: '迦百农'
 - name: Capernaum
   note: Forma que usa Perspicacia.
+  zh:
+    name: '迦百农'
+    note: '《洞悉圣经》用的形式。'
 - name: Tell Hum (Kefar Nahum)
   modern: true
   note: Ruinas donde Perspicacia sitúa Capernaúm, junto al mar de Galilea por el noroeste; descarta Khan Minyeh, cuyas ruinas
     son árabes.
+  zh:
+    name: '特尔胡姆（迦法农）'
+    note: '《洞悉圣经》把迦百农放在这些废墟里，在加利利海西北岸；它排除汗米尼耶，那里的废墟是阿拉伯时期的。'
 type: city
 lat: 32.881111
 lon: 35.575
@@ -40,12 +48,26 @@ links:
 - title: 'Perspicacia: «Capernaum»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Capernaum/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦百农”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E7%99%BE%E5%86%9C/'
 - title: Mateo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/4/
   type: bible
+  zh:
+    title: '马太福音 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/4/'
 history:
 - date: '2026-09-29'
   change: La cita de Mt 9:1 pasa de «su propia ciudad» a «su ciudad», que es lo que dice la edición de estudio de la TNM.
   source: mateo-9
+  zh:
+    change: '太9:1的引文从“自己的城市”改为“自己的城”，这是精读本新世界译本的说法。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '迦百农'
+  summary: '加利利海西北岸的城市，有税关和会堂。耶稣在加利利传道期间住在那里，太9:1称它为“自己的城”。'
+  reason: '《洞悉圣经》“迦百农”（第2、3、7段）把它放在特尔胡姆的废墟；太4:13的学习注释给出西北岸。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

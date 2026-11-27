@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 58 e.c.
+  zh:
+    text: '约公元58年'
 companions: []
 summary: A los tres días de tomar posesión, el gobernador Festo sube de Cesarea a Jerusalén, donde los jefes judíos le piden
   a Pablo. De vuelta en Cesarea lo juzga y Pablo apela a César.
@@ -34,6 +36,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 58 e.c.
+    zh:
+      text: '约公元58年'
   note: Allí residía el gobernador de Judea.
   reason: 'Hch 25:1 y su nota de estudio: llega a la provincia, que gobernaba desde Cesarea, y a los tres días se pone en
     camino. Suceso festo-sube-a-jerusalen.'
@@ -42,6 +46,9 @@ stops:
   - nota-hechos-25
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '犹太总督住在那里。'
+    reason: '徒25:1和它的学习注释：他到了他治理的省，住地在该撒利亚，三天后就动身上路。见“非斯都上耶路撒冷”事件。'
 - order: 2
   place: jerusalen
   reference: Hch 25:1-5
@@ -53,6 +60,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 58 e.c.
+    zh:
+      text: '约公元58年'
   note: Le proponen traer a Pablo para tenderle una emboscada; él los cita en Cesarea.
   reason: 'Hch 25:1-5: en Jerusalén los sacerdotes principales le presentan su acusación. Suceso festo-sube-a-jerusalen, c.
     58.'
@@ -61,6 +70,9 @@ stops:
   - it-festo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们提议把保罗带来，好在路上设伏；他叫他们去该撒利亚。'
+    reason: '徒25:1-5：在耶路撒冷，祭司长向他提出对保罗的控告。见“非斯都上耶路撒冷”事件，约58年。'
 - order: 3
   place: cesarea
   reference: Hch 25:6-12
@@ -72,6 +84,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 58 e.c.
+    zh:
+      text: '约公元58年'
   note: Pasó en Jerusalén unos ocho o diez días.
   reason: 'Hch 25:6-12: vuelve a Cesarea, al día siguiente se sienta en el tribunal y Pablo apela a César. Suceso pablo-apela-a-cesar,
     c. 58.'
@@ -80,3 +94,12 @@ stops:
   - it-festo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在耶路撒冷住了八到十天。'
+    reason: '徒25:6-12：他回到该撒利亚，第二天坐堂审问，保罗向凯撒上诉。见“保罗向凯撒上诉”事件，约58年。'
+zh:
+  name: '非斯都上耶路撒冷'
+  summary: '上任三天后，总督非斯都从该撒利亚上耶路撒冷，犹太人的首领向他要保罗。回到该撒利亚，他审问保罗，保罗向凯撒上诉。'
+  reason: '见“非斯都上耶路撒冷”和“保罗向凯撒上诉”事件，约58年。徒25:1的学习注释解释，该撒利亚是总督的住地。'
+  checked_on: '2026-11-25'
+  status: pending

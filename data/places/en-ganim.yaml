@@ -4,6 +4,9 @@ name: En-Ganim
 names:
 - name: En-Ganim
   note: Significa «fuente de jardines» (Perspicacia).
+  zh:
+    name: 隐干宁
+    note: 意思是“花园的泉源”（《洞悉圣经》）。
 type: city
 lat: 31.725
 lon: 34.976389
@@ -23,5 +26,16 @@ links:
 - title: 'Perspicacia: «En-ganim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/En-ganim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“隐干宁”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9A%90%E5%B9%B2%E5%AE%81/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 隐干宁
+  summary: 犹大示非拉的一座城，在亚杜兰那一组。可能在贝特吉马勒，在伯示麦以南约2.5公里，或附近。不是以萨迦的隐干宁。
+  reason: 《洞悉圣经》“隐干宁”第1条；书15:34。OpenBible：只取这个点。
+  coord_note: 贝特吉马勒，OpenBible 的第二个定点，《洞悉圣经》认为可能。第一个乌姆吉纳，它认为可能性较小，因为那里没有泉水。
+  checked_on: '2026-11-25'
+  status: pending

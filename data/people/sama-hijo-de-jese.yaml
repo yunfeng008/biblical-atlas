@@ -3,14 +3,28 @@ id: sama-hijo-de-jese
 name: Samá
 names:
 - name: Samá
+  zh:
+    name: 沙玛
 - name: Samah
   note: Otra grafía que da la nota al pie de 1Sa 16:9.
+  zh:
+    name: 沙玛
+    note: 撒上16:9脚注给出的另一个拼法。
 - name: Simeá
   note: Así lo llaman 1Cr 2:13 y 2Sa 13:3; Perspicacia «Samah», núm. 2, lo da por la misma persona.
+  zh:
+    name: 示米亚
+    note: 代上2:13和撒下13:3这样称呼他；《洞悉圣经》“沙玛”第2条认为那就是同一个人。
 - name: Simeí
   note: Así lo llama 2Sa 21:21; Perspicacia «Samah», núm. 2, lo da por la misma persona.
+  zh:
+    name: 示每
+    note: 撒下21:21这样称呼他；《洞悉圣经》“沙玛”第2条认为那就是同一个人。
 - name: Simeah
   note: Otra grafía de Simeá que da la nota al pie de 2Sa 13:3 y 32.
+  zh:
+    name: 示米亚
+    note: 撒下13:3、32脚注给出的示米亚的另一个拼法。
 perspicacia: 1200003942#2
 disambiguation: Samá, tercer hijo de Jesé y hermano de David; no el jeque edomita hijo de Reuel ni los guerreros de David
   con ese nombre. Tampoco es el Simeí fiel a David frente a Adonías ni Simeí hijo de Elá.
@@ -58,9 +72,15 @@ links:
 - title: 'Perspicacia: «Samah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E7%8E%9B/
 - title: 1 Samuel 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/16/
   type: bible
+  zh:
+    title: 撒母耳记上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/16/
 relations:
 - type: kin
   person: jese
@@ -74,6 +94,8 @@ relations:
   reason: '1Sa 16:9: Jesé lo presenta a Samuel; Perspicacia lo da como su tercer hijo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上16:9：耶西把他带到撒母耳面前；《洞悉圣经》说他是第三个儿子。
 - type: kin
   person: david
   word: brother
@@ -88,5 +110,15 @@ relations:
   reason: '1Sa 16:13: Samuel unge a David delante de sus hermanos.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上16:13：撒母耳在他的兄弟们面前膏立大卫。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 沙玛，耶西的第三个儿子、大卫的兄弟；不是流珥的儿子、以东的族长沙玛，也不是大卫手下叫沙玛的勇士。他也不是在亚多尼雅的事上忠于大卫的示每，不是示每（以拉的儿子）。
+  name: 沙玛
+  reason: 《洞悉圣经》“沙玛”第2条；撒上16:9；17:13。
+  summary: 耶西的第三个儿子、大卫的哥哥，是撒母耳为作王而否决的第三个人。扫罗的军队和歌利亚对峙时，他在军中。他的儿子约拿单杀了一个非利士巨人。
+  checked_on: '2026-11-27'
+  status: pending

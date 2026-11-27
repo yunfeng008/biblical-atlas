@@ -3,8 +3,13 @@ id: isbi-benob
 name: Isbí-Benob
 names:
 - name: Isbí-Benob
+  zh:
+    name: 益斯比比诺
 - name: Isbí-benob
   note: Grafía de Perspicacia.
+  zh:
+    name: 益斯比比诺
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200002210'
 summary: Gigante de los refaím que luchaba con los filisteos. Armado con una lanza de cobre de unos 3,4 kg y una espada sin
   estrenar, intentó acabar con David, que estaba agotado, pero Abisái llegó a tiempo y lo mató.
@@ -17,5 +22,15 @@ links:
 - title: 'Perspicacia: «Isbí-benob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isb%C3%AD-benob/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以实比诺”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%AE%9E%E6%AF%94%E8%AF%BA/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 益斯比比诺
+  reason: 《洞悉圣经》“益斯比比诺”；撒下21:15-17、22。
+  summary: 利乏音人的巨人，和非利士人一起作战。他拿着约3.4公斤的铜枪和一把没用过的剑，想杀死疲惫的大卫，亚比筛及时赶到，杀了他。
+  checked_on: '2026-11-27'
+  status: pending

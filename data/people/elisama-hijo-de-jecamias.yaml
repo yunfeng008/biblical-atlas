@@ -3,6 +3,8 @@ id: elisama-hijo-de-jecamias
 name: Elisamá
 names:
 - name: Elisamá
+  zh:
+    name: 以利沙玛
 perspicacia: 1200001318#2
 summary: Hijo de Jecamías, de la tribu de Judá; con él se cierra la línea de Jarhá en 1 Crónicas 2.
 reason: Perspicacia «Elisamá», núm. 2; 1Cr 2:41.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Elisamá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elisam%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利沙玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%B2%99%E7%8E%9B/
 relations:
 - type: kin
   person: jecamias-hijo-de-salum
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:41: Jecamías fue su padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:41：耶加米雅是他的父亲。
 disambiguation: Elisamá hijo de Jecamías, de Judá; no el jefe de Efraín hijo de Amihud, ni el hijo de David, ni el abuelo
   de Ismael.
 distinct_from:
@@ -34,3 +41,11 @@ distinct_from:
 - elisama-sacerdote-de-jehosafat
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 耶加米雅的儿子以利沙玛，犹大人；不是亚米忽的儿子、以法莲的首领，也不是大卫的儿子或以实玛利的祖父。
+  name: 以利沙玛
+  reason: 《洞悉圣经》“以利沙玛”第2条；代上2:41。
+  summary: 犹大人耶加米雅的儿子；历代志上2章耶哈的家谱到他为止。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: deuel
 name: Deuel
 names:
 - name: Deuel
+  zh:
+    name: 丢珥
 - name: Reuel
   note: Forma de Nú 2:14. Perspicacia ve posible un error de copia, porque en hebreo la d y la r se parecen mucho.
+  zh:
+    name: 流珥
+    note: 民2:14的形式。《洞悉圣经》认为可能是抄写错误，因为希伯来文的 d 和 r 很像。
 perspicacia: '1200001162'
 disambiguation: Deuel el gadita, llamado Reuel en Nú 2:14; no Reuel el suegro de Moisés (Jetró) ni Reuel el hijo de Esaú.
 distinct_from:
@@ -24,8 +29,22 @@ links:
 - title: 'Perspicacia: «Deuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Deuel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“丢珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B8%A2%E7%8F%A5/
 - title: 'Perspicacia: «Reuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Reuel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“流珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B5%81%E7%8F%A5/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 迦得人丢珥，民2:14称他为流珥；不是摩西的岳父流珥（叶忒罗），也不是以扫的儿子流珥。
+  name: 丢珥
+  reason: 《洞悉圣经》“丢珥”和“流珥”第3条；民1:14；2:14。
+  summary: 迦得人，以利亚撒的父亲（旷野中迦得的首领）。民2:14称他为流珥。
+  checked_on: '2026-11-27'
+  status: pending

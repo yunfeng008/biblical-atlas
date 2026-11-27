@@ -3,6 +3,8 @@ id: hezron-hijo-de-perez
 name: Hezrón
 names:
 - name: Hezrón
+  zh:
+    name: 希斯仑
 perspicacia: 1200002015#2
 disambiguation: Hezrón hijo de Pérez, de Judá; no el hijo de Rubén ni la ciudad de la frontera sur de Judá.
 summary: Hijo de Pérez y cabeza de los hezronitas de Judá. Entró en Egipto con la familia de Jacob. Fue padre de Jerahmeel,
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Hezrón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hezr%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希斯伦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E6%96%AF%E4%BC%A6/
 relations:
 - type: kin
   person: perez
@@ -37,6 +42,8 @@ relations:
   reason: Rut 4:18.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 得4:18。
 - type: lived_in
   place: egipto
   inferred: false
@@ -46,6 +53,8 @@ relations:
   reason: 'Gé 46:12, 26, 27; Perspicacia «Hezrón», núm. 2: está entre las setenta almas y debió de morir en Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:12、26、27；《洞悉圣经》“希斯仑”第2条：他是七十人之一，大概死在埃及。
 - type: kin
   person: hamul
   word: brother
@@ -55,6 +64,8 @@ relations:
   reason: '1Cr 2:5: Hezrón y Hamul son los hijos de Pérez.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:5：希斯仑和哈姆勒是法勒斯的儿子。
 - type: kin
   person: makir-hijo-de-manases
   word: father_in_law
@@ -64,6 +75,8 @@ relations:
   reason: '1Cr 2:21: se casó a los 60 años con una hija de Makir.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:21：他六十岁时娶了玛吉的女儿。
 - type: died_in
   place: caleb-efrata
   inferred: false
@@ -73,6 +86,8 @@ relations:
     lectura.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:24：希斯仑死在迦勒以法他。《洞悉圣经》“希斯仑”第2条提到，有些学者怀疑这种读法。
 - type: kin
   person: abias-esposa-de-hezron
   word: wife
@@ -82,14 +97,28 @@ relations:
   reason: '1Cr 2:24: Abías, su esposa, dio a luz tras su muerte.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:24：他的妻子亚比亚在他死后生了孩子。
 history:
 - date: '2026-10-12'
   change: El resumen solo nombraba a Ram; 1Cr 2:9, 21 y 24 dan también a Jerahmeel, Caleb, Segub y Asjur como hijos suyos.
   source: 1-cronicas-2
+  zh:
+    change: 摘要原来只提到兰；代上2:9、21、24还说耶拉篾、迦勒、西割和亚施户也是他的儿子。
 - date: '2026-10-12'
   change: La razón añade los versículos de 1 Crónicas 2 que dan sus otros hijos, sus esposas y su muerte.
   source: 1-cronicas-2
+  zh:
+    change: 理由补充了代上2章的经文，说明他的其他儿子、妻子和去世。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - hezron-hijo-de-ruben
+
+zh:
+  disambiguation: 法勒斯的儿子希斯仑，属犹大；不是流便的儿子，也不是犹大南部边界的城市。
+  name: 希斯仑
+  reason: 《洞悉圣经》“希斯仑”第2条；得4:18、19；代上2:9、21-24。
+  summary: 法勒斯的儿子，犹大希斯仑人的首领。他跟着雅各一家进了埃及。他是耶拉篾、兰、迦勒、西割和亚施户的父亲，是大卫和耶稣的先祖。
+  checked_on: '2026-11-27'
+  status: pending

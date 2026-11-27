@@ -3,6 +3,8 @@ id: aspenaz
 name: Aspenaz
 names:
 - name: Aspenaz
+  zh:
+    name: 亚施毗拿
 perspicacia: '1200000425'
 date:
   from: -616
@@ -12,6 +14,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 617 y 605 a.e.c. (tiempo narrativo: de la llegada de los jóvenes a su examen, antes del sueño de Da 2)'
+  zh:
+    text: 公元前617至605年间（叙事时间：从少年们到来到考试，赶在但2的梦之前）
 summary: Jefe de los funcionarios de la corte de Nabucodonosor. Escogió a Daniel y a sus tres compañeros para servir en el
   palacio, les puso nombres babilonios y respondió ante el rey de su formación.
 reason: 'Perspicacia «Aspenaz»: primer oficial de la corte babilonia, que preparaba a los jóvenes destinados al rey. Actúa de 617 (estudio 3) al examen, tres años después (Da 1:5, 18), antes del sueño de 606-605 (dp, cap. 4).'
@@ -27,9 +31,15 @@ links:
 - title: 'Perspicacia: «Aspenaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aspenaz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚施比拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%BD%E6%AF%94%E6%8B%BF/
 - title: Daniel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/1/
   type: bible
+  zh:
+    title: 但以理书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/1/
 relations:
 - type: tie
   person: nabucodonosor-ii
@@ -41,6 +51,8 @@ relations:
   reason: 'Da 1:3: el rey le ordena, como jefe de los funcionarios de su corte, traer a jóvenes israelitas.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但1:3：王命令他，作为朝廷官员的首领，带来以色列的少年。
 - type: lived_in
   place: babilonia
   inferred: true
@@ -50,5 +62,16 @@ relations:
   reason: 'Perspicacia «Aspenaz»: fue el primer oficial de la corte de Babilonia en el reinado de Nabucodonosor (Da 1:3).'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚施毗拿”：他是尼布甲尼撒统治时期巴比伦朝廷的第一位官员（但1:3）。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 亚施毗拿
+  not_claimed:
+  - 他是太监：《洞悉圣经》说他管理他们，但不一定就是太监。
+  reason: 《洞悉圣经》“亚施毗拿”：巴比伦朝廷的第一位官员，负责培养预备服侍王的少年。他的活动从617年（研究3）到三年后的考试（但1:5、18），赶在606-605年的梦（《要留意但以理的预言！》第4章）之前。
+  summary: 尼布甲尼撒朝廷官员的首领。他挑选但以理和他的三位同伴到王宫服侍，给他们起巴比伦名字，并向王汇报他们的培养情况。
+  checked_on: '2026-11-27'
+  status: pending

@@ -4,9 +4,15 @@ name: Belén
 names:
 - name: Belén
   note: Belén de Zabulón, para distinguirla de la de Judá.
+  zh:
+    name: '伯利恒'
+    note: '西布伦的伯利恒，以区别于犹大的伯利恒。'
 - name: Beit Lahm (Bet Lehem Ha-Gelilit)
   modern: true
   note: Pueblo con el que Perspicacia identifica la Belén de Zabulón, unos 11 km al oeste-noroeste de Nazaret.
+  zh:
+    name: '贝特拉赫姆（加利利的伯利恒）'
+    note: '《洞悉圣经》用以认定西布伦的伯利恒的村庄，位于拿撒勒西北偏西约11公里。'
 type: city
 lat: 32.734812
 lon: 35.185563
@@ -26,8 +32,21 @@ links:
 - title: 'Perspicacia: «Belén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bel%C3%A9n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯利恒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%88%A9%E6%81%92/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伯利恒'
+  summary: '西布伦的一座城，位于拿撒勒西北偏西约11公里。可能是士师以比赞的城，他死后葬在那里。不是犹大的伯利恒。'
+  reason: '《洞悉圣经》“伯利恒”第2条；书19:15；士12:8-10。OpenBible：仅取这些点。'
+  coord_note: 'OpenBible的点在贝特拉赫姆（加利利的伯利恒）。'
+  checked_on: '2026-11-25'
+  status: pending

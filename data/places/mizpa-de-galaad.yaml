@@ -3,8 +3,13 @@ id: mizpa-de-galaad
 name: Mizpá
 names:
 - name: Mizpá
+  zh:
+    name: 米斯巴
 - name: Mizpé de Galaad
   note: Así la llama Jue 11:29; Perspicacia la trata en «Mizpá, Mizpé», núm. 4.
+  zh:
+    name: 基列的米斯巴
+    note: 士11:29这样叫它；《洞悉圣经》在“米斯巴”第4条里讲它。
 type: city
 lat: 32.118511
 lon: 35.77702
@@ -30,8 +35,23 @@ links:
 - title: 'Perspicacia: «Mizpá, Mizpé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mizp%C3%A1-Mizp%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米斯巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%96%AF%E5%B7%B4/
 - title: Oseas 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/5/
   type: bible
+  zh:
+    title: 何西阿书 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/5/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: 《洞悉圣经》说它的确切地点不确定，收录了基尔贝特·贾拉德附近的看法；这个点是 OpenBible 的点。
+  name: 米斯巴
+  not_claimed:
+  - 何西阿书5:1的米斯巴肯定就是这个：《洞悉圣经》只说可能。
+  reason: 《洞悉圣经》“米斯巴”第4条，和“他泊”第4段；士11:34；何5:1。OpenBible 的坐标：我们只取这个点。
+  summary: 约旦河东基列的城，耶弗他就是那里的人。《洞悉圣经》认为它可能是何5:1的米斯巴，它可能跟他泊山一样，被用作偶像崇拜的中心。
+  checked_on: '2026-11-25'
+  status: pending

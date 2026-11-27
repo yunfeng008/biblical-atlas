@@ -3,11 +3,19 @@ id: menfis
 name: Menfis
 names:
 - name: Menfis
+  zh:
+    name: 孟斐斯
 - name: Nof
   note: Así la llama el texto hebreo de Isaías, Jeremías y Ezequiel; en Oseas el hebreo dice Mof.
+  zh:
+    name: 挪弗
+    note: 以赛亚、耶利米和以西结的希伯来文这样叫它；何西阿的希伯来文作摩弗。
 - name: Mit Rahineh
   modern: true
   note: Pueblo junto al que Perspicacia sitúa las ruinas de la ciudad, al sur de El Cairo.
+  zh:
+    name: 米特·拉希内
+    note: 《洞悉圣经》把这座城的废墟放在这个村子旁边，在开罗以南。
 type: city
 lat: 29.8488
 lon: 31.253
@@ -31,8 +39,20 @@ links:
 - title: 'Perspicacia: «Menfis»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Menfis/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“孟斐斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AD%9F%E6%96%90%E6%96%AF/
 - title: Oseas 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/9/
   type: bible
+  zh:
+    title: 何西阿书 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/9/
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: 孟斐斯
+  reason: 《洞悉圣经》“孟斐斯”第1、2段和“王家坟墓”部分：何9:6把它说成以色列人逃到埃及后会被埋葬的地方。OpenBible：只取这个点。
+  summary: 下埃及的古都，在尼罗河西岸，靠近今天的米特·拉希内。是商业和敬拜的中心，周围有宏大的王家墓地和金字塔。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: ahio-hijo-de-abinadab
 name: Ahió
 names:
 - name: Ahió
+  zh:
+    name: 亚希约
 perspicacia: 1200000162#3
 disambiguation: Ahió hijo de Abinadab (núm. 3 de Perspicacia); no los dos benjaminitas de 1 Crónicas.
 summary: Hijo de Abinadab, de Quiryat-Jearim. Iba delante del Arca cuando la llevaban en la carreta nueva, antes de que muriera
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Ahió»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahi%C3%B3/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希约”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E7%BA%A6/
 relations:
 - type: kin
   person: abinadab-de-quiryat-jearim
@@ -27,6 +32,8 @@ relations:
   reason: '2Sa 6:3: el texto llama a los dos hijos de Abinadab; ellos conducen la carreta del Arca.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下6:3：经文称两人为亚比拿达的儿子；他们赶着约柜的车。
 - type: lived_in
   place: quiryat-jearim
   inferred: true
@@ -38,8 +45,18 @@ relations:
     Quiryat-jearim.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下6:2-4：约柜从他父亲在巴拉犹大的家出发；《洞悉圣经》“亚希约”第3条说他是基列耶琳人。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - ahio-hijo-de-berias
 - ahio-hijo-de-jeiel
+
+zh:
+  disambiguation: 亚比拿达的儿子亚希约（《洞悉圣经》第3条）；不是代上8章的两位便雅悯人。
+  name: 亚希约
+  reason: 《洞悉圣经》“亚希约”第3条；撒下6:3、4，平行经文代上13:7-10。
+  summary: 基列耶琳人亚比拿达的儿子。约柜用新车运送时，他走在约柜前面，之后他的兄弟乌撒死了。
+  checked_on: '2026-11-27'
+  status: pending

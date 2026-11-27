@@ -30,9 +30,13 @@ history:
 - date: '2026-10-14'
   change: daniel-llevado-a-babilonia es ya la escena de Babilonia (Da 1:3-7); el traslado es el suceso de 2 Reyes.
   source: daniel-1
+  zh:
+    change: '“但以理被带到巴比伦”已经是巴比伦的场景（但1:3-7）；转移是列王纪下的事件。'
 - date: '2026-10-14'
   change: La parada de Jerusalén remite al suceso del destierro, no a la escena de Babilonia.
   source: daniel-1
+  zh:
+    change: '耶路撒冷一站指向被掳的事件，不是巴比伦的场景。'
 checked_on: '2026-10-14'
 status: verified
 stops:
@@ -55,6 +59,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '但1:1-3：尼布甲尼撒围困耶路撒冷，带走出身高贵的以色列青年。“尼布甲尼撒把约雅斤掳到巴比伦”事件，617年。'
 - order: 2
   place: babilonia
   reference: Da 1:2-7
@@ -75,3 +81,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '但1:2称之为示拿地。和约雅斤王的转移（王下24:15）是同一趟。'
+    reason: '但1:2-7和王下24:15：他们被带到巴比伦，在那里得了新名字。“但以理被带到巴比伦”事件。'
+zh:
+  name: '但以理和同伴被带到巴比伦'
+  summary: '和约雅斤王、第一批被掳的人一起，但以理、哈拿尼雅、米沙利和亚撒利雅从耶路撒冷被带到巴比伦，在那里得了巴比伦名字，接受三年培训，在朝中事奉。'
+  reason: '研究3把和约雅斤一起被掳定在公元前617年，“尼布甲尼撒把约雅斤掳到巴比伦”事件；到了那里，亚施毗拿选中他们（“但以理被带到巴比伦”）。以西结在同一队人里，有“约雅斤被带到巴比伦”事件（结1:2）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jasubi-lehem
 name: Jasubí-Léhem
 names:
 - name: Jasubí-Léhem
+  zh:
+    name: 雅述比利恒
 perspicacia: '1200002338'
 summary: Nombre de la genealogía de Judá, quizá un descendiente de Selá. Muchos traductores lo leen «volvieron a Léhem», es
   decir, a Belén.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jasubí-léhem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jasub%C3%AD-l%C3%A9hem/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅舒比利恒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E8%88%92%E6%AF%94%E5%88%A9%E6%81%92/
 relations:
 - type: kin
   person: sela-hijo-de-juda
@@ -25,5 +30,14 @@ relations:
   reason: '1Cr 4:21, 22: entre los «hijos» de Selá; Perspicacia «Jasubí-léhem» lo ve posible.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:21、22：在示拉的“儿子”之中；《洞悉圣经》“雅述比利恒”认为有可能。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅述比利恒
+  reason: 《洞悉圣经》“雅述比利恒”；代上4:22。
+  summary: 犹大家谱里的一个名字，也许是示拉的后裔。许多译者把它读作“他们回到利恒”，也就是伯利恒。
+  checked_on: '2026-11-27'
+  status: pending

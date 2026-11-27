@@ -3,9 +3,16 @@ id: siaha
 name: Siahá
 names:
 - name: Siahá
+  zh:
+    name: 西哈
 - name: Siá
+  zh:
+    name: 西雅
 - name: Sia
   note: Grafía de la TNM en Ne 7:47; Perspicacia escribe Siá.
+  zh:
+    name: Sia
+    note: 新世界译本尼7:47的拼法；《洞悉圣经》写作西雅。
 perspicacia: '1200004105'
 summary: Sus descendientes, siervos del templo o netineos, se cuentan entre los que volvieron de Babilonia en 537 a.e.c. Nehemías
   lo llama Siá.
@@ -18,5 +25,15 @@ links:
 - title: 'Perspicacia: «Siá, Siahá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Si%C3%A1-Siah%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E9%9B%85/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 西哈
+  reason: 《洞悉圣经》“西雅、西哈”；拉2:44。
+  summary: 他的后代是圣殿仆役（尼提宁人），算在公元前537年从巴比伦回来的人当中。尼希米称他为西雅。
+  checked_on: '2026-11-27'
+  status: pending

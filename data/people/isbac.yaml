@@ -3,6 +3,8 @@ id: isbac
 name: Isbac
 names:
 - name: Isbac
+  zh:
+    name: 益斯巴
 perspicacia: '1200002209'
 summary: Quinto hijo de Abrahán y Queturá. Recibió regalos, pero no parte en la herencia, que fue para Isaac.
 reason: Perspicacia «Isbaq»; Gé 25:2, 5, 6.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Isbaq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isbaq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊施巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%96%BD%E5%B7%B4/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: abrahan
@@ -29,6 +37,8 @@ relations:
   reason: 'Gé 25:1, 2: hijo de Abrahán y Queturá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:1、2：他是亚伯拉罕和基土拉的儿子。
 - type: kin
   person: quetura
   word: mother
@@ -40,5 +50,14 @@ relations:
   reason: 'Gé 25:1, 2: hijo de Abrahán y Queturá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:1、2：他是亚伯拉罕和基土拉的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 益斯巴
+  reason: 《洞悉圣经》“益斯巴”；创25:2、5、6。
+  summary: 亚伯拉罕和基土拉的第五个儿子。他得了礼物，但没有分到产业，产业归了以撒。
+  checked_on: '2026-11-27'
+  status: pending

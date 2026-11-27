@@ -6,7 +6,12 @@ name: Bet-Afrá
 names:
 - name: Bet-Afrá
   note: La nota de Miq 1:10 lee «la casa de Afrá»; Perspicacia titula su artículo «Afrá».
+  zh:
+    name: '伯亚弗拉'
+    note: '弥1:10的注释读作“亚弗拉家”；《洞悉圣经》标题为“亚弗拉”。'
 - name: Afrá
+  zh:
+    name: '亚弗拉'
 type: city
 lat: null
 lon: null
@@ -30,6 +35,10 @@ candidates:
   note: 'Centro: punto de OpenBible para la Sefelá, el mismo que usa la ficha sefela. El radio de 30 km es nuestro.'
   coord_source: openbible:af084cf
   coord_url: https://www.openbible.info/geo/ancient/af084cf/shephelah
+  zh:
+    name: '示非拉或非利士平原'
+    reason: '《洞悉圣经》“亚弗拉”根据段落中其他城市推断，它位于示非拉或非利士平原。'
+    note: '中心：OpenBible示非拉的点，与示非拉条目所用相同。30公里半径是我们的。'
 summary: 'Lugar que Miqueas nombra al anunciar la invasión: manda a sus habitantes revolcarse en el polvo, un juego con el
   nombre, que probablemente significa «polvo».'
 reason: 'Perspicacia «Afrá»; Miq 1:10 y su nota. No se sabe dónde estaba: el mapa solo muestra la zona que da Perspicacia.'
@@ -44,6 +53,20 @@ links:
 - title: 'Perspicacia: «Afrá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Afr%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚弗拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%BC%97%E6%8B%89/'
 - title: Miqueas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/miqueas/1/
   type: bible
+  zh:
+    title: '弥迦书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BC%A5%E8%BF%A6%E4%B9%A6/1/'
+zh:
+  name: '伯亚弗拉'
+  summary: '弥迦在宣告入侵时提到的地点：吩咐其居民在尘土中打滚，是双关语，其名可能意为“尘土”。'
+  reason: '《洞悉圣经》“亚弗拉”；弥1:10及其注释。位置不明：地图仅显示《洞悉圣经》给出的区域。'
+  not_claimed:
+  - '是否位于基尔贝特泰伊巴（OpenBible第一个认定）：jw.org未提议该地点。'
+  checked_on: '2026-11-25'
+  status: pending

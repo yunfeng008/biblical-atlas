@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: después de Ehúd y antes de Jefté)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：以笏之后、耶弗他之前）'
 narrative_order:
   series: jueces
   order: 5023
@@ -32,8 +34,21 @@ links:
 - title: Jueces 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/5/
   type: bible
+  zh:
+    title: '士师记 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/5/'
 - title: 'Perspicacia: «Meroz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meroz/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“米罗斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%BD%97%E6%96%AF/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华的天使咒诅米罗斯'
+  summary: '耶和华的天使吩咐人咒诅米罗斯和那里的人，因为他们没有来帮助耶和华攻打有权势的人。他们也许没有支持巴拉，或者在西西拉逃跑时放他过去了。'
+  reason: '《洞悉圣经》“米罗斯”给出两种解释，更倾向于西西拉逃跑的那种，因为这首歌接下来讲的是雅亿。日期：按巴拉胜利的日期，在以笏和耶弗他之间（《洞悉圣经》“士师记”和“耶弗他”；研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

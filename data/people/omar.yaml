@@ -3,6 +3,8 @@ id: omar
 name: Omar
 names:
 - name: Omar
+  zh:
+    name: 欧玛
 perspicacia: '1200003320'
 summary: Hijo de Elifaz y nieto de Esaú; con el tiempo fue jeque en Edom.
 reason: Perspicacia «Omar»; Gé 36:11, 15.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Omar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Omar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“奥马”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A5%A5%E9%A9%AC/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: elifaz-hijo-de-esau
@@ -29,6 +37,8 @@ relations:
   reason: 'Gé 36:11: hijo de Elifaz.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:11：以利法的儿子。
 - type: kin
   person: ada-hija-de-elon
   word: grandmother
@@ -38,6 +48,8 @@ relations:
   reason: 'Gé 36:12: se cuenta entre los hijos de Adá, esposa de Esaú.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:12：他被算在以扫的妻子亚大的儿子当中。
 - type: lived_in
   place: edom
   inferred: false
@@ -47,5 +59,14 @@ relations:
   reason: 'Gé 36:16: fue jeque en la tierra de Edom.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:16：他在以东地作了族长。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 欧玛
+  reason: 《洞悉圣经》“欧玛”；创36:11、15。
+  summary: 以利法的儿子、以扫的孙子，后来在以东作了族长。
+  checked_on: '2026-11-27'
+  status: pending

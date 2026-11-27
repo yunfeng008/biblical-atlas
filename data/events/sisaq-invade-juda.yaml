@@ -32,20 +32,46 @@ links:
 - title: 'Perspicacia: «Sisaq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sisaq/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“示撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%92%92/'
+  zh:
+    title: '《洞悉圣经》“示撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%92%92/'
 - title: 'Perspicacia: «Rehoboam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rehoboam/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“罗波安”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E6%B3%A2%E5%AE%89/'
+  zh:
+    title: '《洞悉圣经》“罗波安”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E6%B3%A2%E5%AE%89/'
 - title: 1 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/14/
   type: bible
+  zh:
+    title: '列王纪上 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/14/'
+  zh:
+    title: '列王纪上 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/14/'
 search: Sisaq invade Judá
 history:
 - date: '2026-09-30'
   change: El título pasa a Sisac, la grafía de la TNM (1Re 14:25).
   source: 1-reyes-14
+  zh:
+    change: '标题改为示撒，新世界译本的写法（王上14:25）。'
+  zh:
+    change: '标题改为示撒，新世界译本的写法（王上14:25）。'
 - date: '2026-09-30'
   change: El resumen pasa también a Sisac, como el título.
   source: 1-reyes-14
+  zh:
+    change: '摘要也改为示撒，和标题一样。'
+  zh:
+    change: '摘要也改为示撒，和标题一样。'
 narrative_order:
   series: 1-reyes
   order: 14025
@@ -53,3 +79,19 @@ roles:
   semaya-profeta: spoke
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '埃及王示撒入侵犹大'
+  summary: '罗波安第五年，示撒攻取犹大的坚固城，来到耶路撒冷。王谦卑下来，城得以保存，但示撒拿走了圣殿的宝物。'
+  reason: '研究3和《洞悉圣经》“示撒”第2段把入侵定在993年；“罗波安”第5段。'
+  search: '示撒 入侵 犹大'
+  checked_on: '2026-11-25'
+  status: pending
+
+zh:
+  title: '埃及王示撒入侵犹大'
+  summary: '罗波安第五年，示撒攻取犹大的坚固城，来到耶路撒冷。王谦卑下来，城得以保存，但示撒拿走了圣殿的宝物。'
+  reason: '研究3和《洞悉圣经》“示撒”第2段把入侵定在993年；“罗波安”第5段。'
+  search: '示撒 入侵 犹大'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: esdras-de-la-procesion-del-muro
 name: Esdras
 names:
 - name: Esdras
+  zh:
+    name: 以斯拉
 perspicacia: null
 summary: Uno de los que, el día de la inauguración del muro de Jerusalén, iban detrás del primer coro con Hosaya y con la
   mitad de los príncipes de Judá. Puede ser el copista del v. 36; jw.org no lo dice.
@@ -15,9 +17,20 @@ links:
 - title: 'Perspicacia: «Esdras»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esdras/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以斯拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%AF%E6%8B%89/
 checked_on: '2026-10-15'
 status: verified
 distinct_from:
 - esdras-sacerdote-de-zorobabel
 disambiguation: El Esdras que Ne 12:33 nombra entre Azarías y Mesulam en la procesión del muro; puede ser el copista, que el
   v. 36 nombra con el otro grupo, y Perspicacia «Esdras» no lo decide.
+
+zh:
+  disambiguation: 尼12:33在亚撒利雅和米书兰之间提到的以斯拉，在城墙落成游行队伍里；可能是文士，他在36节和另一队人在一起，《洞悉圣经》“以斯拉”没有定论。
+  name: 以斯拉
+  reason: 尼12:31-33。《洞悉圣经》“以斯拉”只有两个条目：文士和公元前537年的祭司，没有一个引用这节经文。
+  summary: 城墙落成那天，跟在第一组合唱队后面、和何沙雅及一半犹大首领一起走的人之一。可能是36节提到的文士，jw.org没有这样说。
+  checked_on: '2026-11-27'
+  status: pending

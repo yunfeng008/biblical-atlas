@@ -9,12 +9,16 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: el mismo día de la derrota junto a Ebenézer)'
+  zh:
+    text: '约公元前1173年至公元前1117年之间（叙事时间：在以便以谢旁边战败的同一天）'
 narrative_order:
   series: 1-samuel
   order: 4019
   elapsed:
     days: 0
     reason: '1Sa 4:19: al oír la noticia de ese día le vienen de repente los dolores del parto.'
+    zh:
+      reason: '撒上4:19：一听到当天的消息，她突然阵痛发作。'
 places:
 - silo
 people:
@@ -39,13 +43,28 @@ links:
 - title: 1 Samuel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/4/
   type: bible
+  zh:
+    title: '撒母耳记上 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/4/'
 - title: 'Perspicacia: «Icabod»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Icabod/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以迦博”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%BF%A6%E5%8D%9A/'
 history:
 - date: '2026-09-29'
   change: 'Empezaba c. 1180 y se ordenaba antes de Jefté. Ahora empieza c. 1173: Jefté juzga en los primeros años de Samuel,
     y aquí Samuel ya es un profeta conocido.'
   source: it-jefte
+  zh:
+    change: '以前从约公元前1180年开始，排在耶弗他之前。现在从约公元前1173年开始：耶弗他在撒母耳幼年时作士师，而在这里撒母耳已经是众所周知的先知。'
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: '以迦博出生，他的母亲死了'
+  summary: '非尼哈怀孕的妻子听说约柜被夺走，公公和丈夫都死了。她突然生产，临死前给孩子起名以迦博，因为她说荣耀离开了以色列。'
+  reason: '撒上4:19-22；《洞悉圣经》“以迦博”。他死去的母亲没有人物档案，也没有说她在哪里。日期：耶弗他大约从1173年开始作士师，那时撒母耳还是孩子（“耶弗他”）；扫罗在1117年受膏（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

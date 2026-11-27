@@ -3,6 +3,8 @@ id: quemuel-hijo-de-siftan
 name: Quemuel
 names:
 - name: Quemuel
+  zh:
+    name: '基母利'
 perspicacia: 1200002587#2
 disambiguation: Quemuel hijo de Siftán, el jefe de Efraín; no Quemuel hijo de Nacor ni el levita padre de Hasabías.
 distinct_from:
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Quemuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quemuel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基母利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%A9%86%E7%90%86/'
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: '民数记 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/民数记/34/'
 relations:
 - type: kin
   person: siftan
@@ -32,6 +40,8 @@ relations:
   reason: Nú 34:24 lo llama hijo de Siftán.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '民34:24称他为西番的儿子。'
 - type: kin
   person: efrain
   word: ancestor
@@ -41,6 +51,8 @@ relations:
   reason: 'Nú 34:24: era el jefe de la tribu de Efraín.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '民34:24：他是以法莲支派的首领。'
 - type: kin
   person: jose-hijo-de-jacob
   word: ancestor
@@ -50,5 +62,14 @@ relations:
   reason: 'Nú 34:23, 24: su tribu era de los hijos de José.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '民34:23、24：他的支派属于约瑟的子孙。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基母利'
+  disambiguation: '西番的儿子基母利，以法莲的首领；不是拿鹤的儿子基母利，也不是利未人哈沙比雅的父亲。'
+  summary: '以法莲支派的首领，西番的儿子。耶和华拣选他和其他首领协助以利亚撒和约书亚把迦南分作产业。'
+  reason: '《洞悉圣经》“基母利”第2条；民34:24。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,12 +3,20 @@ id: ezam
 name: Ezam
 names:
 - name: Ezam
+  zh:
+    name: 以倘
 - name: Etam
   note: Grafía antigua, que aún usa Perspicacia «Sucot».
+  zh:
+    name: 以坦
+    note: 古老的拼法，《洞悉圣经》“疏割”还在用它。
 parts:
 - name: Desierto de Ezam
   near: true
   note: El desierto en cuyo borde estaba. Perspicacia cree que es el mismo desierto de Sur, o que uno está dentro del otro.
+  zh:
+    name: 以倘旷野
+    note: 它边缘上的那片旷野。《洞悉圣经》认为它就是疏旷野，或一个在另一个里面。
 type: region
 lat: null
 lon: null
@@ -33,6 +41,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: 20 km al norte del punto medio entre Jebel ʽAtaqah y ʽAyun Musa, los puntos de OpenBible a cada lado del
     golfo. Radio nuestro.'
+  zh:
+    name: 苏伊士湾顶端以北，靠近旷野
+    reason: 《洞悉圣经》：它不在北边的路线上，而是在红海以北、西奈西北部旷野的边界上。从那里他们折回比哈希录。
+    note: 中心：杰贝勒阿塔卡和阿云穆萨中点以北20公里，就是 OpenBible 在海湾两边的点。半径是我们定的。
 - name: Extremo oriental del uadi Tumilat
   geometry:
     type: zone
@@ -50,6 +62,10 @@ candidates:
   coord_source: openbible:a27d0e0
   coord_url: https://www.openbible.info/geo/ancient/a27d0e0/etham
   note: 'Centro: punto de Ismailia en la ficha «Etham» de OpenBible. Radio nuestro.'
+  zh:
+    name: 图米拉特干河东端
+    reason: 有些学者把它放在那里，因为他们把这个名字和埃及文“堡垒”一词联系起来。《洞悉圣经》否定图米拉特干河路线，因为它在孟斐斯以北太远。
+    note: 中心：OpenBible 的“以坦”条目里的伊斯梅利亚点。半径是我们定的。
 summary: Segundo campamento de Israel al salir de Egipto, en el borde del desierto. Desde allí Dios los hizo volver hacia
   Pihahirot, junto al mar Rojo. No se sabe dónde estaba.
 reason: Perspicacia «Ezam» y «Éxodo», apartado «Ruta del éxodo»; Éx 13:20. El mapa B3 la marca con signo de duda y dibuja el
@@ -65,8 +81,21 @@ links:
 - title: 'Perspicacia: «Ezam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以倘”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%80%98/
 - title: Éxodo 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/13/
   type: bible
+  zh:
+    title: 出埃及记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/13/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 以倘
+  summary: 以色列出埃及后第二处安营的地方，在旷野边缘。从那里上帝让他们折回比哈希录，在红海边。不知道它在哪里。
+  reason: 《洞悉圣经》“以倘”和“出埃及”，“出埃及的路线”一节；出13:20。地图B3用疑问记号标出它，并画出以倘旷野。
+  checked_on: '2026-11-25'
+  status: pending

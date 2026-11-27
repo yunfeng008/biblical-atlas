@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Pentecostés de 56 e.c.
+  zh:
+    text: '公元56年五旬节'
 narrative_order:
   series: hechos
   order: 2115
@@ -33,6 +35,17 @@ links:
 - title: Hechos 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/21/
   type: bible
+  zh:
+    title: '使徒行传 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/21/'
 search: Mnasón Chipre Pablo Jerusalén
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗上耶路撒冷，住在拿孙家里'
+  summary: '该撒利亚的几位门徒陪同保罗一行到拿孙家里住宿，拿孙是来自塞浦路斯的老门徒。在耶路撒冷，弟兄们欢欢喜喜地接待了他们。'
+  reason: '研究3（第26段）把到达耶路撒冷定在56年五旬节；《洞悉圣经》“拿孙”说他的家就在城里（徒21:15-17）。'
+  search: '拿孙 塞浦路斯 保罗 耶路撒冷'
+  checked_on: '2026-11-25'
+  status: pending

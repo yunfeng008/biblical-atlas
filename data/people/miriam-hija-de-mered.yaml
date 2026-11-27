@@ -3,6 +3,8 @@ id: miriam-hija-de-mered
 name: Míriam
 names:
 - name: Míriam
+  zh:
+    name: 米利暗
 perspicacia: 1200003074#2
 disambiguation: Míriam de Judá (núm. 2 de Perspicacia); no la hermana de Moisés y Aarón.
 summary: Descendiente de Judá. Nació, al parecer, de Bitías, la esposa egipcia de Méred.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Míriam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/M%C3%ADriam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米利暗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%88%A9%E6%9A%97/
 relations:
 - type: kin
   person: bitias
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 4:17, 18: «ella» es la madre de Míriam, Samái e Isbá; la nota dice que quizá es Bitías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:17、18：“她”是米利暗、沙买和益示巴的母亲；注释说她可能是比提雅。
 - type: kin
   person: mered
   word: father
@@ -36,7 +43,17 @@ relations:
   reason: '1Cr 4:17, 18: hijo de Bitías, esposa de Méred; Perspicacia «Méred» dice que él tuvo varios hijos con ella.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:17、18：比提雅的儿子，米列的妻子；《洞悉圣经》“米列”说米列和她生了几个孩子。
 distinct_from:
 - miriam-hermana-de-moises
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 犹大的米利暗（《洞悉圣经》第2条）；不是摩西和亚伦的姐姐。
+  name: 米利暗
+  reason: 《洞悉圣经》“米利暗”；代上4:17、18。
+  summary: 犹大的后代。看来她生于米列的埃及妻子比提雅。
+  checked_on: '2026-11-27'
+  status: pending

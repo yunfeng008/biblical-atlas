@@ -3,6 +3,8 @@ id: monte-nebo
 name: Monte Nebo
 names:
 - name: Monte Nebo
+  zh:
+    name: 尼波山
 type: mountain
 lat: 31.766667
 lon: 35.75
@@ -23,13 +25,27 @@ links:
 - title: 'Perspicacia: «Nebo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nebo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼波”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E6%B3%A2/
 - title: Deuteronomio 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/34/
   type: bible
+  zh:
+    title: 申命记 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/34/
 history:
 - date: '2026-09-29'
   change: 'Pisgá sale de los nombres del Nebo: Perspicacia le da artículo y sitio propios (Ras es-Siyaghah, junto a Jebel
     en-Neba) y ahora tiene ficha, pisga.'
   source: it-pisga
+  zh:
+    change: 毗斯迦从尼波的名字里拿掉：《洞悉圣经》给它单独的条目和地点（拉思·西雅迦，在杰贝勒·内巴旁边），现在它有了自己的条目，毗斯迦。
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 尼波山
+  reason: 《洞悉圣经》“尼波”第3条（第5段）：一般认为就是杰贝勒·内巴，在约旦河口以东约17公里。申34:1-5。OpenBible：只取这个点。
+  summary: 亚巴琳群山中的一座，在约旦河注入死海的地方以东。摩西在死前从那里眺望应许之地。
+  checked_on: '2026-11-25'
+  status: pending

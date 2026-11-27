@@ -3,6 +3,8 @@ id: lea
 name: Lea
 names:
 - name: Lea
+  zh:
+    name: 利亚
 date:
   from: -1773
   to: -1760
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1774-1761 a.e.c. (de su boda con Jacob a la vuelta a Canaán)
+  zh:
+    text: 公元前1774–1761年（从她和雅各结婚到回到迦南）
 summary: Hija mayor de Labán y prima de Jacob. Labán se la dio a Jacob con engaño antes que a Raquel. Fue madre de Rubén,
   Simeón, Leví, Judá, Isacar, Zabulón y Dina. Jacob la enterró en la cueva de Macpelá.
 reason: 'Perspicacia «Lea», párr. 2, 3 y 5; Gé 29:16-35 y 30:17-21. Años: el estudio 3 pone su boda en 1774 a.e.c. y la
@@ -31,9 +35,15 @@ links:
 - title: 'Perspicacia: «Lea»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lea/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E4%BA%9A/
 - title: Génesis 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/29/
   type: bible
+  zh:
+    title: 创世记 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/29/
 relations:
 - type: kin
   person: laban
@@ -46,6 +56,8 @@ relations:
   reason: 'Gé 29:16: Labán tenía dos hijas y Lea era la mayor.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创29:16：拉班有两个女儿，利亚是长女。
 - type: died_in
   place: canaan
   inferred: true
@@ -57,10 +69,21 @@ relations:
     solo lo da como posible.'
   checked_on: '2026-09-29'
   status: pending
+  zh:
+    reason: 创49:31：雅各把她葬在麦比拉。《洞悉圣经》“雅各”第1条说她死在应许之地；“利亚”只说可能。
 perspicacia: '1200002702'
 history:
 - date: '2026-09-29'
   change: Se añade su entierro en la cueva de Macpelá, que cuenta Gé 49:31.
   source: genesis-49
+  zh:
+    change: 加上她葬在麦比拉洞里的事，创49:31记载了这事。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 利亚
+  summary: 拉班的长女，雅各的表姐。拉班用诡计先把她给了雅各，后来才给拉结。她是流便、西缅、利未、犹大、以萨迦、西布伦和底拿的母亲。雅各把她葬在麦比拉洞里。
+  reason: 《洞悉圣经》“利亚”第2、3和5段；创29:16-35和30:17-21。年份：研究3把她的婚事定在公元前1774年，雅各带着她回到迦南是在公元前1761年。
+  checked_on: '2026-11-27'
+  status: pending

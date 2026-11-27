@@ -3,6 +3,8 @@ id: joab-hijo-de-zeruya
 name: Joab
 names:
 - name: Joab
+  zh:
+    name: 约押
 perspicacia: 1200002469#2
 disambiguation: El jefe del ejército de David, hijo de Zeruyá, hermana del rey; no Joab, hijo de Seraya, de Judá, ni los cabezas
   de familia que volvieron del destierro.
@@ -41,9 +43,15 @@ links:
 - title: 'Perspicacia: «Joab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8A%BC/
 - title: Salmo 60 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/60/
   type: bible
+  zh:
+    title: 诗篇 60（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/60/
 relations:
 - type: kin
   person: david
@@ -55,6 +63,8 @@ relations:
   reason: Su madre, Zeruyá, era hermana o media hermana de David (1Cr 2:13-16; Perspicacia «Joab», núm. 2).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 他母亲洗鲁雅是大卫的姐妹或同父异母的姐妹（代上2:13-16；《洞悉圣经》“约押”第2条）。
 - type: kin
   person: zeruya
   word: mother
@@ -78,6 +88,8 @@ relations:
   reason: 1Sa 26:6 llama a Abisái hijo de Zeruyá y hermano de Joab; Perspicacia «Zeruyá» la da por madre de los dos.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上26:6称亚比筛为洗鲁雅的儿子、约押的兄弟；《洞悉圣经》“洗鲁雅”认为她是两人的母亲。
 - type: kin
   person: asahel-hijo-de-zeruya
   word: brother
@@ -93,6 +105,8 @@ relations:
   reason: '2Sa 2:18, 22: Joab, Abisái y Asahel son los tres hijos de Zeruyá, y Abner llama a Joab hermano de Asahel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下2:18、22：约押、亚比筛和亚撒黑是洗鲁雅的三个儿子，押尼珥称约押为亚撒黑的兄弟。
 - type: tie
   person: david
   word: master
@@ -115,9 +129,19 @@ relations:
     como siervo del rey. 8:16 y 20:23: era el jefe de su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下2:13、30：他带领大卫的臣仆出战（《洞悉圣经》“约押”第2条）；14:19、20、22他自称王的臣仆。8:16和20:23：他是军队的首领。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - joab-hijo-de-seraya
 - joab-de-pahat-moab
 - joab-antepasado-de-abdias
+
+zh:
+  name: 约押
+  disambiguation: 大卫军队的首领，洗鲁雅的儿子、大卫的外甥；不是犹大的西莱雅的儿子约押，也不是被掳归回的那些家族首领。
+  summary: 大卫的外甥，大卫军队的首领。他是能干的将军，却心怀报复：杀了押尼珥、押沙龙和亚玛撒。支持亚多尼雅之后，所罗门下令处死他。
+  reason: 《洞悉圣经》“约押”第2条；撒下8:16和王上2:28-34。按诗篇60篇的题注，他回来的时候在盐谷打败了以东人，杀了一万二千以东人。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: tras la victoria sobre Goliat, en vida de Saúl, Jonatán y Samuel)'
+  zh:
+    text: '公元前1107年至公元前1078年之间（叙事时间：战胜歌利亚之后，扫罗、约拿单和撒母耳还在世时）'
 narrative_order:
   series: 1-samuel
   order: 19001
@@ -32,8 +34,21 @@ links:
 - title: 1 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/19/
   type: bible
+  zh:
+    title: '撒母耳记上 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/19/'
 - title: 'Perspicacia: «Jonatán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jonat%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约拿单”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8B%BF%E5%8D%95/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约拿单在扫罗面前为大卫求情'
+  summary: '扫罗说要杀大卫。约拿单告诉朋友，到田野去见父亲，提醒他大卫为对付那个非利士人冒了多大的险。扫罗起誓不杀大卫，大卫又回来服侍他。'
+  reason: '撒上19:1-7；《洞悉圣经》“约拿单”第2条和“扫罗”。那片田野没有名字。jw.org没有给出年份：在大卫出生（1107年，研究3）之后、约拿单去世（1078年，《洞悉圣经》“约拿单”第2条）之前。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,9 @@ date:
   text: 'c. 1077-1075 a.e.c. (tiempo narrativo: al final de los dos años de reinado de Is-Bóset)'
   note: «David», párr. 20, e «Is-bóset», párr. 3, ponen la muerte de Is-Bóset unos dos años después de 1077; «Hebrón», núm.
     3, párr. 5, pone el paso de Abner a David hacia el final del reinado en Hebrón (1070).
+  zh:
+    text: '约公元前1077–1075年（叙事时间：在伊施波设统治的两年快结束时）'
+    note: '《洞悉圣经》“大卫”第20段和“伊施波设”第3段认为，伊施波设死于公元前1077年后约两年；“希伯仑”第3条第5段把押尼珥归顺大卫放在希伯仑统治快结束时（公元前1070年）。'
 narrative_order:
   series: 2-samuel
   order: 3012
@@ -38,5 +41,15 @@ links:
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: '撒母耳记下 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/3/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '押尼珥向大卫提出立约'
+  summary: '押尼珥派使者去见大卫，要与他立约，把以色列交给他。大卫同意了，但要求先把扫罗的女儿米甲还给他。'
+  reason: '撒下3:12、13；大卫住在希伯仑（3:2、20）。押尼珥派使者传话，本人不在那里。日期：《洞悉圣经》“大卫”和“伊施波设”；“希伯仑”会把日期推迟到约公元前1070年。'
+  checked_on: '2026-11-25'
+  status: 'pending'

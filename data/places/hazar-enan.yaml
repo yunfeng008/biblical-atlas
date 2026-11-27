@@ -4,8 +4,14 @@ name: Hazar-Enán
 names:
 - name: Hazar-Enán
   note: Quizá «poblado de la fuente» (Perspicacia). Es la forma de Nú 34:9, 10 y también de Eze 48:1.
+  zh:
+    name: '哈萨伊南'
+    note: '可能是“泉水村”（《洞悉圣经》）。这是民34:9、10的形式，结48:1也是这个形式。'
 - name: Hazar-Enón
   note: Forma de Eze 47:17 en la visión de Ezequiel; Perspicacia da las dos.
+  zh:
+    name: '哈萨以难'
+    note: '以西结异象里结47:17的形式；《洞悉圣经》给出两种形式。'
 type: city
 lat: 34.229444
 lon: 37.240556
@@ -27,12 +33,27 @@ links:
 - title: 'Perspicacia: «Hazar-enán, Hazar-enón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hazar-en%C3%A1n-Hazar-en%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈萨伊南”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%90%A8%E4%BC%8A%E5%8D%97/'
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: '民数记 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/'
 history:
 - date: '2026-10-13'
   change: La nota de Hazar-Enón decía que es la forma de Ezequiel, pero la TNM solo la usa en Eze 47:17; Eze 48:1 dice Hazar-Enán.
   source: ezequiel-48
+  zh:
+    change: '哈萨以难的注释说它是《以西结书》的形式，但新世界译本只在结47:17这样用；结48:1说的是哈萨伊南。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '哈萨伊南'
+  summary: '迦南地的北界在那里结束，东界在那里开始。不能肯定它在哪里。'
+  reason: '《洞悉圣经》“哈萨伊南，哈萨以难”；民34:9、10。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 在卡亚泰因的点，几乎所有学者都有所保留地把它放在那里，在大马士革东北约120公里。'
+  checked_on: '2026-11-25'
+  status: pending

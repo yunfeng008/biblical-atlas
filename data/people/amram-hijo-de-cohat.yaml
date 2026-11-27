@@ -3,6 +3,8 @@ id: amram-hijo-de-cohat
 name: Amram
 names:
 - name: Amram
+  zh:
+    name: 暗兰
 perspicacia: 1200000251#1
 disambiguation: Amram hijo de Cohat, padre de Moisés; no el israelita que en días de Esdras despidió a su esposa extranjera.
 summary: Levita, hijo de Cohat y nieto de Leví. Se casó con Jokébed, hermana de su padre, y tuvo con ella a Míriam, Aarón
@@ -20,12 +22,21 @@ links:
 - title: 'Perspicacia: «Amram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amram/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“暗兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9A%97%E5%85%B0/
 - title: Éxodo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/2/
   type: bible
+  zh:
+    title: 出埃及记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/2/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: jokebed
@@ -40,6 +51,8 @@ relations:
   reason: 'Éx 2:1: el levita se casa con una hija de Leví; Perspicacia «Amram», núm. 1, y «Jokébed» dan sus nombres.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出2:1：那位利未人娶了利未的女儿为妻；《洞悉圣经》“暗兰”第1条和“约基别”给出了他们的名字。
 - type: kin
   person: cohat
   word: father
@@ -54,6 +67,8 @@ relations:
   reason: 'Perspicacia «Amram», núm. 1: nieto de Leví por medio de Cohat.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“暗兰”第1条：他是利未的孙子，经由哥辖。
 - type: kin
   person: levi-hijo-de-jacob
   word: grandfather
@@ -64,6 +79,8 @@ relations:
   reason: 'Éx 2:1 lo da como de la familia de Leví; Perspicacia «Amram», núm. 1: era su nieto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出2:1说他属利未家族；《洞悉圣经》“暗兰”第1条：他是利未的孙子。
 - type: lived_in
   place: egipto
   inferred: false
@@ -74,6 +91,8 @@ relations:
   reason: 'Éx 2:1-3: vivía en Egipto cuando nació Moisés.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出2:1-3：摩西出生时，他住在埃及。
 - type: kin
   person: izhar-hijo-de-cohat
   word: brother
@@ -86,6 +105,8 @@ relations:
   reason: 'Éx 6:18: Izhar es otro de los hijos de Cohat.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:18：以斯哈是哥辖的另一个儿子。
 - type: kin
   person: hebron-hijo-de-cohat
   word: brother
@@ -98,6 +119,8 @@ relations:
   reason: 'Éx 6:18: Hebrón es otro de los hijos de Cohat.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:18：希伯伦是哥辖的另一个儿子。
 - type: kin
   person: uziel-hijo-de-cohat
   word: brother
@@ -110,7 +133,17 @@ relations:
   reason: 'Éx 6:18: Uziel es otro de los hijos de Cohat.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:18：乌薛是哥辖的另一个儿子。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - amram-descendiente-de-bani
+
+zh:
+  disambiguation: 哥辖的儿子暗兰，摩西的父亲；不是以斯拉时代打发走外邦妻子的以色列人。
+  name: 暗兰
+  reason: 《洞悉圣经》“暗兰”第1条；出2:1没有提到他的名字，出6:18、20提到了。
+  summary: 利未人，哥辖的儿子、利未的孙子。他娶了父亲的姐妹约基别为妻，和她生了米利暗、亚伦和摩西。他活了137岁。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 2369 y 2020 a.e.c. (tiempo narrativo: después del Diluvio y en vida de Noé)'
+  zh:
+    text: '公元前2369至2020年（叙事时间：大洪水之后、挪亚在世时）'
 narrative_order:
   series: genesis
   order: 9020
@@ -35,8 +37,21 @@ links:
 - title: 'Perspicacia: «Canaán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cana%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦南”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%8D%97/'
 - title: Génesis 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/9/
   type: bible
+  zh:
+    title: '创世记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/9/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '挪亚咒诅迦南'
+  summary: '挪亚种了葡萄园，喝醉了，在帐篷里赤身露体。含看见了，就告诉哥哥们；闪和雅弗背着脸给他盖上。挪亚醒来，咒诅迦南，祝福闪和雅弗。'
+  reason: '迦南生于大洪水之后（创9:18；《洞悉圣经》“含”第3段），挪亚死于公元前2020年（研究3）。《洞悉圣经》“迦南”第1条认为迦南很可能也有份。'
+  checked_on: '2026-11-25'
+  status: pending

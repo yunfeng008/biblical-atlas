@@ -3,8 +3,13 @@ id: abias-hija-de-zacarias
 name: Abías
 names:
 - name: Abías
+  zh:
+    name: 亚比雅
 - name: Abí
   note: Forma abreviada de Abías que usa 2Re 18:2, según su nota al pie.
+  zh:
+    name: 亚比
+    note: 王下18:2用的亚比雅的简称，据那节的脚注。
 perspicacia: 1200000041#7
 disambiguation: Madre del rey Ezequías; no es Abías, rey de Judá, ni ninguno de los otros Abías de Perspicacia.
 distinct_from:
@@ -27,9 +32,15 @@ links:
 - title: 'Perspicacia: «Abías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E9%9B%85/
 - title: 2 Reyes 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/18/
   type: bible
+  zh:
+    title: 列王纪下 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/18/
 relations:
 - type: kin
   person: zacarias-abuelo-de-ezequias
@@ -42,5 +53,15 @@ relations:
   reason: '2Re 18:2: Abí hija de Zacarías.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下18:2：亚比是撒迦利亚的女儿。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 希西家王的母亲；不是犹大王亚比雅，也不是《洞悉圣经》记载的其他亚比雅。
+  name: 亚比雅
+  reason: 《洞悉圣经》“亚比雅”第7条和“亚比”；王下18:1、2。
+  summary: 撒迦利亚的女儿。她嫁给犹大王亚哈斯，生了儿子、继承人希西家。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: atai-hijo-de-jarha
 name: Atái
 names:
 - name: Atái
+  zh:
+    name: 亚他
 perspicacia: 1200000465#1
 summary: Nieto de Sesán, de la tribu de Judá, hijo del egipcio Jarhá y de la hija de Sesán. Fue padre de Natán.
 reason: Perspicacia «Atai», núm. 1; 1Cr 2:35, 36.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Atai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚泰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%B3%B0/
 relations:
 - type: kin
   person: jarha
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:35: la hija de Sesán tuvo a Atái con Jarhá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:35：示珊的女儿和耶哈生了亚他。
 - type: kin
   person: ahlai-hija-de-sesan
   word: mother
@@ -33,6 +40,8 @@ relations:
   reason: '1Cr 2:35; Perspicacia «Ahlai», núm. 1: su madre fue probablemente Ahlái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:35；《洞悉圣经》“阿莱”第1条：他的母亲很可能是阿莱。
 - type: kin
   person: sesan
   word: grandfather
@@ -42,9 +51,19 @@ relations:
   reason: '1Cr 2:34, 35: hijo de la hija de Sesán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:34、35：示珊女儿的儿子。
 checked_on: '2026-10-13'
 status: verified
 disambiguation: Atái, hijo de Jarhá y nieto de Sesán; no el gadita que se pasó a David.
 distinct_from:
 - atai-el-gadita
 - atai-hijo-de-rehoboam
+
+zh:
+  disambiguation: 耶哈的儿子、示珊的孙子亚他；不是投奔大卫的迦得人。
+  name: 亚他
+  reason: 《洞悉圣经》“亚他”第1条；代上2:35、36。
+  summary: 示珊的孙子，属犹大支派，是埃及人耶哈和示珊女儿的儿子。他是拿单的父亲。
+  checked_on: '2026-11-27'
+  status: pending

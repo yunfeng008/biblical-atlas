@@ -3,6 +3,8 @@ id: zelofehad
 name: Zelofehad
 names:
 - name: Zelofehad
+  zh:
+    name: 西罗非哈
 perspicacia: '1200004689'
 summary: Manasita, hijo de Héfer. Murió en el desierto sin hijos varones; sus cinco hijas pidieron la herencia de su padre
   y su caso fijó la norma para las familias sin varón.
@@ -18,15 +20,27 @@ links:
 - title: 'Perspicacia: «Zelofehad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zelofehad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西罗非哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%BD%97%E9%9D%9E%E5%93%88/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 - title: Números 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/27/
   type: bible
+  zh:
+    title: 民数记 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/27/
 - title: Números 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/36/
   type: bible
+  zh:
+    title: 民数记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/36/
 relations:
 - type: kin
   person: hefer-hijo-de-galaad
@@ -40,6 +54,8 @@ relations:
   reason: Nú 26:33 lo llama Zelofehad hijo de Héfer.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:33称他为希弗的儿子西罗非哈。
 - type: kin
   person: galaad-hijo-de-makir
   word: grandfather
@@ -52,6 +68,8 @@ relations:
     Galaad lo llaman su hermano.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西罗非哈”：他经基列和希弗出自玛吉。民36:1、2：基列后代的首领称他为兄弟。
 - type: kin
   person: makir-hijo-de-manases
   word: ancestor
@@ -61,6 +79,8 @@ relations:
   reason: Jos 17:3 sigue su linaje por Héfer y Galaad hasta Makir.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书17:3按希弗和基列把他的家谱追溯到玛吉。
 - type: kin
   person: manases-hijo-de-jose
   word: ancestor
@@ -70,5 +90,14 @@ relations:
   reason: Jos 17:3 remonta su linaje hasta Manasés.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书17:3把他的家谱追溯到玛拿西。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 西罗非哈
+  reason: 《洞悉圣经》“西罗非哈”；民26:33。
+  summary: 玛拿西人，希弗的儿子。他死在旷野，没有儿子；他的五个女儿要求继承父亲的产业，她们的案例为没有男丁的家族立下了规矩。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jozabad-levita-de-josias
 name: Jozabad
 names:
 - name: Jozabad
+  zh:
+    name: 约萨拔
 perspicacia: 1200002532#5
 summary: Jefe levita del reinado de Josías. Con los otros jefes de los levitas entregó ovejas, cabras y reses para la Pascua
   que el rey celebró en su año 18.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jozabad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jozabad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约撒拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%92%92%E6%8B%94/
 disambiguation: Jefe levita de la Pascua de Josías (2Cr 35:9; Perspicacia «Jozabad», núm. 5); no los guerreros que se unieron
   a David ni los demás Jozabad.
 relations:
@@ -25,6 +30,8 @@ relations:
   reason: 2Cr 35:9 lo cuenta entre los jefes de los levitas.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下35:9把他算在利未人的首领当中。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -37,3 +44,11 @@ distinct_from:
 - jozabad-levita-de-tiempos-de-esdras
 - jozabad-levita-que-explico-la-ley
 - jozabad-levita-de-tiempos-de-nehemias
+
+zh:
+  name: 约萨拔
+  disambiguation: 约西亚逾越节的利未首领（代下35:9；《洞悉圣经》“约萨拔”第5条）；不是加入大卫的战士，也不是其他约萨拔。
+  summary: 约西亚统治时期的利未首领。他和其他利未首领一起，为王在第十八年守的逾越节献上牛羊。
+  reason: 《洞悉圣经》“约萨拔”第5条；代下35:9、18。
+  checked_on: '2026-11-27'
+  status: pending

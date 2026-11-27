@@ -3,6 +3,8 @@ id: ahiya-cabeza-del-pueblo
 name: Ahíya
 names:
 - name: Ahíya
+  zh:
+    name: 亚希雅
 perspicacia: 1200000153#9
 summary: Uno de los 44 jefes del pueblo de la lista; él o un descendiente selló la promesa de 455 a.e.c. de andar en las leyes
   de Jehová.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Ahíya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ah%C3%ADya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E9%9B%85/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -26,3 +31,11 @@ distinct_from:
 - ahiya-profeta
 - ahiya-tesorero
 disambiguation: Ahíya, cabeza del pueblo en la lista de Ne 10:26 (Perspicacia «Ahíya», núm. 9).
+
+zh:
+  disambiguation: 尼10:26名单上的百姓首领亚希雅（《洞悉圣经》“亚希雅”第9条）。
+  name: 亚希雅
+  reason: 《洞悉圣经》“亚希雅”第9条；尼10:26。
+  summary: 名单上的44位百姓首领之一；他本人或某位后代签署了公元前455年遵行耶和华律法的承诺。
+  checked_on: '2026-11-27'
+  status: pending

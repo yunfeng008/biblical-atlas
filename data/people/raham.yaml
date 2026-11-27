@@ -3,6 +3,8 @@ id: raham
 name: Raham
 names:
 - name: Raham
+  zh:
+    name: '拉含'
 perspicacia: '1200003624'
 summary: Hijo de Sema, de la rama de Caleb en Judá. Fue padre de Jorqueam, que según Perspicacia era un lugar del que sería
   fundador.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Raham»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Raham/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉含”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E5%90%AB/'
 relations:
 - type: kin
   person: sema-hijo-de-hebron
@@ -25,5 +30,13 @@ relations:
   reason: '1Cr 2:44: Sema fue padre de Raham.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上2:44：示玛是拉含的父亲。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '拉含'
+  summary: '犹大支派迦勒世系中示玛的儿子。他生了约干，据《洞悉圣经》说约干是个地方，他可能是该地的创建者。'
+  reason: '《洞悉圣经》“拉含”和“约干”；代上2:44。'
+  checked_on: '2026-11-27'
+  status: pending

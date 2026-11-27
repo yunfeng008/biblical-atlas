@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1037 y 1020 a.e.c. (tiempo narrativo: a comienzos del reinado de Salomón, antes de que escribiera el Cantar)'
+  zh:
+    text: '公元前1037年至公元前1020年之间（叙事时间：所罗门作王初期，所罗门写《雅歌》之前）'
 narrative_order:
   series: cantar-de-los-cantares
   order: 1015
@@ -34,8 +36,21 @@ links:
 - title: El Cantar de los Cantares 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/el-cantar-de-los-cantares/1/
   type: bible
+  zh:
+    title: '雅歌 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%9B%85%E6%AD%8C/1/'
 - title: 'Perspicacia: «Cantar de los Cantares, El»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cantar-de-los-Cantares-El/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅歌”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%AD%8C/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '牧人在营地探望书拉密女'
+  summary: '书拉密女心爱的牧人来到王的帐篷那里，称赞她美丽。她以同样的爱回应他，把自己比作一朵平凡的田野花。'
+  reason: '《圣经全部是受上帝感示的，都是有益的》第22卷第8、9段；《洞悉圣经》“雅歌”（“梗概”一节）。牧人没有名字，也没有人物卡片。日期和地点与上一个场景相同。'
+  checked_on: '2026-11-25'
+  status: pending

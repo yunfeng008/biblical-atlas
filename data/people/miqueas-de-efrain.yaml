@@ -3,6 +3,8 @@ id: miqueas-de-efrain
 name: Miqueas
 names:
 - name: Miqueas
+  zh:
+    name: 弥迦
 perspicacia: 1200003032#1
 disambiguation: Miqueas de la región montañosa de Efraín, en tiempos de los jueces; no el profeta de Moréset ni los demás
   Miqueas de Perspicacia.
@@ -24,12 +26,21 @@ links:
 - title: 'Perspicacia: «Miqueas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Miqueas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%BF%A6/
 - title: Jueces 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/17/
   type: bible
+  zh:
+    title: 士师记 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/17/
 - title: Jueces 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/18/
   type: bible
+  zh:
+    title: 士师记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/18/
 not_claimed:
 - 'Que actuara contra Jehová a sabiendas: Perspicacia dice que quería honrarlo, aunque violó la prohibición de las imágenes
   y pasó por alto el tabernáculo.'
@@ -44,5 +55,17 @@ relations:
   reason: 'Jue 17:1, 8 y 18:2, 13: su casa estaba en la región montañosa de Efraín.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士17:1、8和18:2、13：他的家在以法莲山地。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 士师时代以法莲山地的弥迦；不是摩利设的先知，也不是《洞悉圣经》其他的弥迦。
+  name: 弥迦
+  not_claimed:
+  - 他明知故犯地反对耶和华：《洞悉圣经》说他想尊崇耶和华，虽然违反了造像的禁令，也忽略了会幕。
+  reason: 《洞悉圣经》“弥迦”第1条；士17:1-13和18:2-26。
+  summary: 以法莲人，把从母亲那里拿走的银子还给了母亲。他用其中一部分银子做了一个雕像，在家里设了一个神堂，立一位利未人作祭司。但人把这一切都夺走了。
+  checked_on: '2026-11-27'
+  status: pending

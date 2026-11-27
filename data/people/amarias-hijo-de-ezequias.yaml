@@ -3,6 +3,8 @@ id: amarias-hijo-de-ezequias
 name: Amarías
 names:
 - name: Amarías
+  zh:
+    name: 亚玛利雅
 perspicacia: 1200000219#6
 disambiguation: El bisabuelo de Sofonías; Perspicacia registra otros nueve Amarías, casi todos sacerdotes o levitas.
 summary: Bisabuelo del profeta Sofonías. Su nombre significa «Jehová ha dicho». Era hijo de un Ezequías que, según Perspicacia,
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Amarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E5%88%A9%E9%9B%85/
 - title: Sofonías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Sofon%C3%ADas/1/
   type: bible
+  zh:
+    title: 西番雅书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%A5%BF%E7%95%AA%E9%9B%85%E4%B9%A6/1/
 relations:
 - type: kin
   person: ezequias-antepasado-de-sofonias
@@ -29,6 +37,8 @@ relations:
   reason: Sof 1:1 lo presenta como hijo de Ezequías.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 番1:1说他是希西家的儿子。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -41,3 +51,11 @@ distinct_from:
 - amarias-sacerdote-firmante
 - amarias-hijo-de-sefatias
 - amarias-sacerdote-de-zorobabel
+
+zh:
+  disambiguation: 西番雅的曾祖父；《洞悉圣经》还记载了另外九位亚玛利雅，几乎都是祭司或利未人。
+  name: 亚玛利雅
+  reason: 《洞悉圣经》“亚玛利雅”第6条；番1:1。
+  summary: 先知西番雅的曾祖父。他的名字意思是“耶和华已经说了”。他是一位希西家的儿子，按《洞悉圣经》的说法，那位希西家很可能就是犹大王。
+  checked_on: '2026-11-27'
+  status: pending

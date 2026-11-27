@@ -3,6 +3,8 @@ id: haniel-hijo-de-efod
 name: Haniel
 names:
 - name: Haniel
+  zh:
+    name: 哈聂
 perspicacia: 1200001863#1
 disambiguation: Haniel hijo de Efod, el jefe de Manasés; no Haniel hijo de Ulá, cabeza de una casa de Aser.
 summary: Jefe de la tribu de Manasés, hijo de Efod y descendiente de José. Jehová lo eligió para ayudar a repartir entre nueve
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Haniel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Haniel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“汉尼业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B1%89%E5%B0%BC%E4%B8%9A/
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: 民数记 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/
 relations:
 - type: kin
   person: efod
@@ -29,6 +37,8 @@ relations:
   reason: Nú 34:23 lo llama hijo de Efod.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民34:23称他为以弗的儿子。
 - type: kin
   person: manases-hijo-de-jose
   word: ancestor
@@ -38,6 +48,8 @@ relations:
   reason: 'Nú 34:23: era el jefe de la tribu de Manasés.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民34:23：他是玛拿西支派的首领。
 - type: kin
   person: jose-hijo-de-jacob
   word: ancestor
@@ -47,7 +59,17 @@ relations:
   reason: 'Nú 34:23: su tribu era de los hijos de José.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民34:23：他的支派属于约瑟的儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - haniel-hijo-de-ula
+
+zh:
+  disambiguation: 以弗的儿子哈聂，玛拿西的首领；不是乌拉的儿子哈聂（亚设一个家族的首领）。
+  name: 哈聂
+  reason: 《洞悉圣经》“哈聂”第1条；民34:23。
+  summary: 玛拿西支派的首领，以弗的儿子，约瑟的后代。耶和华选他帮助把约旦河西的地分给九个半支派。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1037 y 998 a.e.c. (tiempo narrativo: durante el reinado de Salomón)'
+  zh:
+    text: '公元前1037年至公元前998年之间（叙事时间：所罗门统治期间）'
 narrative_order:
   series: 1-reyes
   order: 10022
@@ -34,8 +36,21 @@ links:
 - title: 'Perspicacia: «Tarsis»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tarsis/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“他施”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E6%96%BD/'
 - title: 1 Reyes 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/10/
   type: bible
+  zh:
+    title: '列王纪上 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/10/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '他施船队给所罗门带来财富'
+  summary: '所罗门他施的船队与希兰的船队一起航行。每三年回来一次，带来金、银、象牙，还有猴子和孔雀。'
+  reason: '《洞悉圣经》“他施”第4条，“与所罗门的贸易往来”一节，和“希兰”第1条：根据代下9:21，这些船是去往地中海西部的他施的。没有给出年份。所罗门和希兰都没有乘这些船。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: guemarias-hijo-de-hilquias
 name: Guemarías
 names:
 - name: Guemarías
+  zh:
+    name: 基玛利雅
 perspicacia: 1200001645#2
 disambiguation: El hijo de Hilquías enviado a Babilonia; no Guemarías hijo de Safán, el príncipe de Jer 36 (Perspicacia, núm.
   1).
@@ -14,6 +16,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 617 y 614 a.e.c. (tiempo narrativo: al principio del reinado de Sedequías, quizá en su cuarto año)'
+  zh:
+    text: 公元前617至614年（叙事时间：西底家统治初期，可能在他第四年）
 summary: Hijo de Hilquías. Fue con Elasá a Babilonia como enviado de Sedequías ante Nabucodonosor y llevó la carta de Jeremías
   a los desterrados de 617 a.e.c.
 reason: Perspicacia «Guemarías», núm. 2; Jer 29:1-3. El texto no dice qué Hilquías era su padre. «Sedequías», núm. 4, y «Seraya»,
@@ -29,9 +33,15 @@ links:
 - title: 'Perspicacia: «Guemarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guemar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基玛利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%8E%9B%E5%88%A9%E9%9B%85/
 - title: Jeremías 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/29/
   type: bible
+  zh:
+    title: 耶利米书 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/29/
 relations:
 - type: accompanies
   person: elasa
@@ -44,6 +54,8 @@ relations:
     type: narrative
     chronology: tnm
     text: 'entre 617 y 614 a.e.c. (tiempo narrativo: al principio del reinado de Sedequías, quizá en su cuarto año)'
+    zh:
+      text: 公元前617至614年（叙事时间：西底家统治初期，可能在他第四年）
   inferred: false
   sources:
   - jeremias-29
@@ -53,6 +65,8 @@ relations:
   reason: 'Jer 29:3: el rey envía a los dos juntos a Babilonia y la carta va en sus manos.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶29:3：王派他们两人一起去巴比伦，信就交在他们手里。
 - type: kin
   person: hilquias-padre-de-guemarias
   word: father
@@ -64,6 +78,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶29:3称他为希勒家的儿子基玛利雅；《洞悉圣经》“希勒家”第6条。
 - type: tie
   person: sedequias
   word: master
@@ -74,19 +90,35 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶29:3：西底家王派他去巴比伦见尼布甲尼撒。
 history:
 - date: '2026-10-12'
   change: 'Fecha estrechada de 617-609 a 617-614: Perspicacia «Sedequías», núm. 4, pone el envío de Elasá y Guemarías al principio
     del reinado, quizá en su cuarto año (614, «Seraya», núm. 5).'
   source: it-sedequias
+  zh:
+    change: 日期由公元前617-609年收窄为公元前617-614年：《洞悉圣经》“西底家”第4条把以利沙萨和基玛利雅的出使定在统治初期，可能在第四年（公元前614年，“西莱雅”第5条）。
 - date: '2026-10-12'
   change: La razón cita ahora Perspicacia «Sedequías», núm. 4, y «Seraya», núm. 5, que acotan el envío a 617-614, en lugar
     del último sitio.
   source: it-sedequias
+  zh:
+    change: 出处现在引用《洞悉圣经》“西底家”第4条和“西莱雅”第5条，这两条把出使时间限定在公元前617-614年，取代了原来的出处。
 - date: '2026-10-12'
   change: La relación accompanies con Elasá toma la fecha 617-614 del viaje.
   source: it-sedequias
+  zh:
+    change: 和以利沙萨一起的 accompanies 关系采用出使的日期公元前617-614年。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - guemarias-hijo-de-safan
+
+zh:
+  disambiguation: 希勒家的儿子、被派往巴比伦的基玛利雅；不是沙番的儿子基玛利雅（耶36章的首领，《洞悉圣经》第1条）。
+  name: 基玛利雅
+  reason: 《洞悉圣经》“基玛利雅”第2条；耶29:1-3。经文没有说他的父亲是哪位希勒家。“西底家”第4条和“西莱雅”第5条把这次出使定在统治初期，可能在公元前614年。
+  summary: 希勒家的儿子。他和以利沙萨一起作为西底家的使者去巴比伦见尼布甲尼撒，带着耶利米写给公元前617年流亡者的信。
+  checked_on: '2026-11-27'
+  status: pending

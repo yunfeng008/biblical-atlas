@@ -3,6 +3,8 @@ id: romamti-ezer
 name: Romamti-Ézer
 names:
 - name: Romamti-Ézer
+  zh:
+    name: '罗幔提以谢'
 perspicacia: '1200003760'
 summary: Hijo de Hemán al que salió la última suerte, la 24, y con ella el último grupo de músicos del santuario.
 reason: Perspicacia «Romamti-ézer»; 1Cr 25:4, 31.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Romamti-ézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Romamti-%C3%A9zer/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“罗幔提以谢”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E5%B9%94%E6%8F%90%E4%BB%A5%E8%B0%A2/'
 relations:
 - type: kin
   person: heman-hijo-de-joel
@@ -24,5 +29,13 @@ relations:
   reason: 1Cr 25:4, 31 lo cuenta entre los hijos de Hemán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上25:4、31把他列为希幔的儿子之一。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '罗幔提以谢'
+  summary: '希幔的儿子，抽到最后一签，即第24签，连同最后一组圣所乐师。'
+  reason: '《洞悉圣经》“罗幔提以谢”；代上25:4、31。'
+  checked_on: '2026-11-27'
+  status: pending

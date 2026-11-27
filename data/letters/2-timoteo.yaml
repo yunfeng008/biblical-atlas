@@ -19,6 +19,8 @@ recipients:
   - efeso
   people:
   - timoteo
+  zh:
+    text: '提摩太，他看来仍在以弗所'
 people:
 - timoteo
 - loida
@@ -50,12 +52,16 @@ context_origin:
   sources:
   - it-timoteo-cartas
   - si-3
+  zh:
+    summary: '在罗马第二次被囚，64年7月大火和尼禄迫害之后；保罗知道自己快要死了。'
 context_destination:
   summary: En la congregación de Éfeso había peleas por palabras y debates sin sentido, y apóstatas como Himeneo y Fileto
     negaban la resurrección futura.
   sources:
   - 2-timoteo-2
   - it-timoteo-cartas
+  zh:
+    summary: '以弗所会众中有言语争吵和无意义的辩论，许米乃和腓理徒等叛道者否认将来的复活。'
 reason: La Tabla y el estudio 3 dan Roma y c. 65; en 2Ti 4:6-8 Pablo habla de su muerte cercana. Las notas de 2Ti 2:14, 2:23
   y 4:12, 19, 22 sitúan a Timoteo en Éfeso.
 sources:
@@ -72,26 +78,48 @@ links:
 - title: 'Perspicacia: «Timoteo, Cartas a»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Timoteo-Cartas-a/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提摩太前书、后书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%89%8D%E4%B9%A6%E5%90%8E%E4%B9%A6/'
 - title: 2 Timoteo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-timoteo/1/
   type: bible
+  zh:
+    title: '提摩太后书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%90%8E%E4%B9%A6/1/'
 history:
 - date: '2026-10-13'
   change: 'Destino: Éfeso. Las notas de 2Ti 2:14, 23 dicen que Pablo pide a Timoteo aconsejar a los cristianos de Éfeso, y
     la de 1:18 que conocía de cerca lo que Onesíforo hizo allí.'
+  zh:
+    change: '目的地：以弗所。提后2:14、23的注释说，保罗请提摩太劝告以弗所的基督徒；1:18的注释说他很了解阿尼西弗在那里所做的。'
   source: 2-timoteo-2
 - date: '2026-10-13'
   change: El contexto del destino decía que la fuente no lo da; las notas de 2Ti 2:14, 18, 23 hablan de la situación en Éfeso.
+  zh:
+    change: '目的地背景曾说资料没有给出；提后2:14、18、23的注释讲的是以弗所的情况。'
   source: 2-timoteo-2
 - date: '2026-10-13'
   change: La nota decía que el destino no se indicaba; ahora lo da Éfeso, por las notas de 2Ti 2:14, 23.
+  zh:
+    change: '注释曾说没有指明目的地；现在按提后2:14、23的注释定为以弗所。'
   source: 2-timoteo-2
 - date: '2026-10-13'
   change: La razón nombra las notas de 2Ti 2:14, 23, que dan el destino.
+  zh:
+    change: '原因提到了提后2:14、23的注释，它们给出了目的地。'
   source: 2-timoteo-2
 - date: '2026-10-13'
   change: La razón suma las notas de 2Ti 4:12, 19 y 22, que también ponen a Timoteo en Éfeso.
+  zh:
+    change: '原因补充了提后4:12、19和22的注释，它们也说提摩太在以弗所。'
   source: 2-timoteo-4
 checked_on: '2026-10-13'
 status: verified
 note: Destino según las notas de estudio de 2Ti 2:14 y 2:23, que dirigen el consejo a los cristianos de Éfeso.
+zh:
+  book: '提摩太后书'
+  reason: '圣经卷目和研究3给出罗马和约65年；提后4:6–8保罗谈到自己的死近了。提后2:14、2:23和4:12、19、22的注释说提摩太在以弗所。'
+  note: '目的地按提后2:14和2:23的注释，劝告是针对以弗所基督徒的。'
+  checked_on: '2026-11-25'
+  status: pending

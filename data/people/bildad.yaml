@@ -3,6 +3,8 @@ id: bildad
 name: Bildad
 names:
 - name: Bildad
+  zh:
+    name: 比勒达
 perspicacia: '1200000733'
 summary: Suhita, descendiente de Súah, hijo de Abrahán. Fue con Elifaz y Zofar a consolar a Job y habló en segundo lugar en
   cada ronda del debate.
@@ -20,15 +22,27 @@ links:
 - title: 'Perspicacia: «Bildad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bildad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比勒达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%8B%92%E8%BE%BE/
 - title: Job 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/2/
   type: bible
+  zh:
+    title: 约伯记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/2/
 - title: 'Perspicacia: «Suhita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Suhita/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“书亚人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%A6%E4%BA%9A%E4%BA%BA/
 - title: Job 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/42/
   type: bible
+  zh:
+    title: 约伯记 42（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/42/
 relations:
 - type: accompanies
   person: elifaz-el-temanita
@@ -39,6 +53,8 @@ relations:
   reason: 'Job 2:11: los tres se pusieron de acuerdo para ir juntos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 伯2:11：三人约好一起去。
 - type: kin
   person: suah
   word: ancestor
@@ -52,6 +68,8 @@ relations:
   reason: Job 2:11 lo llama suhita; Perspicacia «Bildad» y «Súah» lo hacen descendiente de Súah.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 伯2:11称他为书亚人；《洞悉圣经》“比勒达”和“书亚”说他是书亚的后代。
 - type: tie
   person: job
   word: friend
@@ -69,5 +87,14 @@ relations:
   reason: 'Job 2:11: uno de los tres amigos que fueron a consolarlo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 伯2:11：去安慰约伯的三个朋友之一。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 比勒达
+  reason: 《洞悉圣经》“比勒达”；伯2:11。
+  summary: 书亚人，亚伯拉罕的儿子书亚的后代。他和以利法、琐法一起去安慰约伯，每轮辩论中第二个发言。
+  checked_on: '2026-11-27'
+  status: pending

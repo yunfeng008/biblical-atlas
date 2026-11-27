@@ -3,8 +3,13 @@ id: efrain
 name: Efraín
 names:
 - name: Efraín
+  zh:
+    name: '以法莲'
 - name: Efrén
   note: Se suele identificar con la ciudad que Abías tomó a Jeroboam (2Cr 13:19).
+  zh:
+    name: '以弗仑'
+    note: '一般认为就是亚比雅从耶罗波安手里夺取的城（代下13:19）。'
 type: city
 lat: null
 lon: null
@@ -26,6 +31,9 @@ candidates:
   reason: La nota de Jn 11:54 lo da como la ubicación más probable. Punto de OpenBible.
   coord_source: openbible:ad14500
   coord_url: https://www.openbible.info/geo/ancient/ad14500/ephraim-2
+  zh:
+    name: '埃特泰伊巴，在伯特利东北偏东约6公里'
+    reason: '约11:54的学习注释认为这是最可能的位置。OpenBible 的点。'
 summary: Ciudad cercana al desierto adonde Jesús se retiró con sus discípulos cuando los líderes judíos decidieron
   matarlo, poco después de resucitar a Lázaro.
 reason: La nota de Jn 11:54 y Perspicacia «Efraín», apartado 3.
@@ -37,9 +45,22 @@ links:
 - title: 'Perspicacia: «Efraín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Efra%C3%ADn/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以法莲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%B3%95%E8%8E%B2/'
 - title: Juan 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/11/
   type: bible
+  zh:
+    title: '约翰福音 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/11/'
 search: Efraín
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '以法莲'
+  summary: '靠近旷野的城市，耶稣在拉撒路复活后不久、犹太领袖决定杀他时，和门徒退到那里。'
+  reason: '约11:54的学习注释和《洞悉圣经》“以法莲”第3部分。'
+  search: '以法莲'
+  checked_on: '2026-11-25'
+  status: pending

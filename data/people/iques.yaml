@@ -3,6 +3,8 @@ id: iques
 name: Iqués
 names:
 - name: Iqués
+  zh:
+    name: 以吉
 perspicacia: '1200002144'
 summary: Hombre de Tecoa, padre de Irá, uno de los treinta guerreros de David.
 reason: Perspicacia «Iqués»; 2Sa 23:26.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Iqués»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Iqu%C3%A9s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“益吉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%8A%E5%90%89/
 relations:
 - type: lived_in
   place: tecoa
@@ -27,5 +32,14 @@ relations:
   reason: '2Sa 23:26: Iqués el tecoíta; Perspicacia «Iqués».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:26：提哥亚人以吉；《洞悉圣经》“以吉”。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以吉
+  reason: 《洞悉圣经》“以吉”；撒下23:26。
+  summary: 提哥亚人，是以拉的父亲；以拉是大卫三十勇士之一。
+  checked_on: '2026-11-27'
+  status: pending

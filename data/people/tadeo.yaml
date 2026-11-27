@@ -3,10 +3,18 @@ id: tadeo
 name: Tadeo
 names:
 - name: Tadeo
+  zh:
+    name: '达太'
 - name: Judas, hijo de Santiago
   note: Así lo llaman Lu 6:16 y Hch 1:13.
+  zh:
+    name: '雅各的儿子犹大'
+    note: '路6:16和徒1:13这样称呼他。'
 - name: Judas
   note: Así lo llama Jn 14:22, que lo distingue del Iscariote.
+  zh:
+    name: '犹大'
+    note: '约14:22这样称呼他，并把他和加略人犹大区分开。'
 disambiguation: El apóstol Judas hijo de Santiago, «no el Iscariote» (Jn 14:22); tampoco es ninguno de los demás Judas que
   numera Perspicacia.
 distinct_from:
@@ -38,6 +46,8 @@ relations:
   reason: Mt 10:3.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太10:3。'
 - type: kin
   person: santiago-padre-de-tadeo
   word: father
@@ -51,18 +61,35 @@ relations:
     la Peshitta siriaca, entiende «hijo».'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路6:16称他为雅各的儿子犹大。《洞悉圣经》“犹大”第3条：希腊文没有标明亲等，新世界译本和叙利亚语《别西大》译本一样，理解为“儿子”。'
 links:
 - title: 'Perspicacia: «Judas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Judas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7/'
 - title: Lucas 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/6/
   type: bible
+  zh:
+    title: '路加福音 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/6/'
 perspicacia: 1200002541#3
 history:
 - date: '2026-09-29'
   change: La relación con Jesús decía «apóstol de», que con la regla «Y es el R de X» se lee al revés; pasa a «maestro», como
     pide la tabla de relaciones (Mt 10:2-4).
   source: mateo-10
+  zh:
+    change: '和耶稣的关系原来写的是“使徒”，按“甲是乙的某某”这个读法会读反；改成“老师”，按关系表的要求（太10:2–4）。'
 checked_on: '2026-10-01'
 status: verified
+zh:
+  name: '达太'
+  disambiguation: '使徒犹大，雅各的儿子，“不是加略人犹大”（约14:22）；也不是《洞悉圣经》列举的其他犹大。'
+  summary: '使徒，路加称他为雅各的儿子犹大，约翰称他为“犹大，不是加略人犹大”。“达太”这个名字也许是为了把他和另一位名叫犹大的使徒区分开。'
+  reason: '《洞悉圣经》“犹大”（第3条）和“达太”比较了四份使徒名单（太10、可3、路6和徒1）。'
+  checked_on: '2026-11-25'
+  status: pending

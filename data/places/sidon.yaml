@@ -3,11 +3,19 @@ id: sidon
 name: Sidón
 names:
 - name: Sidón
+  zh:
+    name: '西顿'
 - name: Saida
   modern: true
   note: Nombre actual de la ciudad.
+  zh:
+    name: '赛达'
+    note: '该城市现在的名字。'
 - name: Sidón la Grande
   note: Así la llama Jos 11:8.
+  zh:
+    name: '大西顿'
+    note: '书11:8这样称呼它。'
 type: port
 lat: 33.56099
 lon: 35.37194
@@ -42,16 +50,32 @@ links:
 - title: 'Perspicacia: «Sidón, sidonios»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sid%C3%B3n-sidonios/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西顿、西顿人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E9%A1%BF%E8%A5%BF%E9%A1%BF%E4%BA%BA/'
 - title: Hechos 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/27/
   type: bible
+  zh:
+    title: '使徒行传 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/27/'
 history:
 - date: '2026-09-29'
   change: El resumen solo hablaba de Pablo; ahora recoge también el paso de Jesús por su distrito (Mr 7:24-31), que Perspicacia
     «Sidón, sidonios» cuenta.
   source: marcos-7
+  zh:
+    change: '摘要原来只讲保罗；现在也收录了耶稣经过它的地区（可7:24-31），《洞悉圣经》“西顿、西顿人”讲了这件事。'
 - date: '2026-09-29'
   change: La razón cita ahora el pasaje de Marcos que añade el resumen.
   source: marcos-7
+  zh:
+    change: '理由现在引用马可福音那段经文，支撑摘要新增的内容。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '西顿'
+  summary: '古老的腓尼基港口城市。耶稣经过它的地区，治好了腓尼基妇人的女儿；后来，犹流让保罗在那里看望朋友。'
+  reason: '《洞悉圣经》“西顿、西顿人”关于公元1世纪的部分，描述此地和耶稣的经过（可7:24-31）；保罗见徒27:3。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

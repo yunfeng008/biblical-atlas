@@ -4,6 +4,9 @@ name: Guilgal
 names:
 - name: Guilgal
   note: El nombre significa «rodadura» (Perspicacia). Perspicacia no asegura que sea el de cerca de Betel.
+  zh:
+    name: '吉甲'
+    note: '这个名字的意思是“滚动”（《洞悉圣经》）。《洞悉圣经》不确定它是不是伯特利附近的那个吉甲。'
 type: city
 lat: null
 lon: null
@@ -25,6 +28,10 @@ candidates:
   coord_url: https://www.openbible.info/geo/ancient/a84a509/gilgal-4
   note: 'Ficha «Gilgal 4» de OpenBible, la de Dt 11:30: primera resolución de su segunda identificación, la que la da como Gilgal
     2, en Jiljilya, unos 11 km al norte de Betel.'
+  zh:
+    name: '吉尔吉利亚，就是伯特利附近的吉甲'
+    reason: '《洞悉圣经》“吉甲”第2条：申11:30的吉甲可能是这个，也可能是另一个。'
+    note: 'OpenBible“吉甲4”条目，就是申11:30那个：它的第二个认定的第一个结果，说它是吉甲2，在吉尔吉利亚，在伯特利以北约11公里。'
 summary: Lugar que Dt 11:30 usa para situar los montes Guerizim y Ebal, al oeste del Jordán. Perspicacia ve posible que sea
   el Guilgal de cerca de Betel, sin asegurarlo.
 reason: Perspicacia «Guilgal», núm. 2, párr. 1; Dt 11:30. OpenBible le da ficha propia («Gilgal 4») con varias identificaciones.
@@ -36,8 +43,20 @@ links:
 - title: 'Perspicacia: «Guilgal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guilgal/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“吉甲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%89%E7%94%B2/'
 - title: Deuteronomio 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/11/
   type: bible
+  zh:
+    title: '申命记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/11/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '吉甲'
+  summary: '申11:30用来定位基利心山和以巴路山的地方，在约旦河西。《洞悉圣经》认为它可能是伯特利附近的那个吉甲，但不确定。'
+  reason: '《洞悉圣经》“吉甲”第2条第1段；申11:30。OpenBible 给它单独的条目（“吉甲4”），有好几种认定。'
+  checked_on: '2026-11-25'
+  status: pending

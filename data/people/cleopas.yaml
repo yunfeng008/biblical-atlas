@@ -3,6 +3,8 @@ id: cleopas
 name: Cleopas
 names:
 - name: Cleopas
+  zh:
+    name: '革流巴'
 disambiguation: Nombre griego distinto de Clopas (Jn 19:25), el esposo de una de las Marías.
 summary: Discípulo que iba a Emaús con otro el día en que Jesús resucitó. Jesús caminó con ellos sin que lo reconocieran,
   y los dos volvieron enseguida a Jerusalén a contarlo.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Cleopas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cleopas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“革流巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%A9%E6%B5%81%E5%B7%B4/'
 - title: Lucas 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/24/
   type: bible
+  zh:
+    title: '路加福音 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/24/'
 search: Cleopas
 perspicacia: '1200000992'
 checked_on: '2026-09-29'
@@ -30,5 +38,15 @@ relations:
   reason: 'Lu 24:13, 18: es uno de los dos discípulos que iban a Emaús.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路24:13、18：他是去以马忤斯的两个门徒之一。'
 distinct_from:
 - clopas
+zh:
+  name: '革流巴'
+  disambiguation: '希腊名字，和革罗罢（约19:25）不同，后者是一位马利亚的丈夫。'
+  summary: '耶稣复活那天和另一个门徒一起去以马忤斯的门徒。耶稣和他们同行，他们却没有认出他，两人随即返回耶路撒冷，把这事告诉别人。'
+  reason: '《洞悉圣经》“革流巴”（第2段）和路24:13-35。'
+  search: '革流巴'
+  checked_on: '2026-11-25'
+  status: pending

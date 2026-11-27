@@ -3,6 +3,8 @@ id: ido-hijo-de-joa
 name: Idó
 names:
 - name: Idó
+  zh:
+    name: 易多
 perspicacia: 1200002135#1
 disambiguation: Idó hijo de Joá (1Cr 6:21); no es ninguno de los otros Idó que numera Perspicacia «Idó».
 distinct_from:
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Idó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Id%C3%B3/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊多”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%A4%9A/
 relations:
 - type: kin
   person: joa-hijo-de-zima
@@ -31,5 +36,15 @@ relations:
   reason: '1Cr 6:21: «su hijo Idó», tras Joá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:21：“他的儿子易多”，在约亚之后。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 约亚的儿子易多（代上6:21）；不是《洞悉圣经》“易多”编号的其他易多。
+  name: 易多
+  reason: 《洞悉圣经》“易多”第1条；代上6:21。
+  summary: 革顺的利未人，是约亚的儿子、谢拉的父亲。
+  checked_on: '2026-11-27'
+  status: pending

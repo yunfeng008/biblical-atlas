@@ -38,10 +38,22 @@ history:
 - date: '2026-09-29'
   change: El resumen decía que lo criaba la hija del faraón; Éx 2:7-10 dice que lo crió su madre, pagada por ella, antes de
     ser adoptado.
+  zh:
+    change: '摘要原来写法老女儿抚养他；出2:7-10说抚养他的是他母亲，法老的女儿付钱给她，后来才收养他。'
   source: exodo-2
 - date: '2026-09-29'
   change: Hch 7:23 cuenta la visita de Moisés a sus hermanos a los 40 años y pasa a su suceso; se añade Heb 11:23, que habla
     de sus padres escondiéndolo.
+  zh:
+    change: '徒7:23讲摩西40岁时探望弟兄的事，移到他的事件；加上来11:23，讲他父母把他藏起来。'
   source: exodo-2
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西出生'
+  summary: '摩西出生时，法老正下令把希伯来男婴丢进尼罗河。母亲把他藏了三个月，放在河边的篮子里。法老的女儿收养了他，但抚养他的是他亲生母亲。'
+  reason: '研究3的图表把他的出生定在公元前1593年，把他逃往米甸定在公元前1553年，当时他40岁。'
+  search: '摩西出生'
+  checked_on: '2026-11-25'
+  status: pending

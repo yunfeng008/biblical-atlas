@@ -3,6 +3,8 @@ id: josias-hijo-de-sofonias
 name: Josías (hijo de Sofonías)
 names:
 - name: Josías
+  zh:
+    name: 约西亚
 perspicacia: 1200002525#2
 disambiguation: El hijo de Sofonías que vivía en Jerusalén después del destierro; no el rey Josías de Judá, hijo de Amón.
 distinct_from:
@@ -15,6 +17,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 519 y 518 a.e.c. (tiempo narrativo: tras las visiones del 24 de sebat de 519)'
+  zh:
+    text: 公元前519–518年之间（叙事时间：公元前519年细罢月二十四日的异象之后）
 summary: Hijo de Sofonías que vivía en Jerusalén tras el destierro. Zacarías tenía que entrar en su casa con los que llegaban
   de Babilonia. Perspicacia lo da como probablemente el mismo Hen.
 reason: Perspicacia «Josías», núm. 2; Zac 6:10.
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Josías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jos%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约西亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E8%A5%BF%E4%BA%9A/
 - title: Zacarías 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Zacar%C3%ADas/6/
   type: bible
+  zh:
+    title: 撒迦利亚书 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/6/
 relations:
 - type: kin
   person: sofonias-padre-de-josias
@@ -39,6 +49,8 @@ relations:
   reason: Zac 6:10 lo llama Josías hijo de Sofonías.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 亚6:10称他为西番雅的儿子约西亚。
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -48,5 +60,15 @@ relations:
   reason: 'Perspicacia «Josías», núm. 2: residía en Jerusalén después del exilio. Zac 6:10 solo nombra su casa.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约西亚”第2条：被掳归回后他住在耶路撒冷。亚6:10只提到他的家。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 约西亚
+  disambiguation: 西番雅的儿子约西亚，被掳归回后住在耶路撒冷；不是犹大王约西亚，亚们的儿子。
+  summary: 西番雅的儿子，被掳归回后住在耶路撒冷。撒迦利亚要和从巴比伦来的人一起进他的家。《洞悉圣经》认为他很可能就是亨。
+  reason: 《洞悉圣经》“约西亚”第2条；亚6:10。
+  checked_on: '2026-11-27'
+  status: pending

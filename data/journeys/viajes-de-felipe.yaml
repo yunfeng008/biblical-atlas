@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+  zh:
+    text: '公元33–36年之间（叙事时间：司提反死后、探望哥尼流之前）'
 companions: []
 summary: Dispersado tras la muerte de Esteban, Felipe predica en la ciudad de Samaria. Un ángel lo manda al camino de Jerusalén
   a Gaza, donde bautiza a un funcionario etíope; después predica desde Asdod hasta Cesarea.
@@ -39,6 +41,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 33 y 34 e.c. (tiempo narrativo: después de Pentecostés y antes de la conversión de Saulo)'
+    zh:
+      text: '公元33–34年之间（叙事时间：五旬节之后、扫罗归信之前）'
   note: La persecución dispersa a todos salvo a los apóstoles.
   reason: 'Hch 8:1, 4: tras la muerte de Esteban los discípulos se dispersan desde Jerusalén. Fecha del suceso muerte-de-esteban.'
   sources:
@@ -46,6 +50,9 @@ stops:
   - bt-7
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '逼迫把除了使徒以外的人都分散了。'
+    reason: '徒8:1、4：司提反死后，门徒从耶路撒冷分散出去。日期见“司提反殉道”事件。'
 - order: 2
   place: samaria
   reference: Hch 8:5-13
@@ -57,6 +64,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+    zh:
+      text: '公元33–36年之间（叙事时间：司提反死后、探望哥尼流之前）'
   note: La nota de estudio la llama la ciudad principal del distrito.
   reason: 'Hch 8:5: Felipe baja a la ciudad de Samaria y predica. Fecha del suceso felipe-predica-en-samaria.'
   sources:
@@ -65,6 +74,9 @@ stops:
   - it-samaria
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '学习注释称之为那一带的主要城市。'
+    reason: '徒8:5：腓利下到撒马利亚的城里传道。日期见“腓利在撒马利亚传道”事件。'
 - order: 3
   place: gaza
   reference: Hch 8:26-39
@@ -76,6 +88,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+    zh:
+      text: '公元33–36年之间（叙事时间：司提反死后、探望哥尼流之前）'
   note: El encuentro es en el camino de Jerusalén a Gaza, por el desierto, no en la ciudad.
   reason: Hch 8:26 lo manda al camino que baja a Gaza. El punto de la ciudad solo marca la dirección. Fecha del suceso felipe-y-el-funcionario-etiope.
   sources:
@@ -84,6 +98,9 @@ stops:
   - it-gaza
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '相遇发生在从耶路撒冷去迦萨的路上，在旷野里，不是在城里。'
+    reason: '徒8:26派他到下迦萨去的路上去。迦萨那个点只标明方向。日期见“腓利与埃塞俄比亚官员”事件。'
 - order: 4
   place: asdod
   reference: Hch 8:40
@@ -95,6 +112,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+    zh:
+      text: '公元33–36年之间（叙事时间：司提反死后、探望哥尼流之前）'
   note: En el siglo I se llamaba Azoto.
   reason: 'Hch 8:40: Felipe aparece en Asdod y predica por las ciudades del camino. Fecha del suceso felipe-de-asdod-a-cesarea.'
   sources:
@@ -102,6 +121,9 @@ stops:
   - it-asdod
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在公元1世纪，那里叫亚锁都。'
+    reason: '徒8:40：腓利出现在亚锁都，在沿途的各城传道。日期见“腓利从亚锁都到该撒利亚”事件。'
 - order: 5
   place: cesarea
   reference: Hch 8:40; 21:8
@@ -113,6 +135,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+    zh:
+      text: '公元33–36年之间（叙事时间：司提反死后、探望哥尼流之前）'
   note: Perspicacia «Felipe» lo sitúa allí unos veinte años después, con sus cuatro hijas.
   reason: Hch 8:40 lo hace llegar a Cesarea, y Hch 21:8 lo encuentra viviendo allí. Fecha del suceso felipe-de-asdod-a-cesarea.
   sources:
@@ -122,3 +146,12 @@ stops:
   - it-cesarea
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '《洞悉圣经》“腓利”说约二十年后他还在那里，和四个女儿在一起。'
+    reason: '徒8:40让他到达该撒利亚，徒21:8发现他住在那里。日期见“腓利从亚锁都到该撒利亚”事件。'
+zh:
+  name: '腓利从撒马利亚到该撒利亚'
+  summary: '司提反死后分散出来，腓利在撒马利亚城传道。一位天使派他到从耶路撒冷去迦萨的路上，他在那里给一位埃塞俄比亚官员施浸；后来他从亚锁都一路传道到该撒利亚。'
+  reason: '徒8章按顺序给出各站，徒21:8发现他还住在该撒利亚。日期见“司提反殉道”“腓利在撒马利亚传道”“腓利与埃塞俄比亚官员”和“腓利从亚锁都到该撒利亚”事件，都在“彼得向哥尼流传道”之前。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: hosa
 name: Hosá
 names:
 - name: Hosá
+  zh:
+    name: 何萨
 perspicacia: '1200002085#1'
 summary: Portero levita merarita de la tienda donde David puso el Arca. Él y sus hijos guardaron después la puerta Saléket,
   al oeste del santuario.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Hosá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hos%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E8%90%A8/
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -28,3 +33,12 @@ relations:
   reason: '1Cr 26:10: Hosá era de los hijos de Merarí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:10：何萨是米拉利的子孙。
+
+zh:
+  name: 何萨
+  reason: 《洞悉圣经》“何萨”第1条，是该条目唯一的人物；代上16:37、38；26:10-19。
+  summary: 米拉利的利未守门人，在大卫安放约柜的帐幕服侍。他和儿子们后来守卫圣所西边的沙利基门。
+  checked_on: '2026-11-27'
+  status: pending

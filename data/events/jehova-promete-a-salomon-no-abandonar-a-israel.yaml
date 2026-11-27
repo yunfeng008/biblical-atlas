@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1034 y 1027 a.e.c. (tiempo narrativo: durante la construcción del templo)'
+  zh:
+    text: '公元前1034年至公元前1027年之间（叙事时间：建造圣殿期间）'
 narrative_order:
   series: 1-reyes
   order: 6011
@@ -30,5 +32,15 @@ links:
 - title: 1 Reyes 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/6/
   type: bible
+  zh:
+    title: '列王纪上 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/6/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '耶和华应许所罗门不离弃以色列'
+  summary: '工程进行的时候，耶和华吩咐人告诉所罗门，如果他遵守耶和华的律法，耶和华就会履行对大卫的应许，住在以色列人当中，不离弃他的百姓。'
+  reason: '王上6:11-13把这事放在“那时候”，在工程期间，工程从公元前1034年到公元前1027年（研究3）。经文没有说他在哪里、怎么收到这个信息，所以没有指明地点。'
+  checked_on: '2026-11-25'
+  status: pending

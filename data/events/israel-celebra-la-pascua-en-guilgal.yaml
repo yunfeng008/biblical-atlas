@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元前1473年尼散月14日'
 narrative_order:
   series: numeros
   order: 205010
@@ -33,9 +35,23 @@ links:
 - title: Josué 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/5/
   type: bible
+  zh:
+    title: '约书亚记 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/5/'
 - title: 'Perspicacia: «Pascua»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pascua/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“逾越节”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%80%BE%E8%B6%8A%E8%8A%82/'
 search: Pascua Guilgal Josué 1473
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人在吉甲守逾越节'
+  summary: '以色列人已经受了割礼，在吉甲的营地里，14日傍晚守逾越节。第二天，他们第一次吃了那地的无酵饼和烤熟的谷物。'
+  reason: '书5:10给出14日，是第一个月，他们在那天到达吉甲。《洞悉圣经》“逾越节”把这次逾越节算在有记载的逾越节当中：在吉甲，公元前1473年，在给男子行割礼之后。'
+  search: '逾越节 吉甲 约书亚 1473'
+  checked_on: '2026-11-25'
+  status: pending

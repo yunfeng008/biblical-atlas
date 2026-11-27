@@ -3,6 +3,8 @@ id: zanoah-de-la-region-montanosa
 name: Zanóah
 names:
 - name: Zanóah
+  zh:
+    name: '撒挪亚'
 type: city
 lat: 31.45015
 lon: 35.053525
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Zanóah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zan%C3%B3ah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒挪亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E6%8C%AA%E4%BA%9A/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '撒挪亚'
+  summary: '犹大山区的一座城；看来就是代上4:18的撒挪亚。有人带着疑问把它放在贝特阿姆拉废墟，在希伯仑南西南约10公里。'
+  reason: '《洞悉圣经》“撒挪亚”第2条；书15:56。不是示非拉的撒挪亚。OpenBible：只取这个点。'
+  coord_note: '贝特阿姆拉废墟，OpenBible 的第一个认定，《洞悉圣经》只作为暂定的说法。'
+  checked_on: '2026-11-25'
+  status: pending

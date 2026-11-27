@@ -3,6 +3,8 @@ id: zalmon-de-basan
 name: Zalmón
 names:
 - name: Zalmón
+  zh:
+    name: '撒们'
 type: mountain
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   note: 'Centro: punto que OpenBible da a Zalmón, en el macizo de Jebel Druze. Radio nuestro.'
   coord_source: openbible:a93ed69
   coord_url: https://www.openbible.info/geo/ancient/a93ed69/zalmon
+  zh:
+    name: '豪兰山的主峰（德鲁兹山）'
+    reason: '《洞悉圣经》把它放在约旦河东的巴珊，带着“也许”指向豪兰山的最高峰。'
+    note: '中心：OpenBible 给撒们的点，在德鲁兹山山体。半径是我们定的。'
 summary: Cumbre alta de Basán, al este del Jordán. Sl 68:14 dice que allí nevó cuando Dios dispersó a los reyes. Tal vez sea
   el pico mayor del monte Haurán.
 reason: 'Perspicacia «Zalmón», núm. 3, y «Basán», párr. 4; Sl 68:14, 15. No es el monte Zalmón cercano a Siquem (núm. 2). OpenBible:
@@ -38,8 +44,20 @@ links:
 - title: 'Perspicacia: «Zalmón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zalm%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒们”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E4%BB%AC/'
 - title: Salmo 68 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/68/
   type: bible
+  zh:
+    title: '诗篇 68（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/68/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '撒们'
+  summary: '巴珊的高峰，在约旦河东。诗68:14说，上帝赶散列王的时候，那里下了雪。也许它是豪兰山的主峰。'
+  reason: '《洞悉圣经》“撒们”第3条和“巴珊”第4段；诗68:14、15。不是示剑附近的撒们山（第2条）。OpenBible：只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

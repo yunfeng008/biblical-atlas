@@ -5,6 +5,9 @@ names:
 - name: Jesimón
   note: La nota de 1Sa 23:19 admite traducir «el desierto». No es el Jesimón del noreste del mar Muerto (Perspicacia «Jesimón»,
     núm. 1).
+  zh:
+    name: '耶示门'
+    note: '撒上23:19的注释允许译作“旷野”。这不是死海东北的耶示门（《洞悉圣经》“耶示门”第1条）。'
 type: desert
 lat: 31.4703
 lon: 35.2228
@@ -24,11 +27,27 @@ links:
 - title: 'Perspicacia: «Jesimón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jesim%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶示曼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%A4%BA%E6%9B%BC/'
 - title: 1 Samuel 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/23/
   type: bible
+  zh:
+    title: '撒母耳记上 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/23/'
 - title: 1 Samuel 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/26/
   type: bible
+  zh:
+    title: '撒母耳记上 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/26/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '耶示门'
+  summary: '西弗附近一片干旱丘陵地区，位于玛云旷野以北。看来包括犹大旷野的一部分，在希伯仑东南。大卫曾在那里躲避扫罗。'
+  reason: '《洞悉圣经》“耶示门”，第2条；撒上23:19、24。OpenBible：仅取该点。'
+  coord_note: 'OpenBible中该地区的代表点；与哈基拉的代表点相同。'
+  checked_on: '2026-11-27'
+  status: pending

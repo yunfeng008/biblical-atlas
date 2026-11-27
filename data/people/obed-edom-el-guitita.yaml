@@ -3,6 +3,8 @@ id: obed-edom-el-guitita
 name: Obed-Edom
 names:
 - name: Obed-Edom
+  zh:
+    name: 俄别以东
 perspicacia: 1200003291#1
 disambiguation: Obed-Edom el guitita (núm. 1 de Perspicacia), el de la casa donde estuvo el Arca.
 summary: Guitita en cuya casa estuvo el Arca tres meses tras la muerte de Uzá. Jehová lo bendijo a él y a su casa, y David
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Obed-edom»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Obed-edom/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄别以东”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E5%88%AB%E4%BB%A5%E4%B8%9C/
 not_claimed:
 - 'No damos por hecho que sea el músico o el portero Obed-Edom de la procesión del Arca en Crónicas: Perspicacia solo lo ve
   posible.'
@@ -33,6 +38,8 @@ relations:
   reason: 'Perspicacia «Obed-edom», núm. 1 y 2: el guitita posiblemente es el músico y portero de 1Cr 15:18, 21.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“俄别以东”第1、2条：迦特人可能就是代上15:18、21提到的乐师和守门人。
 - type: same_as
   person: obed-edom-portero
   certainty: possible
@@ -43,6 +50,8 @@ relations:
   reason: 'Perspicacia «Obed-edom», núm. 1 y 3: el guitita posiblemente es el portero del Arca de 1Cr 15:24.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“俄别以东”第1、3条：迦特人可能就是代上15:24提到的约柜守门人。
 - type: same_as
   person: obed-edom-hijo-de-jedutun
   certainty: possible
@@ -53,6 +62,18 @@ relations:
   reason: 'Perspicacia «Obed-edom»: el guitita posiblemente es el núm. 3, y este quizás es el hijo de Jedutún de 1Cr 16:38.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“俄别以东”：迦特人可能是第3条那位，而第3条那位也许就是代上16:38提到的耶杜顿的儿子。
 distinct_from:
 - obed-edom-coreita
 - obed-edom-de-tiempos-de-amasias
+
+zh:
+  disambiguation: 迦特人俄别以东（《洞悉圣经》第1条），约柜在他家停放过。
+  name: 俄别以东
+  not_claimed:
+  - 不能断定他就是历代志记载的抬约柜游行队伍中的乐师或守门人俄别以东：《洞悉圣经》只认为有可能。
+  reason: 《洞悉圣经》“俄别以东”第1条；撒下6:10-12。平行经文：代上13:13、14和15:25。
+  summary: 迦特人，乌撒死后约柜在他家停放了三个月。耶和华赐福给他和他的全家，大卫把这看作把约柜接上去的征兆。《洞悉圣经》推断他是迦特临门的利未人。
+  checked_on: '2026-11-27'
+  status: pending

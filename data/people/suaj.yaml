@@ -3,6 +3,8 @@ id: suaj
 name: Súaj
 names:
 - name: Súaj
+  zh:
+    name: 束亚
 perspicacia: '1200004253'
 summary: Aserita, el primero de los hijos de Zofá; cabeza paterna entre los 26.000 guerreros escogidos.
 reason: Perspicacia «Súaj»; 1Cr 7:30, 36, 40.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Súaj»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%BAaj/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“苏亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8B%8F%E4%BA%9A/
 relations:
 - type: kin
   person: zofa
@@ -23,5 +28,14 @@ relations:
   reason: 1Cr 7:36 lo cuenta entre los hijos de Zofá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:36把他列在琐法的儿子们当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 束亚
+  reason: 《洞悉圣经》“束亚”；代上7:30、36、40。
+  summary: 亚设人，琐法儿子中排第一，是二万六千名挑选出来的勇士中的一个族长。
+  checked_on: '2026-11-27'
+  status: pending

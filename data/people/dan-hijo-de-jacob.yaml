@@ -3,6 +3,8 @@ id: dan-hijo-de-jacob
 name: Dan
 names:
 - name: Dan
+  zh:
+    name: 但
 disambiguation: Dan hijo de Jacob; no la tribu ni la ciudad del norte que se llamó Dan.
 summary: Quinto hijo de Jacob y primogénito de Bilhá, la sierva de Raquel, que lo tuvo por suyo. Nació en Padán-aram. Cuando
   Jacob bajó a Egipto, Dan ya tenía un hijo, Husim.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Dan»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dan/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“但”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%86/
 - title: Génesis 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/30/
   type: bible
+  zh:
+    title: 创世记 30（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/30/
 relations:
 - type: kin
   person: jacob
@@ -39,6 +47,8 @@ relations:
   reason: 'Perspicacia «Dan», párr. 2: quinto hijo de Jacob, que tuvo con Bilhá (Gé 30:5, 6).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“但”第2段：雅各的第五个儿子，是和辟拉生的（创30:5、6）。
 - type: born_in
   place: haran
   inferred: true
@@ -49,6 +59,8 @@ relations:
   reason: 'Perspicacia «Dan», párr. 2: nació en Padán-aram, donde Jacob vivía junto a Harán (Gé 30:6; 35:26).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“但”第2段：出生在巴旦亚兰，雅各住在哈兰附近（创30:6；35:26）。
 - type: kin
   person: bilha
   word: mother
@@ -61,6 +73,8 @@ relations:
   reason: 'Gé 30:5, 6: hijo que Bilhá le dio a Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创30:5、6：辟拉给雅各生的儿子。
 - type: lived_in
   place: egipto
   inferred: false
@@ -69,6 +83,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: entra en Egipto con la casa de Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：和雅各一家一起进入埃及。
 - type: lived_in
   place: gosen
   inferred: false
@@ -79,6 +95,8 @@ relations:
     con su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创47:4—6、11：法老让约瑟的兄弟们住在歌珊（兰塞地），约瑟把他们和父亲安置在那里。
 - type: died_in
   place: egipto
   inferred: false
@@ -87,10 +105,22 @@ relations:
   reason: 'Éx 1:1, 6: llegó a Egipto con Jacob y allí murió, como sus hermanos y toda aquella generación.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出1:1、6：他随雅各来到埃及，在那里去世，和他的兄弟们及那一代人一样。
 perspicacia: '1200001115'
 history:
 - date: '2026-09-29'
   change: La razón de dónde nació cita Gé 30:6, donde nace, en lugar de Gé 29:4 y 31:41, que no lo nombran.
   source: genesis-30
+  zh:
+    change: 出生地的原因引用创30:6（他在那里出生），取代创29:4和31:41（那里没有提到他）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 雅各的儿子但；不是支派，也不是北方名叫但的城。
+  name: 但
+  reason: 《洞悉圣经》“但”第1条第2段；创30:5、6和46:23。
+  summary: 雅各的第五个儿子，拉结的婢女辟拉的长子，辟拉替拉结生了他。他出生在巴旦亚兰。雅各下埃及时，但已经有了一个儿子户伸。
+  checked_on: '2026-11-27'
+  status: pending

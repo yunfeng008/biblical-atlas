@@ -4,8 +4,14 @@ name: Desierto de Zin
 names:
 - name: Desierto de Zin
   note: No es el desierto de Sin, entre Elim y el Sinaí, que tiene su propia ficha.
+  zh:
+    name: 寻旷野
+    note: 不是以琳和西奈之间的汛旷野，它有自己的条目。
 - name: Zin
   note: Sin la palabra desierto, en la frontera sur de Judá; Perspicacia duda entre el desierto y un pueblo cercano.
+  zh:
+    name: 寻
+    note: 没有“旷野”两个字，在犹大南部边界上；《洞悉圣经》拿不准是指旷野还是附近的一座城。
 type: desert
 lat: 30.971
 lon: 35.325
@@ -30,17 +36,40 @@ links:
 - title: 'Perspicacia: «Zin»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zin/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“津”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%A5/
 - title: Números 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/13/
   type: bible
+  zh:
+    title: 民数记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/13/
 - title: Números 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/20/
   type: bible
+  zh:
+    title: 民数记 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/20/
 - title: Números 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/27/
   type: bible
+  zh:
+    title: 民数记 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/27/
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: 民数记 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 寻旷野
+  summary: 南边的旷野，靠近以东的西边边界，加低斯就在那里。十二个探子从那里开始，在出埃及后第二年走遍迦南。
+  reason: 《洞悉圣经》“津”第1条第1、2段；民13:21、26。OpenBible 的坐标：我们只取这个点。
+  coord_note: OpenBible 给整片旷野的代表点，它的界限不知道。
+  checked_on: '2026-11-25'
+  status: pending

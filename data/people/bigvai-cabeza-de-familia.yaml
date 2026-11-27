@@ -3,6 +3,8 @@ id: bigvai-cabeza-de-familia
 name: Bigvái
 names:
 - name: Bigvái
+  zh:
+    name: 比革瓦伊
 perspicacia: 1200000731#1
 summary: Antepasado de una familia de la que 2.056 personas según Esd 2, 2.067 según Ne 7, llegaron a Jerusalén en el grupo
   de Zorobabel (537 a.e.c.).
@@ -17,14 +19,27 @@ links:
 - title: 'Perspicacia: «Bigvai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bigvai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比革瓦伊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E9%9D%A9%E7%93%A6%E4%BC%8A/
 history:
 - date: '2026-10-14'
   change: El resumen daba como hecho la cifra de Esd 2; Ne 7 da otra. Perspicacia «Nehemías, Libro de» ve posible que las
     dos listas salgan de registros distintos.
   source: nehemias-7
+  zh:
+    change: 摘要原先把拉2的数字当作事实；尼7给出另一个数字。《洞悉圣经》“尼希米记”认为两份名单可能出自不同的记录。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - bigvai-repatriado
 - bigvai-cabeza-del-pueblo
 disambiguation: 'Bigvái núm. 1 de Perspicacia: antepasado de la familia de Esd 2:14, no el jefe del regreso de Esd 2:2.'
+
+zh:
+  disambiguation: 《洞悉圣经》第1条比革瓦伊：拉2:14家族的祖先，不是拉2:2归回的首领。
+  name: 比革瓦伊
+  reason: 《洞悉圣经》“比革瓦伊”第1条；拉2:14。
+  summary: 一个家族的祖先；按拉2有2056人、按尼7有2067人，在所罗巴伯的队伍中到了耶路撒冷（公元前537年）。
+  checked_on: '2026-11-27'
+  status: pending

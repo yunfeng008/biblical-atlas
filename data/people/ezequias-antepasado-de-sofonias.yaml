@@ -3,6 +3,8 @@ id: ezequias-antepasado-de-sofonias
 name: Ezequías
 names:
 - name: Ezequías
+  zh:
+    name: 希西家
 perspicacia: 1200002011#2
 disambiguation: El antepasado de Sofonías. Perspicacia lo registra aparte del rey Ezequías (ezequias), aunque cree que quizá
   sean el mismo hombre.
@@ -21,15 +23,33 @@ links:
 - title: 'Perspicacia: «Ezequías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequ%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希西家”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E8%A5%BF%E5%AE%B6/
 - title: Sofonías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Sofon%C3%ADas/1/
   type: bible
+  zh:
+    title: 西番雅书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%A5%BF%E7%95%AA%E9%9B%85%E4%B9%A6/1/
 history:
 - date: '2026-09-29'
   change: El same_as con ezequias pasa a la ficha del rey, cuyo id va primero, con certainty possible; aquí era deducido y
     pendiente.
   source: it-ezequias
+  zh:
+    change: 和希西家王的 same_as 关系移到王的档案里，王的 id 在前，certainty 为 possible（《洞悉圣经》“希西家”的用词）；这里原来是推断出来的、未决的。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - ezequias-cabeza-de-familia
+
+zh:
+  disambiguation: 西番雅的先祖。《洞悉圣经》把他和希西家王（ezequias）分开记录，不过认为他们可能是同一个人。
+  name: 希西家
+  not_claimed:
+  - 我们不认定他就是希西家王：《洞悉圣经》和《圣经全部是受上帝感示的，都是有益的》只说这有可能或很可能。
+  reason: 《洞悉圣经》“希西家”第2条、“亚玛利雅”第6条和“西番雅”第2条；《圣经全部是受上帝感示的，都是有益的》第36册第1段；番1:1。
+  summary: 亚玛利雅的父亲，先知西番雅的曾祖父。《洞悉圣经》说他可能是犹大王希西家，《圣经全部是受上帝感示的，都是有益的》说这很可能。
+  checked_on: '2026-11-27'
+  status: pending

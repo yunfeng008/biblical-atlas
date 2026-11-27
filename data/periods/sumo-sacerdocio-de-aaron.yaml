@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1512-1474 a.e.c.
+  zh:
+    text: '公元前1512–1474年'
 places:
 - desierto-de-sinai
 - cades
@@ -27,3 +29,10 @@ sources:
 search: Aarón sumo sacerdote
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚伦，大祭司'
+  summary: '以色列的第一位大祭司。在西奈山旁设立祭司职分时开始任职，在何珥山去世时结束，儿子以利亚撒接过他的衣服。'
+  reason: '《洞悉圣经》“设立”条和“大祭司”条：公元前1512年尼散月设立；“亚伦”条第4和19段：公元前1474年去世；民20:25-28。'
+  search: '亚伦 大祭司'
+  checked_on: '2026-11-27'
+  status: pending

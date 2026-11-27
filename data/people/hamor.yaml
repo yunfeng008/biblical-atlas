@@ -3,6 +3,8 @@ id: hamor
 name: Hamor
 names:
 - name: Hamor
+  zh:
+    name: 哈抹
 perspicacia: '1200001845'
 summary: Heveo, uno de los principales de la tierra de Siquem y padre de Siquem. Sus hijos vendieron a Jacob un terreno junto
   a la ciudad. Simeón y Leví lo mataron por la violación de Dina.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Hamor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hamor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈抹”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8A%B9/
 - title: Génesis 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/33/
   type: bible
+  zh:
+    title: 创世记 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/33/
 relations:
 - type: lived_in
   place: siquem
@@ -32,6 +40,8 @@ relations:
   reason: 'Gé 33:19: los hijos de Hamor tenían el campo junto a Siquem; en Gé 34:20 habla a los hombres de su ciudad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创33:19：哈抹的儿子们拥有示剑城旁的田地；创34:20他向城里的人说话。
 - type: died_in
   place: siquem
   inferred: false
@@ -41,5 +51,14 @@ relations:
   reason: 'Gé 34:26: Simeón y Leví lo mataron a espada en la ciudad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创34:26：西缅和利未在城里用刀杀了他。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 哈抹
+  reason: 《洞悉圣经》“哈抹”；创33:19和34:2、6、26。
+  summary: 希未人，示剑地的首领之一，示剑的父亲。他的儿子们把城旁的一块地卖给了雅各。西缅和利未因底拿受辱杀了他。
+  checked_on: '2026-11-27'
+  status: pending

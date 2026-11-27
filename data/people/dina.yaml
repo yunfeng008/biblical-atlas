@@ -3,6 +3,8 @@ id: dina
 name: Dina
 names:
 - name: Dina
+  zh:
+    name: 底拿
 summary: Hija de Jacob y Lea, nacida en Harán. Cerca de Siquem la violó el hijo de Hamor, y sus hermanos Simeón y Leví la
   vengaron. Después entró en Egipto con la casa de Jacob.
 reason: Perspicacia «Dina», párr. 2 a 4; Gé 30:21, 34:1-31 y 46:15.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Dina»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dina/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E6%8B%BF/
 - title: Génesis 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/34/
   type: bible
+  zh:
+    title: 创世记 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/34/
 relations:
 - type: kin
   person: jacob
@@ -30,6 +38,8 @@ relations:
   reason: 'Perspicacia «Dina», párr. 2: hija de Jacob y Lea (Gé 30:21).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“底拿”第2段：雅各和利亚的女儿（创30:21）。
 - type: kin
   person: lea
   word: mother
@@ -42,6 +52,8 @@ relations:
   reason: 'Perspicacia «Dina», párr. 2: hija de Jacob y Lea (Gé 30:21).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“底拿”第2段：雅各和利亚的女儿（创30:21）。
 - type: born_in
   place: haran
   inferred: false
@@ -52,6 +64,8 @@ relations:
   reason: 'Perspicacia «Dina», párr. 2: nació en Harán cuando su padre vivía allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“底拿”第2段：出生在哈兰，当时她父亲住在那里。
 - type: lived_in
   place: egipto
   inferred: false
@@ -60,6 +74,15 @@ relations:
   reason: 'Gé 46:15, 26: cuenta entre la casa de Jacob que entró en Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:15、26：她算在进入埃及的雅各一家当中。
 perspicacia: '1200001182'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 底拿
+  reason: 《洞悉圣经》“底拿”第2—4段；创30:21、34:1—31和46:15。
+  summary: 雅各和利亚的女儿，出生在哈兰。在示剑附近，哈抹的儿子强奸了她，她的兄弟西缅和利未为她报了仇。之后她随雅各一家进入埃及。
+  checked_on: '2026-11-27'
+  status: pending

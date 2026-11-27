@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: entre 1 a.e.c. y 1 e.c.
+  zh:
+    text: '公元前1年至公元1年之间'
 narrative_order:
   series: a7
   order: 7
@@ -46,5 +48,15 @@ links:
 - title: Mateo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/2/
   type: bible
+  zh:
+    title: '马太福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/2/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约瑟从埃及回来，一家住在拿撒勒'
+  summary: '希律王死了，天使吩咐约瑟回以色列地。听说亚基老在犹太作王，又在梦中得到警告，他就退到加利利，住在拿撒勒。'
+  reason: '附表A7-A第7行，把太2:19-23和路2:39、40放在一起。《洞悉圣经》“约瑟”第8条解释说，路加写得很简略，略去了在埃及的逗留。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -2,6 +2,8 @@
 id: abrahan-deja-todo-a-isaac
 title: Abrahán deja todo a Isaac y envía al este a sus otros hijos
 date:
+  zh:
+    text: '公元前1881年至1843年之间（叙事时间：撒拉去世之后、亚伯拉罕在世时）'
   from: -1880
   to: -1842
   precision: range
@@ -37,5 +39,15 @@ links:
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: '创世记 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚伯拉罕把一切留给以撒，把别的儿子打发到东方去'
+  summary: '亚伯拉罕娶了基土拉，又生了六个儿子。他把所有的都给了以撒；给妾所生的儿子们礼物，打发他们往东去，远离以撒。'
+  reason: '《洞悉圣经》“基土拉”第3段，把婚事放在撒拉去世（公元前1881年，研究3）之后；分家是在亚伯拉罕公元前1843年去世之前（创25:6）。'
+  checked_on: '2026-11-25'
+  status: pending

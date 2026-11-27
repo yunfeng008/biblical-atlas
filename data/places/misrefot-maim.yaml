@@ -3,6 +3,8 @@ id: misrefot-maim
 name: Misrefot-Maim
 names:
 - name: Misrefot-Maim
+  zh:
+    name: 米斯利弗玛音
 type: city
 lat: 33.08508
 lon: 35.10623
@@ -24,11 +26,27 @@ links:
 - title: 'Perspicacia: «Misrefot-maim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Misrefot-maim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米斯利弗玛音”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%96%AF%E5%88%A9%E5%BC%97%E7%8E%9B%E9%9F%B3/
 - title: Josué 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/11/
   type: bible
+  zh:
+    title: 约书亚记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/11/
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: 约书亚记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: 基尔贝特·穆谢里费的点，《洞悉圣经》带保留提议的地点。OpenBible 先列出的是利塔尼河。
+  name: 米斯利弗玛音
+  reason: 《洞悉圣经》“米斯利弗玛音”：可能是基尔贝特·穆谢里费，在亚哥北北东约20公里，附近有温泉；书11:8。OpenBible：只取这个点。
+  summary: 以色列在米伦胜利后追击北方诸王到的地方。分地的时候，黎巴嫩和米斯利弗玛音之间的地带还没有征服。
+  checked_on: '2026-11-25'
+  status: pending

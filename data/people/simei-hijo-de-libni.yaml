@@ -3,6 +3,8 @@ id: simei-hijo-de-libni
 name: Simeí
 names:
 - name: Simeí
+  zh:
+    name: 示每
 perspicacia: 1200004047#3
 disambiguation: Simeí hijo de Libní (1Cr 6:29); no es ninguno de los otros Simeí que numera Perspicacia «Simeí».
 distinct_from:
@@ -34,6 +36,9 @@ links:
 - title: 'Perspicacia: «Simeí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示每”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%AF%8F/
 relations:
 - type: kin
   person: libni-hijo-de-mahli
@@ -44,5 +49,15 @@ relations:
   reason: '1Cr 6:29, 30: «su hijo Simeí», tras Libní.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:29、30：立尼之后说“他的儿子示每”。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 立尼的儿子示每（代上6:29），不是《洞悉圣经》“示每”列出的其他示每。
+  name: 示每
+  reason: 《洞悉圣经》“示每”第3条；代上6:29。
+  summary: 米拉利族利未人，立尼的儿子、乌撒的父亲。
+  checked_on: '2026-11-27'
+  status: pending

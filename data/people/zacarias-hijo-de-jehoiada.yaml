@@ -3,6 +3,8 @@ id: zacarias-hijo-de-jehoiada
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#12
 disambiguation: Sacerdote hijo del sumo sacerdote Jehoiadá, muerto a pedradas en el templo; no es el profeta hijo de Berekías,
   ni el padre de Juan el Bautista, ni el rey de Israel.
@@ -45,6 +47,8 @@ date:
   type: narrative
   chronology: tnm
   text: '898-858 a.e.c. (tiempo narrativo: en el reinado de Jehoás de Judá, después de morir Jehoiadá)'
+  zh:
+    text: 公元前898–858年（叙事时间：犹大王约阿施统治时期，耶何耶大死后）
 summary: Hijo de Jehoiadá. Cuando Jehoás de Judá dejó la adoración verdadera, reprendió al pueblo y lo apedrearon en el patio
   del templo. Jesús lo pone como el último justo asesinado que registran las Escrituras Hebreas.
 reason: Perspicacia «Zacarías», núm. 12, y «Baraquías», que lo identifican con el de 2Cr 24:20-22; nota de estudio de Mt 23:35.
@@ -60,12 +64,21 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 - title: 'Perspicacia: «Baraquías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baraqu%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴拉加”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%8B%89%E5%8A%A0/
 - title: Mateo 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/23/
   type: bible
+  zh:
+    title: 马太福音 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/23/
 relations:
 - type: kin
   person: baraquias
@@ -78,6 +91,8 @@ relations:
     que algunos lo tienen por su abuelo o antepasado.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 太23:35称他为巴拉加的儿子。《洞悉圣经》提到，巴拉加可能是耶何耶大的另一个名字；太23:35的注释说，有人认为巴拉加是他的祖父或先祖。
 - type: died_in
   place: monte-moria
   inferred: false
@@ -90,6 +105,8 @@ relations:
     estudio.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 太23:35：他在圣所和祭坛中间被杀，也就是圣殿的内院，依据那里的学习注释。
 - type: kin
   person: jehoiada-sumo-sacerdote
   word: father
@@ -99,6 +116,8 @@ relations:
   reason: 2Cr 24:20 lo llama hijo de Jehoiadá el sacerdote, y 24:22 dice que Jehoiadá era su padre.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下24:20称他为祭司耶何耶大的儿子，24:22说耶何耶大是他的父亲。
 - type: holds_office
   office: prophet
   inferred: true
@@ -109,6 +128,8 @@ relations:
     profeta y sacerdote.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下24:20：上帝的灵降在他身上，他奉上帝的名说话；《洞悉圣经》“撒迦利亚”第12条称他为先知和祭司。
 - type: holds_office
   office: priest
   inferred: true
@@ -118,5 +139,15 @@ relations:
   reason: Perspicacia «Zacarías», núm. 12, lo llama profeta y sacerdote; era hijo del sacerdote Jehoiadá (2Cr 24:20).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒迦利亚”第12条称他为先知和祭司；他是祭司耶何耶大的儿子（代下24:20）。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 大祭司耶何耶大的儿子撒迦利亚，在圣殿里被人用石头打死，不是先知撒迦利亚（比利家的儿子）、施洗约翰的父亲撒迦利亚，也不是以色列王撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第12条和“巴拉加”认为他就是代下24:20-22的那位；太23:35的学习注释。日期是约阿施的统治期，依据《洞悉圣经》“约阿施”。
+  summary: 耶何耶大的儿子。犹大王约阿施离弃真神崇拜后，他责备百姓，在圣殿院子里被人用石头打死。耶稣把他列为希伯来圣经记载的最后一位被杀的义人。
+  checked_on: '2026-11-27'
+  status: pending

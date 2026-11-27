@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 659-628 a.e.c.
+  zh:
+    text: '公元前659–628年'
 places:
 - jerusalen
 summary: Treinta y un años en Jerusalén.
@@ -26,6 +28,15 @@ history:
   change: Perspicacia «Josías» cerraba su reinado en 629 a.e.c.; A6-B, más reciente, empieza el de Jehoacaz en 628, como el
     estudio 3.
   source: tnm-a6-b
+  zh:
+    change: '《洞悉圣经》“约西亚”条把他的统治结束在公元前629年；较新的附表A6-B从公元前628年开始算约哈斯登基，与研究3相同。'
 search: Josías rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '约西亚在犹大作王'
+  summary: '在耶路撒冷作王三十一年。'
+  reason: '日期出自附表A6-B；本王在位到继任者登基为止。在位年数见王下22章。'
+  search: '约西亚 王'
+  checked_on: '2026-11-27'
+  status: pending

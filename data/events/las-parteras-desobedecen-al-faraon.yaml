@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1597 y 1593 a.e.c. (tiempo narrativo: después de nacer Aarón y antes de nacer Moisés)'
+  zh:
+    text: '公元前1597至1593年（叙事时间：亚伦出生之后、摩西出生之前）'
 narrative_order:
   series: exodo
   order: 1015
@@ -34,5 +36,15 @@ links:
 - title: Éxodo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/1/
   type: bible
+  zh:
+    title: '出埃及记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '接生婆施弗拉和普阿违抗埃及王'
+  summary: '埃及王吩咐希伯来接生婆施弗拉和普阿，男孩一出生就杀掉。她们敬畏上帝，留下了男孩的性命，辩解说希伯来妇女生得快，不等她们到就生了。上帝赐她们家室。'
+  reason: '《洞悉圣经》“出埃及记”一节“法老的命令”：亚伦生于公元前1597年时，这个命令看来还不存在；摩西生于公元前1593年时，已在后来下达的“丢进尼罗河”的命令之下。'
+  checked_on: '2026-11-25'
+  status: pending

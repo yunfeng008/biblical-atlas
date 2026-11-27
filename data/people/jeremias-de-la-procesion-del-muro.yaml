@@ -3,6 +3,8 @@ id: jeremias-de-la-procesion-del-muro
 name: Jeremías
 names:
 - name: Jeremías
+  zh:
+    name: 耶利米
 perspicacia: 1200002421#10
 summary: Hombre al que Nehemías puso en la procesión que, el día de la inauguración, recorrió el muro hacia la Puerta del
   Agua. Quizá es el sacerdote de Ne 10:2.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jeremías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3/
 relations:
 - type: same_as
   person: jeremias-sacerdote-de-zorobabel
@@ -26,6 +31,8 @@ relations:
     de Ne 12:1.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶利米”第10条：如果这个名字指一个家族而不是一个人，也许就是第8条，即尼12:1所记的那位。
 - type: same_as
   person: jeremias-sacerdote-firmante
   certainty: possible
@@ -36,6 +43,8 @@ relations:
   reason: 'Perspicacia «Jeremías», núm. 10: podría tratarse del sacerdote que selló el arreglo fidedigno.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶利米”第10条：可能指那个在信实的约上盖章的祭司。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -48,3 +57,11 @@ distinct_from:
 - jeremias-quinto-gadita
 disambiguation: 'Jeremías núm. 10 de Perspicacia: el de la procesión del muro (Ne 12:34); no los demás Jeremías que registra
   Perspicacia «Jeremías».'
+
+zh:
+  name: 耶利米
+  disambiguation: 《洞悉圣经》第10条耶利米：城墙游行中的那位（尼12:34）；不是《洞悉圣经》“耶利米”所记的其他耶利米。
+  summary: 尼希米把他安排在落成典礼那天沿城墙游行、走向水门的队伍中。他可能就是尼10:2所记的祭司。
+  reason: 《洞悉圣经》“耶利米”第10条；尼12:31-37。
+  checked_on: '2026-11-27'
+  status: pending

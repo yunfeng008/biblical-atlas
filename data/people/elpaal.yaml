@@ -3,6 +3,8 @@ id: elpaal
 name: Elpaal
 names:
 - name: Elpaal
+  zh:
+    name: 以利巴力
 perspicacia: '1200001337'
 summary: Benjamita; sus padres fueron Saharaim y Husim. De él salieron varias casas de jefes de su tribu.
 reason: Perspicacia «Elpaal»; 1Cr 8:1, 8, 11, 12.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Elpaal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elpaal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利帕力”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E5%B8%95%E5%8A%9B/
 relations:
 - type: kin
   person: saharaim
@@ -23,6 +28,8 @@ relations:
   reason: 1Cr 8:11 lo cuenta entre los hijos de Saharaim.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:11把他算在沙哈连的儿子当中。
 - type: kin
   person: husim-esposa-de-saharaim
   word: mother
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 8:11: su madre fue Husim.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:11：他的母亲是户伸。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以利巴力
+  reason: 《洞悉圣经》“以利巴力”；代上8:1、8、11、12。
+  summary: 便雅悯人；父亲是沙哈连，母亲是户伸。他的后代中有本支派好几个首领家族。
+  checked_on: '2026-11-27'
+  status: pending

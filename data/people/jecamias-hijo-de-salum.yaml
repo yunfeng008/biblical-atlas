@@ -3,8 +3,13 @@ id: jecamias-hijo-de-salum
 name: Jecamías
 names:
 - name: Jecamías
+  zh:
+    name: 耶加米雅
 - name: Jeqamías
   note: Grafía de Perspicacia.
+  zh:
+    name: 耶加米雅
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200002409#1
 summary: Descendiente de Judá, hijo de Salum y padre de Elisamá, de la rama de Jerahmeel.
 reason: Perspicacia «Jeqamías», núm. 1; 1Cr 2:41.
@@ -15,6 +20,9 @@ links:
 - title: 'Perspicacia: «Jeqamías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeqam%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶加米雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%8A%A0%E7%B1%B3%E9%9B%85/
 relations:
 - type: kin
   person: salum-hijo-de-sismai
@@ -25,8 +33,18 @@ relations:
   reason: '1Cr 2:41: Salum fue su padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:41：沙龙是他的父亲。
 checked_on: '2026-10-12'
 status: verified
 disambiguation: Jecamías, hijo de Salum, de la rama de Jerahmeel; no el hijo del rey Jeconías.
 distinct_from:
 - jecamias-hijo-de-joaquin
+
+zh:
+  disambiguation: 沙龙的儿子耶加米雅，出自耶拉篾一系；不是耶哥尼雅王的儿子。
+  name: 耶加米雅
+  reason: 《洞悉圣经》“耶加米雅”第1条；代上2:41。
+  summary: 犹大的后裔，是沙龙的儿子、以利沙玛的父亲，出自耶拉篾一系。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 52-58 e.c.
+  zh:
+    text: '约公元52–58年'
 places:
 - judea
 summary: Claudio nombró gobernador de Judea a Antonio Félix hacia 52. Tuvo preso a Pablo sus dos últimos años y
@@ -24,3 +26,10 @@ sources:
 search: Félix gobernador
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '腓力斯，犹太总督'
+  summary: '革老丢约在52年任命安东尼·腓力斯为犹太总督。保罗在他手里被囚了最后两年，约在58年由波求·非斯都接任。'
+  reason: '《为上帝的王国作彻底的见证》第24章的附框（约52年）和《洞悉圣经》“腓力斯”（第1和5段：也许在58年由非斯都接任）。'
+  search: '腓力斯 总督'
+  checked_on: '2026-11-25'
+  status: pending

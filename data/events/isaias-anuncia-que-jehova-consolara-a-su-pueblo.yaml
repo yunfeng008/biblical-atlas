@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 732 y 716 a.e.c. (tiempo narrativo: tras el aviso a Ezequías sobre Babilonia, en su reinado)'
+  zh:
+    text: 公元前732–716年（叙事时间：在向希西家警告巴比伦之后，在他作王期间）
 narrative_order:
   series: isaias
   order: 40001
@@ -48,11 +50,27 @@ links:
 - title: Isaías 40 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/40/
   type: bible
+  zh:
+    title: 以赛亚书 40（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/40/
 - title: Isaías 41 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/41/
   type: bible
+  zh:
+    title: 以赛亚书 41（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/41/
 - title: 'Perspicacia: «Isaías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isa%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以赛亚书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: 以赛亚宣告耶和华要安慰他的百姓
+  summary: 给要被掳到巴比伦的人的信息：他们的罪债已经还清，耶和华——无可比拟的创造者——要为他们开一条回家的路。耶路撒冷要重新住满人，圣殿要重建。
+  reason: 《圣经全部是受上帝感示的，都是有益的》第23卷第24段把赛40:1–44:28归在一起；《以赛亚的预言》（一）第30章第3段把这段放在向希西家警告之后。《洞悉圣经》“以赛亚”把他的工作结束在公元前732年之后不久；公元前716年（附表A6-B：希西家去世）是上限。
+  checked_on: '2026-11-25'
+  status: pending

@@ -16,6 +16,8 @@ roles:
       text: mes de tisri de 614 a.e.c.
       detail:
         month: tisri
+      zh:
+        text: 公元前614年提斯利月
 date:
   from: -613
   to: -613
@@ -49,13 +51,28 @@ links:
 - title: Jeremías 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/28/
   type: bible
+  zh:
+    title: 耶利米书 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/28/
 - title: 'Perspicacia: «Hananías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hanan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拿尼雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E5%B0%BC%E9%9B%85/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 28012 a 528012: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从28012改成528012：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米告诉哈拿尼雅，他那一年要死
+  summary: 耶和华吩咐耶利米告诉哈拿尼雅：折断的木轭要变成压在列国身上的铁轭，他那一年要死，因为他煽动人背叛。哈拿尼雅在七月死了。
+  reason: 耶28:1：西底家第四年，《洞悉圣经》“西莱雅”第5条把这一年定在公元前614年；第五个月是阿布月。哈拿尼雅死在七月，提斯利月（28:17）。没有地点：没有把任何人定位到具体地点。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Principios de 33 e.c., antes de la llegada a Betania
+  zh:
+    text: '公元33年初，来到伯大尼之前'
 places:
 - perea
 people:
@@ -35,3 +37,11 @@ narrative_order:
 search: Bendice a unos niños
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '祝福几个孩子'
+  summary: '门徒责备那些带孩子来的人，但耶稣接待孩子，祝福他们，说王国属于像他们这样的人。'
+  reason: '附录A7-F的表格给出了时间和地点。《耶稣》第95章。年份：《洞悉圣经》“拉撒路”（第7段）把拉撒路复活定在33年初，附录A7-G把来到伯大尼定在33年尼散月8日。'
+  search: '耶稣祝福 孩子'
+  checked_on: '2026-11-25'
+  status: pending

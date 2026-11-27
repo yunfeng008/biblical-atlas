@@ -3,8 +3,13 @@ id: salmon
 name: Salmón
 names:
 - name: Salmón
+  zh:
+    name: 撒门
 - name: Salmá
   note: Así lo llama 1 Crónicas 2:11, según Perspicacia.
+  zh:
+    name: 撒玛
+    note: 按《洞悉圣经》的说法，历代志上2:11这样称呼他。
 perspicacia: '1200003806'
 disambiguation: No es el Salmá descendiente de Caleb al que 1 Crónicas 2:51 llama padre de Belén.
 summary: Hijo de Nahsón, probablemente nacido durante los cuarenta años en el desierto. Rahab, la de Jericó, fue su esposa
@@ -20,6 +25,9 @@ links:
 - title: 'Perspicacia: «Salmón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salm%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒门”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E9%97%A8/
 relations:
 - type: kin
   person: nahson
@@ -33,6 +41,8 @@ relations:
   reason: Rut 4:20.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 得4:20。
 - type: kin
   person: rahab
   word: wife
@@ -43,7 +53,17 @@ relations:
   reason: Mt 1:5 la nombra madre del hijo de Salmón; Perspicacia «Rahab» (núm. 1) dice que se casó con él.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 太1:5说她是撒门儿子的母亲；《洞悉圣经》“喇合”（第1条）说她嫁给了他。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - salma-hijo-de-hur
+
+zh:
+  disambiguation: 他不是迦勒的后代撒玛，代上2:51称那位撒玛为伯利恒的父亲。
+  name: 撒门
+  reason: 《洞悉圣经》“撒门”；得4:20、21。
+  summary: 拿顺的儿子，很可能生在旷野四十年期间。耶利哥的喇合是他的妻子，是他儿子波阿斯的母亲。
+  checked_on: '2026-11-27'
+  status: pending

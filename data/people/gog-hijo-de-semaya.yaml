@@ -3,6 +3,8 @@ id: gog-hijo-de-semaya
 name: Gog
 names:
 - name: Gog
+  zh:
+    name: 歌革
 perspicacia: 1200001734#1
 summary: Rubenita, hijo de Semaya y padre de Simeí, en la línea de Joel que termina en Beerá.
 reason: Perspicacia «Gog», núm. 1; 1Cr 5:4.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Gog»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gog/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“歌革”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E9%9D%A9/
 relations:
 - type: kin
   person: semaya-hijo-de-joel
@@ -23,5 +28,14 @@ relations:
   reason: '1Cr 5:4: «su hijo Gog», tras Semaya.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:4：“他的儿子歌革”，在示玛雅之后。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 歌革
+  reason: 《洞悉圣经》“歌革”第1条；代上5:4。
+  summary: 流便人，示玛雅的儿子、示每的父亲，属于约珥的家谱，到比拉为止。
+  checked_on: '2026-11-27'
+  status: pending

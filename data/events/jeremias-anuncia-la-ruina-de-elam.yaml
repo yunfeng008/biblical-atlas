@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: entre 617 y 614 a.e.c. (al principio del reinado de Sedequías)
+  zh:
+    text: 公元前617–614年（西底家登基之初）
 narrative_order:
   series: jeremias
   order: 449034
@@ -34,14 +36,28 @@ links:
 - title: Jeremías 49 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/49/
   type: bible
+  zh:
+    title: 耶利米书 49（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/49/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 49034 a 449034: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从49034改成449034：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 - date: '2026-10-13'
   change: 'Sin after a nabucodonosor-hace-rey-a-sedequias: su fecha ya empieza con Sedequías y Jer 24:1, antes en la serie,
     lleva ese after. Repetido, dejaba sin sitio a lo que la serie cuenta entre los dos.'
   source: it-sedequias
+  zh:
+    change: 去掉对“尼布甲尼撒立西底家为王”的 after 关联：它的日期已经从西底家开始，耶24:1在系列中排在前面，已经带了这个 after。重复的话，系列中夹在两者之间的内容就没位置了。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米宣告以拦要倾覆
+  summary: 西底家刚开始作王，耶和华就宣告要折断以拦的弓，把以拦人分散到四方，灭绝他们的王和首领；最后要把他们的俘虏带回来。
+  reason: 耶49:34把这件事放在西底家登基之初，西底家在公元前617年开始作王（研究3）；这卷书也把他的第四年称为登基之初，公元前614年，见《洞悉圣经》“西莱雅”第5条。经文没有说地点：没有把任何人定位到具体地点。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

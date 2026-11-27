@@ -3,6 +3,8 @@ id: eliel-jefe-de-los-hebronitas
 name: Eliel
 names:
 - name: Eliel
+  zh:
+    name: 以利业
 perspicacia: 1200001302#8
 disambiguation: El jefe hebronita de tiempos de David; no Elihú hijo de Tohu, el antepasado de Samuel al que la genealogía
   de los cantores llama Eliel (Perspicacia «Eliel», núm. 2).
@@ -25,6 +27,9 @@ links:
 - title: 'Perspicacia: «Eliel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%B8%9A/
 relations:
 - type: kin
   person: hebron-hijo-de-cohat
@@ -35,5 +40,15 @@ relations:
   reason: 1Cr 15:9 lo pone al frente de los descendientes de Hebrón, que vivió siglos antes, en tiempos de Moisés.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上15:9说他率领希伯仑的后代；希伯仑本人生活在摩西时代，比他早好几百年。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 大卫时代的希伯仑人首领；不是陀户的儿子以利户，就是撒母耳的先祖，在歌唱者家谱里被称为以利业（《洞悉圣经》“以利业”第2条）。
+  name: 以利业
+  reason: 《洞悉圣经》“以利业”第8条，称他为希伯仑的儿子；代上15:9、11-14。
+  summary: 哥辖后代、希伯仑家族的利未人。大卫召集利未首领把约柜抬上耶路撒冷时，他是其中一位，带着八十位兄弟。
+  checked_on: '2026-11-27'
+  status: pending

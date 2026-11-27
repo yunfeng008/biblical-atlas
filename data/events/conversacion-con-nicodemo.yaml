@@ -11,6 +11,8 @@ date:
   text: Pascua de 30 e.c.
   detail:
     month: nisan
+  zh:
+    text: '公元30年逾越节'
 narrative_order:
   series: a7
   order: 16
@@ -32,3 +34,10 @@ sources:
 - jy-cap-17
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '尼哥底母夜间来访'
+  summary: '尼哥底母是公会里的法利赛人，对耶稣的神迹印象深刻，夜间来拜访耶稣。耶稣告诉他，人必须从水和圣灵而生，才能进入上帝的王国。'
+  reason: '附录A7-B第6行：30年逾越节，耶路撒冷。《洞悉圣经》“尼哥底母”（第2段）把这次访问定在那个逾越节，认为他选在夜里是出于害怕。'
+  checked_on: '2026-11-25'
+  status: pending

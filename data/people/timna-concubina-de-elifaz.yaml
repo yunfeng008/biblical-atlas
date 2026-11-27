@@ -3,6 +3,8 @@ id: timna-concubina-de-elifaz
 name: Timná
 names:
 - name: Timná
+  zh:
+    name: 亭纳
 perspicacia: 1200004410#1
 disambiguation: Timná la concubina de Elifaz; quizá la misma que Timná hija de Seír; no el jeque Timná de Gé 36:40.
 distinct_from:
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Timná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Timn%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亭纳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%AD%E7%BA%B3/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -35,3 +43,13 @@ relations:
     Lotán (Gé 36:22).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亭纳”第1和第2条：以利法的妾亭纳（创36:12）可能就是西珥的女儿、罗坍的姐妹（创36:22）。
+
+zh:
+  disambiguation: 以利法的妾亭纳，可能就是西珥的女儿亭纳，不是创36:40的族长亭纳。
+  name: 亭纳
+  reason: 《洞悉圣经》“亭纳”第1和第2条；创36:12。
+  summary: 以扫的儿子以利法的妾，亚玛力的母亲。《洞悉圣经》认为她可能就是罗坍的姐妹、西珥何利人的女儿。
+  checked_on: '2026-11-27'
+  status: pending

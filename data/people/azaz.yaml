@@ -3,6 +3,8 @@ id: azaz
 name: Azaz
 names:
 - name: Azaz
+  zh:
+    name: 亚撒
 perspicacia: '1200000487'
 summary: Rubenita, hijo de Sema y padre de Bela.
 reason: Perspicacia «Azaz»; 1Cr 5:8.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Azaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azaz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒兹”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92%E5%85%B9/
 relations:
 - type: kin
   person: sema-hijo-de-joel
@@ -23,5 +28,14 @@ relations:
   reason: '1Cr 5:8: Azaz, «hijo de Sema».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:8：亚撒是“示玛的儿子”。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚撒
+  reason: 《洞悉圣经》“亚撒”；代上5:8。
+  summary: 流便人，示玛的儿子、比拉的父亲。
+  checked_on: '2026-11-27'
+  status: pending

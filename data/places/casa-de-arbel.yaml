@@ -3,12 +3,20 @@ id: casa-de-arbel
 name: Casa de Arbel
 names:
 - name: Casa de Arbel
+  zh:
+    name: 伯亚比勒
 - name: Bet-Arbel
   note: Forma que usan otras traducciones, según Perspicacia.
+  zh:
+    name: 伯亚比勒
+    note: 其他译本用的形式，见《洞悉圣经》。
 - name: Irbid
   modern: true
   note: Ciudad actual, en la antigua Galaad, con la que Perspicacia suele relacionar el lugar, unos 29 km al sureste del mar
     de Galilea.
+  zh:
+    name: 伊尔比德
+    note: 今天的城市，在古基列，《洞悉圣经》通常把那个地方和它联系起来，在加利利海东南约29公里。
 type: city
 lat: 32.558661
 lon: 35.847589
@@ -28,8 +36,22 @@ links:
 - title: 'Perspicacia: «Arbel, Casa de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arbel-Casa-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比勒楼堡”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E5%8B%92%E6%A5%BC%E5%A0%A1/
 - title: Oseas 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/10/
   type: bible
+  zh:
+    title: 何西阿书 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/10/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 伯亚比勒
+  summary: 沙勒幔洗劫的地方，母亲和孩子一起被杀，日期不知道。人们通常把它定为伊尔比德，在基列，在加利利海东南约29公里。
+  reason: 《洞悉圣经》“亚比勒楼堡”和“沙勒幔”；何10:14。OpenBible：我们只取这个点。
+  coord_note: OpenBible 在塔勒伊尔比德的点，就是通常提议的地点。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: harhas
 name: Harhás
 names:
 - name: Harhás
+  zh:
+    name: 哈哈斯
 - name: Hasrá
   note: Forma del texto masorético en 2Cr 34:22, según Perspicacia; la TNM pone allí Harhás.
+  zh:
+    name: 哈斯拉
+    note: 马索拉文本在代下34:22用的形式，据《洞悉圣经》；新世界译本在那里作哈哈斯。
 perspicacia: '1200001878'
 summary: Abuelo paterno de Salum, marido de la profetisa Huldá, por medio de su hijo Ticvá.
 reason: Perspicacia «Harhás»; 2Re 22:14.
@@ -16,8 +21,21 @@ links:
 - title: 'Perspicacia: «Harhás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Harh%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈珥哈斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E7%8F%A5%E5%93%88%E6%96%AF/
 - title: 2 Reyes 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/22/
   type: bible
+  zh:
+    title: 列王纪下 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/22/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 哈哈斯
+  reason: 《洞悉圣经》“哈哈斯”；王下22:14。
+  summary: 沙龙的祖父，女先知户勒大的丈夫沙龙是他儿子提革瓦所生。
+  checked_on: '2026-11-27'
+  status: pending

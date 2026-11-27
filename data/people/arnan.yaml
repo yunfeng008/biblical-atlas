@@ -3,6 +3,8 @@ id: arnan
 name: Arnán
 names:
 - name: Arnán
+  zh:
+    name: 亚兰
 perspicacia: '1200000378'
 summary: Descendiente del rey David que vivió tras el regreso del destierro.
 reason: Perspicacia «Arnán»; 1Cr 3:21.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Arnán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arn%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“阿珥南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E7%8F%A5%E5%8D%97/
 relations:
 - type: kin
   person: refaya-hijo-de-jesaya
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 3:21: el hijo de Refayá fue Arnán (la nota dice que en hebreo es «los hijos»).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:21：利法雅的儿子是亚兰（注释说希伯来语原文是“儿子们”）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚兰
+  reason: 《洞悉圣经》“亚兰”；代上3:21。
+  summary: 大卫王的后代，生活在流亡归回之后。
+  checked_on: '2026-11-27'
+  status: pending

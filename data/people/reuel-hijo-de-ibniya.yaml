@@ -3,6 +3,8 @@ id: reuel-hijo-de-ibniya
 name: Reuel
 names:
 - name: Reuel
+  zh:
+    name: '流珥'
 perspicacia: 1200003714#4
 summary: Benjamita, hijo de Ibniya y antepasado de Mesulam, residente de Jerusalén después del destierro.
 reason: Perspicacia «Reuel», núm. 4; 1Cr 9:8.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Reuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Reuel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“流珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B5%81%E7%8F%A5/'
 relations:
 - type: kin
   person: ibniya
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 9:8: Reuel, hijo de Ibniya.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上9:8：伊比尼雅的儿子流珥。'
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -30,3 +37,10 @@ distinct_from:
 - jetro
 - reuel-hijo-de-esau
 disambiguation: 'Reuel núm. 4 de Perspicacia: benjamita, hijo de Ibniya. No el hijo de Esaú, Jetró ni el padre de Eliasaf.'
+zh:
+  name: '流珥'
+  disambiguation: '《洞悉圣经》流珥第4项：便雅悯人，伊比尼雅的儿子。不是以扫的儿子、叶忒罗，也不是以利雅萨的父亲。'
+  summary: '便雅悯人，伊比尼雅的儿子，米书兰的祖先，被掳后住在耶路撒冷。'
+  reason: '《洞悉圣经》“流珥”第4项；代上9:8。'
+  checked_on: '2026-11-27'
+  status: pending

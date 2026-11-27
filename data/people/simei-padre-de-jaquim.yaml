@@ -3,6 +3,8 @@ id: simei-padre-de-jaquim
 name: Simeí
 names:
 - name: Simeí
+  zh:
+    name: 示每
 perspicacia: 1200004047#5
 disambiguation: Simeí de 1Cr 8:21, padre de nueve jefes de Jerusalén; no Simeí hijo de Guerá, que maldijo a David, ni los
   levitas y los demás Simeí.
@@ -36,5 +38,16 @@ links:
 - title: 'Perspicacia: «Simeí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示每”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%AF%8F/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 代上8:21的示每，九位耶路撒冷首领的父亲，不是咒骂大卫的基拉的儿子示每，也不是利未人和其他示每。
+  name: 示每
+  reason: 《洞悉圣经》“示每”第5条；代上8:1、19-21、28。
+  summary: 便雅悯人，他的九个儿子或后代都是住在耶路撒冷的家族首领。他似乎就是第13节的示玛。
+  checked_on: '2026-11-27'
+  status: pending

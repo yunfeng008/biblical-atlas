@@ -3,6 +3,8 @@ id: hasabias-jefe-de-los-sacerdotes
 name: Hasabías
 names:
 - name: Hasabías
+  zh:
+    name: 哈沙比雅
 perspicacia: 1200001900#7
 disambiguation: El jefe de los sacerdotes de Esd 8:24, núm. 7 de Perspicacia; no los otros Hasabías que numera, salvo quizá
   el merarita de 8:19.
@@ -27,6 +29,9 @@ links:
 - title: 'Perspicacia: «Hasabías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hasab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈沙比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%B2%99%E6%AF%94%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -37,6 +42,8 @@ relations:
   reason: Esd 8:24 lo cuenta entre los jefes de los sacerdotes; Perspicacia «Hasabías», núm. 7.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:24把他算在祭司首领之中；《洞悉圣经》“哈沙比雅”第7条。
 - type: same_as
   person: hasabias-merarita
   certainty: possible
@@ -47,6 +54,8 @@ relations:
   reason: 'Perspicacia «Hasabías», núm. 7: tal vez sea el mismo Hasabías del versículo 19, el levita merarita.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哈沙比雅”第7条：他也许就是第19节那位米拉利的利未人哈沙比雅。
 - type: accompanies
   person: esdras
   date:
@@ -57,6 +66,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -64,5 +75,15 @@ relations:
   reason: 'Esd 8:24-30: llevó con los demás sacerdotes las ofrendas del Ahavá a Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:24-30：他和其他祭司一起把亚哈瓦的供物运到耶路撒冷。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 拉8:24的祭司首领，《洞悉圣经》第7条；不是其他哈沙比雅，拉8:19的米拉利人除外，也许是同一人。
+  name: 哈沙比雅
+  reason: 《洞悉圣经》“哈沙比雅”第7条；拉8:24-30。
+  summary: 祭司首领。公元前468年，在亚哈瓦河边，以斯拉把贵金属捐物和圣殿器物交给他和其他十一个人保管。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: micri
 name: Micrí
 names:
 - name: Micrí
+  zh:
+    name: 米基利
 perspicacia: '1200003039'
 summary: Benjamita, padre de Uzí y antepasado de Elá, que vivió en Jerusalén después del destierro.
 reason: Perspicacia «Micrí»; 1Cr 9:8.
@@ -13,6 +15,16 @@ links:
 - title: 'Perspicacia: «Micrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Micr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米基利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%9F%BA%E5%88%A9/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 米基利
+  reason: 《洞悉圣经》“米基利”；代上9:8。
+  summary: 便雅悯人，是乌西的父亲、以拉的先祖；以拉在被掳归回后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

@@ -4,9 +4,15 @@ name: En-Semes
 names:
 - name: En-Semes
   note: Significa «fuente del sol» (Perspicacia).
+  zh:
+    name: 隐示麦
+    note: 意思是“太阳的泉源”（《洞悉圣经》）。
 - name: ʽAin el-Hod
   modern: true
   note: Manantial con el que Perspicacia suele identificar la fuente, unos 3 km al este del monte del templo.
+  zh:
+    name: 因霍德
+    note: 《洞悉圣经》通常把那处泉水定在这里，在圣殿山以东约3公里。
 type: spring
 lat: 31.77406
 lon: 35.27013
@@ -26,8 +32,22 @@ links:
 - title: 'Perspicacia: «En-semes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/En-semes/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“隐示麦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9A%90%E7%A4%BA%E9%BA%A6/
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: 约书亚记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 隐示麦
+  summary: 犹大和便雅悯边界上的一处泉水，人们通常把它放在因霍德，在圣殿山以东约3公里。它是从耶路撒冷到耶利哥的路上、约旦河前的最后一处泉水。
+  reason: 《洞悉圣经》“隐示麦”；书15:7；18:17。OpenBible：只取这个点。
+  coord_note: OpenBible 的因霍德点。它是一处泉水。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,9 +3,14 @@ id: jogbeha
 name: Jogbehá
 names:
 - name: Jogbehá
+  zh:
+    name: 约比哈
 - name: el-Jubeihat
   modern: true
   note: Lugar con el que Perspicacia suele identificar la ciudad, al NO de la actual Ammán.
+  zh:
+    name: 朱拜哈特
+    note: 《洞悉圣经》一般认为这座城就是朱拜哈特，在今天的安曼西北。
 type: city
 lat: 32.013531
 lon: 35.855751
@@ -25,12 +30,26 @@ links:
 - title: 'Perspicacia: «Jogbehá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jogbeh%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约比哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%AF%94%E5%93%88/
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: 民数记 32（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/
 history:
 - date: '2026-09-29'
   change: Jue 8:11 dice que Gedeón pasó por el camino al este de Nóbah y Jogbehá, no por la ciudad.
   source: jueces-8
+  zh:
+    change: 士8:11说，基甸走的是挪巴和约比哈以东的路，不是经过这座城。
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 约比哈
+  reason: 《洞悉圣经》“约比哈”：一般认为就是朱拜哈特，在今天的安曼西北约10公里；民32:35。OpenBible：只取这个点。
+  summary: 迦得人过约旦河之前重建的有石圈的坚固城。后来基甸沿着游牧民的路，从城东边上去，出其不意地袭击了米甸人。
+  checked_on: '2026-11-25'
+  status: pending

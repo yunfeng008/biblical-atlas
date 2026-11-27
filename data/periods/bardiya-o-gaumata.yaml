@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 522 a.e.c. (siete meses)
+  zh:
+    text: '公元前522年（七个月）'
 places:
 - persia
 summary: Gobierno de siete meses tras Cambises, de su hermano Bardiya o de un mago que se hizo pasar por él. En ese tiempo
@@ -23,3 +25,10 @@ search: Artajerjes
 person: artajerjes-bardiya-o-gaumata
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '巴尔迪亚或高墨达（拉4:7的亚达薛西）'
+  summary: '冈比西斯之后统治七个月，是他的兄弟巴尔迪亚，或是一个冒充他的术士。在这段时间里，圣殿的工程被禁止。'
+  reason: '《洞悉圣经》“亚达薛西”第1条和“波斯、波斯人”条论冈比西斯与篡位者的一节。'
+  search: '亚达薛西'
+  checked_on: '2026-11-27'
+  status: pending

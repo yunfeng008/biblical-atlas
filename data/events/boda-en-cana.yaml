@@ -11,6 +11,8 @@ date:
   text: otoño de 29 e.c.
   detail:
     season: autumn
+  zh:
+    text: '公元29年秋天'
 narrative_order:
   series: a7
   order: 14
@@ -38,5 +40,14 @@ history:
   change: La razón recoge que Perspicacia «Juan», núm. 3, supone al apóstol en la boda. Jn 2:2 solo dice «sus discípulos»,
     así que no va en personas.
   source: juan-2
+  zh:
+    change: '原因里记下《洞悉圣经》“约翰”第3条推测使徒参加了婚宴。约2:2只说“他的门徒”，所以人物里不列他。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '第一件神迹：在迦拿把水变成酒'
+  summary: '在迦拿的一场婚宴上，酒喝完了，耶稣把六口石缸里的水变成酒，迦拿是拿但业的家乡。之后他和家人、门徒一起去了迦百农。'
+  reason: '附录A7-B第4行：加利利的迦拿和迦百农。《洞悉圣经》“迦拿”（第2段）说，这个神迹发生在拿但业认识耶稣的三天后；“约翰”第3条推测使徒在场，但叙述没有这样的支持。'
+  checked_on: '2026-11-25'
+  status: pending

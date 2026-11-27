@@ -3,6 +3,8 @@ id: jabez
 name: Jabez
 names:
 - name: Jabez
+  zh:
+    name: 雅比斯
 perspicacia: 1200002271#1
 disambiguation: Jabez el judaíta (núm. 1 de Perspicacia); no la población de Judá llamada Jabez.
 summary: Judaíta más honorable que sus hermanos. Su madre lo llamó así por el dolor del parto. Pidió a Dios que lo bendijera,
@@ -15,6 +17,17 @@ links:
 - title: 'Perspicacia: «Jabez»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jabez/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅比斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%AF%94%E6%96%AF/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 犹大人雅比斯（《洞悉圣经》第1条）；不是犹大名叫雅比斯的居民点。
+  name: 雅比斯
+  reason: 《洞悉圣经》“雅比斯”；代上4:9、10。
+  summary: 犹大人，比他的弟兄更受尊敬。他的母亲因生产的痛苦给他起名。他求上帝祝福他、扩张他的境界、保护他，上帝应允了他。
+  checked_on: '2026-11-27'
+  status: pending

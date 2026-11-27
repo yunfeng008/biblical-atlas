@@ -3,6 +3,8 @@ id: midin
 name: Midín
 names:
 - name: Midín
+  zh:
+    name: 密丁
 type: city
 lat: 31.74153
 lon: 35.40589
@@ -21,5 +23,15 @@ links:
 - title: 'Perspicacia: «Midín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mid%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“密丁”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AF%86%E4%B8%81/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: 基尔贝特·阿布·塔巴克，OpenBible 的第一个定点，《洞悉圣经》认为可能。
+  name: 密丁
+  reason: 《洞悉圣经》“密丁”；书15:61。OpenBible：只取这个点。
+  summary: 犹大旷野的地方。可能是基尔贝特·阿布·塔巴克，在布凯亚低地的平原，靠近死海西北端。
+  checked_on: '2026-11-25'
+  status: pending

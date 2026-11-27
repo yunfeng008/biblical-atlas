@@ -3,8 +3,13 @@ id: aretas
 name: Aretas
 names:
 - name: Aretas
+  zh:
+    name: '亚哩达'
 - name: Aretas IV
   note: Así lo numeran la nota de estudio de 2Co 11:32 y Perspicacia «Arabia», porque hubo otros reyes árabes con su nombre.
+  zh:
+    name: '亚哩达四世'
+    note: '林后11:32的学习注释和《洞悉圣经》“阿拉伯”这样编号，因为还有其他同名的阿拉伯王。'
 perspicacia: '1200000356'
 date:
   from: -8
@@ -14,6 +19,8 @@ date:
   type: anchored
   chronology: tnm
   text: reinó de c. 9 a.e.c. a 40 e.c.
+  zh:
+    text: '约公元前9年到公元40年在位'
 summary: Rey árabe de los nabateos, conocido como Aretas IV, que reinó desde Petra y dominó Damasco. Su gobernador vigilaba
   la ciudad para prender a Pablo. Casó a una hija con Herodes Antipas, que la repudió por Herodías.
 reason: Perspicacia «Aretas», párr. 1 y 2, y «Arabia», párrafo de los nabateos. La nota de estudio de 2Co 11:32 da su reinado,
@@ -26,12 +33,21 @@ links:
 - title: 'Perspicacia: «Aretas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aretas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚哩达”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%A9%E8%BE%BE/'
 - title: 'Perspicacia: «Arabia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arabia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“阿拉伯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E6%8B%89%E4%BC%AF/'
 - title: 2 Corintios 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-corintios/11/
   type: bible
+  zh:
+    title: '哥林多后书 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%90%8E%E4%B9%A6/11/'
 relations:
 - type: lived_in
   place: arabia
@@ -43,5 +59,13 @@ relations:
     11:32 lo llama rey árabe.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“阿拉伯”说他是纳巴泰人的王，在阿拉伯北部，以佩特拉为首都；林后11:32的注释称他为阿拉伯王。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚哩达'
+  summary: '纳巴泰人的阿拉伯王，人称亚哩达四世，在佩特拉统治，控制大马士革。他的总督守着城要抓保罗。他把一个女儿嫁给希律·安提帕，安提帕为了希罗底把她休了。'
+  reason: '《洞悉圣经》“亚哩达”第1、2段和“阿拉伯”论纳巴泰人的段落。林后11:32的学习注释给出他的在位时间，约公元前9年到公元40年，以及他的首都佩特拉。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: guerson
 name: Guersón
 names:
 - name: Guersón
+  zh:
+    name: 革顺
 - name: Guersom
   note: Variante de su nombre en 1 Crónicas 6, según Perspicacia.
+  zh:
+    name: 革舜
+    note: 按《洞悉圣经》，这是他在历代志上6章用的名字变体。
 perspicacia: '1200001663'
 summary: Primero de los tres hijos de Leví. De él vienen los guersonitas; sus hijos fueron Libní y Simeí.
 reason: Perspicacia «Guersón»; Gé 46:11.
@@ -20,9 +25,15 @@ links:
 - title: 'Perspicacia: «Guersón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guers%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“革顺”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%A9%E9%A1%BA/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: levi-hijo-de-jacob
@@ -38,6 +49,8 @@ relations:
   reason: 'Gé 46:11: aparece entre los hijos de Leví.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创46:11：他列在利未的儿子当中。
 - type: lived_in
   place: egipto
   inferred: false
@@ -46,6 +59,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: figura en la lista de la casa de Jacob que se instaló en Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他列在雅各家到埃及定居的名单里。
 - type: kin
   person: cohat
   word: brother
@@ -58,6 +73,8 @@ relations:
   reason: 'Éx 6:16: Cohat es otro de los tres hijos de Leví.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:16：哥辖是利未另外三个儿子之一。
 - type: kin
   person: merari
   word: brother
@@ -70,9 +87,19 @@ relations:
   reason: 'Éx 6:16: Merarí es otro de los tres hijos de Leví.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:16：米拉利是利未另外三个儿子之一。
 disambiguation: Guersón hijo de Leví, llamado también Guersom; no Guersom, el primogénito de Moisés.
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - guersom-hijo-de-moises
 - guersom-descendiente-de-finehas
+
+zh:
+  disambiguation: 利未的儿子革顺，也叫革舜；不是摩西的长子革舜。
+  name: 革顺
+  reason: 《洞悉圣经》“革顺”；创46:11。
+  summary: 利未的三个儿子中的长子。革顺人就是从他来的；他的儿子是立尼和示每。
+  checked_on: '2026-11-27'
+  status: pending

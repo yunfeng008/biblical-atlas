@@ -3,6 +3,8 @@ id: guni-el-gadita
 name: Guní
 names:
 - name: Guní
+  zh:
+    name: 基尼
 perspicacia: 1200001783#2
 disambiguation: Guní el gadita (1Cr 5:15); no es ninguno de los otros Guní que numera Perspicacia «Guní».
 distinct_from:
@@ -16,6 +18,17 @@ links:
 - title: 'Perspicacia: «Guní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gun%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“古尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%A4%E5%B0%BC/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 迦得人基尼（代上5:15）；不是《洞悉圣经》“基尼”条下编号的其他基尼。
+  name: 基尼
+  reason: 《洞悉圣经》“基尼”第2条；代上5:15。
+  summary: 迦得人，押别的父亲，亚希的先祖；亚希是一个父家的首领。
+  checked_on: '2026-11-27'
+  status: pending

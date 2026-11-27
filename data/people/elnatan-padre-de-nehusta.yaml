@@ -3,6 +3,8 @@ id: elnatan-padre-de-nehusta
 name: Elnatán
 names:
 - name: Elnatán
+  zh:
+    name: 以利拿单
 perspicacia: 1200001331#1
 disambiguation: El padre de Nehustá, en tiempos de los reyes; no ninguno de los tres Elnatán que Esdras envió a Casifía.
 summary: Hombre de Jerusalén, padre de Nehustá y, por ella, abuelo materno del rey Joaquín.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Elnatán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elnat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%8B%BF%E5%8D%95/
 - title: 2 Reyes 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/24/
   type: bible
+  zh:
+    title: 列王纪下 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/24/
 not_claimed:
 - 'Que sea con seguridad Elnatán hijo de Acbor (Jer 26:22; 36:12): Perspicacia «Elnatán» dice quizás, y «Acbor», núm. 2, lo
   da por muy probable.'
@@ -30,18 +38,34 @@ relations:
   reason: 2Re 24:8 lo llama Elnatán de Jerusalén.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下24:8称他为耶路撒冷的以利拿单。
 history:
 - date: '2026-10-12'
   change: 'La identificación con Elnatán hijo de Acbor pasa de posible a probable: Perspicacia «Acbor», núm. 2, la da con
     mucha probabilidad.'
   source: it-acbor
+  zh:
+    change: 他和亚革波的儿子以利拿单是同一人的说法由可能变为很可能：《洞悉圣经》“亚革波”第2条说这很有可能。
 - date: '2026-10-14'
   change: La desambiguación deja de citar un versículo de Esdras 8, donde este Elnatán no sale; Perspicacia «Elnatán» separa
     al núm. 1 de los tres de Esdras.
   source: it-elnatan
+  zh:
+    change: 区别说明不再引用拉8章的一节经文，这个以利拿单没有出现在那里；《洞悉圣经》“以利拿单”把第1条和以斯拉的三位分开。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - elnatan-maestro
 - elnatan-primer-jefe
 - elnatan-segundo-jefe
+
+zh:
+  disambiguation: 尼护施她的父亲，生活在列王时代；不是以斯拉派往迦西斐雅的三位以利拿单。
+  name: 以利拿单
+  not_claimed:
+  - 他肯定就是押博的儿子以利拿单（耶26:22；36:12）：《洞悉圣经》“以利拿单”只说也许，“押博”第2条认为很可能。
+  reason: 《洞悉圣经》“以利拿单”第1条；王下24:8。
+  summary: 耶路撒冷人，尼护施她的父亲，因此是约雅斤王的外祖父。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: hanes
 name: Hanés
 names:
 - name: Hanés
+  zh:
+    name: '哈内斯'
 type: city
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
   note: 'Centro: punto de la ficha af301ca de OpenBible, Egipto. El radio de 250 km es nuestro y abarca el delta y el Egipto
     medio.'
   coord_source: calculation
+  zh:
+    name: '埃及，下去求助的人要去的地方'
+    reason: '赛30:2-4提到它和琐安，说的是那些下埃及求助的人。《洞悉圣经》不知道它的位置。'
+    note: '中心：OpenBible af301ca 条目的埃及点。250公里半径是我们划的，覆盖三角洲和中埃及。'
 summary: 'Lugar de Is 30:4, en el aviso contra los que bajan a Egipto en busca de ayuda: allí han llegado unos mensajeros.
   No se sabe con seguridad dónde estaba.'
 reason: 'Perspicacia «Hanés»; Is 30:1-5. Sin punto: jw.org no la sitúa y el mapa solo muestra la zona que da el texto.'
@@ -40,8 +46,23 @@ links:
 - title: 'Perspicacia: «Hanés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Han%C3%A9s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈内斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%86%85%E6%96%AF/'
 - title: Isaías 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/30/
   type: bible
+  zh:
+    title: '以赛亚书 30（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/30/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '哈内斯'
+  summary: '赛30:4提到的地方，在警告那些下埃及求助的人时说：一些使者已经到了那里。不知道它确切在哪里。'
+  reason: '《洞悉圣经》“哈内斯”；赛30:1-5。没有点：jw.org 没有给它定位，地图只显示经文给出的区域。'
+  not_claimed:
+  - '哈内斯就是赫拉克利奥波利斯或其他具体地点：《洞悉圣经》说不知道它的确切位置。'
+  - '那些使者是谁：《洞悉圣经》提到，有人认为是犹太人，也有人认为是法老派来的。'
+  checked_on: '2026-11-25'
+  status: pending

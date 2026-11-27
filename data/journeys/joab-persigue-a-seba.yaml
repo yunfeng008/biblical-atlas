@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱之后，大卫已在耶路撒冷作王）'
 companions:
 - abisai
 summary: Los hombres de Joab salen de Jerusalén tras Seba. Junto a la gran piedra de Gabaón, Joab mata a Amasá. Sigue a Seba
@@ -42,6 +44,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱之后，大卫已在耶路撒冷作王）'
   note: null
   reason: '2Sa 20:7: los hombres de Joab y los guerreros salen de Jerusalén tras Seba. Fecha: la del suceso joab-mata-a-amasa.'
   sources:
@@ -51,6 +55,8 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒下20:7：约押的人和勇士从耶路撒冷出发追赶示巴。日期：“约押杀了亚玛撒”事件的日期。'
 - order: 2
   place: gabaon
   reference: 2Sa 20:8-13
@@ -62,6 +68,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱之后，大卫已在耶路撒冷作王）'
   note: Junto a la gran piedra, Joab mata a Amasá.
   reason: '2Sa 20:8-10: cerca de la gran piedra de Gabaón les sale al paso Amasá. Fecha: la del suceso joab-mata-a-amasa.'
   sources:
@@ -72,6 +80,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在大磐石旁，约押杀了亚玛撒。'
+    reason: '撒下20:8-10：亚玛撒在大磐石旁迎面走来。日期：“约押杀了亚玛撒”事件的日期。'
 - order: 3
   place: abel-de-bet-maaca
   reference: 2Sa 20:14-22
@@ -83,6 +94,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱之后，大卫已在耶路撒冷作王）'
   note: Seba había cruzado todas las tribus hasta allí; una mujer sabia trata con Joab.
   reason: '2Sa 20:14-22: Joab cerca Abel de Bet-Maacá y la ciudad le arroja la cabeza de Seba. Fecha: la del suceso joab-sitia-abel-de-bet-maaca.'
   sources:
@@ -93,6 +106,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '示巴走遍各支派，逃到那里；一个智慧的妇人与约押交涉。'
+    reason: '撒下20:14-22：约押围攻亚伯·伯·玛迦，城里人把示巴的首级丢给他。日期：“约押围攻亚伯·伯·玛迦”事件的日期。'
 - order: 4
   place: jerusalen
   reference: 2Sa 20:22
@@ -104,6 +120,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱之后，大卫已在耶路撒冷作王）'
   note: null
   reason: '2Sa 20:22: acabada la rebelión, Joab vuelve al rey en Jerusalén. Fecha: la del suceso joab-sitia-abel-de-bet-maaca.'
   sources:
@@ -113,3 +131,11 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒下20:22：叛乱平定后，约押回到耶路撒冷的王那里。日期：“约押围攻亚伯·伯·玛迦”事件的日期。'
+zh:
+  name: '约押追赶示巴'
+  summary: '约押的人从耶路撒冷出发追赶示巴。在基遍的大磐石旁，约押杀了亚玛撒。他一直追示巴到亚伯·伯·玛迦，城里人把示巴的首级交给他，他就回王那里去了。'
+  reason: '撒下20:4-22；大卫把命令交给亚比筛，约押和他一起追赶示巴（20:6、10）。《洞悉圣经》“约押”条第2条和“亚伯·伯·玛迦”条。没有年份：在公元前1070年到约1040年之间。'
+  checked_on: '2026-11-27'
+  status: pending

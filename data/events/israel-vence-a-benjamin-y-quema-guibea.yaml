@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+  zh:
+    text: '约公元前1450年至约公元前1400年之间（叙事时间：约书亚死后不久，非尼哈仍任大祭司）'
 narrative_order:
   series: jueces-apendice
   order: 20029
@@ -16,6 +18,8 @@ narrative_order:
     since: israel-pierde-la-segunda-batalla-contra-benjamin
     days: 1
     reason: 'Jue 20:26-30: tras la segunda derrota ayunan en Betel aquel día; allí Jehová les promete la victoria para mañana, el tercer día de lucha.'
+    zh:
+      reason: '士20:26-30：第二次战败之后，他们那天在伯特利禁食；耶和华在那里应许第二天、也就是战斗的第三天给他们胜利。'
 places:
 - guibea-de-benjamin
 - baal-tamar
@@ -38,10 +42,22 @@ links:
 - title: Jueces 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/20/
   type: bible
+  zh:
+    title: '士师记 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/20/'
 history:
 - date: '2026-09-29'
   change: 'Pasa de la serie jueces a jueces-apendice. Perspicacia «Jueces, Libro de», «Orden del libro», pone los capítulos
     19 a 21 poco después de morir Josué, aparte de los jueces; en su serie adelantaban Jue 1:8-11:3.'
   source: it-jueces
+  zh:
+    change: '从士师系列改到士师记附录系列。《洞悉圣经》“士师记”（“本书的次序”一节）说，第19至21章发生在约书亚死后不久，不属于士师的事迹；在原系列里，这些事排在士1:8-11:3之前。'
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: '以色列人打败便雅悯人，烧毁基比亚'
+  summary: '第三天，以色列人假装撤退，把便雅悯人引出基比亚；主力在巴力他玛列阵。埋伏的人进城放火烧城；便雅悯人看见烟，就知道自己完了。'
+  reason: '《洞悉圣经》“巴力他玛”和“基比亚”第2条：两次失败之后，他们获胜，烧毁了基比亚。日期：《洞悉圣经》“士师记”（“本书的次序”一节）：约书亚死后不久（约公元前1450年）；最后是一代人的时间：非尼哈仍任大祭司（《洞悉圣经》“非尼哈”）。'
+  checked_on: '2026-11-25'
+  status: pending

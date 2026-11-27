@@ -3,6 +3,8 @@ id: adon
 name: Adón
 names:
 - name: Adón
+  zh:
+    name: '亚顿'
 type: city
 lat: 32.543333
 lon: 44.422222
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Adón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ad%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚顿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E4%BD%86/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '亚顿'
+  summary: '很可能是巴比伦的一个地方，有些从那里来的人无法证明自己的家谱。有人认为这是一个人的名字。'
+  reason: '《洞悉圣经》“亚顿”；拉2:59。OpenBible：仅取该点。'
+  coord_note: 'OpenBible只把它定位于巴比伦，并给出巴比伦城的地点；实际地点不详。'
+  checked_on: '2026-11-25'
+  status: pending

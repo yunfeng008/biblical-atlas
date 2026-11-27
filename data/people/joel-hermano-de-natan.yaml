@@ -3,6 +3,8 @@ id: joel-hermano-de-natan
 name: Joel
 names:
 - name: Joel
+  zh:
+    name: 约珥
 perspicacia: 1200002481#6
 disambiguation: Joel hermano de Natán, guerrero de David en 1Cr 11:38; no el profeta, el hijo de Samuel ni otros de ese nombre.
 distinct_from:
@@ -27,6 +29,9 @@ links:
 - title: 'Perspicacia: «Joel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%8F%A5/
 relations:
 - type: kin
   person: natan-de-zoba
@@ -38,6 +43,8 @@ relations:
   reason: '1Cr 11:38: Joel, hermano de Natán; Perspicacia «Natán», núm. 3.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:38：拿单的兄弟约珥；《洞悉圣经》“拿单”第3条。
 - type: tie
   person: david
   word: master
@@ -47,5 +54,15 @@ relations:
   reason: '1Cr 11:38: figura entre los valientes de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:38：他列在大卫的勇士当中。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约珥
+  disambiguation: 拿单的兄弟约珥，大卫的勇士（代上11:38）；不是先知，也不是撒母耳的儿子和其他同名的人。
+  summary: 拿单的兄弟，琐巴人，大卫的勇士之一，和他的侄子以迦一样。
+  reason: 《洞悉圣经》“约珥”第6条和“拿单”第3条；代上11:38。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jehoiada-padre-de-benaya
 name: Jehoiadá
 names:
 - name: Jehoiadá
+  zh:
+    name: 耶何耶大
 perspicacia: 1200002376#1
 disambiguation: El padre de Benaya, en tiempos de David; no su probable nieto, el consejero de David, ni el sumo sacerdote
   que derrocó a Atalía.
@@ -22,12 +24,21 @@ links:
 - title: 'Perspicacia: «Jehoiadá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehoiad%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶何耶大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E8%80%B6%E5%A4%A7/
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: 撒母耳记下 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/
 - title: 2 Samuel 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/20/
   type: bible
+  zh:
+    title: 撒母耳记下 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/20/
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -41,6 +52,8 @@ relations:
     lo llama caudillo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:27：他带领亚伦的后裔，带了三千七百人到希伯仑；《洞悉圣经》“耶何耶大”第1条称他为首领。
 - type: holds_office
   office: priest
   inferred: false
@@ -50,7 +63,17 @@ relations:
   reason: 1Cr 27:5 lo llama sacerdote principal; por eso Perspicacia «Jehoiadá», núm. 1, lo liga al sacerdocio.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:5称他为祭司长；所以《洞悉圣经》“耶何耶大”第1条把他和祭司职分联系起来。
 distinct_from:
 - jehoiada-sumo-sacerdote
 - jehoiada-de-tiempos-de-jeremias
 - jehoiada-hijo-de-benaya
+
+zh:
+  name: 耶何耶大
+  disambiguation: 大卫时代比拿雅的父亲；不是他很可能的孙子、大卫的谋士，也不是推翻亚他利雅的大祭司。
+  summary: 比拿雅的父亲；比拿雅是基利提人和比利提人的首领。他和祭司职分有关：人们称他为祭司长和亚伦后裔的首领；大卫在希伯仑作王时，他也在场。
+  reason: 《洞悉圣经》“耶何耶大”第1条；撒下8:18；代上12:27；27:5。
+  checked_on: '2026-11-27'
+  status: pending

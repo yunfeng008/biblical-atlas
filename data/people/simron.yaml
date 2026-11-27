@@ -3,6 +3,8 @@ id: simron
 name: Simrón
 names:
 - name: Simrón
+  zh:
+    name: 伸仑
 perspicacia: '1200004054'
 disambiguation: Simrón hijo de Isacar; no la ciudad de Zabulón del mismo nombre.
 summary: Hijo de Isacar que estuvo entre los israelitas que bajaron a Egipto. Sus descendientes formaron la familia de los
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Simrón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Simr%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“申仑”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%94%B3%E4%BB%91/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: isacar-hijo-de-jacob
@@ -33,6 +41,8 @@ relations:
   reason: 'Gé 46:13: aparece entre los hijos de Isacar.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创46:13：他列在以萨迦的儿子们当中。
 - type: lived_in
   place: egipto
   inferred: false
@@ -41,5 +51,15 @@ relations:
   reason: 'Gé 46:8, 26, 27: figura en la lista de la casa de Jacob que se instaló en Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他列在雅各一家下埃及定居的名单中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 以萨迦的儿子伸仑，不是西布伦同名的城。
+  name: 伸仑
+  reason: 《洞悉圣经》“伸仑”第1条；创46:13。
+  summary: 以萨迦的儿子，是下埃及的以色列人之一。他的后代组成了伸仑家族。
+  checked_on: '2026-11-27'
+  status: pending

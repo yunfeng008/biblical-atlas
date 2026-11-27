@@ -3,8 +3,13 @@ id: jehoiarib
 name: Jehoiarib
 names:
 - name: Jehoiarib
+  zh:
+    name: 耶何雅立
 - name: Joiarib
   note: Así lo llama Ne 11:10; Perspicacia «Joiarib», núm. 1, dice que es el mismo.
+  zh:
+    name: 约雅立
+    note: 尼11:10这样称呼他；《洞悉圣经》“约雅立”第1条说他就是同一个人。
 perspicacia: '1200002378'
 summary: Sacerdote cuya casa paterna recibió por suertes el primero de los 24 turnos de David. Descendientes suyos, o un sacerdote
   del mismo nombre, vivieron en Jerusalén tras el destierro.
@@ -20,6 +25,9 @@ links:
 - title: 'Perspicacia: «Jehoiarib»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehoiarib/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶何雅立”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E9%9B%85%E7%AB%8B/
 relations:
 - type: holds_office
   office: priest
@@ -31,6 +39,8 @@ relations:
   reason: 1Cr 9:10 lo nombra entre los sacerdotes; Perspicacia «Jehoiarib» lo llama sacerdote.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:10把他列在祭司当中；《洞悉圣经》“耶何雅立”称他为祭司。
 - type: kin
   person: aaron
   word: ancestor
@@ -41,6 +51,8 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:7 da a esta casa el primero.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:1先列出亚伦的子孙，分成各个班次，24:7把第一班分给这个父家。
 disambiguation: 'Jehoiarib, que Ne 11:10 llama Joiarib: cabeza de la casa sacerdotal del primer turno de David (Perspicacia
   «Jehoiarib» y «Joiarib», núm. 1).'
 checked_on: '2026-10-14'
@@ -48,3 +60,11 @@ status: verified
 distinct_from:
 - joiarib-hijo-de-zacarias
 - joiarib-maestro
+
+zh:
+  name: 耶何雅立
+  disambiguation: 尼11:10称之为约雅立的耶何雅立：大卫第一班祭司父家的首领（《洞悉圣经》“耶何雅立”和“约雅立”第1条）。
+  summary: 祭司，他的父家抽签得了大卫的二十四个班次中的第一班。他的后代，或是同名的一位祭司，被掳归回后住在耶路撒冷。
+  reason: 《洞悉圣经》“耶何雅立”；代上9:10。
+  checked_on: '2026-11-27'
+  status: pending

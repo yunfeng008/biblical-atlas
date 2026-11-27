@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: últimos sucesos del reinado de David)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：大卫作王的最后几件事）'
 narrative_order:
   series: 2-samuel
   order: 21001
@@ -35,5 +37,15 @@ links:
 - title: 2 Samuel 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/21/
   type: bible
+  zh:
+    title: '撒母耳记下 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/21/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '因为扫罗的血债，饥荒持续三年'
+  summary: '饥荒持续三年之后，耶和华向大卫启示，扫罗家有罪，因为他们攻击了基遍人。基遍人不接受钱，要求把扫罗的七个后代交给他们，在基比亚示众。'
+  reason: '撒下21:1-6；《洞悉圣经》“基遍”。基比亚只是他们要求的地方，没有指明地点。日期：大卫作王的最后几件事，那时他已在耶路撒冷（公元前1070年），按《洞悉圣经》“撒母耳记”；撒母耳记下在约公元前1040年结束。'
+  checked_on: '2026-11-25'
+  status: pending

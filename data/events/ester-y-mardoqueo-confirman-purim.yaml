@@ -2,6 +2,8 @@
 id: ester-y-mardoqueo-confirman-purim
 title: Ester y Mardoqueo confirman Purim en una segunda carta
 date:
+  zh:
+    text: '公元前483年至475年之间（叙事时间：在末底改第一封信之后、书末之前）'
   from: -482
   to: -474
   precision: range
@@ -38,6 +40,17 @@ links:
 - title: Ester 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/9/
   type: bible
+  zh:
+    title: '以斯帖记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/9/'
 search: segunda carta Purim Ester Mardoqueo
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '以斯帖和末底改以第二封信确认普珥节'
+  summary: '后来，一封以王后以斯帖和末底改的权威发出的第二封信，连同禁食和哀求，永远确认了这节期。这信传到127个省，命令也记在一本书上。'
+  reason: '以斯帖记9:29-32：末底改发出信件，以斯帖的命令加以确认。界限：第一封信（公元前483年，我们推算）和书的结尾，约公元前475年（书卷表）。《洞悉圣经》“普珥节”。'
+  search: '第二封信 普珥节 以斯帖 末底改'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: er-hijo-de-sela
 name: Er
 names:
 - name: Er
+  zh:
+    name: 珥
 perspicacia: 1200001411#2
 disambiguation: Er hijo de Selá (núm. 2 de Perspicacia); no su tío Er, primogénito de Judá, ni el Er de la genealogía de Lucas.
 summary: Hijo de Selá, el tercer hijo de Judá, y padre de Lecá.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Er»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Er/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8F%A5/
 relations:
 - type: kin
   person: sela-hijo-de-juda
@@ -25,8 +30,18 @@ relations:
   reason: '1Cr 4:21: uno de los hijos de Selá hijo de Judá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:21：他是犹大的儿子示拉的儿子之一。
 distinct_from:
 - er-hijo-de-juda
 - er-hijo-de-jesus
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 示拉的儿子珥（《洞悉圣经》第2条）；不是他的叔叔犹大的长子珥，也不是路加家谱里的珥。
+  name: 珥
+  reason: 《洞悉圣经》“珥”；代上4:21。
+  summary: 示拉的儿子（示拉是犹大的第三个儿子），利迦的父亲。
+  checked_on: '2026-11-27'
+  status: pending

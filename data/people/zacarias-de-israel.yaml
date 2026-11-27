@@ -3,6 +3,8 @@ id: zacarias-de-israel
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 disambiguation: Rey de Israel; no es el profeta Zacarías ni el padre de Juan el Bautista.
 date:
   from: -802
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 803-791 a.e.c.
+  zh:
+    text: 约公元前803–791年
 distinct_from:
 - zacarias-profeta
 - zacarias-padre-de-juan
@@ -54,9 +58,15 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: 列王纪下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/
 relations:
 - type: kin
   person: jeroboan-ii
@@ -69,6 +79,8 @@ relations:
   reason: Hijo de Jeroboán II (2Re 14:29).
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 耶罗波安二世的儿子（王下14:29）。
 - type: succeeds
   person: jeroboan-ii
   inferred: false
@@ -79,6 +91,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 他继承了父亲的王位（王下14:29）。
 - type: lived_in
   place: samaria
   inferred: false
@@ -87,6 +101,8 @@ relations:
   reason: '2Re 15:8: reinó sobre Israel en Samaria.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下15:8：他在撒玛利亚统治以色列。
 - type: died_in
   place: ibleam
   inferred: false
@@ -96,6 +112,16 @@ relations:
   reason: '2Re 15:10: Salum lo mató en Ibleam.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下15:10：沙龙在以伯莲杀了他。
 perspicacia: 1200004681#14
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以色列王撒迦利亚，不是先知撒迦利亚，也不是施洗约翰的父亲撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第14条；王下15:8-12。
+  summary: 耶罗波安二世的儿子，耶户王朝的最后一位王。他的统治约在792年才稳固；六个月后，沙龙杀了他。
+  checked_on: '2026-11-27'
+  status: pending

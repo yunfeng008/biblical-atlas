@@ -3,8 +3,13 @@ id: sobec
 name: Sobec
 names:
 - name: Sobec
+  zh:
+    name: 朔比
 - name: Sobeq
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 朔比
+    note: 《洞悉圣经》标题的拼写。
 perspicacia: '1200004078'
 summary: Israelita, o cabeza de una familia representada, entre los que sellaron la promesa de los días de Nehemías (455 a.e.c.).
 reason: Perspicacia «Sobeq»; Ne 10:24.
@@ -15,5 +20,15 @@ links:
 - title: 'Perspicacia: «Sobeq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sobeq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“朔百”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%94%E7%99%BE/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 朔比
+  reason: 《洞悉圣经》“朔比”；尼10:24。
+  summary: 以色列人，或一个家族的代表，在尼希米时代（公元前455年）签了约的人之一。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 746-716 a.e.c.
+  zh:
+    text: '公元前746–716年'
 places:
 - jerusalen
 summary: Veintinueve años en Jerusalén; en su sexto año cayó Samaria.
@@ -27,6 +29,15 @@ history:
   change: Perspicacia «Ezequías» y el estudio 3 daban 745-717 a.e.c.; A6-B, más reciente, da 746 para su comienzo y 716 para
     Manasés.
   source: tnm-a6-b
+  zh:
+    change: '《洞悉圣经》“希西家”条和研究3给出公元前745–717年；较新的附表A6-B给出他登基在公元前746年、玛拿西登基在公元前716年。'
 search: Ezequías rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '希西家在犹大作王'
+  summary: '在耶路撒冷作王二十九年；他作王第六年，撒玛利亚陷落。'
+  reason: '日期出自附表A6-B；本王在位到继任者登基为止。在位年数见王下18章。'
+  search: '希西家 王'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jaquim-de-tiempos-de-david
 name: Jaquim
 names:
 - name: Jaquim
+  zh:
+    name: 雅金
 perspicacia: 1200002309#2
 disambiguation: El sacerdote de la duodécima división (1Cr 24:12); no Jaquim el benjaminita que numera Perspicacia «Jaquim»,
   núm. 1.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jaquim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jaquim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅金”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E9%87%91/
 relations:
 - type: kin
   person: aaron
@@ -26,6 +31,8 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:12 da a esta casa el duodécimo.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:1开始列出亚伦的后裔分班，24:12把第12班给了这个父家。
 - type: holds_office
   office: priest
   inferred: false
@@ -35,7 +42,17 @@ relations:
   reason: '1Cr 24:12: encabeza una de las casas sacerdotales de 24:4-6; Perspicacia «Jaquim» lo trata como sacerdote.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:12：他是24:4-6所列祭司父家之一的首领；《洞悉圣经》“雅金”把他当作祭司。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - jaquim-descendiente-de-simei
+
+zh:
+  disambiguation: 第十二班的祭司（代上24:12）；不是《洞悉圣经》“雅金”第1条编号的便雅悯人雅金。
+  name: 雅金
+  reason: 《洞悉圣经》“雅金”第2条；代上24:12。
+  summary: 祭司，他的父家抽中了大卫统治时期24班圣职中的第12班。
+  checked_on: '2026-11-27'
+  status: pending

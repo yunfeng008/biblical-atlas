@@ -3,6 +3,8 @@ id: samai-hijo-de-requem
 name: Samái
 names:
 - name: Samái
+  zh:
+    name: 沙买
 perspicacia: 1200003943#2
 summary: Hijo de Réquem y padre de Maón, de la rama de Caleb en la tribu de Judá.
 reason: Perspicacia «Samai», núm. 2; 1Cr 2:44, 45.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Samai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙迈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E8%BF%88/
 relations:
 - type: kin
   person: requem-hijo-de-hebron
@@ -23,9 +28,19 @@ relations:
   reason: '1Cr 2:44: Réquem fue padre de Samái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:44：利金是沙买的父亲。
 disambiguation: Samái hijo de Réquem, de la rama de Caleb; no Samái hijo de Onam, de la rama de Jerahmeel.
 distinct_from:
 - samai-hijo-de-onam
 - samai-hijo-de-mered
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 利金的儿子沙买，出自迦勒一脉；不是阿南的儿子沙买，出自耶拉篾一脉。
+  name: 沙买
+  reason: 《洞悉圣经》“沙买”第2条；代上2:44、45。
+  summary: 利金的儿子、玛安的父亲，出自犹大支派迦勒一脉。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: salman
 name: Salmán
 names:
 - name: Salmán
+  zh:
+    name: 撒勒幔
 perspicacia: '1200003935'
 summary: Saqueador de la casa de Arbel al que Oseas pone como ejemplo de una devastación reciente. La Biblia no vuelve a nombrarlo;
   Perspicacia cree más probable que sea Salmanasar V.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Salmán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salm%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒缦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%BC%A6/
 - title: Oseas 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/10/
   type: bible
+  zh:
+    title: 何西阿书 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/10/
 relations:
 - type: same_as
   person: salmanasar-v
@@ -30,5 +38,16 @@ relations:
     Israel cuando Oseas acababa su obra.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒勒幔”（何10:14）认为这个名字是撒缦以色的简称，并指出撒缦以色五世，他在何西阿结束工作时入侵以色列。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 撒勒幔
+  not_claimed:
+  - 不能断定他就是撒缦以色五世：《洞悉圣经》说这是最普遍的看法，不是确定的事。
+  reason: 《洞悉圣经》“撒勒幔”；何10:14。
+  summary: 何西阿用来作近期毁灭例子的伯亚比勒的劫掠者。圣经再也没有提到他；《洞悉圣经》认为他最可能是撒缦以色五世。
+  checked_on: '2026-11-27'
+  status: pending

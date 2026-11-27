@@ -3,6 +3,8 @@ id: jehonatan-levita-de-jehosafat
 name: Jehonatán
 names:
 - name: Jehonatán
+  zh:
+    name: 约拿单
 perspicacia: 1200002380#1
 summary: Levita del grupo que Jehosafat mandó en su año tercero a recorrer las ciudades de Judá para instruir al pueblo con
   el libro de la Ley.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jehonatán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehonat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶何拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E6%8B%BF%E5%8D%95/
 disambiguation: Levita que Jehosafat mandó a instruir en la Ley (Perspicacia «Jehonatán», núm. 1); no el secretario en cuya casa
   encerraron a Jeremías.
 checked_on: '2026-10-14'
@@ -21,3 +26,11 @@ status: verified
 distinct_from:
 - jehonatan-secretario
 - jehonatan-de-la-casa-de-semaya
+
+zh:
+  name: 约拿单
+  disambiguation: 约沙法派去教导律法的利未人（《洞悉圣经》“约拿单”第1条）；不是书记约拿单，耶利米被关在他家里。
+  summary: 约沙法第三年派去走遍犹大各城、用律法书教导百姓的那组利未人之一。
+  reason: 《洞悉圣经》“约拿单”第1条；代下17:7-9。
+  checked_on: '2026-11-27'
+  status: pending

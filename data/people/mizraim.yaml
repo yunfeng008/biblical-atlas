@@ -3,6 +3,8 @@ id: mizraim
 name: Mizraim
 names:
 - name: Mizraim
+  zh:
+    name: 麦西
 perspicacia: '1200003094'
 summary: 'Segundo hijo de Cam. De él salieron las tribus egipcias y algunas otras, y su nombre acabó designando a Egipto:
   es la palabra hebrea que las versiones traducen «Egipto».'
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Mizraim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mizraim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米连”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%BF%9E/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: cam
@@ -29,5 +37,14 @@ relations:
   reason: Gé 10:6 lo nombra entre los hijos de Cam.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:6把他列在含的儿子中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 麦西
+  reason: 《洞悉圣经》“麦西”第1、2段；创10:6、13、14。
+  summary: 含的第二个儿子。埃及各部族和其他一些部族出自他，他的名字后来指埃及：就是各译本译作“埃及”的希伯来词。
+  checked_on: '2026-11-27'
+  status: pending

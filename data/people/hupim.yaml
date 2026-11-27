@@ -3,8 +3,13 @@ id: hupim
 name: Hupim
 names:
 - name: Hupim
+  zh:
+    name: 户品
 - name: Hufam
   note: Otro nombre suyo, según Perspicacia.
+  zh:
+    name: 户犯
+    note: 据《洞悉圣经》，他的另一个名字。
 perspicacia: '1200002107'
 summary: Hijo o descendiente de Benjamín; otras listas lo hacen nieto o bisnieto por Bela e Irí. Fundó la familia de los hufamitas.
 reason: Perspicacia «Hupim»; Gé 46:21.
@@ -18,9 +23,15 @@ links:
 - title: 'Perspicacia: «Hupim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hupim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“户平”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%88%B7%E5%B9%B3/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: benjamin-hijo-de-jacob
@@ -33,6 +44,8 @@ relations:
   reason: Gé 46:21 lo cuenta entre los hijos de Benjamín; Perspicacia lo tiene por nieto o bisnieto.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:21把他算在便雅悯的儿子之中；《洞悉圣经》认为他是便雅悯的孙子或曾孙。
 - type: lived_in
   place: egipto
   inferred: false
@@ -42,6 +55,8 @@ relations:
     allí antes de morir Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:21、26：他出现在雅各一家在埃及的名单里。《洞悉圣经》“便雅悯”第1条承认，他可能在雅各死前生在那里。
 - type: kin
   person: ir
   word: ancestor
@@ -52,6 +67,8 @@ relations:
   reason: 1Cr 7:12 da a los hupim como hijos de Ir; Perspicacia «Hupim» lo hace nieto o bisnieto de Benjamín por Bela e Irí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:12说户品人是以利的儿子；《洞悉圣经》“户品”说他是便雅悯的孙子或曾孙，是经由比拉和以利。
 - type: same_as
   person: huram-de-benjamin
   certainty: probable
@@ -63,5 +80,14 @@ relations:
   reason: 'Perspicacia «Hupim» y «Huram»: al parecer, Hupim se llama Huram en 1Cr 8:5.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“户品”和“户兰”：看来户品在代上8:5被称为户兰。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 户品
+  reason: 《洞悉圣经》“户品”；创46:21。
+  summary: 便雅悯的儿子或后裔；其他名单说他是比拉和以利一系的孙子或曾孙。他创立了户犯家族。
+  checked_on: '2026-11-27'
+  status: pending

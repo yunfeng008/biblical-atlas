@@ -3,8 +3,13 @@ id: nagai
 name: Nagái
 names:
 - name: Nagái
+  zh:
+    name: '拿该'
 - name: Nagai
   note: Grafía de Perspicacia.
+  zh:
+    name: '拿该'
+    note: '《洞悉圣经》的拼写。'
 perspicacia: '1200003160'
 summary: Antepasado de Jesús que solo aparece en la genealogía de Lucas, como hijo de Maat y padre de Eslí.
 reason: Perspicacia «Nagai»; Lu 3:25.
@@ -15,9 +20,15 @@ links:
 - title: 'Perspicacia: «Nagai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nagai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拿该”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E8%AF%A5/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: maat
@@ -28,5 +39,13 @@ relations:
   reason: 'Lu 3:25, 26: Nagái, hijo de Maat.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:25、26：拿该是玛押的儿子。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '拿该'
+  summary: '耶稣的祖先，只出现在路加的家谱里，是玛押的儿子、以斯利的父亲。'
+  reason: '《洞悉圣经》“拿该”；路3:25。'
+  checked_on: '2026-11-25'
+  status: pending

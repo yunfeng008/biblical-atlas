@@ -3,6 +3,8 @@ id: parvaim
 name: Parvaim
 names:
 - name: Parvaim
+  zh:
+    name: '帕腓音'
 type: region
 lat: null
 lon: null
@@ -21,5 +23,14 @@ links:
 - title: 2 Crónicas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/3/
   type: bible
+  zh:
+    title: '历代志下 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/3/'
 checked_on: '2026-10-13'
 status: pending
+zh:
+  name: '帕腓音'
+  summary: '所罗门用以覆盖耶和华殿的金子来源地。jw.org 的任何出版物都没有说明它位于何处。'
+  reason: '代下3:6。无点也无区域：jw.org没有定位，OpenBible只是把各种不同说法凑在一起，其中包括它并非专名。'
+  checked_on: '2026-11-27'
+  status: pending

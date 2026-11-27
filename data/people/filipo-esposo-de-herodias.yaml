@@ -3,8 +3,13 @@ id: filipo-esposo-de-herodias
 name: Filipo
 names:
 - name: Filipo
+  zh:
+    name: '腓力'
 - name: Herodes Filipo
   note: Así lo llama Perspicacia para separarlo de Filipo el tetrarca, otro hijo de Herodes el Grande.
+  zh:
+    name: '希律·腓力'
+    note: '《洞悉圣经》这样称呼他，以区别于分封王腓力，大希律的另一个儿子。'
 perspicacia: 1200005013#1
 disambiguation: Primer esposo de Herodías y padre de Salomé. No es Filipo el tetrarca de Iturea y Traconítide (Lu 3:1), ni
   el apóstol Felipe, ni Felipe el evangelizador.
@@ -25,9 +30,15 @@ links:
 - title: 'Perspicacia: «Filipo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Filipo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“腓力”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%85%93%E5%8A%9B/'
 - title: 'Perspicacia: «Herodes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Herodes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希律”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%BE%8B/'
 relations:
 - type: kin
   person: herodias
@@ -41,6 +52,8 @@ relations:
   reason: Mt 14:3 llama a Herodías esposa de Filipo; Perspicacia «Herodías» cuenta que se divorció de él.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太14:3称希罗底为腓力的妻子；《洞悉圣经》“希罗底”说她和他离了婚。'
 - type: kin
   person: herodes-el-grande
   word: father
@@ -51,6 +64,8 @@ relations:
   reason: 'Perspicacia «Filipo» (núm. 1) y «Herodes» (núm. 5): hijo de Herodes el Grande y de Mariamne II.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“腓力”（第1条）和“希律”（第5条）：他是大希律和玛利安二世的儿子。'
 - type: lived_in
   place: roma
   inferred: true
@@ -59,5 +74,14 @@ relations:
   reason: 'Perspicacia «Filipo» (núm. 1): estaba en Roma cuando Herodías lo abandonó.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“腓力”（第1条）：希罗底离开他时，他住在罗马。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '腓力'
+  disambiguation: '希罗底的第一任丈夫，撒罗米的父亲。不是以土利亚和特拉可尼的分封王腓力（路3:1），也不是使徒腓力或传福音者腓力。'
+  summary: '大希律和玛利安二世的儿子。希罗底是他的妻子，也是他女儿撒罗米的母亲，后来离开他，嫁给了他的异母兄弟希律·安提帕，当时他住在罗马。'
+  reason: '《洞悉圣经》“腓力”第1条和“希律”第5条；太14:3。圣经只是顺带提到他。'
+  checked_on: '2026-11-25'
+  status: pending

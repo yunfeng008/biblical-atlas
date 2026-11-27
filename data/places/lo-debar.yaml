@@ -3,8 +3,13 @@ id: lo-debar
 name: Lo-Debar
 names:
 - name: Lo-Debar
+  zh:
+    name: 罗底巴
 - name: Lo-debar
   note: Grafía de Perspicacia.
+  zh:
+    name: 罗底巴
+    note: 《洞悉圣经》的拼法。
 type: city
 lat: 32.56576
 lon: 35.61221
@@ -28,11 +33,29 @@ links:
 - title: 'Perspicacia: «Lo-debar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lo-debar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“罗底巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E5%BA%95%E5%B7%B4/
 - title: 'Perspicacia: «Debir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Debir/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底比尔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E6%AF%94%E5%B0%94/
 - title: 2 Samuel 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/9/
   type: bible
+  zh:
+    title: 撒母耳记下 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/9/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 的第二个定点乌姆·达巴尔，《洞悉圣经》带保留地引用它作为迦得的底比尔，一般认为罗底巴就是迦得的底比尔。OpenBible 先列出的是特尔·多弗。
+  name: 罗底巴
+  not_claimed:
+  - 它是迦得的底比尔：《洞悉圣经》只把它收录为普遍看法，没有肯定。
+  reason: 《洞悉圣经》“罗底巴”和“亚米利”第2条；撒下9:4、5。OpenBible：只取这个点。
+  summary: 约旦河东的村子，亚米利的儿子玛吉住在那里。大卫派人接米非波设时，他就在那里。
+  checked_on: '2026-11-25'
+  status: pending

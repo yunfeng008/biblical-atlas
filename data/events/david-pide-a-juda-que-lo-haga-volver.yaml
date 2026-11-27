@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：押沙龙叛乱之后，大卫已在耶路撒冷作王）'
 narrative_order:
   series: 2-samuel
   order: 19008
@@ -38,5 +40,15 @@ links:
 - title: 2 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/19/
   type: bible
+  zh:
+    title: '撒母耳记下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/19/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫请犹大的长老接他回来'
+  summary: '各支派商量要不要接王回来。大卫派撒督和亚比亚他去鼓励犹大的长老，答应给亚玛撒军队的指挥权；犹大人请他回来。'
+  reason: '撒下19:8–14。王仍在玛哈念；祭司在耶路撒冷（《洞悉圣经》“撒督”第1条）。日期：从公元前1070年（研究3）到约公元前1040年，撒母耳记下结束（书卷表）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

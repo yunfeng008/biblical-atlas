@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+  zh:
+    text: '公元前1107年至公元前1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
 narrative_order:
   series: 1-samuel
   order: 22005
@@ -37,5 +39,15 @@ links:
 - title: 1 Samuel 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/22/
   type: bible
+  zh:
+    title: '撒母耳记上 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/22/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '先知迦得吩咐大卫回犹大地'
+  summary: '先知迦得告诉大卫，不要留在避难的地方，要回犹大地去。大卫听从了，进了哈列树林。'
+  reason: '撒上22:5。关于那个避难所，《洞悉圣经》“迦得”第3条认为是亚杜兰，“大卫”认为是摩押。只有大卫在哈列是确定的。在公元前1107年（大卫出生，研究3）和公元前1078年（扫罗去世，《洞悉圣经》“约拿单”第2条）之间。'
+  checked_on: '2026-11-25'
+  status: pending

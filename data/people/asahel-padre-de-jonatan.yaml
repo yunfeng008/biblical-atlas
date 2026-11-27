@@ -3,6 +3,8 @@ id: asahel-padre-de-jonatan
 name: Asahel
 names:
 - name: Asahel
+  zh:
+    name: 亚撒黑
 perspicacia: 1200000398#4
 summary: Padre del Jonatán que, con Jahzeya, se opuso a la manera de resolver los matrimonios con extranjeras en los días
   de Esdras.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Asahel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asahel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒黑”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92%E9%BB%91/
 relations: []
 checked_on: '2026-10-13'
 status: verified
@@ -22,3 +27,11 @@ distinct_from:
 - asahel-comisionado-de-ezequias
 - asahel-hijo-de-zeruya
 - asahel-levita-de-jehosafat
+
+zh:
+  disambiguation: 约拿单的父亲（拉10:15）；不是大卫的外甥亚撒黑，也不是其他人。
+  name: 亚撒黑
+  reason: 《洞悉圣经》“亚撒黑”第4条；拉10:15。
+  summary: 约拿单的父亲；约拿单和雅哈细亚一起，反对以斯拉时代处理与外邦人婚姻的办法。
+  checked_on: '2026-11-27'
+  status: pending

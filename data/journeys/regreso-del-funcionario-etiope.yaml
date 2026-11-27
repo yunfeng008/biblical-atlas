@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+  zh:
+    text: '公元33–36年之间（叙事时间：司提反死后、探望哥尼流之前）'
 companions: []
 summary: Un alto funcionario de la reina de los etíopes vuelve en su carro de adorar en Jerusalén, leyendo a Isaías. Felipe
   le explica el pasaje y lo bautiza junto al camino; él sigue su viaje contento.
@@ -35,6 +37,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+    zh:
+      text: '公元33–36年之间（叙事时间：司提反死后、探望哥尼流之前）'
   note: Había ido a adorar a Dios.
   reason: Hch 8:27, 28 dice que había ido a Jerusalén a adorar y que volvía. Fecha del suceso felipe-y-el-funcionario-etiope.
   sources:
@@ -42,6 +46,9 @@ stops:
   - it-eunuco
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他曾去敬拜上帝。'
+    reason: '徒8:27、28说他曾去耶路撒冷敬拜，正在回去。日期见“腓利与埃塞俄比亚官员”事件。'
 - order: 2
   place: gaza
   reference: Hch 8:26-39
@@ -53,6 +60,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+    zh:
+      text: '公元33–36年之间（叙事时间：司提反死后、探望哥尼流之前）'
   note: Lo bautizan en el camino a Gaza. Después sigue hacia su tierra, Etiopía, que el texto no narra.
   reason: Hch 8:26-28 sitúa el encuentro en el camino de Jerusalén a Gaza; el punto de la ciudad solo marca la dirección.
     Fecha del suceso felipe-y-el-funcionario-etiope.
@@ -61,4 +70,13 @@ stops:
   - it-gaza
   - it-etiopia
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '他在去迦萨的路上受浸。之后他继续去自己的国家埃塞俄比亚，经文没有叙述。'
+    reason: '徒8:26-28把这次相遇定在从耶路撒冷去迦萨的路上；迦萨那个点只标明方向。日期见“腓利与埃塞俄比亚官员”事件。'
+zh:
+  name: '埃塞俄比亚官员从耶路撒冷返回'
+  summary: '埃塞俄比亚女王的一位高官坐着车从耶路撒冷敬拜回来，路上读以赛亚书。腓利给他讲解那段经文，在路边给他施浸，他欢欢喜喜地继续赶路。'
+  reason: '徒8:27、28给出出发地和路程。日期见“腓利与埃塞俄比亚官员”事件。目的地埃塞俄比亚没有叙述，写在注释里。'
+  checked_on: '2026-11-25'
   status: pending

@@ -3,6 +3,8 @@ id: huram-de-benjamin
 name: Huram
 names:
 - name: Huram
+  zh:
+    name: 户兰
 perspicacia: '1200002110'
 disambiguation: Huram el benjamita de la lista de Bela; no Hiram, rey de Tiro, ni el artesano Hiram, a quienes Crónicas llama
   también Huram.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Huram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Huram/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“户兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%88%B7%E5%85%B0/
 relations:
 - type: kin
   person: bela-hijo-de-benjamin
@@ -26,5 +31,15 @@ relations:
   reason: 1Cr 8:5 lo pone entre los hijos de Bela; Perspicacia «Huram» lo hace nieto o bisnieto de Benjamín por Bela e Irí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:5把他列在比拉的儿子之中；《洞悉圣经》“户兰”说他是便雅悯的孙子或曾孙，是经由比拉和以利。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 比拉名单里的便雅悯人户兰；不是推罗王希兰，也不是工匠希兰，历代志也称他们为户兰。
+  name: 户兰
+  reason: 《洞悉圣经》“户兰”；代上8:3-5。
+  summary: 便雅悯人，很可能是便雅悯的孙子或曾孙，是经由比拉和以利。《洞悉圣经》认为他看来就是户品。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1473 y 1301 a.e.c. (tiempo narrativo: en tiempos de los jueces y en vida de Boaz)'
+  zh:
+    text: '公元前1473年到1301年之间（叙事时间：士师时代，波阿斯在世时）'
 companions:
 - noemi
 - mahlon
@@ -39,6 +41,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1301 a.e.c. (tiempo narrativo: en tiempos de los jueces y en vida de Boaz)'
+    zh:
+      text: '公元前1473年到1301年之间（叙事时间：士师时代，波阿斯在世时）'
   note: Salida, por el hambre.
   reason: 'Rut 1:1, 2: Elimélec es de Belén de Judá y se va con su familia. Suceso ancla: elimelec-se-va-a-moab (tras la entrada
     en Canaán, 1473, y en vida de Boaz, siglo XIV).'
@@ -49,6 +53,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '因饥荒出发。'
+    reason: '得1:1、2：以利米勒是犹大伯利恒人，带着全家离开。锚定事件：以利米勒去摩押（进入迦南之后，1473年；波阿斯在世，公元前14世纪）。'
 - order: 2
   place: moab
   reference: Rut 1:2-5
@@ -60,6 +67,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1301 a.e.c. (tiempo narrativo: en tiempos de los jueces y en vida de Boaz)'
+    zh:
+      text: '公元前1473年到1301年之间（叙事时间：士师时代，波阿斯在世时）'
   note: Llegada. Allí mueren él y, unos diez años después, sus dos hijos.
   reason: 'Rut 1:2-5: se instalan en Moab como extranjeros; allí mueren Elimélec, Mahlón y Kilión. Suceso ancla: elimelec-se-va-a-moab
     (tras la entrada en Canaán, 1473, y en vida de Boaz, siglo XIV).'
@@ -70,3 +79,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达。他们在那里死了，约十年后，两个儿子也死了。'
+    reason: '得1:2-5：他们在摩押住下来，作寄居的；以利米勒、玛伦和基连死在那里。锚定事件：以利米勒去摩押（进入迦南之后，1473年；波阿斯在世，公元前14世纪）。'
+zh:
+  name: '以利米勒去摩押'
+  summary: '饥荒的时候，以利米勒带着妻子拿俄米和儿子玛伦、基连离开伯利恒，去摩押住下来。他死在那里，几年后，两个儿子也死了。'
+  reason: '得1:1-5给出出发和到达。jw.org 上没有年份：进入迦南之后（1473年，研究3），波阿斯在世，公元前14世纪（《洞悉圣经》“波阿斯”条第1条）。'
+  checked_on: '2026-11-27'
+  status: pending

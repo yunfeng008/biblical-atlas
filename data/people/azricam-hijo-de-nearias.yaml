@@ -3,6 +3,8 @@ id: azricam-hijo-de-nearias
 name: Azricam
 names:
 - name: Azricam
+  zh:
+    name: 亚斯利甘
 perspicacia: 1200000501#4
 summary: El tercero de los hijos de Nearías que se nombran, de la línea de David.
 reason: Perspicacia «Azriqam»; 1Cr 3:23.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Azriqam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azriqam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚斯利甘”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E5%88%A9%E7%94%98/
 relations:
 - type: kin
   person: nearias-hijo-de-semaya
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 3:23: uno de los tres hijos de Nearías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:23：尼利亚的三个儿子之一。
 disambiguation: 'Azricam núm. 4 de Perspicacia: descendiente de David, hijo de Nearías. No el benjamita hijo de Azel ni el
   levita merarita.'
 checked_on: '2026-10-13'
@@ -32,3 +39,11 @@ distinct_from:
 - azricam-hijo-de-azel
 - azricam-hijo-de-hasabias
 - azricam-jefe-del-palacio
+
+zh:
+  disambiguation: 《洞悉圣经》第4条亚斯利甘：大卫的后代，尼利亚的儿子。不是亚色的儿子，也不是米拉利的利未人。
+  name: 亚斯利甘
+  reason: 《洞悉圣经》“亚斯利甘”；代上3:23。
+  summary: 尼利亚的儿子中提到的第三个，大卫一系的后代。
+  checked_on: '2026-11-27'
+  status: pending

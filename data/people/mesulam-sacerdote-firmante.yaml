@@ -3,6 +3,8 @@ id: mesulam-sacerdote-firmante
 name: Mesulam
 names:
 - name: Mesulam
+  zh:
+    name: 米书兰
 perspicacia: 1200003014#19
 summary: Sacerdote, o su antepasado, que apoyó con su sello la promesa de fidelidad que propusieron los levitas en 455 a.e.c.
 reason: Perspicacia «Mesulam», núm. 19; Ne 10:7.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Mesulam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesulam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米书兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E4%B9%A6%E5%85%B0/
 relations:
 - type: holds_office
   office: priest
@@ -22,6 +27,8 @@ relations:
   reason: 'Ne 10:8 cierra la lista: «esos son los sacerdotes».'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼10:8结束这份名单：“这些是祭司。”
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -44,3 +51,11 @@ distinct_from:
 - mesulam-portero
 - salum-hijo-de-sadoc
 disambiguation: Mesulam, sacerdote que, él o un antepasado, apoyó la promesa de Ne 10 (Perspicacia «Mesulam», núm. 19).
+
+zh:
+  disambiguation: 祭司米书兰，他本人或一位先祖，在尼10所记的约上盖了印（《洞悉圣经》“米书兰”第19条）。
+  name: 米书兰
+  reason: 《洞悉圣经》“米书兰”第19条；尼10:7。
+  summary: 祭司，或是他的先祖，在公元前455年为利未人提出的忠诚之约盖了印。
+  checked_on: '2026-11-27'
+  status: pending

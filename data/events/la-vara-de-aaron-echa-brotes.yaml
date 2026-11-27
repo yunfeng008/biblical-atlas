@@ -10,6 +10,9 @@ date:
   chronology: tnm
   text: 'entre 1512 y 1474 a.e.c. (tiempo narrativo: años de Israel en el desierto, tras la rebelión de Coré y antes de morir
     Aarón)'
+  zh:
+    text: '公元前1512至1474年（叙事时间：以色列在旷野的年间，可拉叛乱之后、亚伦去世之前）'
+    note: '界限：公元前1512年离开西奈（民10:11），在可拉叛乱之前；亚伦于公元前1474年去世，按《洞悉圣经》“亚伦”的说法。民数记没有把这些章节调出记载的次序。'
   note: 'Límites: la salida del Sinaí en 1512 a.e.c. (Nú 10:11), que precede a la rebelión de Coré, y la muerte de Aarón en
     1474 a.e.c. según Perspicacia «Aarón». Números no saca estos capítulos del orden del relato.'
 narrative_order:
@@ -39,11 +42,27 @@ links:
 - title: Números 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/17/
   type: bible
+  zh:
+    title: '民数记 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/17/'
 - title: 'Perspicacia: «Aarón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aar%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚伦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BC%A6/'
 - title: 'Perspicacia: «Coré»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cor%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“可拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%AF%E6%8B%89/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '亚伦的杖发了芽'
+  summary: '可拉叛乱之后，各支派把写有首领名字的杖放在见证的帐幕里。利未支派亚伦的杖一夜之间开花结果，结了杏子，留在那里作为止息抱怨的记号。'
+  reason: '《洞悉圣经》“亚伦”和“可拉”第3条：这根杖证实亚伦是大祭司。经文没有点名营地，也没有给任何地点定位。'
+  checked_on: '2026-11-25'
+  status: pending

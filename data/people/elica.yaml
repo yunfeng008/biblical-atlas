@@ -3,8 +3,13 @@ id: elica
 name: Elicá
 names:
 - name: Elicá
+  zh:
+    name: 以利加
 - name: Eliqá
   note: Grafía de Perspicacia.
+  zh:
+    name: 以利加
+    note: 《洞悉圣经》的拼法。
 perspicacia: '1200001308'
 summary: Harodita, uno de los treinta guerreros de David. Al parecer era de un lugar llamado Harod.
 reason: Perspicacia «Eliqá» y «Harodita»; 2Sa 23:25.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Eliqá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliq%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利加”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E5%8A%A0/
 relations:
 - type: tie
   person: david
@@ -26,5 +34,14 @@ relations:
   reason: '2Sa 23:25: Elicá el harodita, uno de los treinta de David.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下23:25：哈律人以利加，是大卫三十名勇士之一。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 以利加
+  reason: 《洞悉圣经》“以利加”和“哈律人”；撒下23:25。
+  summary: 哈律人，是大卫三十名勇士之一。看来他来自一个叫哈律的地方。
+  checked_on: '2026-11-27'
+  status: pending

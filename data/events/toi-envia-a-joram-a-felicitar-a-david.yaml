@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras el pacto con David y antes de acabarse 2 Samuel)'
+  zh:
+    text: 公元前1070–约公元前1040年之间（叙事时间：与大卫立约之后，撒母耳记下写完之前）
 narrative_order:
   series: 2-samuel
   order: 8009
@@ -37,5 +39,15 @@ links:
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: 撒母耳记下 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 哈马王陀以派儿子约兰向大卫祝贺
+  summary: 听说大卫打败了自己的敌人哈大底谢，哈马王陀以派儿子约兰带着祝贺和金银铜器前来。大卫把这些连同从各国夺来的战利品一起献给耶和华。
+  reason: 撒下8:9-12；《洞悉圣经》“陀以”和“哈马”。经文没有说大卫在哪里接见约兰：在哈马不定位任何人。在立约（约1070年）之后，约公元前1040年之前。
+  checked_on: '2026-11-25'
+  status: pending

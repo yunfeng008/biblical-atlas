@@ -3,10 +3,15 @@ id: libano
 name: Líbano
 names:
 - name: Líbano
+  zh:
+    name: 黎巴嫩山
 parts:
 - name: Torre del Líbano
   note: Can 7:4 la pone mirando hacia Damasco. Perspicacia cree posible que fuera una de las obras de Salomón en el Líbano;
     otros piensan que es uno de sus picos.
+  zh:
+    name: 黎巴嫩塔
+    note: 歌7:4说它朝着大马士革。《洞悉圣经》认为它可能是所罗门在黎巴嫩的工程之一；也有人认为它是其中一座山峰。
 type: mountain
 lat: 33.54
 lon: 35.583611
@@ -46,14 +51,33 @@ links:
 - title: 'Perspicacia: «Líbano»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/L%C3%ADbano/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“黎巴嫩山”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BB%8E%E5%B7%B4%E5%AB%A9%E5%B1%B1/
 - title: Salmos 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/29/
   type: bible
+  zh:
+    title: 诗篇 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/29/
 - title: Salmo 72 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/72/
   type: bible
+  zh:
+    title: 诗篇 72（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/72/
 - title: Salmo 92 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/92/
   type: bible
+  zh:
+    title: 诗篇 92（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/92/
 checked_on: '2026-10-13'
 status: verified
+zh:
+  coord_note: OpenBible 给整条山脉的代表点。
+  name: 黎巴嫩山
+  reason: 《洞悉圣经》“黎巴嫩山”第1、3、4和第5段。诗29:5、6：第6节的注释把它当作这条山脉。OpenBible：只取这个点。
+  summary: 黎巴嫩两条山脉中更靠西的一条，靠地中海，与安提黎巴嫩隔着一条山谷。以香柏树闻名，标明了以色列地的西北界。
+  checked_on: '2026-11-25'
+  status: pending

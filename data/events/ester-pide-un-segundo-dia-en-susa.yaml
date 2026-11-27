@@ -2,6 +2,9 @@
 id: ester-pide-un-segundo-dia-en-susa
 title: Ester pide al rey un segundo día de lucha en Susa
 date:
+  zh:
+    text: '公元前483年亚达月13日（我们推算）'
+    note: '《洞悉圣经》“普珥节”将哈曼的诏书定在第十二年尼散月13日，似乎是在公元前484年；亚达月，即同一年的第十二个月，落在公元前483年。'
   from: -482
   to: -482
   precision: day
@@ -40,6 +43,17 @@ links:
 - title: Ester 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/9/
   type: bible
+  zh:
+    title: '以斯帖记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/9/'
 search: Ester pide un segundo día de lucha en Susa
 checked_on: '2026-10-14'
 status: pending
+
+zh:
+  title: '以斯帖请求王在书珊再给一天战斗'
+  summary: '同一天，王把书珊城堡的死亡人数告诉以斯帖，并问她还有什么请求。她请求让书珊的犹太人次日也战斗，并将哈曼儿子的尸体挂起来。'
+  reason: '以斯帖记9:11-14：请求是在亚达月13日，即战斗之日提出的（“那日”，第11节）。《洞悉圣经》“普珥节”和《圣经全部是受上帝感示的，都是有益的》第17卷，第15段。公元前483年是我们的推算。'
+  search: '以斯帖 书珊 第二天 战斗'
+  checked_on: '2026-11-25'
+  status: pending

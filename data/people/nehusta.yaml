@@ -3,6 +3,8 @@ id: nehusta
 name: Nehustá
 names:
 - name: Nehustá
+  zh:
+    name: 尼护施他
 perspicacia: '1200003216'
 summary: Esposa del rey Jehoiaquim e hija de Elnatán, un hombre de Jerusalén. Madre de Joaquín, fue desterrada con él a Babilonia
   en 617 a.e.c., donde probablemente se quedó.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Nehustá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nehust%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼护施泰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E6%8A%A4%E6%96%BD%E6%B3%B0/
 - title: 2 Reyes 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/24/
   type: bible
+  zh:
+    title: 列王纪下 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/24/
 relations:
 - type: kin
   person: elnatan-padre-de-nehusta
@@ -30,6 +38,8 @@ relations:
   reason: 2Re 24:8 la llama hija de Elnatán de Jerusalén.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下24:8称她为耶路撒冷人以利拿单的女儿。
 - type: lived_in
   place: babilonia
   inferred: false
@@ -41,6 +51,8 @@ relations:
   reason: '2Re 24:12, 15: la madre del rey salió con él y fue llevada al destierro en Babilonia.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下24:12、15：王的母亲随他出来，被带到巴比伦被掳之地。
 - type: died_in
   place: babilonia
   inferred: true
@@ -51,5 +63,14 @@ relations:
     el resto de su vida.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶22:26：母子二人要死在被赶到的地方。《洞悉圣经》“尼护施他”认为她余生留在巴比伦。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 尼护施他
+  reason: 《洞悉圣经》“尼护施他”；王下24:8、12、15。
+  summary: 约雅敬王的妻子，是耶路撒冷人以利拿单的女儿。她是约雅斤的母亲，公元前617年和他一起被掳到巴比伦，很可能留在那里。
+  checked_on: '2026-11-27'
+  status: pending

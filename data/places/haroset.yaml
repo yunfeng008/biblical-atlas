@@ -3,10 +3,18 @@ id: haroset
 name: Haróset
 names:
 - name: Haróset
+  zh:
+    name: '夏罗设'
 - name: Haróset de las naciones
   note: Nombre completo que usa Jue 4:2, 13, 16.
+  zh:
+    name: '外邦人的夏罗设'
+    note: '士4:2、13、16用的全名。'
 - name: Haróset-Ha-Goyim
   note: Forma hebrea que da la nota de Jue 4:2.
+  zh:
+    name: '夏罗设·哈哥因'
+    note: '士4:2的注释给出的希伯来形式。'
 type: city
 lat: null
 lon: null
@@ -28,6 +36,10 @@ candidates:
   coord_source: openbible:a49c017
   coord_url: https://www.openbible.info/geo/ancient/a49c017/harosheth-hagoyim
   note: Resolución de la identificación Khirbet el Harithiyeh de OpenBible.
+  zh:
+    name: '哈里提耶废丘'
+    reason: '《洞悉圣经》“夏罗设”：这个名字看来还留在哈里提耶，在耶斯列谷以西，米吉多北偏西北约16公里。'
+    note: 'OpenBible 的凯尔贝特·哈里提耶认定的结果。'
 - name: Tell ʽAmr (Tel Meʽammer)
   geometry:
     type: point
@@ -41,6 +53,10 @@ candidates:
   coord_source: openbible:a49c017
   coord_url: https://www.openbible.info/geo/ancient/a49c017/harosheth-hagoyim
   note: Resolución de la identificación Tell Amr de OpenBible.
+  zh:
+    name: '阿穆尔废丘（米阿梅尔遗址）'
+    reason: '《洞悉圣经》“夏罗设”：好几位学者更喜欢附近这座土丘。'
+    note: 'OpenBible 的阿穆尔废丘认定的结果。'
 summary: Lugar donde vivía Sísara, que mandaba las tropas de Jabín, y desde donde salió con sus carros hacia el Cisón. Barac
   persiguió a los cananeos hasta allí.
 reason: 'Perspicacia «Haróset»; Jue 4:2, 13, 16. Perspicacia nombra dos sitios y no elige: van como candidatos. OpenBible:
@@ -53,8 +69,20 @@ links:
 - title: 'Perspicacia: «Haróset»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Har%C3%B3set/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“夏罗设”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%8F%E7%BD%97%E8%AE%BE/'
 - title: Jueces 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/4/
   type: bible
+  zh:
+    title: '士师记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/4/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '夏罗设'
+  summary: '西西拉住的地方，他指挥耶宾的军队，从那里带着战车出发到基顺河。巴拉追赶迦南人，一直追到那里。'
+  reason: '《洞悉圣经》“夏罗设”；士4:2、13、16。《洞悉圣经》提到两个地点，没有选定：都列为候选地点。OpenBible：只取这些点。'
+  checked_on: '2026-11-25'
+  status: pending

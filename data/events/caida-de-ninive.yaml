@@ -37,9 +37,22 @@ history:
   change: Se añaden Nabopolasar y Ciaxares a las personas, y el Tigris a los lugares, porque Perspicacia y La Atalaya de 1989
     y 2007 los nombran en la toma de Nínive.
   source: it-ninive
+  zh:
+    change: '拿波帕拉萨尔和基亚克萨雷斯加进人物，底格里斯河加进地点，因为《洞悉圣经》和1989年、2007年的《守望台》在讲攻取尼尼微时提到他们。'
 checked_on: '2026-09-29'
 status: verified
 links:
 - title: 'Perspicacia: «Nínive»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%ADnive/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼尼微”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B0%BC%E5%BE%AE/'
+
+zh:
+  title: '尼尼微陷落'
+  summary: '巴比伦人、米底人和西徐亚人攻取亚述首都尼尼微，正如那鸿和西番雅所预言的。巴比伦正成为第三个世界强国。'
+  reason: '《洞悉圣经》“亚述”和“尼尼微”：那波帕拉萨尔在米底人基亚克萨雷斯帮助下，于他在位的第14年，即公元前632年攻取尼尼微，《看看“美地”》和研究3也重复这个日期。底格里斯河涨水的事见《守望台》。'
+  search: '尼尼微陷落 632'
+  checked_on: '2026-11-25'
+  status: pending

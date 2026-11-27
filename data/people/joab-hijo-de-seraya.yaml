@@ -3,6 +3,8 @@ id: joab-hijo-de-seraya
 name: Joab
 names:
 - name: Joab
+  zh:
+    name: 约押
 perspicacia: 1200002469#1
 disambiguation: Joab hijo de Seraya (núm. 1 de Perspicacia); no Joab hijo de Zeruyá, el jefe del ejército de David.
 summary: Judaíta, hijo de Seraya y nieto de Quenaz. Fue padre, es decir fundador, de Gue-Harasim, el valle donde vivían los
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Joab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8A%BC/
 relations:
 - type: kin
   person: seraya-hijo-de-quenaz
@@ -26,9 +31,19 @@ relations:
   reason: '1Cr 4:14: Seraya fue padre de Joab.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:14：西莱雅生了约押。
 distinct_from:
 - joab-hijo-de-zeruya
 - joab-de-pahat-moab
 - joab-antepasado-de-abdias
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 约押
+  disambiguation: 西莱雅的儿子约押（《洞悉圣经》第1条）；不是洗鲁雅的儿子、大卫的军长约押。
+  summary: 犹大人，西莱雅的儿子，基纳斯的孙子。他是哈拉森谷的创始人，就是工匠住的那个山谷。
+  reason: 《洞悉圣经》“约押”；代上4:14。
+  checked_on: '2026-11-27'
+  status: pending

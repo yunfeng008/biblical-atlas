@@ -12,6 +12,8 @@ date:
   detail:
     month: tamuz
     day: 9
+  zh:
+    text: '公元前607年搭模斯月9日'
 narrative_order:
   series: jeremias
   order: 939003
@@ -42,17 +44,34 @@ links:
 - title: Jeremías 39 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/39/
   type: bible
+  zh:
+    title: '耶利米书 39（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/39/'
 - title: 'Perspicacia: «Rabmag»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rabmag/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“术士长”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%AF%E5%A3%AB%E9%95%BF/'
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 39003 a 939003: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: '叙事顺序从39003改为939003：系列按事件日期排序，因为这卷书是按主题编排的，不是按发生顺序。'
 - date: '2026-10-13'
   change: 'Sin after a sitio-de-jerusalen-609: su día, 9 de tamuz de 607, ya lo pone después. Con él, la serie volvía al comienzo
     del sitio tras Jer 38 y dejaba sin hueco lo contado antes.'
   source: si-3
+  zh:
+    change: '不用设sitio-de-jerusalen-609为前置事件：它的日期，公元前607年搭模斯月9日，本身就把它排在后面。有了这个前置设定，系列在耶38之后又回到围城开头，之前讲过的内容就没有位置了。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '巴比伦的首领坐在中门'
+  summary: '城墙打开缺口后，巴比伦王的首领进入耶路撒冷，坐在中门。西底家和他的士兵看见他们，就在夜间逃跑。'
+  reason: '耶39:2-4：城墙在西底家第十一年的第四个月九日倒塌，公元前607年（研究3）。《洞悉圣经》“术士长”说他们组成了一个法庭；“撒西金”说他们是最先进去的。按日期排序。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,11 +3,19 @@ id: ocozias-de-juda
 name: Ocozías
 names:
 - name: Ocozías
+  zh:
+    name: 亚哈谢
 - name: Jehoacaz
   note: Variante de 2 Crónicas 21:17.
+  zh:
+    name: 约哈斯
+    note: 历代志下21:17的异文。
 - name: Azarías
   note: Lectura de algunos manuscritos hebreos en 2Cr 22:6, según la nota de la TNM, cuyo texto dice Ocozías; Perspicacia
     «Azarías», núm. 10.
+  zh:
+    name: 亚撒利雅
+    note: 某些希伯来语手抄本在代下22:6的读法，按新世界译本的注释，它的正文作亚哈谢；《洞悉圣经》“亚撒利雅”第10条。
 disambiguation: Rey de Judá, nieto de Jehosafat; su tío Ocozías, hijo de Acab, reinó antes en Israel. Crónicas lo llama también
   Jehoacaz, y algunos manuscritos, Azarías, pero no es ninguno de los reyes Jehoacaz ni de los otros Azarías.
 distinct_from:
@@ -49,6 +57,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 906-905 a.e.c.
+  zh:
+    text: 约公元前906-905年
 summary: Hijo de Jehoram y Atalía. Reinó un año bajo la influencia de su madre. Visitaba a su tío Jehoram en Jezreel cuando
   Jehú lo mandó matar.
 reason: Perspicacia «Ocozías», núm. 2; 2Re 8:25-29 y 9:21-28.
@@ -68,9 +78,15 @@ links:
 - title: 'Perspicacia: «Ocozías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ocoz%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚哈谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88%E8%B0%A2/
 - title: 2 Reyes 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/9/
   type: bible
+  zh:
+    title: 列王纪下 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/9/
 relations:
 - type: kin
   person: jehoram-de-juda
@@ -85,6 +101,8 @@ relations:
   reason: Hijo de Jehoram y Atalía (2Re 8:25-26).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 约兰和亚他利雅的儿子（王下8:25、26）。
 - type: kin
   person: atalia
   word: mother
@@ -97,6 +115,8 @@ relations:
   reason: Su madre fue Atalía (2Re 8:26).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 他母亲是亚他利雅（王下8:26）。
 - type: succeeds
   person: jehoram-de-juda
   inferred: false
@@ -108,6 +128,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 他接续父亲作王（王下8:24）。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -117,6 +139,8 @@ relations:
   reason: '2Re 8:26: reinó un año en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下8:26：他在耶路撒冷作王一年。
 - type: kin
   person: jehoram-de-israel
   word: uncle
@@ -127,6 +151,8 @@ relations:
   reason: 'Perspicacia «Ocozías», núm. 2: Jehoram de Israel era su tío por parte de madre (2Re 8:26, 28).'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚哈谢”第2条：以色列的约兰是他舅舅（王下8:26、28）。
 - type: kin
   person: acab
   word: grandfather
@@ -138,6 +164,8 @@ relations:
     lo llama nieto de Acab.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 他母亲亚他利雅是亚哈的女儿（王下8:18、26、27）；《洞悉圣经》“以利沙”中“哈薛和耶户受膏为王”一节称他为亚哈的外孙。
 - type: tie
   person: jehoram-de-israel
   word: ally
@@ -149,6 +177,8 @@ relations:
   reason: '2Re 8:28: acompañó a Jehoram, hijo de Acab, a la guerra contra Hazael en Ramot-Galaad.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下8:28：他陪约兰（亚哈的儿子）去拉末基列，和哈薛打仗。
 - type: tie
   person: hazael
   word: enemy
@@ -159,6 +189,8 @@ relations:
   reason: '2Re 8:28: combatió al rey sirio Hazael en Ramot-Galaad.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下8:28：他在拉末基列和亚兰王哈薛作战。
 - type: died_in
   place: meguido
   inferred: false
@@ -168,6 +200,8 @@ relations:
   reason: '2Re 9:27: herido cerca de Ibleam, huyó hasta Meguidó y murió allí; Perspicacia «Ocozías», núm. 2, párr. 2.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下9:27：他在以伯莲附近受伤，逃到米吉多，死在那里；《洞悉圣经》“亚哈谢”第2条第2段。
 - type: kin
   person: zibiah
   word: wife
@@ -178,6 +212,8 @@ relations:
   reason: Perspicacia «Zibíah» la ve como su esposa, pues era la madre de su hijo Jehoás (2Re 12:1).
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西比亚”认为她是他的妻子，因为她是他儿子约阿施的母亲（王下12:1）。
 - type: kin
   person: jehosafat
   word: grandfather
@@ -187,6 +223,8 @@ relations:
   reason: '2Cr 22:9: lo entierran porque era nieto de Jehosafat, que buscó a Jehová de todo corazón.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下22:9：人们埋葬他，因为他是约沙法的孙子，约沙法一心寻求耶和华。
 - type: tie
   person: jehu-de-israel
   word: enemy
@@ -197,6 +235,8 @@ relations:
   reason: '2Cr 22:7-9: sale con Jehoram al encuentro de Jehú, que después lo busca, lo hace traer desde Samaria y lo mata.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下22:7-9：他和约兰一起去迎接耶户，耶户后来派人找他，把他从撒马利亚带回来杀了。
 - type: tie
   person: atalia
   caption: aconsejado por ella
@@ -207,15 +247,31 @@ relations:
   reason: '2Cr 22:3, 4: su madre lo aconsejaba para que obrara mal, y él siguió a la casa de Acab.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下22:3、4：他母亲教唆他行恶，他就跟随亚哈家。
+    caption: 受她教唆
+    inverse_caption: 他的谋士
 perspicacia: 1200000145#2
 history:
 - date: '2026-10-13'
   change: La nota de Azarías daba ese nombre como el de 2Cr 22:6; la TNM de estudio pone allí Ocozías y deja Azarías para
     una nota sobre algunos manuscritos hebreos.
   source: 2-cronicas-22
+  zh:
+    change: “亚撒利雅”的注释曾把这个名字当作代下22:6的名字；新世界译本学习版在那里作“亚哈谢”，把“亚撒利雅”留给一条关于某些希伯来语手抄本的注释。
 - date: '2026-10-13'
   change: Azarías no es el nombre que da el texto de la TNM en 2Cr 22:6, sino el de algunos manuscritos hebreos que cita su
     nota.
   source: 2-cronicas-22
+  zh:
+    change: “亚撒利雅”不是新世界译本在代下22:6给出的名字，而是它的注释所引用的某些希伯来语手抄本的名字。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 犹大王，约沙法的孙子；他舅舅亚哈谢（亚哈的儿子）先在以色列作王。历代志也称他为约哈斯，某些手抄本称他为亚撒利雅，但他不是任何一位约哈斯王，也不是其他亚撒利雅。
+  name: 亚哈谢
+  reason: 《洞悉圣经》“亚哈谢”第2条；王下8:25-29和9:21-28。
+  summary: 约兰和亚他利雅的儿子。他在母亲的影响下作王一年。他去耶斯列探望舅舅约兰时，耶户派人把他杀了。
+  checked_on: '2026-11-27'
+  status: pending

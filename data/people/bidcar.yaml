@@ -3,8 +3,13 @@ id: bidcar
 name: Bidcar
 names:
 - name: Bidcar
+  zh:
+    name: 毕甲
 - name: Bidqar
   note: Así lo escribe Perspicacia.
+  zh:
+    name: 毕甲
+    note: 《洞悉圣经》这样写。
 perspicacia: '1200000727'
 summary: Oficial de Jehú. Por orden suya echó el cuerpo del rey Jehoram al terreno de Nabot. Años antes, con Jehú, había oído
   la sentencia de Jehová contra Acab.
@@ -17,9 +22,15 @@ links:
 - title: 'Perspicacia: «Bidqar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bidqar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“毕甲”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%95%E7%94%B2/
 - title: 2 Reyes 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/9/
   type: bible
+  zh:
+    title: 列王纪下 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/9/
 relations:
 - type: tie
   person: jehu-de-israel
@@ -31,6 +42,8 @@ relations:
   reason: '2Re 9:25: Jehú le da órdenes y lo llama su oficial; Perspicacia «Bidqar» lo hace su adjutor.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下9:25：耶户给他下命令，称他为自己的军官；《洞悉圣经》“毕甲”称他为耶户的副手。
 - type: tie
   person: acab
   word: master
@@ -42,5 +55,14 @@ relations:
     ejército de Acab.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下9:25：他跟在亚哈后面的耶户一起去；《洞悉圣经》“耶户”第3条第3段说两人都是亚哈军中的士兵。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 毕甲
+  reason: 《洞悉圣经》“毕甲”和“耶户”第3条第3段；王下9:25、26。
+  summary: 耶户的军官。奉他的命令，他把约兰王的尸体扔在拿伯的田里。几年前，他和耶户一起听见耶和华对亚哈的判决。
+  checked_on: '2026-11-27'
+  status: pending

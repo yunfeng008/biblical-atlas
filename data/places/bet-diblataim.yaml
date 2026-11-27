@@ -4,6 +4,9 @@ name: Bet-Diblataim
 names:
 - name: Bet-Diblataim
   note: Casa de Diblataim. La Piedra Moabita dice que el rey Mesá construyó una ciudad llamada Bet Diblatem.
+  zh:
+    name: '伯低比拉太音'
+    note: '低比拉太音之家。摩押石称米沙王建造了一座名为伯低比拉坦的城。'
 type: city
 lat: null
 lon: null
@@ -26,6 +29,9 @@ candidates:
     al nornordeste de Dibón.
   coord_source: openbible:ac99af3
   coord_url: https://www.openbible.info/geo/ancient/ac99af3/beth-diblathaim
+  zh:
+    name: '亚门低比拉太因（基尔贝特代莱拉特沙尔基耶）'
+    reason: '《洞悉圣经》认为可能是亚门低比拉太因，有人将其定在基尔贝特代莱拉特沙尔基耶，底本东北偏北约16公里。'
 summary: Ciudad de Moab nombrada en el juicio de Jer 48:22. No se sabe dónde estaba; quizá es Almón-Diblataim, uno de los
   últimos campamentos de Israel.
 reason: 'Perspicacia «Bet-diblataim» y «Almón-diblataim»; Jer 48:22. OpenBible: solo el punto del candidato.'
@@ -40,5 +46,16 @@ links:
 - title: 'Perspicacia: «Bet-diblataim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-diblataim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯低比拉太音”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E4%BD%8E%E6%AF%94%E6%8B%89%E5%BB%B7/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '伯低比拉太音'
+  summary: '摩押的一座城，在耶48:22的审判中提及。位置不详；可能就是亚门低比拉太因，以色列人最后的营地之一。'
+  reason: '《洞悉圣经》“伯低比拉太音”和“亚门低比拉太因”；耶48:22。OpenBible：仅取候选的点。'
+  not_claimed:
+  - '是否就是亚门低比拉太因：《洞悉圣经》仅视为可能。'
+  checked_on: '2026-11-25'
+  status: pending

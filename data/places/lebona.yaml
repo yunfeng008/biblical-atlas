@@ -3,6 +3,8 @@ id: lebona
 name: Leboná
 names:
 - name: Leboná
+  zh:
+    name: 利波拿
 type: city
 lat: 32.071111
 lon: 35.241111
@@ -22,8 +24,21 @@ links:
 - title: 'Perspicacia: «Leboná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lebon%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“利波拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%B3%A2%E6%8B%BF/
 - title: Jueces 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/21/
   type: bible
+  zh:
+    title: 士师记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/21/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: 卢班·沙尔基亚的点，OpenBible 的第二个定点：《洞悉圣经》带保留提议的那个。第一个是汗·卢班。
+  name: 利波拿
+  reason: 《洞悉圣经》“利波拿”；士21:19。OpenBible：只取这个点。
+  summary: 士21:19用这个居民点来定位示罗，示罗在它南边。带保留地认为它就是卢班，在示罗约5公里外；《洞悉圣经》认为它可能以前更靠东。
+  checked_on: '2026-11-25'
+  status: pending

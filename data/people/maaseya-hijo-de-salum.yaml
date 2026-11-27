@@ -3,6 +3,8 @@ id: maaseya-hijo-de-salum
 name: Maaseya
 names:
 - name: Maaseya
+  zh:
+    name: 玛西雅
 perspicacia: 1200002811#8
 disambiguation: El hijo de Salum que daba nombre a un comedor del templo; no el sacerdote padre de Sofonías (Perspicacia,
   núm. 6).
@@ -36,9 +38,15 @@ links:
 - title: 'Perspicacia: «Maaseya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maaseya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%A5%BF%E9%9B%85/
 - title: Jeremías 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/35/
   type: bible
+  zh:
+    title: 耶利米书 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/35/
 relations:
 - type: kin
   person: salum-padre-de-maaseya
@@ -50,5 +58,15 @@ relations:
   reason: Jer 35:4 lo llama Maaseya hijo de Salum.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶35:4称他为沙龙的儿子玛西雅。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 玛西雅
+  disambiguation: 沙龙的儿子玛西雅，圣殿一间屋子以他命名；不是祭司、西番雅的父亲玛西雅（《洞悉圣经》第6条）。
+  summary: 沙龙的儿子；沙龙是圣殿的守门人，《洞悉圣经》几乎肯定他是利未人。一间圣殿的屋子以他命名，就在王子的屋子下面，靠近哈难儿子的屋子。
+  reason: 《洞悉圣经》“玛西雅”第8条；耶35:4。
+  checked_on: '2026-11-27'
+  status: pending

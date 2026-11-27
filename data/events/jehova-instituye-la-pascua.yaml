@@ -2,6 +2,8 @@
 id: jehova-instituye-la-pascua
 title: Jehová da a Moisés y a Aarón las normas de la Pascua
 date:
+  zh:
+    text: '公元前1513年亚笔月（尼散月）'
   from: -1512
   to: -1512
   precision: month
@@ -35,5 +37,15 @@ links:
 - title: Éxodo 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/12/
   type: bible
+  zh:
+    title: '出埃及记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/12/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华把逾越节的规矩给摩西和亚伦'
+  summary: '在埃及，耶和华把亚笔月定为一年的第一个月。每家要在10日挑选一只羊羔，14日宰杀，和无酵饼一起吃；他还吩咐守七天的节。'
+  reason: '《洞悉圣经》“摩西”中“在埃及见法老”一节：逾越节是在第十灾之前设立的。“逾越节”：头一次是在公元前1513年亚笔月14日。'
+  checked_on: '2026-11-25'
+  status: pending

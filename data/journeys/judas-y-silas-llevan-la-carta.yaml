@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 49 e.c.
+  zh:
+    text: '约公元49年'
 companions:
 - silas
 summary: Los apóstoles y los ancianos eligen a Judas Barsabás y a Silas para llevar su carta a Antioquía con Pablo y Bernabé.
@@ -37,6 +39,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 49 e.c.
+    zh:
+      text: '约公元49年'
   note: null
   reason: 'Hch 15:22: la congregación de Jerusalén elige a Judas y a Silas. Fecha del suceso concilio-de-jerusalen-49.'
   sources:
@@ -44,6 +48,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '徒15:22：耶路撒冷会众选出犹大和西拉。日期见“49年耶路撒冷会议”事件。'
 - order: 2
   place: antioquia-de-siria
   reference: Hch 15:30-33
@@ -55,6 +61,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 49 e.c.
+    zh:
+      text: '约公元49年'
   note: Leen la carta y animan a los hermanos.
   reason: 'Hch 15:30: bajan a Antioquía y entregan la carta. Fecha del suceso la-carta-de-jerusalen-llega-a-antioquia.'
   sources:
@@ -62,6 +70,9 @@ stops:
   - it-judas
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们宣读那封信，鼓励弟兄。'
+    reason: '徒15:30：他们下到安提阿，递交了那封信。日期见“耶路撒冷的信送到安提阿”事件。'
 - order: 3
   place: jerusalen
   reference: Hch 15:33
@@ -73,6 +84,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 49 e.c.
+    zh:
+      text: '约公元49年'
   note: Hch 15:34 no está en la TNM. Silas vuelve a estar en Antioquía en Hch 15:40.
   reason: Hch 15:33 dice que los hermanos los mandan de vuelta a quienes los enviaron, en Jerusalén. Fecha del suceso la-carta-de-jerusalen-llega-a-antioquia.
   sources:
@@ -80,3 +93,12 @@ stops:
   - it-silas
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '徒15:34不在新世界译本里。西拉在徒15:40又出现在安提阿。'
+    reason: '徒15:33说弟兄们平安地打发他们回到派他们来的人那里，就是耶路撒冷。日期见“耶路撒冷的信送到安提阿”事件。'
+zh:
+  name: '犹大和西拉把信送到安提阿'
+  summary: '使徒和长老选出犹大·巴撒巴和西拉，和保罗、巴拿巴一起把信带到安提阿。他们讲道鼓励弟兄，后来弟兄们平安地打发他们回去。'
+  reason: '徒15:22、30和33给出往返。日期见“49年耶路撒冷会议”和“耶路撒冷的信送到安提阿”事件，依据研究3。'
+  checked_on: '2026-11-25'
+  status: pending

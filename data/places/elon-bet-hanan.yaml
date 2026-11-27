@@ -3,6 +3,8 @@ id: elon-bet-hanan
 name: Elón-Bet-Hanán
 names:
 - name: Elón-Bet-Hanán
+  zh:
+    name: 以伦伯哈南
 type: city
 lat: 31.746288
 lon: 34.997106
@@ -22,7 +24,20 @@ links:
 - title: 'Perspicacia: «Elón-bet-hanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/El%C3%B3n-bet-han%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以伦伯哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E4%BC%A6%E4%BC%AF%E5%93%88%E5%8D%97/
 not_claimed:
 - 'Que sea la misma ciudad que Elón de Dan: Perspicacia solo dice que algunos eruditos lo creen.'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 以伦伯哈南
+  summary: 便哈南的儿子所管的地区的一座城，靠近玛迦斯、沙宾和伯示麦。有些学者认为它是但的以伦；《洞悉圣经》没有断定，也没有给它定位。
+  reason: 《洞悉圣经》“以伦伯哈南”和“以伦”第4条；王上4:9。OpenBible：只取这个点。
+  coord_note: OpenBible 的第一个点（瓦迪伊林废墟），把它当作以伦的另一个名字。《洞悉圣经》没有给它定位。
+  not_claimed:
+  - 肯定是但的以伦那座城：《洞悉圣经》只说有些学者这样认为。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: hemdan
 name: Hemdán
 names:
 - name: Hemdán
+  zh:
+    name: 咸单
 perspicacia: '1200001983'
 summary: Hijo de Disón, de los horeos de Seír, a los que desposeyeron los descendientes de Esaú.
 reason: Perspicacia «Hemdán»; Gé 36:26.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Hemdán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hemd%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“欣但”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AC%A3%E4%BD%86/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: dison
@@ -29,5 +37,14 @@ relations:
   reason: 'Gé 36:26: hijo de Disón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:26：他是底顺的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 咸单
+  reason: 《洞悉圣经》“咸单”；创36:26。
+  summary: 底顺的儿子，属西珥的何利人；以扫的后裔夺取了何利人的地。
+  checked_on: '2026-11-27'
+  status: pending

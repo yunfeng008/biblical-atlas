@@ -3,6 +3,8 @@ id: malkiram
 name: Malkiram
 names:
 - name: Malkiram
+  zh:
+    name: 玛基兰
 perspicacia: '1200002867'
 summary: Hijo del rey Jeconías (Joaquín) nacido mientras su padre estaba preso en Babilonia.
 reason: Perspicacia «Malkiram»; 1Cr 3:17, 18.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Malkiram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Malkiram/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛基兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%9F%BA%E5%85%B0/
 relations:
 - type: kin
   person: joaquin
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 3:17, 18: uno de los hijos de Jeconías el prisionero.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:17、18：耶哥尼雅的儿子之一，耶哥尼雅当时是囚犯。
 - type: born_in
   place: babilonia
   inferred: true
@@ -33,5 +40,14 @@ relations:
   reason: 1Cr 3:17, 18 lo cuenta entre los hijos de Jeconías el prisionero; Perspicacia «Malkiram» dice que nació en el destierro.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:17、18把他列在被囚的耶哥尼雅的儿子中；《洞悉圣经》“玛基兰”说他生于流亡期间。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛基兰
+  reason: 《洞悉圣经》“玛基兰”；代上3:17、18。
+  summary: 耶哥尼雅王（约雅斤）的儿子，父亲被囚在巴比伦期间出生。
+  checked_on: '2026-11-27'
+  status: pending

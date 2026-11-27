@@ -3,6 +3,8 @@ id: zerah-hijo-de-ido
 name: Zérah
 names:
 - name: Zérah
+  zh:
+    name: 谢拉
 perspicacia: 1200004704#5
 disambiguation: Zérah hijo de Idó (1Cr 6:21); no es ninguno de los otros Zérah que numera Perspicacia «Zérah».
 distinct_from:
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Zérah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Z%C3%A9rah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“谢拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B0%A2%E6%8B%89/
 relations:
 - type: kin
   person: ido-hijo-de-joa
@@ -31,5 +36,15 @@ relations:
   reason: '1Cr 6:21: «su hijo Zérah», tras Idó.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:21：易多之后说“他的儿子谢拉”。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 易多的儿子谢拉（代上6:21），不是《洞悉圣经》“谢拉”列出的其他谢拉。
+  name: 谢拉
+  reason: 《洞悉圣经》“谢拉”第5条；代上6:21。
+  summary: 革顺的后代利未人，易多的儿子、雅特莱的父亲。《洞悉圣经》认为他可能是亚萨一系的谢拉（代上6:41）。
+  checked_on: '2026-11-27'
+  status: pending

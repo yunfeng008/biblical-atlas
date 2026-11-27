@@ -3,6 +3,8 @@ id: orpa
 name: Orpá
 names:
 - name: Orpá
+  zh:
+    name: 俄珥巴
 perspicacia: '1200003344'
 summary: Moabita, esposa de Kilión y nuera de Noemí. Enviudó en Moab y salió hacia Judá con Noemí y Rut, pero al final se
   despidió y volvió a su pueblo y a sus dioses.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Orpá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Orp%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄珥巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E7%8F%A5%E5%B7%B4/
 relations:
 - type: kin
   person: noemi
@@ -24,6 +29,8 @@ relations:
   reason: 'Rut 1:6-8 y 14: Noemí es su suegra.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得1:6-8、14：拿俄米是她的婆婆。
 - type: lived_in
   place: moab
   inferred: false
@@ -32,5 +39,14 @@ relations:
   reason: 'Rut 1:4: una de las mujeres de Moab con que se casaron los hijos de Noemí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得1:4：她是拿俄米的儿子们娶的摩押女子之一。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 俄珥巴
+  reason: 《洞悉圣经》“俄珥巴”；得1:3-15和4:10。
+  summary: 摩押女子，基连的妻子、拿俄米的儿媳。她在摩押守寡后，和拿俄米、路得一起往犹大去，但最后还是告别了她们，回到自己的百姓和自己的神那里。
+  checked_on: '2026-11-27'
+  status: pending

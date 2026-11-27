@@ -48,11 +48,22 @@ books:
     type: anchored
     chronology: tnm
     text: desde «el principio» hasta 1657 a.e.c.
+    zh:
+      text: '从“起初”到公元前1657年'
   sources:
   - tnm-tabla
   reason: 'Fila de «Génesis» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '创世记'
+    abbr: '创'
+    slug: 'genesis'
+    writer: '摩西'
+    place: '旷野'
+    reason: '《圣经学习版》书卷表中的“创世记”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: exodo
   num: 2
   name: Éxodo
@@ -84,6 +95,15 @@ books:
   reason: 'Fila de «Éxodo» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '出埃及记'
+    abbr: '出'
+    slug: 'exodus'
+    writer: '摩西'
+    place: '旷野'
+    reason: '《圣经学习版》书卷表中的“出埃及记”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: levitico
   num: 3
   name: Levítico
@@ -110,11 +130,22 @@ books:
     type: anchored
     chronology: tnm
     text: 1 mes (1512 a.e.c.)
+    zh:
+      text: '1个月（公元前1512年）'
   sources:
   - tnm-tabla
   reason: 'Fila de «Levítico» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '利未记'
+    abbr: '利'
+    slug: 'leviticus'
+    writer: '摩西'
+    place: '旷野'
+    reason: '《圣经学习版》书卷表中的“利未记”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-27'
+    status: pending
 - slug: numeros
   num: 4
   name: Números
@@ -146,6 +177,15 @@ books:
   reason: 'Fila de «Números» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '民数记'
+    abbr: '民'
+    slug: 'numbers'
+    writer: '摩西'
+    place: '旷野和摩押平原'
+    reason: '《圣经学习版》书卷表中的“民数记”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: deuteronomio
   num: 5
   name: Deuteronomio
@@ -172,11 +212,22 @@ books:
     type: anchored
     chronology: tnm
     text: 2 meses (1473 a.e.c.)
+    zh:
+      text: '2个月（公元前1473年）'
   sources:
   - tnm-tabla
   reason: 'Fila de «Deuteronomio» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '申命记'
+    abbr: '申'
+    slug: 'deuteronomy'
+    writer: '摩西'
+    place: '摩押平原'
+    reason: '《圣经学习版》书卷表中的“申命记”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: josue
   num: 6
   name: Josué
@@ -208,6 +259,15 @@ books:
   reason: 'Fila de «Josué» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '约书亚记'
+    abbr: '书'
+    slug: 'joshua'
+    writer: '约书亚'
+    place: '迦南'
+    reason: '《圣经学习版》书卷表中的“约书亚记”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: jueces
   num: 7
   name: Jueces
@@ -239,6 +299,15 @@ books:
   reason: 'Fila de «Jueces» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '士师记'
+    abbr: '士'
+    slug: 'judges'
+    writer: '撒母耳'
+    place: '以色列'
+    reason: '《圣经学习版》书卷表中的“士师记”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: rut
   num: 8
   name: Rut
@@ -263,6 +332,16 @@ books:
   reason: 'Fila de «Rut» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '路得记'
+    abbr: '得'
+    slug: 'ruth'
+    writer: '撒母耳'
+    place: '以色列'
+    note: '涵盖士师时代的 11 年，书卷表没有给年份。'
+    reason: '《圣经学习版》书卷表中的“路得记”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 1-samuel
   num: 9
   name: "1 Samuel"
@@ -294,6 +373,15 @@ books:
   reason: 'Fila de «1 Samuel» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '撒母耳记上'
+    abbr: '撒上'
+    slug: '1-samuel'
+    writer: '撒母耳；迦得；拿单'
+    place: '以色列'
+    reason: '《圣经学习版》书卷表中的“撒母耳记上”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 2-samuel
   num: 10
   name: "2 Samuel"
@@ -325,6 +413,15 @@ books:
   reason: 'Fila de «2 Samuel» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '撒母耳记下'
+    abbr: '撒下'
+    slug: '2-samuel'
+    writer: '迦得；拿单'
+    place: '以色列'
+    reason: '《圣经学习版》书卷表中的“撒母耳记下”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 1-reyes
   num: 11
   name: "1 Reyes"
@@ -356,6 +453,15 @@ books:
   reason: 'Fila de «1 Reyes» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '列王纪上'
+    abbr: '王上'
+    slug: '1-kings'
+    writer: '耶利米'
+    place: '犹大'
+    reason: '《圣经学习版》书卷表中的“列王纪上”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 2-reyes
   num: 12
   name: "2 Reyes"
@@ -387,6 +493,15 @@ books:
   reason: 'Fila de «2 Reyes» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '列王纪下'
+    abbr: '王下'
+    slug: '2-kings'
+    writer: '耶利米'
+    place: '犹大和埃及'
+    reason: '《圣经学习版》书卷表中的“列王纪下”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 1-cronicas
   num: 13
   name: "1 Crónicas"
@@ -419,6 +534,16 @@ books:
   reason: 'Fila de «1 Crónicas» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '历代志上'
+    abbr: '代上'
+    slug: '1-chronicles'
+    writer: '以斯拉'
+    place: '耶路撒冷（？）'
+    reason: '《圣经学习版》书卷表中的“历代志上”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
+    note: '涵盖时间从家谱之后算起，从历代志上9:44开始。'
 - slug: 2-cronicas
   num: 14
   name: "2 Crónicas"
@@ -450,6 +575,15 @@ books:
   reason: 'Fila de «2 Crónicas» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '历代志下'
+    abbr: '代下'
+    slug: '2-chronicles'
+    writer: '以斯拉'
+    place: '耶路撒冷（？）'
+    reason: '《圣经学习版》书卷表中的“历代志下”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: esdras
   num: 15
   name: Esdras
@@ -481,6 +615,15 @@ books:
   reason: 'Fila de «Esdras» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '以斯拉记'
+    abbr: '拉'
+    slug: 'ezra'
+    writer: '以斯拉'
+    place: '耶路撒冷'
+    reason: '《圣经学习版》书卷表中的“以斯拉记”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: nehemias
   num: 16
   name: Nehemías
@@ -499,6 +642,8 @@ books:
     type: anchored
     chronology: tnm
     text: después de 443 a.e.c.
+    zh:
+      text: '公元前443年之后'
   covers:
     from: -455
     to: -442
@@ -507,11 +652,22 @@ books:
     type: anchored
     chronology: tnm
     text: 456 a.e.c. - después de 443 a.e.c.
+    zh:
+      text: '公元前456年–公元前443年之后'
   sources:
   - tnm-tabla
   reason: 'Fila de «Nehemías» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '尼希米记'
+    abbr: '尼'
+    slug: 'nehemiah'
+    writer: '尼希米'
+    place: '耶路撒冷'
+    reason: '《圣经学习版》书卷表中的“尼希米记”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: ester
   num: 17
   name: Ester
@@ -543,6 +699,15 @@ books:
   reason: 'Fila de «Ester» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '以斯帖记'
+    abbr: '斯'
+    slug: 'esther'
+    writer: '末底改'
+    place: '书珊（以拦）'
+    reason: '《圣经学习版》书卷表中的“以斯帖记”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-27'
+    status: pending
 - slug: job
   num: 18
   name: Job
@@ -569,11 +734,22 @@ books:
     type: anchored
     chronology: tnm
     text: 140 años o más, entre 1657 y 1473 a.e.c.
+    zh:
+      text: '140年或更久，在公元前1657年到公元前1473年之间'
   sources:
   - tnm-tabla
   reason: 'Fila de «Job» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '约伯记'
+    abbr: '伯'
+    slug: 'job'
+    writer: '摩西'
+    place: '旷野'
+    reason: '《圣经学习版》书卷表中的“约伯记”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: salmos
   num: 19
   name: Salmos
@@ -596,6 +772,14 @@ books:
   reason: 'Fila de «Salmos» en la tabla de libros de la Biblia de estudio: escritor y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '诗篇'
+    abbr: '诗'
+    slug: 'psalms'
+    writer: '大卫等人'
+    reason: '《圣经学习版》书卷表中的“诗篇”一行：作者和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: proverbios
   num: 20
   name: Proverbios
@@ -619,6 +803,15 @@ books:
   reason: 'Fila de «Proverbios» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '箴言'
+    abbr: '箴'
+    slug: 'proverbs'
+    writer: '所罗门；亚古珥；利慕伊勒'
+    place: '耶路撒冷'
+    reason: '《圣经学习版》书卷表中的“箴言”一行：作者、地点和日期。'
+    checked_on: '2026-11-27'
+    status: pending
 - slug: eclesiastes
   num: 21
   name: Eclesiastés
@@ -637,11 +830,22 @@ books:
     type: anchored
     chronology: tnm
     text: antes de 1000 a.e.c.
+    zh:
+      text: '公元前1000年之前'
   sources:
   - tnm-tabla
   reason: 'Fila de «Eclesiastés» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '传道书'
+    abbr: '传'
+    slug: 'ecclesiastes'
+    writer: '所罗门'
+    place: '耶路撒冷'
+    reason: '《圣经学习版》书卷表中的“传道书”一行：作者、地点和日期。'
+    checked_on: '2026-11-27'
+    status: pending
 - slug: cantar-de-los-cantares
   num: 22
   name: El Cantar de los Cantares
@@ -665,6 +869,15 @@ books:
   reason: 'Fila de «El Cantar de los Cantares» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '雅歌'
+    abbr: '歌'
+    slug: 'song-of-solomon'
+    writer: '所罗门'
+    place: '耶路撒冷'
+    reason: '《圣经学习版》书卷表中的“雅歌”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: isaias
   num: 23
   name: Isaías
@@ -683,6 +896,8 @@ books:
     type: anchored
     chronology: tnm
     text: después de 732 a.e.c.
+    zh:
+      text: '公元前732年之后'
   covers:
     from: -777
     to: -731
@@ -691,11 +906,22 @@ books:
     type: anchored
     chronology: tnm
     text: c. 778 a.e.c. - después de 732 a.e.c.
+    zh:
+      text: '约公元前778年–公元前732年之后'
   sources:
   - tnm-tabla
   reason: 'Fila de «Isaías» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '以赛亚书'
+    abbr: '赛'
+    slug: 'isaiah'
+    writer: '以赛亚'
+    place: '耶路撒冷'
+    reason: '《圣经学习版》书卷表中的“以赛亚书”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: jeremias
   num: 24
   name: Jeremías
@@ -727,6 +953,15 @@ books:
   reason: 'Fila de «Jeremías» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '耶利米书'
+    abbr: '耶'
+    slug: 'jeremiah'
+    writer: '耶利米'
+    place: '犹大；埃及'
+    reason: '《圣经学习版》书卷表中的“耶利米书”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: lamentaciones
   num: 25
   name: Lamentaciones
@@ -750,6 +985,15 @@ books:
   reason: 'Fila de «Lamentaciones» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '耶利米哀歌'
+    abbr: '哀'
+    slug: 'lamentations'
+    writer: '耶利米'
+    place: '耶路撒冷附近'
+    reason: '《圣经学习版》书卷表中的“耶利米哀歌”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: ezequiel
   num: 26
   name: Ezequiel
@@ -782,6 +1026,15 @@ books:
   reason: 'Fila de «Ezequiel» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado. «Tu palabra es la verdad» da los mismos datos.'
   checked_on: '2026-10-28'
   status: verified
+  zh:
+    name: '以西结书'
+    abbr: '结'
+    slug: 'ezekiel'
+    writer: '以西结'
+    place: '巴比伦'
+    reason: '《圣经学习版》书卷表中的“以西结书”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: daniel
   num: 27
   name: Daniel
@@ -814,6 +1067,15 @@ books:
   reason: 'Fila de «Daniel» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado. «Tu palabra es la verdad» da los mismos datos.'
   checked_on: '2026-10-28'
   status: verified
+  zh:
+    name: '但以理书'
+    abbr: '但'
+    slug: 'daniel'
+    writer: '但以理'
+    place: '巴比伦'
+    reason: '《圣经学习版》书卷表中的“但以理书”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: oseas
   num: 28
   name: Oseas
@@ -832,6 +1094,8 @@ books:
     type: anchored
     chronology: tnm
     text: entre 745 y 740 a.e.c.
+    zh:
+      text: '公元前745年到公元前740年之间'
   covers:
     from: -803
     to: -744
@@ -840,6 +1104,8 @@ books:
     type: anchored
     chronology: tnm
     text: antes de 804 a.e.c. - después de 745 a.e.c.
+    zh:
+      text: '公元前804年之前到公元前745年之后'
   sources:
   - tnm-tabla
   - gwt-oseas
@@ -847,6 +1113,15 @@ books:
   reason: 'Fila de «Oseas» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado. «Tu palabra es la verdad» da los mismos datos.'
   checked_on: '2026-10-28'
   status: verified
+  zh:
+    name: '何西阿书'
+    abbr: '何'
+    slug: 'hosea'
+    writer: '何西阿'
+    place: '撒马利亚地区'
+    reason: '《圣经学习版》书卷表中的“何西阿书”一行：作者、地点、日期和涵盖时间。《你的话语就是真理》给出的数据相同。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: joel
   num: 29
   name: Joel
@@ -872,6 +1147,16 @@ books:
   reason: 'Fila de «Joel» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha. «Tu palabra es la verdad» da los mismos datos.'
   checked_on: '2026-10-28'
   status: verified
+  zh:
+    name: '约珥书'
+    abbr: '珥'
+    slug: 'joel'
+    writer: '约珥'
+    place: '犹大'
+    reason: '《圣经学习版》书卷表中的“约珥书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
+    note: '表格中的日期带问号。'
 - slug: amos
   num: 30
   name: Amós
@@ -895,6 +1180,15 @@ books:
   reason: 'Fila de «Amós» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '阿摩司书'
+    abbr: '摩'
+    slug: 'amos'
+    writer: '阿摩司'
+    place: '犹大'
+    reason: '《圣经学习版》书卷表中的“阿摩司书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: abdias
   num: 31
   name: Abdías
@@ -917,6 +1211,14 @@ books:
   reason: 'Fila de «Abdías» en la tabla de libros de la Biblia de estudio: escritor y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '俄巴底亚书'
+    abbr: '俄'
+    slug: 'obadiah'
+    writer: '俄巴底亚'
+    reason: '《圣经学习版》书卷表中的“俄巴底亚书”一行：作者和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: jonas
   num: 32
   name: Jonás
@@ -939,6 +1241,14 @@ books:
   reason: 'Fila de «Jonás» en la tabla de libros de la Biblia de estudio: escritor y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '约拿书'
+    abbr: '拿'
+    slug: 'jonah'
+    writer: '约拿'
+    reason: '《圣经学习版》书卷表中的“约拿书”一行：作者和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: miqueas
   num: 33
   name: Miqueas
@@ -957,6 +1267,8 @@ books:
     type: anchored
     chronology: tnm
     text: antes de 717 a.e.c.
+    zh:
+      text: '公元前717年之前'
   covers:
     from: -776
     to: -716
@@ -970,6 +1282,15 @@ books:
   reason: 'Fila de «Miqueas» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '弥迦书'
+    abbr: '弥'
+    slug: 'micah'
+    writer: '弥迦'
+    place: '犹大'
+    reason: '《圣经学习版》书卷表中的“弥迦书”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: nahum
   num: 34
   name: Nahúm
@@ -988,11 +1309,22 @@ books:
     type: anchored
     chronology: tnm
     text: antes de 632 a.e.c.
+    zh:
+      text: '公元前632年之前'
   sources:
   - tnm-tabla
   reason: 'Fila de «Nahúm» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '那鸿书'
+    abbr: '鸿'
+    slug: 'nahum'
+    writer: '那鸿'
+    place: '犹大'
+    reason: '《圣经学习版》书卷表中的“那鸿书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: habacuc
   num: 35
   name: Habacuc
@@ -1017,6 +1349,16 @@ books:
   reason: 'Fila de «Habacuc» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '哈巴谷书'
+    abbr: '哈'
+    slug: 'habakkuk'
+    writer: '哈巴谷'
+    place: '犹大'
+    note: '书卷表中的日期带问号。'
+    reason: '《圣经学习版》书卷表中的“哈巴谷书”一行：作者、地点和日期。'
+    checked_on: '2026-11-27'
+    status: pending
 - slug: sofonias
   num: 36
   name: Sofonías
@@ -1035,11 +1377,22 @@ books:
     type: anchored
     chronology: tnm
     text: antes de 648 a.e.c.
+    zh:
+      text: '公元前648年之前'
   sources:
   - tnm-tabla
   reason: 'Fila de «Sofonías» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '西番雅书'
+    abbr: '番'
+    slug: 'zephaniah'
+    writer: '西番雅'
+    place: '犹大'
+    reason: '《圣经学习版》书卷表中的“西番雅书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: ageo
   num: 37
   name: Ageo
@@ -1066,11 +1419,22 @@ books:
     type: anchored
     chronology: tnm
     text: 112 días (520 a.e.c.)
+    zh:
+      text: '112天（公元前520年）'
   sources:
   - tnm-tabla
   reason: 'Fila de «Ageo» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '哈该书'
+    abbr: '该'
+    slug: 'haggai'
+    writer: '哈该'
+    place: '耶路撒冷'
+    reason: '《圣经学习版》书卷表中的“哈该书”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-27'
+    status: pending
 - slug: zacarias
   num: 38
   name: Zacarías
@@ -1102,6 +1466,15 @@ books:
   reason: 'Fila de «Zacarías» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '撒迦利亚书'
+    abbr: '亚'
+    slug: 'zechariah'
+    writer: '撒迦利亚'
+    place: '耶路撒冷'
+    reason: '《圣经学习版》书卷表中的“撒迦利亚书”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: malaquias
   num: 39
   name: Malaquías
@@ -1120,11 +1493,22 @@ books:
     type: anchored
     chronology: tnm
     text: después de 443 a.e.c.
+    zh:
+      text: '公元前443年之后'
   sources:
   - tnm-tabla
   reason: 'Fila de «Malaquías» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '玛拉基书'
+    abbr: '玛'
+    slug: 'malachi'
+    writer: '玛拉基'
+    place: '耶路撒冷'
+    reason: '《圣经学习版》书卷表中的“玛拉基书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: mateo
   num: 40
   name: Mateo
@@ -1152,11 +1536,22 @@ books:
     type: anchored
     chronology: tnm
     text: 2 a.e.c.-33 e.c.
+    zh:
+      text: '公元前2年–公元33年'
   sources:
   - tnm-tabla
   reason: 'Fila de «Mateo» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '马太福音'
+    abbr: '太'
+    slug: 'matthew'
+    writer: '马太'
+    place: '以色列'
+    reason: '《圣经学习版》书卷表中的“马太福音”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: marcos
   num: 41
   name: Marcos
@@ -1189,6 +1584,15 @@ books:
   reason: 'Fila de «Marcos» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '马可福音'
+    abbr: '可'
+    slug: 'mark'
+    writer: '马可'
+    place: '罗马'
+    reason: '《圣经学习版》书卷表中的“马可福音”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: lucas
   num: 42
   name: Lucas
@@ -1216,11 +1620,22 @@ books:
     type: anchored
     chronology: tnm
     text: 3 a.e.c.-33 e.c.
+    zh:
+      text: '公元前3年–公元33年'
   sources:
   - tnm-tabla
   reason: 'Fila de «Lucas» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '路加福音'
+    abbr: '路'
+    slug: 'luke'
+    writer: '路加'
+    place: '该撒利亚'
+    reason: '《圣经学习版》书卷表中的“路加福音”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: juan
   num: 43
   name: Juan
@@ -1254,6 +1669,16 @@ books:
   reason: 'Fila de «Juan» en la tabla de libros de la Biblia de estudio: escritor, lugar, fecha y tiempo abarcado.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '约翰福音'
+    abbr: '约'
+    slug: 'john'
+    writer: '使徒约翰'
+    place: '以弗所或附近'
+    reason: '《圣经学习版》书卷表中的“约翰福音”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
+    note: '所涵盖的内容从序言之后算起。'
 - slug: hechos
   num: 44
   name: Hechos
@@ -1295,6 +1720,15 @@ books:
     reason: 'Row for “Acts” in the table of books of the study Bible: writer, place, date and time covered.'
     checked_on: '2026-10-03'
     status: verified
+  zh:
+    name: '使徒行传'
+    abbr: '徒'
+    slug: 'acts'
+    writer: '路加'
+    place: '罗马'
+    reason: '《圣经学习版》书卷表中的“使徒行传”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: romanos
   num: 45
   name: Romanos
@@ -1319,6 +1753,15 @@ books:
   reason: 'Fila de «Romanos» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '罗马书'
+    abbr: '罗'
+    slug: 'romans'
+    writer: '保罗'
+    place: '哥林多'
+    reason: '《圣经学习版》书卷表中的“罗马书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 1-corintios
   num: 46
   name: "1 Corintios"
@@ -1342,6 +1785,15 @@ books:
   reason: 'Fila de «1 Corintios» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '哥林多前书'
+    abbr: '林前'
+    slug: '1-corinthians'
+    writer: '保罗'
+    place: '以弗所'
+    reason: '《圣经学习版》书卷表中的“哥林多前书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 2-corintios
   num: 47
   name: "2 Corintios"
@@ -1365,6 +1817,15 @@ books:
   reason: 'Fila de «2 Corintios» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '哥林多后书'
+    abbr: '林后'
+    slug: '2-corinthians'
+    writer: '保罗'
+    place: '马其顿'
+    reason: '《圣经学习版》书卷表中的“哥林多后书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: galatas
   num: 48
   name: Gálatas
@@ -1388,6 +1849,15 @@ books:
   reason: 'Fila de «Gálatas» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '加拉太书'
+    abbr: '加'
+    slug: 'galatians'
+    writer: '保罗'
+    place: '哥林多或叙利亚的安提阿'
+    reason: '《圣经学习版》书卷表中的“加拉太书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: efesios
   num: 49
   name: Efesios
@@ -1411,6 +1881,15 @@ books:
   reason: 'Fila de «Efesios» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '以弗所书'
+    abbr: '弗'
+    slug: 'ephesians'
+    writer: '保罗'
+    place: '罗马'
+    reason: '《圣经学习版》书卷表中的“以弗所书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: filipenses
   num: 50
   name: Filipenses
@@ -1443,6 +1922,15 @@ books:
     reason: 'Row for “Philippians” in the table of books of the study Bible: writer, place and date.'
     checked_on: '2026-10-03'
     status: verified
+  zh:
+    name: '腓立比书'
+    abbr: '腓'
+    slug: 'philippians'
+    writer: '保罗'
+    place: '罗马'
+    reason: '《圣经学习版》书卷表中的“腓立比书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: colosenses
   num: 51
   name: Colosenses
@@ -1466,6 +1954,15 @@ books:
   reason: 'Fila de «Colosenses» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '歌罗西书'
+    abbr: '西'
+    slug: 'colossians'
+    writer: '保罗'
+    place: '罗马'
+    reason: '《圣经学习版》书卷表中的“歌罗西书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 1-tesalonicenses
   num: 52
   name: "1 Tesalonicenses"
@@ -1489,6 +1986,15 @@ books:
   reason: 'Fila de «1 Tesalonicenses» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '帖撒罗尼迦前书'
+    abbr: '帖前'
+    slug: '1-thessalonians'
+    writer: '保罗'
+    place: '哥林多'
+    reason: '《圣经学习版》书卷表中的“帖撒罗尼迦前书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 2-tesalonicenses
   num: 53
   name: "2 Tesalonicenses"
@@ -1512,6 +2018,15 @@ books:
   reason: 'Fila de «2 Tesalonicenses» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '帖撒罗尼迦后书'
+    abbr: '帖后'
+    slug: '2-thessalonians'
+    writer: '保罗'
+    place: '哥林多'
+    reason: '《圣经学习版》书卷表中的“帖撒罗尼迦后书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 1-timoteo
   num: 54
   name: "1 Timoteo"
@@ -1535,6 +2050,15 @@ books:
   reason: 'Fila de «1 Timoteo» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '提摩太前书'
+    abbr: '提前'
+    slug: '1-timothy'
+    writer: '保罗'
+    place: '马其顿'
+    reason: '《圣经学习版》书卷表中的“提摩太前书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 2-timoteo
   num: 55
   name: "2 Timoteo"
@@ -1558,6 +2082,15 @@ books:
   reason: 'Fila de «2 Timoteo» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '提摩太后书'
+    abbr: '提后'
+    slug: '2-timothy'
+    writer: '保罗'
+    place: '罗马'
+    reason: '《圣经学习版》书卷表中的“提摩太后书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: tito
   num: 56
   name: Tito
@@ -1581,6 +2114,15 @@ books:
   reason: 'Fila de «Tito» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '提多书'
+    abbr: '多'
+    slug: 'titus'
+    writer: '保罗'
+    place: '马其顿（？）'
+    reason: '《圣经学习版》书卷表中的“提多书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: filemon
   num: 57
   name: Filemón
@@ -1604,6 +2146,15 @@ books:
   reason: 'Fila de «Filemón» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '腓利门书'
+    abbr: '门'
+    slug: 'philemon'
+    writer: '保罗'
+    place: '罗马'
+    reason: '《圣经学习版》书卷表中的“腓利门书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: hebreos
   num: 58
   name: Hebreos
@@ -1627,6 +2178,15 @@ books:
   reason: 'Fila de «Hebreos» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '希伯来书'
+    abbr: '来'
+    slug: 'hebrews'
+    writer: '保罗'
+    place: '罗马'
+    reason: '《圣经学习版》书卷表中的“希伯来书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: santiago
   num: 59
   name: Santiago
@@ -1645,11 +2205,22 @@ books:
     type: anchored
     chronology: tnm
     text: antes de 62 e.c.
+    zh:
+      text: '公元62年之前'
   sources:
   - tnm-tabla
   reason: 'Fila de «Santiago» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '雅各书'
+    abbr: '雅'
+    slug: 'james'
+    writer: '雅各（耶稣的兄弟）'
+    place: '耶路撒冷'
+    reason: '《圣经学习版》书卷表中的“雅各书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 1-pedro
   num: 60
   name: "1 Pedro"
@@ -1673,6 +2244,15 @@ books:
   reason: 'Fila de «1 Pedro» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '彼得前书'
+    abbr: '彼前'
+    slug: '1-peter'
+    writer: '彼得'
+    place: '巴比伦'
+    reason: '《圣经学习版》书卷表中的“彼得前书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 2-pedro
   num: 61
   name: "2 Pedro"
@@ -1696,6 +2276,15 @@ books:
   reason: 'Fila de «2 Pedro» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '彼得后书'
+    abbr: '彼后'
+    slug: '2-peter'
+    writer: '彼得'
+    place: '巴比伦（？）'
+    reason: '《圣经学习版》书卷表中的“彼得后书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 1-juan
   num: 62
   name: "1 Juan"
@@ -1719,6 +2308,15 @@ books:
   reason: 'Fila de «1 Juan» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '约翰一书'
+    abbr: '约壹'
+    slug: '1-john'
+    writer: '使徒约翰'
+    place: '以弗所或附近'
+    reason: '《圣经学习版》书卷表中的“约翰一书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 2-juan
   num: 63
   name: "2 Juan"
@@ -1742,6 +2340,15 @@ books:
   reason: 'Fila de «2 Juan» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '约翰二书'
+    abbr: '约贰'
+    slug: '2-john'
+    writer: '使徒约翰'
+    place: '以弗所或附近'
+    reason: '《圣经学习版》书卷表中的“约翰二书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: 3-juan
   num: 64
   name: "3 Juan"
@@ -1765,6 +2372,15 @@ books:
   reason: 'Fila de «3 Juan» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '约翰三书'
+    abbr: '约叁'
+    slug: '3-john'
+    writer: '使徒约翰'
+    place: '以弗所或附近'
+    reason: '《圣经学习版》书卷表中的“约翰三书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: judas
   num: 65
   name: Judas
@@ -1788,6 +2404,15 @@ books:
   reason: 'Fila de «Judas» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '犹大书'
+    abbr: '犹'
+    slug: 'jude'
+    writer: '犹大（耶稣的兄弟）'
+    place: '以色列（？）'
+    reason: '《圣经学习版》书卷表中的“犹大书”一行：作者、地点和日期。'
+    checked_on: '2026-11-25'
+    status: pending
 - slug: apocalipsis
   num: 66
   name: Apocalipsis
@@ -1811,3 +2436,12 @@ books:
   reason: 'Fila de «Apocalipsis» en la tabla de libros de la Biblia de estudio: escritor, lugar y fecha.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '启示录'
+    abbr: '启'
+    slug: 'revelation'
+    writer: '使徒约翰'
+    place: '拔摩岛'
+    reason: '《圣经学习版》书卷表中的“启示录”一行：作者、地点、日期和涵盖时间。'
+    checked_on: '2026-11-25'
+    status: pending

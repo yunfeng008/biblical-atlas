@@ -3,6 +3,8 @@ id: safat-hijo-de-semaya
 name: Safat
 names:
 - name: Safat
+  zh:
+    name: '沙法'
 perspicacia: 1200003950#5
 disambiguation: Safat hijo de Semaya (núm. 5 de Perspicacia); no el espía de Simeón ni el padre de Eliseo.
 summary: De la casa de David, hijo de Semaya; vivió cuando el destierro ya había terminado.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Safat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Safat/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙法”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E6%B3%95/'
 relations:
 - type: kin
   person: semaya-hijo-de-secanias
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 3:22: uno de los hijos de Semaya.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上3:22：示玛雅的儿子之一。'
 distinct_from:
 - safat-hijo-de-hori
 - safat-padre-de-eliseo
@@ -32,3 +39,10 @@ distinct_from:
 - safat-hijo-de-adlai
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '沙法'
+  disambiguation: '示玛雅的儿子沙法（《洞悉圣经》第5项）；不是西缅支派的探子，也不是以利沙的父亲。'
+  summary: '大卫家的人，示玛雅的儿子；生活在被掳归来之后。'
+  reason: '《洞悉圣经》“沙法”；代上3:22。'
+  checked_on: '2026-11-27'
+  status: pending

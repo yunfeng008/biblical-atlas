@@ -3,13 +3,24 @@ id: valle-de-ela
 name: Valle de Elá
 names:
 - name: Valle de Elá
+  zh:
+    name: '以拉谷'
 - name: Llanura baja de Elá
   note: Otra lectura que dan las notas al pie de 1Sa 17:2 y 17:19.
+  zh:
+    name: '以拉平原'
+    note: '撒上17:2和17:19脚注给的另一种读法。'
 - name: Elah
   note: Otra grafía que da la nota de 1Sa 17:2; Perspicacia lo trata en «Elah», núm. 6.
+  zh:
+    name: '以拉'
+    note: '撒上17:2注释给的另一种写法；《洞悉圣经》在“以拉”第6条讲它。'
 - name: Wadi es-Sant
   modern: true
   note: Uadi con el que Perspicacia suele relacionar la llanura, entre Azecá y Socó, unos 25 km al suroeste de Jerusalén.
+  zh:
+    name: '桑特干河谷'
+    note: '《洞悉圣经》常常联系起来的干河谷，在亚西加和梭哥之间，在耶路撒冷西南偏西约25公里。'
 type: valley
 lat: 31.67542
 lon: 34.99802
@@ -29,8 +40,21 @@ links:
 - title: 'Perspicacia: «Elah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%8B%89/'
 - title: 1 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/17/
   type: bible
+  zh:
+    title: '撒母耳记上 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/17/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '以拉谷'
+  summary: '示非拉低洼肥沃的平原，在耶路撒冷西南偏西约25公里。以色列人和非利士人在对面的山坡安营，大卫在那里打败了歌利亚。'
+  reason: '《洞悉圣经》“以拉”第6条；撒上17:2、19。OpenBible 的坐标：我们只取这个点。'
+  coord_note: 'OpenBible 给这片山谷的代表点。《洞悉圣经》常常把它和桑特干河谷联系起来，那条干河谷经过亚西加和梭哥之间。'
+  checked_on: '2026-11-25'
+  status: pending

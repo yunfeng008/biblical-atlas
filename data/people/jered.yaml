@@ -3,6 +3,8 @@ id: jered
 name: Jéred
 names:
 - name: Jéred
+  zh:
+    name: 雅列
 perspicacia: '1200002419'
 summary: 'Judaíta nacido de la esposa judía del versículo 18. Fue padre de Guedor: tuvo un hijo así llamado o pobló esa ciudad.'
 reason: Perspicacia «Jéred»; 1Cr 4:18.
@@ -13,6 +15,16 @@ links:
 - title: 'Perspicacia: «Jéred»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/J%C3%A9red/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%97/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅列
+  summary: 犹大人，由第18节所记的犹太妻子所生。他是基多的父亲：或者有一个儿子名叫基多，或者建立了那座城。
+  reason: 《洞悉圣经》“雅列”；代上4:18。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: zacarias-musico
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#4
 disambiguation: El músico levita, segundo de Asaf; no el sacerdote trompetista del mismo traslado (núm. 5) ni los demás Zacarías
   que numera Perspicacia «Zacarías».
@@ -48,6 +50,9 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 checked_on: '2026-10-14'
 status: verified
 relations:
@@ -60,3 +65,13 @@ relations:
   reason: '1Cr 16:5: Asaf era el jefe de los músicos ante el Arca y Zacarías iba después de él.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上16:5：亚萨是约柜前乐师的首领，撒迦利亚排在他之后。
+
+zh:
+  disambiguation: 利未乐师撒迦利亚，排在亚萨之后，不是同一队伍中吹号的祭司撒迦利亚（第5条），也不是《洞悉圣经》“撒迦利亚”列出的其他撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第4条；代上15:18、20；16:5。
+  summary: 第二班的利未乐师，在约柜被抬上耶路撒冷时弹奏弦乐器。后来他在约柜的帐篷前服侍，仅次于亚萨。
+  checked_on: '2026-11-27'
+  status: pending

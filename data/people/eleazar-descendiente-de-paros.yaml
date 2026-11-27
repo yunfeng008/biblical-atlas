@@ -3,6 +3,8 @@ id: eleazar-descendiente-de-paros
 name: Eleazar
 names:
 - name: Eleazar
+  zh:
+    name: 以利亚撒
 perspicacia: 1200001287#6
 summary: Israelita de los hijos de Parós. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Eleazar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eleazar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利亚撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A%E6%92%92/
 relations:
 - type: kin
   person: paros
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:25把他列在巴录的儿子当中；《洞悉圣经》“以利亚撒”第6条。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El de los hijos de Parós de Esd 10:25; no los demás Eleazar que registra Perspicacia.
@@ -36,3 +43,11 @@ distinct_from:
 - eleazar-hijo-de-finehas
 - eleazar-hijo-de-mahli
 - eleazar-sacerdote-de-la-inauguracion
+
+zh:
+  disambiguation: 拉10:25巴录后代中的以利亚撒；不是《洞悉圣经》记录的其他以利亚撒。
+  name: 以利亚撒
+  reason: 《洞悉圣经》“以利亚撒”第6条；拉10:25、44。
+  summary: 巴录后代中的以色列人。他娶了外邦女子，以斯拉纠正这些婚姻时（公元前468-467年），他和儿子们一起把妻子打发走了。
+  checked_on: '2026-11-27'
+  status: pending

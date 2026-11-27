@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'antes de c. 46 e.c.: un año entero en Antioquía (Hch 11:26)'
+  zh:
+    text: '约公元46年之前：在安提阿整整一年（徒11:26）'
 narrative_order:
   series: hechos
   order: 1125
@@ -35,5 +37,15 @@ history:
   change: 'Antioquía pasa a ser el primer lugar: allí trabajan un año y nace el nombre de cristianos; Tarso solo es donde
     Bernabé busca a Saulo (Hch 11:25, 26).'
   source: hechos-11
+  zh:
+    change: '安提阿成为第一个地点：他们在那里工作一年，基督徒的名字在那里出现；大数只是巴拿巴去找扫罗的地方（徒11:25, 26）。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '巴拿巴把扫罗带到安提阿，门徒第一次被称为“基督徒”'
+  summary: '巴拿巴去大数找扫罗，两人在叙利亚的安提阿一起工作了一年。在那里，按照上帝的引导，门徒第一次被称为基督徒。'
+  reason: '《洞悉圣经》“保罗”（第10段）和“叙利亚”（关于徒11:19-26）。一年的工作在约46年结束，那时他们把救济送去。'
+  search: '门徒被称为基督徒 安提阿'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 59-61 e.c. (primer encierro en Roma)
+  zh:
+    text: '约公元59–61年（第一次在罗马坐监）'
 narrative_order:
   series: hechos
   order: 2831
@@ -38,9 +40,23 @@ links:
 - title: Filemón 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Filem%C3%B3n/1/
   type: bible
+  zh:
+    title: '腓利门书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%85%93%E5%88%A9%E9%97%A8%E4%B9%A6/1/'
 - title: 'Perspicacia: «Onésimo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/On%C3%A9simo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“阿尼西母”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E5%B0%BC%E8%A5%BF%E6%AF%8D/'
 search: Onésimo se hace cristiano Pablo Roma
 checked_on: '2026-10-14'
 status: verified
+zh:
+  title: '阿尼西母在罗马与保罗在一起时成为基督徒'
+  summary: '阿尼西母从歌罗西的主人那里逃出来，在罗马结识了正在坐监的保罗，并成为基督徒。保罗称他为自己的儿子：他从无用变得有用了。'
+  reason: '《洞悉圣经》“阿尼西母”：他在罗马认识了保罗，不久后接受了信仰（门10）。这事发生在第一次坐监期间，研究3第27段把第一次坐监定在约59-61年。'
+  search: '阿尼西母 成为 基督徒 保罗 罗马'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '使徒行传系列第2831号，和以巴弗的报告一样：在徒28:30的两年之内（2830），在歌罗西书（2832）之前，歌罗西书已经称他为忠心的弟兄。'

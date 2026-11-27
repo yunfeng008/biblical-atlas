@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 920-917 a.e.c.
+  zh:
+    text: '约公元前920–917年'
 places:
 - samaria
 summary: Dos años en Samaria; Moab se rebeló.
@@ -24,6 +26,15 @@ history:
 - date: '2026-09-28'
   change: Perspicacia «Ocozías» y el estudio 3 dan su comienzo hacia 919 a.e.c.; A6-A, más reciente, lo pone hacia 920.
   source: tnm-a6-a
+  zh:
+    change: '《洞悉圣经》“亚哈谢”条和研究3把他的开始放在约公元前919年；较新的附表A6-A放在约公元前920年。'
 search: Ocozías rey
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '亚哈谢在以色列作王'
+  summary: '在撒玛利亚作王两年；摩押背叛。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。在位年数见王上22章。'
+  search: '亚哈谢 王'
+  checked_on: '2026-11-27'
+  status: pending

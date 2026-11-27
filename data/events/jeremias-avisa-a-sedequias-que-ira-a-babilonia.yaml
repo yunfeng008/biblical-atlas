@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 609 y 607 a.e.c. (tiempo narrativo: durante el último sitio de Jerusalén, con Lakís y Azecá aún en pie)'
+  zh:
+    text: 公元前609–607年（叙事时间：耶路撒冷最后一次被围期间，拉吉和亚西加还在）
 narrative_order:
   series: jeremias
   order: 634001
@@ -39,13 +41,28 @@ links:
 - title: Jeremías 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/34/
   type: bible
+  zh:
+    title: 耶利米书 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/34/
 - title: 'Perspicacia: «Sedequías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sedequ%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西底家”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%BA%95%E5%AE%B6/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 34001 a 634001: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从34001改成634001：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米告诉西底家，他要被掳到巴比伦去
+  summary: 尼布甲尼撒正在攻打耶路撒冷和她的城市，耶利米去告诉西底家：这城要被烧毁，他要亲眼见到巴比伦王，被带到那里去，虽然他会安然去世。
+  reason: 耶34:1-7。《洞悉圣经》“西底家”第4条 “背叛尼布甲尼撒”一节似乎把它放在巴施户珥和西番雅求问之后、围攻开始的时候，围攻从公元前609年到607年（研究3）。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

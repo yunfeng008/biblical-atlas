@@ -3,6 +3,8 @@ id: abilene
 name: Abilene
 names:
 - name: Abilene
+  zh:
+    name: '亚比利尼'
 type: region
 lat: 33.626667
 lon: 36.105833
@@ -22,8 +24,21 @@ links:
 - title: 'Perspicacia: «Abilene»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abilene/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚比利尼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E5%88%A9%E5%B0%BC/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚比利尼'
+  summary: '安提黎巴嫩的罗马行政区，在黑门山以北，因首府亚比拉得名，靠近大马士革。公元29年，统治那里的是分封王吕撒尼亚。'
+  reason: '《洞悉圣经》“亚比利尼”和路3:1的学习注释。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: 'OpenBible 给出的该地区的代表点。《洞悉圣经》把它的首府亚比拉放在亚罢拿河（今天的巴拉达河）边。'
+  checked_on: '2026-11-25'
+  status: pending

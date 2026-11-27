@@ -3,6 +3,8 @@ id: gazam
 name: Gazam
 names:
 - name: Gazam
+  zh:
+    name: 迦散
 perspicacia: '1200001626'
 summary: Sus descendientes, siervos del templo o netineos, se cuentan entre los que volvieron de Babilonia en 537 a.e.c.
 reason: Perspicacia «Gazam»; Esd 2:48.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Gazam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gazam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦散”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E6%95%A3/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 迦散
+  reason: 《洞悉圣经》“迦散”；拉2:48。
+  summary: 他的后代是圣殿仆役（尼提宁人），属于公元前537年从巴比伦回来的人。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: simri-padre-de-jediael
 name: Simrí
 names:
 - name: Simrí
+  zh:
+    name: 心利
 perspicacia: 1200004052#2
 disambiguation: Simrí, padre del guerrero Jediael (1Cr 11:45); no el simeonita, el portero merarita ni el levita de Ezequías.
 distinct_from:
@@ -19,6 +21,17 @@ links:
 - title: 'Perspicacia: «Simrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Simr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“申利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%94%B3%E5%88%A9/
 relations: []
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 勇士耶叠的父亲心利（代上11:45），不是西缅人心利、何萨的儿子米拉利守门人心利，也不是希西家时代的利未人心利。
+  name: 心利
+  reason: 《洞悉圣经》“心利”第2条；代上11:45。
+  summary: 耶叠的父亲，耶叠是大卫的勇士之一。《洞悉圣经》认为提洗人约哈（耶叠的兄弟）也是他的儿子。
+  checked_on: '2026-11-27'
+  status: pending

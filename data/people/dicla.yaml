@@ -3,8 +3,13 @@ id: dicla
 name: Diclá
 names:
 - name: Diclá
+  zh:
+    name: 底哥拉
 - name: Diqlá
   note: Grafía de Perspicacia.
+  zh:
+    name: 底哥拉
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200001176'
 summary: Hijo de Joctán, de la línea de Sem. Algunos creen que su tribu se instaló en el sur de Arabia, pero no está comprobado.
 reason: Perspicacia «Diqlá»; Gé 10:27.
@@ -16,9 +21,15 @@ links:
 - title: 'Perspicacia: «Diqlá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Diql%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“德拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BE%B7%E6%8B%89/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: joctan
@@ -30,5 +41,14 @@ relations:
   reason: Gé 10:27 lo cuenta entre los trece hijos de Joctán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:27把他算在约坍的十三个儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 底哥拉
+  reason: 《洞悉圣经》“底哥拉”；创10:27。
+  summary: 约坍的儿子，闪一系。有人认为他的支派定居在阿拉伯南部，但没有得到证实。
+  checked_on: '2026-11-27'
+  status: pending

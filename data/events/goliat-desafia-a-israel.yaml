@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David ya ha nacido y Saúl aún reina)'
+  zh:
+    text: '公元前1107年至公元前1078年之间（叙事时间：大卫已经出生，扫罗还在作王）'
 narrative_order:
   series: 1-samuel
   order: 17001
@@ -41,8 +43,21 @@ links:
 - title: 1 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/17/
   type: bible
+  zh:
+    title: '撒母耳记上 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/17/'
 - title: 'Perspicacia: «Goliat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Goliat/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“歌利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E5%88%A9%E4%BA%9A/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '歌利亚向以色列军队骂阵'
+  summary: '非利士人在梭哥和亚西加之间安营，扫罗在对面，以拉谷的另一边。连续四十天，早晚两次，歌利亚向以色列人骂阵，要一个人出来跟他单打独斗。'
+  reason: 'jw.org没有给出年份：在大卫出生（公元前1107年，研究3）和扫罗作王结束（公元前1078年）之间。《洞悉圣经》“亚西加”第3段把这事放在扫罗作王期间。'
+  checked_on: '2026-11-25'
+  status: pending

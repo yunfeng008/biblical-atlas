@@ -3,6 +3,8 @@ id: isacar-hijo-de-jacob
 name: Isacar
 names:
 - name: Isacar
+  zh:
+    name: 以萨迦
 disambiguation: Isacar hijo de Jacob; no la tribu ni el portero levita del mismo nombre.
 summary: Noveno de los hijos de Jacob, el quinto que tuvo con Lea, nacido en Padán-aram. En 1728 a.e.c. se trasladó a Egipto con sus cuatro
   hijos.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Isacar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isacar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以萨迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%90%A8%E8%BF%A6/
 - title: Génesis 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/30/
   type: bible
+  zh:
+    title: 创世记 30（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/30/
 relations:
 - type: kin
   person: jacob
@@ -38,6 +46,8 @@ relations:
   reason: 'Perspicacia «Isacar», párr. 2: el noveno de los hijos de Jacob, el quinto que tuvo con Lea (Gé 30:17, 18).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以萨迦”第2段：他是雅各的第九个儿子，是雅各和利亚所生的第五个（创30:17、18）。
 - type: kin
   person: lea
   word: mother
@@ -50,6 +60,8 @@ relations:
   reason: 'Perspicacia «Isacar», párr. 2: el noveno de los hijos de Jacob, el quinto que tuvo con Lea (Gé 30:17, 18).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以萨迦”第2段：他是雅各的第九个儿子，是雅各和利亚所生的第五个（创30:17、18）。
 - type: born_in
   place: haran
   inferred: true
@@ -61,6 +73,8 @@ relations:
   reason: 'Perspicacia «Isacar», párr. 2: nació en Padán-aram, donde Jacob vivía junto a Harán (Gé 30:18; 35:26).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以萨迦”第2段：他生在巴旦亚兰，雅各住在哈兰附近（创30:18；35:26）。
 - type: lived_in
   place: egipto
   inferred: false
@@ -69,6 +83,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: entra en Egipto con la casa de Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他跟着雅各一家进了埃及。
 - type: lived_in
   place: gosen
   inferred: false
@@ -79,6 +95,8 @@ relations:
     con su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创47:4-6、11：法老让约瑟的弟兄住在歌珊（兰塞地），约瑟把他们和父亲安置在那里。
 - type: died_in
   place: egipto
   inferred: false
@@ -87,12 +105,24 @@ relations:
   reason: 'Éx 1:1, 6: llegó a Egipto con Jacob y allí murió, como sus hermanos y toda aquella generación.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出1:1、6：他跟着雅各到了埃及，死在那里，和他的弟兄们以及那一代人一样。
 perspicacia: 1200002230#1
 history:
 - date: '2026-09-29'
   change: La razón de dónde nació cita Gé 30:18, donde nace, en lugar de Gé 29:4 y 31:41, que no lo nombran.
   source: genesis-30
+  zh:
+    change: 出生地的理由引用创30:18（他在那里出生），而不是创29:4和31:41（没有提到他）。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - isacar-hijo-de-obed-edom
+
+zh:
+  disambiguation: 雅各的儿子以萨迦；不是支派，也不是同名的利未守门人。
+  name: 以萨迦
+  reason: 《洞悉圣经》“以萨迦”第1条第2、3段；创30:17、18和46:13。
+  summary: 雅各的第九个儿子，是雅各和利亚所生的第五个，生在巴旦亚兰。公元前1728年，他带着四个儿子和家人一起迁往埃及。
+  checked_on: '2026-11-27'
+  status: pending

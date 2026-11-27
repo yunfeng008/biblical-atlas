@@ -2,6 +2,8 @@
 id: regreso-de-537
 title: Regreso de los judíos a Jerusalén
 date:
+  zh:
+    text: '公元前537年（提斯利月前已安顿）'
   from: -536
   to: -536
   precision: month
@@ -90,9 +92,15 @@ links:
 - title: 'Perspicacia: «Ciro»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ciro/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“居鲁士”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B1%85%E9%B2%81%E5%A3%AB/'
 - title: Esdras 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/2/
   type: bible
+  zh:
+    title: '以斯拉记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/2/'
 narrative_order:
   series: esdras
   order: 2068
@@ -101,5 +109,14 @@ history:
   change: 'Entra en la serie de Esdras con el orden 2068: su fecha es la llegada a las ciudades, posterior a la entrega de
     los utensilios (Esd 1:7-11) y al registro de Esd 2.'
   source: esdras-2
+  zh:
+    change: '它按顺序2068进入以斯拉系列：其日期是到达各城的时间，晚于器皿的交付（拉1:7-11）和拉2的登记。'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '犹太人返回耶路撒冷'
+  summary: '约42360人，加上奴仆和歌唱的人，在所罗巴伯带领下离开巴比伦，到七月时已住在自己的城里。七十年的荒凉期就这样结束了。'
+  reason: '研究3（第5、6段）和《洞悉圣经》「居鲁士」：返回是在公元前537年提斯利月；数字见拉2:64、65。据《看看“美地”》，圣经没有给出路线。在以斯拉系列中，因这个日期，它排在拉2:63之后。'
+  checked_on: '2026-11-25'
+  status: pending

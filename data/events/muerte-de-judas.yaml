@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元33年尼散月14日'
 places:
 - jerusalen
 - akeldama
@@ -45,8 +47,20 @@ history:
   change: La nota de Mt 27:3 explica que Judas sintió remordimiento, pero que nada indica un arrepentimiento real; el resumen
     decía «arrepentido».
   source: mateo-27
+  zh:
+    change: '太27:3的学习注释解释说，犹大感到懊悔，但没有任何迹象表明他真正悔改了；概述原来写的是“悔改了”。'
 - date: '2026-09-29'
   change: 'Es la muerte de Judas: el protocolo pone primero a quien muere, y Jesús iba primero.'
   source: mateo-27
+  zh:
+    change: '这是犹大的死：按规矩，死者排第一，耶稣原来排第一。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '犹大上吊自尽'
+  summary: '犹大满心懊悔，却没有真正悔改，他把三十块银子扔在圣殿里，上吊自尽了。祭司用那些钱买了窑户的一块田，那块田后来叫血田。'
+  reason: '附录A7-H的表格给出了日期和地点。表格还引用徒1:18、19；《洞悉圣经》“犹大”（第16-18段）和“亚革大马”。'
+  search: '犹大上吊自尽'
+  checked_on: '2026-11-25'
+  status: pending

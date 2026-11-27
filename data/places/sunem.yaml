@@ -3,11 +3,19 @@ id: sunem
 name: Sunem
 names:
 - name: Sunem
+  zh:
+    name: '书念'
 - name: Sulem
   note: Nombre que le da Eusebio, según Perspicacia «Sulamita»; de esa forma saldría la palabra «sulamita».
+  zh:
+    name: '苏冷'
+    note: '按《洞悉圣经》“书拉密女”，这是优西比乌给它的名字；“书拉密女”这个词就是从这个形式来的。'
 - name: Sulam (Shunem)
   modern: true
   note: Pueblo actual con el que Perspicacia identifica la ciudad, en la ladera de Jebel Dahi.
+  zh:
+    name: '苏兰（书念）'
+    note: '《洞悉圣经》认定这座城的今天的村庄，在达希山的山坡上。'
 type: city
 lat: 32.605633
 lon: 35.334306
@@ -37,18 +45,35 @@ links:
 - title: 'Perspicacia: «Sunem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sunem/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“书念”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%A6%E5%BF%B5/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 coord_note: Punto de OpenBible en Sulam (Shunem).
 history:
 - date: '2026-09-29'
   change: El resumen no decía que allí acamparon los filisteos antes de la muerte de Saúl, lo primero que cuenta Perspicacia
     «Sunem» de la ciudad (1Sa 28:4).
   source: 1-samuel-28
+  zh:
+    change: '摘要原来没说扫罗死前非利士人在那里安营，这是《洞悉圣经》“书念”讲这座城的第一件事（撒上28:4）。'
 - date: '2026-09-30'
   change: 'El resumen añade lo que cuenta 2Re 4:8-37: Eliseo se alojaba en Sunem y allí resucitó al hijo de una mujer (Perspicacia
     «Sunem», párr. 2). Se acortó lo demás para caber en 40 palabras.'
   source: 2-reyes-4
+  zh:
+    change: '摘要补充了王下4:8-37讲的事：以利沙常住在书念，在那里使一个妇人的儿子复活（《洞悉圣经》“书念”第2段）。其他内容缩短了，好控制在40个词以内。'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '书念'
+  summary: '以萨迦靠近耶斯列的一座城，认定为苏兰。扫罗死前，非利士人在那里安营；所罗门在雅歌中提到它附近。它是书拉密女的家乡；以利沙常住在那里，还使一个孩子复活。'
+  reason: '《洞悉圣经》“书念”第1、2段；撒上28:4。按《洞悉圣经》“雅歌”第1段和《全本圣经都是受上帝感示而有益的》第22册第5段，书拉密女是书念的乡下女子，剧情就发生在附近；“书拉密女”一条：大概如此。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 在苏兰（书念）的点。'
+  checked_on: '2026-11-25'
+  status: pending

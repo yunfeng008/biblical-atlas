@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: primavera de 50 e.c.
+  zh:
+    text: '公元50年春天'
 narrative_order:
   series: hechos
   order: 1609
@@ -33,3 +35,11 @@ sources:
 search: Pasa a Macedonia y ayúdanos
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '马其顿人的异象'
+  summary: '保罗在特罗亚夜间看见一个马其顿人求他们帮助。他们断定上帝呼召他们，就渡到欧洲；记载从这里改用“我们”。'
+  reason: '研究3（第24段）把渡到欧洲定在50年春天；《洞悉圣经》“路加”指出改用“我们”。'
+  search: '到马其顿来帮助我们'
+  checked_on: '2026-11-25'
+  status: pending

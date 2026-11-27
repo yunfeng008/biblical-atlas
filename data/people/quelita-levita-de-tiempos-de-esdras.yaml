@@ -3,8 +3,13 @@ id: quelita-levita-de-tiempos-de-esdras
 name: Quelitá
 names:
 - name: Quelitá
+  zh:
+    name: '基利他'
 - name: Quelaya
   note: Otro nombre suyo en Esd 10:23 y en Perspicacia «Quelaya».
+  zh:
+    name: '基拉雅'
+    note: '他在拉10:23和《洞悉圣经》“基拉雅”中的另一个名字。'
 perspicacia: 1200002586#1
 summary: Levita de los días de Esdras. Estaba casado con extranjeras y, cuando se corrigieron esos matrimonios (468-467 a.e.c.),
   las despidió junto con sus hijos. Perspicacia ve posible que sea el Quelitá de los días de Nehemías.
@@ -18,9 +23,15 @@ links:
 - title: 'Perspicacia: «Quelitá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quelit%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基利他”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%88%A9%E4%BB%96/'
 - title: 'Perspicacia: «Quelaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quelaya/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基拉雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E6%8B%89%E9%9B%85/'
 relations:
 - type: same_as
   person: quelita-levita-que-explico-la-ley
@@ -32,6 +43,8 @@ relations:
   reason: Perspicacia «Quelitá», núm. 1, ve posible que sea el levita núm. 2, que explicaba la Ley (Ne 8:7).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“基利他”第1项认为他可能就是第2项那个讲解律法的利未人（尼8:7）。'
 - type: same_as
   person: quelita-levita-firmante
   certainty: possible
@@ -42,5 +55,13 @@ relations:
   reason: 'Perspicacia «Quelitá», núm. 3: si selló él mismo en Ne 10:10, podría ser el núm. 1, el levita de los días de Esdras.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“基利他”第3条：如果尼10:10中是他本人盖章，那可能就是第1条，以斯拉日子的利未人。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '基利他'
+  summary: '以斯拉时期的利未人。他娶了外族女子，当这些婚姻被纠正时（公元前468-前467年），他把她们连同儿女都送走了。《洞悉圣经》认为他可能就是尼希米时期的基利他。'
+  reason: '《洞悉圣经》“基利他”第1项和“基拉雅”；拉10:23、44。'
+  checked_on: '2026-11-27'
+  status: pending

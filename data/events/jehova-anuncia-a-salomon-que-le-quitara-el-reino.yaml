@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: después de la segunda aparición de Jehová y antes de morir Salomón)'
+  zh:
+    text: '公元前1014年至公元前998年之间（叙事时间：耶和华第二次显现之后、所罗门去世之前）'
 narrative_order:
   series: 1-reyes
   order: 11009
@@ -31,5 +33,15 @@ links:
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: '列王纪上 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/11/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '耶和华告诉所罗门要夺去他的王国'
+  summary: '耶和华因所罗门不忠而发怒，告诉他要把王国赐给他的一个臣仆。因为大卫的缘故，这事不会在所罗门活着的时候发生，他儿子只留下一个支派。'
+  reason: '王上11:9、10把这事放在耶和华两次显现之后；第二次显现是在他作王第24年，公元前1014年（《洞悉圣经》“所罗门”）。他约死于公元前998年（“耶罗波安”）。没有说在哪里告诉他的；耶路撒冷没有指明地点。'
+  checked_on: '2026-11-25'
+  status: pending

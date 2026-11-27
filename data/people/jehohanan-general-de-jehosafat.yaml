@@ -3,6 +3,8 @@ id: jehohanan-general-de-jehosafat
 name: Jehohanán
 names:
 - name: Jehohanán
+  zh:
+    name: 耶何哈南
 perspicacia: 1200002374#2
 summary: Jefe del ejército de Jehosafat; bajo las órdenes de Adná, mandaba a 280.000 hombres de Judá.
 reason: Perspicacia «Jehohanán», núm. 2; 2Cr 17:15, 19.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Jehohanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehohan%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶何哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E5%93%88%E5%8D%97/
 - title: 'Perspicacia: «Adnah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adnah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“押拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E6%8B%BF/
 relations:
 - type: tie
   person: adna-general-de-jehosafat
@@ -28,6 +36,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下17:15：押拿统率他；《洞悉圣经》“押拿”第2条把他的军队归在押拿手下。
 - type: tie
   person: jehosafat
   word: master
@@ -37,6 +47,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下17:15、19：他是服侍王的首领之一。
 - type: same_as
   person: jehohanan-padre-de-ismael
   certainty: possible
@@ -48,6 +60,8 @@ relations:
   reason: Perspicacia «Jehohanán», núm. 2 y 3, ve posible que el jefe de 2Cr 17:15 sea el padre de Ismael de 2Cr 23:1.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶何哈南”第2、3条认为，代下17:15的军长可能是代下23:1以实玛利的父亲。
 disambiguation: Jefe del ejército de Jehosafat (Perspicacia «Jehohanán», núm. 2); no el portero hijo de Meselemías. Perspicacia
   ve posible que sea el padre de Ismael.
 checked_on: '2026-10-14'
@@ -60,3 +74,11 @@ distinct_from:
 - jehohanan-hijo-de-tobias
 - jehohanan-de-la-casa-de-amarias
 - jehohanan-sacerdote-de-la-inauguracion
+
+zh:
+  name: 耶何哈南
+  disambiguation: 约沙法的军长（《洞悉圣经》“耶何哈南”第2条）；不是米施利米雅的儿子、那个守门人。《洞悉圣经》认为他可能是以实玛利的父亲。
+  summary: 约沙法的军长；在押拿手下，率领犹大的二十八万人。
+  reason: 《洞悉圣经》“耶何哈南”第2条；代下17:15、19。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David ya ha nacido y Saúl aún reina)'
+  zh:
+    text: '公元前1107年到1078年之间（叙事时间：大卫生下来了，扫罗还在作王）'
 companions: []
 summary: Jehová manda a Samuel, que aún llora por Saúl, de Ramá a la casa de Jesé en Belén. Con un sacrificio como motivo,
   unge al hijo menor, David, y vuelve a Ramá.
@@ -39,6 +41,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David ya ha nacido y Saúl aún reina)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫生下来了，扫罗还在作王）'
   note: Salida. Aún está de luto por Saúl cuando Jehová lo envía.
   reason: '1Sa 15:34 deja a Samuel en Ramá y 16:1 lo envía de allí a Belén; lleva la fecha de la unción. Suceso ancla: samuel-unge-a-david (entre el nacimiento de David, 1107, y la muerte de Saúl, 1078; estudio 3).'
   sources:
@@ -48,6 +52,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发。耶和华派他去的时候，他还在为扫罗哀伤。'
+    reason: '撒上15:34说撒母耳留在拉玛，16:1说耶和华从那里派他去伯利恒；按膏立的日期。锚定事件：“撒母耳膏大卫”（大卫出生，1107年，到扫罗去世，1078年之间；研究3）。'
 - order: 2
   place: belen
   reference: 1Sa 16:4-13
@@ -59,6 +66,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David ya ha nacido y Saúl aún reina)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫生下来了，扫罗还在作王）'
   note: Con un sacrificio como motivo, unge a David, el menor de los hijos de Jesé.
   reason: '1Sa 16:4-13 cuenta la llegada a Belén y la unción delante de sus hermanos. Suceso ancla: samuel-unge-a-david (entre
     el nacimiento de David, 1107, y la muerte de Saúl, 1078; estudio 3).'
@@ -69,6 +78,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他以献祭为由，膏了耶西最小的儿子大卫。'
+    reason: '撒上16:4-13记述到了伯利恒，在他兄弟们面前膏立。锚定事件：“撒母耳膏大卫”（大卫出生，1107年，到扫罗去世，1078年之间；研究3）。'
 - order: 3
   place: ramataim-zofim
   reference: 1Sa 16:13
@@ -80,6 +92,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David ya ha nacido y Saúl aún reina)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫生下来了，扫罗还在作王）'
   note: Llegada.
   reason: '1Sa 16:13 dice que después Samuel se va a Ramá. Suceso ancla: samuel-unge-a-david (entre el nacimiento de David,
     1107, y la muerte de Saúl, 1078; estudio 3).'
@@ -89,3 +103,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达。'
+    reason: '撒上16:13说后来撒母耳去了拉玛。锚定事件：“撒母耳膏大卫”（大卫出生，1107年，到扫罗去世，1078年之间；研究3）。'
+zh:
+  name: '撒母耳去伯利恒膏大卫'
+  summary: '耶和华派还在为扫罗哀伤的撒母耳从拉玛去伯利恒耶西的家。他以献祭为由，膏了最小的儿子大卫，又回到拉玛。'
+  reason: '撒上15:34–16:13给出各站。jw.org 上没有年份：在大卫出生（1107年）之后、扫罗在世时，扫罗死于1078年（研究3）。'
+  checked_on: '2026-11-27'
+  status: pending

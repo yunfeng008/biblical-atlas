@@ -4,8 +4,14 @@ name: Iyé-Abarim
 names:
 - name: Iyé-Abarim
   note: Perspicacia lo traduce como ruinas de los vados o de las regiones de más allá.
+  zh:
+    name: '以耶·亚巴琳'
+    note: '《洞悉圣经》把它译作渡口或对岸地区的废墟。'
 - name: Iyim
   note: Forma breve que usa Nú 33:45, según Perspicacia «Iyim», núm. 1.
+  zh:
+    name: '以耶'
+    note: '民33:45用的简称，见《洞悉圣经》“以耶”第1条。'
 type: region
 lat: 30.955999
 lon: 35.77948
@@ -28,11 +34,27 @@ links:
 - title: 'Perspicacia: «Iyé-abarim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Iy%C3%A9-abarim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以耶亚巴琳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%80%B6%E4%BA%9A%E5%B7%B4%E7%90%B3/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '以耶·亚巴琳'
+  summary: '以色列人在旷野的营地，在摩押对面、东边，靠近它南面的边界和撒烈溪谷。它可能是亚巴琳地区的南端。'
+  reason: '《洞悉圣经》“以耶亚巴琳”和“亚巴琳”；民21:11、12。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 在米代因的点，在撒烈溪边。《洞悉圣经》提到这个建议，但没有下定论。'
+  checked_on: '2026-11-25'
+  status: pending

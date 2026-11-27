@@ -3,8 +3,13 @@ id: imna-padre-de-core
 name: Imná
 names:
 - name: Imná
+  zh:
+    name: 音拿
 - name: Imnah
   note: Otra grafía que da la nota de 2Cr 31:14; es la de Perspicacia.
+  zh:
+    name: 音拿
+    note: 代下31:14的注释给出的另一种拼写；《洞悉圣经》用的就是这个。
 perspicacia: 1200002157#2
 disambiguation: El padre del portero Coré (2Cr 31:14), Perspicacia «Imnah», núm. 2. No es el primer hijo de Aser ni el aserita
   hijo de Hélem.
@@ -20,5 +25,16 @@ links:
 - title: 'Perspicacia: «Imnah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Imnah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“音拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9F%B3%E6%8B%BF/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 守门人可利的父亲（代下31:14），《洞悉圣经》“音拿”第2条。不是亚设的长子，也不是希连的儿子（亚设人）。
+  name: 音拿
+  reason: 《洞悉圣经》“音拿”第2条；代下31:14。
+  summary: 利未人，是可利的父亲；可利是东边的守门人，希西家时代负责管理自愿献的供物。
+  checked_on: '2026-11-27'
+  status: pending

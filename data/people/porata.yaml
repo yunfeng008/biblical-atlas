@@ -3,6 +3,8 @@ id: porata
 name: Poratá
 names:
 - name: Poratá
+  zh:
+    name: '波拉他'
 perspicacia: '1200003527'
 summary: Hijo de Hamán, uno de los diez que los judíos mataron en el castillo de Susa el 13 de adar. Al día siguiente, a petición
   de Ester, su cuerpo fue colgado en un madero.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Poratá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Porat%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“波拉他”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E6%8B%89%E5%A1%94/'
 - title: Ester 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/9/
   type: bible
+  zh:
+    title: '以斯帖记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/以斯帖记/9/'
 relations:
 - type: kin
   person: haman
@@ -28,6 +36,8 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '斯9:8、10：把他列在哈米大他的儿子哈曼的十个儿子中。'
 - type: died_in
   place: susa
   sources:
@@ -36,5 +46,13 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '斯9:6-12：犹太人在书珊城堡杀了他，王当天就把这事告诉了以斯帖。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '波拉他'
+  summary: '哈曼的儿子，是犹太人在亚达月十三日在书珊城堡杀死的十人之一。次日，应以斯帖的请求，他的尸体被挂在木架上。'
+  reason: '《洞悉圣经》“波拉他”：哈曼的儿子之一。斯9:8、10、12-14。'
+  checked_on: '2026-11-27'
+  status: pending

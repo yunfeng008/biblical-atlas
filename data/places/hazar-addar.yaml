@@ -4,8 +4,14 @@ name: Hazar-Addar
 names:
 - name: Hazar-Addar
   note: Quizá la misma Addar cercana a Cadés-Barnea (Perspicacia).
+  zh:
+    name: '哈萨亚达珥'
+    note: '可能就是加低斯·巴尼亚附近的亚达珥（《洞悉圣经》）。'
 - name: Addar
   note: Así la llama Jos 15:3, con Hezrón al lado; Perspicacia «Addar», núm. 2, ve en Hazar-Addar la unión de los dos nombres.
+  zh:
+    name: '亚达珥'
+    note: '书15:3这样叫它，旁边是希斯仑；《洞悉圣经》“亚达珥”第2条认为，哈萨亚达珥是两个名字合起来的。'
 type: city
 lat: 30.648333
 lon: 34.422222
@@ -28,11 +34,27 @@ links:
 - title: 'Perspicacia: «Hazar-addar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hazar-addar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈萨亚达珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%90%A8%E4%BA%9A%E8%BE%BE%E7%8F%A5/'
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: '民数记 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/'
 - title: 'Perspicacia: «Addar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Addar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚达珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%BE%BE%E7%8F%A5/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈萨亚达珥'
+  summary: '迦南南界、后来犹大南界上的城市，在加低斯·巴尼亚和押门之间。它可能对应加低斯地区的一处泉。'
+  reason: '《洞悉圣经》“哈萨亚达珥”和“加低斯”；民34:4。OpenBible：只有一个点。'
+  coord_note: '库代拉特泉的点，是 OpenBible 第二认定的第一个结果，《洞悉圣经》“加低斯”有所怀疑地建议它。第一个认定，库代斯泉，是《洞悉圣经》给加低斯的位置。亚玛力共用这个点。'
+  checked_on: '2026-11-25'
+  status: pending

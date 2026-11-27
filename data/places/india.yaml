@@ -3,6 +3,8 @@ id: india
 name: India
 names:
 - name: India
+  zh:
+    name: '印度'
 type: region
 lat: 23.9944
 lon: 67.4308
@@ -23,5 +25,15 @@ links:
 - title: 'Perspicacia: «India»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/India/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“印度”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8D%B0%E5%BA%A6/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '印度'
+  summary: '印度河谷及其河流的土地，可能是旁遮普和信德。大利乌一世时它并入波斯帝国，亚哈随鲁时代它是帝国的东界。'
+  reason: '《洞悉圣经》“印度”：不知道它具体指哪个地区；学者们想到印度河谷。斯1:1；8:9。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: 'OpenBible 给印度河流域的代表点。'
+  checked_on: '2026-11-25'
+  status: pending

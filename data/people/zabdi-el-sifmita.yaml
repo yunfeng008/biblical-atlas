@@ -3,6 +3,8 @@ id: zabdi-el-sifmita
 name: Zabdí
 names:
 - name: Zabdí
+  zh:
+    name: 撒底
 perspicacia: 1200004646#3
 disambiguation: Zabdí el sifmita, encargado del vino de David; no el judaíta abuelo de Acán.
 distinct_from:
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Zabdí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zabd%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒第”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%AC%AC/
 - title: 'Perspicacia: «Sifmita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sifmita/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“实弗米人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%9E%E5%BC%97%E7%B1%B3%E4%BA%BA/
 relations:
 - type: tie
   person: david
@@ -33,5 +41,15 @@ relations:
   reason: '1Cr 27:27, 31: guardaba el vino de las bodegas; era uno de los que administraban la hacienda del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:27、31：他看管酒窖里的酒，是管理王产业的人之一。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 实弗米人撒底，大卫的酒政，不是亚干的祖父犹大人撒底。
+  name: 撒底
+  reason: 《洞悉圣经》“撒底”第3条和“实弗米人”；代上27:27。
+  summary: 实弗米人，看管大卫王酒窖里的酒。《洞悉圣经》认为这个族称表明他来自实弗摩或西法。
+  checked_on: '2026-11-27'
+  status: pending

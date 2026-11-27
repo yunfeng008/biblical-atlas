@@ -5,6 +5,8 @@ id: safir
 name: Safir
 names:
 - name: Safir
+  zh:
+    name: '沙斐'
 type: city
 lat: 31.534716
 lon: 34.966564
@@ -27,6 +29,21 @@ links:
 - title: 'Perspicacia: «Safir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Safir/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙斐”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E6%96%90/'
 - title: Miqueas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/miqueas/1/
   type: bible
+  zh:
+    title: '弥迦书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BC%A5%E8%BF%A6%E4%B9%A6/1/'
+zh:
+  name: '沙斐'
+  summary: '犹大的地方，据弥迦说，其居民将赤身蒙羞而过。其名意为“优雅”或“宜人”，与那羞耻形成对比。'
+  reason: '《洞悉圣经》“沙斐”和“伯以薛”；弥1:11。暂定为基尔贝特考姆。OpenBible：仅取该点。'
+  coord_note: '基尔贝特科姆，OpenBible的第二个认同地点：即《洞悉圣经》试探性提出的地点（基尔贝特考姆，希伯仑以西约15公里）。'
+  not_claimed:
+  - '沙斐肯定在基尔贝特科姆：《洞悉圣经》把这一认定视为推测。'
+  checked_on: '2026-11-27'
+  status: pending

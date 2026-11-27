@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 10
+  zh:
+    text: '公元33年尼散月10日'
 places:
 - jerusalen
 - monte-moria
@@ -35,3 +37,11 @@ narrative_order:
 search: Los sacerdotes principales y los escribas planean matarlo
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '祭司长和文士图谋杀他'
+  summary: '祭司长和文士想办法除掉耶稣，却不敢下手，因为百姓都留心听他的教导。'
+  reason: '附录A7-G的表格给出了日期和地点。可11:18和路19:47、48。'
+  search: '祭司长和文士图谋杀他'
+  checked_on: '2026-11-25'
+  status: pending

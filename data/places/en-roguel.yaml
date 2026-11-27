@@ -3,12 +3,20 @@ id: en-roguel
 name: En-Roguel
 names:
 - name: En-Roguel
+  zh:
+    name: 隐罗结
 - name: Fuente de la Culebra Grande
   note: Fuente ante la que pasó Nehemías en su inspección nocturna (Ne 2:13). Perspicacia «Fuente de la Culebra Grande» ve
     probable que sea otro nombre de En-Roguel.
+  zh:
+    name: 大蛇泉
+    note: 尼希米夜间巡视时经过的泉水（尼2:13）。《洞悉圣经》“大蛇泉”认为它很可能是隐罗结的另一个名字。
 - name: Bir Ayyub
   modern: true
   note: Pozo actual, llamado también pozo de Job, con el que Perspicacia hace corresponder la fuente.
+  zh:
+    name: 比尔阿尤布
+    note: 今天的水井，也叫约伯井，《洞悉圣经》把那处泉水和它对应起来。
 type: spring
 lat: 31.767198
 lon: 35.235985
@@ -32,8 +40,22 @@ links:
 - title: 'Perspicacia: «En-roguel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/En-roguel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“隐罗结”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9A%90%E7%BD%97%E7%BB%93/
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: 约书亚记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/
 checked_on: '2026-10-19'
 status: verified
+
+zh:
+  name: 隐罗结
+  summary: 耶路撒冷以南的一处泉水或水井，靠近汲沦谷和欣嫩谷汇合的地方，在犹大和便雅悯的边界上。一般的看法把它等同于比尔阿尤布，就是约伯井。
+  reason: 《洞悉圣经》“隐罗结”；书15:7；18:16；撒下17:17；王上1:9。OpenBible：只取这个点。
+  coord_note: OpenBible 的比尔阿尤布点。《洞悉圣经》称它为泉水或水井；它的名字意思是“罗结的泉源”。
+  checked_on: '2026-11-25'
+  status: pending

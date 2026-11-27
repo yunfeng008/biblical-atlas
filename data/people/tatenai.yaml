@@ -3,6 +3,8 @@ id: tatenai
 name: Tatenái
 names:
 - name: Tatenái
+  zh:
+    name: 达乃
 perspicacia: '1200004330'
 date:
   from: -519
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 520 a.e.c.
+  zh:
+    text: 公元前520年
 summary: Gobernador persa de la región al oeste del Éufrates bajo Darío I. En 520 a.e.c. fue a Jerusalén a pedir cuentas de
   la obra del templo, escribió al rey y luego cumplió su orden de ayudar a los judíos.
 reason: 'Perspicacia «Tatenai»: gobernador de «más allá del Río» con Darío Histaspes; año 520 a.e.c. Esd 5:3-17 y 6:6-13.'
@@ -23,6 +27,9 @@ links:
 - title: 'Perspicacia: «Tatenai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tatenai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“达特奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BE%BE%E7%89%B9%E5%A5%88/
 relations:
 - type: holds_office
   place: region-al-oeste-del-eufrates
@@ -35,6 +42,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 520 a.e.c.
+    zh:
+      text: 公元前520年
   sources:
   - esdras-5
   - esdras-6
@@ -44,5 +53,14 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 拉5:3、6和6:6、13称他为幼发拉底河西地区的总督；《洞悉圣经》“达乃”把他定在公元前520年。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 达乃
+  reason: 《洞悉圣经》“达乃”：希斯达比斯的大利乌手下“河西”的总督；公元前520年。拉5:3-17和6:6-13。
+  summary: 大利乌一世手下幼发拉底河西地区的波斯总督。公元前520年，他去耶路撒冷查问圣殿工程，写信给王，后来遵照王命帮助犹太人。
+  checked_on: '2026-11-27'
+  status: pending

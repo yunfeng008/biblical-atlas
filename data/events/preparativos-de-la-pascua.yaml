@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 13
+  zh:
+    text: '公元33年尼散月13日（星期四下午）'
 places:
 - jerusalen
 people:
@@ -42,3 +44,11 @@ narrative_order:
 search: Preparan la última Pascua
 checked_on: '2026-10-01'
 status: verified
+
+zh:
+  title: '预备最后的逾越节'
+  summary: '白天，彼得和约翰在耶路撒冷楼上的一间屋子预备逾越节。耶稣和其余使徒在傍晚到达。'
+  reason: '附录A7-G给出地点，太26:17和可14:12的学习注释给出尼散月13日。耶稣派彼得和约翰进城（可14:13；路22:8、10），黄昏时到达（附录B12-B）。'
+  search: '预备最后的逾越节'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jeremias-de-manases
 name: Jeremías
 names:
 - name: Jeremías
+  zh:
+    name: 耶利米
 perspicacia: 1200002421#4
 disambiguation: Jeremías el manasita del este del Jordán (1Cr 5:23-26); no es ninguno de los otros Jeremías que numera Perspicacia
   «Jeremías».
@@ -25,6 +27,9 @@ links:
 - title: 'Perspicacia: «Jeremías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3/
 relations:
 - type: lived_in
   place: basan
@@ -34,6 +39,8 @@ relations:
   reason: '1Cr 5:23: los manasitas del este ocupaban la tierra de Basán a Baal-Hermón y el Hermón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:23：河东的玛拿西人占据巴珊地直到巴力黑门和黑门山。
 - type: kin
   person: manases-hijo-de-jose
   word: ancestor
@@ -43,5 +50,15 @@ relations:
   reason: '1Cr 5:23, 24: jefe de una familia manasita del este del Jordán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:23、24：约旦河东玛拿西人的一个家族的族长。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 耶利米
+  disambiguation: 约旦河东玛拿西人耶利米（代上5:23-26）；不是《洞悉圣经》“耶利米”条所列的其他任何耶利米。
+  summary: 列王时期约旦河东玛拿西人的族长。他的后代最终被掳到亚述。
+  reason: 《洞悉圣经》“耶利米”第4条；代上5:23-26。
+  checked_on: '2026-11-27'
+  status: pending

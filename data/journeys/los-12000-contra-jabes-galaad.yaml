@@ -12,6 +12,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+  zh:
+    text: '约公元前1450年到约1400年之间（叙事时间：约书亚死后几年，非尼哈作大祭司时）'
 companions: []
 summary: Nadie de Jabés-Galaad acudió a Mizpá. La asamblea manda 12.000 guerreros que matan a sus habitantes, salvo 400 jóvenes
   vírgenes, y las llevan al campamento de Siló para los benjaminitas.
@@ -31,6 +33,8 @@ stops:
   place: null
   unknown_area:
     words: el campamento
+    zh:
+      words: '营地'
     guesses:
     - name: entre Mizpá, Betel y Siló
       type: ellipse
@@ -45,6 +49,10 @@ stops:
         Betel (21:2) y, a la vuelta, el campamento estaba en Siló (21:12).
       checked_on: '2026-10-02'
       status: conjecture
+      zh:
+        name: '米斯巴、伯特利和示罗之间'
+        note: '我们画的椭圆覆盖米斯巴（首选的候选地点）、伯特利和示罗，从南到北约20公里。'
+        reason: '我们根据经文中的地点推断。会众在米斯巴集合（士21:8；20:1），百姓在伯特利哭泣（21:2），回来时营地在示罗（21:12）。'
   reference: Jue 21:8-10
   date:
     from: -1449
@@ -54,6 +62,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚死后几年，非尼哈作大祭司时）'
   note: Salida deducida. La asamblea los envía (21:10) sin que el texto diga desde dónde; 21:8 llama a la reunión «el
     campamento».
   reason: Deducción nuestra. Jue 21:10 no dice desde dónde salen; el campamento de 21:8 es la reunión de Mizpá, el pueblo
@@ -63,6 +73,9 @@ stops:
   - jueces-20
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '推断的出发点。会众派他们去（21:10），经文没有说从哪里出发；21:8把聚会称为“营地”。'
+    reason: '我们的推断。士21:10没有说他们从哪里出发；21:8的营地是米斯巴的聚会，百姓后来在伯特利（21:2），营地在示罗（21:12）。'
 - order: 1
   place: jabes-galaad
   reference: Jue 21:10-12
@@ -74,6 +87,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚死后几年，非尼哈作大祭司时）'
   note: Perspicacia no sabe con seguridad dónde estaba la ciudad.
   reason: Jue 21:10-12. Suceso israel-castiga-a-jabes-galaad; Perspicacia «Jabés-galaad».
   sources:
@@ -81,6 +96,9 @@ stops:
   - it-jabes-galaad
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '《洞悉圣经》不能肯定那座城在哪里。'
+    reason: '士21:10-12。“以色列惩罚基列·雅比”事件；《洞悉圣经》“基列·雅比”条。'
 - order: 2
   place: silo
   reference: Jue 21:12
@@ -92,6 +110,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚死后几年，非尼哈作大祭司时）'
   note: Llegada, con las 400 jóvenes, al campamento de Siló, en la tierra de Canaán.
   reason: Jue 21:12. Suceso israel-castiga-a-jabes-galaad; Perspicacia «Siló», núm. 2.
   sources:
@@ -99,3 +119,13 @@ stops:
   - it-silo
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '到达，带着400个年轻女子，到了迦南地示罗的营地。'
+    reason: '士21:12。“以色列惩罚基列·雅比”事件；《洞悉圣经》“示罗”条第2条。'
+zh:
+  name: '12000人从营地到基列·雅比和示罗'
+  group: '以色列派去攻打基列·雅比的12000名战士'
+  summary: '基列·雅比没有人来米斯巴会众那里。会众派12000名战士杀了那城的居民，只留下400个年轻处女，把她们带到示罗的营地，给便雅悯人作妻子。'
+  reason: '士21:8-12给出吩咐、那座城和回示罗的路；《洞悉圣经》“基列·雅比”条和“示罗”条第2条。他们的事件的日期（研究3；《洞悉圣经》“士师记”条“本书的次序”一节）。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: sebuel-hijo-de-heman
 name: Sebuel
 names:
 - name: Sebuel
+  zh:
+    name: 舒巴业
 - name: Subael
   note: Así se le llama en 1Cr 25:20; Perspicacia «Subael», núm. 2, lo da por el mismo.
+  zh:
+    name: 书巴业
+    note: 代上25:20这样称呼他；《洞悉圣经》“书巴业”第2条认为那就是同一个人。
 perspicacia: 1200003976#2
 disambiguation: El hijo de Hemán, llamado también Subael (1Cr 25:4, 20); no Sebuel, descendiente de Guersom, el hijo de Moisés
   (Perspicacia «Sebuel», núm. 1 y 2).
@@ -18,9 +23,15 @@ links:
 - title: 'Perspicacia: «Sebuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sebuel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示布业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%B8%83%E4%B8%9A/
 - title: 'Perspicacia: «Subael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Subael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“书巴业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%A6%E5%B7%B4%E4%B8%9A/
 relations:
 - type: kin
   person: heman-hijo-de-joel
@@ -32,7 +43,17 @@ relations:
   reason: 1Cr 25:4, 20 lo cuenta entre los hijos de Hemán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:4、20把他算在希幔的儿子当中。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - sebuel-descendiente-de-guersom
+
+zh:
+  disambiguation: 希幔的儿子，也叫书巴业（代上25:4、20）；不是革顺的后代、摩西的儿子舒巴业（《洞悉圣经》“舒巴业”第1、2条）。
+  name: 舒巴业
+  reason: 《洞悉圣经》“舒巴业”第2条；代上25:4、20。
+  summary: 希幔的儿子，熟练的乐师。他以书巴业的名字率领抽签分成的二十四班中的第十三班。
+  checked_on: '2026-11-27'
+  status: pending

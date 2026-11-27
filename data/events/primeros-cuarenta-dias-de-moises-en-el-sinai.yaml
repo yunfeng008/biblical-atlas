@@ -40,8 +40,21 @@ links:
 - title: 'Perspicacia: «Diez Palabras»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Diez-Palabras/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“十诫”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8D%81%E8%AF%AB/'
 - title: Éxodo 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/24/
   type: bible
+  zh:
+    title: '出埃及记 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/24/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西上西奈山，在那里四十天'
+  summary: '摩西带着助手约书亚上山领受石版，留下亚伦和户珥主持事务。云彩遮盖山六天；第七天上帝呼召他，他在那里住了四十天。'
+  reason: '《洞悉圣经》“律法法律”把西奈律法定在公元前1513年；“十诫”说石版在这里，“约书亚”说约书亚与他同在。亚伦和户珥留在营中与长老们在一起（出24:14）。'
+  checked_on: '2026-11-25'
+  status: pending

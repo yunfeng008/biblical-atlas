@@ -3,6 +3,8 @@ id: jeser
 name: Jéser
 names:
 - name: Jéser
+  zh:
+    name: 耶色
 perspicacia: '1200002442'
 summary: Judaíta, primero de los tres hijos de Caleb que nombra 1 Crónicas 2:18; su padre era hijo de Hezrón.
 reason: Perspicacia «Jéser»; 1Cr 2:18.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jéser»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/J%C3%A9ser/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶设”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E8%AE%BE/
 relations:
 - type: kin
   person: caleb-hijo-de-hezron
@@ -23,6 +28,8 @@ relations:
   reason: 1Cr 2:18 lo cuenta entre los hijos que tuvo Caleb.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:18把他算在迦勒的儿子当中。
 - type: kin
   person: sobab-hijo-de-caleb
   word: brother
@@ -32,6 +39,8 @@ relations:
   reason: '1Cr 2:18: Jéser, Sobab y Ardón, hijos de Caleb.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:18：耶色、朔罢和押顿，都是迦勒的儿子。
 - type: kin
   person: ardon
   word: brother
@@ -41,5 +50,14 @@ relations:
   reason: '1Cr 2:18: Jéser, Sobab y Ardón, hijos de Caleb.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:18：耶色、朔罢和押顿，都是迦勒的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶色
+  summary: 犹大人，代上2:18提到的迦勒三个儿子中的长子；他父亲是希斯仑的儿子。
+  reason: 《洞悉圣经》“耶色”；代上2:18。
+  checked_on: '2026-11-27'
+  status: pending

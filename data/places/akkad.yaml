@@ -3,8 +3,13 @@ id: akkad
 name: Akkad
 names:
 - name: Akkad
+  zh:
+    name: '亚甲'
 - name: Agadé
   note: Ciudad antigua con la que se la ha identificado.
+  zh:
+    name: '阿迦得'
+    note: '人们用来认定该城的古城。'
 type: city
 lat: null
 lon: null
@@ -27,6 +32,10 @@ candidates:
   note: 'Centro: punto de OpenBible (Tell Sheshubar); Perspicacia no nombra ese sitio. Radio nuestro.'
   coord_source: openbible:a8b7a6b
   coord_url: https://www.openbible.info/geo/ancient/a8b7a6b/accad
+  zh:
+    name: '巴比伦北部（亚甲地区）'
+    reason: '《洞悉圣经》说其确切地点不明，名称也涵盖后来巴比伦的北部。'
+    note: '中心：OpenBible的点（特尔谢舒巴尔）；《洞悉圣经》未提该地点。半径为我们设定。'
 summary: Una de las cuatro primeras ciudades de Nemrod en Sinar, identificada con la antigua Agadé. Su nombre pasó al norte
   de Babilonia, y los reyes babilonios se llamaron reyes de Akkad hasta 539 a.e.c.
 reason: Perspicacia «Akkad», párr. 1 y 2; Gé 10:10. No se sabe dónde estaba exactamente; va una zona.
@@ -38,8 +47,20 @@ links:
 - title: 'Perspicacia: «Akkad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Akkad/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚甲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%8D%A1/'
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: '创世记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚甲'
+  summary: '宁录在示拿最初的四个城市之一，被认定为古阿迦得。其名延伸至巴比伦北部，巴比伦诸王直到公元前539年都称为亚甲王。'
+  reason: '《洞悉圣经》“亚甲”第1、2段；创10:10。确切地点不详；用区域表示。'
+  checked_on: '2026-11-25'
+  status: pending

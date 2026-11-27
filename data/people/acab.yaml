@@ -3,6 +3,8 @@ id: acab
 name: Acab
 names:
 - name: Acab
+  zh:
+    name: 亚哈
 date:
   from: -939
   to: -919
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 940-920 a.e.c.
+  zh:
+    text: 约公元前940-920年
 summary: Hijo de Omrí. Casado con Jezabel, llevó a Israel a adorar a Baal. Elías le anunció la sequía y lo condenó por la
   viña de Nabot. Murió herido en Ramot-Galaad.
 reason: Perspicacia «Acab», núm. 1, párr. 1-4, 8 y 9; 1Re 16:29-33, 21 y 22.
@@ -32,9 +36,15 @@ links:
 - title: 'Perspicacia: «Acab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 relations:
 - type: kin
   person: omri
@@ -46,6 +56,8 @@ relations:
   reason: Hijo de Omrí (1Re 16:28-29).
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: 暗利的儿子（王上16:28-29）。
 - type: succeeds
   person: omri
   inferred: false
@@ -56,6 +68,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 父亲死后他登基作王（王上16:28）。
 - type: kin
   person: jezabel
   word: wife
@@ -68,6 +82,8 @@ relations:
   reason: Se casó con Jezabel, hija de Etbaal (1Re 16:31).
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 他娶了谒巴力的女儿耶洗别为妻（王上16:31）。
 - type: lived_in
   place: samaria
   inferred: false
@@ -81,6 +97,8 @@ relations:
   reason: '1Re 16:29: reinó 22 años sobre Israel desde Samaria.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上16:29：他从撒玛利亚统治以色列22年。
 - type: lived_in
   place: jezreel
   inferred: false
@@ -90,6 +108,8 @@ relations:
   reason: '1Re 21:1: tenía un palacio en Jezreel, junto a la viña de Nabot.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上21:1：他在耶斯列有一座王宫，紧邻拿伯的葡萄园。
 - type: tie
   person: elias-profeta
   word: enemy
@@ -99,6 +119,8 @@ relations:
   reason: '1Re 21:20: Acab recibe a Elías llamándolo «enemigo mío».'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上21:20：亚哈迎接以利亚，称他为“我的仇敌”。
 - type: died_in
   place: ramot-galaad
   inferred: false
@@ -109,6 +131,8 @@ relations:
   reason: '1Re 22:34-37: una flecha lo hiere en la batalla de Ramot-Galaad y muere en su carro al atardecer.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:34-37：一支箭在拉末基列的战役中射伤他，他在战车上死于黄昏。
 - type: tie
   person: micaya-hijo-de-imla
   word: enemy
@@ -120,14 +144,26 @@ relations:
   reason: '1Re 22:8: Acab dice que odia a Micaya porque solo le profetiza cosas malas.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:8：亚哈说他恨米该雅，因为米该雅只预言对他不利的事。
 perspicacia: 1200000138#1
 history:
 - date: '2026-09-30'
   change: Ramot-Galaad se escribe como en la TNM (1Re 22:3) y en la ficha del lugar.
   source: 1-reyes-22
+  zh:
+    change: 拉末基列按新世界译本的写法（王上22:3），也和地点卡片一致。
 disambiguation: El rey de Israel hijo de Omrí, esposo de Jezabel; no es Acab hijo de Colaya, el falso profeta desterrado en
   Babilonia.
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - acab-hijo-de-colaya
+
+zh:
+  disambiguation: 以色列王亚哈，暗利的儿子、耶洗别的丈夫；不是哥赖雅的儿子、流亡巴比伦的假先知亚哈。
+  name: 亚哈
+  reason: 《洞悉圣经》“亚哈”第1条第1至4、8、9段；王上16:29-33、21和22。
+  summary: 暗利的儿子。他娶了耶洗别，带领以色列敬拜巴力。以利亚向他预告干旱，并因拿伯的葡萄园定他的罪。他在拉末基列受了伤而死。
+  checked_on: '2026-11-27'
+  status: pending

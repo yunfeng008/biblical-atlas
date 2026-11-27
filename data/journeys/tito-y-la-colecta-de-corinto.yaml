@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 55 e.c.
+  zh:
+    text: '约公元55年'
 narrative_order:
   series: tito
   order: 1
@@ -39,6 +41,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 55 e.c.
+    zh:
+      text: '约公元55年'
   note: Pablo escribía entonces desde Éfeso (1Co 16:8).
   reason: '2Co 12:18 dice que Pablo lo envió, pero no desde dónde. Perspicacia «Pablo», apartado «Tercer viaje misional», dice
     que al parecer lo envió desde Éfeso: salida deducida.'
@@ -49,6 +53,9 @@ stops:
   - 1-corintios-16
   checked_on: '2026-10-01'
   status: pending
+  zh:
+    note: '保罗当时在以弗所写信（林前16:8）。'
+    reason: '林后12:18说保罗派了他去，但没有说从哪里派。《洞悉圣经》“保罗”条“第三次宣教旅程”部分说，看来是从以弗所派他去的：出发地是推断。'
 - order: 2
   place: corinto
   reference: 2Co 7:13-15; 8:6
@@ -60,6 +67,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 55 e.c.
+    zh:
+      text: '约公元55年'
   note: Empieza allí la colecta para los hermanos de Judea.
   reason: '2Co 7:13-15 y 8:6: los corintios lo reciben con respeto y él inicia la colecta. Suceso pablo-envia-a-tito-a-corinto,
     c. 55.'
@@ -69,6 +78,9 @@ stops:
   - it-tito-persona
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在那里开始为犹太的弟兄募捐。'
+    reason: '林后7:13-15和8:6：哥林多人恭敬地接待他，他开始募捐。见“保罗派提多去哥林多”事件，约55年。'
 - order: 3
   place: macedonia
   reference: 2Co 7:5-7
@@ -80,6 +92,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 55 e.c.
+    zh:
+      text: '约公元55年'
   note: Pablo lo había esperado en vano en Troas (2Co 2:12, 13).
   reason: '2Co 7:5-7: Pablo, ya en Macedonia, se consuela con su llegada y con sus noticias. Suceso tito-trae-noticias-de-corinto,
     c. 55.'
@@ -89,6 +103,9 @@ stops:
   - it-tito-persona
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '保罗曾在特罗亚白白等他（林后2:12、13）。'
+    reason: '林后7:5-7：保罗到了马其顿，因他的到来和他带来的消息得了安慰。见“提多从哥林多带来好消息”事件，约55年。'
 - order: 4
   place: corinto
   reference: 2Co 8:6, 16-24
@@ -100,6 +117,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 55 e.c. (final del verano o principios del otoño)
+    zh:
+      text: '约公元55年（夏末或秋初）'
   note: Van con él dos hermanos cuyos nombres el texto no da. Probablemente lleva 2 Corintios (Perspicacia «Corintios, Cartas
     a los»).
   reason: '2Co 8:16, 17: sale de buena gana hacia Corinto para terminar la colecta. Suceso tito-vuelve-a-corinto-con-dos-hermanos,
@@ -110,3 +129,12 @@ stops:
   - it-corintios
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '有两位不知名的弟兄和他同去。他大概带着哥林多后书（《洞悉圣经》“哥林多书信”）。'
+    reason: '林后8:16、17：他甘心乐意地去哥林多，完成募捐。见“提多和两位弟兄回哥林多”事件，55年夏末或秋天。'
+zh:
+  name: '提多往来哥林多和马其顿'
+  summary: '保罗派提多去哥林多，开始募捐，也许看看他们怎样接受他的信。提多带着好消息到马其顿见保罗，又回去哥林多完成募捐。'
+  reason: '《洞悉圣经》“提多”讲述约55年的三段路程；见“保罗派提多去哥林多”“提多从哥林多带来好消息”和“提多和两位弟兄回哥林多”事件。'
+  checked_on: '2026-11-25'
+  status: pending

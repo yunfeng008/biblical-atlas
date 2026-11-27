@@ -3,6 +3,8 @@ id: horonaim
 name: Horonaim
 names:
 - name: Horonaim
+  zh:
+    name: '何罗念'
 type: city
 lat: 31.09001
 lon: 35.64193
@@ -25,8 +27,23 @@ links:
 - title: 'Perspicacia: «Horonaim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Horonaim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“何罗念”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E7%BD%97%E5%BF%B5/'
 - title: Isaías 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/15/
   type: bible
+  zh:
+    title: '以赛亚书 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/15/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '何罗念'
+  summary: '耶和华定罪的摩押地方；逃难的人在它的路上喊叫（赛15:5；耶48:3、5）。它的名字可能意思是两个洞。不知道它确切在哪里。'
+  reason: '《洞悉圣经》“何罗念”；赛15:5。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 的首选认定，伊拉克，在死海南端以东约18公里。《洞悉圣经》只是有所保留地建议它，因为这个名字可能有那个意思。'
+  not_claimed:
+  - '它是摩押石碑上米沙说自己攻取的哈弗罗嫩：《洞悉圣经》只说可能。'
+  checked_on: '2026-11-25'
+  status: pending

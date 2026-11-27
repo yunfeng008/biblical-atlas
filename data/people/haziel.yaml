@@ -3,6 +3,8 @@ id: haziel
 name: Haziel
 names:
 - name: Haziel
+  zh:
+    name: 哈薛
 perspicacia: '1200001935'
 summary: Levita de la familia de Guersón, hijo de Simeí, que vivió en tiempos de David y encabezaba una de las casas paternas
   de Ladán.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Haziel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Haziel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈悉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%82%89/
 relations:
 - type: kin
   person: simei-descendiente-de-ladan
@@ -25,5 +30,14 @@ relations:
   reason: 1Cr 23:9 lo nombra segundo de los hijos de Simeí; Perspicacia «Haziel» lo llama hijo de Simeí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:9说他是示每众子中的第二个；《洞悉圣经》“哈薛”称他为示每的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈薛
+  reason: 《洞悉圣经》“哈薛”；代上23:9。
+  summary: 革顺家族的利未人，示每的儿子，生活在大卫时代，是拉但一个父家的首领。
+  checked_on: '2026-11-27'
+  status: pending

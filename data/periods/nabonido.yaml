@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 556-539 a.e.c.
+  zh:
+    text: '公元前556–539年'
 places:
 - babilonia
 person: nabonido
@@ -21,3 +23,10 @@ sources:
 search: Nabonido
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '拿波尼度，巴比伦王'
+  summary: '巴比伦最后一位最高统治者。从他作王第三年起，他把京城的治理交给儿子伯沙撒，自己在提玛住了多年。'
+  reason: '《洞悉圣经》“拿波尼度”条：按楔形文字记载，认为他约统治了17年，从公元前556年到公元前539年。'
+  search: '拿波尼度'
+  checked_on: '2026-11-27'
+  status: pending

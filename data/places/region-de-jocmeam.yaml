@@ -3,8 +3,13 @@ id: region-de-jocmeam
 name: Jocmeam
 names:
 - name: Jocmeam
+  zh:
+    name: '约克米暗'
 - name: Joqmeam
   note: Grafía de Perspicacia.
+  zh:
+    name: '约克米暗'
+    note: '《洞悉圣经》的拼写。'
 type: region
 lat: 32.664099
 lon: 35.108266
@@ -24,8 +29,21 @@ links:
 - title: 'Perspicacia: «Joqmeam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joqmeam/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约缅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%BC%85/'
 not_claimed:
 - 'Que sea Jocneam: Perspicacia solo lo ve posible.'
 - 'Que sea la Jocmeam levita de Efraín: Perspicacia la numera aparte.'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '约克米暗'
+  summary: '与所罗门官员亚希律的儿子巴拿的辖区相邻的地区，从伯善到亚伯米何拉。《洞悉圣经》认为可能是约念。'
+  reason: '《洞悉圣经》“约克米暗”，第2条；王上4:12。OpenBible：仅取该点。'
+  coord_note: '约克尼暗（特尔凯蒙）地点，《洞悉圣经》认为这是可能的认定；OpenBible首先列出约旦河谷的一个地点。'
+  not_claimed:
+  - '是约念：《洞悉圣经》只认为有可能。'
+  - '是以法莲的利未人约缅：《洞悉圣经》把它另列一条。'
+  checked_on: '2026-11-27'
+  status: pending

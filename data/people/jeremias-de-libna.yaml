@@ -3,6 +3,8 @@ id: jeremias-de-libna
 name: Jeremías
 names:
 - name: Jeremías
+  zh:
+    name: 耶利米
 perspicacia: 1200002421#5
 disambiguation: Jeremías de Libná, abuelo materno de Jehoacaz y Sedequías; no el profeta Jeremías de Anatot.
 distinct_from:
@@ -26,9 +28,15 @@ links:
 - title: 'Perspicacia: «Jeremías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3/
 - title: 2 Reyes 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/23/
   type: bible
+  zh:
+    title: 列王纪下 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/23/
 relations:
 - type: lived_in
   place: libna
@@ -41,5 +49,15 @@ relations:
   reason: 2Re 23:31 y 24:18 lo llaman Jeremías de Libná; Perspicacia lo da como natural de esa ciudad sacerdotal.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下23:31和24:18称他为立拿人耶利米；《洞悉圣经》认为他来自那座祭司城。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 耶利米
+  disambiguation: 立拿人耶利米，约哈斯和西底家的外祖父；不是亚拿突的先知耶利米。
+  summary: 立拿人，祭司城的人，哈慕他的父亲。因她成为犹大两个王约哈斯和西底家的外祖父。
+  reason: 《洞悉圣经》“耶利米”第5条；王下23:31；24:18。
+  checked_on: '2026-11-27'
+  status: pending

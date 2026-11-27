@@ -3,6 +3,8 @@ id: esdras
 name: Esdras
 names:
 - name: Esdras
+  zh:
+    name: 以斯拉
 disambiguation: El sacerdote y copista de 468 a.e.c.; no el sacerdote homónimo que volvió con Zorobabel en 537 ni el Esdras
   de la procesión del muro (Ne 12:33).
 date:
@@ -13,6 +15,8 @@ date:
   type: anchored
   chronology: tnm
   text: de 468 a 455 a.e.c.
+  zh:
+    text: 公元前468至455年
 summary: Sacerdote y copista experto en la Ley. En 468 a.e.c., con permiso de Artajerjes, llevó a Jerusalén a unos 1.500 hombres
   con sus familias; allí hizo despedir a las esposas extranjeras. Más tarde enseñó la Ley con Nehemías.
 reason: 'Perspicacia «Esdras», núm. 1: viaje de 468 con unos 1.500 hombres y sus familias; reaparece con Nehemías tras el
@@ -30,9 +34,15 @@ links:
 - title: 'Perspicacia: «Esdras»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esdras/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以斯拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%AF%E6%8B%89/
 - title: Esdras 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/7/
   type: bible
+  zh:
+    title: 以斯拉记 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/7/
 not_claimed:
 - 'Que Esdras se quedara en Jerusalén sin interrupción desde 468 a.e.c.: Perspicacia dice que no se sabe.'
 relations:
@@ -46,6 +56,8 @@ relations:
     type: anchored
     chronology: tnm
     text: hasta su salida en 468 a.e.c.
+    zh:
+      text: 直到公元前468年离开
   inferred: false
   sources:
   - it-esdras
@@ -53,6 +65,8 @@ relations:
   reason: 'Perspicacia «Esdras»: la Biblia solo dice que vivía en Babilonia antes de su viaje (Esd 7:6, 9).'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以斯拉”：圣经只说他在回国前住在巴比伦（拉7:6、9）。
 - type: lived_in
   place: jerusalen
   date:
@@ -63,6 +77,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - it-esdras
@@ -70,6 +86,8 @@ relations:
   reason: 'Esd 7:8, 9: llegó a Jerusalén en el quinto mes del séptimo año de Artajerjes.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: 拉7:8、9：他在亚达薛西第七年五月到达耶路撒冷。
 - type: accompanies
   person: nehemias
   date:
@@ -80,6 +98,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   inferred: false
   sources:
   - it-esdras
@@ -89,6 +109,8 @@ relations:
   reason: 'Perspicacia «Esdras» y «Nehemías»: enseñaron juntos la Ley al pueblo reunido después de terminar el muro (Ne 8:9).'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以斯拉”和“尼希米”：城墙完工后，他们一起在聚集的百姓面前教导律法（尼8:9）。
 - type: holds_office
   office: priest
   inferred: false
@@ -100,6 +122,8 @@ relations:
   reason: La carta de Artajerjes lo llama el sacerdote Esdras, copista de la Ley (Esd 7:11, 12).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 亚达薛西的信称他为祭司以斯拉、律法的文士（拉7:11、12）。
 - type: kin
   person: seraya-hijo-de-azarias
   word: ancestor
@@ -110,6 +134,8 @@ relations:
   reason: Esd 7:1 lo llama hijo de Seraya; Perspicacia «Seraya», núm. 6, ve al menos dos generaciones sin nombrar entre ellos.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 拉7:1称他为西莱雅的儿子；《洞悉圣经》“西莱雅”第6条认为两人之间至少有两代没有提到名字。
 - type: same_as
   person: esdras-de-la-procesion-del-muro
   certainty: possible
@@ -121,12 +147,26 @@ relations:
     v. 33 es él u otro, así que la identidad queda posible.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 尼12:36在同一游行队伍里提到文士，另一队人在一起；jw.org的资料没有说33节的以斯拉是不是他，所以身份暂定为可能。
 perspicacia: 1200001475#1
 history:
 - date: '2026-10-13'
   change: 'El resumen añade lo que cuentan Esd 9 y 10: Esdras hizo que los repatriados despidieran a las esposas extranjeras.'
   source: esdras-10
+  zh:
+    change: 摘要加上拉9、10章的内容：以斯拉让回来的流亡者打发走外邦妻子。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - esdras-sacerdote-de-zorobabel
+
+zh:
+  disambiguation: 公元前468年的祭司和文士以斯拉；不是公元前537年随所罗巴伯回来的同名祭司，也不是城墙游行队伍里的以斯拉（尼12:33）。
+  name: 以斯拉
+  not_claimed:
+  - 以斯拉从公元前468年起一直没有间断地留在耶路撒冷：《洞悉圣经》说这无法确定。
+  reason: 《洞悉圣经》“以斯拉”第1条：公元前468年的旅程，约1500名男子和他们的家人同行；城墙完工后，他又和尼希米一起出现（尼8）。拉7:1-9。
+  summary: 精通律法的祭司和文士。公元前468年，经亚达薛西批准，他带领约1500名男子和他们的家人到耶路撒冷；在那里，他让人们打发走外邦妻子。后来他和尼希米一起教导律法。
+  checked_on: '2026-11-27'
+  status: pending

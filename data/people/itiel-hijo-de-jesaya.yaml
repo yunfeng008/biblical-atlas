@@ -3,6 +3,8 @@ id: itiel-hijo-de-jesaya
 name: Itiel
 names:
 - name: Itiel
+  zh:
+    name: 以铁
 perspicacia: 1200002237#2
 summary: Benjamita; un descendiente suyo, Salú, vivía en Jerusalén en tiempos de Nehemías.
 reason: Perspicacia «Itiel», núm. 2; Ne 11:7.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Itiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Itiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以铁”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E9%93%81/
 relations:
 - type: kin
   person: jesaya-benjaminita
@@ -23,8 +28,18 @@ relations:
   reason: 'Ne 11:7: Itiel, hijo de Jesayá.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:7：以铁是耶筛亚的儿子。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - itiel-oyente-de-agur
 disambiguation: Itiel, benjamita, antepasado de Salú (Perspicacia «Itiel», núm. 2).
+
+zh:
+  disambiguation: 便雅悯人以铁，沙龙的先祖（《洞悉圣经》“以铁”第2条）。
+  name: 以铁
+  reason: 《洞悉圣经》“以铁”第2条；尼11:7。
+  summary: 便雅悯人；他的后裔沙龙在尼希米时代住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

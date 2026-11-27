@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Tras la Pascua de 32 e.c.
+  zh:
+    text: '公元32年逾越节之后'
 places:
 - mar-de-galilea
 - betsaida
@@ -35,11 +37,25 @@ history:
 - date: '2026-09-29'
   change: 'Sale herodes-antipas: Mr 8:15 solo nombra su levadura y él no está en la escena.'
   source: mateo-16
+  zh:
+    change: '希律·安提帕去掉：可8:15只提到他的酵，他不在现场。'
 - date: '2026-09-29'
   change: El resumen omitía a los saduceos, que nombra Mt 16:6, 11, 12.
   source: mateo-16
+  zh:
+    change: '概述原来漏了撒都该人，马太16:6、11、12提到了他们。'
 - date: '2026-09-29'
   change: La razón dice ahora qué nombra cada Evangelio y que Herodes no está en la escena.
   source: mateo-16
+  zh:
+    change: '原因现在说明每本福音书提到的是谁，以及希律不在现场。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '警告人防备法利赛人的酵，在伯赛大医治瞎子'
+  summary: '渡湖去伯赛大的路上，耶稣提醒门徒要防备法利赛人和撒都该人（马太福音）的酵，也就是他们的教导，以及希律（马可福音）的酵。在伯赛大，他让一个瞎子渐渐恢复了视力。'
+  reason: '附录A7-E的表格给出了时间和地点。太16:6、12提到法利赛人和撒都该人；可8:15提到希律，他不在现场；《耶稣》第58章。'
+  search: '防备法利赛人的酵 在伯赛大医治瞎子'
+  checked_on: '2026-11-25'
+  status: pending

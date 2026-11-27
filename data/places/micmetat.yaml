@@ -3,9 +3,14 @@ id: micmetat
 name: Micmetat
 names:
 - name: Micmetat
+  zh:
+    name: 密米他
 - name: Khirbet Juleijil
   modern: true
   note: Sitio con el que Perspicacia identifica el lugar, poco al este de Siquem.
+  zh:
+    name: 基尔贝特·朱莱吉勒
+    note: 《洞悉圣经》认为这个地方就是那里，在示剑以东不远。
 type: city
 lat: 32.17719
 lon: 35.2672
@@ -25,8 +30,21 @@ links:
 - title: 'Perspicacia: «Micmetat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Micmetat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“密米他”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AF%86%E7%B1%B3%E4%BB%96/
 - title: Josué 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/16/
   type: bible
+  zh:
+    title: 约书亚记 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/16/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 的第一个定点基尔贝特·纳比。《洞悉圣经》把它放在基尔贝特·朱莱吉勒，在示剑以东不远，OpenBible 没有收录。
+  name: 密米他
+  reason: 《洞悉圣经》“密米他”；书16:6。OpenBible：只取这个点。
+  summary: 以法莲和玛拿西边界上的地方，面对示剑。从那里，以法莲的边界向东转。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: eliud
 name: Eliud
 names:
 - name: Eliud
+  zh:
+    name: '以律'
 perspicacia: '1200001322'
 summary: Antepasado de José, el esposo de María. Mateo lo pone como hijo de Aquim y padre de Eleazar.
 reason: Perspicacia «Eliud»; Mt 1:14, 15.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Eliud»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliud/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以律”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%BE%8B/'
 relations:
 - type: kin
   person: aquim
@@ -23,5 +28,13 @@ relations:
   reason: Mt 1:14.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太1:14。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '以律'
+  summary: '约瑟（马利亚的丈夫）的先祖。马太说他是亚金的儿子、以利亚撒的父亲。'
+  reason: '《洞悉圣经》“以律”；太1:14、15。'
+  checked_on: '2026-11-25'
+  status: pending

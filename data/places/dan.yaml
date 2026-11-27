@@ -4,12 +4,23 @@ name: Dan
 names:
 - name: Lésem
   note: Nombre anterior de la ciudad (Jos 19:47).
+  zh:
+    name: 利善
+    note: 这座城以前的名字（书19:47）。
 - name: Lais
   note: Otro nombre anterior (Jue 18:29).
+  zh:
+    name: 拉亿
+    note: 另一个以前的名字（士18:29）。
 - name: Dan
+  zh:
+    name: 但
 - name: Tell el-Qadi (Tel Dan)
   modern: true
   note: Sitio con el que Perspicacia identifica la ciudad; su nombre árabe significa «Montículo del Juez».
+  zh:
+    name: 特尔卡迪（特尔但）
+    note: 《洞悉圣经》把这座城定在这里；它的阿拉伯名字意思是“审判者的土丘”。
 type: city
 lat: 33.249
 lon: 35.652
@@ -37,16 +48,33 @@ links:
 - title: 'Perspicacia: «Dan»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dan/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“但”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%86/
 - title: Jueces 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/18/
   type: bible
+  zh:
+    title: 士师记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/18/
 history:
 - date: '2026-10-12'
   change: El resumen añade que, por estar en el extremo norte, Dan era de las primeras ciudades atacadas desde el norte, como
     reflejan Jer 4:15 y 8:16 (Perspicacia «Dan», núm. 3).
   source: jeremias-8
+  zh:
+    change: 摘要加上了：因为在最北端，但就是最先受到北方攻击的城市之一，像耶4:15和8:16所反映的（《洞悉圣经》“但”第3条）。
 - date: '2026-10-12'
   change: La razón cita el párrafo de Perspicacia y los versículos de donde sale lo nuevo del resumen.
   source: jeremias-8
+  zh:
+    change: 理由引用了《洞悉圣经》的段落和经文，摘要的新内容就出自那里。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 但
+  summary: 以色列最北端的一座城，在安提黎巴嫩山脚下，是最先遭受北方入侵的城市之一。但人用他们祖先的名字给它起名；耶罗波安在那里放了第二只金牛犊。
+  reason: 《洞悉圣经》“但”第3条第5、7和8段：特尔卡迪（特尔但），约旦河两处泉水的源头；王上12:29。它的最后一段说它容易受到北方的攻击（耶4:15；8:16）。OpenBible：只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

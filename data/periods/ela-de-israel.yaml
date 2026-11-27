@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 952-951 a.e.c.
+  zh:
+    text: '约公元前952–951年'
 places:
 - tirza
 summary: Parte de dos años en Tirzá.
@@ -22,3 +24,10 @@ sources:
 search: Elá rey
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '以拉在以色列作王'
+  summary: '在得撒作王两年中的一部分。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。在位年数见王上16章。'
+  search: '以拉 王'
+  checked_on: '2026-11-27'
+  status: pending

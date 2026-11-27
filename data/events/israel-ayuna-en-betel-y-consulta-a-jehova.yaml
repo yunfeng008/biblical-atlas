@@ -9,12 +9,16 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+  zh:
+    text: '约公元前1450年至约公元前1400年之间（叙事时间：约书亚死后不久，非尼哈仍任大祭司）'
 narrative_order:
   series: jueces-apendice
   order: 20026
   elapsed:
     days: 0
     reason: 'Jue 20:26: después de la segunda derrota ayunan en Betel ese mismo día, hasta la noche.'
+    zh:
+      reason: '士20:26：第二次战败之后，他们当天在伯特利禁食，直到晚上。'
 places:
 - betel
 people:
@@ -37,10 +41,22 @@ links:
 - title: Jueces 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/20/
   type: bible
+  zh:
+    title: '士师记 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/20/'
 history:
 - date: '2026-09-29'
   change: 'Pasa de la serie jueces a jueces-apendice. Perspicacia «Jueces, Libro de», «Orden del libro», pone los capítulos
     19 a 21 poco después de morir Josué, aparte de los jueces; en su serie adelantaban Jue 1:8-11:3.'
   source: it-jueces
+  zh:
+    change: '从士师系列改到士师记附录系列。《洞悉圣经》“士师记”（“本书的次序”一节）说，第19至21章发生在约书亚死后不久，不属于士师的事迹；在原系列里，这些事排在士1:8-11:3之前。'
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: '以色列人在伯特利禁食求问耶和华'
+  summary: '全以色列人在伯特利哭泣禁食，献上燔祭和平安祭。约柜在那里，亚伦的孙子非尼哈在约柜前事奉。耶和华应许第二天把胜利给他们。'
+  reason: '《洞悉圣经》“伯特利”第12段：他们似乎把约柜从示罗带来了；“非尼哈”第1条：他已经是大祭司。日期：《洞悉圣经》“士师记”（“本书的次序”一节）：约书亚死后不久（约公元前1450年）；最后是一代人的时间。'
+  checked_on: '2026-11-25'
+  status: pending

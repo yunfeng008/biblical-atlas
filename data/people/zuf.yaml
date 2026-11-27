@@ -3,10 +3,18 @@ id: zuf
 name: Zuf
 names:
 - name: Zuf
+  zh:
+    name: 苏弗
 - name: Zofái
   note: Así lo llama 1Cr 6:26; Perspicacia «Zuf», núm. 1, lo da como otra grafía del mismo nombre.
+  zh:
+    name: 苏弗
+    note: 代上6:26这样称呼他；《洞悉圣经》“苏弗”第1条认为这是同一个名字的另一种写法。
 - name: Zofai
   note: Grafía de Perspicacia.
+  zh:
+    name: 苏弗
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200004770#1
 disambiguation: Zuf, el levita antepasado de Samuel; no la tierra de Zuf por la que pasó Saúl buscando las asnas.
 summary: Levita de la familia de Cohat, antepasado del profeta Samuel por medio de Tohu, Elihú, Jeroham y Elcaná.
@@ -19,10 +27,15 @@ links:
 - title: 'Perspicacia: «Zuf»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zuf/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“苏弗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8B%8F%E5%BC%97/
 history:
 - date: '2026-10-12'
   change: 1Cr 6:26 escribe «Zofái»; se añade esa grafía y «Zofai» queda como la de Perspicacia.
   source: 1-cronicas-6
+  zh:
+    change: 代上6:26写作“苏弗”；补充了这个拼法，“苏弗”保留为《洞悉圣经》的拼法。
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -36,6 +49,8 @@ relations:
   reason: '1Cr 6:26 (Zofái) y 6:35: hijo de Elcaná. Perspicacia «Zofai»: es otra grafía de Zuf.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:26（苏弗）和6:35：以利加拿的儿子。《洞悉圣经》“苏弗”：这是苏弗的另一种拼法。
 - type: kin
   person: cohat
   word: ancestor
@@ -46,3 +61,13 @@ relations:
   reason: '1Cr 6:35-38: la línea de Zuf sube por Elcaná, Máhat y Amasái hasta Coré, Izhar y Cohat.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:35-38：苏弗的谱系经以利加拿、玛哈和亚玛赛上溯到可拉、以斯哈和哥辖。
+
+zh:
+  name: 苏弗
+  disambiguation: 苏弗，撒母耳的利未人先祖，不是扫罗找驴时经过的苏弗地。
+  reason: 《洞悉圣经》“苏弗”第1条；撒上1:1。
+  summary: 哥辖家族的利未人，经陀户、以利户、耶罗罕和以利加拿，是先知撒母耳的先祖。
+  checked_on: '2026-11-27'
+  status: pending

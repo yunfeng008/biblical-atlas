@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 11
+  zh:
+    text: '公元33年尼散月11日'
 places:
 - monte-moria
 - jerusalen
@@ -40,3 +42,11 @@ narrative_order:
 search: Cuestionan su autoridad
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '人们质问他的权柄；两个儿子的比喻'
+  summary: '在圣殿里，祭司长和长老问他凭什么权柄做这些事。他反问他们约翰的洗礼从何而来，又讲了两个儿子的比喻。'
+  reason: '附录A7-G的表格给出了日期和地点。附录B12-A把那天概括为在圣殿里教导。'
+  search: '质问耶稣的权柄'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   text: Otoño de 32 e.c., después de la Fiesta de los Tabernáculos
   detail:
     season: autumn
+  zh:
+    text: '公元32年秋天，住棚节之后'
 places:
 - judea
 people:
@@ -34,5 +36,15 @@ history:
 - date: '2026-09-29'
   change: Beelzebub pasa a Belcebú, la forma que escribe la TNM en Lu 11:15, y se añade la curación del mudo que abre la escena.
   source: lucas-11
+  zh:
+    change: '鬼王的名字按新世界译本路11:15的写法改成“别西卜”，并加上开场时哑巴得医治的事。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '靠上帝的手指赶鬼；约拿的记号'
+  summary: '耶稣赶出一个鬼，治好了一个哑巴，有人说他是靠鬼王别西卜赶鬼。他回答说，他是靠上帝的手指赶鬼，那个世代只会得到约拿的记号。'
+  reason: '附录A7-E的表格给出了时间和地点。表格说“可能在犹太”；《耶稣》第75章。'
+  search: '靠上帝的手指赶鬼'
+  checked_on: '2026-11-25'
+  status: pending

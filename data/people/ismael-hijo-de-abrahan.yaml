@@ -3,6 +3,8 @@ id: ismael-hijo-de-abrahan
 name: Ismael
 names:
 - name: Ismael
+  zh:
+    name: 以实玛利
 date:
   from: -1931
   to: -1794
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1932-1795 a.e.c.
+  zh:
+    text: 公元前1932-1795年
 disambiguation: Ismael hijo de Abrahán y Agar; no Ismael hijo de Netanías, que mató al gobernador Guedalías.
 summary: Hijo de Abrahán y de la egipcia Agar. A los 19 años se burló de Isaac y fue despedido con su madre. Vivió en el
   desierto de Parán, fue arquero y padre de doce jefes.
@@ -29,9 +33,15 @@ links:
 - title: 'Perspicacia: «Ismael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ismael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以实玛利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9/
 - title: Génesis 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/16/
   type: bible
+  zh:
+    title: 创世记 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/16/
 relations:
 - type: kin
   person: abrahan
@@ -46,6 +56,8 @@ relations:
   reason: 'Perspicacia «Ismael», párr. 2: hijo de Abrahán y Agar (Gé 16:15).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以实玛利”第2段：他是亚伯拉罕和夏甲的儿子（创16:15）。
 - type: kin
   person: agar
   word: mother
@@ -57,6 +69,8 @@ relations:
   reason: 'Perspicacia «Ismael», párr. 2: hijo de Abrahán y Agar (Gé 16:15).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以实玛利”第2段：他是亚伯拉罕和夏甲的儿子（创16:15）。
 - type: lived_in
   place: desierto-de-paran
   inferred: false
@@ -66,6 +80,8 @@ relations:
   reason: 'Gé 21:20, 21: creció en el desierto, se hizo arquero y se instaló en el desierto de Parán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创21:20、21：他在旷野长大，成了弓箭手，住在巴兰的旷野。
 perspicacia: 1200002215#1
 checked_on: '2026-10-13'
 status: verified
@@ -75,3 +91,11 @@ distinct_from:
 - ismael-padre-de-zebadias
 - ismael-hijo-de-jehohanan
 - ismael-descendiente-de-pasjur
+
+zh:
+  disambiguation: 亚伯拉罕和夏甲的儿子以实玛利；不是杀害总督基大利的尼探雅的儿子以实玛利。
+  name: 以实玛利
+  reason: 《洞悉圣经》“以实玛利”第1条第2、4、8、9段：他生于公元前1932年，死于公元前1795年，享年137岁。创16:15、16和25:17。
+  summary: 亚伯拉罕和埃及人夏甲的儿子。十九岁时，他嘲笑以撒，和母亲一起被打发走。他住在巴兰的旷野，成了弓箭手，是十二位首领的父亲。
+  checked_on: '2026-11-27'
+  status: pending

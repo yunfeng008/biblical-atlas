@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 32 e.c., tras la Pascua
+  zh:
+    text: '公元32年，逾越节之后'
 narrative_order:
   series: a7
   order: 53
@@ -34,3 +36,10 @@ sources:
 - jy-cap-56
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '谴责人的传统'
+  summary: '从耶路撒冷来的法利赛人和文士批评门徒没有按传统洗手就吃饭。耶稣回答说，他们废弃了上帝的话，污秽人的东西是从心里出来的。'
+  reason: '附录A7-D第12行：可能是迦百农，32年逾越节之后。《耶稣》一书（第56章）认为耶稣此前谨慎地去过了那个逾越节。'
+  checked_on: '2026-11-25'
+  status: pending

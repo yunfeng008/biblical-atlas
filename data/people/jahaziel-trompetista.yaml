@@ -3,6 +3,8 @@ id: jahaziel-trompetista
 name: Jahaziel
 names:
 - name: Jahaziel
+  zh:
+    name: 雅哈悉
 perspicacia: 1200002291#3
 disambiguation: El sacerdote trompetista de David; no el hebronita (núm. 1), ni el de Ziclag (núm. 2), ni el levita que animó
   a Jehosafat (núm. 4), según Perspicacia «Jahaziel».
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jahaziel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jahaziel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅哈悉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%93%88%E6%82%89/
 relations:
 - type: holds_office
   office: priest
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 16:6 lo cuenta entre los sacerdotes que tocaban las trompetas delante del Arca.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上16:6把他算在约柜前吹号的祭司之中。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -31,3 +38,11 @@ distinct_from:
 - jahaziel-hijo-de-hebron
 - jahaziel-hijo-de-zacarias
 - jahaziel-padre-de-secanias
+
+zh:
+  disambiguation: 大卫的吹号祭司；不是希伯仑人（第1条）、洗革拉的勇士（第2条），也不是鼓励约沙法的利未人（第4条），据《洞悉圣经》“雅哈悉”。
+  name: 雅哈悉
+  reason: 《洞悉圣经》“雅哈悉”第3条；代上16:6。
+  summary: 祭司，在大卫把约柜带到耶路撒冷之后，和比拿雅一起在约柜前不住地吹号。
+  checked_on: '2026-11-27'
+  status: pending

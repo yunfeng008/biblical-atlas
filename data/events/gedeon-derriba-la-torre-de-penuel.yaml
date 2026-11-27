@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Josué y antes de que Jefté empezara a juzgar)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：约书亚死后、耶弗他开始审判之前）'
 narrative_order:
   series: jueces
   order: 8017
@@ -32,5 +34,15 @@ links:
 - title: Jueces 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/8/
   type: bible
+  zh:
+    title: '士师记 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/8/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '基甸拆毁毗努伊勒的塔'
+  summary: '正如他先前所说，基甸推倒了毗努伊勒的塔，杀了城里的人。'
+  reason: '从俄陀聂起，这卷书是按顺序写的（《洞悉圣经》“士师记”）：约书亚死后，约公元前1450年（研究3）；耶弗他之前，约公元前1173年（《洞悉圣经》“耶弗他”）。'
+  checked_on: '2026-11-25'
+  status: pending

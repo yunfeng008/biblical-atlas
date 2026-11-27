@@ -3,6 +3,8 @@ id: rezon
 name: Rezón
 names:
 - name: Rezón
+  zh:
+    name: '利逊'
 perspicacia: '1200003722'
 summary: Hijo de Eliadá. Desertó de Hadadézer, rey de Zobá, y tras la victoria de David sobre Zobá encabezó una banda de saqueadores.
   Se instaló en Damasco, reinó sobre Siria y odió a Israel mientras vivió Salomón.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Rezón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rez%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利逊”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E9%80%8A/'
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: '列王纪上 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/列王纪上/11/'
 not_claimed:
 - 'Que sea el Hezión de 1Re 15:18: Perspicacia solo recoge que algunos lo creen.'
 relations:
@@ -30,6 +38,8 @@ relations:
   reason: 1Re 11:23 lo llama Rezón hijo de Eliadá.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王上11:23称他为以利雅大的儿子利逊。'
 - type: tie
   person: hadadezer
   word: master
@@ -40,6 +50,8 @@ relations:
   reason: '1Re 11:23: había huido de su señor, Hadadézer, rey de Zobá.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王上11:23：他曾逃离他的主人琐巴王哈大底谢。'
 - type: lived_in
   place: damasco
   inferred: false
@@ -49,6 +61,8 @@ relations:
   reason: '1Re 11:24: él y su banda fueron a Damasco y se quedaron a vivir allí.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王上11:24：他和他的部下前往大马士革，住在那里。'
 - type: holds_office
   place: siria
   office: king
@@ -59,5 +73,15 @@ relations:
   reason: '1Re 11:24, 25: empezaron a reinar en Damasco, y él reinó sobre Siria.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王上11:24、25：他们开始在大马士革作王，他统治叙利亚。'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '利逊'
+  summary: '以利雅大的儿子。他背叛了琐巴王哈大底谢，大卫击败琐巴后，他率领一帮劫掠者，定居大马士革，统治叙利亚，在所罗门在世的日子一直仇视以色列。'
+  reason: '《洞悉圣经》“利逊”；王上11:23-25。'
+  not_claimed:
+  - '他就是王上15:18的希旬：这只是《洞悉圣经》所记某些人的看法。'
+  checked_on: '2026-11-27'
+  status: pending

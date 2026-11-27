@@ -3,6 +3,8 @@ id: isba
 name: Isbá
 names:
 - name: Isbá
+  zh:
+    name: 益斯巴
 perspicacia: '1200002208'
 summary: 'Judaíta, padre de Estemoa: Perspicacia cree más probable que se trate de una población habitada por descendientes
   suyos.'
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Isbah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isbah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊施伯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%96%BD%E4%BC%AF/
 relations:
 - type: kin
   person: bitias
@@ -27,6 +32,8 @@ relations:
   reason: '1Cr 4:17, 18: «ella» es la madre de Míriam, Samái e Isbá; la nota dice que quizá es Bitías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:17、18：“她”是米利暗、沙买和益斯巴的母亲；注释说她也许是毕提雅。
 - type: kin
   person: mered
   word: father
@@ -37,5 +44,14 @@ relations:
   reason: '1Cr 4:17, 18: hijo de Bitías, esposa de Méred; Perspicacia «Méred» dice que él tuvo varios hijos con ella.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:17、18：他是米列的妻子毕提雅的儿子；《洞悉圣经》“米列”说米列和她生了好几个儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 益斯巴
+  reason: 《洞悉圣经》“益斯巴”；代上4:17。
+  summary: 犹大人，是以实提摩的父亲：《洞悉圣经》认为更可能是指住着他后裔的一个居民点。
+  checked_on: '2026-11-27'
+  status: pending

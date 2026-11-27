@@ -3,6 +3,8 @@ id: sadoc-hijo-de-imer
 name: Sadoc
 names:
 - name: Sadoc
+  zh:
+    name: '撒督'
 perspicacia: 1200004652#5
 disambiguation: El hijo de Imer que reparó la muralla frente a su casa (Ne 3:29), núm. 5 de Perspicacia «Sadoc»; no los otros
   Sadoc que numera.
@@ -22,6 +24,9 @@ links:
 - title: 'Perspicacia: «Sadoc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sadoc/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒督”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%9D%A3/'
 relations:
 - type: kin
   person: imer-padre-de-sadoc
@@ -34,6 +39,8 @@ relations:
   reason: 'Ne 3:29: Sadoc hijo de Imer; Perspicacia «Imer», núm. 4, lo da como su padre, aunque podría ser antepasado.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '尼3:29：音麦之子撒督；《洞悉圣经》“音麦”第4条把他列为父亲，不过也可能是祖先。'
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -42,5 +49,14 @@ relations:
   reason: 'Ne 3:29: reparó el tramo que estaba enfrente de su casa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '尼3:29：修复对着自己房屋的那一段。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '撒督'
+  disambiguation: '修复对着自己房屋那段城墙的音麦之子（尼3:29），《洞悉圣经》“撒督”第5条；不是他所数的其他撒督。'
+  summary: '音麦的儿子或后代，可能出自祭司家族。他修复了耶路撒冷城墙对着自己房屋的那一段。'
+  reason: '《洞悉圣经》“撒督”第5条及“音麦”第4条；尼3:29。'
+  checked_on: '2026-11-27'
+  status: pending

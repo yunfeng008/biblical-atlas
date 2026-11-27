@@ -3,6 +3,8 @@ id: lais-de-galim
 name: Lais
 names:
 - name: Lais
+  zh:
+    name: 拉亿
 perspicacia: 1200002667#1
 disambiguation: El padre de Paltí; no Lais, la ciudad del norte que los danitas llamaron Dan.
 summary: Hombre de Galim. Su hijo Paltí, o Paltiel, recibió de Saúl a Mical como esposa cuando ella ya había sido mujer de
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Lais»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lais/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉亿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E4%BA%BF/
 - title: 1 Samuel 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/25/
   type: bible
+  zh:
+    title: 撒母耳记上 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/25/
 relations:
 - type: lived_in
   place: galim
@@ -30,5 +38,15 @@ relations:
     su hijo.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“拉亿”第1条说他来自迦琳；撒上25:44没有说清楚“迦琳人”指的是他还是他的儿子。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 拉亿
+  disambiguation: 帕提的父亲；不是但人改名叫但的北方城市拉亿。
+  summary: 迦琳人。他的儿子帕提（又叫帕铁）从扫罗手里得了米甲为妻，那时米甲已经是大卫的妻子。
+  reason: 《洞悉圣经》“拉亿”第1条；撒上25:44；撒下3:15。
+  checked_on: '2026-11-27'
+  status: pending

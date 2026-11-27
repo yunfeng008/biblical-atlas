@@ -13,6 +13,8 @@ date:
   detail:
     month: tebet
     day: 10
+  zh:
+    text: '公元前609年提别月10日'
 narrative_order:
   series: ezequiel
   order: 24015
@@ -41,8 +43,21 @@ links:
 - title: 'Perspicacia: «Ezequiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以西结”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93/'
 - title: Ezequiel 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/24/
   type: bible
+  zh:
+    title: '以西结书 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/24/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '以西结不为妻子守丧，作为给被掳之人的记号'
+  summary: '耶和华告诉以西结，他要夺去他心爱的妻子。她在傍晚去世，他按吩咐没有哀悼：被掳的人在耶和华亵渎他的圣所时也要这样。'
+  reason: '《全部圣经都是受上帝感示而有益的》第26册第2段和第20段：妻子死在最后一次围城开始那天（公元前609年，研究3）。她没有名字也没有档案，不担任角色。《洞悉圣经》“以西结”第4段把它放在提勒亚毕。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: malkiya-hijo-de-recab
 name: Malkiya
 names:
 - name: Malkiya
+  zh:
+    name: 玛基雅
 perspicacia: 1200002866#9
 disambiguation: El hijo de Recab, príncipe de Bet-Hakerem (Ne 3:14), núm. 9 de Perspicacia «Malkiya»; no los otros Malkiya
   que numera.
@@ -30,6 +32,9 @@ links:
 - title: 'Perspicacia: «Malkiya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Malkiya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%9F%BA%E9%9B%85/
 relations:
 - type: kin
   person: recab-padre-de-malkiya
@@ -42,5 +47,15 @@ relations:
   reason: 'Ne 3:14: Malkiya hijo de Recab; Perspicacia «Recab», núm. 3, lo da como padre o antepasado.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:14：利甲的儿子玛基雅；《洞悉圣经》“利甲”第3条说他是利甲的儿子或先祖。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 利甲的儿子，伯哈基琳的长官（尼3:14），《洞悉圣经》“玛基雅”第9条；不是其他的玛基雅。
+  name: 玛基雅
+  reason: 《洞悉圣经》“玛基雅”第9条；尼3:14。
+  summary: 利甲的儿子。作为伯哈基琳地区的长官，他重修了粪厂门，连同门扇、门闩和门杠。
+  checked_on: '2026-11-27'
+  status: pending

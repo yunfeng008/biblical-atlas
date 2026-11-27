@@ -3,6 +3,8 @@ id: baasa
 name: Baasá
 names:
 - name: Baasá
+  zh:
+    name: 巴沙
 date:
   from: -974
   to: -951
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 975-952 a.e.c.
+  zh:
+    text: 约公元前975-952年
 summary: De la tribu de Isacar, hijo de Ahíya. Mató a Nadab y a la casa de Jeroboán, pero mantuvo los becerros. Fortificó
   Ramá contra Judá hasta que Siria lo obligó a dejarla.
 reason: Perspicacia «Baasá»; 1Re 15:27-16:7.
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Baasá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baas%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%B2%99/
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: 列王纪上 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/
 relations:
 - type: succeeds
   person: nadab-de-israel
@@ -38,6 +48,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 他杀了拿答夺取王位（王上15:27、28）。
 - type: kin
   person: ahiya-padre-de-baasa
   word: father
@@ -50,6 +62,8 @@ relations:
   reason: '1Re 15:27, 33: Baasá hijo de Ahíya.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上15:27、33：亚希雅的儿子巴沙。
 - type: lived_in
   place: tirza
   inferred: false
@@ -60,6 +74,8 @@ relations:
   reason: '1Re 15:21, 33: se hizo rey en Tirzá y volvió allí al dejar Ramá; 16:6 lo entierran en ella.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上15:21、33：他在得撒作王，离开拉玛后回到那里；16:6说他葬在那里。
 - type: died_in
   place: tirza
   inferred: true
@@ -68,6 +84,8 @@ relations:
   reason: 1Re 16:6 da su sepultura en Tirzá, no el sitio de su muerte; tomamos el del entierro, la ciudad donde reinaba.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:6说他葬在得撒，没说死在哪里；我们取埋葬地，也就是他作王的城。
 - type: tie
   person: ben-hadad-hijo-de-tabrimon
   word: ally
@@ -79,10 +97,21 @@ relations:
   reason: '1Re 15:19, 20: Ben-Hadad tenía un pacto con Baasá y lo rompe a petición de Asá.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:19、20：便哈达曾和巴沙立约，应亚撒的要求毁约。
 perspicacia: '1200000528'
 history:
 - date: '2026-09-30'
   change: El padre se escribe Ahíya, como en la TNM (1Re 15:27, 33) y en Perspicacia «Ahíya», núm. 8; decía Ahías.
   source: 1-reyes-15
+  zh:
+    change: 父亲的写法是亚希雅，和新世界译本（王上15:27、33）及《洞悉圣经》“亚希雅”第8条一致；原先写的是亚希亚。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 巴沙
+  reason: 《洞悉圣经》“巴沙”；王上15:27—16:7。
+  summary: 以萨迦支派的人，亚希雅的儿子。他杀了拿答和耶罗波安全家，但保留了金牛犊。他加固拉玛对抗犹大，直到叙利亚迫使他放弃拉玛。
+  checked_on: '2026-11-27'
+  status: pending

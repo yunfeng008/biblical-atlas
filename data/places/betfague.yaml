@@ -4,6 +4,9 @@ name: Betfagué
 names:
 - name: Betfagué
   note: Probablemente significa «casa de las brevas».
+  zh:
+    name: '伯法其'
+    note: '可能意思是“无花果园”。'
 type: city
 lat: null
 lon: null
@@ -25,6 +28,9 @@ candidates:
   reason: Perspicacia y la nota de Mt 21:1 dan la ubicación tradicional, entre Betania y Jerusalén. Punto de OpenBible.
   coord_source: openbible:abff59d
   coord_url: https://www.openbible.info/geo/ancient/abff59d/bethphage
+  zh:
+    name: '橄榄山东南坡的杜尔'
+    reason: '《洞悉圣经》和太21:1的学习注释给出传统位置，在伯大尼和耶路撒冷之间。OpenBible 的点。'
 - name: Abu Dis, al otro lado del barranco al SE de Betania
   geometry:
     type: point
@@ -38,6 +44,9 @@ candidates:
   reason: Perspicacia (párr. 2) dice que algunos lo ponen aquí. Punto de OpenBible.
   coord_source: openbible:abff59d
   coord_url: https://www.openbible.info/geo/ancient/abff59d/bethphage
+  zh:
+    name: '伯大尼东南、山谷对面的阿布迪斯'
+    reason: '《洞悉圣经》（第2段）说有些人把它放在这里。OpenBible 的点。'
 summary: Pueblo del monte de los Olivos, cerca de Betania, desde donde Jesús mandó a buscar el burro para entrar
   en Jerusalén el 9 de nisán de 33.
 reason: Perspicacia «Betfagué» (párr. 2) y la nota de Mt 21:1. La ubicación exacta no es segura.
@@ -50,9 +59,22 @@ links:
 - title: 'Perspicacia: «Betfagué»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Betfagu%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯法其”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E6%B3%95%E5%85%B6/'
 - title: Mateo 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/21/
   type: bible
+  zh:
+    title: '马太福音 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/21/'
 search: Betfagué
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伯法其'
+  summary: '橄榄山上的村庄，靠近伯大尼，耶稣从那里派人去牵驴，以便在33年尼散月9日进入耶路撒冷。'
+  reason: '《洞悉圣经》“伯法其”（第2段）和太21:1的学习注释。确切位置不肯定。'
+  search: '伯法其'
+  checked_on: '2026-11-25'
+  status: pending

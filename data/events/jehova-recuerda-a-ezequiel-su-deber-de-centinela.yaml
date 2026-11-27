@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 609 y 607 a.e.c. (tiempo narrativo: durante el sitio de Jerusalén, antes de que llegue el escapado)'
+  zh:
+    text: 公元前609–607年（叙事时间：耶路撒冷被围期间，在逃出来的人到达之前）
 narrative_order:
   series: ezequiel
   order: 233001
@@ -36,8 +38,21 @@ links:
 - title: 'Perspicacia: «Atalaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atalaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“守望的人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%88%E6%9C%9B%E7%9A%84%E4%BA%BA/
 - title: Ezequiel 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/33/
   type: bible
+  zh:
+    title: 以西结书 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/33/
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: 耶和华提醒以西结守望者的责任
+  summary: 耶和华再次向以西结解释守望者的职责：如果他警告恶人，就没有罪责。每个人要按自己的行为受审判，离弃恶行、行公义的人要活下去。
+  reason: 在结33:21的消息之前，《圣经全部是受上帝感示的，都是有益的》第26卷第24段把它放在公元前607年之前；耶路撒冷最后一次被围在公元前609年开始（研究3）。没有提到地点，没有在场者。
+  checked_on: '2026-11-25'
+  status: pending

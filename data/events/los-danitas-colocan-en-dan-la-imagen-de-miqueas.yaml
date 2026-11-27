@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: al tomar los danitas Lais, en vida de Josué)'
+  zh:
+    text: '公元前1467年至约公元前1450年之间（叙事时间：但人攻取拉亿时，约书亚还在世）'
 narrative_order:
   series: josue
   order: 19048
@@ -32,5 +34,15 @@ links:
 - title: Jueces 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/18/
   type: bible
+  zh:
+    title: '士师记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/18/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '但人在但立起米迦的像'
+  summary: '在重建的城里，但人立起米迦的雕像。约拿单是摩西的后代，经革顺所生，他和他的儿子们作祭司，直到上帝的殿还在示罗的时候。'
+  reason: '士18:30、31：重建拉亿之后紧接着，《洞悉圣经》“士师记”，“本书的次序”，把重建放在约书亚去世之前，约公元前1450年（研究3）。列在约书亚系列中，排在但人攻取利善之后。'
+  checked_on: '2026-11-25'
+  status: pending

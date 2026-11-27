@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1034 y 1027 a.e.c. (tiempo narrativo: durante la obra del templo)'
+  zh:
+    text: 公元前1034–1027年之间（叙事时间：建造圣殿期间）
 narrative_order:
   series: 1-reyes
   order: 7048
@@ -35,9 +37,21 @@ links:
 - title: 1 Reyes 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/7/
   type: bible
+  zh:
+    title: 列王纪上 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/7/
 history:
 - date: '2026-10-13'
   change: 'Mesas en plural y cien tazones: 2Cr 4:8, 19 dan diez mesas, como Perspicacia «Templo»; 1Re 7:48 solo nombra una.'
   source: 2-cronicas-4
+  zh:
+    change: 桌子是复数，还有一百个碗：代下4:8、19说有十张桌子，正如《洞悉圣经》“圣殿”；王上7:48只提到一张。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 所罗门打造圣殿的金器
+  summary: 所罗门命人用金子打造祭坛、陈设饼的桌子、十个灯台和灯盏、一百个碗、其余器具，以及至圣所和圣所门的金门枢。
+  reason: 王上7:48-50。这是圣殿工程的一部分，研究3把工程放在公元前1034–1027年；《洞悉圣经》“所罗门”把7:13-51看作回到圣殿的记载。
+  checked_on: '2026-11-25'
+  status: pending

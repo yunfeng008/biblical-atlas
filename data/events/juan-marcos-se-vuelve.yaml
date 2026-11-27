@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+  zh:
+    text: '约公元47–48年之间（叙事时间：次序确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 1313
@@ -31,3 +33,11 @@ sources:
 search: Juan Marcos Perga
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '约翰·马可从旁非利亚的别加返回耶路撒冷'
+  summary: '到了旁非利亚的别加，约翰·马可离开保罗和巴拿巴，返回耶路撒冷。经文没有说原因。'
+  reason: '《洞悉圣经》“马可”（第3段）和“旁非利亚”（第3段）。'
+  search: '约翰·马可 别加'
+  checked_on: '2026-11-25'
+  status: pending

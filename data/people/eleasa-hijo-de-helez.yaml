@@ -3,6 +3,8 @@ id: eleasa-hijo-de-helez
 name: Eleasá
 names:
 - name: Eleasá
+  zh:
+    name: 以利沙
 perspicacia: 1200001286#1
 summary: Judaíta de la casa de Jerahmeel. Su padre fue Hélez y su hijo, Sismái. Su línea venía de Jarhá, el siervo egipcio
   casado con una hija de Sesán.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Eleasá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eleas%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利亚萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A%E8%90%A8/
 relations:
 - type: kin
   person: helez-hijo-de-azarias
@@ -24,9 +29,19 @@ relations:
   reason: '1Cr 2:39: Hélez fue su padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:39：希利斯是他的父亲。
 checked_on: '2026-10-13'
 status: verified
 disambiguation: Eleasá, judaíta hijo de Hélez; no Eleasá hijo de Rafá, descendiente de Saúl.
 distinct_from:
 - eleasa-hijo-de-rafa
 - eleasa-descendiente-de-pasjur
+
+zh:
+  disambiguation: 犹大人以利沙，希利斯的儿子；不是扫罗后代拉法的儿子以利沙。
+  name: 以利沙
+  reason: 《洞悉圣经》“以利沙”第1条；代上2:39、40。
+  summary: 耶拉篾家族的犹大人。他的父亲是希利斯，儿子是西斯买。他的家谱来自耶哈，就是娶了示珊女儿的埃及仆人。
+  checked_on: '2026-11-27'
+  status: pending

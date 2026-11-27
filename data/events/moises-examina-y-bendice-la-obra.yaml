@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: 'entre 1513 y 1512 a.e.c. (tiempo narrativo: después de que Moisés bajara del Sinaí con las nuevas tablas y antes
     de montar el tabernáculo, el 1 de abib de 1512)'
+  zh:
+    text: '公元前1513至1512年（叙事时间：摩西带着新法版从西奈山下来之后、公元前1512年亚笔月1日竖立会幕之前）'
 narrative_order:
   series: exodo
   order: 39032
@@ -32,5 +34,15 @@ links:
 - title: Éxodo 39 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/39/
   type: bible
+  zh:
+    title: '出埃及记 39（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/39/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西检查完工的工程，为百姓祝福'
+  summary: '工程完成后，以色列人把帐幕和全部设备、家具和祭司服装带到摩西面前。摩西确认一切都照耶和华的吩咐做了，就为他们祝福。'
+  reason: '摩西带着新法版下来之后，下来于公元前1513年，即出埃及那一年（研究3），在公元前1512年亚笔月1日竖立帐幕之前。《洞悉圣经》“摩西”。'
+  checked_on: '2026-11-25'
+  status: pending

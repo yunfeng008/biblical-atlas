@@ -3,9 +3,14 @@ id: tiatira
 name: Tiatira
 names:
 - name: Tiatira
+  zh:
+    name: '推雅推喇'
 - name: Akhisar
   modern: true
   note: Nombre actual de la ciudad.
+  zh:
+    name: '阿克希萨尔'
+    note: '如今这座城市的名字。'
 type: city
 lat: 38.92021
 lon: 27.83655
@@ -27,8 +32,20 @@ links:
 - title: 'Perspicacia: «Tiatira»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tiatira/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“推雅推拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8E%A8%E9%9B%85%E6%8E%A8%E6%8B%89/'
 - title: Apocalipsis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/apocalipsis/2/
   type: bible
+  zh:
+    title: '启示录 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%90%AF%E7%A4%BA%E5%BD%95/2/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '推雅推喇'
+  summary: '小亚细亚西部的手工业城市，以染料闻名。卖紫色布匹的吕底亚就来自那里。它的会众是启示录七个会众中的第四个，容忍“耶洗别”。'
+  reason: '《洞悉圣经》“推雅推拉”（第2至6段）；徒16:14和启2:18-29。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

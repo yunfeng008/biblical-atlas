@@ -13,6 +13,8 @@ date:
     season: spring
   note: 'Cuenta nuestra: la primavera del año siguiente al sitio de Samaria (c. 925 a.e.c.; Perspicacia «Ben-hadad», núm.
     2). La nota de 1Re 20:26 lee «a principios de año» como primavera.'
+  zh:
+    note: 我们的推算：围攻撒玛利亚（约公元前925年；《洞悉圣经》“便哈达”第2条）之后第二年的春天。王上20:26的脚注把“年初”理解为春天。
 narrative_order:
   series: 1-reyes
   order: 20022
@@ -40,5 +42,15 @@ links:
 - title: 1 Reyes 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/20/
   type: bible
+  zh:
+    title: 列王纪上 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/20/
 checked_on: '2026-09-30'
 status: pending
+
+zh:
+  title: 以色列在亚弗打败便哈达
+  summary: 他的谋士说服便哈达，说耶和华是山神。春天他又回来，在亚弗附近安营；一天之内，以色列人杀了十万亚兰人，城墙倒下来又压死两万七千人。
+  reason: 《洞悉圣经》“便哈达”第2条第2段；“亚哈”第1条第7段；“亚弗”第5条。日期：我们的推算，围攻之后第二年的春天。
+  checked_on: '2026-11-25'
+  status: pending

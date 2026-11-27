@@ -3,6 +3,8 @@ id: jagur
 name: Jagur
 names:
 - name: Jagur
+  zh:
+    name: '雅姑珥'
 type: city
 lat: 31.2328
 lon: 34.9867
@@ -20,5 +22,15 @@ links:
 - title: 'Perspicacia: «Jagur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jagur/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅姑珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%A7%91%E7%8F%A5/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '雅姑珥'
+  summary: '犹大最南端的一座城。它可能是凯尔贝特·加拉（伊拉废丘），在别是巴以东约14公里。'
+  reason: '《洞悉圣经》“雅姑珥”；书15:21。OpenBible：只有一个点。'
+  coord_note: '伊拉废丘，是 OpenBible 唯一的认定，《洞悉圣经》认为可能。'
+  checked_on: '2026-11-25'
+  status: pending

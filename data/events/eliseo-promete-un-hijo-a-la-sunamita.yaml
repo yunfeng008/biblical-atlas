@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 917 y c. 905 a.e.c. (tiempo narrativo: antes de que Guehazí se lo contara a Jehoram)'
+  zh:
+    text: '约公元前917至约公元前905年间（叙事时间：基哈西告诉约兰之前）'
 narrative_order:
   series: 2-reyes
   order: 4008
@@ -34,8 +36,21 @@ links:
 - title: 2 Reyes 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/4/
   type: bible
+  zh:
+    title: '列王纪下 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/4/'
 - title: 'Perspicacia: «Sunamita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sunamita/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“书念人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%A6%E5%BF%B5%E4%BA%BA/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '以利沙应许书念妇人得一个儿子'
+  summary: '书念的一位重要妇人接待以利沙，在楼上给他预备了一间房。基哈西提到她没有孩子，丈夫又老了；以利沙向她宣布她要生一个儿子，孩子第二年就出生了。'
+  reason: '他的工作从约公元前917年开始（《洞悉圣经》“以利沙”）。在王下8章，基哈西告诉约兰——约兰作王到约公元前905年（附录A6-A），说他使这个孩子复活。孩子没有档案：不担任角色。'
+  checked_on: '2026-11-25'
+  status: pending

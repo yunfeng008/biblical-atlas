@@ -3,6 +3,8 @@ id: ben-hail
 name: Ben-Hail
 names:
 - name: Ben-Hail
+  zh:
+    name: 本亥珥
 perspicacia: '1200000637'
 summary: Uno de los cinco príncipes que Jehosafat envió en su año tercero, con levitas y sacerdotes, a instruir a la gente
   de Judá, ciudad por ciudad, en la Ley de Jehová.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Ben-háil»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ben-h%C3%A1il/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“本哈尔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%AC%E5%93%88%E5%B0%94/
 relations:
 - type: tie
   person: jehosafat
@@ -24,5 +29,14 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下17:7：约沙法召他的首领们来，本亥珥是其中之一。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 本亥珥
+  reason: 《洞悉圣经》“本亥珥”；代下17:7—9。
+  summary: 约沙法在第三年派去的五个首领之一，和利未人、祭司一起，逐城教导犹大百姓耶和华的律法。
+  checked_on: '2026-11-27'
+  status: pending

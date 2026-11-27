@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1037-1035 a.e.c. (tiempo narrativo: al principio del reinado de Salomón)'
+  zh:
+    text: '约公元前1037–1035年（叙事时间：在所罗门统治初期）'
 narrative_order:
   series: 1-reyes
   order: 2028
@@ -40,5 +42,15 @@ links:
 - title: 1 Reyes 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/2/
   type: bible
+  zh:
+    title: '列王纪上 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/2/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '比拿雅在祭坛旁杀死约押'
+  summary: '约押逃进耶和华的帐幕，抓住祭坛的角。所罗门下令，比拿雅在那里杀了他，把他葬在他旷野的家旁。比拿雅接管军队，撒督接替亚比亚他。'
+  reason: '王上2:28–35；《洞悉圣经》“约押”第2条和“撒督”第1条。没有人说帐幕在哪里（2:28指向代上21:29，基遍）：约押和比拿雅没有被定位；所罗门从耶路撒冷下令。日期：公元前1037年（研究3）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

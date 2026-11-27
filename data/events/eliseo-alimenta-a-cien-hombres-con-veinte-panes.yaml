@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 917 y c. 844 a.e.c. (tiempo narrativo: durante la obra de Eliseo como sucesor de Elías)'
+  zh:
+    text: '约公元前917至约公元前844年间（叙事时间：以利沙接续以利亚工作期间）'
 narrative_order:
   series: 2-reyes
   order: 4042
@@ -34,8 +36,21 @@ links:
 - title: 2 Reyes 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/4/
   type: bible
+  zh:
+    title: '列王纪下 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/4/'
 - title: 'Perspicacia: «Baal-salisá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal-salis%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴力沙利沙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8A%9B%E6%B2%99%E5%88%A9%E6%B2%99/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '以利沙用二十个饼喂饱一百人'
+  summary: '一个从巴力沙利沙来的人给以利沙带来二十个初熟大麦饼和新粮。他的仆人怀疑不够一百个人吃，但正如耶和华所说，大家都吃饱了，还有剩余。'
+  reason: '《洞悉圣经》“以利沙”提醒说，列王纪下不按严格的顺序：这事在他接续以利亚（约公元前917年）到他在以色列王约阿施手下去世（到约公元前844年，附录A6-A）之间。“巴力沙利沙”把它定位在吉甲。'
+  checked_on: '2026-11-25'
+  status: pending

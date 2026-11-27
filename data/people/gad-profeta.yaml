@@ -3,6 +3,8 @@ id: gad-profeta
 name: Gad
 names:
 - name: Gad
+  zh:
+    name: 迦得
 perspicacia: 1200001583#3
 disambiguation: El profeta y visionario de los días de David; no Gad hijo de Jacob ni la tribu que salió de él.
 distinct_from:
@@ -21,9 +23,15 @@ links:
 - title: 'Perspicacia: «Gad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦得”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%BE%97/
 - title: 1 Samuel 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/22/
   type: bible
+  zh:
+    title: 撒母耳记上 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/22/
 relations:
 - type: holds_office
   office: prophet
@@ -36,6 +44,8 @@ relations:
   reason: '1Sa 22:5 lo llama el profeta Gad; Perspicacia «Gad», núm. 3: profeta y visionario del tiempo de David.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 撒上22:5称他为先知迦得；《洞悉圣经》“迦得”第3条：他是大卫时代的先知和异象家。
 - type: holds_office
   office: visionary
   inferred: false
@@ -50,10 +60,22 @@ relations:
     Natán el profeta. Perspicacia «Gad», núm. 3, le da los dos títulos.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 撒下24:11和代上21:9称他为大卫的异象家，代上29:29用这个称呼把他和先见撒母耳、先知拿单区分开来。《洞悉圣经》“迦得”第3条给了他这两个头衔。
 history:
 - date: '2026-10-15'
   change: 'El cargo prophet deja de citar 1 Crónicas 21: ese capítulo solo lo llama hombre de visiones (1Cr 21:9), que es
     el cargo visionary.'
   source: 1-cronicas-21
+  zh:
+    change: prophet 一职不再引用历代志上21章：那章只称他为大卫的异象家（代上21:9），那是 visionary 一职。
 checked_on: '2026-10-15'
 status: verified
+
+zh:
+  disambiguation: 大卫时代的先知和异象家迦得；不是雅各的儿子迦得，也不是从他出来的支派。
+  name: 迦得
+  reason: 《洞悉圣经》“迦得”第3条；撒上22:5。
+  summary: 大卫时代的先知和异象家。大卫躲避扫罗时，他叫大卫回犹大。多年后，他让大卫为人口登记的事选择刑罚，并吩咐他筑一座坛。
+  checked_on: '2026-11-27'
+  status: pending

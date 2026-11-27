@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1843 y 1781 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Jacob huya a Harán)'
+  zh:
+    text: '公元前1843至1781年（叙事时间：亚伯拉罕死后、雅各逃往哈兰之前）'
 narrative_order:
   series: genesis
   order: 26023
@@ -31,5 +33,15 @@ links:
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: '创世记 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华在别是巴向以撒显现'
+  summary: '以撒上到别是巴。当夜耶和华对他说不要害怕，应许要赐福给他；以撒在那里筑了一座坛，支起帐篷，他的仆人挖了一口井。'
+  reason: '《洞悉圣经》“亚比米勒”第2条和“以撒”第13段把这事放在亚伯拉罕死后（公元前1843年）；雅各逃往哈兰是在公元前1781年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

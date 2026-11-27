@@ -3,6 +3,8 @@ id: jehdeya-el-meronotita
 name: Jehdeyá
 names:
 - name: Jehdeyá
+  zh:
+    name: 耶希底亚
 perspicacia: 1200002363#2
 disambiguation: Jehdeyá el meronotita, encargado de los burros de David; no el levita descendiente de Amram.
 summary: Meronotita a cargo de las burras del rey David. Perspicacia cree que el gentilicio lo hace de Meronot, un lugar que
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Jehdeyá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehdey%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶希底亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%B8%8C%E5%BA%95%E4%BA%9A/
 - title: 'Perspicacia: «Meronotita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meronotita/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米仑人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E4%BB%91%E4%BA%BA/
 relations:
 - type: tie
   person: david
@@ -29,7 +37,17 @@ relations:
   reason: '1Cr 27:30, 31: tenía a su cargo los burros; era uno de los que administraban la hacienda del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:30、31：他负责驴，是管理王产业的人之一。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - jehdeya-levita
+
+zh:
+  name: 耶希底亚
+  disambiguation: 米伦诺人耶希底亚，负责大卫的驴；不是暗兰后裔的利未人。
+  summary: 米伦诺人，负责大卫王的母驴。《洞悉圣经》认为，这个族名表明他来自米伦诺，这个地方还没有确切考定。
+  reason: 《洞悉圣经》“耶希底亚”第2条和“米伦诺人”；代上27:30。
+  checked_on: '2026-11-27'
+  status: pending

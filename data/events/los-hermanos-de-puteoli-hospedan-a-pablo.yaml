@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: primavera de 59 e.c.
+  zh:
+    text: '公元59年春天'
   detail:
     season: spring
 narrative_order:
@@ -39,5 +41,14 @@ links:
 - title: Hechos 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/28/
   type: bible
+  zh:
+    title: '使徒行传 28（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/28/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '部丢利的弟兄接待保罗七天'
+  summary: '在马耳他过了三个月后，他们登上另一艘曾在那里过冬的亚历山大船。在叙拉古停留三天，经过利基翁，抵达部丢利，那里的弟兄请他们留下一周。'
+  reason: '徒28:11-14。《洞悉圣经》“意大利”：保罗大概在59年春天于利基翁踏上意大利；《为上帝的王国作彻底的见证》第27章第1-4段说路加和亚里达古也在船上。'
+  checked_on: '2026-11-25'
+  status: pending

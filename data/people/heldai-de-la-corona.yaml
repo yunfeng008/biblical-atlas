@@ -3,8 +3,13 @@ id: heldai-de-la-corona
 name: Heldái
 names:
 - name: Heldái
+  zh:
+    name: 希勒代
 - name: Hélem
   note: Zac 6:14 lo llama así. Perspicacia «Heldai» y «Hélem», núm. 2 de cada una, lo dan como el mismo hombre.
+  zh:
+    name: 希连
+    note: 亚6:14这样称呼他。《洞悉圣经》“希勒代”和“希连”第2条都认为他是同一个人。
 perspicacia: 1200001967#2
 disambiguation: El que llegó de Babilonia con plata y oro para la corona de Josué; no el descendiente de Otniel que dirigía
   el duodécimo turno mensual de David.
@@ -16,6 +21,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 519 y 518 a.e.c. (tiempo narrativo: tras las visiones del 24 de sebat de 519)'
+  zh:
+    text: 公元前519至518年之间（叙事时间：公元前519年细罢特月二十四日的异象之后）
 summary: Judío que llegó de Babilonia con Tobiya y Jedayá trayendo lo que habían dado los desterrados. Con esa plata y ese
   oro Zacarías hizo la corona del sumo sacerdote Josué. Zac 6:14 lo llama Hélem.
 reason: Perspicacia «Heldai», núm. 2, y «Hélem», núm. 2; Zac 6:10, 11, 14. La Atalaya de octubre de 2017 dice que los tres
@@ -29,12 +36,21 @@ links:
 - title: 'Perspicacia: «Heldai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Heldai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希玳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E7%8E%B3/
 - title: 'Perspicacia: «Hélem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/H%C3%A9lem/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希连”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E8%BF%9E/
 - title: Zacarías 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Zacar%C3%ADas/6/
   type: bible
+  zh:
+    title: 撒迦利亚书 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/6/
 relations:
 - type: lived_in
   place: babilonia
@@ -46,8 +62,18 @@ relations:
     los que regresaron de allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 亚6:10：他带着被掳百姓所献的东西从巴比伦来。《洞悉圣经》“希勒代”第2条把他算在从那里回来的人之中。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - helem-de-aser
 - heldai-el-netofatita
+
+zh:
+  disambiguation: 从巴比伦带着金银来为约书亚做冠冕的人；不是俄陀聂的后裔、大卫第十二月班次的首领。
+  name: 希勒代
+  reason: 《洞悉圣经》“希勒代”第2条和“希连”第2条；亚6:10、11、14。《守望台》2017年10月刊说，三人刚从巴比伦回来。
+  summary: 犹大人，和多比雅、耶大雅一起从巴比伦来，带来了被掳者所献的东西。撒迦利亚用这些金银做了大祭司约书亚的冠冕。亚6:14称他为希连。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 978 y c. 976 a.e.c. (tiempo narrativo: tras la guerra con Abías de Judá y poco antes de morir Jeroboán, cerca de 977)'
+  zh:
+    text: '公元前978–约公元前976年之间（叙事时间：在与犹大的亚比雅交战之后、耶罗波安去世前不久，约在977年）'
 narrative_order:
   series: 1-reyes
   order: 14017
@@ -35,13 +37,29 @@ links:
 - title: 1 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/14/
   type: bible
+  zh:
+    title: '列王纪上 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/14/'
 - title: 'Perspicacia: «Abías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ab%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚比雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E9%9B%85/'
 search: Abías hijo de Jeroboán muere
 history:
 - date: '2026-10-14'
   change: Empieza en 978 y no en 980, como la consulta a Ahíya, cuya fecha lleva.
   source: it-jeroboan
+  zh:
+    change: '开始年份是978年，不是980年，和求问亚希雅那件事一样，采用它的日期。'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶罗波安的儿子亚比雅去世'
+  summary: '母亲一踏进得撒家里的门槛，孩子就死了，正如亚希雅所说。全以色列都为他哀哭，把他埋葬了；耶罗波安家里再没有别人能得埋葬。'
+  reason: '王上14:12、13、17、18和《洞悉圣经》“亚比雅”第6条。发生在求问亚希雅的同一天，采用它的日期。'
+  search: '亚比雅 耶罗波安的儿子 去世'
+  checked_on: '2026-11-25'
+  status: pending

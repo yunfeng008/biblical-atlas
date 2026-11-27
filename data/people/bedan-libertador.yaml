@@ -3,6 +3,8 @@ id: bedan-libertador
 name: Bedán
 names:
 - name: Bedán
+  zh:
+    name: 比但
 perspicacia: 1200000600#1
 disambiguation: El libertador que Samuel nombra en 1Sa 12:11 (Perspicacia, núm. 1); no el descendiente de Manasés (núm. 2).
 summary: Libertador de Israel que Samuel nombra junto a Jerubaal, Jefté y él mismo. No sale en ningún otro pasaje ni fuera
@@ -18,10 +20,26 @@ links:
 - title: 'Perspicacia: «Bedán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bed%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比但”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E4%BD%86/
 - title: 1 Samuel 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/12/
   type: bible
+  zh:
+    title: 撒母耳记上 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/12/
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - bedan-hijo-de-ulam
+
+zh:
+  disambiguation: 撒母耳在撒上12:11提到的拯救者（《洞悉圣经》第1条）；不是玛拿西的后代（第2条）。
+  name: 比但
+  not_claimed:
+  - 比但肯定就是巴拉：jw.org 只说有可能。
+  reason: 《洞悉圣经》“比但”第1条和“巴拉”；撒上12:11。有人认为他是士师押顿。
+  summary: 撒母耳和耶路巴力、耶弗他以及他自己一起提到的以色列拯救者。其他经文和圣经以外都没有提到他。他可能是巴拉，七十士译本和别西大译本就是这样读的。
+  checked_on: '2026-11-27'
+  status: pending

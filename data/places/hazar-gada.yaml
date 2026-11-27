@@ -3,6 +3,8 @@ id: hazar-gada
 name: Hazar-Gadá
 names:
 - name: Hazar-Gadá
+  zh:
+    name: '哈萨迦大'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,9 @@ candidates:
   reason: El texto la cuenta entre las ciudades del sur de Judá; OpenBible da este radio alrededor de Beer-Seba.
   coord_source: openbible:a7672d8
   coord_url: https://www.openbible.info/geo/ancient/a7672d8/hazar-gaddah
+  zh:
+    name: '在别是巴不到50公里处'
+    reason: '经文把它列在犹大南部的城市当中；OpenBible 以别是巴为中心给出这个半径。'
 summary: Ciudad del sur de Judá cuyo nombre significa «poblado de Gadá». No se sabe dónde estaba.
 reason: Perspicacia «Hazar-gadá»; Jos 15:27. OpenBible solo la pone a menos de 50 km de Beer-Seba.
 sources:
@@ -34,5 +39,14 @@ links:
 - title: 'Perspicacia: «Hazar-gadá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hazar-gad%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈萨迦大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%90%A8%E8%BF%A6%E5%A4%A7/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈萨迦大'
+  summary: '犹大南部的一座城，名字的意思是“迦大村”。不知道它在哪里。'
+  reason: '《洞悉圣经》“哈萨迦大”；书15:27。OpenBible 只把它放在别是巴不到50公里处。'
+  checked_on: '2026-11-25'
+  status: pending

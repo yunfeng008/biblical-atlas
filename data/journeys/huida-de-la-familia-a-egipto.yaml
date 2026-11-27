@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: entre 1 a.e.c. y 1 e.c.
+  zh:
+    text: '公元前1年到公元1年之间'
 narrative_order:
   series: jose-esposo-de-maria
   order: 2
@@ -41,6 +43,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 1 a.e.c. y 1 e.c.
+    zh:
+      text: '公元前1年到公元1年之间'
   note: Salen de noche. La nota de Mt 2:13 dice que podían ir hacia el suroeste sin cruzar Jerusalén.
   reason: 'Mt 2:13, 14 sigue a la visita de los astrólogos en Belén: José se levanta de noche y se lleva al niño y a su madre.
     Fecha del suceso huida-a-egipto.'
@@ -49,6 +53,9 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们夜里出发。太2:13的注释说他们可以往西南走，不必经过耶路撒冷。'
+    reason: '太2:13、14紧接占星者在伯利恒来访：约瑟夜里起来，带着孩子和他的母亲走了。日期见“逃往埃及”事件。'
 - order: 2
   place: egipto
   reference: Mt 2:14, 15
@@ -60,6 +67,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 1 a.e.c. y 1 e.c.
+    zh:
+      text: '公元前1年到公元1年之间'
   note: La nota de Mt 2:14 cuenta al menos 120 km desde Belén.
   reason: Mt 2:14, 15 los lleva a Egipto y los deja allí hasta la muerte de Herodes. Fecha de los sucesos huida-a-egipto y
     matanza-de-los-ninos-de-belen.
@@ -69,3 +78,12 @@ stops:
   - jy-cap-8
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '太2:14的注释说从伯利恒出发至少120公里。'
+    reason: '太2:14、15带他们到埃及，留在那里直到希律死了。日期见“逃往埃及”和“伯利恒的婴孩被杀”事件。'
+zh:
+  name: '逃往埃及'
+  summary: '一位天使在梦中告诉约瑟，希律要找孩子杀他。当天夜里，约瑟带着耶稣和马利亚从伯利恒出发去埃及，留在那里直到王死了。'
+  reason: '太2:13-15给出出发地和目的地。日期见“逃往埃及”和“伯利恒的婴孩被杀”事件，依据表A7-A。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: telem
 name: Télem
 names:
 - name: Télem
+  zh:
+    name: '提连'
 - name: Telaim
   note: 1Sa 15:4. Perspicacia «Telaim» cree que es el mismo lugar que Télem.
+  zh:
+    name: '提拉因'
+    note: '撒上15:4。《洞悉圣经》“特拉因”认为它和提连是同一个地方。'
 type: city
 lat: null
 lon: null
@@ -27,6 +32,10 @@ candidates:
     Edom. No nombra ningún sitio.
   note: Centro nuestro en el punto de la ficha negueb. Radio nuestro.
   coord_source: calculation
+  zh:
+    name: '在犹大南部'
+    reason: '《洞悉圣经》“特伦”第2条把它放在犹大南部，书15:21、24把它列在最南边的城镇里，朝向以东。没有提到任何遗址。'
+    note: '中心是我们定的，在尼革夫条目的点。半径是我们定的。'
 coord_note: 'Sin punto: Perspicacia no la sitúa; solo dice que era del sur de Judá.'
 summary: Ciudad del sur de Judá. Al parecer es la Telaim de 1Sa 15:4, donde Saúl contó a su ejército antes de atacar a los
   amalequitas.
@@ -41,9 +50,15 @@ links:
 - title: 'Perspicacia: «Télem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/T%C3%A9lem/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“特伦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E4%BC%A6/'
 - title: 'Perspicacia: «Telaim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Telaim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“特拉因”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E6%8B%89%E5%9B%A0/'
 checked_on: '2026-10-02'
 status: verified
 history:
@@ -51,10 +66,23 @@ history:
   change: 'Telaim pasa a nombres: Perspicacia «Telaim» la da, al parecer, por Télem, y OpenBible pone 1Sa 15:4 en la misma
     ficha.'
   source: 1-samuel-15
+  zh:
+    change: '提拉因移到别名：《洞悉圣经》“特拉因”看来把它当作提连，OpenBible 把撒上15:4放在同一个条目。'
 - date: '2026-09-29'
   change: La razón añade el artículo «Telaim» y 1Sa 15:4.
   source: 1-samuel-15
+  zh:
+    change: '理由补充了“特拉因”文章和撒上15:4。'
 - date: '2026-10-02'
   change: 'Pierde el punto de OpenBible (31.142053, 34.91217): jw.org no nombra ese sitio. Queda como candidato lo que sí
     dicen el texto y jw.org.'
   source: it-telem
+  zh:
+    change: '失去了 OpenBible 的点（31.142053, 34.91217）：jw.org没有提到那个地方。剩下的可能地点是经文和 jw.org确实提到的。'
+zh:
+  name: '提连'
+  summary: '犹大南部的一座城。看来就是撒上15:4的提拉因，扫罗在那里数点军队，然后攻打亚玛力人。'
+  reason: '《洞悉圣经》“特伦”第2条和“特拉因”；书15:24；撒上15:4。OpenBible：只取这个点。'
+  coord_note: '没有点：《洞悉圣经》没有给它定位；只说它在犹大南部。'
+  checked_on: '2026-11-25'
+  status: pending

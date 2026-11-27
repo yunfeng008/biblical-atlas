@@ -3,6 +3,8 @@ id: abiram-hijo-de-hiel
 name: Abiram
 names:
 - name: Abiram
+  zh:
+    name: 亚比兰
 perspicacia: 1200000048#2
 disambiguation: El hijo mayor de Hiel; no Abiram hijo de Eliab, el rebelde del desierto.
 distinct_from:
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Abiram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abiram/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E5%85%B0/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 relations:
 - type: kin
   person: hiel
@@ -31,6 +39,8 @@ relations:
   reason: '1Re 16:34: Abiram era el hijo mayor de Hiel.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:34：亚比兰是希伊勒的长子。
 - type: kin
   person: segub-hijo-de-hiel
   word: brother
@@ -40,5 +50,15 @@ relations:
   reason: '1Re 16:34: Abiram era el mayor y Segub el menor de los hijos de Hiel.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:34：亚比兰是长子，西割是希伊勒众子中最小的。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 希伊勒的长子；不是以利押的儿子、旷野的叛乱者亚比兰。
+  name: 亚比兰
+  reason: 《洞悉圣经》“亚比兰”第2条；王上16:34。
+  summary: 伯特利人希伊勒的长子。他死于父亲立耶利哥城根基的时候，正如约书亚的誓言所预告的。
+  checked_on: '2026-11-27'
+  status: pending

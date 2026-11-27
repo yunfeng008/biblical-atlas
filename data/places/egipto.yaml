@@ -3,10 +3,18 @@ id: egipto
 name: Egipto
 names:
 - name: Egipto
+  zh:
+    name: '埃及'
 - name: Mizraim
   note: Nombre hebreo habitual, por el hijo de Cam (Génesis 10:6).
+  zh:
+    name: '麦西'
+    note: '惯用的希伯来语名字，因含的儿子麦西而得名（创10:6）。'
 - name: Tierra de Cam
   note: Nombre que le dan los Salmos (Sl 105:23, 27), porque Cam era el padre de Mizraim.
+  zh:
+    name: '含地'
+    note: '诗篇这样称呼它（诗105:23、27），因为含是麦西的父亲。'
 type: country
 lat: 30.129444
 lon: 31.3075
@@ -95,6 +103,17 @@ links:
 - title: 'Perspicacia: «Egipto, egipcio»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Egipto-egipcio/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“埃及，埃及人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%83%E5%8F%8A%E5%9F%83%E5%8F%8A%E4%BA%BA/'
 search: Egipto
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '埃及'
+  summary: '尼罗河河谷和三角洲的国家，是圣经中的第一个世界强权。以色列人住在那里，直到出埃及；后来亚述、巴比伦、波斯、希腊和罗马先后统治它。'
+  reason: '《洞悉圣经》“埃及，埃及人”：麦西这个名字、尼罗河的地理和它直到公元前30年成为罗马行省的历史。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '该国的代表点。'
+  search: '埃及'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: joiaquim
 name: Joiaquim
 names:
 - name: Joiaquim
+  zh:
+    name: 约雅金
 perspicacia: '1200002493'
 summary: Sumo sacerdote después del destierro, hijo y sucesor de Jesúa y padre de Eliasib. En sus días sirvieron los jefes
   de casas de sacerdotes y de levitas que da Ne 12.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Joiaquim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joiaquim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约雅金”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E9%9B%85%E9%87%91/
 relations:
 - type: kin
   person: josue-sumo-sacerdote
@@ -25,6 +30,8 @@ relations:
   reason: 'Ne 12:10, 26: Jesúa fue padre de Joiaquim.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:10、26：耶书亚生了约雅金。
 - type: succeeds
   person: josue-sumo-sacerdote
   office: high_priest
@@ -35,5 +42,14 @@ relations:
   reason: 'Perspicacia «Joiaquim»: hijo y sucesor del sumo sacerdote Jesúa; Ne 12:10, 26.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约雅金”：他是大祭司耶书亚的儿子和继承人；尼12:10、26。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约雅金
+  summary: 被掳归回后的大祭司，耶书亚的儿子和继承人，以利亚实的父亲。他在任的时候，尼12章所列的祭司和利未人各家首领都在供职。
+  reason: 《洞悉圣经》“约雅金”；尼12:10、12、26。
+  checked_on: '2026-11-27'
+  status: pending

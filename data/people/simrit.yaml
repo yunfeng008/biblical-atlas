@@ -3,6 +3,8 @@ id: simrit
 name: Simrit
 names:
 - name: Simrit
+  zh:
+    name: 示米利
 perspicacia: '1200004053'
 summary: Moabita, madre de Jehozabad, uno de los dos siervos que mataron al rey Jehoás de Judá. Perspicacia recoge que Somer,
   el nombre que da 2 Reyes, quizá fuera su padre.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Simrit»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Simrit/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示米利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%B1%B3%E5%88%A9/
 relations:
 - type: born_in
   place: moab
@@ -25,5 +30,14 @@ relations:
   reason: 2Cr 24:26 la llama Simrit la moabita; el gentilicio de un pueblo extranjero da su origen.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下24:26称她为摩押女子示米利；外邦民族的称呼表明她的出身。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 示米利
+  reason: 《洞悉圣经》“示米利”和“朔默”第2条；代下24:26。
+  summary: 摩押女子，约萨拔的母亲，约萨拔是杀害犹大王约阿施的两个臣仆之一。《洞悉圣经》提到，王下所说的朔默可能是她的父亲。
+  checked_on: '2026-11-27'
+  status: pending

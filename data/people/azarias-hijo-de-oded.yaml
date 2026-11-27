@@ -3,6 +3,8 @@ id: azarias-hijo-de-oded
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#6
 date:
   from: -962
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 963 a.e.c.
+  zh:
+    text: 公元前963年
 disambiguation: El profeta hijo de Oded que habló al rey Asá en 963 a.e.c.; no el rey Azarías (Uzías), ni los sacerdotes,
   príncipes o levitas que llevan el mismo nombre.
 distinct_from:
@@ -52,6 +56,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: kin
   person: oded-padre-de-azarias
@@ -63,6 +70,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下15:1称他为俄德的儿子亚撒利雅。
 - type: holds_office
   office: prophet
   inferred: true
@@ -73,5 +82,15 @@ relations:
     profeta.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下15:1—8：神的灵降在他身上，他传达信息；《洞悉圣经》“亚撒利雅”第6条称他为先知。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 俄德的儿子、先知亚撒利雅，于公元前963年对亚撒王说话；不是亚撒利雅王（乌西雅），也不是同名的祭司、首领或利未人。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第6条，定他的事迹在公元前963年；代下15:1—8。
+  summary: 先知，神的灵降在他身上。他出来迎接亚撒，应许说只要犹大寻求耶和华，耶和华就与犹大同在；王受到鼓舞，清除国内的偶像。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: abiatar
 name: Abiatar
 names:
 - name: Abiatar
+  zh:
+    name: 亚比亚他
 perspicacia: '1200000030'
 summary: Sacerdote de la línea de Elí, hijo del sumo sacerdote Ahimélec. Fue el único que escapó de la matanza de Nob, siguió
   a David durante su huida y en su reinado fue sumo sacerdote. Salomón lo desterró a Anatot.
@@ -32,9 +34,15 @@ links:
 - title: 'Perspicacia: «Abiatar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abiatar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比亚他”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E4%BA%9A%E4%BB%96/
 - title: Marcos 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/marcos/2/
   type: bible
+  zh:
+    title: 马可福音 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%8F%AF%E7%A6%8F%E9%9F%B3/2/
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -50,6 +58,8 @@ relations:
   reason: 1Sa 22:20 lo llama hijo de Ahimélec hijo de Ahitub, y 1Sa 23:6, hijo de Ahimélec.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上22:20称他为亚希米勒的儿子、亚希突的孙子，撒上23:6称他为亚希米勒的儿子。
 - type: accompanies
   person: david
   word: companion
@@ -64,6 +74,8 @@ relations:
     sirvió de sacerdote mientras estuvo proscrito.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 撒上22:23：大卫接纳并保护他；撒上23:6、9，他把以弗得带给大卫。《洞悉圣经》“亚比亚他”：大卫被通缉期间，他一直跟着大卫，作他的祭司。
 - type: lived_in
   place: nob
   inferred: true
@@ -74,6 +86,8 @@ relations:
     20).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚比亚他”第2段：扫罗下令杀他父亲和其他祭司时（撒上22:11、20），他住在挪伯。
 - type: holds_office
   office: priest
   inferred: false
@@ -93,6 +107,8 @@ relations:
   reason: 1Sa 23:9 y 30:7 lo llaman el sacerdote Abiatar; David le pide el efod para consultar a Jehová.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上23:9和30:7称他为祭司亚比亚他；大卫请他拿以弗得来求问耶和华。
 - type: lived_in
   place: anatot
   inferred: false
@@ -102,6 +118,8 @@ relations:
   reason: '1Re 2:26: Salomón lo manda a sus campos de Anatot.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上2:26：所罗门打发他回亚拿突的田地去。
 - type: holds_office
   office: high_priest
   inferred: true
@@ -112,6 +130,8 @@ relations:
     (1Re 2:27).'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚比亚他”第1、4段：他是大卫在位期间唯一的大祭司；所罗门把他革出祭司职分（王上2:27）。
 - type: kin
   person: eli
   word: ancestor
@@ -123,3 +143,14 @@ relations:
     (1Re 2:27).
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚比亚他”第1段说他属以利一脉；他的革职应验了针对以利家所说的话（王上2:27）。
+
+zh:
+  name: 亚比亚他
+  not_claimed:
+  - 大卫吃陈设饼时亚比亚他是否已经是大祭司：按可2:26的学习注释，当时是大祭司的是他的父亲亚希米勒。
+  reason: 《洞悉圣经》“亚比亚他”第1至4、8、10段。耶稣在可2:26提到他；学习注释称他为祭司长，因为当时的大祭司还是他的父亲。
+  summary: 以利一脉的祭司，大祭司亚希米勒的儿子。他是挪伯大屠杀中唯一的幸存者，在大卫逃亡期间跟随他，大卫作王后他任大祭司。所罗门把他放逐到亚拿突。
+  checked_on: '2026-11-27'
+  status: pending

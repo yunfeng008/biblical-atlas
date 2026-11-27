@@ -3,6 +3,8 @@ id: uziel-levita-de-ezequias
 name: Uziel
 names:
 - name: Uziel
+  zh:
+    name: 乌薛
 perspicacia: 1200004536#4
 summary: Levita descendiente de Jedutún que ayudó a eliminar lo impuro que se halló en el templo al comenzar el reinado de
   Ezequías.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Uziel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uziel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%96%9B/
 disambiguation: El descendiente de Jedutún de los días de Ezequías (Perspicacia «Uziel», núm. 4); no Uziel hijo de Cohat,
   ni el hijo de Hemán, ni los demás Uziel.
 distinct_from:
@@ -33,5 +38,15 @@ relations:
   reason: 2Cr 29:14 lo cuenta entre los hijos de Jedutún; Perspicacia «Uziel», núm. 4, lo llama su descendiente.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下29:14把他列在耶杜顿的儿子们当中；《洞悉圣经》“乌薛”第4条称他为耶杜顿的后代。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 希西家时代耶杜顿的后代乌薛（《洞悉圣经》“乌薛”第4条），不是哥辖的儿子乌薛、希幔的儿子乌薛，也不是其他乌薛。
+  name: 乌薛
+  reason: 《洞悉圣经》“乌薛”第4条；代下29:14、16。
+  summary: 耶杜顿后代的利未人，希西家统治开始时帮助清除圣殿里发现的不洁之物。
+  checked_on: '2026-11-27'
+  status: pending

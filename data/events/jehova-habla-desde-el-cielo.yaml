@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 10
+  zh:
+    text: '公元33年尼散月10日'
 places:
 - jerusalen
 people:
@@ -38,3 +40,11 @@ narrative_order:
 search: Jehová habla desde el cielo
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '耶和华从天上说话；许多人不信'
+  summary: '一些希腊人想见耶稣。耶稣用麦粒的例子预告自己的死，天上有声音回应他。即便如此，许多人还是不信，正如以赛亚所预言的。'
+  reason: '附录A7-G的表格给出了日期和地点。约12:20-50；附录B12-A把天上的声音定在尼散月10日。'
+  search: '耶和华从天上说话'
+  checked_on: '2026-11-25'
+  status: pending

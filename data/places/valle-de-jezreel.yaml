@@ -3,18 +3,32 @@ id: valle-de-jezreel
 name: Valle de Jezreel
 names:
 - name: Valle de Jezreel
+  zh:
+    name: '耶斯列谷'
 - name: Llanura baja de Jezreel
   note: Otra lectura que da la nota de Os 1:5.
+  zh:
+    name: '耶斯列平原'
+    note: '何1:5注释给的另一种读法。'
 parts:
 - name: Llanura de Esdrelón
   note: Forma griega del nombre Jezreel. Perspicacia la reserva para la llanura baja al oeste de la ciudad de Jezreel, la
     parte occidental del valle; Zac 12:11 llama a ese mismo tramo llanura de Meguidó.
+  zh:
+    name: '以斯德伦平原'
+    note: '耶斯列这个名字的希腊语形式。《洞悉圣经》把它专指耶斯列城以西的低洼平原，就是山谷的西段；亚12:11把同一段叫做米吉多平原。'
 - name: Manantial de Jezreel
   note: Fuente junto a la que acampó Israel antes de la batalla contra los filisteos (1Sa 29:1). Perspicacia duda entre ʽAin
     Jalud y ʽAin el-Meiyiteh.
+  zh:
+    name: '耶斯列泉'
+    note: '以色列人在和非利士人打仗之前安营的泉水（撒上29:1）。《洞悉圣经》在因哈鲁德泉和因梅耶特泉之间拿不准。'
 - name: Llanura de Meguidó
   note: Así llama Zac 12:11 a esta llanura; Perspicacia «Meguidó», párr. 2, la da por la parte occidental del valle, la llanura
     de Esdrelón (también 2Cr 35:22).
+  zh:
+    name: '米吉多平原'
+    note: '亚12:11这样称呼这片平原；《洞悉圣经》“米吉多”第2段说它是山谷的西段，就是以斯德伦平原（代下35:22也这样说）。'
 type: valley
 lat: 32.596389
 lon: 35.241944
@@ -41,20 +55,40 @@ links:
 - title: 'Perspicacia: «Jezreel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jezreel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶斯列”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%96%AF%E5%88%97/'
 - title: Oseas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/1/
   type: bible
+  zh:
+    title: '何西阿书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/1/'
 - title: Josué 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/17/
   type: bible
+  zh:
+    title: '约书亚记 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/17/'
 history:
 - date: '2026-09-29'
   change: El resumen no nombraba la derrota de Madián ante Gedeón, que Perspicacia «Jezreel», núm. 5, sitúa en este valle
     (Jue 6:33; 7:12-22).
   source: jueces-6
+  zh:
+    change: '摘要原来没有提到基甸打败米甸人，《洞悉圣经》“耶斯列”第5条把这场仗放在这片山谷（士6:33；7:12-22）。'
 - date: '2026-09-29'
   change: La razón repetía la cita de Perspicacia y la nota de OpenBible, restos de juntar dos lecturas. Queda una sola, con
     Jue 6:33 y 7:12-22.
   source: jueces-6
+  zh:
+    change: '理由原来重复引用《洞悉圣经》和 OpenBible 的注释，是两次阅读合在一起留下的。只留一次，带士6:33和7:12-22。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '耶斯列谷'
+  summary: '从耶斯列城往伯善去的平原；广义上说，从迦密山到约旦河。基甸打败的米甸人在那里安营，何西阿预言以色列的弓要在那里折断。'
+  reason: '《洞悉圣经》“耶斯列”第5条第1、2段和第4条第6段；书17:16；士6:33；7:12-22；何1:5。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 给这片山谷的代表点。'
+  checked_on: '2026-11-25'
+  status: pending

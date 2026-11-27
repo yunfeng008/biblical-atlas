@@ -3,6 +3,8 @@ id: elcana-padre-de-amasai
 name: Elcaná
 names:
 - name: Elcaná
+  zh:
+    name: 以利加拿
 perspicacia: 1200001326#2
 disambiguation: Elcaná padre de Amasái (1Cr 6:25, 36); no es ninguno de los otros Elcaná que numera Perspicacia «Elqaná».
 distinct_from:
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Elqaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elqan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利加拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E5%8A%A0%E6%8B%BF/
 relations:
 - type: kin
   person: joel-hijo-de-azarias
@@ -34,5 +39,15 @@ relations:
   reason: '1Cr 6:36: Elcaná, «hijo de Joel»; Perspicacia «Elqaná», núm. 2, dice que quizá era hijo suyo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:36：以利加拿是“约珥的儿子”；《洞悉圣经》“以利加拿”第2条说他可能就是约珥的儿子。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 亚玛赛的父亲以利加拿（代上6:25、36）；不是《洞悉圣经》“以利加拿”条下编号的其他以利加拿。
+  name: 以利加拿
+  reason: 《洞悉圣经》“以利加拿”第2条；代上6:25、36。
+  summary: 哥辖家族的利未人，亚玛赛和亚希摩的父亲，在撒母耳的家谱中。《洞悉圣经》认为他可能就是约珥的儿子。
+  checked_on: '2026-11-27'
+  status: pending

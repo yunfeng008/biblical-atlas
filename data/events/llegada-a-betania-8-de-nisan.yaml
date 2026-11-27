@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 8
+  zh:
+    text: '公元33年尼散月8日'
 places:
 - betania
 people:
@@ -33,3 +35,11 @@ narrative_order:
 search: Llega a Betania
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '逾越节前六天来到伯大尼'
+  summary: '耶稣在尼散月8日开始的那个黄昏来到伯大尼，那天是安息日，离逾越节还有六天。'
+  reason: '附录A7-G的表格给出了日期和地点。约12:1的学习注释和附录B12-A说明那天是安息日。'
+  search: '来到伯大尼'
+  checked_on: '2026-11-25'
+  status: pending

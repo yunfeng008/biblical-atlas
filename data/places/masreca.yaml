@@ -3,8 +3,13 @@ id: masreca
 name: Masrecá
 names:
 - name: Masrecá
+  zh:
+    name: 玛士利加
 - name: Masreqá
   note: Grafía de Perspicacia.
+  zh:
+    name: 玛士利加
+    note: 《洞悉圣经》的拼法。
 type: city
 lat: null
 lon: null
@@ -25,6 +30,9 @@ candidates:
   reason: Perspicacia «Masreqá» dice que el nombre quizá se conserva en ese monte. Punto de OpenBible.
   coord_source: openbible:a57e0a0
   coord_url: https://www.openbible.info/geo/ancient/a57e0a0/masrekah
+  zh:
+    name: 在杰贝勒·穆什拉克旁边
+    reason: 《洞悉圣经》“玛士利加”说，这个名字可能保留在这座山里。OpenBible 的点。
 summary: Lugar de Edom de donde era el rey Samlá. Su nombre quizá sigue en el Jebel el-Mushraq, al SO de Maan; Eusebio lo
   ponía más al norte.
 reason: Perspicacia «Masreqá»; Gé 36:36.
@@ -37,8 +45,20 @@ links:
 - title: 'Perspicacia: «Masreqá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Masreq%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛士利加”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%A3%AB%E5%88%A9%E5%8A%A0/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: 玛士利加
+  reason: 《洞悉圣经》“玛士利加”；创36:36。
+  summary: 以东的一个地方，萨姆拉王就是那里的人。它的名字可能还留在杰贝勒·穆什拉克，在马安西南；优西比乌把它放得更靠北。
+  checked_on: '2026-11-25'
+  status: pending

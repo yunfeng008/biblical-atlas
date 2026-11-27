@@ -3,6 +3,8 @@ id: eleazar-hijo-de-aaron
 name: Eleazar
 names:
 - name: Eleazar
+  zh:
+    name: 以利亚撒
 perspicacia: 1200001287#1
 disambiguation: Hijo de Aarón y sumo sacerdote tras él; no el Eleazar de la genealogía de Jesús ni los otros que numera Perspicacia.
 distinct_from:
@@ -47,9 +49,15 @@ links:
 - title: 'Perspicacia: «Eleazar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eleazar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利亚撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A%E6%92%92/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: aaron
@@ -74,6 +82,8 @@ relations:
   reason: 'Éx 6:23: hijo de Aarón y Eliseba.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 出6:23：亚伦和以利沙巴的儿子。
 - type: kin
   person: eliseba
   word: mother
@@ -84,6 +94,8 @@ relations:
   reason: 'Éx 6:23: Eliseba se los dio a Aarón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:23：以利沙巴给亚伦生了他们。
 - type: kin
   person: putiel
   word: father_in_law
@@ -94,6 +106,8 @@ relations:
   reason: 'Éx 6:25: su esposa era hija de Putiel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:25：他的妻子是普铁的女儿。
 - type: lived_in
   place: egipto
   inferred: true
@@ -104,6 +118,8 @@ relations:
     de Aarón en la genealogía que el relato da en Egipto.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以利亚撒”第1条：出埃及时他已二十多岁。出6:23、25在埃及那段家谱中把他列在亚伦的儿子当中。
 - type: kin
   person: itamar
   word: brother
@@ -115,6 +131,8 @@ relations:
   reason: Le 10:6, 12 y 16 nombran juntos a Eleazar e Itamar como los dos hijos vivos de Aarón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 利10:6、12、16把以利亚撒和以他玛并列为亚伦还活着的两个儿子。
 - type: lived_in
   place: desierto-de-sinai
   date:
@@ -125,6 +143,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1513-1512 a.e.c.
+    zh:
+      text: 公元前1513-1512年
   inferred: false
   sources:
   - numeros-3
@@ -134,6 +154,8 @@ relations:
     a.e.c. (Perspicacia «Sinaí»).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民3:14、38：亚伦的儿子们在会幕东边、西奈旷野扎营，以色列人在公元前1512年离开那里（《洞悉圣经》“西奈”）。
 - type: succeeds
   person: aaron
   office: high_priest
@@ -145,6 +167,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1474 a.e.c.
+    zh:
+      text: 公元前1474年
   inferred: false
   sources:
   - numeros-20
@@ -155,6 +179,8 @@ relations:
     sumo sacerdote.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 民20:25-28：摩西在亚伦死前把亚伦的衣服给以利亚撒穿上；《洞悉圣经》“以利亚撒”第1条说他就是这样接任大祭司。
 - type: holds_office
   office: priest
   inferred: false
@@ -164,15 +190,31 @@ relations:
   reason: '1Cr 24:2: muertos Nadab y Abihú, Eleazar e Itamar siguieron sirviendo como sacerdotes.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:2：拿答和亚比户死后，以利亚撒和以他玛继续做祭司。
 history:
 - date: '2026-09-29'
   change: El resumen añade que fue el jefe principal de los levitas en el desierto (Nú 3:32; Perspicacia «Eleazar», núm. 1).
   source: numeros-3
+  zh:
+    change: 摘要加上：他在旷野做利未人的首领（民3:32；《洞悉圣经》“以利亚撒”第1条）。
 - date: '2026-09-29'
   change: La razón cita Nú 3:32, de donde sale su cargo al frente de los levitas.
   source: numeros-3
+  zh:
+    change: 理由引用民3:32，他在利未人中的首领职位就出自这里。
 - date: '2026-09-29'
   change: El resumen añade su muerte y su entierro en la colina de Finehás, en las montañas de Efraín (Jos 24:33).
   source: josue-24
+  zh:
+    change: 摘要加上他的死和埋葬地点：非尼哈山，在以法莲山区（书24:33）。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 亚伦的儿子，接任他的大祭司；不是耶稣家谱里的以利亚撒，也不是《洞悉圣经》编号的其他以利亚撒。
+  name: 以利亚撒
+  reason: 《洞悉圣经》“以利亚撒”第1条；出6:23、25；28:1；民3:32。
+  summary: 亚伦和以利沙巴的第三个儿子，在旷野做利未人的首领。他娶了普铁的女儿为妻，她是非尼哈的母亲；他接任亚伦做大祭司。葬在以法莲的非尼哈山。
+  checked_on: '2026-11-27'
+  status: pending

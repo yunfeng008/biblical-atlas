@@ -41,21 +41,33 @@ links:
 - title: 'Perspicacia: «Natán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%8D%95/
 - title: 1 Reyes 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/1/
   type: bible
+  zh:
+    title: 列王纪上 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/1/
 search: Salomón ungido rey
 history:
 - date: '2026-09-30'
   change: La unción fue en el manantial de Guihon, fuera de la ciudad (1Re 1:33, 38, 45); Jerusalén pasa a segundo lugar,
     adonde sube la comitiva.
   source: 1-reyes-1
+  zh:
+    change: 膏立是在基训泉旁，在城外（王上1:33、38、45）；耶路撒冷退居第二位，是随行队伍上去的地方。
 - date: '2026-09-30'
   change: 'El resumen dice dónde fue la unción, Guihon, y quién estaba: Sadoc, Natán, Benaya y la guardia (1Re 1:38-40).'
   source: 1-reyes-1
+  zh:
+    change: 摘要写明膏立地点基训和在场的人：撒督、拿单、比拿雅和卫兵（王上1:38-40）。
 - date: '2026-09-30'
   change: La razón cita los versículos y el artículo de Perspicacia que sitúa la unción en Guihon.
   source: 1-reyes-1
+  zh:
+    change: 原因中引用经文和把膏立地点定在基训的《洞悉圣经》条目。
 present:
 - salomon
 - sadoc-hijo-de-ahitub
@@ -66,3 +78,11 @@ narrative_order:
   order: 1032
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 所罗门继承大卫作王
+  summary: 亚多尼雅企图夺取王位时，大卫命人膏立所罗门。在基训泉旁，撒督在拿单、比拿雅和卫兵在场时膏立他，百姓跟随他上耶路撒冷，欢呼拥戴。
+  reason: 王上1:32-40；2:12。研究3把继承定在1037年，并解释登基年（第4段）；《洞悉圣经》“拿单”第2条第4段和“基训”第2条，说膏立就在那里。
+  search: 所罗门 受膏为王
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: debora-profetisa
 name: Débora
 names:
 - name: Débora
+  zh:
+    name: 底波拉
 disambiguation: Débora la profetisa, esposa de Lapidot; no Débora, la nodriza de Rebeca.
 summary: Profetisa que juzgaba a Israel bajo una palmera entre Ramá y Betel. Llamó a Barac para vencer al ejército de Jabín,
   que mandaba Sísara, y cantó con él la victoria en una canción que ella compuso, al menos en parte.
@@ -15,18 +17,29 @@ links:
 - title: 'Perspicacia: «Débora»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/D%C3%A9bora/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底波拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E6%B3%A2%E6%8B%89/
 - title: Jueces 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/4/
   type: bible
+  zh:
+    title: 士师记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/4/
 - title: Jueces 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/5/
   type: bible
+  zh:
+    title: 士师记 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/5/
 perspicacia: 1200001138#2
 history:
 - date: '2026-09-29'
   change: 'El canto no lo compuso con Barac: lo cantaron juntos, y la primera persona de Jue 5:7 muestra que lo compuso ella,
     al menos en parte (Perspicacia «Débora», núm. 2).'
   source: jueces-5
+  zh:
+    change: 那首歌不是她和巴拉一起作的：他们一起唱了，士5:7的第一人称显示是她作的，至少部分是她作的（《洞悉圣经》“底波拉”第2条）。
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
@@ -42,6 +55,8 @@ relations:
     y Betel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士4:5：她在以法莲山地、拉玛和伯特利之间一棵以她命名的棕树旁审判以色列人。
 - type: holds_office
   office: prophetess
   inferred: false
@@ -51,3 +66,13 @@ relations:
   reason: Jue 4:4 la llama profetisa, y Perspicacia «Débora», núm. 2, también.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士4:4称她为女先知，《洞悉圣经》“底波拉”第2条也这样称呼。
+
+zh:
+  disambiguation: 先知底波拉，拉比多的妻子；不是利百加的乳母底波拉。
+  name: 底波拉
+  reason: 《洞悉圣经》“底波拉”第2条第3—5段；士4:4—9和5:1—31。
+  summary: 在拉玛和伯特利之间一棵棕树下审判以色列的女先知。她召巴拉打败耶宾的军队（由西西拉指挥），和他一起唱了胜利之歌，那首歌至少部分是她作的。
+  checked_on: '2026-11-27'
+  status: pending

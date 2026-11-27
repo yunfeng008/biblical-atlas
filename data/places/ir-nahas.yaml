@@ -3,6 +3,8 @@ id: ir-nahas
 name: Ir-Nahás
 names:
 - name: Ir-Nahás
+  zh:
+    name: '伊珥拿辖'
 type: city
 lat: 31.615681
 lon: 34.921722
@@ -21,5 +23,15 @@ links:
 - title: 'Perspicacia: «Ir-nahás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ir-nah%C3%A1s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伊珥拿辖”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E7%8F%A5%E6%8B%BF%E8%BE%96/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '伊珥拿辖'
+  summary: '犹大的一处人口点，它的创建者或父亲看来是提希拿。不知道它确切在哪里；有人把它放在代尔·纳哈斯，在希伯仑西北偏西约20公里。'
+  reason: '《洞悉圣经》“伊珥拿辖”；代上4:12。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '代尔·纳哈斯，就是《洞悉圣经》提到的建议，但不确定。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -5,6 +5,8 @@ names:
 - name: Lidia
   en:
     name: Lydia
+  zh:
+    name: '吕底亚'
 date:
   from: 50
   to: 50
@@ -27,12 +29,18 @@ links:
   en:
     title: 'Insight: “Lydia”'
     url: https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Lydia/
+  zh:
+    title: '《洞悉圣经》“吕底亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%95%E5%BA%95%E4%BA%9A/'
 - title: Hechos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/16/
   type: bible
   en:
     title: Acts 16 (NWT)
     url: https://www.jw.org/en/library/bible/study-bible/books/acts/16/
+  zh:
+    title: '使徒行传 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/16/'
 perspicacia: '1200002798'
 checked_on: '2026-09-29'
 status: verified
@@ -55,6 +63,8 @@ relations:
   status: verified
   en:
     reason: Paul meets her by the river outside Philippi and stays in her house (Ac 16:13-15).
+  zh:
+    reason: '保罗在腓立比城外的河边遇到她，住在她家里（徒16:13-15）。'
 - type: lived_in
   place: tiatira
   inferred: false
@@ -68,3 +78,11 @@ relations:
   en:
     reason: Ac 16:14 presents her as one from the city of Thyatira, and Insight, “Lydia”, says she first lived there. We
       do not know whether she was born there.
+  zh:
+    reason: '徒16:14介绍她是推雅推喇城的人，《洞悉圣经》“吕底亚”说她原籍那里。不知道她是否生在那里。'
+zh:
+  name: '吕底亚'
+  summary: '卖紫色布的商人，推雅推喇人，住在腓立比。她敬拜上帝；约在50年和全家一起受洗，接待保罗和他的同伴。'
+  reason: '《洞悉圣经》“吕底亚”（第1、2段）和徒16:14的学习注释；徒16:13-15、40。'
+  checked_on: '2026-11-25'
+  status: pending

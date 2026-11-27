@@ -3,6 +3,8 @@ id: obed-hijo-de-eflal
 name: Obed
 names:
 - name: Obed
+  zh:
+    name: 俄备得
 perspicacia: 1200003290#1
 summary: Descendiente de Judá, de la familia de Jerahmeel, hijo de Eflal y padre de Jehú.
 reason: Perspicacia «Obed», núm. 1; 1Cr 2:37, 38.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Obed»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Obed/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄备得”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E5%A4%87%E5%BE%97/
 relations:
 - type: kin
   person: eflal
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:37: Eflal fue su padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:37：以弗拉是他的父亲。
 disambiguation: Obed hijo de Eflal, de la línea de Jarhá; no Obed hijo de Boaz, el abuelo de David.
 distinct_from:
 - obed-hijo-de-boaz
@@ -31,3 +38,11 @@ distinct_from:
 - obed-padre-de-azarias
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 以弗拉的儿子俄备得，出自耶哈一脉；不是波阿斯的儿子、大卫祖父俄备得。
+  name: 俄备得
+  reason: 《洞悉圣经》“俄备得”第1条；代上2:37、38。
+  summary: 犹大后代，耶拉篾家族的人，以弗拉的儿子、耶户的父亲。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: tifsa-cerca-de-tirza
 name: Tifsá
 names:
 - name: Tifsá
+  zh:
+    name: '提弗萨'
 - name: Tifsah
   note: Grafía de Perspicacia.
+  zh:
+    name: '提弗萨'
+    note: '《洞悉圣经》的写法。'
 type: city
 lat: null
 lon: null
@@ -27,6 +32,10 @@ candidates:
   checked_on: '2026-09-30'
   coord_source: calculation
   note: 'Centro: el punto de Tirzá de su ficha, que es el de OpenBible. El radio de 15 km es nuestro.'
+  zh:
+    name: '在得撒附近'
+    reason: '《洞悉圣经》“提弗萨”第2条看来把它放在得撒附近，但说不知道它的确切位置。'
+    note: '中心：它条目里得撒的点，就是 OpenBible 的点。15公里半径是我们定的。'
 - name: Khirbet Tafsah
   geometry:
     type: point
@@ -41,6 +50,10 @@ candidates:
   coord_source: openbible:abf2443
   coord_url: https://www.openbible.info/geo/ancient/abf2443/tiphsah-2
   note: Segunda identificación de OpenBible para esta Tifsá.
+  zh:
+    name: '塔弗萨废墟'
+    reason: '《洞悉圣经》提到名字相似，但认为离人们以为得撒所在的地方太远。'
+    note: 'OpenBible 给这个提弗萨的第二个认定。'
 summary: Ciudad que arrasó Menahem al empezar su reinado porque no le abrió las puertas; mató a sus embarazadas. Parece que
   estaba cerca de Tirzá, pero no se sabe dónde.
 reason: 'Perspicacia «Tifsah», núm. 2; 2Re 15:16. Sin sitio conocido: el mapa solo muestra la zona que sugiere la fuente.'
@@ -55,8 +68,23 @@ links:
 - title: 'Perspicacia: «Tifsah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tifsah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提弗萨”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%BC%97%E8%90%A8/'
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: '列王纪下 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '提弗萨'
+  summary: '米拿现登基时攻破的城，因为城没有给他开门；他杀了城里的孕妇。看来它在得撒附近，但不知道在哪里。'
+  reason: '《洞悉圣经》“提弗萨”第2条；王下15:16。没有已知地点：地图只显示资料提示的区域。'
+  not_claimed:
+  - '它就是幼发拉底河边、所罗门王国边界的提弗萨：《洞悉圣经》把它们分开。'
+  - '它在塔弗萨废墟：《洞悉圣经》认为离得撒太远。'
+  checked_on: '2026-11-25'
+  status: pending

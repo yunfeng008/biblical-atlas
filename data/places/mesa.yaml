@@ -3,6 +3,8 @@ id: mesa
 name: Mesá
 names:
 - name: Mesá
+  zh:
+    name: 米沙
 type: region
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
   note: 'Centro: punto de OpenBible para Massa. Radio nuestro.'
   coord_source: openbible:a6b4fb2
   coord_url: https://www.openbible.info/geo/ancient/a6b4fb2/mesha
+  zh:
+    name: 阿拉伯北部（玛撒）
+    note: 中心：OpenBible 给玛撒的点。半径是我们定的。
+    reason: 《洞悉圣经》：如果米沙是玛撒的变体，它会在阿拉伯，以实玛利人玛撒的后代在那里定居。
 summary: Uno de los dos extremos de la tierra que ocuparon los hijos de Joctán; el otro es Sefar. Por la Septuaginta se cree
   que es otra forma de Masá, nombre ismaelita de Arabia.
 reason: Perspicacia «Mesá», núm. 4, y «Joqtán»; Gé 10:30.
@@ -38,8 +44,20 @@ links:
 - title: 'Perspicacia: «Mesá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mes%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%B2%99/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 米沙
+  reason: 《洞悉圣经》“米沙”第4条，和“约坍”；创10:30。
+  summary: 约坍的子孙所住之地的两个端点之一；另一端是西发。按七十士译本，人们认为它是玛撒的另一种写法，玛撒是阿拉伯的以实玛利人的名字。
+  checked_on: '2026-11-25'
+  status: pending

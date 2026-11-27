@@ -3,6 +3,8 @@ id: bilga-de-tiempos-de-david
 name: Bilgá
 names:
 - name: Bilgá
+  zh:
+    name: 璧迦
 perspicacia: 1200000735#1
 summary: Sacerdote al frente del decimoquinto de los 24 turnos cuando David reorganizó el servicio del santuario.
 reason: Perspicacia «Bilgá», núm. 1; 1Cr 24:14.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Bilgá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bilg%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E8%BF%A6/
 relations:
 - type: kin
   person: aaron
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:14 da a esta casa el decimoquinto.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:1开始列出亚伦的后代分成的班次，24:14把第十五个班次给这个家族。
 - type: holds_office
   office: priest
   inferred: false
@@ -33,9 +40,19 @@ relations:
   reason: '1Cr 24:14: encabeza una de las casas sacerdotales de 24:4-6; Perspicacia «Bilgá» lo trata como sacerdote.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:14：他是24:4—6的祭司家族之一的首领；《洞悉圣经》“璧迦”把他当作祭司。
 disambiguation: 'Bilgá núm. 1 de Perspicacia: el sacerdote del turno quince de David (1Cr 24:14); no el sacerdote que volvió
   con Zorobabel.'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - bilga-sacerdote-de-zorobabel
+
+zh:
+  disambiguation: 《洞悉圣经》第1条璧迦：大卫时代第十五个班次的祭司（代上24:14）；不是和所罗巴伯一起归回的祭司。
+  name: 璧迦
+  reason: 《洞悉圣经》“璧迦”第1条；代上24:14。
+  summary: 祭司，大卫重整圣所事奉时24个班次中第十五个班次的首领。
+  checked_on: '2026-11-27'
+  status: pending

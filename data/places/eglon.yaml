@@ -3,10 +3,15 @@ id: eglon
 name: Eglón
 names:
 - name: Eglón
+  zh:
+    name: 伊矶伦
 - name: Tell el-Hesi
   modern: true
   note: Sitio donde Perspicacia cree que estuvo Eglón, unos 11 km al oeste de Lakís; el nombre antiguo sigue en Khirbet ʽAjlan,
     cerca.
+  zh:
+    name: 特尔赫西
+    note: 《洞悉圣经》认为伊矶伦在那里，在拉吉以西约11公里；古名还留在附近的阿吉兰废墟。
 type: city
 lat: 31.5477
 lon: 34.7302
@@ -29,11 +34,28 @@ links:
 - title: 'Perspicacia: «Eglón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Egl%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊矶伦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E7%9F%B6%E4%BC%A6/
 - title: Josué 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/10/
   type: bible
+  zh:
+    title: 约书亚记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/10/
 - title: Josué 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/12/
   type: bible
+  zh:
+    title: 约书亚记 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/12/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 伊矶伦
+  summary: 迦南的一座王城，靠近非利士平原。它的王底璧结盟攻打基遍，约书亚杀了他；后来约书亚攻取这座城，把它毁灭。它留在犹大的领土内。
+  reason: 《洞悉圣经》“伊矶伦”第2条；书10:3-5、34、35；15:39。特尔赫西在拉吉以西约11公里；这个名字还留在附近的阿吉兰废墟。OpenBible：只取这个点。
+  coord_note: OpenBible 第二个定点的第一个解析，特尔哈西（特尔赫西），《洞悉圣经》认为伊矶伦在那里。OpenBible 先列特尔伊顿。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,9 +3,14 @@ id: queila
 name: Queilá
 names:
 - name: Queilá
+  zh:
+    name: '基伊拉'
 - name: Khirbet Qila (Qeila)
   modern: true
   note: Sitio con el que Perspicacia suele relacionar la ciudad, en una colina unos 14 km al noroeste de Hebrón.
+  zh:
+    name: '基尔贝特基拉（基伊拉）'
+    note: '《洞悉圣经》通常把该城联系到这个地点，在一座山丘上，希伯仑西北约14公里。'
 type: city
 lat: 31.6137
 lon: 35.0036
@@ -25,5 +30,14 @@ links:
 - title: 'Perspicacia: «Queilá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Queil%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基伊拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E4%BC%8A%E6%8B%89/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基伊拉'
+  summary: '犹大低地的一座设防城，位于基尔贝特基拉，在希伯仑西北约14公里处。大卫从非利士人手中夺取了它，后来不得不离开那里，以免落入扫罗手中。'
+  reason: '《洞悉圣经》“基伊拉”；书15:44；撒上23:1-13。OpenBible：仅取该点。'
+  checked_on: '2026-11-27'
+  status: pending

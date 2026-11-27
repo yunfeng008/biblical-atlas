@@ -2,6 +2,8 @@
 id: instalacion-del-sacerdocio
 title: Moisés instala a Aarón y a sus hijos como sacerdotes
 date:
+  zh:
+    text: '公元前1512年亚笔月（尼散月）1日（开始；仪式持续七天）'
   from: -1511
   to: -1511
   precision: day
@@ -42,8 +44,21 @@ links:
 - title: Levítico 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Lev%C3%ADtico/8/
   type: bible
+  zh:
+    title: '利未记 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%A9%E6%9C%AA%E8%AE%B0/8/'
 - title: 'Perspicacia: «Instalación»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Instalaci%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“就职礼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%B1%E8%81%8C%E7%A4%BC/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西立亚伦和他的儿子们作祭司'
+  summary: '百姓聚集在会幕门口，摩西给亚伦和他的儿子们沐浴、穿衣，膏抹圣幕和亚伦，献上祭物。祭司们在那里待了七天。'
+  reason: '《洞悉圣经》“就职礼”和“大祭司”把仪式放在公元前1512年尼散月1日至7日，看来是在西奈附近，从支搭圣幕那天算起。“就职礼”提到了四个儿子。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 49 e.c.
+  zh:
+    text: '约公元49年'
 narrative_order:
   series: pedro
   order: 4
@@ -38,6 +40,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 49 e.c.
+    zh:
+      text: '约公元49年'
   note: Habla en el concilio.
   reason: Hch 15:7 lo pone en Jerusalén durante el concilio; que saliera de allí hacia Antioquía es deducción nuestra. Fecha
     del suceso concilio-de-jerusalen-49.
@@ -46,6 +50,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他在会议上发言。'
+    reason: '徒15:7把他定在耶路撒冷参加会议；他从那里去安提阿是我们的推断。日期见“49年耶路撒冷会议”事件。'
 - order: 2
   place: antioquia-de-siria
   reference: Gál 2:11-14
@@ -57,6 +64,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 49 e.c.
+    zh:
+      text: '约公元49年'
   note: Pablo se le enfrenta cara a cara.
   reason: 'Gál 2:11: Cefas viene a Antioquía. Lugar y fecha del suceso pablo-corrige-a-pedro-en-antioquia.'
   sources:
@@ -65,3 +74,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '保罗当面和他对质。'
+    reason: '加2:11：矶法来到安提阿。地点和日期见“保罗在安提阿纠正彼得”事件。'
+zh:
+  name: '彼得去安提阿'
+  summary: '会议过后，彼得来到叙利亚的安提阿，和外邦信徒一起吃饭，直到雅各那里来了几个人，他就退开。保罗当众纠正了他。'
+  reason: '加2:11给出到达；从耶路撒冷出发是根据徒15:7推断的。日期见“49年耶路撒冷会议”和“保罗在安提阿纠正彼得”事件。'
+  checked_on: '2026-11-25'
+  status: pending

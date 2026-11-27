@@ -4,6 +4,9 @@ name: Acsá
 names:
 - name: Acsá
   note: Significa «ajorca» o «brazalete» (Perspicacia).
+  zh:
+    name: 押撒
+    note: 意思是“脚环”或“手镯”（《洞悉圣经》）。
 perspicacia: '1200000080'
 summary: Hija de Caleb. Su padre la prometió a quien tomara Debir; la conquistó Otniel, su primo, y se casó con ella. Luego
   pidió a Caleb, y obtuvo, Gulot Alto y Gulot Bajo.
@@ -19,6 +22,9 @@ links:
 - title: 'Perspicacia: «Acsá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acs%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“押莎”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E8%8E%8E/
 relations:
 - type: kin
   person: caleb-hijo-de-jefune
@@ -31,6 +37,8 @@ relations:
   reason: 'Jos 15:16, 17: Caleb la llama «mi hija» y se la da a Otniel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书15:16、17：迦勒称她为“我的女儿”，把她给了俄陀聂。
 - type: kin
   person: caleb-hijo-de-hezron
   word: ancestor
@@ -42,5 +50,16 @@ relations:
     de Jerahmeel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:49称她为迦勒的女儿；《洞悉圣经》“迦勒”认为她是耶孚尼的儿子迦勒的女儿、耶拉篾兄弟的后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 押撒
+  not_claimed:
+  - 我们不说她是哈塔的母亲：《洞悉圣经》只认为可能（代上4:13）。
+  reason: 《洞悉圣经》“押撒”；书15:16-19；士1:12-15。
+  summary: 迦勒的女儿。父亲许诺谁攻下底璧就把她许配给谁；她的堂兄俄陀聂攻下了底璧，娶了她。后来她向迦勒求得了上泉和下泉。
+  checked_on: '2026-11-27'
+  status: pending

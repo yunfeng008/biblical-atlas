@@ -12,6 +12,8 @@ date:
   detail:
     month: iyar
     day: 14
+  zh:
+    text: '公元前745年以珥月14日'
 narrative_order:
   series: 2-cronicas
   order: 30013
@@ -38,3 +40,10 @@ sources:
 - it-cedron
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '希西家在第二个月守逾越节，节期持续十四天'
+  summary: '众人把耶路撒冷的祭坛扔到汲沦溪，在第二个月十四日宰杀逾越节的羊羔。希西家为吃了逾越节羔羊的不洁之人祷告，耶和华就赦免了他们。节期持续十四天，喜乐是从所罗门的日子以来从未有过的。'
+  reason: '代下30:13、15、23：第二个月十四日，节期持续两个星期。《洞悉圣经》“逾越节”把它算在有记载的逾越节当中，“以法莲”把它定在希西家第一年，745年按“希西家”的说法。'
+  checked_on: '2026-11-25'
+  status: pending

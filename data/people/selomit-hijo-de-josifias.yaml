@@ -3,6 +3,8 @@ id: selomit-hijo-de-josifias
 name: Selomit
 names:
 - name: Selomit
+  zh:
+    name: 示罗密
 perspicacia: 1200003994#6
 disambiguation: El hijo de Josifías que volvió con Esdras (Esd 8:10), un hombre; no la hija de Zorobabel ni los otros Selomit
   que numera Perspicacia.
@@ -24,6 +26,9 @@ links:
 - title: 'Perspicacia: «Selomit»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Selomit/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示罗密”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%BD%97%E5%AF%86/
 relations:
 - type: kin
   person: josifias
@@ -36,6 +41,8 @@ relations:
   reason: 'Esd 8:10: Selomit hijo de Josifías.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:10：约西斐的儿子示罗密。
 - type: accompanies
   person: esdras
   date:
@@ -46,6 +53,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -53,6 +62,8 @@ relations:
   reason: 'Esd 8:1, 10: subió con Esdras con 160 varones.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:1、10：他和以斯拉一起上来，带着160个男丁。
 - type: kin
   person: bani-cabeza-de-familia
   word: ancestor
@@ -66,5 +77,15 @@ relations:
     la remite a la del Baní núm. 4, que volvió con Zorobabel.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 拉8:10：他属于巴尼的子孙。《洞悉圣经》“示罗密”第6条：他是那个家族的首领；1987年版新世界译本的注释把它指向巴尼第4条，巴尼是和所罗巴伯一起回来的人。
 checked_on: '2026-10-15'
 status: verified
+
+zh:
+  disambiguation: 约西斐的儿子示罗密，和以斯拉一起回来（拉8:10），是个男人；不是所罗巴伯的女儿，也不是《洞悉圣经》列出的其他示罗密。
+  name: 示罗密
+  reason: 《洞悉圣经》“示罗密”第6条；拉8:1、10。
+  summary: 约西斐的儿子。公元前468年，他带着巴尼家族的160个男丁参加以斯拉的旅程。
+  checked_on: '2026-11-27'
+  status: pending

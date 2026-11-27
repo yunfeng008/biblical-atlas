@@ -3,6 +3,8 @@ id: jahaziel-hijo-de-zacarias
 name: Jahaziel
 names:
 - name: Jahaziel
+  zh:
+    name: 雅哈悉
 perspicacia: 1200002291#4
 disambiguation: El levita asafita que animó a Jehosafat (2Cr 20:14); no el hijo de Hebrón, el guerrero de David ni el sacerdote
   trompetista.
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Jahaziel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jahaziel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅哈悉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%93%88%E6%82%89/
 relations:
 - type: kin
   person: zacarias-hijo-de-benaya
@@ -32,5 +37,15 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下20:14：雅哈悉是撒迦利亚的儿子。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 鼓励约沙法的亚萨后裔利未人（代下20:14）；不是希伯仑的儿子、跟随大卫的勇士，也不是吹号的祭司。
+  name: 雅哈悉
+  reason: 《洞悉圣经》“雅哈悉”第4条；代下20:14-17。
+  summary: 亚萨子孙的利未人，出自革顺家族。耶和华的灵感动他，他鼓励约沙法和犹大人：他们不用打仗，因为这场仗是上帝的仗。
+  checked_on: '2026-11-27'
+  status: pending

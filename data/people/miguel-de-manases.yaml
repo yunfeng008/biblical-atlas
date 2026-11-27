@@ -3,6 +3,8 @@ id: miguel-de-manases
 name: Miguel
 names:
 - name: Miguel
+  zh:
+    name: 米迦勒
 perspicacia: 1200003035#5
 disambiguation: Miguel de Manasés, jefe de mil con David (1Cr 12:20); no el arcángel ni los demás Miguel.
 distinct_from:
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Miguel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Miguel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米迦勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%BF%A6%E5%8B%92/
 relations:
 - type: tie
   person: david
@@ -36,5 +41,15 @@ relations:
   reason: '1Cr 12:20, 21: se pasó a David, lo ayudó contra los saqueadores y llegó a ser jefe en su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:20、21：他投奔大卫，帮助大卫打掠夺的队伍，后来成为军中的首领。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 玛拿西的米迦勒，大卫手下的千夫长（代上12:20）；不是天使长，也不是其他的米迦勒。
+  name: 米迦勒
+  reason: 《洞悉圣经》“米迦勒”第5条；代上12:19-21。
+  summary: 玛拿西的千夫长，离开扫罗投奔大卫，当时大卫要去洗革拉。他和大卫一起打掠夺的队伍，后来成为大卫军中的首领。
+  checked_on: '2026-11-27'
+  status: pending

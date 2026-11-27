@@ -3,6 +3,8 @@ id: pedahzur
 name: Pedahzur
 names:
 - name: Pedahzur
+  zh:
+    name: 毗大蓿
 perspicacia: '1200003413'
 summary: Manasita, padre de Gamaliel, a quien se nombró jefe de Manasés después del éxodo.
 reason: Perspicacia «Pedahzur»; Nú 1:10; 2:20.
@@ -16,5 +18,15 @@ links:
 - title: 'Perspicacia: «Pedahzur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pedahzur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比达肃”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E8%BE%BE%E8%82%83/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 毗大蓿
+  reason: 《洞悉圣经》“毗大蓿”；民1:10；2:20。
+  summary: 玛拿西人，迦玛列的父亲，迦玛列在出埃及后被立为玛拿西的首领。
+  checked_on: '2026-11-27'
+  status: pending

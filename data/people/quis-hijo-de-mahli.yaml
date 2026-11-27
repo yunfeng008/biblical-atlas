@@ -3,6 +3,8 @@ id: quis-hijo-de-mahli
 name: Quis
 names:
 - name: Quis
+  zh:
+    name: '基士'
 perspicacia: 1200002631#1
 disambiguation: El levita hijo de Mahlí (1Cr 23:21); no Quis hijo de Ner, el padre del rey Saúl.
 distinct_from:
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Quis»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quis/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基士”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%A3%AB/'
 relations:
 - type: kin
   person: mahli-hijo-de-merari
@@ -32,5 +37,14 @@ relations:
   reason: 1Cr 23:21 lo da como hijo de Mahlí, junto a Eleazar.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上23:21把他列为抹利的儿子，与以利亚撒并列。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '基士'
+  disambiguation: '抹利的儿子，利未人（代上23:21）；不是尼珥的儿子基士，即扫罗王的父亲。'
+  summary: '米拉利族的利未人，抹利的儿子。他的兄弟以利亚撒死时只有女儿，基士的儿子们就娶了她们。耶拉篾是他的儿子。'
+  reason: '《洞悉圣经》“基士”第1条；代上23:21、22；24:29。'
+  checked_on: '2026-11-27'
+  status: pending

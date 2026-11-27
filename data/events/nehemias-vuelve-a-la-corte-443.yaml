@@ -2,6 +2,8 @@
 id: nehemias-vuelve-a-la-corte-443
 title: Nehemías vuelve a la corte de Artajerjes
 date:
+  zh:
+    text: '亚达薛西三十二年（公元前443年）'
   from: -442
   to: -442
   precision: year
@@ -30,25 +32,39 @@ links:
 - title: 'Perspicacia: «Nehemías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nehem%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼希米”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%8C%E7%B1%B3/'
 - title: Nehemías 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/13/
   type: bible
+  zh:
+    title: '尼希米记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/13/'
 history:
 - date: '2026-10-14'
   change: El suceso queda en Ne 13:6, la vuelta a la corte en 443; el regreso a Jerusalén y las medidas de Ne 13:4-31 pasan
     a sus propios sucesos.
   source: nehemias-13
+  zh:
+    change: '这件事记在尼13:6，回到宫廷是在公元前443年；返回耶路撒冷以及尼13:4-31的措施归入各自的事件。'
 - date: '2026-10-14'
   change: El resumen se ciñe a la vuelta a la corte; lo que halló al regresar va en nehemias-regresa-a-jerusalen y en los
     sucesos que siguen.
   source: nehemias-13
+  zh:
+    change: '摘要只限于回到宫廷；他回去后所发现的事记在nehemias-regresa-a-jerusalen及随后的事件中。'
 - date: '2026-10-14'
   change: '«Toda Escritura», libro 16, párr. 14, dice que pasó un tiempo en Babilonia: ese es el sitio principal, y Jerusalén
     el de partida.'
   source: si-nehemias
+  zh:
+    change: '《圣经全部是受上帝感示的，都是有益的》第16卷第14段说他在巴比伦住了一段时间：那是主要地点，耶路撒冷是出发地。'
 - date: '2026-10-14'
   change: La razón da la fuente del lugar y el orden en la serie.
   source: si-nehemias
+  zh:
+    change: '理由给出地点的来源以及系列中的顺序。'
 present:
 - nehemias
 - artajerjes-i
@@ -57,3 +73,10 @@ narrative_order:
   order: 113006
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '尼希米回到亚达薛西的宫廷'
+  summary: '亚达薛西三十二年，尼希米做了十二年省长之后，离开耶路撒冷，回到王所在的地方。他在巴比伦住了一段时间，才请求准许回去。'
+  reason: '《洞悉圣经》“亚达薛西”第2条（三十二年是公元前443年）和“尼希米”第3条；尼13:6。《圣经全部是受上帝感示的，都是有益的》第16卷第14段：他在巴比伦住了一段时间。顺序113006，在尼希米系列中。'
+  checked_on: '2026-11-25'
+  status: pending

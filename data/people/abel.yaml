@@ -3,6 +3,8 @@ id: abel
 name: Abel
 names:
 - name: Abel
+  zh:
+    name: 亚伯
 disambiguation: Abel hijo de Adán; no la ciudad de Abel-bet-maacá.
 date:
   from: -4025
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: entre 4026 y 3896 a.e.c.
+  zh:
+    text: 公元前4026至3896年间
 summary: Segundo hijo de Adán y Eva, pastor de ovejas. Su ofrenda agradó a Dios porque la hizo con fe. Su hermano Caín lo
   mató, y Jesús habló de él como el primer mártir.
 reason: 'Perspicacia «Abel», núm. 1, párr. 2, 3, 5 y 6; Gé 4:2-8 y Heb 11:4. Años: el estudio 3 pone a Adán en 4026
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Abel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚伯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BC%AF/
 - title: Génesis 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/4/
   type: bible
+  zh:
+    title: 创世记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/4/
 relations:
 - type: kin
   person: adan
@@ -38,6 +48,8 @@ relations:
   reason: 'Perspicacia «Abel», párr. 2: segundo hijo de Adán y Eva (Gé 4:2).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伯”第2段：亚当和夏娃的第二个儿子（创4:2）。
 - type: kin
   person: eva
   word: mother
@@ -48,6 +60,16 @@ relations:
   reason: 'Perspicacia «Abel», párr. 2: segundo hijo de Adán y Eva (Gé 4:2).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伯”第2段：亚当和夏娃的第二个儿子（创4:2）。
 perspicacia: '1200000018'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 亚当的儿子亚伯；不是亚伯·伯玛迦城。
+  name: 亚伯
+  reason: 《洞悉圣经》“亚伯”第1条第2、3、5、6段；创4:2-8和来11:4。年代：研究3把亚当定在公元前4026年，亚伯死在塞特出生的公元前3896年之前。
+  summary: 亚当和夏娃的第二个儿子，是牧羊人。他的供物蒙上帝悦纳，因为他凭信心献上。他的哥哥该隐杀了他，耶稣称他为第一位殉道者。
+  checked_on: '2026-11-27'
+  status: pending

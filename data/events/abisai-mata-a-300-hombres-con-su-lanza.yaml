@@ -11,6 +11,9 @@ date:
   text: 'entre 1077 y c. 1040 a.e.c. (cálculo nuestro: en el reinado de David)'
   note: 'Cuenta nuestra: 1Cr 11:10 los presenta como quienes apoyaron a David en su reinado, y 2Sa 23:9, 11 muestran al ejército
     de Israel en campaña. Desde 1077, David rey (estudio 3), hasta el fin de 2 Samuel (c. 1040).'
+  zh:
+    text: '公元前1077年至约公元前1040年之间（我们的推算：在大卫统治期间）'
+    note: '我们的推算：代上11:10说他们是拥护大卫作王的人，撒下23:9、11显示以色列的军队正在出征。从公元前1077年大卫作王（研究3）起，到撒母耳记下结束（约公元前1040年）。'
 narrative_order:
   series: 2-samuel
   order: 23018
@@ -33,5 +36,15 @@ links:
 - title: 2 Samuel 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/23/
   type: bible
+  zh:
+    title: '撒母耳记下 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/23/'
 checked_on: '2026-09-29'
 status: pending
+
+zh:
+  title: '亚比筛用枪杀了三百人'
+  summary: '约押的兄弟亚比筛是另外三位勇士的首领，他用枪杀了三百人，名声与三位主要勇士不相上下。'
+  reason: '撒下23:18、19，没有提到地点。没有年份：在大卫统治期间，根据代上11:10；推算见日期的注释。'
+  checked_on: '2026-11-25'
+  status: 'pending'

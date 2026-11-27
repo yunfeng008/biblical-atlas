@@ -3,6 +3,8 @@ id: elam
 name: Elam
 names:
 - name: Elam
+  zh:
+    name: 以拦
 type: country
 lat: 32.18922
 lon: 48.25778
@@ -29,10 +31,24 @@ links:
 - title: 'Perspicacia: «Elam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“埃兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%83%E5%85%B0/
 history:
 - date: '2026-09-30'
   change: Se añade que hubo israelitas desterrados en Elam, como dice Perspicacia «Elam» al comentar Is 11:11.
   source: it-elam
+  zh:
+    change: 加上在以拦有被掳的以色列人，像《洞悉圣经》“埃兰”评论赛11:11时说的。
 note: Da 8:2 la llama provincia; Perspicacia «Elam» deduce de ahí que llegó a depender de Babilonia como distrito.
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 以拦
+  summary: 今天伊朗西南部的一个国家，有卡伦河和克尔卡河灌溉，它的首都可能是书珊。它的弓箭手在公元前539年和米底亚一起攻打巴比伦。有被掳的以色列人在那里。
+  reason: 《洞悉圣经》“埃兰”第1条，关于位置和历史的小节（赛21:2；但8:2）。OpenBible 的坐标：书珊的点，作为代表。
+  coord_note: 书珊的点，它可能是它的首都，作为这个国家的代表。
+  note: 但8:2称它为省；《洞悉圣经》“埃兰”由此推断，它后来作为一个区隶属于巴比伦。
+  checked_on: '2026-11-25'
+  status: pending

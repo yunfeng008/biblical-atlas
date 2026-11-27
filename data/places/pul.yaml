@@ -5,6 +5,9 @@ names:
 - name: Pul
   note: La Septuaginta lee Put. Perspicacia se queda con Pul, la forma que traen el texto masorético, el rollo de Isaías hallado
     en Qumrán y la Peshitta.
+  zh:
+    name: '普勒'
+    note: '《七十子译本》读作普特。《洞悉圣经》采用普勒，即马所拉文本、昆兰发现的以赛亚书卷和《伯西托本》所载的形式。'
 type: region
 lat: null
 lon: null
@@ -26,8 +29,24 @@ links:
 - title: 'Perspicacia: «Pul»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pul/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“普勒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%99%AE%E5%8B%92/'
 - title: Isaías 66 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/66/
   type: bible
+  zh:
+    title: '以赛亚书 66（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/66/'
 checked_on: '2026-09-30'
 status: pending
+zh:
+  name: '普勒'
+  summary: '只出现在赛66:19的遥远国家或民族，与他施和路德并列，是耶和华要差遣人宣扬其荣耀的列国之一。似以弓箭手著称。地点不详。'
+  reason: '《洞悉圣经》“普勒”第2条；赛66:19。jw.org和OpenBible都没有给它位置，因此不设点。'
+  not_claimed:
+  - '有人认为普勒就是普特：七十士译本如此读，但《洞悉圣经》采用普勒，即希伯来文本的读法。'
+  - '有人认为普勒是尼罗河上的菲莱岛：《洞悉圣经》只提到有些学者持此看法。'
+  - '若与亚述王提革拉毗列色三世（普勒）有关，《洞悉圣经》把两者作为不同条目处理。'
+  checked_on: '2026-11-27'
+  status: pending

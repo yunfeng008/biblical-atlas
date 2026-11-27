@@ -3,6 +3,8 @@ id: blasto
 name: Blasto
 names:
 - name: Blasto
+  zh:
+    name: '伯拉斯都'
 date:
   from: 44
   to: 44
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 44 e.c.
+  zh:
+    text: '约公元44年'
 summary: Hombre de confianza de Herodes Agripa I, a cargo de su dormitorio. Los de Tiro y Sidón se ganaron su favor
   para pedir la paz al rey, quizá con un soborno.
 reason: Perspicacia «Blasto» (párr. 2) y la nota de estudio de Hch 12:20. La fecha es la de la muerte de Herodes Agripa I,
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Blasto»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Blasto/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯拉斯都”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E6%8B%89%E6%96%AF%E9%83%BD/'
 - title: Hechos 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/12/
   type: bible
+  zh:
+    title: '使徒行传 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/12/'
 perspicacia: '1200000770'
 checked_on: '2026-09-29'
 status: verified
@@ -40,3 +50,11 @@ relations:
   reason: Hch 12:20 lo pone al frente de la casa real; según la nota de estudio, literalmente, de su dormitorio.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '徒12:20说他负责王室的事务；按学习注释的字面意思，是负责王的寝宫。'
+zh:
+  name: '伯拉斯都'
+  summary: '希律·亚基帕一世信任的人，负责他的寝宫。推罗和西顿的人赢得了他的好感，以便向王求和，可能还行了贿赂。'
+  reason: '《洞悉圣经》“伯拉斯都”（第2段）和徒12:20的学习注释。日期是希律·亚基帕一世去世的年份，即44年（研究3，第20段；徒12:20-23）。'
+  checked_on: '2026-11-25'
+  status: pending

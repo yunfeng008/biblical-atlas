@@ -3,6 +3,8 @@ id: samai-hijo-de-onam
 name: Samái
 names:
 - name: Samái
+  zh:
+    name: 沙买
 perspicacia: 1200003943#1
 summary: Hijo de Onam, de la rama de Jerahmeel en Judá, y padre de Nadab y Abisur.
 reason: Perspicacia «Samai», núm. 1; 1Cr 2:28.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Samai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙迈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E8%BF%88/
 relations:
 - type: kin
   person: onam-hijo-de-jerahmeel
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:28: hijo de Onam.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:28：阿南的儿子。
 - type: kin
   person: jada
   word: brother
@@ -32,9 +39,19 @@ relations:
   reason: '1Cr 2:28, 32: Jadá, el hermano de Samái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:28、32：雅大是沙买的兄弟。
 disambiguation: Samái hijo de Onam, de la rama de Jerahmeel; no Samái hijo de Réquem, de la rama de Caleb.
 distinct_from:
 - samai-hijo-de-requem
 - samai-hijo-de-mered
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 阿南的儿子沙买，出自耶拉篾一脉；不是利金的儿子沙买，出自迦勒一脉。
+  name: 沙买
+  reason: 《洞悉圣经》“沙买”第1条；代上2:28。
+  summary: 阿南的儿子，出自犹大支派耶拉篾一脉，拿答和亚比述的父亲。
+  checked_on: '2026-11-27'
+  status: pending

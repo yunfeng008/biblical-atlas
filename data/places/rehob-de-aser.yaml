@@ -4,9 +4,15 @@ name: Rehob
 names:
 - name: Rehob
   note: Rehob de Aser (Perspicacia, núm. 4), la de Jos 19:30; no la del norte de Nú 13:21 ni, quizá, la de Jos 19:28.
+  zh:
+    name: '利合'
+    note: '亚设的利合（《洞悉圣经》第4条），即书19:30的利合；不是民13:21北边的利合，也可能不是书19:28的利合。'
 - name: Tell el-Bir el-Gharbi (Tel Bira)
   modern: true
   note: Sitio con el que Perspicacia suele relacionar la Rehob de Aser dada a los levitas, unos 10 km al estesudeste de Akkó.
+  zh:
+    name: '特尔比尔加尔比（特尔比拉）'
+    note: '《洞悉圣经》通常把分给利未人的亚设的利合联系到这个地点，在亚柯东面偏南约10公里。'
 type: city
 lat: 32.901389
 lon: 35.169444
@@ -30,11 +36,27 @@ links:
 - title: 'Perspicacia: «Rehob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rehob/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利合”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E5%90%88/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: '约书亚记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '利合'
+  summary: '亚设的一座城，给了革顺族的利未人；士1:31说亚设没有赶走其中的迦南人。通常认为位于泰尔比拉，在亚柯东南偏东约10公里处。'
+  reason: '《洞悉圣经》“利霍博”第4条；书19:30；21:31；士1:31。书19:28提到的利霍博似乎是另一座城，另设条目。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在特尔比尔加尔比（特尔比拉）的点，即《洞悉圣经》为那些不是书19:28的经文给出的地点。'
+  checked_on: '2026-11-27'
+  status: pending

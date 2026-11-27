@@ -32,9 +32,21 @@ history:
   change: El texto no dice que Jesús celebrara la fiesta, solo que estaba en el templo durante ella; la nota de 10:22 dice
     únicamente que no consta que la condenara.
   source: juan-10
+  zh:
+    change: '经文没有说耶稣庆祝这个节期，只说他当时在圣殿里；10:22的注释只说没有记载他谴责这节期。'
 - date: '2026-09-29'
   change: 'La nueva dedicación pasa entera en el templo: monte-moria va primero y jerusalen después, como las demás escenas
     del templo.'
   source: juan-10
+  zh:
+    change: '重新奉献完全发生在圣殿：摩利亚山先出现，耶路撒冷后出现，和其他圣殿场景一样。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '圣殿重新奉献'
+  summary: '圣殿被亵渎三年后，被洁净并重新奉献给耶和华。由此产生了耶稣在圣殿里教导时所过的冬季节期。'
+  reason: '《洞悉圣经》「献殿节」给出公元前165年，基斯流月二十五日；研究3的图表把重新奉献定在那一年。'
+  search: '献殿节'
+  checked_on: '2026-11-25'
+  status: pending

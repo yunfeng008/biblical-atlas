@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: entre 1 a.e.c. y 1 e.c.
+  zh:
+    text: '公元前1年至公元1年之间'
 narrative_order:
   series: a7
   order: 7
@@ -38,32 +40,55 @@ history:
 - date: '2026-09-29'
   change: 'Lugares de la huida sola: Egipto primero; Jerusalén y Nazaret pasan a los otros eventos.'
   source: mateo-2
+  zh:
+    change: '只讲逃亡的地点：先是埃及；耶路撒冷和拿撒勒归到别的事件。'
 - date: '2026-09-29'
   change: 'Arquelao sale: aparece en el regreso (Mt 2:22), no en la huida.'
   source: mateo-2
+  zh:
+    change: '删掉亚基老：他出现在回来的路上（太2:22），不是逃亡时。'
 - date: '2026-09-29'
   change: Pasajes de la huida sola; Mt 2:1-12, 16-23 y Lu 2:39, 40 pasan a los otros eventos de la fila 7.
   source: mateo-2
+  zh:
+    change: '只留逃亡的经文；太2:1-12、16-23和路2:39、40归到第7行的别的事件。'
 - date: '2026-09-29'
   change: El resumen cuenta ahora solo la huida.
   source: mateo-2
+  zh:
+    change: '摘要现在只讲逃亡。'
 - date: '2026-09-29'
   change: La razón añade la distancia de la nota de Mt 2:14.
   source: mateo-2
+  zh:
+    change: '原因加上太2:14的学习注释所说的路程。'
 - date: '2026-09-29'
   change: Salen lucas-2 y jy-cap-7, que ahora sostienen el regreso y la visita de los astrólogos.
   source: mateo-2
+  zh:
+    change: '删掉路加福音2章和《耶稣——道路、真理、生命》第7章，现在由它们支撑回来和占星家拜访的事件。'
 - date: '2026-09-29'
   change: El suceso juntaba cuatro escenas de Mt 2 con lugares y personas distintos; ahora es solo la huida (2:13-15). Los
     astrólogos, la matanza y el regreso tienen evento propio.
   source: mateo-2
+  zh:
+    change: '这个事件原来把太2章四个不同地点、不同人物的场景合在一起；现在只讲逃亡（太2:13-15）。占星家、屠杀和回来各有自己的事件。'
 - date: '2026-09-29'
   change: El texto de la fecha dice «entre 1 a.e.c. y 1 e.c.», como los otros sucesos de Mt 2 de la fila 7 de A7-A; el rango
     no cambia.
   source: mateo-2
+  zh:
+    change: '日期文字写“公元前1年至公元1年之间”，和附表A7-A第7行的其他太2章事件一致；时间范围不变。'
 present:
 - jose-esposo-de-maria
 - jesus
 - maria-madre-de-jesus
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '耶稣一家逃往埃及'
+  summary: '天使在梦中警告约瑟，希律王要找孩子，把他杀掉。当天夜里，约瑟就带着马利亚和耶稣往埃及去，路程一百二十多公里，在那里一直住到希律王死去。'
+  reason: '附表A7-A第7行，日期在公元前1年至公元1年之间。《洞悉圣经》“希律”第1条认为，希律王很可能死于公元前1年。太2:14的学习注释给出路程。'
+  checked_on: '2026-11-25'
+  status: pending

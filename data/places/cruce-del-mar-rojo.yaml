@@ -3,6 +3,8 @@ id: cruce-del-mar-rojo
 name: Cruce del mar Rojo
 names:
 - name: Cruce del mar Rojo
+  zh:
+    name: 红海渡口
 type: sea
 lat: null
 lon: null
@@ -30,6 +32,10 @@ candidates:
     «Elim»). La franja es orientativa.'
   coord_source: openbible:a22663b
   coord_url: https://www.openbible.info/geo/ancient/a22663b/baal-zephon
+  zh:
+    name: 从拉斯阿塔卡到阿云穆萨，经过苏伊士湾
+    reason: 《洞悉圣经》说这条路线最符合：岸到岸将近10公里，水深约15米，远离海湾的顶端。它只是暂定的（比哈希录，第5和第7段）。
+    note: 两端：OpenBible 的杰贝勒阿塔卡（那座山，稍往内陆）和阿云穆萨绿洲（“以琳”条目）的点。这条带子只是示意。
 - name: Lagos Amargos
   geometry:
     type: zone
@@ -47,6 +53,10 @@ candidates:
   note: 'Centro: punto de los lagos Amargos en OpenBible. Radio nuestro.'
   coord_source: openbible:a3d18b2
   coord_url: https://www.openbible.info/geo/ancient/a3d18b2/red-sea-1
+  zh:
+    name: 苦湖
+    reason: 《洞悉圣经》否定沼泽的说法：那里没有足够的水淹没军队，徒7:36和来11:29说的是红海（红海，第3段；出埃及，第59-60段）。
+    note: 中心：OpenBible 的苦湖点。半径是我们定的。
 - name: Lago Serbonis, junto al Mediterráneo
   geometry:
     type: zone
@@ -62,6 +72,10 @@ candidates:
   note: 'Centro: punto del lago Bardawil en OpenBible. Radio nuestro.'
   coord_source: openbible:a3d18b2
   coord_url: https://www.openbible.info/geo/ancient/a3d18b2/red-sea-1
+  zh:
+    name: 塞博尼斯湖，在地中海旁边
+    reason: 这条路线经过非利士人的海岸，正是上帝按出13:17、18所避免的（出埃及，第58段）。
+    note: 中心：OpenBible 的巴尔达维尔湖点。半径是我们定的。
 summary: Lugar donde Dios dividió el mar Rojo para que Israel pasara en seco y donde se ahogó el ejército del faraón. Perspicacia
   propone un paso por el golfo de Suez y rechaza los lagos del norte.
 reason: 'Perspicacia «Éxodo» (párr. 56-68), «Pihahirot» (párr. 4-7) y «Mar Rojo» (párr. 3); Éx 14:21-29. El lago Timsah no
@@ -79,14 +93,33 @@ links:
 - title: 'Perspicacia: «Éxodo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89xodo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“出埃及”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%87%BA%E5%9F%83%E5%8F%8A/
 - title: 'Perspicacia: «Pihahirot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pihahirot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比哈希录”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%93%88%E5%B8%8C%E5%BD%95/
 - title: 'Perspicacia: «Mar Rojo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mar-Rojo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“红海”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A2%E6%B5%B7/
 - title: Éxodo 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/14/
   type: bible
+  zh:
+    title: 出埃及记 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/14/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 红海渡口
+  summary: 上帝分开红海、让以色列走干地过去、法老的军队在那里淹没的地方。《洞悉圣经》提议经过苏伊士湾，否定北边的湖。
+  reason: 《洞悉圣经》“出埃及”（第56-68段）、“比哈希录”（第4-7段）和“红海”（第3段）；出14:21-29。丁姆萨湖在 wol.jw.org 上没有作为渡海地点出现：不在考虑范围内。
+  checked_on: '2026-11-25'
+  status: pending

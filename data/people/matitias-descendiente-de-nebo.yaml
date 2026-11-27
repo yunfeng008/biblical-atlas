@@ -3,6 +3,8 @@ id: matitias-descendiente-de-nebo
 name: Matitías
 names:
 - name: Matitías
+  zh:
+    name: 玛提提雅
 perspicacia: 1200002941#4
 summary: Israelita de los hijos de Nebo. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Matitías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Matit%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛他提雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E4%BB%96%E6%8F%90%E9%9B%85/
 relations: []
 checked_on: '2026-10-14'
 status: verified
@@ -22,3 +27,11 @@ distinct_from:
 - matitias-hijo-de-salum
 - matitias-musico
 - matitias-junto-a-esdras
+
+zh:
+  disambiguation: 拉10:43尼波子孙中的那位；不是《洞悉圣经》所记载的其他玛提提雅。
+  name: 玛提提雅
+  reason: 《洞悉圣经》“玛提提雅”第4条；拉10:43、44。
+  summary: 尼波子孙中的以色列人。他娶了外邦女子为妻，以斯拉纠正这些婚姻时（公元前468—467年），他把妻子和儿女都休了。
+  checked_on: '2026-11-27'
+  status: pending

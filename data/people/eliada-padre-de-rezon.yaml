@@ -3,6 +3,8 @@ id: eliada-padre-de-rezon
 name: Eliadá
 names:
 - name: Eliadá
+  zh:
+    name: 以利亚大
 perspicacia: 1200001293#2
 disambiguation: Eliadá, el padre de Rezón (núm. 2 de Perspicacia); no el hijo de David ni el oficial benjamita de Jehosafat.
 distinct_from:
@@ -17,8 +19,22 @@ links:
 - title: 'Perspicacia: «Eliadá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliad%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利雅大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E9%9B%85%E5%A4%A7/
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: 列王纪上 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/11/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 利逊的父亲以利亚大（《洞悉圣经》第2条）；不是大卫的儿子，也不是约沙法的便雅悯军官。
+  name: 以利亚大
+  reason: 《洞悉圣经》“以利亚大”第2条；王上11:23。
+  summary: 利逊的父亲。利逊后来在大马士革做王，成了所罗门的敌人。经文只在这里提到他。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: hananias-abuelo-de-iriya
 name: Hananías
 names:
 - name: Hananías
+  zh:
+    name: 哈拿尼雅
 perspicacia: 1200001853#6
 disambiguation: El abuelo de Iriya (Jer 37:13); no es el profeta falso hijo de Azur, ni Sadrac, cuyo nombre hebreo era Hananías,
   ni el padre del príncipe Sedequías.
@@ -31,9 +33,23 @@ links:
 - title: 'Perspicacia: «Hananías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hanan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拿尼雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E5%B0%BC%E9%9B%85/
 - title: Jeremías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/37/
   type: bible
+  zh:
+    title: 耶利米书 37（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/37/
 relations: []
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 伊利雅的祖父（耶37:13）；不是假先知押朔的儿子，也不是沙得拉（他的希伯来名字是哈拿尼雅），更不是首领西底家的父亲。
+  name: 哈拿尼雅
+  reason: 《洞悉圣经》“哈拿尼雅”第6条，该条说“可能”；耶37:13。
+  summary: 示利米雅的父亲，因此是伊利雅的祖父；伊利雅是逮捕耶利米的守卫长。《洞悉圣经》这样认定他时比较谨慎。
+  checked_on: '2026-11-27'
+  status: pending

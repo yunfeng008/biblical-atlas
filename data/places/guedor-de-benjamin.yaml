@@ -3,9 +3,14 @@ id: guedor-de-benjamin
 name: Guedor
 names:
 - name: Guedor
+  zh:
+    name: '基多'
 - name: Khirbet el-Gudeira
   modern: true
   note: Sitio con el que Perspicacia suele identificar la Guedor de Benjamín, unos 16 km al noroeste de Jerusalén.
+  zh:
+    name: '凯尔贝特·古代拉'
+    note: '《洞悉圣经》一般认为便雅悯的基多就是这个遗址，在耶路撒冷西北约16公里。'
 type: city
 lat: 31.86725
 lon: 35.09229
@@ -24,5 +29,15 @@ links:
 - title: 'Perspicacia: «Guedor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guedor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基突”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%AA%81/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基多'
+  summary: '便雅悯的地方，耶罗罕就是从那里来的，他是两个在洗革拉归顺大卫的勇士的父亲。'
+  reason: '《洞悉圣经》“基突”第6条；代上12:7。这不是犹大的基多，也不是西缅人的基多。OpenBible：只有一个点。'
+  coord_note: '凯尔贝特·朱代拉，OpenBible 的第三认定：与凯尔贝特·古代拉相符，在耶路撒冷西北约16公里，就是《洞悉圣经》给的位置。第一个认定是犹大的基多。'
+  checked_on: '2026-11-25'
+  status: pending

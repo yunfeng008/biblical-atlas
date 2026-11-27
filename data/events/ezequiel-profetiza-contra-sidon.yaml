@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 607 y 606 a.e.c. (año 11 del destierro)'
+  zh:
+    text: '公元前607至606年间（被掳第11年）'
 places:
 - sidon
 people:
@@ -31,12 +33,27 @@ links:
 - title: Ezequiel 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/28/
   type: bible
+  zh:
+    title: '以西结书 28（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/28/'
 - title: 'Perspicacia: «Sidón, sidonios»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sid%C3%B3n-sidonios/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西顿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E9%A1%BF/'
 history:
 - date: '2026-10-29'
   change: 'Pasa de entre 609 y 607 a entre 607 y 606. Perspicacia y La adoración pura ponían estos mensajes durante el sitio; «Tu palabra es la verdad» (2026) los pone en el año 11 del destierro.'
   source: gwt-ezequiel
+  zh:
+    change: '从公元前609至607年改为公元前607至606年。《洞悉圣经》和《纯粹的崇拜》把这些信息放在围城期间；《你的话就是真理》（2026年）把它们放在被掳第11年。'
 checked_on: '2026-10-29'
 status: verified
+
+zh:
+  title: '以西结向西顿说预言，宣布以色列要回来'
+  summary: '耶和华吩咐以西结向西顿说预言，他要向西顿发出瘟疫和刀剑。之后他应许把以色列从列国中聚集回来，让他们安然住在他赐给雅各的土地上。'
+  reason: '结28:20-26，没有日期和地点；和结28:1一样的范围。《洞悉圣经》“西顿”把它和巴比伦人及其他民族带来的毁灭连在一起。'
+  checked_on: '2026-11-25'
+  status: pending

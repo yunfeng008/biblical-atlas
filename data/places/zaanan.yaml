@@ -5,6 +5,8 @@ id: zaanan
 name: Zaanán
 names:
 - name: Zaanán
+  zh:
+    name: '撒南'
 type: city
 lat: 31.599435
 lon: 34.803939
@@ -28,6 +30,22 @@ links:
 - title: 'Perspicacia: «Zaanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zaan%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒南”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E5%8D%97/'
 - title: Miqueas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/miqueas/1/
   type: bible
+  zh:
+    title: '弥迦书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BC%A5%E8%BF%A6%E4%B9%A6/1/'
+zh:
+  name: '撒南'
+  summary: '弥迦把它列在要遭受犹大入侵的地方之中：它的居民没有出来。也许在示非拉，在拉吉西北约6公里。'
+  reason: '《洞悉圣经》“撒南”和“洗楠”；弥1:11。暂定认定为阿拉克卡巴。OpenBible：只取这个点。'
+  coord_note: '阿拉克卡巴，OpenBible 第一个认定的第二个解析（把它等同于洗楠的那个）。是《洞悉圣经》提议的地方。'
+  not_claimed:
+  - '撒南就是书15:37的洗楠：《洞悉圣经》收录了许多学者这样认为，但没有肯定。'
+  - '这个地点是确定的：《洞悉圣经》只作暂定的认定。'
+  checked_on: '2026-11-25'
+  status: pending

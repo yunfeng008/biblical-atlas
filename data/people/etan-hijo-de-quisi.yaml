@@ -3,6 +3,8 @@ id: etan-hijo-de-quisi
 name: Etán
 names:
 - name: Etán
+  zh:
+    name: 以坦
 perspicacia: 1200001434#3
 disambiguation: Etán hijo de Quisí (1Cr 6:44); no es ninguno de los otros Etán que numera Perspicacia «Etán».
 distinct_from:
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Etán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Et%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以探”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%8E%A2/
 - title: 'Perspicacia: «Jedutún»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jedut%C3%BAn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶杜顿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%9D%9C%E9%A1%BF/
 relations:
 - type: kin
   person: quisi
@@ -33,6 +41,8 @@ relations:
   reason: '1Cr 6:44: Etán, «hijo de Quisí».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:44：以坦是“基示的儿子”。
 - type: kin
   person: merari
   word: ancestor
@@ -43,6 +53,8 @@ relations:
   reason: '1Cr 6:44, 47: de los descendientes de Merarí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:44、47：属于米拉利的后代。
 - type: accompanies
   person: heman-hijo-de-joel
   word: fellow_worker
@@ -52,6 +64,8 @@ relations:
   reason: '1Cr 6:44: Etán, de sus hermanos los meraritas, estaba a la izquierda de Hemán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:44：以坦和米拉利的兄弟们站在希幔的左边。
 - type: kin
   person: cusaya
   word: father
@@ -62,6 +76,8 @@ relations:
   reason: 1Cr 15:17 lo llama hijo de Cusayá; Perspicacia «Qusayá» admite que fuera su padre o un antepasado.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上15:17称他为古沙雅的儿子；《洞悉圣经》“古沙雅”认为古沙雅可能是他的父亲或先祖。
 - type: same_as
   person: jedutun-musico
   certainty: probable
@@ -74,5 +90,15 @@ relations:
     «Etán», núm. 3, lo da como posibilidad.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶杜顿”第1条：看来以坦（代上15:17、19，希幔和亚萨的同伴）后来被称为耶杜顿；“以坦”第3条把这看作一种可能。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 基示的儿子以坦（代上6:44）；不是《洞悉圣经》“以坦”条下编号的其他以坦。
+  name: 以坦
+  reason: 《洞悉圣经》“以坦”第3条和“耶杜顿”第1条；代上6:44；15:17、19。
+  summary: 米拉利家族的利未歌唱者，基示或古沙雅的儿子。约柜抬上耶路撒冷时，他和希幔、亚萨一起敲铜钹。《洞悉圣经》认为他后来可能被称为耶杜顿。
+  checked_on: '2026-11-27'
+  status: pending

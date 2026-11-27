@@ -3,6 +3,8 @@ id: jehohanan-descendiente-de-bebai
 name: Jehohanán
 names:
 - name: Jehohanán
+  zh:
+    name: 耶何哈南
 perspicacia: 1200002374#7
 summary: Israelita de los hijos de Bebái. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jehohanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehohan%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶何哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E5%93%88%E5%8D%97/
 relations:
 - type: kin
   person: bebai-cabeza-de-familia
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:28把他列在比拜的子孙当中；《洞悉圣经》“耶何哈南”第7条。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El de los hijos de Bebái de Esd 10:28; no los demás Jehohanán que registra Perspicacia.
@@ -37,3 +44,11 @@ distinct_from:
 - jehohanan-hijo-de-tobias
 - jehohanan-de-la-casa-de-amarias
 - jehohanan-sacerdote-de-la-inauguracion
+
+zh:
+  name: 耶何哈南
+  disambiguation: 拉10:28的比拜子孙耶何哈南；不是《洞悉圣经》记载的其他耶何哈南。
+  summary: 比拜子孙中的以色列人。他娶了外邦女子；以斯拉在公元前468至467年纠正这些婚姻时，他和儿子们一起把妻子休了。
+  reason: 《洞悉圣经》“耶何哈南”第7条；拉10:28、44。
+  checked_on: '2026-11-27'
+  status: pending

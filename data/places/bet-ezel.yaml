@@ -5,6 +5,8 @@ id: bet-ezel
 name: Bet-Ezel
 names:
 - name: Bet-Ezel
+  zh:
+    name: '伯以薛'
 type: city
 lat: 31.468544
 lon: 34.938061
@@ -25,6 +27,21 @@ links:
 - title: 'Perspicacia: «Bet-ezel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-ezel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯以薛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E4%BB%A5%E8%96%9B/'
 - title: Miqueas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/miqueas/1/
   type: bible
+  zh:
+    title: '弥迦书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BC%A5%E8%BF%A6%E4%B9%A6/1/'
+zh:
+  name: '伯以薛'
+  summary: '犹大的一座城，仅见于弥迦书1:11，其中宣告该地哀哭。其名意为“靠近之家”，先知借此双关。'
+  reason: '《洞悉圣经》“伯以薛”；弥1:11。尝试性认定为代尔阿萨勒。OpenBible：仅取该点。'
+  coord_note: '代尔阿萨勒，OpenBible的第一个认定。《洞悉圣经》将其作为尝试性认定，位于希伯仑西南西约16公里。'
+  not_claimed:
+  - '伯以薛是否确定位于代尔阿萨勒：《洞悉圣经》称该认定为尝试性的。'
+  checked_on: '2026-11-25'
+  status: pending

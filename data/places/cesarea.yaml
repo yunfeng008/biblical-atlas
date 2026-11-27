@@ -3,15 +3,26 @@ id: cesarea
 name: Cesarea
 names:
 - name: Cesarea
+  zh:
+    name: '该撒利亚'
 - name: Torre de Estratón
   note: Se cree que era el nombre del lugar antes de que Herodes el Grande construyera la ciudad.
+  zh:
+    name: '斯特拉托塔'
+    note: '人们认为这是希律大帝建城之前该地的名字。'
 - name: Horvat Qesari
   modern: true
   note: Nombre hebreo actual del sitio.
+  zh:
+    name: '霍尔瓦特·凯撒里亚'
+    note: '该遗址如今的希伯来名字。'
 parts:
 - name: Palacio de Herodes
   note: Residencia que levantó Herodes el Grande y que hacia 56 usaba el gobernador romano; allí vigilaron a Pablo (Hch 23:35
     y su nota de estudio). También se llama pretorio.
+  zh:
+    name: '希律宫殿'
+    note: '希律大帝建造的住所，约在56年由罗马总督使用；保罗在那里受看管（徒23:35及其学习注释）。也叫总督府。'
 type: port
 lat: 32.5
 lon: 34.89167
@@ -39,8 +50,20 @@ links:
 - title: 'Perspicacia: «Cesarea»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cesarea/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“凯撒里亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%87%AF%E6%92%92%E9%87%8C%E4%BA%9A/'
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/18/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '该撒利亚'
+  summary: '希律大帝建造的地中海港口；保罗在那里被看管了两年。'
+  reason: '《洞悉圣经》“凯撒里亚”描述此地；见徒18:22。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

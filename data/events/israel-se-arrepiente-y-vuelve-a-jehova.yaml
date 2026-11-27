@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1450 y 1173 a.e.c. (tiempo narrativo: al final de los 18 años de opresión ammonita, antes de llamar a Jefté)'
+  zh:
+    text: '公元前1450年至公元前1173年之间（叙事时间：亚扪人压迫十八年快结束的时候，呼求耶弗他之前）'
 narrative_order:
   series: jueces
   order: 10010
@@ -28,5 +30,15 @@ links:
 - title: Jueces 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/10/
   type: bible
+  zh:
+    title: '士师记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/10/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人悔改，重新事奉耶和华'
+  summary: '以色列人承认他们拜了巴力，请求帮助。耶和华提醒他们，他多少次拯救了他们，叫他们去求自己的神；他们除掉了外邦的神，耶和华就不忍看他们受苦。'
+  reason: '《洞悉圣经》“耶弗他”第5段：他们在十八年之后悔改，在与亚扪人的战争之前（约公元前1173年）。经文没有点名地点。'
+  checked_on: '2026-11-25'
+  status: pending

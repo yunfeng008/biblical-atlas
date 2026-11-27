@@ -3,6 +3,8 @@ id: carmi-hijo-de-zabdi
 name: Carmí
 names:
 - name: Carmí
+  zh:
+    name: 迦米
 perspicacia: 1200000894#2
 disambiguation: Carmí de Judá, padre de Acán; no Carmí hijo de Rubén, que bajó a Egipto con Jacob.
 distinct_from:
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Carmí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Carm%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“卡米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8D%A1%E7%B1%B3/
 - title: Josué 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/7/
   type: bible
+  zh:
+    title: 约书亚记 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/7/
 relations:
 - type: kin
   person: zabdi-abuelo-de-acan
@@ -34,6 +42,8 @@ relations:
   reason: 'Jos 7:1, 18: Carmí, hijo de Zabdí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书7:1、18：撒底的儿子迦米。
 - type: kin
   person: zerah-hijo-de-juda
   word: ancestor
@@ -45,6 +55,8 @@ relations:
     y Zabdí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:4—7把他放在谢拉一支；《洞悉圣经》“迦米”第2条说他是犹大和他玛经谢拉和撒底的后代。
 - type: kin
   person: juda-hijo-de-jacob
   word: ancestor
@@ -56,5 +68,15 @@ relations:
     lejanos.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:1把他列在“犹大的儿子们”当中；《洞悉圣经》“迦米”第2条解释说这份名单包括远代后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 犹大的迦米，亚干的父亲；不是和雅各一起下埃及的流便的儿子迦米。
+  name: 迦米
+  reason: 《洞悉圣经》“迦米”第2条；书7:1、18。《洞悉圣经》也把他算在代上4:1的“犹大的儿子们”当中，理解为后代。
+  summary: 犹大人，谢拉家族的人，撒底的儿子、亚干的父亲；亚干就是留下耶利哥当灭之物的一部分的以色列人。
+  checked_on: '2026-11-27'
+  status: pending

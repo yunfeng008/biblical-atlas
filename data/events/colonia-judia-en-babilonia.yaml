@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: siglo I e.c.
+  zh:
+    text: '公元1世纪'
 places:
 - babilonia
 people: []
@@ -22,3 +24,11 @@ sources:
 search: judíos en Babilonia siglo primero
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '一个犹太人聚居区在巴比伦'
+  summary: '在早期基督徒时代，巴比伦城仍然存在，城里有一个犹太人聚居区。因此彼得去过那里，并从巴比伦写信（彼前5:13）。'
+  reason: '《洞悉圣经》“巴比伦”（第1、2条）讲了1世纪的犹太人聚居区，并把它和彼得在那里的逗留联系起来。'
+  search: '巴比伦 犹太人 1世纪'
+  checked_on: '2026-11-25'
+  status: pending

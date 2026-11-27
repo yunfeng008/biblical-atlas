@@ -3,10 +3,18 @@ id: valle-de-kerit
 name: Valle de Kerit
 names:
 - name: Valle de Kerit
+  zh:
+    name: '基立溪'
 - name: Wadi de Kerit
   note: Lectura que da la nota de 1Re 17:3.
+  zh:
+    name: '基立干河谷'
+    note: '王上17:3注释给的读法。'
 - name: Valle torrencial de Kerit
   note: Así lo titula Perspicacia.
+  zh:
+    name: '基立溪谷'
+    note: '《洞悉圣经》这样给它命名。'
 type: valley
 lat: null
 lon: null
@@ -28,6 +36,10 @@ candidates:
   reason: 'Perspicacia «Kerit»: al este del Jordán, sin ubicación conocida; «Elías», núm. 1, lo pone en el territorio de Gad.'
   note: Misma zona que la ficha gad; centro y radio nuestros.
   coord_source: calculation
+  zh:
+    name: '在约旦河东，在迦得'
+    reason: '《洞悉圣经》“基立”：在约旦河东，位置不明；“以利亚”第1条把它放在迦得的领土。'
+    note: '和迦得条目同一个地区；中心和半径是我们定的。'
 coord_note: 'Sin punto: jw.org no nombra ningún sitio.'
 summary: Valle torrencial al este del Jordán donde Elías se escondió al comienzo de la sequía. Bebía de su arroyo y los cuervos
   le traían comida, hasta que el agua se agotó.
@@ -43,9 +55,15 @@ links:
 - title: 'Perspicacia: «Kerit, Valle torrencial de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kerit-Valle-torrencial-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基立溪谷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%AB%8B%E6%BA%AA%E8%B0%B7/'
 - title: 1 Reyes 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/17/
   type: bible
+  zh:
+    title: '列王纪上 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/17/'
 checked_on: '2026-10-02'
 status: verified
 history:
@@ -53,3 +71,12 @@ history:
   change: 'Pierde el punto de OpenBible (32.394722, 35.591389): jw.org dice que no se sabe dónde estaba y no nombra ese sitio.
     Queda como candidato lo que sí dice jw.org.'
   source: it-kerit
+  zh:
+    change: '失去了 OpenBible 的点（32.394722, 35.591389）：jw.org说不知道它在哪里，也没有提到那个地方。剩下的可能地点是 jw.org确实提到的。'
+zh:
+  name: '基立溪'
+  summary: '约旦河东的干河谷，以利亚在旱灾开始时躲在那里。他喝溪里的水，乌鸦给他送食物，直到水干了。'
+  reason: '《洞悉圣经》“基立溪谷”和“以利亚”第1条第3段；王上17:3-7。OpenBible 的坐标：我们只取这个点，精确度为不确定，因为 jw.org没有给出地点。'
+  coord_note: '没有点：jw.org没有提到任何地点。'
+  checked_on: '2026-11-25'
+  status: pending

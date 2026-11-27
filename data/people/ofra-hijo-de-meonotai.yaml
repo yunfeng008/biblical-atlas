@@ -3,6 +3,8 @@ id: ofra-hijo-de-meonotai
 name: Ofrá
 names:
 - name: Ofrá
+  zh:
+    name: 俄弗拉
 perspicacia: 1200003338#1
 summary: Judaíta, descendiente de Meonotái.
 reason: Perspicacia «Ofrá»; 1Cr 4:14.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Ofrá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ofr%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄弗拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E5%BC%97%E6%8B%89/
 relations:
 - type: kin
   person: meonotai
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 4:14: Meonotái fue padre de Ofrá; Perspicacia «Ofrá», núm. 1, lo da como descendiente suyo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:14：米罗尼是俄弗拉的父亲；《洞悉圣经》“俄弗拉”第1条说他是米罗尼的后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 俄弗拉
+  reason: 《洞悉圣经》“俄弗拉”；代上4:14。
+  summary: 犹大人，米罗尼的后代。
+  checked_on: '2026-11-27'
+  status: pending

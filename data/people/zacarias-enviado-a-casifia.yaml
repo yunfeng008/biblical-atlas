@@ -3,6 +3,8 @@ id: zacarias-enviado-a-casifia
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#21
 disambiguation: El jefe que Esdras envió a Casifía (Esd 8:16), núm. 21 de Perspicacia; no los otros Zacarías que numera.
 distinct_from:
@@ -44,6 +46,9 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 relations:
 - type: same_as
   person: zacarias-hijo-de-bebai
@@ -56,6 +61,8 @@ relations:
     8:11.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒迦利亚”第21和第23条：拉8:16的首领可能就是拉8:11比拜家族的首领。
 - type: accompanies
   person: esdras
   date:
@@ -66,6 +73,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: true
   sources:
   - esdras-8
@@ -74,5 +83,15 @@ relations:
     que iban con Esdras.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:15、16：他在亚哈瓦河边的营地，以斯拉派他去找利未人；《洞悉圣经》把他列在随以斯拉同行的人当中。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以斯拉派往迦西斐雅的首领撒迦利亚（拉8:16），《洞悉圣经》第21条，不是《洞悉圣经》列出的其他撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第21条；拉8:15-17。
+  summary: 以斯拉从亚哈瓦河边派去寻找圣殿仆人的首领之一。《洞悉圣经》认为他可能是法罗家族的撒迦利亚或比拜家族的撒迦利亚。
+  checked_on: '2026-11-27'
+  status: pending

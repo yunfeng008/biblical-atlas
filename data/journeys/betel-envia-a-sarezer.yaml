@@ -42,6 +42,8 @@ stops:
   - it-sarezer
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '亚7:2：是伯特利的人派他们去的。“伯特利人求问关于禁食的事”事件的年份。'
 - order: 2
   place: jerusalen
   reference: Zac 7:2, 3
@@ -56,6 +58,8 @@ stops:
     detail:
       month: kislev
       day: 4
+    zh:
+      text: '公元前518年基斯流月4日'
   note: La consulta se hace ante los sacerdotes y los profetas de la casa de Jehová.
   reason: 'Zac 7:1, 3: el día cuatro de kislev del año cuarto de Darío preguntan en la casa de Jehová. Fecha del suceso betel-consulta-sobre-el-ayuno.'
   sources:
@@ -63,3 +67,12 @@ stops:
   - si-zacarias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们在耶和华殿里的祭司和先知面前求问。'
+    reason: '亚7:1、3：大利乌王第四年基斯流月四日，他们在耶和华的殿里求问。日期见“伯特利人求问关于禁食的事”事件。'
+zh:
+  name: '伯特利派沙利色和利坚米勒去耶路撒冷'
+  summary: '沙利色、利坚米勒和同行的人从伯特利出发，前往耶和华的殿。他们要祈求耶和华的恩惠，向祭司求问是否还要守五月禁食。'
+  reason: '亚7:1-3把求问定在大利乌王第四年基斯流月4日，公元前518年（“伯特利人求问关于禁食的事”事件）。'
+  checked_on: '2026-11-25'
+  status: pending

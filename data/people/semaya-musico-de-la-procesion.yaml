@@ -3,6 +3,8 @@ id: semaya-musico-de-la-procesion
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#24
 summary: Sacerdote que tocaba un instrumento en la procesión de la inauguración del muro; al parecer, pariente del Semaya
   abuelo del trompetista Zacarías.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -24,6 +29,8 @@ relations:
   reason: Perspicacia «Semaya», núm. 24, lo llama sacerdote músico de la procesión (Ne 12:36).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“示玛雅”第24条称他为游行的祭司乐师（尼12:36）。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -55,3 +62,11 @@ distinct_from:
 - semaya-simeonita
 disambiguation: 'Semaya núm. 24 de Perspicacia: el músico de la procesión del muro (Ne 12:36); no los demás Semaya que registra
   Perspicacia «Semaya».'
+
+zh:
+  disambiguation: 《洞悉圣经》“示玛雅”第24条：城墙游行的乐师（尼12:36）；不是《洞悉圣经》“示玛雅”记载的其他示玛雅。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第24条；尼12:31、36。
+  summary: 祭司，在城墙落成游行中奏乐；看样子是吹号者撒迦利亚的祖父示玛雅的亲戚。
+  checked_on: '2026-11-27'
+  status: pending

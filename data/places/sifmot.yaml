@@ -3,6 +3,8 @@ id: sifmot
 name: Sifmot
 names:
 - name: Sifmot
+  zh:
+    name: '西弗莫'
 type: city
 lat: null
 lon: null
@@ -25,6 +27,9 @@ candidates:
     Estemoa.
   coord_source: openbible:a077262
   coord_url: https://www.openbible.info/geo/ancient/a077262/siphmoth
+  zh:
+    name: '距以实陶不到30公里'
+    reason: '《洞悉圣经》视之为犹大的一座城，但未确定位置。OpenBible只把它定在距阿斯-萨穆阿（古以实陶）不到30公里处。'
 summary: Ciudad de Judá por donde anduvo David cuando huía de Saúl. Le mandó parte del botín de los amalequitas. Hoy no se
   sabe dónde estaba.
 reason: Perspicacia «Sifmot»; 1Sa 30:26-28, 31.
@@ -36,8 +41,20 @@ links:
 - title: 'Perspicacia: «Sifmot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sifmot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“息末”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%81%AF%E6%9C%AB/'
 - title: 1 Samuel 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/30/
   type: bible
+  zh:
+    title: '撒母耳记上 30（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/30/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '西弗莫'
+  summary: '犹大的一座城，大卫躲避扫罗时曾经过那里。他把从亚玛力人夺来的一部分战利品送给了这城。今天位置不详。'
+  reason: '《洞悉圣经》“悉弗摩”；撒上30:26-28、31。'
+  checked_on: '2026-11-27'
+  status: pending

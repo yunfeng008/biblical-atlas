@@ -3,6 +3,8 @@ id: sesan
 name: Sesán
 names:
 - name: Sesán
+  zh:
+    name: 示珊
 perspicacia: '1200004024'
 summary: Descendiente de Jerahmeel, hijo de Isí. No tuvo hijos varones; casó a una hija, probablemente Ahlái, con su siervo
   egipcio Jarhá, y así siguió su línea.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Sesán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ses%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示珊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8F%8A/
 relations:
 - type: kin
   person: isi-hijo-de-apaim
@@ -25,5 +30,14 @@ relations:
   reason: '1Cr 2:31: el hijo de Isí fue Sesán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:31：以示的儿子是示珊。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 示珊
+  reason: 《洞悉圣经》“示珊”和“阿莱”第1条；代上2:31、34、35。
+  summary: 耶拉篾的后代，以示的儿子。他没有儿子；他把女儿（很可能是阿莱）嫁给他的埃及仆人耶哈，他的后代就这样延续下来。
+  checked_on: '2026-11-27'
+  status: pending

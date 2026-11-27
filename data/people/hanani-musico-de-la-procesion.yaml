@@ -3,6 +3,8 @@ id: hanani-musico-de-la-procesion
 name: Hananí
 names:
 - name: Hananí
+  zh:
+    name: 哈拿尼
 perspicacia: 1200001852#5
 summary: Sacerdote y músico levita de la procesión que Nehemías organizó para inaugurar el muro de Jerusalén.
 reason: Perspicacia «Hananí», núm. 5; Ne 12:31-36.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Hananí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hanan%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拿尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E5%B0%BC/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: Perspicacia «Hananí», núm. 5, lo llama sacerdote y músico (Ne 12:36).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哈拿尼”第5条称他为祭司和乐师（尼12:36）。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -32,3 +39,11 @@ distinct_from:
 - hanani-vidente
 disambiguation: 'Hananí núm. 5 de Perspicacia: el músico de la procesión del muro (Ne 12:36); no los demás Hananí que registra
   Perspicacia «Hananí».'
+
+zh:
+  disambiguation: 《洞悉圣经》“哈拿尼”第5条：城墙游行的乐师（尼12:36）；不是《洞悉圣经》“哈拿尼”条下记录的其他哈拿尼。
+  name: 哈拿尼
+  reason: 《洞悉圣经》“哈拿尼”第5条；尼12:31-36。
+  summary: 祭司和利未乐师，参加了尼希米为耶路撒冷城墙举行落成仪式的游行。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: debir-rey-de-eglon
 name: Debir
 names:
 - name: Debir
+  zh:
+    name: 底璧
 perspicacia: 1200001137#1
 disambiguation: Debir, rey de Eglón (núm. 1 de Perspicacia); no la ciudad de Debir que Josué tomó después (Jos 10:38, 39).
 summary: Rey de Eglón. Se alió con el rey de Jerusalén contra Gabaón; tras la derrota, Israel lo encerró con sus cuatro aliados
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Debir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Debir/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底比尔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E6%AF%94%E5%B0%94/
 - title: Josué 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/10/
   type: bible
+  zh:
+    title: 约书亚记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/10/
 relations:
 - type: lived_in
   place: eglon
@@ -28,6 +36,8 @@ relations:
   reason: Jos 10:3 lo llama rey de Eglón.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书10:3称他为伊矶伦王。
 - type: tie
   person: adoni-zedec
   word: ally
@@ -38,6 +48,8 @@ relations:
   reason: 'Jos 10:3-5: respondió a la llamada de Adoni-Zédec y se alió con él contra Gabaón.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 书10:3—5：他响应亚多尼洗德的号召，和他结盟攻打基遍。
 - type: died_in
   place: maqueda
   inferred: false
@@ -48,5 +60,15 @@ relations:
   reason: 'Jos 10:16-27: sacado de la cueva de Maquedá, junto al campamento, Josué lo mató y lo echó en ella.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书10:16—27：约书亚把他从玛基大洞里带出来，在营旁杀了他，扔回洞里。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 伊矶伦王底璧（《洞悉圣经》第1条）；不是约书亚后来攻取的底璧城（书10:38、39）。
+  name: 底璧
+  reason: 《洞悉圣经》“底璧”第1条；书10:3—5、16—27。
+  summary: 伊矶伦王。他和耶路撒冷王结盟攻打基遍；战败后，以色列人把他和他的四个盟友关在玛基大洞里，后来约书亚处死了他们。
+  checked_on: '2026-11-27'
+  status: pending

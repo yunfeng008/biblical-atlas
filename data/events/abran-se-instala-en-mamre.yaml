@@ -2,6 +2,8 @@
 id: abran-se-instala-en-mamre
 title: Abrán se instala en Mamré, junto a Hebrón
 date:
+  zh:
+    text: '公元前1943年至1933年之间（叙事时间：亚伯兰在迦南的头十年里）'
   from: -1942
   to: -1932
   precision: range
@@ -33,5 +35,15 @@ links:
 - title: Génesis 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/13/
   type: bible
+  zh:
+    title: '创世记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/13/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚伯兰在希伯仑附近的幔利定居'
+  summary: '与罗得分开后，耶和华应许亚伯兰，把他所能看见的地都赐给他，并使他的后代数不胜数。亚伯兰走遍那地，在希伯仑幔利的大树旁定居。'
+  reason: '公元前1943年至1933年之间（研究3）。《洞悉圣经》“亚伯拉罕”第10段和“幔利”第2条。应许是在伯特利附近领受的。'
+  checked_on: '2026-11-25'
+  status: pending

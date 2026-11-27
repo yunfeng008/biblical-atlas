@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 997 y 995 a.e.c. (tiempo narrativo: al comienzo del reinado de Rehoboam)'
+  zh:
+    text: '公元前997–995年之间（叙事时间：在罗波安作王之初）'
 narrative_order:
   series: 2-cronicas
   order: 11013
@@ -32,3 +34,10 @@ sources:
 - tnm-a6-a
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '以色列的祭司和利未人投奔罗波安'
+  summary: '耶罗波安罢免利未人，任命自己的祭司。他们撇下牧场和财物，去犹大和耶路撒冷；其他支派中忠心的人也跟随他们，支持罗波安三年。'
+  reason: '《洞悉圣经》“罗波安”第3和第6段：祭司和利未人的支持发生在他作王之初（997年，附录A6-A表），在代下11:17所说的三年里。罗波安住在耶路撒冷（11:5）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+  zh:
+    text: '公元前762–约公元前758年之间（叙事时间：在亚哈斯贿赂之后、比加去世之前）'
 narrative_order:
   series: 2-reyes
   order: 16009
@@ -39,8 +41,21 @@ links:
 - title: 2 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/16/
   type: bible
+  zh:
+    title: '列王纪下 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/16/'
 - title: 'Perspicacia: «Damasco»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Damasco/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“大马士革”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E9%A9%AC%E5%A3%AB%E9%9D%A9/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '提革拉比列色三世攻取大马士革，杀死利迅'
+  summary: '应亚哈斯的请求，亚述王上来攻打大马士革，攻取了城，把居民掳到吉珥，杀了利迅。叙利亚落入亚述的统治之下。'
+  reason: '王下16:9；《洞悉圣经》“大马士革”、“利迅”第1条和“吉珥”。亚述一收到贿赂就进攻，在何细亚杀死比加之前，约公元前758年（附录A6-B）。'
+  checked_on: '2026-11-25'
+  status: pending

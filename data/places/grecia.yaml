@@ -3,11 +3,19 @@ id: grecia
 name: Grecia
 names:
 - name: Grecia
+  zh:
+    name: '希腊'
 - name: Hélade
   note: Forma del griego Hel·lás, el nombre que usa Hch 20:2 (Perspicacia «Grecia, griegos»).
+  zh:
+    name: '海拉斯'
+    note: '希腊语“赫拉斯”的形式，徒20:2用的就是这个名字（《洞悉圣经》“希腊、希腊人”）。'
 - name: Javán
   note: Nombre hebreo de la tierra y su gente, por Javán, nieto de Noé. En Joe 3:6 el hebreo dice «hijos de los javanitas»,
     que la TNM vierte «griegos».
+  zh:
+    name: '雅完'
+    note: '这片土地及其人民的希伯来名字，源自挪亚的孙子雅完。在珥3:6，希伯来文说“雅完人”，《新世界译本》译作“希腊人”。'
 type: region
 lat: 37.971851
 lon: 23.726738
@@ -31,11 +39,27 @@ links:
 - title: 'Perspicacia: «Grecia, griegos»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Grecia-griegos/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希腊、希腊人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E8%85%8A%E5%B8%8C%E8%85%8A%E4%BA%BA/'
 - title: Hechos 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/20/
   type: bible
+  zh:
+    title: '使徒行传 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/20/'
 - title: Joel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/joel/3/
   type: bible
+  zh:
+    title: '约珥书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%8F%A5%E4%B9%A6/3/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '希腊'
+  summary: '巴尔干半岛南部及其岛屿的土地。保罗从马其顿来到这里，住了三个月，得知有阴谋后从陆路返回。'
+  reason: '《洞悉圣经》“希腊、希腊人”第2、4、5段：徒20:2的海拉斯，雅完子孙之地；自公元前146年起，它的中部和南部被称为亚该亚。珥3:4-6第一次提到它。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 给出的希腊代表点，位于雅典；不标明一座城市。'
+  checked_on: '2026-11-25'
+  status: pending

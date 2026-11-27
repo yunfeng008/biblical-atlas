@@ -3,6 +3,8 @@ id: semida
 name: Semidá
 names:
 - name: Semidá
+  zh:
+    name: 示米大
 perspicacia: '1200004005'
 summary: Descendiente de Manasés por Makir y por Galaad, su padre. De sus cuatro hijos salió la familia de los semidaítas,
   contada en el censo de las llanuras de Moab.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Semidá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semid%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示米达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%B1%B3%E8%BE%BE/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 relations:
 - type: kin
   person: galaad-hijo-de-makir
@@ -30,6 +38,8 @@ relations:
   reason: Nú 26:30-32 lo cuenta entre los hijos de Galaad.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:30-32把他算在基列的儿子当中。
 - type: kin
   person: manases-hijo-de-jose
   word: ancestor
@@ -39,5 +49,14 @@ relations:
   reason: Jos 17:2 cuenta a sus hijos entre los descendientes de Manasés hijo de José.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书17:2把他的儿子们算在约瑟的儿子玛拿西的后代当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 示米大
+  reason: 《洞悉圣经》“示米大”；民26:32。
+  summary: 玛拿西的后代，经玛吉和他的父亲基列传下来。他的四个儿子成了示米大家族，在摩押平原的人口普查中被数点。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: eleasa-descendiente-de-pasjur
 name: Eleasá
 names:
 - name: Eleasá
+  zh:
+    name: 以利以谢
 perspicacia: 1200001286#3
 summary: Sacerdote de los hijos de Pasjur. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Eleasá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eleas%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利亚萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A%E8%90%A8/
 relations:
 - type: kin
   person: pasjur-familia-sacerdotal
@@ -26,6 +31,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:22把他列在巴施户的儿子当中；《洞悉圣经》“以利以谢”第3条。这里的“儿子”指后代，如《洞悉圣经》“哈琳”第1条所说。
 - type: holds_office
   office: priest
   sources:
@@ -35,9 +42,19 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:18-22：他列在祭司儿子的名单里；《洞悉圣经》称他为祭司。
 checked_on: '2026-10-13'
 status: verified
 disambiguation: El sacerdote de los hijos de Pasjur de Esd 10:22; no los demás Eleasá que registra Perspicacia.
 distinct_from:
 - eleasa-hijo-de-helez
 - eleasa-hijo-de-rafa
+
+zh:
+  disambiguation: 拉10:22巴施户后代中的祭司以利以谢；不是《洞悉圣经》记录的其他以利以谢。
+  name: 以利以谢
+  reason: 《洞悉圣经》“以利以谢”第3条；拉10:22、44。
+  summary: 巴施户后代中的祭司。他娶了外邦女子，以斯拉纠正这些婚姻时（公元前468-467年），他和儿子们一起把妻子打发走了。
+  checked_on: '2026-11-27'
+  status: pending

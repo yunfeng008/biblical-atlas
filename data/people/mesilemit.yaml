@@ -3,6 +3,8 @@ id: mesilemit
 name: Mesilemit
 names:
 - name: Mesilemit
+  zh:
+    name: 米实利密
 perspicacia: '1200003011'
 summary: Sacerdote descendiente de Imer. Perspicacia cree probable que sea el Mesilemot de la lista de Nehemías.
 reason: Perspicacia «Mesilemit»; 1Cr 9:12.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mesilemit»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesilemit/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米实利密”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%AE%9E%E5%88%A9%E5%AF%86/
 relations:
 - type: kin
   person: imer-padre-de-mesilemit
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 9:12: Mesilemit, hijo de Imer.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:12：米实利密是音麦的儿子。
 - type: holds_office
   office: priest
   inferred: true
@@ -33,6 +40,8 @@ relations:
   reason: Perspicacia «Mesilemit» lo llama sacerdote; 1Cr 9:12.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米实利密”称他为祭司；代上9:12。
 - type: same_as
   person: mesilemot-hijo-de-imer
   certainty: probable
@@ -43,5 +52,14 @@ relations:
   reason: 'Perspicacia «Mesilemot», núm. 2: el de Ne 11:13 probablemente es Mesilemit.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米实利末”第2条：尼11:13的那位很可能就是米实利密。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 米实利密
+  reason: 《洞悉圣经》“米实利密”；代上9:12。
+  summary: 音麦后代的祭司。《洞悉圣经》认为他很可能就是尼希米名单中的米实利末。
+  checked_on: '2026-11-27'
+  status: pending

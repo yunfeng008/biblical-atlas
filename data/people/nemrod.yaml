@@ -3,6 +3,8 @@ id: nemrod
 name: Nemrod
 names:
 - name: Nemrod
+  zh:
+    name: 宁录
 summary: Hijo de Cus y nieto de Cam. Fundó el primer reino después del Diluvio, con Babel entre sus ciudades, y fue un cazador
   poderoso opuesto a Jehová. Luego edificó en Asiria, también Nínive.
 reason: Perspicacia «Nemrod», párr. 2 a 5; Gé 10:8-12. Perspicacia ve probable que la torre de Babel se empezara bajo su
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Nemrod»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nemrod/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“宁录”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%81%E5%BD%95/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: cam
@@ -30,6 +38,8 @@ relations:
   reason: 'Perspicacia «Nemrod», párr. 2 y 5: hijo de Cus, que era hijo de Cam (Gé 10:6, 8).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“宁录”第2、5段：古实的儿子，古实是含的儿子（创10:6、8）。
 - type: kin
   person: cus-hijo-de-cam
   word: father
@@ -41,6 +51,15 @@ relations:
   reason: 'Gé 10:8: Cus fue padre de Nemrod.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:8：古实生宁录。
 perspicacia: '1200003259'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 宁录
+  reason: 《洞悉圣经》“宁录”第2至5段；创10:8-12。《洞悉圣经》认为巴别塔很可能在他主持下开始建造（第4段）。
+  summary: 古实的儿子、含的孙子。他建立了洪水后第一个王国，巴别是其中的一座城；他是强有力的猎手，敌挡耶和华。后来他在亚述建造，也建造了尼尼微。
+  checked_on: '2026-11-27'
+  status: pending

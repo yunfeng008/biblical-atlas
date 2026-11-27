@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1014 a.e.c.
+  zh:
+    text: '约公元前1014年'
 companions: []
 summary: Salomón paga a Hiram, rey de Tiro, con veinte ciudades de Galilea. Hiram sale de Tiro a verlas y le disgustan; por
   eso aquella zona se llama Tierra de Cabul.
@@ -33,6 +35,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1014 a.e.c.
+    zh:
+      text: '约公元前1014年'
   note: null
   reason: '1Re 9:12: Hiram sale de Tiro. Fecha del suceso salomon-da-a-hiram-veinte-ciudades-de-galilea.'
   sources:
@@ -40,6 +44,8 @@ stops:
   - it-hiram
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王上9:12：希兰从推罗出发。日期见“所罗门把加利利二十座城送给希兰”事件。'
 - order: 2
   place: tierra-de-cabul
   reference: 1Re 9:12, 13
@@ -51,6 +57,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1014 a.e.c.
+    zh:
+      text: '约公元前1014年'
   note: Las veinte ciudades no le gustan; de ahí el nombre de la zona.
   reason: 1Re 9:12, 13 lo lleva a las ciudades de Galilea que luego se llamaron Tierra de Cabul. Fecha del suceso salomon-da-a-hiram-veinte-ciudades-de-galilea.
   sources:
@@ -58,3 +66,12 @@ stops:
   - it-cabul
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '二十座城他都不喜欢；那一带因此得名。'
+    reason: '王上9:12、13说他来到加利利的城市，后来这些城叫迦步勒地。日期见“所罗门把加利利二十座城送给希兰”事件。'
+zh:
+  name: '希兰去看迦步勒的城市'
+  summary: '所罗门用加利利的二十座城付给推罗王希兰。希兰从推罗出发去看那些城，很不喜欢；所以那一带叫迦步勒地。'
+  reason: '王上9:11-13记载他从推罗出发和这次访问。日期见“所罗门把加利利二十座城送给希兰”事件。'
+  checked_on: '2026-11-25'
+  status: pending

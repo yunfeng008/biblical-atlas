@@ -4,9 +4,15 @@ name: Valle de las Acacias
 names:
 - name: Valle de las Acacias
   note: La nota de Joe 3:18 da «wadi», un cauce que solo lleva agua en la estación de lluvias (Perspicacia «Acacia»).
+  zh:
+    name: '金合欢谷'
+    note: '珥3:18的注释作“干河谷”，一条只在雨季有水的河床（《洞悉圣经》“金合欢”）。'
 - name: Sitim
   note: Nombre hebreo (Acacias) con que lo trata Perspicacia, «Sitim», núm. 2. No es la Sitim del campamento de Israel en
     las llanuras de Moab, el núm. 1.
+  zh:
+    name: '什亭'
+    note: '《洞悉圣经》“什亭”第2条用的希伯来语名字（金合欢）。不是摩押平原上以色列人安营的什亭，那是第1条。'
 type: valley
 lat: null
 lon: null
@@ -29,6 +35,10 @@ candidates:
   note: Punto de OpenBible para el Wadi en-Nar, en su ficha del valle de Sitim; solo tomamos el punto.
   coord_source: openbible:a01769f
   coord_url: https://www.openbible.info/geo/ancient/a01769f/valley-of-shittim
+  zh:
+    name: '汲沦溪谷下游，往死海去'
+    reason: '《洞悉圣经》“什亭”第2条：如果这个名字指一条具体的河床，可能是汲沦溪的下游。这是它给出的唯一位置。'
+    note: 'OpenBible 给纳尔干河谷的点，在它“什亭谷”条目里；我们只取这个点。'
 summary: 'Cauce seco que Joel 3:18 nombra en una promesa: lo regará un manantial salido de la casa de Jehová, figura de sus
   bendiciones. No se sabe con seguridad dónde estaba.'
 reason: Perspicacia «Sitim», núm. 2, y «Acacia»; Joe 3:18 y su nota. La adoración pura (recuadro 19A) toma el manantial como
@@ -49,11 +59,30 @@ links:
 - title: 'Perspicacia: «Sitim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sitim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“什亭”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%80%E4%BA%AD/'
 - title: 'Perspicacia: «Acacia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acacia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“金合欢”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%87%91%E5%90%88%E6%AC%A2/'
 - title: Joel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/joel/3/
   type: bible
+  zh:
+    title: '约珥书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%8F%A5%E4%B9%A6/3/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '金合欢谷'
+  summary: '珥3:18在应许里提到的干河床：从耶和华的殿流出的泉水要浇灌它，比喻他的祝福。确切位置不明。'
+  reason: '《洞悉圣经》“什亭”第2条和“金合欢”；珥3:18及其注释。《纯真崇拜》（专栏19A）把泉水当作比喻。地点只作为可能提出。'
+  not_claimed:
+  - '它肯定就是汲沦溪下游：《洞悉圣经》只把它作为可能提出。'
+  - '约珥应许的是这片山谷字面上的浇灌。《纯真崇拜》把泉水放在代表耶和华祝福的众河之间，像以西结书47章那条河。'
+  - '它就是摩押平原上以色列人安营的什亭（民25:1；弥6:5）：《洞悉圣经》“什亭”把它另作第1条处理，是“什亭”条目。'
+  checked_on: '2026-11-25'
+  status: pending

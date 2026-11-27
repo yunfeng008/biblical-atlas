@@ -31,13 +31,28 @@ links:
 - title: Jeremías 52 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/52/
   type: bible
+  zh:
+    title: '耶利米书 52（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/52/'
 - title: 'Perspicacia: «Nebuzaradán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nebuzarad%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼布撒拉旦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%83%E6%92%92%E6%8B%89%E6%97%A6/'
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 52030 a 952030: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: '叙事顺序从52030改为952030：系列按事件日期排序，因为这卷书是按主题编排的，不是按发生顺序。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '尼布撒拉旦把745个犹大人掳走'
+  summary: '耶路撒冷陷落约五年后，尼布甲尼撒的护卫长又把745个犹大人掳走，他们可能是逃到邻国避难的人。'
+  reason: '耶52:30，尼布甲尼撒第二十三年；《洞悉圣经》“尼布撒拉旦”把它定在602年。经文没有说他们从哪里出发：巴比伦是他们的目的地，这件事无法定位任何人。按日期排序。'
+  checked_on: '2026-11-25'
+  status: pending

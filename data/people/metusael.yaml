@@ -3,6 +3,8 @@ id: metusael
 name: Metusael
 names:
 - name: Metusael
+  zh:
+    name: 玛土撒利
 perspicacia: '1200003023'
 summary: Hijo de Mehujael, de la línea de Caín por Enoc. Fue padre de Lamec, que no es el Lamec padre de Noé.
 reason: Perspicacia «Metusael»; Gé 4:18.
@@ -13,9 +15,15 @@ links:
 - title: 'Perspicacia: «Metusael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Metusael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛土撒利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%9C%9F%E6%92%92%E5%88%A9/
 - title: Génesis 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/4/
   type: bible
+  zh:
+    title: 创世记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/4/
 relations:
 - type: kin
   person: mehujael
@@ -26,5 +34,14 @@ relations:
   reason: 'Gé 4:18: Mehujael fue padre de Metusael.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创4:18：米户雅利是玛土撒利的父亲。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 玛土撒利
+  reason: 《洞悉圣经》“玛土撒利”；创4:18。
+  summary: 米户雅利的儿子，属该隐经以诺一系。他是拉麦的父亲，拉麦不是挪亚的父亲拉麦。
+  checked_on: '2026-11-27'
+  status: pending

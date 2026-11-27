@@ -3,8 +3,13 @@ id: coa
 name: Coa
 names:
 - name: Coa
+  zh:
+    name: 哥亚
 - name: Qoa
   note: Otra lectura que da la nota de Eze 23:23; es el título del artículo de Perspicacia.
+  zh:
+    name: 哥亚
+    note: 结23:23注释给出的另一种读法；也是《洞悉圣经》文章的标题。
 type: region
 lat: 34.387529
 lon: 47.132096
@@ -26,8 +31,24 @@ links:
 - title: 'Perspicacia: «Qoa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Qoa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哥亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E4%BA%9A/
 - title: Ezequiel 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/23/
   type: bible
+  zh:
+    title: 以西结书 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/23/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 哥亚
+  summary: 一个民族或地区，可能在巴比伦以东，入侵耶路撒冷和犹大的军队有一部分会从那里来。它和古提人有联系，古提人在底格里斯河东和亚述作战。
+  reason: 《洞悉圣经》“哥亚”；结23:23。OpenBible 的坐标：我们只取这个点。
+  coord_note: OpenBible 把它等同于古提姆，在底格里斯河东，取了那个点。《洞悉圣经》认为它可能在巴比伦以东，并收录了人们通常把它和那个地区的古提人联系起来的看法。
+  not_claimed:
+  - 肯定哥亚就是古提人：《洞悉圣经》说人们一般把它和古提人联系起来，没有断定。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: tahan
 name: Tahán
 names:
 - name: Tahán
+  zh:
+    name: 他罕
 perspicacia: '1200004301'
 summary: Efraimita que fundó la familia de los tahanitas. Perspicacia no sabe si es el Tahán de 1 Crónicas 7.
 reason: Perspicacia «Tahán, tahanitas»; Nú 26:35.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Tahán, tahanitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tah%C3%A1n-tahanitas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“他罕”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E7%BD%95/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 relations:
 - type: kin
   person: efrain
@@ -28,6 +36,8 @@ relations:
   reason: Nú 26:35 lo cuenta entre los hijos de Efraín.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:35把他列在以法莲的儿子们当中。
 - type: same_as
   person: tahan-hijo-de-telah
   certainty: possible
@@ -39,5 +49,14 @@ relations:
     Tahán de 1Cr 7:25.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“他罕、他罕人”不能确定，民数记名单中他罕家族的创始人是不是代上7:25的他罕。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 他罕
+  reason: 《洞悉圣经》“他罕、他罕人”；民26:35。
+  summary: 以法莲人，他罕家族的创始人。《洞悉圣经》不知道他是不是代上7章的那个他罕。
+  checked_on: '2026-11-27'
+  status: pending

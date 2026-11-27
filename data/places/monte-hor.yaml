@@ -4,6 +4,9 @@ name: Monte Hor
 names:
 - name: Monte Hor
   note: En hebreo, «Hor la montaña». No es el Hor del límite norte de Canaán (Nú 34:7, 8), que Perspicacia trata aparte.
+  zh:
+    name: 何珥山
+    note: 希伯来文意思是“何珥这座山”。不是迦南北界的何珥山（民34:7、8），《洞悉圣经》把它分开处理。
 type: mountain
 lat: 30.832057
 lon: 35.056872
@@ -30,11 +33,29 @@ links:
 - title: 'Perspicacia: «Hor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何珥山”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E7%8F%A5%E5%B1%B1/
 - title: Números 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/20/
   type: bible
+  zh:
+    title: 民数记 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/20/
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: 民数记 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 在哈·津（杰贝勒·马杜拉）的点，在死海西南。《洞悉圣经》说许多学者更倾向这里；不确定。
+  name: 何珥山
+  not_claimed:
+  - 它是佩特拉附近的杰贝勒·哈伦：那会在以东境内，不在它的边界上。
+  reason: 《洞悉圣经》“何珥”第1条；民20:22-29。传统把它放在佩特拉附近的杰贝勒·哈伦，但那座山在以东境内，以色列没有进去。OpenBible：只取这个点。
+  summary: 以东边界上的山，以色列从加低斯来到这里。摩西在山顶把亚伦的大祭司衣服传给以利亚撒，亚伦死在那里。
+  checked_on: '2026-11-25'
+  status: pending

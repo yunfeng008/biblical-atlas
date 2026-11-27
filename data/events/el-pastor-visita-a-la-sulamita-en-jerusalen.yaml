@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1037 y 1020 a.e.c. (tiempo narrativo: a principios del reinado de Salomón, antes de escribir él El Cantar)'
+  zh:
+    text: '公元前1037年至公元前1020年之间（叙事时间：所罗门作王初期，所罗门写《雅歌》之前）'
 narrative_order:
   series: cantar-de-los-cantares
   order: 4001
@@ -33,11 +35,27 @@ links:
 - title: El Cantar de los Cantares 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/el-cantar-de-los-cantares/4/
   type: bible
+  zh:
+    title: '雅歌 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%9B%85%E6%AD%8C/4/'
 - title: El Cantar de los Cantares 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/el-cantar-de-los-cantares/5/
   type: bible
+  zh:
+    title: '雅歌 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%9B%85%E6%AD%8C/5/'
 - title: 'Perspicacia: «Cantar de los Cantares, El»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cantar-de-los-Cantares-El/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅歌”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%AD%8C/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '牧人在耶路撒冷探望书拉密女'
+  summary: '爱她的牧人跟着王的队伍来到耶路撒冷，寻找蒙着面纱的书拉密女。他赞美她的美丽，把她比作一座封闭的园子；她想离开这城，邀请他进来，他答应了。'
+  reason: '《洞悉圣经》“雅歌”（“梗概”和专栏）和《圣经全部是受上帝感示的，都是有益的》第22卷说，歌4:1-5:1发生在耶路撒冷，在王到达之后。牧人没有名字。日期与王到达的日期相同。'
+  checked_on: '2026-11-25'
+  status: pending

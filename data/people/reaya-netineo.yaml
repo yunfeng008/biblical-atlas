@@ -3,6 +3,8 @@ id: reaya-netineo
 name: Reayá
 names:
 - name: Reayá
+  zh:
+    name: '利亚雅'
 perspicacia: 1200003654#3
 summary: Sus descendientes, siervos del templo o netineos, se cuentan entre los que volvieron de Babilonia en 537 a.e.c.
 reason: Perspicacia «Reayá», núm. 3; Esd 2:47.
@@ -14,9 +16,19 @@ links:
 - title: 'Perspicacia: «Reayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Reay%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利亚雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E4%BA%9A%E9%9B%85/'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - reaya-hijo-de-miqueas
 - reaya-hijo-de-sobal
 disambiguation: 'Reayá núm. 3 de Perspicacia: antepasado de netineos (Esd 2:47), no el descendiente de Judá ni el rubenita.'
+zh:
+  name: '利亚雅'
+  disambiguation: '《洞悉圣经》第3号利阿雅：尼提宁人的祖先（拉2:47），不是犹大的后裔，也不是流便人。'
+  summary: '他的子孙，即殿役或尼提宁，列在公元前537年从巴比伦返回的人中。'
+  reason: '《洞悉圣经》“利亚雅”第3号；拉2:47。'
+  checked_on: '2026-11-27'
+  status: pending

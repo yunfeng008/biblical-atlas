@@ -3,6 +3,8 @@ id: maaseya-hijo-de-adaya
 name: Maaseya
 names:
 - name: Maaseya
+  zh:
+    name: 玛西雅
 perspicacia: 1200002811#2
 disambiguation: Maaseya hijo de Adaya, jefe de cien en la coronación de Jehoás; no ninguno de los Maaseya de Jeremías ni los
   demás que distingue Perspicacia.
@@ -34,6 +36,8 @@ date:
   type: anchored
   chronology: tnm
   text: 898 a.e.c.
+  zh:
+    text: 公元前898年
 summary: Hijo de Adaya. Fue uno de los cinco jefes de cien con los que el sumo sacerdote Jehoiadá pactó para dar el trono
   de Judá a Jehoás, su heredero legítimo, y no a Atalía.
 reason: Perspicacia «Maaseya», núm. 2; 2Cr 23:1. Año de la coronación de Jehoás, 898 a.e.c., según el estudio 3.
@@ -45,6 +49,9 @@ links:
 - title: 'Perspicacia: «Maaseya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maaseya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%A5%BF%E9%9B%85/
 relations:
 - type: kin
   person: adaya-padre-de-maaseya
@@ -56,5 +63,15 @@ relations:
   reason: 2Cr 23:1 lo llama Maaseya hijo de Adaya.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下23:1称他为亚大雅的儿子玛西雅。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 玛西雅
+  disambiguation: 亚大雅的儿子玛西雅，约阿施加冕时的百夫长；不是耶利米书里的玛西雅，也不是《洞悉圣经》区分的其他玛西雅。
+  summary: 亚大雅的儿子。他是五个百夫长之一，大祭司耶何耶大和他们立约，把犹大的王位给合法的继承人约阿施，不给亚他利雅。
+  reason: 《洞悉圣经》“玛西雅”第2条；代下23:1。约阿施加冕的年份，公元前898年，按研究3。
+  checked_on: '2026-11-27'
+  status: pending

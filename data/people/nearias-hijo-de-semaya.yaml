@@ -3,6 +3,8 @@ id: nearias-hijo-de-semaya
 name: Nearías
 names:
 - name: Nearías
+  zh:
+    name: 尼利雅
 perspicacia: 1200003194#2
 disambiguation: Nearías de la línea de David (núm. 2 de Perspicacia); no el simeonita hijo de Isí.
 summary: Descendiente de David; 1Cr 3:22, 23 lo hace hijo de Semaya y padre de tres hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Nearías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Near%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%88%A9%E9%9B%85/
 relations:
 - type: kin
   person: semaya-hijo-de-secanias
@@ -25,7 +30,17 @@ relations:
   reason: '1Cr 3:22: uno de los hijos de Semaya.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:22：示玛雅的儿子之一。
 distinct_from:
 - nearias-hijo-de-isi
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 大卫一系的尼利雅（《洞悉圣经》第2条）；不是西缅人、以示的儿子。
+  name: 尼利雅
+  reason: 《洞悉圣经》“尼利雅”；代上3:22。
+  summary: 大卫的后代；代上3:22、23说他是示玛雅的儿子、三个儿子的父亲。
+  checked_on: '2026-11-27'
+  status: pending

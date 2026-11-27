@@ -8,6 +8,8 @@ stops:
   - Jn 11:55-12:1
   text: Al ponerse el sol empieza el 8 de nisán, un sábado. Jesús llega a Betania, a casa de sus amigos, seis días
     antes de la Pascua.
+  zh:
+    text: '日落时，尼散月8日，一个安息日开始了。耶稣来到伯大尼，住在朋友家里，离逾越节还有六天。'
 - sel: event:maria-unge-a-jesus
   t: 33.23051
   passages:
@@ -23,6 +25,16 @@ stops:
     - Zaqueo
     answer: Simón el leproso
     explanation: Según Mt 26:6 y Mr 14:3, la cena fue en Betania, en la casa de Simón, llamado el leproso.
+    zh:
+      text: '马利亚膏耶稣的那顿饭是在谁家里？'
+      options:
+      - '拉撒路'
+      - '长大麻风的西门'
+      - '撒该'
+      answer: '长大麻风的西门'
+      explanation: '按太26:6和可14:3，饭是在伯大尼，在西门的家里，西门被称为长大麻风的人。'
+  zh:
+    text: '安息日过后，耶稣在长大麻风的西门家里吃饭。马利亚把极贵的哪哒香膏倒在他身上，犹大抱怨花得太多。'
 - sel: event:entrada-triunfal-en-jerusalen
   t: 33.23215
   passages:
@@ -31,18 +43,25 @@ stops:
   text: De día, desde Betfagué, baja el monte de los Olivos montado en un burro. La gente lo aclama como rey y
     él llora al ver la ciudad.
   unknown: 'Dónde estaba exactamente Betfagué: la tradición dice et-Tur; otros, Abu Dis.'
+  zh:
+    text: '白天，耶稣从伯法其出发，骑着驴下橄榄山。众人欢呼他为王，他看见那城就哭了。'
+    unknown: '伯法其的确切位置在哪里：传统说法是杜尔，也有人说是阿布迪斯。'
 - sel: event:higuera-maldita-y-limpieza-del-templo
   t: 33.23434
   passages:
   - Mr 11:12-19
   text: Duerme en Betania y vuelve temprano. Maldice una higuera sin fruto y echa del templo a los que compran
     y venden.
+  zh:
+    text: '耶稣在伯大尼过夜，清早回来。咒诅了一棵不结果子的无花果树，把圣殿里买卖的人赶了出去。'
 - sel: event:senal-de-su-presencia
   t: 33.23708
   passages:
   - Mt 21:23-25:46
   text: 'Último día de enseñanza en el templo: preguntas trampa, parábolas y la ofrenda de la viuda. Por la tarde,
     sentado en el monte de los Olivos, explica la señal de su presencia.'
+  zh:
+    text: '在圣殿里教导的最后一天：设圈套的问题、比喻和寡妇的捐献。下午，耶稣坐在橄榄山上，讲解他临在的预兆。'
 - sel: event:judas-acuerda-la-traicion
   t: 33.23982
   passages:
@@ -56,12 +75,24 @@ stops:
     - Un talento
     answer: 30 piezas de plata
     explanation: Mt 26:15. Según Éx 21:32, era el precio de un esclavo.
+    zh:
+      text: '犹大出卖耶稣得了多少钱？'
+      options:
+      - '30块银子'
+      - '300个银币'
+      - '一他连得'
+      answer: '30块银子'
+      explanation: '太26:15。按出21:32，这是买一个奴仆的价钱。'
+  zh:
+    text: '耶稣与门徒一起度过这一天。犹大去见祭司长，商定要出卖他。'
 - sel: event:preparativos-de-la-pascua
   t: 33.24256
   passages:
   - Lu 22:7-13
   text: Pedro y Juan preparan la Pascua en una habitación de arriba de Jerusalén. Al caer la tarde llega Jesús
     con los demás.
+  zh:
+    text: '彼得和约翰在耶路撒冷楼上的一间屋子里预备逾越节。傍晚，耶稣与其他门徒到了。'
 - sel: event:cena-del-senor
   t: 33.2442
   passages:
@@ -75,12 +106,24 @@ stops:
     - 'No'
     answer: 'No'
     explanation: Comparando Mt 26:20-29 con Jn 13:21-30 se ve que salió antes, según Perspicacia «Judas».
+    zh:
+      text: '耶稣设立主的晚餐时，犹大在场吗？'
+      options:
+      - '在'
+      - '不在'
+      answer: '不在'
+      explanation: '对照太26:20-29和约13:21-30可以看出，他在那之前就出去了，按《洞悉圣经》“犹大”。'
+  zh:
+    text: '尼散月14日开始了。逾越节后，耶稣打发犹大出去，用饼和酒设立了主的晚餐。'
 - sel: event:arresto-en-getsemani
   t: 33.24461
   passages:
   - Jn 18:1-12
   text: Cruza el Cedrón y ora en Getsemaní. Judas llega con gente armada, lo identifica con un beso y lo arrestan.
   unknown: 'El lugar exacto del jardín: los árboles se talaron en 70 e.c. y solo queda la tradición.'
+  zh:
+    text: '耶稣过了汲沦溪，在客西马尼园祷告。犹大带着武装的人来，用亲吻认出他，耶稣就被捕了。'
+    unknown: '园子的确切位置：树木在公元70年被砍光了，只剩下传统说法。'
 - sel: event:juicio-ante-el-sanedrin
   t: 33.24488
   passages:
@@ -88,12 +131,17 @@ stops:
   text: De noche lo interroga Anás y lo juzga el Sanedrín en casa de Caifás. En el patio, Pedro niega tres veces
     conocerlo.
   unknown: 'Dónde estaba la casa de Caifás: B12-B la marca con interrogación.'
+  zh:
+    text: '夜间，亚那审问他，议会在该亚法家里审判他。在院子里，彼得三次否认认识他。'
+    unknown: '该亚法的家在哪里：附录B12-B上打了问号。'
 - sel: event:ante-pilato-y-herodes
   t: 33.24543
   passages:
   - Lu 23:1-25
   text: Al amanecer lo llevan a Pilato, que lo envía a Herodes Antipas y lo recibe de vuelta. La multitud pide
     a Barrabás.
+  zh:
+    text: '天亮时，他们把耶稣带到彼拉多那里，彼拉多把他送到希律·安提帕那里，又接了回来。群众要求释放巴拉巴。'
 - sel: event:muerte-de-jesus
   t: 33.24625
   passages:
@@ -109,17 +157,32 @@ stops:
     - Las 3 de la tarde
     answer: Las 3 de la tarde
     explanation: La hora novena de Mr 15:34 equivale a cerca de las 3 de la tarde, según la nota de estudio.
+    zh:
+      text: '耶稣大约在几点死去？'
+      options:
+      - '早上9点'
+      - '中午'
+      - '下午3点'
+      answer: '下午3点'
+      explanation: '可15:34的第九小时相当于下午约3点，按学习注释。'
+  zh:
+    text: '在城外的各各他，他们把他钉在十字架上。经过三小时的黑暗，耶稣在下午约3点死去。'
+    unknown: '各各他在哪里：只知道在城墙外面。'
 - sel: event:entierro-de-jesus
   t: 33.24653
   passages:
   - Jn 19:38-42
   text: Antes de que empiece el sábado, José de Arimatea y Nicodemo ponen el cuerpo en una tumba nueva de un jardín
     cercano.
+  zh:
+    text: '安息日开始之前，亚利马太的约瑟和尼哥底母把遗体放在附近花园里的一座新坟墓中。'
 - sel: event:guardia-en-la-tumba
   t: 33.24803
   passages:
   - Mt 27:62-66
   text: 15 de nisán, sábado grande. Los sacerdotes consiguen de Pilato una guardia, y sellan la tumba.
+  zh:
+    text: '尼散月15日，大安息日。祭司长从彼拉多那里要来一队兵，封住了坟墓。'
 - sel: event:resurreccion-de-jesus
   t: 33.25091
   passages:
@@ -127,23 +190,32 @@ stops:
   - Jn 20:1-18
   text: Al amanecer del 16 de nisán, las mujeres encuentran la tumba vacía. Jesús ha sido resucitado y ese día
     se aparece cinco veces.
+  zh:
+    text: '尼散月16日清晨，妇女们发现坟墓空了。耶稣已经复活，当天显现了五次。'
 - sel: event:camino-de-emaus
   t: 33.25187
   passages:
   - Lu 24:13-35
   text: Por la tarde camina con Cleopas y otro discípulo hacia Emaús, a unos 11 km. Lo reconocen al partir el pan.
   unknown: 'Dónde estaba Emaús: se han propuesto una docena de lugares.'
+  zh:
+    text: '下午，耶稣与革流巴和另一个门徒一起走向以马忤斯，约11公里。擘饼的时候，他们认出了他。'
+    unknown: '以马忤斯在哪里：已经提出了十几个地点。'
 - sel: event:ascension-de-jesus
   t: 33.35626
   passages:
   - Hch 1:3-12
   - Lu 24:50-53
   text: Cuarenta días después, desde el monte de los Olivos, junto a Betania, Jesús sube al cielo ante los apóstoles.
+  zh:
+    text: '四十天后，耶稣在伯大尼附近的橄榄山上，在使徒面前升上天去。'
 - sel: event:pentecostes-33
   t: 33.38509
   passages:
   - Hch 2:1-4
   text: Diez días más tarde, el 6 de siván, los discípulos reunidos en Jerusalén reciben espíritu santo.
+  zh:
+    text: '十天后，西弯月6日，聚集在耶路撒冷的门徒领受了圣灵。'
 sources:
 - tnm-b12-a
 - tnm-b12-b
@@ -154,3 +226,9 @@ reason: Las láminas B12-A y B12-B dan cada día del 8 al 16 de nisán; A7-G y A
   y Pentecostés.
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '耶稣的最后一周'
+  reason: '附录B12-A和B12-B给出了尼散月8日到16日每一天；附录A7-G和A7-H给出了地点；研究3给出了升天和五旬节。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: pedaya-descendiente-de-paros
 name: Pedaya
 names:
 - name: Pedaya
+  zh:
+    name: 毗大雅
 perspicacia: 1200003414#5
 disambiguation: El de la familia de Parós que reparó la muralla (Ne 3:25), núm. 5 de Perspicacia «Pedaya»; no los otros Pedaya
   que numera.
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Pedaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pedaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比大雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%A4%A7%E9%9B%85/
 relations:
 - type: kin
   person: paros
@@ -35,5 +40,15 @@ relations:
   reason: Ne 3:25 lo llama hijo de Parós; Perspicacia «Pedaya», núm. 5, y «Parós» lo dan como miembro de esa familia.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:25称他为巴录的儿子；《洞悉圣经》“毗大雅”第5条和“巴录”说他是那个家族的人。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 巴录家族中修造城墙的人（尼3:25），《洞悉圣经》“毗大雅”第5条；不是《洞悉圣经》列出的其他毗大雅。
+  name: 毗大雅
+  reason: 《洞悉圣经》“毗大雅”第5条和“巴录”；尼3:25。
+  summary: 巴录的后代。尼希米时代，他修造了耶路撒冷城墙的一段。
+  checked_on: '2026-11-27'
+  status: pending

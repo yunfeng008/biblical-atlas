@@ -3,6 +3,8 @@ id: sitri
 name: Sitrí
 names:
 - name: Sitrí
+  zh:
+    name: 西提利
 perspicacia: '1200004151'
 summary: Uno de los tres hijos de Uziel, de la rama levita de Cohat. Era primo hermano de Moisés y Aarón, de la época en
   que Israel servía como esclavo en Egipto.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Sitrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sitr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西提利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%8F%90%E5%88%A9/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: uziel-hijo-de-cohat
@@ -28,6 +36,8 @@ relations:
   reason: 'Éx 6:22: hijo de Uziel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:22：乌薛的儿子。
 - type: lived_in
   place: egipto
   inferred: true
@@ -37,5 +47,14 @@ relations:
   reason: 'Perspicacia «Sitrí»: levita de los años de esclavitud en Egipto, hijo de Uziel (Éx 6:18, 22).'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西提利”：他是利未人，生活在以色列人在埃及为奴的年代，是乌薛的儿子（出6:18、22）。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 西提利
+  reason: 《洞悉圣经》“西提利”；出6:22。
+  summary: 乌薛的三个儿子之一，属利未人哥辖一系。他是摩西和亚伦的堂兄弟，生活在以色列人在埃及为奴的时代。
+  checked_on: '2026-11-27'
+  status: pending

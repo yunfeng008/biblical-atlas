@@ -3,6 +3,8 @@ id: sedequias-hijo-de-hananias
 name: Sedequías
 names:
 - name: Sedequías
+  zh:
+    name: 西底家
 perspicacia: 1200004685#2
 disambiguation: El príncipe hijo de Hananías; no el rey Sedequías, ni Sedequías hijo de Quenaaná, ni el profeta falso hijo
   de Maaseya.
@@ -22,9 +24,15 @@ links:
 - title: 'Perspicacia: «Sedequías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sedequ%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西底家”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%BA%95%E5%AE%B6/
 - title: Jeremías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/36/
   type: bible
+  zh:
+    title: 耶利米书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/36/
 relations:
 - type: kin
   person: hananias-padre-de-sedequias
@@ -36,6 +44,8 @@ relations:
   reason: Jer 36:12 lo llama Sedequías hijo de Hananías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶36:12称他为哈拿尼雅的儿子西底家。
 - type: tie
   person: jehoiaquim
   word: master
@@ -47,5 +57,15 @@ relations:
     de la corte.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶36:12：他是聚集在约雅敬王宫里的首领之一；36:12的注释称他们为朝廷官员。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 哈拿尼雅的儿子、首领西底家；不是西底家王，也不是基拿拿的儿子西底家，也不是玛西雅的儿子、假先知西底家。
+  name: 西底家
+  reason: 《洞悉圣经》“西底家”第2条；耶36:12。
+  summary: 约雅敬时代的犹大首领，哈拿尼雅的儿子。米该亚向众首领讲述巴录所读的内容时，他和其他首领一起在书记的房间里。
+  checked_on: '2026-11-27'
+  status: pending

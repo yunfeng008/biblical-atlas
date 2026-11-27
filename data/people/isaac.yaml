@@ -3,6 +3,8 @@ id: isaac
 name: Isaac
 names:
 - name: Isaac
+  zh:
+    name: 以撒
 date:
   from: -1917
   to: -1737
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1918-1738 a.e.c.
+  zh:
+    text: 公元前1918-1738年
 summary: Hijo único de Abrahán y Sara, el heredero prometido. Se dejó atar sobre el altar en Moria. Se casó con Rebeca,
   fue padre de Esaú y Jacob, y murió a los 180 años.
 reason: 'Perspicacia «Isaac», párr. 2, 11, 12, 16 y 21: nace en 1918 y muere en 1738 a.e.c. El cuadro del estudio 3 da los
@@ -41,9 +45,15 @@ links:
 - title: 'Perspicacia: «Isaac»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isaac/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%92%92/
 - title: Génesis 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/21/
   type: bible
+  zh:
+    title: 创世记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/21/
 relations:
 - type: kin
   person: abrahan
@@ -69,6 +79,8 @@ relations:
   reason: 'Perspicacia «Isaac», párr. 2: único hijo de Abrahán y su esposa Sara (Gé 21:2, 3).'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以撒”第2段：他是亚伯拉罕和妻子撒拉唯一的儿子（创21:2、3）。
 - type: kin
   person: sara
   word: mother
@@ -82,6 +94,8 @@ relations:
   reason: 'Perspicacia «Isaac», párr. 2: único hijo de Abrahán y su esposa Sara (Gé 21:2, 3).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以撒”第2段：他是亚伯拉罕和妻子撒拉唯一的儿子（创21:2、3）。
 - type: lived_in
   place: beer-seba
   inferred: false
@@ -93,6 +107,8 @@ relations:
     26:23).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以撒”第19段和“别是巴”第6段：受到非利士人骚扰后，他从基拉耳搬到别是巴（创26:23）。
 - type: lived_in
   place: hebron
   inferred: false
@@ -102,6 +118,8 @@ relations:
   reason: 'Perspicacia «Isaac», párr. 21: cuando Jacob volvió, Isaac vivía en Hebrón (Gé 35:27).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以撒”第21段：雅各回来时，以撒住在希伯仑（创35:27）。
 - type: lived_in
   place: negueb
   inferred: false
@@ -111,6 +129,8 @@ relations:
   reason: 'Gé 24:62: vivía en la tierra del Négueb.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创24:62：他住在南地。
 - type: kin
   person: ismael-hijo-de-abrahan
   word: half_brother
@@ -125,6 +145,8 @@ relations:
     «Isaac» e «Ismael» los llaman medios hermanos.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:9：他的儿子以撒和以实玛利埋葬了亚伯拉罕；一个是撒拉的儿子，一个是夏甲的儿子（创21:9、10）。《洞悉圣经》“以撒”和“以实玛利”称他们为同父异母的兄弟。
 - type: lived_in
   place: beer-lahai-roi
   inferred: false
@@ -134,6 +156,8 @@ relations:
   reason: 'Gé 25:11: tras la muerte de Abrahán, Isaac vivía cerca de Beer-Lahái-Roí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创25:11：亚伯拉罕死后，以撒住在庇耳拉海莱附近。
 - type: lived_in
   place: guerar
   inferred: false
@@ -143,6 +167,8 @@ relations:
   reason: 'Gé 26:1, 6: por el hambre se fue a Guerar y se quedó a vivir allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创26:1、6：因为饥荒，他去了基拉耳，住在那里。
 - type: lived_in
   place: valle-de-guerar
   inferred: false
@@ -152,6 +178,8 @@ relations:
   reason: 'Gé 26:17: tras irse de Guerar, puso su campamento en el valle y vivió allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创26:17：离开基拉耳后，他在谷里安营，住在那里。
 - type: lived_in
   place: mamre
   inferred: false
@@ -161,6 +189,8 @@ relations:
   reason: 'Gé 35:27: Abrahán e Isaac vivieron como extranjeros en Mamré; Perspicacia «Mamré», núm. 2.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创35:27：亚伯拉罕和以撒在幔利作寄居者；《洞悉圣经》“幔利”第2条。
 - type: died_in
   place: hebron
   inferred: true
@@ -170,6 +200,8 @@ relations:
   reason: 'Gé 35:27-29: Jacob llegó adonde estaba Isaac, en Hebrón, y allí murió. Perspicacia «Isaac», párr. 21.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创35:27-29：雅各来到以撒那里，在希伯仑，以撒就在那里去世。《洞悉圣经》“以撒”第21段。
 - type: kin
   person: rebeca
   word: wife
@@ -184,6 +216,8 @@ relations:
   reason: 'Gé 24:67: Isaac tomó a Rebeca por esposa; Gé 25:20: tenía 40 años. Perspicacia «Rebeca», párr. 6.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创24:67：以撒娶利百加为妻；创25:20：他四十岁。《洞悉圣经》“利百加”第6段。
 - type: lived_in
   place: canaan
   inferred: false
@@ -194,6 +228,15 @@ relations:
   reason: 'Sl 105:9-12: heredero del juramento sobre Canaán, vivió allí como extranjero.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 诗105:9-12：他是关于迦南的誓言的继承人，在那里作寄居者。
 perspicacia: '1200002203'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 以撒
+  reason: 《洞悉圣经》“以撒”第2、11、12、16、21段：他生于公元前1918年，死于公元前1738年。研究3的表格给出的也是这些年份。
+  summary: 亚伯拉罕和撒拉唯一的儿子，是应许的继承人。他甘愿被绑在摩利亚的祭坛上。他娶了利百加，生了以扫和雅各，活到180岁去世。
+  checked_on: '2026-11-27'
+  status: pending

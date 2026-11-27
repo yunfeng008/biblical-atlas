@@ -3,6 +3,8 @@ id: abitub
 name: Abitub
 names:
 - name: Abitub
+  zh:
+    name: 亚比突
 perspicacia: '1200000055'
 summary: Benjamita; sus padres fueron Saharaim y Husim.
 reason: Perspicacia «Abitub»; 1Cr 8:8, 11.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Abitub»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abitub/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比突”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E7%AA%81/
 relations:
 - type: kin
   person: saharaim
@@ -23,6 +28,8 @@ relations:
   reason: 1Cr 8:11 lo cuenta entre los hijos de Saharaim.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:11把他列在沙哈连的儿子当中。
 - type: kin
   person: husim-esposa-de-saharaim
   word: mother
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 8:11: su madre fue Husim.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:11：他的母亲是户伸。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚比突
+  reason: 《洞悉圣经》“亚比突”；代上8:8、11。
+  summary: 便雅悯人；父母是沙哈连和户伸。
+  checked_on: '2026-11-27'
+  status: pending

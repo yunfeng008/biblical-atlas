@@ -3,6 +3,8 @@ id: azazias-comisionado-de-ezequias
 name: Azazías
 names:
 - name: Azazías
+  zh:
+    name: 亚撒细雅
 perspicacia: 1200000489#3
 disambiguation: Comisionado de Ezequías (2Cr 31:13). Perspicacia «Azazías», núm. 3; no es el arpista de David ni el padre
   de Hosea.
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Azazías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azaz%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92%E8%A5%BF%E9%9B%85/
 relations:
 - inferred: false
   type: accompanies
@@ -29,6 +34,8 @@ relations:
   reason: '2Cr 31:13: uno de los diez levitas que ayudaban a Conanías con las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:13：奉王命协助哥楠雅管理奉献的十个利未人之一。
 - inferred: false
   type: accompanies
   person: simei-hermano-de-conanias
@@ -38,5 +45,15 @@ relations:
   reason: '2Cr 31:12, 13: ayudante de Simeí, el segundo encargado de las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:12、13：奉王命协助示每（奉献的第二负责人）。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 希西家的督办官（代下31:13）。《洞悉圣经》“亚撒细雅”第3条；不是大卫的琴师，也不是何细亚的父亲。
+  name: 亚撒细雅
+  reason: 《洞悉圣经》“亚撒细雅”第3条；代下31:12、13。
+  summary: 利未人，希西家王任命的十个人之一，协助哥楠雅和他的兄弟示每看管百姓送到圣殿的东西。
+  checked_on: '2026-11-27'
+  status: pending

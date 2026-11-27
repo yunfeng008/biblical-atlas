@@ -11,6 +11,8 @@ date:
   text: cerca de la Pascua de 32 e.c.
   detail:
     month: nisan
+  zh:
+    text: '公元32年逾越节前后'
 narrative_order:
   series: a7
   order: 52
@@ -40,3 +42,10 @@ sources:
 - isaias-54
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '耶稣说自己是生命的粮'
+  summary: '在迦百农的会堂里，耶稣对那些为饼来找他的人说，自己就是生命的粮，许多门徒因此离开了他；彼得代表十二使徒回答，耶稣提醒他们当中有一个是毁谤者。'
+  reason: '附录A7-D第11行：迦百农。《洞悉圣经》“迦百农”（第10段）说这次讲论使跟从他的人减少；“犹大”（第4条）指出那个毁谤者是谁。'
+  checked_on: '2026-11-25'
+  status: pending

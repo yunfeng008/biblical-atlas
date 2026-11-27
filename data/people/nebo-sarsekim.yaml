@@ -3,8 +3,13 @@ id: nebo-sarsekim
 name: Nebo-Sarsekim
 names:
 - name: Nebo-Sarsekim
+  zh:
+    name: 尼布沙斯基
 - name: Sarsekim
   note: Así lo llama Perspicacia, que sigue la otra división del texto hebreo que recoge la nota al pie de Jer 39:3.
+  zh:
+    name: 沙斯基
+    note: 《洞悉圣经》这样称呼他，依据耶39:3脚注所收的希伯来文另一种分段。
 perspicacia: '1200003844'
 date:
   from: -606
@@ -14,6 +19,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c.
+  zh:
+    text: 公元前607年
 summary: Príncipe babilonio con el título de rabsarís, el jefe de los funcionarios de la corte. Entró en Jerusalén entre los
   primeros cuando el ejército abrió brecha en la muralla, en el verano de 607 a.e.c.
 reason: Jer 39:3 y su nota al pie; Perspicacia «Sarsekim» y «Rabsarís». La nota de Jer 39:13 explica el título.
@@ -26,12 +33,21 @@ links:
 - title: 'Perspicacia: «Sarsekim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sarsekim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒西金”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%A5%BF%E9%87%91/
 - title: 'Perspicacia: «Rabsarís»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rabsar%C3%ADs/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“内臣长”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%86%85%E8%87%A3%E9%95%BF/
 - title: Jeremías 39 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/39/
   type: bible
+  zh:
+    title: 耶利米书 39（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/39/
 relations:
 - type: tie
   person: nabucodonosor-ii
@@ -43,5 +59,14 @@ relations:
   reason: Jer 39:3 lo cuenta entre los príncipes del rey de Babilonia, que Jer 39:1 llama Nabucodonosor.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶39:3把他列在巴比伦王的众首领之中，耶39:1称那王为尼布甲尼撒。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 尼布沙斯基
+  reason: 耶39:3及其脚注；《洞悉圣经》“沙斯基”和“拉撒力”。耶39:13的注释解释这个头衔。
+  summary: 巴比伦王子，头衔是拉撒力，就是王宫官员的首领。公元前607年夏天，军队在城墙上打开缺口，他是最先进耶路撒冷的人之一。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: iru
 name: Iru
 names:
 - name: Iru
+  zh:
+    name: 以路
 perspicacia: '1200002202'
 summary: El primer hijo de Caleb el espía que se nombra. Algunos eruditos creen que el nombre era Ir y que la u es la conjunción
   hebrea «y».
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Iru»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Iru/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以路”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%B7%AF/
 relations:
 - type: kin
   person: caleb-hijo-de-jefune
@@ -25,5 +30,14 @@ relations:
   reason: '1Cr 4:15: uno de los hijos de Caleb hijo de Jefuné.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:15：他是耶孚尼的儿子迦勒的儿子之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以路
+  reason: 《洞悉圣经》“以路”；代上4:15。
+  summary: 探子迦勒所生的儿子中提到的第一个。有些学者认为他的名字本是“以利”，最后的 u 是希伯来语连词“和”。
+  checked_on: '2026-11-27'
+  status: pending

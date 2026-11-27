@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 940 y 920 a.e.c. (tiempo narrativo: durante el reinado de Acab)'
+  zh:
+    text: '公元前940年到920年之间（叙事时间：亚哈统治时期）'
 narrative_order:
   series: elias-profeta
   order: 1
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 940 y 920 a.e.c. (tiempo narrativo: durante el reinado de Acab)'
+    zh:
+      text: '公元前940年到920年之间（叙事时间：亚哈统治时期）'
   note: Al este del Jordán; bebe del arroyo hasta que se seca.
   reason: 1Re 17:3-5 lo manda a Kerit y cuenta que fue. Fecha del suceso los-cuervos-alimentan-a-elias-en-el-valle-de-kerit.
   sources:
@@ -48,6 +52,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在约旦河东；他喝溪水，直到溪水干了。'
+    reason: '王上17:3-5叫他去基立溪，并说他去了。日期见“乌鸦在基立溪旁喂养以利亚”事件。'
 - order: 2
   place: sarepta
   reference: 1Re 17:8-24
@@ -59,6 +66,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 940 y 920 a.e.c. (tiempo narrativo: durante el reinado de Acab)'
+    zh:
+      text: '公元前940年到920年之间（叙事时间：亚哈统治时期）'
   note: Ciudad de Sidón. Allí devuelve la vida al hijo de la viuda.
   reason: 1Re 17:9, 10 lo lleva a Sarepta; Lu 4:25, 26 lo recuerda. Fecha del suceso elias-y-la-viuda-de-sarepta.
   sources:
@@ -68,3 +77,12 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '西顿的城市。他在那里使寡妇的儿子复活。'
+    reason: '王上17:9、10说他来到撒勒法；路4:25、26提到这件事。日期见“以利亚和撒勒法寡妇：面粉和油没有用完”事件。'
+zh:
+  name: '以利亚藏身在基立溪和撒勒法'
+  summary: '向亚哈宣告旱灾后，以利亚藏身在约旦河对岸的基立溪谷，乌鸦给他送食物。溪水干了，耶和华叫他去撒勒法，一个寡妇在那里供养他。'
+  reason: '王上17:2-10按次序给出两个阶段；他与亚哈说话的地方没有提到。日期见“乌鸦在基立溪旁喂养以利亚”和“以利亚和撒勒法寡妇：面粉和油没有用完”事件。'
+  checked_on: '2026-11-25'
+  status: pending

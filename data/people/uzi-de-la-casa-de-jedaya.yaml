@@ -3,6 +3,8 @@ id: uzi-de-la-casa-de-jedaya
 name: Uzí
 names:
 - name: Uzí
+  zh:
+    name: 乌西
 perspicacia: 1200004533#6
 summary: Cabeza de la casa sacerdotal de Jedayá en días de Joiaquim. Perspicacia ve posible que sea el sacerdote Uzí de la
   inauguración del muro.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Uzí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%A5%BF/
 relations:
 - type: kin
   person: jedaya-antepasado-de-uzi
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 12:12-21: Uzí encabezaba la casa paterna que llevaba el nombre de este sacerdote.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12-21：乌西是以这祭司命名的族长的首领。
 - type: holds_office
   office: priest
   inferred: false
@@ -32,6 +39,8 @@ relations:
   reason: 'Ne 12:12: los jefes de las casas paternas de días de Joiaquim eran sacerdotes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12：约雅金时代族长的首领都是祭司。
 - type: same_as
   person: uzi-sacerdote-de-la-inauguracion
   certainty: possible
@@ -42,6 +51,8 @@ relations:
   reason: 'Perspicacia «Uzí», núm. 6 y 7: es posible que el cabeza de la casa de Jedayá sea el sacerdote de Ne 12:42.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“乌西”第6和第7条：耶大雅家族的首领可能是尼12:42的祭司。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -52,3 +63,11 @@ distinct_from:
 - uzi-hijo-de-micri
 disambiguation: 'Uzí núm. 6 de Perspicacia: el cabeza de la casa de Jedayá (Ne 12:19); no los demás Uzí que registra Perspicacia
   «Uzí».'
+
+zh:
+  disambiguation: 《洞悉圣经》第6条的乌西：耶大雅家族的首领（尼12:19），不是《洞悉圣经》“乌西”记载的其他乌西。
+  name: 乌西
+  reason: 《洞悉圣经》“乌西”第6条；尼12:1、12、19。
+  summary: 约雅金时代耶大雅祭司家族的首领。《洞悉圣经》认为他可能就是城墙落成典礼上的祭司乌西。
+  checked_on: '2026-11-27'
+  status: pending

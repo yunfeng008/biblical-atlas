@@ -3,6 +3,8 @@ id: hasabias-merarita
 name: Hasabías
 names:
 - name: Hasabías
+  zh:
+    name: 哈沙比雅
 perspicacia: null
 disambiguation: El levita merarita de Esd 8:19, sin entrada en Perspicacia; quizá el Hasabías de Esd 8:24, pero no los demás
   Hasabías.
@@ -28,6 +30,9 @@ links:
 - title: 'Perspicacia: «Hasabías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hasab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈沙比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%B2%99%E6%AF%94%E9%9B%85/
 relations:
 - type: kin
   person: merari
@@ -38,6 +43,8 @@ relations:
   reason: 'Esd 8:19: Hasabías era de los meraritas.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:19：哈沙比雅是米拉利人。
 - type: accompanies
   person: esdras
   date:
@@ -48,6 +55,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -55,6 +64,8 @@ relations:
   reason: 'Esd 8:19: lo trajeron con Jesayá y sus familias, 20 hombres, para el viaje de Esdras.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:19：他们把他和耶筛亚及其家人、共20人带来，参加以斯拉的旅程。
 - type: same_as
   person: hasabneya-levita-de-la-confesion
   certainty: possible
@@ -65,5 +76,15 @@ relations:
   reason: 'Perspicacia «Hasabneya», núm. 2: el levita de Ne 9:5 quizá era uno de los levitas llamados Hasabías, como este.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哈沙尼雅”第2条：尼9:5的利未人也许是一位名叫哈沙比雅的利未人，就像这位。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 拉8:19的米拉利利未人，没有《洞悉圣经》的独立条目；也许就是拉8:24的哈沙比雅，但不是其他哈沙比雅。
+  name: 哈沙比雅
+  reason: 拉8:19；《洞悉圣经》“哈沙比雅”第7条在讲拉8:24的祭司首领时提到他。
+  summary: 米拉利的利未人，是从迦西斐雅和耶筛亚及其家人一起带来的20人之一，参加公元前468年以斯拉的旅程。《洞悉圣经》没有给他独立条目。
+  checked_on: '2026-11-27'
+  status: pending

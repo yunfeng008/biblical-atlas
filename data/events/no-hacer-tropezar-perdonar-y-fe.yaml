@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Después de la Dedicación de 32 e.c. y antes de la Pascua de 33
+  zh:
+    text: '公元32年修殿节之后、公元33年逾越节之前'
 places:
 - perea
 people:
@@ -33,3 +35,11 @@ narrative_order:
 search: No hacer tropezar, perdonar y tener fe
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '不叫人跌倒、饶恕人、有信心'
+  summary: '耶稣教导人不要叫任何人跌倒，要饶恕悔改的弟兄，哪怕他一天得罪你七次，还要有像芥菜种那样的信心。'
+  reason: '附录A7-F的表格给出了时间和地点。表格说“可能在比利亚”；《耶稣》第89章。这件事是附录A7-G那段的结尾，那段从33年尼散月8日开始。'
+  search: '不叫人跌倒 饶恕 信心'
+  checked_on: '2026-11-25'
+  status: pending

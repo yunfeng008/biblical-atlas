@@ -3,6 +3,8 @@ id: omri-hijo-de-imri
 name: Omrí
 names:
 - name: Omrí
+  zh:
+    name: 暗利
 perspicacia: 1200003324#4
 summary: Hombre de Judá, hijo de Imrí, del que salió Utái, residente de Jerusalén tras el destierro.
 reason: Perspicacia «Omrí», núm. 4; 1Cr 9:4.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Omrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Omr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“暗利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9A%97%E5%88%A9/
 relations:
 - type: kin
   person: imri-hijo-de-bani
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 9:4: Omrí, hijo de Imrí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:4：音利的儿子暗利。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -31,3 +38,11 @@ distinct_from:
 - omri-hijo-de-miguel
 disambiguation: 'Omrí núm. 4 de Perspicacia: judaíta antepasado de Utái, residente de Jerusalén tras el destierro. No el rey
   de Israel.'
+
+zh:
+  disambiguation: 《洞悉圣经》“暗利”第4条：犹大人，乌太的先祖，乌太是被掳归回后住在耶路撒冷的人。不是以色列王。
+  name: 暗利
+  reason: 《洞悉圣经》“暗利”第4条；代上9:4。
+  summary: 犹大人，音利的儿子，乌太的先祖，乌太是被掳归回后住在耶路撒冷的人。
+  checked_on: '2026-11-27'
+  status: pending

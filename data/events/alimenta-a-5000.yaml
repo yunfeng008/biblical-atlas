@@ -11,6 +11,8 @@ date:
   text: cerca de la Pascua de 32 e.c.
   detail:
     month: nisan
+  zh:
+    text: '公元32年逾越节前后'
 narrative_order:
   series: a7
   order: 50
@@ -40,3 +42,10 @@ sources:
 - jy-cap-52
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '耶稣喂饱五千人'
+  summary: '使徒回来后，耶稣带他们渡到伯赛大附近一处偏僻的地方，在湖的东北岸。他用五个饼、两条鱼喂饱了大约五千个男人，妇女和孩子还不算在内。'
+  reason: '附录A7-D第9行：32年逾越节前后（约6:4）。《洞悉圣经》“伯赛大”（第2段）说这个神迹发生在一处靠近那城的草地上。'
+  checked_on: '2026-11-25'
+  status: pending

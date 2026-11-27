@@ -3,6 +3,8 @@ id: eliezer-trompetista
 name: Eliezer
 names:
 - name: Eliezer
+  zh:
+    name: 以利以谢
 perspicacia: 1200001304#4
 disambiguation: El sacerdote trompetista de David; no Eliezer de Damasco, ni el hijo de Moisés, ni el antepasado de María
   (Perspicacia «Eliezer», núm. 1, 2 y 11).
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Eliezer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliezer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BB%A5%E8%B0%A2/
 relations:
 - type: holds_office
   office: priest
@@ -35,5 +40,15 @@ relations:
   reason: 1Cr 15:24 lo cuenta entre los sacerdotes que tocaban las trompetas delante del Arca.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上15:24把他算在约柜前吹号的祭司当中。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 大卫的吹号祭司以利以谢；不是大马士革的以利以谢、摩西的儿子，也不是马利亚的先祖（《洞悉圣经》“以利以谢”第1、2和11条）。
+  name: 以利以谢
+  reason: 《洞悉圣经》“以利以谢”第4条；代上15:24。
+  summary: 祭司，在约柜抬上耶路撒冷的队伍中在约柜前面吹号。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: benaya-trompetista
 name: Benaya
 names:
 - name: Benaya
+  zh:
+    name: 比拿雅
 perspicacia: 1200000632#4
 disambiguation: El sacerdote trompetista; no el músico levita del mismo traslado (núm. 3), ni Benaya hijo de Jehoiadá, ni
   el piratonita (Perspicacia «Benaya»).
@@ -29,6 +31,9 @@ links:
 - title: 'Perspicacia: «Benaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Benaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比拿雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%BF%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -40,5 +45,15 @@ relations:
     los sacerdotes.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上15:24把他算在约柜前吹号的祭司当中；16:6又一次在祭司中提到他。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 祭司吹号者；不是同一批抬约柜的利未乐师（第3条），也不是耶何耶大的儿子比拿雅或比拉顿人（《洞悉圣经》“比拿雅”）。
+  name: 比拿雅
+  reason: 《洞悉圣经》“比拿雅”第4条；代上15:24；16:6。
+  summary: 祭司，把约柜抬到耶路撒冷时在约柜前吹号，和雅哈悉一起继续不断地在约柜前吹号。
+  checked_on: '2026-11-27'
+  status: pending

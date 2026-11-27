@@ -3,6 +3,8 @@ id: quesias
 name: Quesías
 names:
 - name: Quesías
+  zh:
+    name: '基西亚'
 perspicacia: '1200002600'
 summary: Segunda hija de Job nacida después de su prueba. Su nombre quizá signifique casia, un arbusto de flores olorosas;
   puede que aludiera a su belleza.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Quesías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ques%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基西亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E6%B4%97%E4%BA%9A/'
 - title: Job 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/42/
   type: bible
+  zh:
+    title: '约伯记 42（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/约伯记/42/'
 relations:
 - type: kin
   person: job
@@ -27,6 +35,8 @@ relations:
   reason: 'Job 42:13, 14: la segunda de las hijas que Job tuvo tras su prueba.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '伯42:13、14：约伯受试炼后所生女儿中的第二个。'
 - type: kin
   person: queren-hapuc
   word: sister
@@ -36,5 +46,13 @@ relations:
   reason: 'Job 42:14 nombra a las tres hijas de Job: Jemimá, Quesías y Querén-Hapuc.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '伯42:14列出约伯的三个女儿：耶米玛、基西亚和基连哈朴。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '基西亚'
+  summary: '约伯受试炼后所生的第二个女儿。她的名字也许意为桂皮，一种开香花的灌木；可能暗示她的美貌。'
+  reason: '《洞悉圣经》“基西亚”；伯42:14、15。'
+  checked_on: '2026-11-27'
+  status: pending

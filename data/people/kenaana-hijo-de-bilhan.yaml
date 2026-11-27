@@ -3,6 +3,8 @@ id: kenaana-hijo-de-bilhan
 name: Kenaaná
 names:
 - name: Kenaaná
+  zh:
+    name: 基拿拿
 perspicacia: 1200000937#2
 disambiguation: Kenaaná hijo de Bilhán, benjamita; no el padre del profeta falso Sedequías.
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Kenaaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kenaan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基纳拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%BA%B3%E6%8B%BF/
 relations:
 - type: kin
   person: bilhan-hijo-de-jediael
@@ -26,5 +31,15 @@ relations:
   reason: 1Cr 7:10 lo cuenta entre los hijos de Bilhán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:10把他算在比勒汉的儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 基拿拿
+  disambiguation: 比勒汉的儿子基拿拿，便雅悯人；不是假先知西底家的父亲。
+  summary: 便雅悯人，属耶叠一系，比勒汉的儿子。
+  reason: 《洞悉圣经》“基纳拿”第2条；代上7:6、10、11。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: hilquias-hijo-de-hosa
 name: Hilquías
 names:
 - name: Hilquías
+  zh:
+    name: 希勒家
 perspicacia: 1200002026#2
 disambiguation: El hijo de Hosá, portero (1Cr 26:11); no Hilquías el sumo sacerdote de Josías ni los demás Hilquías de Perspicacia
   «Hilquías».
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Hilquías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hilqu%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希勒家”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%8B%92%E5%AE%B6/
 relations:
 - type: kin
   person: hosa
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 26:11: el segundo de los hijos de Hosá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:11：他是何萨众子中的第二个。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -37,3 +44,11 @@ distinct_from:
 - hilquias-junto-a-esdras
 - hilquias-familia-sacerdotal
 - hilquias-sacerdote-de-zorobabel
+
+zh:
+  disambiguation: 何萨的儿子，守门人（代上26:11）；不是约西亚的大祭司希勒家，也不是《洞悉圣经》“希勒家”的其他希勒家。
+  name: 希勒家
+  reason: 《洞悉圣经》“希勒家”第2条；代上26:11。
+  summary: 米拉利人何萨的第二个儿子。大卫时代，他是守门人。
+  checked_on: '2026-11-27'
+  status: pending

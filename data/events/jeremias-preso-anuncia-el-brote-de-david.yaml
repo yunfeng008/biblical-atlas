@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 608 y 607 a.e.c. (tiempo narrativo: tras la compra del campo de Hanamel, antes de caer Jerusalén)'
+  zh:
+    text: 公元前608–607年（叙事时间：买哈拿蔑的田之后，耶路撒冷陷落之前）
 narrative_order:
   series: jeremias
   order: 833001
@@ -37,13 +39,28 @@ links:
 - title: Jeremías 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/33/
   type: bible
+  zh:
+    title: 耶利米书 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/33/
 - title: 'Perspicacia: «Rama, brote»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rama-brote/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“枝条枝子新芽”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9E%9D%E6%9D%A1%E6%9E%9D%E5%AD%90%E6%96%B0%E8%8A%BD/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 33001 a 833001: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从33001改成833001：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米仍在狱中，领受大卫公义苗裔的应许
+  summary: 耶利米仍囚在护卫院里，又一次领受耶和华的话：被蹂躏的城要重新住满人，被掳的人要回来，大卫的公义苗裔要出生；他与大卫的约不会废去。
+  reason: 耶33:1说这是耶利米仍在狱中时领受的第二番话：在买哈拿蔑的田之后，那是西底家第十年（公元前608年），在公元前607年陷落之前（研究3）。《圣经全部是受上帝感示的，都是有益的》第25和39段。
+  checked_on: '2026-11-25'
+  status: pending

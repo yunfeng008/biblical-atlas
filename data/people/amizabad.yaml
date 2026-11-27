@@ -3,6 +3,8 @@ id: amizabad
 name: Amizabad
 names:
 - name: Amizabad
+  zh:
+    name: 亚米撒拔
 perspicacia: '1200000237'
 summary: Hijo de Benaya, el jefe de los treinta guerreros de David. Estaba al frente de la división de su padre, la que servía
   al rey el tercer mes.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Amizabad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amizabad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“阿米萨拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E7%B1%B3%E8%90%A8%E6%8B%94/
 relations:
 - type: kin
   person: benaya-hijo-de-jehoiada
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 27:6: su hijo Amizabad, el de Benaya hijo de Jehoiadá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:6：他的儿子亚米撒拔，他是耶何耶大的儿子比拿雅的。
 - type: tie
   person: david
   word: master
@@ -34,5 +41,14 @@ relations:
   reason: '1Cr 27:6: era el comandante de la división del tercer mes, al servicio del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:6：他是第三个月班次的指挥官，服侍王。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚米撒拔
+  reason: 《洞悉圣经》“亚米撒拔”；代上27:5、6。
+  summary: 比拿雅的儿子，比拿雅是大卫手下三十位勇士的首领。他率领父亲的班次，就是第三个月服侍王的班次。
+  checked_on: '2026-11-27'
+  status: pending

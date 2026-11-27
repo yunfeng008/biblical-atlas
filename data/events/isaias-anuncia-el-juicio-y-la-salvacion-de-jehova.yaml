@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 778 y 716 a.e.c. (tiempo narrativo: durante la obra de Isaías)'
+  zh:
+    text: 公元前778–716年（叙事时间：以赛亚传道期间）
 narrative_order:
   series: isaias
   order: 24001
@@ -43,8 +45,21 @@ links:
 - title: Isaías 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/24/
   type: bible
+  zh:
+    title: 以赛亚书 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/24/
 - title: 'Perspicacia: «Isaías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isa%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以赛亚书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 以赛亚宣告耶和华的审判和拯救
+  summary: 以赛亚宣告，耶和华要使犹大地荒凉，因为他的百姓背弃了约，只剩下少数人。他也应许，余民要赞美他，耶和华要在锡安作王。
+  reason: 《圣经全部是受上帝感示的，都是有益的》第23卷第17段把赛24:1–27:13归在一起。没有日期：以赛亚约在公元前778年开始传道，书的开头把这些信息放在几位王的日子，这些王以希西家（公元前716年，附表A6-B）作结。经文没有说他在哪里讲这些话。
+  checked_on: '2026-11-25'
+  status: pending

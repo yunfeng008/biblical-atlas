@@ -3,6 +3,8 @@ id: petahias-hijo-de-mesezabel
 name: Petahías
 names:
 - name: Petahías
+  zh:
+    name: '毗他希雅'
 perspicacia: 1200003453#4
 summary: Judaíta de la familia de Zérah, hijo de Mesezabel. Trataba con el rey persa todos los asuntos del pueblo que había
   vuelto.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Petahías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Petah%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“毗他希雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E4%BB%96%E5%B8%8C%E9%9B%85/'
 relations:
 - type: kin
   person: mesezabel-padre-de-petahias
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 11:24: Petahías, hijo de Mesezabel.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '尼11:24：毗他希雅是米示萨别的儿子。'
 - type: kin
   person: zerah-hijo-de-juda
   word: ancestor
@@ -33,6 +40,8 @@ relations:
   reason: 'Ne 11:24: desciende de Zérah, el hijo de Judá.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '尼11:24：他是犹大的儿子谢拉的后代。'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -40,3 +49,10 @@ distinct_from:
 - petahias-levita-de-la-confesion
 - petahias-levita-de-tiempos-de-esdras
 disambiguation: Petahías, judaíta que trataba con el rey los asuntos del pueblo (Ne 11:24) (Perspicacia «Petahías», núm. 4).
+zh:
+  name: '毗他希雅'
+  disambiguation: '毗他希雅，为民众与王处理事务的犹大人（尼11:24）（《洞悉圣经》“毗他希雅”第4条）。'
+  summary: '犹大人，谢拉家族的人，米示萨别的儿子。他为回归的民众与波斯王处理一切事务。'
+  reason: '《洞悉圣经》“毗他希雅”第4条；尼11:24。'
+  checked_on: '2026-11-27'
+  status: pending

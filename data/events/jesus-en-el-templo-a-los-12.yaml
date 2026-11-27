@@ -11,6 +11,8 @@ date:
   text: Pascua de 12 e.c.
   detail:
     month: nisan
+  zh:
+    text: '公元12年逾越节'
 narrative_order:
   series: a7
   order: 8
@@ -35,5 +37,14 @@ history:
   change: 'Sus padres lo hallan en el templo (Lu 2:46): el sitio principal es monte-moria, como en los sucesos del templo
     de Mateo, y Jerusalén queda segunda.'
   source: lucas-2
+  zh:
+    change: '父母在圣殿里找到他（路2:46）：主要地点是摩利亚山，和马太福音里圣殿的事件一样，耶路撒冷排第二。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶稣12岁，在圣殿里'
+  summary: '逾越节后，父母动身回家，没发现耶稣留了下来。第三天，他们在圣殿里找到他，他正在听老师讲道、向他们提问，老师们对他的见识很惊讶。'
+  reason: '附录A7-A第8行：12年逾越节，耶路撒冷。路2:41的学习注释算出从拿撒勒往返约300公里。'
+  checked_on: '2026-11-25'
+  status: pending

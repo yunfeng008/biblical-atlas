@@ -3,6 +3,8 @@ id: mesulam-hijo-de-mesilemit
 name: Mesulam
 names:
 - name: Mesulam
+  zh:
+    name: 米书兰
 perspicacia: 1200003014#6
 summary: Sacerdote de la casa de Imer, hijo de Mesilemit. Al menos tres generaciones de sus descendientes vivieron en Jerusalén
   tras el destierro.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mesulam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesulam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米书兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E4%B9%A6%E5%85%B0/
 relations:
 - type: kin
   person: mesilemit
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 9:12: Mesulam, hijo de Mesilemit.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:12：米书兰是米实利密的儿子。
 - type: holds_office
   office: priest
   inferred: true
@@ -33,6 +40,8 @@ relations:
   reason: Perspicacia «Mesulam», núm. 6, lo llama sacerdote; 1Cr 9:12.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米书兰”第6条称他为祭司；代上9:12。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -58,3 +67,11 @@ distinct_from:
 - mesulam-portero
 disambiguation: 'Mesulam núm. 6 de Perspicacia: sacerdote de la casa de Imer, hijo de Mesilemit. No los benjamitas de la misma
   lista ni el padre de Hilquías.'
+
+zh:
+  disambiguation: 《洞悉圣经》第6条的米书兰：音麦家的祭司，米实利密的儿子。不是同一名单上的便雅悯人，也不是希勒家的父亲。
+  name: 米书兰
+  reason: 《洞悉圣经》“米书兰”第6条；代上9:12。
+  summary: 音麦家的祭司，是米实利密的儿子。他的后代至少有三代在被掳归回后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

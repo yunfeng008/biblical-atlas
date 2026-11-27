@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 617 y 614 a.e.c. (tiempo narrativo: al principio del reinado de Sedequías, quizá en su cuarto año)'
+  zh:
+    text: '公元前617年到614年之间（叙事时间：西底家统治初期，可能在他第四年）'
 companions:
 - guemarias-hijo-de-hilquias
 summary: 'El rey Sedequías envía a Elasá y a Guemarías a presentarse ante Nabucodonosor. Jeremías les confía su carta para
@@ -28,13 +30,19 @@ history:
 - date: '2026-10-12'
   change: 'Fecha estrechada de 617-609 a 617-614: Perspicacia «Sedequías», núm. 4, pone el envío de Elasá y Guemarías al principio
     del reinado, quizá en su cuarto año (614, «Seraya», núm. 5).'
+  zh:
+    change: '日期范围从公元前617–609年收窄到617–614年：《洞悉圣经》“西底家”第4条把以利亚萨和基玛利雅的派遣放在统治初期，可能在他第四年（公元前614年，“西莱雅”第5条）。'
   source: it-sedequias
 - date: '2026-10-12'
   change: Las dos paradas toman la fecha 617-614 del viaje.
+  zh:
+    change: '两站采用这次行程公元前617–614年的日期。'
   source: it-sedequias
 - date: '2026-10-12'
   change: La razón cita ahora Perspicacia «Sedequías», núm. 4, y «Seraya», núm. 5, que acotan el envío a 617-614, en lugar
     del último sitio.
+  zh:
+    change: '理由现在引用《洞悉圣经》“西底家”第4条和“西莱雅”第5条，它们把派遣时间限定在公元前617–614年，取代了原来引用的网站。'
   source: it-sedequias
 checked_on: '2026-10-12'
 status: verified
@@ -50,6 +58,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 617 y 614 a.e.c. (tiempo narrativo: al principio del reinado de Sedequías, quizá en su cuarto año)'
+    zh:
+      text: '公元前617年到614年之间（叙事时间：西底家统治初期，可能在他第四年）'
   note: null
   reason: 'Jer 29:1: Jeremías envía la carta desde Jerusalén, y 29:3 dice que la llevan los dos enviados del rey. Tiempo narrativo
     entre 617 y 614 a.e.c.'
@@ -59,6 +69,8 @@ stops:
   - it-sedequias
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '耶29:1：耶利米从耶路撒冷发出这封信，29:3说王的两位使者带着信。叙事时间在公元前617年到614年之间。'
 - order: 2
   place: babilonia
   reference: Jer 29:3
@@ -70,6 +82,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 617 y 614 a.e.c. (tiempo narrativo: al principio del reinado de Sedequías, quizá en su cuarto año)'
+    zh:
+      text: '公元前617年到614年之间（叙事时间：西底家统治初期，可能在他第四年）'
   note: null
   reason: 'Jer 29:3: Sedequías los envía a Babilonia ante Nabucodonosor. Perspicacia «Elasá» y «Guemarías», núm. 2, cuentan
     el mismo viaje.'
@@ -80,3 +94,11 @@ stops:
   - it-sedequias
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '耶29:3：西底家派他们到巴比伦去见尼布甲尼撒。《洞悉圣经》“以利亚萨”条和“基玛利雅”第2条记载同一次行程。'
+zh:
+  name: '以利亚萨和基玛利雅带着耶利米的信'
+  summary: '西底家王派以利亚萨和基玛利雅去见尼布甲尼撒。耶利米把他的信托付给他们，写给公元前617年被掳的人：要盖房子、种田园，为巴比伦的平安祈求。'
+  reason: '这封信是写给跟约雅斤一起在公元前617年被掳的人（事件见“约雅斤投降，尼布甲尼撒把他带到巴比伦”）。《洞悉圣经》“西底家”第4条把这次派遣放在统治初期，可能在他第四年（公元前614年，“西莱雅”第5条）。'
+  checked_on: '2026-11-25'
+  status: pending

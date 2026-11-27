@@ -3,6 +3,8 @@ id: obil
 name: Obil
 names:
 - name: Obil
+  zh:
+    name: 俄比
 perspicacia: '1200003294'
 summary: Ismaelita a cargo de los camellos del rey David.
 reason: Perspicacia «Obil»; 1Cr 27:30.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Obil»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Obil/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“奥比勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A5%A5%E6%AF%94%E5%8B%92/
 relations:
 - type: tie
   person: david
@@ -23,5 +28,14 @@ relations:
   reason: '1Cr 27:30, 31: tenía a su cargo los camellos; era uno de los que administraban la hacienda del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:30、31：他负责管理骆驼，是管理王的产业的人之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 俄比
+  reason: 《洞悉圣经》“俄比”；代上27:30。
+  summary: 以实玛利人，负责管理大卫王的骆驼。
+  checked_on: '2026-11-27'
+  status: pending

@@ -10,6 +10,9 @@ date:
   type: anchored
   chronology: tnm
   text: 37-40 e.c.
+  zh:
+    text: '公元37–40年'
+    note: '犹太和撒马利亚要到41年才归他；那一段在herodes-agripa-i-en-judea时期里。'
   note: Judea y Samaria no son suyas hasta 41; ese tramo va en el periodo herodes-agripa-i-en-judea.
 places:
 - iturea
@@ -29,3 +32,10 @@ sources:
 search: Herodes Agripa I rey Iturea Traconítide
 checked_on: '2026-10-19'
 status: verified
+zh:
+  name: '希律·亚基帕一世，腓力故地的王'
+  summary: '卡利古拉在37年立他为王，统治腓力治理过的土地，后来又把安提帕的加利利和比利亚交给他。'
+  reason: '徒12:1的注释和《为上帝的王国作彻底的见证》第10章的附框给出从37年开始的统治，以及41年加上犹太和撒马利亚。'
+  search: '希律·亚基帕一世 以土利亚和特拉可尼的王'
+  checked_on: '2026-11-25'
+  status: pending

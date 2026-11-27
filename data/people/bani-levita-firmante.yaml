@@ -3,6 +3,8 @@ id: bani-levita-firmante
 name: Baní
 names:
 - name: Baní
+  zh:
+    name: 巴尼
 perspicacia: 1200000553#10
 summary: Levita cuyo descendiente, o él mismo, selló la promesa de 455 a.e.c. con los demás levitas.
 reason: Perspicacia «Baní», núm. 10; Ne 10:13.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Baní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ban%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%B0%BC/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -28,3 +33,11 @@ distinct_from:
 - bani-padre-de-rehum
 - bani-segundo-de-la-plataforma
 disambiguation: Baní, levita que, él o un descendiente, selló la promesa de Ne 10 (Perspicacia «Baní», núm. 10).
+
+zh:
+  disambiguation: 利未人巴尼，他本人或一个后代签了尼10的约（《洞悉圣经》“巴尼”第10条）。
+  name: 巴尼
+  reason: 《洞悉圣经》“巴尼”第10条；尼10:13。
+  summary: 利未人；他的一个后代，或者他本人，和其他利未人一起签了公元前455年的约。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: amitai
 name: Amitái
 names:
 - name: Amitái
+  zh:
+    name: 亚米太
 - name: Amitai
   note: Grafía de Perspicacia.
+  zh:
+    name: 亚米太
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200000231'
 summary: Solo se le conoce como padre del profeta Jonás (Jon 1:1; 2Re 14:25). Perspicacia lo hace natural de Gat-Héfer, en
   la tribu de Zabulón.
@@ -17,9 +22,15 @@ links:
 - title: 'Perspicacia: «Amitai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amitai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚米太”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%B1%B3%E5%A4%AA/
 - title: Jonás 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jon%C3%A1s/1/
   type: bible
+  zh:
+    title: 约拿书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E6%8B%BF%E4%B9%A6/1/
 relations:
 - type: lived_in
   place: gat-hefer
@@ -30,5 +41,14 @@ relations:
   reason: Perspicacia «Amitai» lo hace de Gat-Héfer; 2Re 14:25 da esa ciudad al profeta, su hijo.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚米太”说他是迦特希弗人；王下14:25把这座城给了先知、他的儿子。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 亚米太
+  reason: 《洞悉圣经》“亚米太”；拿1:1和王下14:25称他为约拿的父亲。
+  summary: 人们只知道他是先知约拿的父亲（拿1:1；王下14:25）。《洞悉圣经》认为他是西布伦支派迦特希弗人。
+  checked_on: '2026-11-27'
+  status: pending

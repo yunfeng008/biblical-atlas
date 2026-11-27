@@ -3,6 +3,8 @@ id: uma
 name: Umá
 names:
 - name: Umá
+  zh:
+    name: '乌玛'
 type: city
 lat: 32.921111
 lon: 35.088333
@@ -21,8 +23,21 @@ links:
 - title: 'Perspicacia: «Umá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Um%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“乌玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E7%8E%9B/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '乌玛'
+  summary: '亚设边界上的一座城，位置不明。有些学者认为这个名字是亚柯的讹变，七十士译本在这里写亚柯，但不确定。'
+  reason: '《洞悉圣经》“乌玛”；书19:30。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 把它当作亚柯；那个点是特尔亚柯。《洞悉圣经》说不能肯定。'
+  checked_on: '2026-11-25'
+  status: pending

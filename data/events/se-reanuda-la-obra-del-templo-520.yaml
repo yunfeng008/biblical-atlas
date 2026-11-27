@@ -2,6 +2,8 @@
 id: se-reanuda-la-obra-del-templo-520
 title: Zorobabel, Josué y el pueblo reanudan el templo
 date:
+  zh:
+    text: '公元前520年以禄月24日'
   from: -519
   to: -519
   precision: day
@@ -35,31 +37,54 @@ links:
 - title: 'Perspicacia: «Ageo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ageo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈该”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%AF%A5/'
 - title: Ageo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ageo/1/
   type: bible
+  zh:
+    title: '哈该书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%88%E8%AF%A5%E4%B9%A6/1/'
 history:
 - date: '2026-09-29'
   change: 'Ag 1:1-11 es el primer mensaje de Ageo, del 1 de elul, y pasa a primer-mensaje-de-ageo. Sale Zac 1:1: Zacarías
     empezó en el mes octavo, no el día 24 de este suceso.'
   source: ageo-1
+  zh:
+    change: '该1:1-11是哈该在七月一日的第一个信息，归入哈该的第一个信息。亚1:1被移出：撒迦利亚在八月开始，不是本事件的二十四日。'
 - date: '2026-09-29'
   change: 'Se quita a zacarias-profeta: Ag 1:15 fecha el suceso el día 24 del sexto mes y Zac 1:1 sitúa el comienzo de Zacarías
     en el mes octavo, unos dos meses más tarde (Perspicacia «Ageo»).'
   source: ageo-1
+  zh:
+    change: '移除先知撒迦利亚：该1:15把事件定在六月二十四日，亚1:1把撒迦利亚的开始定在八月，约两个月之后（《洞悉圣经》“哈该”）。'
 - date: '2026-09-29'
   change: El título hablaba de Ageo y Zacarías; el suceso es el día 24 del sexto mes (Ag 1:14, 15), cuando los jefes y el
     pueblo empiezan a trabajar y Zacarías aún no profetizaba (Zac 1:1).
   source: ageo-1
+  zh:
+    change: '标题原来说哈该和撒迦利亚；事件是六月二十四日（该1:14、15），那时首领和民众开始工作，撒迦利亚还没有说预言（亚1:1）。'
 - date: '2026-09-29'
   change: El resumen incluía a Zacarías, que empezó en el mes octavo (Zac 1:1); ahora cuenta solo lo del día 24 del sexto
     mes (Ag 1:12-15).
   source: ageo-1
+  zh:
+    change: '摘要原包括撒迦利亚，他在八月开始（亚1:1）；现在只叙述六月二十四日的事（该1:12-15）。'
 - date: '2026-09-29'
   change: La razón explica ahora por qué Zacarías no figura en el suceso; el primer mensaje del día 1 tiene su propio suceso.
   source: ageo-1
+  zh:
+    change: '理由现在解释为什么撒迦利亚不在事件中；一日的第一条信息有自己的事件。'
 narrative_order:
   series: esdras
   order: 5001
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '所罗巴伯、约书亚和民众恢复建殿工程'
+  summary: '大利乌一世第二年六月二十四日，受哈该信息的推动，所罗巴伯、大祭司约书亚和其余的民众开始建造圣殿，尽管禁令仍然有效。'
+  reason: '《洞悉圣经》“哈该”、“所罗巴伯”和“大流士”第2条（公元前520年）；该1:15把工程开始定在六月二十四日。撒迦利亚在八月开始（亚1:1；《洞悉圣经》“哈该”），所以不在这天。'
+  checked_on: '2026-11-25'
+  status: pending

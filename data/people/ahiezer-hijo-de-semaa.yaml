@@ -3,6 +3,8 @@ id: ahiezer-hijo-de-semaa
 name: Ahiézer
 names:
 - name: Ahiézer
+  zh:
+    name: 亚希以谢
 perspicacia: 1200000151#2
 disambiguation: Ahiézer hijo de Semaá, jefe benjaminita con David en Ziclag (1Cr 12:3); no Ahiézer hijo de Amisadai, principal
   de Dan.
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Ahiézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahi%C3%A9zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E4%BB%A5%E8%B0%A2/
 relations:
 - type: kin
   person: semaa
@@ -27,6 +32,8 @@ relations:
   reason: '1Cr 12:3: Ahiézer y Joás eran hijos de Semaá el guibeatita.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:3：亚希以谢和约阿施是基遍人示玛的儿子。
 - type: kin
   person: joas-hijo-de-semaa
   word: brother
@@ -36,6 +43,8 @@ relations:
   reason: '1Cr 12:3: los dos eran hijos de Semaá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:3：两人都是示玛的儿子。
 - type: tie
   person: david
   word: master
@@ -45,5 +54,15 @@ relations:
   reason: '1Cr 12:3: se unió a David y lo apoyó en la guerra; era el jefe de los benjaminitas.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:3：他投奔大卫，在战争中支持大卫；他是便雅悯人的首领。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 示玛的儿子亚希以谢，在洗革拉与大卫在一起的便雅悯首领（代上12:3）；不是但的首领、亚米沙代的儿子亚希以谢。
+  name: 亚希以谢
+  reason: 《洞悉圣经》“亚希以谢”第2条；代上12:1-3。
+  summary: 基遍人示玛的儿子，是投奔大卫到洗革拉的便雅悯勇士的首领。
+  checked_on: '2026-11-27'
+  status: pending

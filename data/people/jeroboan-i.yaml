@@ -3,6 +3,8 @@ id: jeroboan-i
 name: Jeroboán
 names:
 - name: Jeroboán
+  zh:
+    name: 耶罗波安
 disambiguation: Primer rey de Israel tras la división; su descendiente Jeroboán II reinó unos ciento treinta años después.
 distinct_from:
 - jeroboan-ii
@@ -14,6 +16,8 @@ date:
   type: anchored
   chronology: tnm
   text: 997-c. 976 a.e.c.
+  zh:
+    text: 公元前997–约公元前976年
 summary: Efraimita, hijo de Nebat. Ahíya le anunció que reinaría sobre diez tribus. Rey tras la división, reconstruyó Siquem
   y puso becerros de oro en Betel y Dan para que nadie subiera a Jerusalén.
 reason: Perspicacia «Jeroboán», núm. 1, párr. 2-6 y 10; 1Re 11:26-40 y 12:20-33.
@@ -33,9 +37,15 @@ links:
 - title: 'Perspicacia: «Jeroboán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerobo%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶罗波安”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%BD%97%E6%B3%A2%E5%AE%89/
 - title: 1 Reyes 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/12/
   type: bible
+  zh:
+    title: 列王纪上 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/12/
 relations:
 - type: lived_in
   place: siquem
@@ -46,6 +56,8 @@ relations:
   reason: Reconstruyó Siquem y se quedó a vivir allí (1Re 12:25); al parecer gobernó desde allí al principio.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 他重建示剑，住在那里（王上12:25）；看来起初他从那里统治。
 - type: lived_in
   place: tirza
   inferred: false
@@ -55,6 +67,8 @@ relations:
   reason: Su casa estaba luego en Tirzá (1Re 14:17).
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: 后来他的家在得撒（王上14:17）。
 - type: kin
   person: nebat
   word: father
@@ -76,6 +90,8 @@ relations:
   reason: '1Re 11:26: Jeroboán hijo de Nebat.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上11:26：尼八的儿子耶罗波安。
 - type: kin
   person: zerua
   word: mother
@@ -86,6 +102,8 @@ relations:
   reason: '1Re 11:26: su madre, viuda, se llamaba Zeruá.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上11:26：他寡居的母亲名叫洗鲁雅。
 - type: born_in
   place: zereda
   inferred: true
@@ -95,6 +113,8 @@ relations:
   reason: 1Re 11:26 lo llama efraimita de Zeredá; Perspicacia «Zeredá», núm. 1, dice que era su ciudad natal.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上11:26称他为洗利达的以法莲人；《洞悉圣经》“洗利达”第1条说那里是他的出生地。
 - type: tie
   person: salomon
   word: master
@@ -106,6 +126,8 @@ relations:
   reason: '1Re 11:26, 28: siervo de Salomón, que lo puso sobre el trabajo obligatorio de la casa de José.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上11:26、28：所罗门的臣仆，所罗门派他管理约瑟家的劳役。
 - type: lived_in
   place: egipto
   inferred: false
@@ -117,6 +139,8 @@ relations:
   reason: '1Re 11:40 y 12:2: huyó a Egipto y vivió allí hasta la muerte de Salomón.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上11:40和12:2：他逃到埃及，一直住到所罗门死。
 - type: tie
   person: sisaq
   word: host
@@ -128,18 +152,34 @@ relations:
   reason: '1Re 11:40: huyó a Egipto, junto a Sisac; Perspicacia «Jeroboán», núm. 1, dice que se quedó bajo su protección.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上11:40：他逃到埃及，投奔示撒；《洞悉圣经》“耶罗波安”第1条说他留在示撒的庇护之下。
 history:
 - date: '2026-09-28'
   change: Perspicacia «Jeroboán» pone su muerte cerca de 977 a.e.c.; A6-A, más reciente, empieza el reinado de Nadab hacia
     976.
   source: tnm-a6-a
+  zh:
+    change: 《洞悉圣经》“耶罗波安”把他的死定在约公元前977年附近；较新的附录A6-A认为，拿答约公元前976年开始作王。
 - date: '2026-09-30'
   change: 1Re 12:25 dice que reconstruyó Siquem, no que la edificara; la nota da también «fortificó».
   source: 1-reyes-12
+  zh:
+    change: 王上12:25说他重建示剑，不是建造示剑；注释还给出“设防”一词。
 - date: '2026-09-30'
   change: El profeta se llama Ahíya, no Ahías (1Re 11:29; Perspicacia «Ahíya», núm. 7). 1Re 12:25 dice que reconstruyó Siquem;
     la nota da también «fortificó».
   source: 1-reyes-11
+  zh:
+    change: 先知名叫亚希雅，不是亚希亚（王上11:29；《洞悉圣经》“亚希雅”第7条）。王上12:25说他重建示剑；注释还给出“设防”一词。
 perspicacia: 1200002431#1
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶罗波安
+  disambiguation: 分裂后以色列的第一位王；他的后裔耶罗波安二世约一百三十年后作王。
+  summary: 以法莲人，尼八的儿子。亚希雅预言他要统治十个支派。分裂后作王，他重建示剑，在伯特利和但立了金牛犊，免得百姓上耶路撒冷去。
+  reason: 《洞悉圣经》“耶罗波安”第1条，第2至6、10段；王上11:26-40和12:20-33。
+  checked_on: '2026-11-27'
+  status: pending

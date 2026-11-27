@@ -3,6 +3,8 @@ id: hadad-hijo-de-ismael
 name: Hadad
 names:
 - name: Hadad
+  zh:
+    name: 哈达
 perspicacia: 1200001797#1
 disambiguation: Hadad hijo de Ismael; no los reyes de Edom ni el edomita enemigo de Salomón que llevaron ese nombre.
 summary: Uno de los doce hijos de Ismael, nieto de Abrahán y de Agar.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Hadad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hadad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈达德”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%BE%BE%E5%BE%B7/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: ismael-hijo-de-abrahan
@@ -30,9 +38,19 @@ relations:
   reason: 'Gé 25:13-16: uno de los doce hijos de Ismael.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:13-16：他是以实玛利的十二个儿子之一。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - hadad-el-edomita
 - hadad-hijo-de-bedad
 - hadar
+
+zh:
+  disambiguation: 以实玛利的儿子哈达；不是以东的王，也不是和所罗门作对的同名以东人。
+  name: 哈达
+  reason: 《洞悉圣经》“哈达”第1条；创25:15。
+  summary: 以实玛利的十二个儿子之一，是亚伯拉罕和夏甲的孙子。
+  checked_on: '2026-11-27'
+  status: pending

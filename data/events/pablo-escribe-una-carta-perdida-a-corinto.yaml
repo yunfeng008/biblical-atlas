@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 52 y 55 e.c. (tiempo narrativo: después de su estancia en Corinto y antes de 1 Corintios)'
+  zh:
+    text: '公元52–55年之间（叙事时间：在哥林多之后、哥林多前书之前）'
 narrative_order:
   series: 1-corintios
   order: 1000
@@ -34,10 +36,21 @@ links:
 - title: 1 Corintios 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-corintios/5/
   type: bible
+  zh:
+    title: '哥林多前书 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E4%B9%A6/5/'
 history:
 - date: '2026-09-29'
   change: La nota de estudio de 2Co 1:17 cree que en esa carta Pablo anunciaba su visita de camino a Macedonia, plan que luego
     cambió en 1Co 16:5, 6.
   source: 2-corintios-1
+  zh:
+    change: '林后1:17的学习注释认为，保罗在这封信里宣布了他去马其顿途中探望他们的计划，后来在林前16:5、6改变了计划。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '保罗写给哥林多的一封没有保存下来的信'
+  summary: '在哥林多前书之前，保罗已经写信给哥林多会众，叫他们不要与淫乱的人来往，并且似乎告诉他们，他会在去马其顿的路上探望他们。这封信已经失传。'
+  reason: '林前5:9的学习注释确认这封信已经失传。时间界限：52年春天离开哥林多（研究3第25段），约55年写哥林多前书（圣经卷目）。经文没有说从哪里写的。'
+  checked_on: '2026-11-25'
+  status: pending

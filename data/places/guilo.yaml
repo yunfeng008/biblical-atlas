@@ -3,6 +3,8 @@ id: guilo
 name: Guiló
 names:
 - name: Guiló
+  zh:
+    name: '基罗'
 type: city
 lat: 31.61707
 lon: 35.07664
@@ -24,5 +26,15 @@ links:
 - title: 'Perspicacia: «Guiló»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guil%C3%B3/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%BD%97/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '基罗'
+  summary: '犹大山区的人口点，亚希多弗的家乡，就是那个背叛大卫的谋士。有人把它放在凯尔贝特·贾拉，在希伯仑西北偏北约10公里。'
+  reason: '《洞悉圣经》“基罗”；书15:51；撒下15:12。OpenBible：只有一个点。'
+  coord_note: '凯尔贝特·贾拉，OpenBible 的第四认定：就是《洞悉圣经》提到的那个。第一个认定只把它放在凯尔贝特·拉布德不到6公里处。'
+  checked_on: '2026-11-25'
+  status: pending

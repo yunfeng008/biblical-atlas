@@ -3,8 +3,13 @@ id: helec
 name: Hélec
 names:
 - name: Hélec
+  zh:
+    name: 希勒
 - name: Héleq
   note: Grafía del artículo de Perspicacia.
+  zh:
+    name: 希勒
+    note: 《洞悉圣经》条目的拼写。
 perspicacia: '1200001970'
 summary: Hijo de Galaad y bisnieto de Manasés. Fundó la familia de los helequitas, que entró en el censo de las llanuras de
   Moab y recibió tierra en Manasés.
@@ -17,9 +22,15 @@ links:
 - title: 'Perspicacia: «Héleq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/H%C3%A9leq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%8B%92/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 relations:
 - type: kin
   person: galaad-hijo-de-makir
@@ -31,6 +42,8 @@ relations:
   reason: Nú 26:30-32 lo cuenta entre los hijos de Galaad.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:30-32把他算在基列的儿子之中。
 - type: kin
   person: manases-hijo-de-jose
   word: ancestor
@@ -40,5 +53,14 @@ relations:
   reason: Jos 17:2 cuenta a sus hijos entre los descendientes de Manasés hijo de José.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书17:2把他的儿子们算在约瑟的儿子玛拿西的后裔之中。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 希勒
+  reason: 《洞悉圣经》“希勒”；民26:30。
+  summary: 基列的儿子，玛拿西的曾孙。他创立了希勒家族，希勒家族列入摩押平原的人口普查，并在玛拿西得了地。
+  checked_on: '2026-11-27'
+  status: pending

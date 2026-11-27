@@ -3,6 +3,8 @@ id: guedalias-hijo-de-pasjur
 name: Guedalías
 names:
 - name: Guedalías
+  zh:
+    name: 基大利
 perspicacia: 1200001632#3
 disambiguation: El príncipe hijo de Pasjur de Jer 38:1; no es el gobernador Guedalías, hijo de Ahicam, ni el abuelo del profeta
   Sofonías.
@@ -21,9 +23,15 @@ links:
 - title: 'Perspicacia: «Guedalías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guedal%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基大利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%A4%A7%E5%88%A9/
 - title: Jeremías 38 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/38/
   type: bible
+  zh:
+    title: 耶利米书 38（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/38/
 relations:
 - type: kin
   person: pasjur-padre-de-guedalias
@@ -35,6 +43,8 @@ relations:
   reason: Jer 38:1 lo llama Guedalías hijo de Pasjur.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶38:1称他为巴施户的儿子基大利。
 - type: tie
   person: jeremias-profeta
   word: enemy
@@ -45,5 +55,15 @@ relations:
   reason: 'Jer 38:1-6: está entre los príncipes que piden su muerte y lo echan a la cisterna.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶38:1-6：他是要求处死耶利米、把耶利米丢进淤泥坑的首领之一。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 耶38:1巴施户的儿子、首领基大利；不是总督基大利（亚希甘的儿子），也不是先知西番雅的祖父。
+  name: 基大利
+  reason: 《洞悉圣经》“基大利”第3条；耶38:1-6。
+  summary: 耶路撒冷的首领，巴施户的儿子。他指控耶利米使士兵和百姓灰心，和其他首领一起把耶利米丢进满是淤泥的坑里。
+  checked_on: '2026-11-27'
+  status: pending

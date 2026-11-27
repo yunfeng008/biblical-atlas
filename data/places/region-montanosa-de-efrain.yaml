@@ -3,8 +3,13 @@ id: region-montanosa-de-efrain
 name: Región montañosa de Efraín
 names:
 - name: Región montañosa de Efraín
+  zh:
+    name: '以法莲山区'
 - name: Montañas de Efraín
   note: 'Forma de Jer 4:15: desde allí, tras Dan, llega la noticia de la invasión que viene del norte.'
+  zh:
+    name: '以法莲山地'
+    note: '耶利米书4:15的形式：从那里，过了但，从北方来的入侵消息就传到了。'
 type: region
 lat: 31.922778
 lon: 35.241389
@@ -43,8 +48,21 @@ links:
 - title: 'Perspicacia: «Efraín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Efra%C3%ADn/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以法莲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%B3%95%E8%8E%B2/'
 - title: Josué 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/17/
   type: bible
+  zh:
+    title: '约书亚记 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/17/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '以法莲山区'
+  summary: '该国中部的山区，主要在以法莲，土地肥沃，当时林木茂密，仍住着比利洗人和利乏音人。约瑟的后代觉得它太小了。'
+  reason: '《洞悉圣经》“以法莲”第2条“支派领地”部分；“利乏音人”第4段；“比利洗人”第2段；书17:15-18。OpenBible：仅取该点。'
+  coord_note: 'OpenBible的代表点，位于伯特利，在山地南面；该条目代表整个区域。'
+  checked_on: '2026-11-27'
+  status: pending

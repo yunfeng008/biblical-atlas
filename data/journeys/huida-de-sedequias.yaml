@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c.
+  zh:
+    text: '公元前607年'
 companions: []
 summary: Abierta la brecha en la muralla, Sedequías huye de noche por el camino del Arabá. Los caldeos lo alcanzan junto a
   Jericó y lo llevan a Riblá, donde matan a sus hijos, lo ciegan y lo envían a Babilonia.
@@ -38,6 +40,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: '公元前607年'
     detail:
       month: tamuz
       day: 9
@@ -49,6 +53,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他夜间从两道城墙之间的门逃出，靠近王的花园。'
+    reason: '王下25:3、4和耶39:2：第四个月9日，缺口打开，他逃走。事件见“迦勒底人打开缺口，在耶利哥附近捉住西底家”。'
 - order: 2
   place: llanuras-deserticas-de-jerico
   reference: 2Re 25:5; Jer 39:5; 52:8
@@ -60,6 +67,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: '公元前607年'
     detail:
       month: tamuz
       day: 9
@@ -73,6 +82,9 @@ stops:
   - it-araba
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '他沿着亚拉巴的路来到这里，亚拉巴下到约旦河谷。在这里他们追上他，他的士兵四散。'
+    reason: '王下25:4、5：他沿着亚拉巴的路出来，迦勒底军队在耶利哥的旷野平原追上他，《洞悉圣经》“亚拉巴”第4段把这片平原算在亚拉巴之内。同一锚点事件。'
 - order: 3
   place: ribla
   reference: 2Re 25:6, 7; Jer 39:5-7; 52:9-11
@@ -84,6 +96,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: '公元前607年'
   note: Allí matan a sus hijos ante él y luego lo ciegan.
   reason: '2Re 25:6, 7: lo llevan ante Nabucodonosor en Riblá, que lo juzga. Suceso nabucodonosor-juzga-a-sedequias-en-ribla.'
   sources:
@@ -94,6 +108,9 @@ stops:
   - it-sedequias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们在那里当着他的面杀死他的儿子，然后弄瞎他的眼睛。'
+    reason: '王下25:6、7：他们把他带到利比拉的尼布甲尼撒面前，尼布甲尼撒审判他。事件见“尼布甲尼撒在利比拉审判西底家”。'
 - order: 4
   place: babilonia
   reference: 2Re 25:7; Jer 52:11
@@ -105,6 +122,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: '公元前607年'
   note: Preso hasta su muerte.
   reason: '2Re 25:7 y Jer 52:11: lo llevan encadenado a Babilonia y lo tienen preso hasta morir. Mismo suceso ancla.'
   sources:
@@ -113,3 +132,12 @@ stops:
   - it-sedequias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他被囚禁，直到去世。'
+    reason: '王下25:7和耶52:11：他们把他锁着带到巴比伦，囚禁他直到去世。同一锚点事件。'
+zh:
+  name: '西底家逃亡'
+  summary: '城墙打开缺口后，西底家夜间沿着亚拉巴的路逃出。迦勒底人在耶利哥附近追上他，把他带到利比拉，在那里杀死他的儿子，弄瞎他的眼睛，送他去巴比伦。'
+  reason: '王下25:1-7、耶39:2-7和52:6-11给出各站。日期见“迦勒底人打开缺口，在耶利哥附近捉住西底家”和“尼布甲尼撒在利比拉审判西底家”事件，公元前607年。'
+  checked_on: '2026-11-25'
+  status: pending

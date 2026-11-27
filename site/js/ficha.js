@@ -23,7 +23,7 @@ function nivelDe(ids) {
 const NIVEL_TEXTO = { 1: 'La Biblia o una publicación que la explica', 2: 'Otra fuente que acompaña' };
 function marcaNivel(n) {
   const k = n === 1 ? 1 : 2;
-  return `<span class="marca-nivel marca-nivel--${k}" role="img" title="${NIVEL_TEXTO[k]}" aria-label="${NIVEL_TEXTO[k]}"></span>`;
+  return `<span class="marca-nivel marca-nivel--${k}" role="img" title="${esc(BE.t(NIVEL_TEXTO[k]))}" aria-label="${esc(BE.t(NIVEL_TEXTO[k]))}"></span>`;
 }
 
 function chipsCitas(ref) {
@@ -34,7 +34,7 @@ function estadoHtml(estado) {
   return `<span class="estado estado--${v ? 'verificado' : 'pendiente'}" title="${BE.t(v ? 'Alguien abrió la fuente enlazada y lo dice.' : 'Todavía nadie lo ha comprobado en la fuente.')}">${BE.t(v ? 'Verificado' : 'Pendiente de verificar')}</span>`;
 }
 /** Aviso de fuente sustituida por una publicación más reciente (C-10). La fecha de consulta se queda en los datos, no en la ficha. */
-const avisoFuenteHtml = (f) => (f.nota === 'sustituida' ? '<span class="fuente-fecha"><b class="fuente-aviso">Sustituida por una publicación más reciente</b></span>' : '');
+const avisoFuenteHtml = (f) => (f.nota === 'sustituida' ? `<span class="fuente-fecha"><b class="fuente-aviso">${BE.t('Sustituida por una publicación más reciente')}</b></span>` : '');
 function fuentesHtml(ids) {
   let fs = (ids || []).map((id) => [id, fuente(id)]).filter(([, f]) => f);
   if (!fs.length) return `<p class="be-muted">${BE.t('Sin fuente todavía.')}</p>`;
@@ -43,14 +43,14 @@ function fuentesHtml(ids) {
   return `<ul class="fuentes">${fs.map(([, f]) => `<li>
     ${marcaNivel(f.nivel)}
     <div><a href="${esc(f.url)}" ${EXTERNO}>${esc(f.titulo)}</a><span class="fuente-obra">${esc(f.obra)}${f.publicado ? ` · ${esc(f.publicado)}` : ''}</span>
-    ${avisoFuenteHtml(f)}</div></li>`).join('')}</ul>${ocultas ? `<p class="be-muted oculto-n2">${ocultas} ${ocultas === 1 ? 'otra fuente oculta' : 'otras fuentes ocultas'} por el filtro «Solo fuentes principales».</p>` : ''}`;
+    ${avisoFuenteHtml(f)}</div></li>`).join('')}</ul>${ocultas ? `<p class="be-muted oculto-n2">${BE.t(ocultas === 1 ? '{n} otra fuente oculta por el filtro «Solo fuentes principales».' : '{n} otras fuentes ocultas por el filtro «Solo fuentes principales».', { n: ocultas })}</p>` : ''}`;
 }
 /** Marca del tipo de fuente de un hecho (C-01). Al pulsarla se despliegan sus fuentes con enlace. */
 function insigniaHtml(ids) {
   const n = nivelDe(ids);
   if (!n) return '';
   const fs = (ids || []).map(fuente).filter(Boolean);
-  return `<details class="insignia insignia--${n}"><summary title="${NIVEL_TEXTO[n]}. Pulsa para ver las fuentes." aria-label="Fuentes de este dato: ${NIVEL_TEXTO[n]}">${marcaNivel(n)}</summary><span class="insignia-pop">${fs.map((f) => `<a href="${esc(f.url)}" ${EXTERNO}>${marcaNivel(f.nivel)} ${esc(f.titulo)}</a>`).join('')}</span></details>`;
+  return `<details class="insignia insignia--${n}"><summary title="${esc(BE.t('{texto}. Pulsa para ver las fuentes.', { texto: BE.t(NIVEL_TEXTO[n]) }))}" aria-label="${esc(BE.t('Fuentes de este dato: {texto}', { texto: BE.t(NIVEL_TEXTO[n]) }))}">${marcaNivel(n)}</summary><span class="insignia-pop">${fs.map((f) => `<a href="${esc(f.url)}" ${EXTERNO}>${marcaNivel(f.nivel)} ${esc(f.titulo)}</a>`).join('')}</span></details>`;
 }
 /** Historial plegado de un hecho (P-06): cada cambio con su fecha y su fuente. */
 function historialHtml(obj) {
@@ -66,8 +66,8 @@ function proponerHtml(tipo, id, nombre) {
   const carpeta = CARPETA[tipo];
   if (!carpeta || !id) return '';
   const fichero = `data/${carpeta}/${id}.yaml`;
-  const titulo = `Corrección: ${nombre || id} (${tipo})`;
-  const cuerpo = `Fichero: \`${fichero}\`\nVista: ${location.href.split('?')[0].replace(/#.*$/, '')}#sel=${tipo}:${id}\n\n**Qué dato está mal**\n\n\n**Qué debería decir**\n\n\n**Fuente que lo sostiene** (enlace y párrafo)\n\n`;
+  const titulo = BE.t('Corrección: {nombre} ({tipo})', { nombre: nombre || id, tipo });
+  const cuerpo = `${BE.t('Fichero: `{fichero}`', { fichero })}\n${BE.t('Vista: {url}#sel={tipo}:{id}', { url: location.href.split('?')[0].replace(/#.*$/, ''), tipo, id })}\n\n${BE.t('**Qué dato está mal**')}\n\n\n${BE.t('**Qué debería decir**')}\n\n\n${BE.t('**Fuente que lo sostiene** (enlace y párrafo)')}\n\n`;
   const url = `${REPO}/issues/new?title=${encodeURIComponent(titulo)}&body=${encodeURIComponent(cuerpo)}&labels=${encodeURIComponent('corrección')}`;
   return `<a class="be-wol proponer" href="${esc(url)}" ${EXTERNO} title="${esc(BE.t('Abre una incidencia en GitHub con el fichero {fichero}', { fichero }))}">${BE.t('Proponer una corrección')}</a>`;
 }
@@ -104,15 +104,15 @@ function enlacesHtml(enlaces) {
     Con V === null desde file:// la ficha de lugar lo explica; la de persona pasa `callar` y no enseña nada. */
 function videosHtml(id, V = BE.VIDEOS, callar = false) {
   if (V === null) {
-    return ES_FILE && !callar ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Vídeos de jw.org</h3><p class="be-muted">La lista de vídeos se ve al abrir el sitio con un servidor local (ver README).</p></div></section>` : '';
+    return ES_FILE && !callar ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Vídeos de jw.org')}</h3><p class="be-muted">${BE.t('La lista de vídeos se ve al abrir el sitio con un servidor local (ver README).')}</p></div></section>` : '';
   }
   const vs = [...(V?.[id] || [])].filter((v) => v && v.url && v.titulo).sort((a, b) => (b.menciones || 0) - (a.menciones || 0));
   if (!vs.length) return '';
   const max = 6;
   return `<section class="be-card ficha-sec"><div class="be-card__pad">
     <h3 class="be-card__eyebrow">${BE.t('Vídeos de jw.org')} <b class="cuenta">${vs.length}</b></h3>
-    <ul class="videos">${vs.slice(0, max).map((v) => `<li><a href="${esc(v.url)}" ${EXTERNO}>${esc(v.titulo)}</a><span class="be-row__meta">${v.publicado ? esc(fmtDia(v.publicado)) : ''}${v.menciones ? ` · lo nombra ${v.menciones} ${v.menciones === 1 ? 'vez' : 'veces'}` : ''}</span></li>`).join('')}</ul>
-    ${vs.length > max ? `<p class="be-muted">Y ${vs.length - max} más en jw.org.</p>` : ''}
+    <ul class="videos">${vs.slice(0, max).map((v) => `<li><a href="${esc(v.url)}" ${EXTERNO}>${esc(v.titulo)}</a><span class="be-row__meta">${v.publicado ? esc(fmtDia(v.publicado)) : ''}${v.menciones ? ` · ${BE.t('lo nombra {n} {veces}', { n: v.menciones, veces: BE.t(v.menciones === 1 ? 'vez' : 'veces') })}` : ''}</span></li>`).join('')}</ul>
+    ${vs.length > max ? `<p class="be-muted">${BE.t('Y {n} más en jw.org.', { n: vs.length - max })}</p>` : ''}
   </div></section>`;
 }
 /** La nota que sigue a «Nombre: » va en minúscula, salvo que empiece por una cita («Is 22:9»), por «Perspicacia» o por

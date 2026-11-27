@@ -3,6 +3,8 @@ id: husa
 name: Husá
 names:
 - name: Husá
+  zh:
+    name: 户沙
 perspicacia: '1200002113'
 summary: Descendiente de Ézer, de Judá, o una población que él fundó. Si fue un lugar, quizá era el de Sibecai, uno de los
   guerreros de David.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Husá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hus%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“户沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%88%B7%E6%B2%99/
 relations:
 - type: kin
   person: ezer-hijo-de-hur
@@ -25,5 +30,14 @@ relations:
   reason: '1Cr 4:4: Ézer fue el padre de Husá; Perspicacia «Husá» duda entre un hijo y una ciudad que él fundó.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:4：以谢是户沙的父亲；《洞悉圣经》“户沙”不确定他是儿子，还是他创建的一座城。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 户沙
+  reason: 《洞悉圣经》“户沙”；代上4:4。
+  summary: 犹大的以谢的后裔，或他创建的一个居民点。如果是一个地方，也许就是大卫勇士之一西比该的家乡。
+  checked_on: '2026-11-27'
+  status: pending

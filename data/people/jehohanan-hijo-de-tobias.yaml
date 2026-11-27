@@ -3,6 +3,8 @@ id: jehohanan-hijo-de-tobias
 name: Jehohanán
 names:
 - name: Jehohanán
+  zh:
+    name: 耶何哈南
 perspicacia: 1200002374#8
 summary: Hijo de Tobías el ammonita, enemigo de Nehemías. Se casó con una hija de Mesulam hijo de Berekías, una mujer israelita.
 reason: Perspicacia «Jehohanán», núm. 8; Ne 6:17-19.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jehohanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehohan%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶何哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E5%93%88%E5%8D%97/
 relations:
 - type: kin
   person: tobias-el-ammonita
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 6:18: su hijo Jehohanán, dicho de Tobías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼6:18：多比雅的儿子耶何哈南。
 - type: kin
   person: mesulam-hijo-de-berekias
   word: father_in_law
@@ -34,6 +41,8 @@ relations:
   reason: 'Ne 6:18: su esposa era hija de Mesulam, el hijo de Berekías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼6:18：他的妻子是比利家的儿子米书兰的女儿。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -46,3 +55,11 @@ distinct_from:
 - jehohanan-de-la-casa-de-amarias
 - jehohanan-sacerdote-de-la-inauguracion
 disambiguation: 'Jehohanán núm. 8 de Perspicacia: el hijo de Tobías el ammonita (Ne 6:18), no los demás Jehohanán.'
+
+zh:
+  name: 耶何哈南
+  disambiguation: 《洞悉圣经》第8条耶何哈南：亚扪人多比雅的儿子（尼6:18），不是其他耶何哈南。
+  summary: 亚扪人多比雅的儿子，尼希米的敌人。他娶了比利家的儿子米书兰的女儿，一个以色列女子。
+  reason: 《洞悉圣经》“耶何哈南”第8条；尼6:17-19。
+  checked_on: '2026-11-27'
+  status: pending

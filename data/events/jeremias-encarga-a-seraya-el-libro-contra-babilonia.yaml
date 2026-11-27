@@ -35,13 +35,28 @@ links:
 - title: Jeremías 51 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/51/
   type: bible
+  zh:
+    title: 耶利米书 51（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/51/
 - title: 'Perspicacia: «Seraya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seraya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西莱雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E8%8E%B1%E9%9B%85/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 51059 a 551059: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从51059改成551059：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米嘱咐西莱雅在巴比伦宣读书卷
+  summary: 西底家的官员西莱雅和王一起去巴比伦。耶利米把写好的、宣告那城倾覆的话交给他：到了那里，他要大声读出来，绑上石头沉到幼发拉底河里。
+  reason: 耶51:59-64，西底家第四年；《洞悉圣经》“西莱雅”第5条给出公元前614年。经文没有说西莱雅是在哪里接受嘱托的：没有把任何人定位到具体地点。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

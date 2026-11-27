@@ -3,8 +3,13 @@ id: canaan
 name: Canaán
 names:
 - name: Canaán
+  zh:
+    name: 迦南
 - name: Tierra de Canaán
   note: Así la llama Génesis 23.
+  zh:
+    name: 迦南地
+    note: 创世记23章这样称呼它。
 type: region
 lat: 32.766667
 lon: 35.333333
@@ -35,6 +40,9 @@ shape:
   reason: 'Perspicacia «Canaán»: al oeste del Jordán, de Sidón a Guerar, junto a Gaza, y hacia Sodoma, de sitio incierto (Gé 10:19). Nú 34:3, 6: la frontera sur sale del extremo del mar Salado; la oeste es la costa.'
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: 我们的轮廓：从西顿到但；约旦河和死海西岸到它的最南端；我们画的一条直线到迦萨；海岸线，稍向海里。所多玛和基拉耳没有点。
+    reason: 《洞悉圣经》“迦南”：约旦河西，从西顿到基拉耳，靠近迦萨，往所多玛去，所多玛的位置不确定（创10:19）。民34:3、6：南部边界从死海尽头出来；西部边界是海岸。
 summary: Tierra al oeste del Jordán, entre Egipto y Siria, que debe su nombre a Canaán, hijo de Cam, cuyos descendientes la
   poblaron. Abrahán vivió en ella como extranjero.
 reason: 'Perspicacia «Canaán», núm. 1 y 2; Gé 23:2, 19. Coordenada de OpenBible: solo tomamos el punto.'
@@ -70,23 +78,52 @@ links:
 - title: 'Perspicacia: «Canaán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cana%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%8D%97/
 - title: Génesis 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/23/
   type: bible
+  zh:
+    title: 创世记 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/23/
 - title: Génesis 31 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/31/
   type: bible
+  zh:
+    title: 创世记 31（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/31/
 - title: Génesis 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/33/
   type: bible
+  zh:
+    title: 创世记 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/33/
 - title: Génesis 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/42/
   type: bible
+  zh:
+    title: 创世记 42（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/42/
 - title: Salmo 105 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/105/
   type: bible
+  zh:
+    title: 诗篇 105（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/105/
 - title: Salmo 135 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/135/
   type: bible
+  zh:
+    title: 诗篇 135（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/135/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 迦南
+  summary: 约旦河西的土地，在埃及和叙利亚之间，因含的儿子迦南得名，他的后代住在那里。亚伯拉罕在那里作寄居者。
+  reason: 《洞悉圣经》“迦南”第1和第2条；创23:2、19。OpenBible 的坐标：我们只取这个点。
+  coord_note: OpenBible 给整个迦南地的代表点。
+  checked_on: '2026-11-25'
+  status: pending

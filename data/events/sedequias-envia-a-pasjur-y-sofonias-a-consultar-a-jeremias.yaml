@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 609 y 607 a.e.c. (tiempo narrativo: durante el último sitio de Jerusalén)'
+  zh:
+    text: '公元前609–607年之间（叙事时间：在耶路撒冷最后一次被围期间）'
 narrative_order:
   series: jeremias
   order: 621001
@@ -44,13 +46,28 @@ links:
 - title: Jeremías 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/21/
   type: bible
+  zh:
+    title: '耶利米书 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/21/'
 - title: 'Perspicacia: «Sedequías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sedequ%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西底家”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%BA%95%E5%AE%B6/'
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 21001 a 621001: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: '叙事顺序从21001改为621001：系列按事件日期排序，因为这卷书是按主题编排的，不是按发生顺序。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '西底家派巴施户珥和西番雅去求问耶利米'
+  summary: '迦勒底人来到城墙前，西底家请耶利米求问耶和华。回答是：耶和华要攻打这城，王要落在尼布甲尼撒手中，只有投降的人才能活。'
+  reason: '耶21:2、4把它放在公元前609年开始、607年结束的围城期间（研究3）。《洞悉圣经》“西底家”第4条认为可能是在开始的时候；《上帝借耶利米对我们说话》第2章把它放在最后阶段。按日期排序。'
+  checked_on: '2026-11-25'
+  status: pending

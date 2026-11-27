@@ -3,6 +3,8 @@ id: jonatan-hijo-de-sague
 name: Jonatán
 names:
 - name: Jonatán
+  zh:
+    name: 约拿单
 perspicacia: 1200002506#5
 disambiguation: Jonatán hijo de Sagué el hararita, guerrero de David; no el hijo de Saúl, ni el sobrino de David, ni los otros
   Jonatán.
@@ -32,9 +34,15 @@ links:
 - title: 'Perspicacia: «Jonatán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jonat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8B%BF%E5%8D%95/
 - title: 'Perspicacia: «Sagué»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sagu%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙基”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E5%9F%BA/
 relations:
 - type: kin
   person: sama-hijo-de-ague
@@ -50,6 +58,8 @@ relations:
     padre de Jonatán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“沙玛”第3条和“沙基”：撒下23:32、33漏掉了“儿子”一词，沙玛就是代上11:34的沙基，约拿单的父亲。
 - type: tie
   person: david
   word: master
@@ -60,5 +70,15 @@ relations:
   reason: '2Sa 23:32: uno de los treinta guerreros de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:32：大卫的三十勇士之一。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约拿单
+  disambiguation: 沙基的儿子约拿单，哈拉人，大卫的勇士；不是扫罗的儿子，也不是大卫的侄子和其他约拿单。
+  summary: 哈拉人，大卫的三十勇士之一。《洞悉圣经》认为他是沙基的儿子，沙基就是亚基的儿子沙玛。
+  reason: 《洞悉圣经》“约拿单”第5条、“沙玛”第3条和“沙基”；撒下23:32、33。
+  checked_on: '2026-11-27'
+  status: pending

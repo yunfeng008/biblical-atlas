@@ -3,6 +3,8 @@ id: zeeb
 name: Zeeb
 names:
 - name: Zeeb
+  zh:
+    name: 俄立
 perspicacia: '1200004686'
 summary: Príncipe del ejército de Madián vencido por Gedeón. Escapó con Oreb, pero los efraimitas lo alcanzaron y lo mataron
   en un lagar que desde entonces llevó su nombre.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Zeeb»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zeeb/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西伊伯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E4%BC%8A%E4%BC%AF/
 - title: Salmo 83 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/83/
   type: bible
+  zh:
+    title: 诗篇 83（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/83/
 checked_on: '2026-09-29'
 status: verified
 relations:
@@ -31,6 +39,8 @@ relations:
   reason: 'Jue 7:25: los efraimitas lo mataron en el lagar que tomó su nombre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士7:25：以法莲人在酒榨那里杀了他，那酒榨以他的名字命名。
 - type: accompanies
   person: oreb
   date:
@@ -42,6 +52,8 @@ relations:
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Josué y antes de que Jefté
       empezara a juzgar)'
+    zh:
+      text: 约公元前1450年至约公元前1173年间（叙事时间：约书亚死后、耶弗他开始作士师之前）
   inferred: false
   sources:
   - jueces-7
@@ -52,3 +64,12 @@ relations:
     c. 1450 (estudio 3), y antes de Jefté, c. 1173 (Perspicacia «Jefté»).'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 士7:25：俄拉和俄立是被以法莲人俘虏的米甸两位首领。故事的日期：约书亚死后，约1450年（研究3），耶弗他之前，约1173年（《洞悉圣经》“耶弗他”）。
+
+zh:
+  name: 俄立
+  reason: 《洞悉圣经》“俄立”；士7:23-25和8:1-3；诗83:11。
+  summary: 被基甸打败的米甸军队的首领。他和俄拉一起逃走，但以法莲人追上了他，在酒榨那里杀了他，那酒榨从此以他的名字命名。
+  checked_on: '2026-11-27'
+  status: pending

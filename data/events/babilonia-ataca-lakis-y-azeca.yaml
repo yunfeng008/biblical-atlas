@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 609 y 607 a.e.c. (tiempo narrativo: la invasión babilonia, antes de caer Jerusalén)'
+  zh:
+    text: '公元前609至607年间（叙事时间：巴比伦入侵，耶路撒冷陷落之前）'
 narrative_order:
   series: jeremias
   order: 634007
@@ -36,16 +38,34 @@ links:
 - title: Jeremías 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/34/
   type: bible
+  zh:
+    title: '耶利米书 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/34/'
 - title: 'Perspicacia: «Lakís»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lak%C3%ADs/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉吉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E5%90%89/'
 - title: 'Perspicacia: «Azeqá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azeq%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚西加”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%A5%BF%E5%8A%A0/'
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 34007 a 634007: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: '叙事次序从34007改为634007：系列按事件的日期排列，因为这卷书是按主题、不是按事情发生的顺序编排的。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '巴比伦军队攻打拉吉和亚西加'
+  summary: '在围攻耶路撒冷的同时，尼布甲尼撒的军队攻打拉吉和亚西加——犹大仅存的还在抵抗的设防城。这两座城是首都之前最后陷落的。'
+  reason: '耶34:7；《洞悉圣经》“拉吉”“被巴比伦人攻取”一节和“亚西加”第5段把它定在公元前609-607年。出席者为空：经文没有把王定位在那里；《洞悉圣经》“利比拉”把他定位在利比拉。按日期排序。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -45,13 +45,28 @@ links:
 - title: 2 Reyes 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/23/
   type: bible
+  zh:
+    title: '列王纪下 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/23/'
 - title: 'Perspicacia: «Josías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jos%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约西亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E8%A5%BF%E4%BA%9A/'
 history:
 - date: '2026-10-13'
   change: 'El resumen recoge lo que añade 2Cr 35:7-9, 18: los animales que dieron el rey, Hilquías, Zacarías, Jehiel y los
     jefes levitas, que ahora están entre sus personas.'
   source: 2-cronicas-35
+  zh:
+    change: '摘要收录了代下35:7-9、18补充的内容：王、希勒家、撒迦利亚、耶歇和利未人的首领所给的牲畜，他们现在都列在人物当中。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '约西亚守逾越节'
+  summary: '约西亚按约书，在耶路撒冷守了一个从先知撒母耳的日子以来从未有过的逾越节。王、他的首领和祭司长、利未人的首领为献祭提供了几千只牲畜。'
+  reason: '王下23:23把它放在约西亚第十八年，《洞悉圣经》“伯特利”把那年定在642年；“约西亚”第1条给出尼散月14日。'
+  checked_on: '2026-11-25'
+  status: pending

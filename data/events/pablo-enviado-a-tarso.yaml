@@ -33,5 +33,14 @@ history:
   change: 'La fecha pasa de narrativa a anclada: Perspicacia «Pablo», párr. 8, da quizás 36 para la visita a Jerusalén y en
     el mismo párrafo el envío a Tarso. Una fecha narrativa de un solo año no cumple el protocolo.'
   source: hch-9
+  zh:
+    change: '日期从叙事时间改为锚定时间：《洞悉圣经》“保罗”第8段把访问耶路撒冷定在约36年，并在同一段提到派他去大数。单年的叙事日期不符合规范。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '弟兄们派保罗去大数'
+  summary: '为了保护他免受说希腊语的犹太人伤害，弟兄们把他带到该撒利亚，派他回故乡大数。'
+  reason: '《洞悉圣经》“保罗”（第8段）和“大数”（最后一段）；紧接约36年的访问。'
+  search: '保罗 被派去 大数'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 o 32 e.c.
+  zh:
+    text: '公元31或32年'
 narrative_order:
   series: a7
   order: 48
@@ -49,5 +51,14 @@ history:
   change: Mt 10:3 nombra a Bartolomé, que ahora tiene ficha propia; natanael sale de personas. Van en dos fichas con mismo_que
     pendiente, porque Perspicacia y la nota de Mt 10:3 solo lo dan como probable.
   source: mateo-10
+  zh:
+    change: '太10:3点名巴多罗买，他现在有自己的档案；拿但业从人物中去掉。两人分列两个档案，同为一人的判定待定，因为《洞悉圣经》和太10:3的学习注释只说很可能。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '第三次在加利利巡回；差遣十二使徒'
+  summary: '耶稣再次走遍加利利各城，差遣十二使徒两个两个地去传讲，嘱咐他们，警告他们会受逼迫。'
+  reason: '附录A7-D第7行：加利利。《洞悉圣经》“犹大”（第4条）说这次差遣是在32年逾越节临近的时候。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: asur
 name: Asur
 names:
 - name: Asur
+  zh:
+    name: 亚述
 perspicacia: '1200000442'
 disambiguation: El hijo de Sem; no Asur, el dios de los asirios, ni la ciudad de Asur.
 summary: 'Segundo hijo de Sem y antepasado de los asirios: en hebreo el mismo nombre designa a Asiria. Quizá los asirios lo
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Asur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“阿舒尔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E8%88%92%E5%B0%94/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: sem
@@ -31,5 +39,15 @@ relations:
   reason: Gé 10:22 lo nombra entre los hijos de Sem.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:22把他列在闪的儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 闪的儿子；不是亚述人的神亚述，也不是亚述城。
+  name: 亚述
+  reason: 《洞悉圣经》“亚述”第1、2条和“宁录”第4段；创10:22。
+  summary: 闪的第二个儿子、亚述人的先祖：希伯来语中同一个名字指亚述。也许亚述人把他当作先祖，敬拜他们的神亚述。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: rode
 name: Rode
 names:
 - name: Rode
+  zh:
+    name: '罗大'
 date:
   from: 44
   to: 44
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 44 e.c.
+  zh:
+    text: '约公元44年'
 summary: Sirvienta cristiana, quizá al servicio de María, madre de Marcos. La noche en que el ángel liberó a Pedro,
   reconoció su voz y, de la alegría, corrió a avisar sin abrirle la puerta.
 reason: Perspicacia «Rode» (párr. 2), que lo fecha hacia 44; Hch 12:12-16.
@@ -28,6 +32,8 @@ relations:
     Jerusalén.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒12:12、13把她放在马利亚的家，没有提到城市；《洞悉圣经》“罗大”把她放在耶路撒冷的会众里。'
 - type: tie
   person: maria-madre-de-juan-marcos
   word: mistress
@@ -38,17 +44,33 @@ relations:
   reason: Perspicacia «Rode» la cree posiblemente sirvienta de la casa de María; Hch 12:12, 13 la pone a la puerta de esa casa.
   checked_on: '2026-10-03'
   status: pending
+  zh:
+    reason: '《洞悉圣经》“罗大”认为她可能是马利亚家的女仆；徒12:12、13把她放在那所房子的门口。'
 links:
 - title: 'Perspicacia: «Rode»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rode/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“罗大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E5%A4%A7/'
 - title: Hechos 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/12/
   type: bible
+  zh:
+    title: '使徒行传 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/12/'
 perspicacia: '1200003725'
 history:
 - date: '2026-09-29'
   change: 'La relación con Jerusalén pasa a deducida: Hechos 12 no nombra la ciudad y es Perspicacia quien la pone allí.'
   source: it-rode
+  zh:
+    change: '和耶路撒冷的关系改成推断：使徒行传12章没有提到城市，是《洞悉圣经》把她放在那里。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '罗大'
+  summary: '基督徒女仆，可能在马可的母亲马利亚家做事。天使释放彼得的那天晚上，她认出了彼得的声音，高兴得跑去报信，连门都忘了开。'
+  reason: '《洞悉圣经》“罗大”（第2段），把这事定在约44年；徒12:12–16。'
+  checked_on: '2026-11-25'
+  status: pending

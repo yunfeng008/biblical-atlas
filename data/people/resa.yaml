@@ -3,6 +3,8 @@ id: resa
 name: Resá
 names:
 - name: Resá
+  zh:
+    name: '利撒'
 perspicacia: '1200003724'
 summary: Descendiente de Zorobabel y antepasado de Jesús. En él se separa la línea de Lucas de la de Mateo, que sigue por
   Abiud.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Resá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Res%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%92%92/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: zorobabel
@@ -28,5 +36,13 @@ relations:
   reason: Lu 3:27 lo llama hijo de Zorobabel; Perspicacia «Resá» lo entiende como descendiente, así que va como antepasado.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:27称他为所罗巴伯的儿子；《洞悉圣经》“利撒”把他理解为后代，所以按祖先处理。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '利撒'
+  summary: '所罗巴伯的后代，耶稣的祖先。在他这里，路加的谱系和马太的谱系分开，马太的谱系经亚比玉延续下去。'
+  reason: '《洞悉圣经》“利撒”；路3:27。'
+  checked_on: '2026-11-25'
+  status: pending

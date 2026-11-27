@@ -3,8 +3,13 @@ id: nebo-de-juda
 name: Nebo
 names:
 - name: Nebo
+  zh:
+    name: 尼波
 - name: Otra Nebo
   note: 'Perspicacia «Nebo», núm. 2: al parecer así la distingue la lista de Nehemías de la Nebo de Moab.'
+  zh:
+    name: 另一个尼波
+    note: 《洞悉圣经》“尼波”第2条：尼希米的名单看来就是这样把它跟摩押的尼波区分开的。
 type: city
 lat: 31.607211
 lon: 35.036733
@@ -24,5 +29,15 @@ links:
 - title: 'Perspicacia: «Nebo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nebo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼波”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E6%B3%A2/
 checked_on: '2026-10-14'
 status: verified
+zh:
+  coord_note: 努巴，OpenBible 的第一个定点；《洞悉圣经》把它当作可能的认定。
+  name: 尼波
+  reason: 《洞悉圣经》“尼波”第2条；拉2:29。OpenBible：只取这个点。
+  summary: 一些从被掳回来的人就是从这座城来的；跟摩押的尼波不同。可能是努巴，在希伯仑西北约11公里。
+  checked_on: '2026-11-25'
+  status: pending

@@ -2,6 +2,8 @@
 id: los-cabezas-de-familia-estudian-la-ley-con-esdras
 title: Los cabezas de familia estudian la Ley con Esdras
 date:
+  zh:
+    text: '公元前455年提斯利月2日'
   from: -454
   to: -454
   precision: day
@@ -33,5 +35,15 @@ links:
 - title: Nehemías 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/8/
   type: bible
+  zh:
+    title: '尼希米记 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/8/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '各族长同以斯拉研读律法'
+  summary: '第二天，各父家的首领、祭司和利未人聚集到以斯拉那里，深入查考律法，发现了在七月节期住在棚里的命令。'
+  reason: '尼8:13：第二天，即宣读之后的次日。《洞悉圣经》「以斯拉」第1条记载了这次与他的特别聚会；年份即宣读之年（「米书兰」第18条）。顺序108013：次日。'
+  checked_on: '2026-11-25'
+  status: pending

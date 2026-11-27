@@ -3,6 +3,8 @@ id: mijamin-sacerdote-firmante
 name: Mijamín
 names:
 - name: Mijamín
+  zh:
+    name: 米雅民
 perspicacia: 1200003047#4
 summary: Sacerdote, o quizá su antepasado, nombrado entre los que sellaron la promesa de 455 a.e.c. Perspicacia lo ve como
   el Miniamín de Ne 12:41.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mijamín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mijam%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米雅敏”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E9%9B%85%E6%95%8F/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 10:8 cierra la lista: «esos son los sacerdotes».'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼10:8结束这份名单：“这些是祭司。”
 - type: same_as
   person: miniamin-trompetista-de-la-inauguracion
   certainty: probable
@@ -34,6 +41,8 @@ relations:
     «Miniamín», núm. 3, lo da como posible.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米雅民”第4条：尼10:7那位看来就是城墙奉献时吹号的米尼雅明；“米尼雅明”第3条说有可能。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -41,3 +50,11 @@ distinct_from:
 - mijamin-descendiente-de-paros
 - mijamin-sacerdote-de-zorobabel
 disambiguation: Mijamín, sacerdote que, él o un antepasado, selló la promesa de Ne 10 (Perspicacia «Mijamín», núm. 4).
+
+zh:
+  disambiguation: 祭司米雅民，他本人或一位先祖，在尼10所记的约上盖了印（《洞悉圣经》“米雅民”第4条）。
+  name: 米雅民
+  reason: 《洞悉圣经》“米雅民”第4条；尼10:7。
+  summary: 祭司，或是他的先祖，在公元前455年为约盖印的人当中。《洞悉圣经》认为他就是尼12:41吹号的米尼雅明。
+  checked_on: '2026-11-27'
+  status: pending

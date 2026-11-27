@@ -3,6 +3,8 @@ id: elisama-hijo-de-amihud
 name: Elisamá
 names:
 - name: Elisamá
+  zh:
+    name: 以利沙玛
 perspicacia: 1200001318#1
 disambiguation: Elisamá hijo de Amihud, jefe de Efraín y abuelo de Josué; no el hijo de David ni los otros Elisamás de Perspicacia.
 summary: Efraimita, hijo de Amihud y abuelo de Josué. Jefe de su tribu, ayudó a registrar a Israel en el Sinaí y encabezaba
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Elisamá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elisam%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利沙玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%B2%99%E7%8E%9B/
 relations:
 - type: kin
   person: amihud-hijo-de-ladan
@@ -34,6 +39,8 @@ relations:
   reason: Nú 1:10 y 2:18 lo llaman hijo de Amihud.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 民1:10和2:18说他是亚米忽的儿子。
 - type: accompanies
   person: moises
   word: companion
@@ -43,6 +50,8 @@ relations:
   reason: 'Nú 1:4, 10, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、10、44：他是和摩西、亚伦一起登记以色列人的十二位首领之一。
 - type: accompanies
   person: aaron
   word: companion
@@ -52,6 +61,8 @@ relations:
   reason: 'Nú 1:4, 10, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、10、44：他是和摩西、亚伦一起登记以色列人的十二位首领之一。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -61,3 +72,11 @@ distinct_from:
 - elisama-secretario
 - elisama-hijo-de-jecamias
 - elisama-sacerdote-de-jehosafat
+
+zh:
+  disambiguation: 亚米忽的儿子以利沙玛，以法莲的首领、约书亚的祖父；不是大卫的儿子，也不是《洞悉圣经》的其他以利沙玛。
+  name: 以利沙玛
+  reason: 《洞悉圣经》“以利沙玛”第1条；民1:10、16；2:18；代上7:26、27把他放在亚米忽和嫩之间。
+  summary: 以法莲人，亚米忽的儿子、约书亚的祖父。他是本族的首领，协助在西奈登记以色列人，率领在西边扎营的三个支派队伍。
+  checked_on: '2026-11-27'
+  status: pending

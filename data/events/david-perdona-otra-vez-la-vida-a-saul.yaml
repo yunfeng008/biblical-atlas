@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1090 y c. 1080 a.e.c. (tiempo narrativo: tras la muerte de Samuel y antes de que David se refugie en Gat)'
+  zh:
+    text: '约公元前1090年至约公元前1080年之间（叙事时间：撒母耳死后、大卫逃到迦特之前）'
 narrative_order:
   series: 1-samuel
   order: 26005
@@ -42,10 +44,22 @@ links:
 - title: 1 Samuel 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/26/
   type: bible
+  zh:
+    title: '撒母耳记上 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/26/'
 history:
 - date: '2026-09-29'
   change: 'Iba de 1107 a 1078 y se ordenaba antes de la muerte de Samuel y de Nabal. Ahora va de c. 1090 a c. 1080: 1Sa 26
     sigue a 1Sa 25 y precede a la huida a Gat.'
   source: 1-samuel-26
+  zh:
+    change: '原来从1107年到1078年，排在撒母耳和拿八去世之前。现在从约1090年到约1080年：撒上26章接在撒上25章之后，排在逃往迦特之前。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫再次饶恕扫罗的性命'
+  summary: '夜里，大卫和亚比筛进入熟睡的军营。亚比筛想用扫罗自己的枪把他钉在地上；大卫不让任何人伤害耶和华的受膏者，只拿走了枪和水罐。'
+  reason: '《洞悉圣经》“大卫”和“亚比筛”；赫人亚希米勒没有跟他们下去（“亚希米勒”第3条）。日期：撒母耳死后（约公元前1090年或之后），大卫去迦特之前（约公元前1080年）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

@@ -17,17 +17,23 @@ recipients:
   text: Gayo, un cristiano hospitalario.
   people:
   - gayo-de-3-juan
+  zh:
+    text: '该犹，一位好客的基督徒。'
 context_origin:
   summary: Juan escribe hacia 98; recomienda a Demetrio, que quizá llevó la carta, y espera ir en persona.
   sources:
   - it-juan-cartas
   - it-demetrio
+  zh:
+    summary: '约翰约在98年写信；他推荐底米丢，底米丢也许送了这封信；他希望亲自前去。'
 context_destination:
   summary: Diótrefes quería el primer lugar, no respetaba a Juan y echaba a quienes hospedaban a los hermanos que
     viajaban.
   sources:
   - it-juan-cartas
   - it-diotrefes
+  zh:
+    summary: '丢特腓想居首位，不尊重约翰，还把接待旅行弟兄的人赶出去。'
 reason: La Tabla da «Éfeso o cerca» y c. 98; Perspicacia «Juan, Cartas de» (párr. 16 y 17), «Gayo» (párr. 5) y «Demetrio»
   (párr. 4).
 note: '«Éfeso o cerca»: la ubicamos en Éfeso. No damos a Demetrio como portador: Perspicacia dice que puede serlo y «Toda
@@ -45,13 +51,27 @@ links:
 - title: 'Perspicacia: «Juan, Cartas de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Juan-Cartas-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约翰一书、二书、三书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%BF%B0%E4%B8%80%E4%B9%A6%E4%BA%8C%E4%B9%A6%E4%B8%89%E4%B9%A6/'
 - title: 3 Juan 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/3-juan/1/
   type: bible
+  zh:
+    title: '约翰三书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E4%B8%89%E4%B9%A6/1/'
 history:
 - date: '2026-10-14'
   change: La nota decía que una sola fuente duda de que Demetrio llevara la carta; «Toda Escritura», libro 64, párr. 3, también
     lo da solo como lo que parece.
   source: si-3-juan
+  zh:
+    change: '注释曾说只有一个资料对底米丢送信存疑；《圣经全部是受上帝感示的，都是有益的》第64卷第3段也只是说看来如此。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  book: '约翰三书'
+  reason: '圣经卷目给出“以弗所或附近”和约98年；《洞悉圣经》“约翰一书、二书、三书”（第16、17段）、“该犹”（第5段）和“底米丢”（第4段）。'
+  note: '“以弗所或附近”：我们定在以弗所。我们不认定底米丢是送信人：《洞悉圣经》说他可能是，《圣经全部是受上帝感示的，都是有益的》第64卷说看来是他；没有一处肯定。'
+  checked_on: '2026-11-25'
+  status: pending

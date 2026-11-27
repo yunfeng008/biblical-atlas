@@ -3,6 +3,8 @@ id: ozem-hijo-de-jerahmeel
 name: Ozem
 names:
 - name: Ozem
+  zh:
+    name: 阿鲜
 perspicacia: 1200003353#1
 summary: Hijo de Jerahmeel, el cuarto que nombra 1 Crónicas 2:25, de la tribu de Judá.
 reason: Perspicacia «Ozem», núm. 1; 1Cr 2:25.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Ozem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ozem/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“奥鲜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A5%A5%E9%B2%9C/
 relations:
 - type: kin
   person: jerahmeel-hijo-de-hezron
@@ -23,8 +28,18 @@ relations:
   reason: 1Cr 2:25 lo cuenta entre los hijos de Jerahmeel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:25把他算在耶拉篾的儿子当中。
 disambiguation: Ozem hijo de Jerahmeel; no Ozem hijo de Jesé, hermano de David.
 distinct_from:
 - ozem-hijo-de-jese
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 耶拉篾的儿子阿鲜；不是耶西的儿子、大卫的兄弟阿鲜。
+  name: 阿鲜
+  reason: 《洞悉圣经》“阿鲜”第1条；代上2:25。
+  summary: 耶拉篾的儿子，代上2:25列出的第四个，属犹大支派。
+  checked_on: '2026-11-27'
+  status: pending

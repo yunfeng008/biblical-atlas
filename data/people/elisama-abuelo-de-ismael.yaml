@@ -3,6 +3,8 @@ id: elisama-abuelo-de-ismael
 name: Elisamá
 names:
 - name: Elisamá
+  zh:
+    name: 以利沙玛
 disambiguation: El abuelo de Ismael; no es el hijo de Amihud ni el hijo de David.
 perspicacia: 1200001318#7
 summary: Padre de Netanías y abuelo de Ismael, el que asesinó al gobernador Guedalías tras la caída de Jerusalén.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Elisamá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elisam%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利沙玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%B2%99%E7%8E%9B/
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: 列王纪下 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/
 relations: []
 distinct_from:
 - elisama-hijo-de-amihud
@@ -28,3 +36,11 @@ distinct_from:
 - elisama-sacerdote-de-jehosafat
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 以实玛利的祖父；不是亚米忽的儿子，也不是大卫的儿子。
+  name: 以利沙玛
+  reason: 《洞悉圣经》“以利沙玛”第7条；王下25:25；耶41:1。
+  summary: 尼探雅的父亲、以实玛利的祖父；以实玛利在耶路撒冷陷落后刺杀了总督基大利。
+  checked_on: '2026-11-27'
+  status: pending

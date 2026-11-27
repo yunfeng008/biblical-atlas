@@ -3,6 +3,8 @@ id: beeri-padre-de-oseas
 name: Beerí
 names:
 - name: Beerí
+  zh:
+    name: 比利
 perspicacia: 1200000610#2
 disambiguation: Beerí, padre del profeta Oseas; no Beerí el hitita, padre de Judit.
 distinct_from:
@@ -16,8 +18,22 @@ links:
 - title: 'Perspicacia: «Beerí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beer%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%88%A9/
 - title: Oseas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/1/
   type: bible
+  zh:
+    title: 何西阿书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/1/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 先知何西阿的父亲比利；不是赫人、犹滴的父亲比利。
+  name: 比利
+  reason: 《洞悉圣经》“比利”第2条；何1:1。
+  summary: 先知何西阿的父亲。圣经没有再提到他。
+  checked_on: '2026-11-27'
+  status: pending

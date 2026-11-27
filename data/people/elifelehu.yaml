@@ -3,6 +3,8 @@ id: elifelehu
 name: Elifelehu
 names:
 - name: Elifelehu
+  zh:
+    name: 以利斐利户
 perspicacia: '1200001314'
 summary: Levita de la segunda división, uno de los arpistas que dirigían la música mientras el Arca subía a Jerusalén.
 reason: Perspicacia «Elifelehu»; 1Cr 15:18, 21.
@@ -13,5 +15,15 @@ links:
 - title: 'Perspicacia: «Elifelehu»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elifelehu/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利斐利户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%96%90%E5%88%A9%E6%88%B7/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以利斐利户
+  reason: 《洞悉圣经》“以利斐利户”；代上15:18、21。
+  summary: 第二班的利未人，是约柜抬上耶路撒冷时领唱的竖琴手之一。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,10 +3,18 @@ id: ticva-hijo-de-harhas
 name: Ticvá
 names:
 - name: Ticvá
+  zh:
+    name: 提革瓦
 - name: Tiqvá
   note: Grafía de Perspicacia.
+  zh:
+    name: 提革瓦
+    note: 《洞悉圣经》的拼写。
 - name: Toqhat
   note: Grafía del texto masorético en 2Cr 34:22, según Perspicacia; la TNM pone allí Ticvá.
+  zh:
+    name: 提革瓦
+    note: 按《洞悉圣经》的说法，这是代下34:22马索拉文本的写法；新世界译本在那里作提革瓦。
 perspicacia: 1200004403#1
 disambiguation: El suegro de Huldá; no es el padre de Jahzeya, de los días de Esdras.
 summary: Hijo de Harhás y padre de Salum, de modo que fue suegro de la profetisa Huldá.
@@ -19,9 +27,15 @@ links:
 - title: 'Perspicacia: «Tiqvá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tiqv%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“特瓦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E7%93%A6/
 - title: 2 Reyes 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/22/
   type: bible
+  zh:
+    title: 列王纪下 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/22/
 relations:
 - type: kin
   person: harhas
@@ -34,7 +48,17 @@ relations:
   reason: '2Re 22:14: Ticvá, hijo de Harhás.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下22:14：哈珥哈斯的儿子提革瓦。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - ticva-padre-de-jahzeya
+
+zh:
+  disambiguation: 户勒大的公公提革瓦，不是尼希米时代雅哈谢的父亲提革瓦。
+  name: 提革瓦
+  reason: 《洞悉圣经》“提革瓦”第1条；王下22:14。
+  summary: 哈珥哈斯的儿子，沙龙的父亲，因此是女先知户勒大的公公。
+  checked_on: '2026-11-27'
+  status: pending

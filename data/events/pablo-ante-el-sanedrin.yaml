@@ -33,9 +33,20 @@ history:
 - date: '2026-09-29'
   change: 'El v. 11 es otra escena (esa noche, en el cuartel, con el Señor): pasa al suceso el-senor-anima-a-pablo-en-jerusalen.'
   source: hch-23
+  zh:
+    change: '第11节是另一个场景（那天晚上，在营楼里，主向他显现）：移到“主在耶路撒冷鼓励保罗”事件。'
 - date: '2026-09-29'
   change: Se quita la aparición de esa noche, que ahora es su propio suceso, y se añade que el comandante lo rescata (Hch
     23:10).
   source: hch-23
+  zh:
+    change: '删去那天晚上的显现（现在是独立事件），并加上千夫长把他救出来（徒23:10）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '保罗在公议会面前'
+  summary: '大祭司亚拿尼亚下令打保罗。保罗自称是法利赛人，盼望复活；法利赛人和撒都该人起了争执，千夫长下令把他带走。'
+  reason: '《洞悉圣经》“亚拿尼亚”（第3条）把这次审讯定在约56年；“保罗”（“被捕”一节）。'
+  search: '保罗 公议会 亚拿尼亚'
+  checked_on: '2026-11-25'
+  status: pending

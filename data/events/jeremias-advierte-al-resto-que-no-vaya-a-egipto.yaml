@@ -15,6 +15,8 @@ narrative_order:
   elapsed:
     days: 10
     reason: 'Jer 42:7: la palabra de Jehová llega diez días después de la consulta.'
+    zh:
+      reason: 耶42:7：耶和华的话在求问十天之后临到。
 places:
 - lugar-de-hospedaje-de-kimham
 people:
@@ -44,10 +46,22 @@ links:
 - title: Jeremías 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/42/
   type: bible
+  zh:
+    title: 耶利米书 42（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/42/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 42007 a 942007: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从42007改成942007：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米警告余民不要去埃及
+  summary: 十天之后，耶利米传达回答：如果他们留在犹大，耶和华要建立他们，不用怕巴比伦王；如果他们去埃及，刀剑、饥荒和瘟疫要在那里追上他们。
+  reason: 耶42:7-22；《圣经全部是受上帝感示的，都是有益的》第24卷第30段。《洞悉圣经》“雅撒尼亚”第4条把他放在众首领之中（耶42:8）。和基大利之死同一年，公元前607年（研究3第6段），地点和求问时一样。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

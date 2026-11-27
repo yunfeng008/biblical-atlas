@@ -3,6 +3,8 @@ id: mesezabel-padre-de-petahias
 name: Mesezabel
 names:
 - name: Mesezabel
+  zh:
+    name: 米示萨别
 perspicacia: 1200003010#1
 summary: Judaíta del linaje de Zérah. Petahías, hijo suyo, estaba junto al rey para los asuntos del pueblo.
 reason: Perspicacia «Mesezabel», núm. 1; Ne 11:24.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Mesezabel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesezabel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米示萨别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%A4%BA%E8%90%A8%E5%88%AB/
 relations:
 - type: kin
   person: zerah-hijo-de-juda
@@ -24,9 +29,19 @@ relations:
   reason: 'Perspicacia «Mesezabel», núm. 1: judaíta de la familia de Zérah (Ne 11:24).'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米示萨别”第1条：谢拉家族的犹大人（尼11:24）。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - mesezabel-cabeza-del-pueblo
 - mesezabel-padre-de-berekias
 disambiguation: Mesezabel, judaíta de la familia de Zérah, padre de Petahías (Perspicacia «Mesezabel», núm. 1).
+
+zh:
+  disambiguation: 米示萨别，谢拉家族的犹大人，毗他希雅的父亲（《洞悉圣经》“米示萨别”第1条）。
+  name: 米示萨别
+  reason: 《洞悉圣经》“米示萨别”第1条；尼11:24。
+  summary: 谢拉一系的犹大人。他的儿子毗他希雅在王身边处理百姓的事务。
+  checked_on: '2026-11-27'
+  status: pending

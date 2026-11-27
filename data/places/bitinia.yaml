@@ -3,6 +3,8 @@ id: bitinia
 name: Bitinia
 names:
 - name: Bitinia
+  zh:
+    name: '庇推尼'
 type: province
 lat: 40.5
 lon: 31.0
@@ -23,8 +25,21 @@ links:
 - title: 'Perspicacia: «Bitinia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bitinia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“庇推尼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%87%E6%8E%A8%E5%B0%BC/'
 - title: Hechos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/16/
   type: bible
+  zh:
+    title: '使徒行传 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/16/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '庇推尼'
+  summary: '小亚细亚北部、黑海沿岸的罗马行省。第二次旅程中保罗想进入该省，耶稣的灵阻止了他。'
+  reason: '《洞悉圣经》“庇推尼”；徒16:7。彼前1:1表明约在62-64年那里已有基督徒。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '该地区的代表点。'
+  checked_on: '2026-11-25'
+  status: pending

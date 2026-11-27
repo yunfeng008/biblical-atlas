@@ -4,6 +4,9 @@ name: Simón el mago
 names:
 - name: Simón
   note: Nombre que comparte con Pedro y con otros.
+  zh:
+    name: '西门'
+    note: '这个名字和彼得等人共用。'
 disambiguation: El mago de Samaria (Hch 8:9). No es Simón Pedro, ni Simón el curtidor de Jope, ni los demás Simón que numera
   Perspicacia.
 summary: Mago de la ciudad de Samaria a quien la gente admiraba. Creyó y se bautizó con la predicación de Felipe,
@@ -29,6 +32,8 @@ relations:
   reason: 'Hch 8:9: practicaba magia en la ciudad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒8:9：他在那座城里行邪术。'
 - type: accompanies
   person: felipe-evangelizador
   word: companion
@@ -39,17 +44,34 @@ relations:
   reason: 'Hch 8:12, 13: creyó con la predicación de Felipe, se bautizó y desde entonces no se apartaba de él.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒8:12、13：他听了腓利的传道就信了，受了浸，从此一直跟着腓利。'
   history:
   - date: '2026-09-29'
     change: 'La relación decía «discípulo de» Felipe; Hch 8:13 solo dice que creyó, se bautizó y no se apartaba de él.'
     source: hechos-8
+    zh:
+      change: '这段关系原来写的是腓利的“门徒”；徒8:13只说他信了、受了浸，一直跟着腓利。'
 links:
 - title: 'Perspicacia: «Simón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sim%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E9%97%A8/'
 - title: Hechos 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/8/
   type: bible
+  zh:
+    title: '使徒行传 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/8/'
 perspicacia: 1200004131#8
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '行邪术的西门'
+  disambiguation: '撒玛利亚的行邪术的人（徒8:9）。不是西门彼得，不是约帕的硝皮匠西门，也不是《洞悉圣经》列举的其他西门。'
+  summary: '撒玛利亚城行邪术的人，众人很钦佩他。腓利传道时，他信了，也受了浸，后来却出钱向彼得和约翰买他们的能力，彼得责备了他。'
+  reason: '《洞悉圣经》“西门”第8部分（第9段）；徒8:18的学习注释；徒8:9–24。'
+  checked_on: '2026-11-25'
+  status: pending

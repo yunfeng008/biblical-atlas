@@ -3,12 +3,20 @@ id: cana
 name: Caná
 names:
 - name: Caná
+  zh:
+    name: '迦拿'
 - name: Caná de Galilea
   note: Así la llama siempre la Biblia, quizá para distinguirla de Qaná, en Aser (Perspicacia).
+  zh:
+    name: '加利利的迦拿'
+    note: '圣经总是这样称呼它，或许是为了把它和亚设的迦拿区分开来（《洞悉圣经》）。'
 - name: Khirbet Kana
   modern: true
   note: Ruinas con las que Perspicacia identifica Caná, unos 13 km al norte de Nazaret; el lugar tradicional, Kafr Kanna,
     le parece menos probable.
+  zh:
+    name: '基尔贝特迦拿'
+    note: '《洞悉圣经》认为迦拿就在这些废墟，在拿撒勒以北约13公里；传统的加弗迦纳可能性较小。'
 type: city
 lat: 32.8222
 lon: 35.30269
@@ -30,8 +38,21 @@ links:
 - title: 'Perspicacia: «Caná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Can%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E6%8B%BF/'
 - title: Juan 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/2/
   type: bible
+  zh:
+    title: '约翰福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/2/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '迦拿'
+  summary: '加利利的城市，拿但业的家乡。耶稣在那里把水变成酒，这是他的第一个神迹；后来又在远处治好了王臣的儿子，那孩子当时在迦百农。'
+  reason: '《洞悉圣经》“迦拿”（第2–4段）更认可基尔贝特迦拿（在拿撒勒以北约13公里），而不是传统的加弗迦纳。OpenBible 的点就是基尔贝特迦拿。'
+  coord_note: '基尔贝特迦拿（霍尔巴特迦纳）的点，《洞悉圣经》更认可这个地方。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -2,6 +2,8 @@
 id: cain-mata-a-abel
 title: Caín mata a Abel
 date:
+  zh:
+    text: '公元前4026年至3896年之间（叙事时间：研究3把这事放在3896年之前）'
   from: -4025
   to: -3895
   precision: range
@@ -36,5 +38,15 @@ links:
 - title: Génesis 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/4/
   type: bible
+  zh:
+    title: '创世记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/4/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '该隐杀了亚伯'
+  summary: '该隐把亚伯带到田间杀了他。他否认知道亚伯在哪里，上帝把他从土地上放逐；他害怕被人杀害，上帝就下令，谁杀他必受惩罚。'
+  reason: '研究3的图表把这事放在公元前3896年之前。《洞悉圣经》“亚伯”第1条最后一段：那是在塞特出生前不久，亚伯也许活到一百岁。'
+  checked_on: '2026-11-25'
+  status: pending

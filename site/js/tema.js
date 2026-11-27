@@ -5,6 +5,7 @@
 'use strict';
 (() => {
   const CLAVE = 'biblical-atlas:pref:reunion', raiz = document.documentElement;
+  const t = (s) => (window.BE?.t ? window.BE.t(s) : s);   // en <head> sin defer: BE puede no estar todavía
   try { if (localStorage.getItem(CLAVE) === '1') raiz.classList.add('be-reunion'); } catch { /* sin almacenamiento */ }
   addEventListener('DOMContentLoaded', () => {
     const b = document.getElementById('reunion-boton');
@@ -12,7 +13,7 @@
     const pintar = () => {
       const on = raiz.classList.contains('be-reunion');
       b.setAttribute('aria-pressed', String(on));
-      b.title = on ? 'Salir del modo reunión: vuelve el fondo claro' : 'Modo reunión: fondo oscuro, brillo bajo y sin animaciones';
+      b.title = on ? t('Salir del modo reunión: vuelve el fondo claro') : t('Modo reunión: fondo oscuro, brillo bajo y sin animaciones');
     };
     b.addEventListener('click', () => {
       const on = !raiz.classList.contains('be-reunion');

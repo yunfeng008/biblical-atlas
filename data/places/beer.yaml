@@ -4,6 +4,9 @@ name: Beer
 names:
 - name: Beer
   note: Significa pozo. No es el Beer adonde huyó Jotán (Jue 9:21), que Perspicacia trata aparte.
+  zh:
+    name: '比珥'
+    note: '意为井。不是约坦逃往的比珥（士9:21），《洞悉圣经》另作处理。'
 type: region
 lat: 31.571944
 lon: 35.893333
@@ -23,8 +26,21 @@ links:
 - title: 'Perspicacia: «Beer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beer/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E7%8F%A5/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '比珥'
+  summary: '以色列在亚嫩以北的营地。耶和华在那里吩咐聚集民众给他们水喝；首领们用杖挖井，以色列便唱歌。'
+  reason: '《洞悉圣经》“比珥”第1条；民21:16-18。OpenBible：仅取这些点。'
+  coord_note: 'OpenBible的点，将其等同于比珥以琳。《洞悉圣经》仅视为可能，并可能将其置于亚嫩以北的塔马德干河。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jehoiada-hijo-de-benaya
 name: Jehoiadá
 names:
 - name: Jehoiadá
+  zh:
+    name: 耶何耶大
 perspicacia: 1200002376#2
 disambiguation: Jehoiadá hijo de Benaya, consejero de David; no su abuelo, el padre de Benaya, ni el sumo sacerdote que derrocó
   a Atalía.
@@ -21,9 +23,15 @@ links:
 - title: 'Perspicacia: «Jehoiadá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehoiad%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶何耶大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E8%80%B6%E5%A4%A7/
 - title: 'Perspicacia: «Benaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Benaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比拿雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%BF%E9%9B%85/
 relations:
 - type: kin
   person: benaya-hijo-de-jehoiada
@@ -35,5 +43,15 @@ relations:
   reason: '1Cr 27:34: Jehoiadá hijo de Benaya; Perspicacia «Benaya», núm. 1, lo cuenta entre los hijos del jefe de la guardia.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:34：比拿雅的儿子耶何耶大；《洞悉圣经》“比拿雅”第1条把他算在护卫长的儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶何耶大
+  disambiguation: 比拿雅的儿子耶何耶大，大卫的谋士；不是他的祖父比拿雅的父亲，也不是推翻亚他利雅的大祭司。
+  summary: 比拿雅的儿子，看来是祭司耶何耶大的孙子。亚希多弗之后，他和亚比亚他一起作大卫王的谋士。
+  reason: 《洞悉圣经》“耶何耶大”第2条和“比拿雅”第1条；代上27:34。
+  checked_on: '2026-11-27'
+  status: pending

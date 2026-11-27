@@ -3,6 +3,8 @@ id: hanan-hijo-de-igdalias
 name: Hanán
 names:
 - name: Hanán
+  zh:
+    name: 哈难
 perspicacia: 1200001850#4
 summary: Hijo de Igdalías, al que el texto llama hombre del Dios verdadero. Jeremías probó a los recabitas en el comedor del
   templo que llevaba el nombre de sus hijos.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Hanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Han%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%8D%97/
 - title: Jeremías 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/35/
   type: bible
+  zh:
+    title: 耶利米书 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/35/
 relations:
 - type: kin
   person: igdalias
@@ -29,6 +37,8 @@ relations:
   reason: Jer 35:4 lo llama Hanán hijo de Igdalías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶35:4称他为益大利雅的儿子哈难。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -43,3 +53,11 @@ distinct_from:
 - hanan-hijo-de-zacur
 disambiguation: El hombre del Dios verdadero cuyos hijos tenían un comedor en el templo (Jer 35:4); no los Hanán benjamitas
   de 1 Crónicas, hijos de Azel, de Maacá o de Sasac.
+
+zh:
+  disambiguation: 真神的人，他的儿子们在圣殿里有一间饭厅（耶35:4）；不是历代志上里的便雅悯人哈难，也不是亚色、玛迦或沙煞的儿子哈难。
+  name: 哈难
+  reason: 《洞悉圣经》“哈难”第4条；耶35:4。
+  summary: 益大利雅的儿子，经文称他为真神的人。耶利米在圣殿里以他儿子们命名的饭厅考验利甲人。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,9 +3,14 @@ id: merodac-baladan
 name: Merodac-Baladán
 names:
 - name: Merodac-Baladán
+  zh:
+    name: 米罗达巴拉但
 - name: Berodac-Baladán
   note: Forma de 2Re 20:12. Perspicacia cree que es un error de copia o el intento de escribir una consonante acadia entre
     la m y la b.
+  zh:
+    name: 比罗达巴拉但
+    note: 王下20:12的形式。《洞悉圣经》认为这是抄写错误，或是想写出亚甲语中 m 和 b 之间的一个辅音。
 perspicacia: '1200003002'
 summary: Rey de Babilonia, hijo de Baladán. Cuando supo que Ezequías se había curado, le mandó cartas y un regalo, y el rey
   de Judá enseñó a sus mensajeros todos sus tesoros.
@@ -18,12 +23,21 @@ links:
 - title: 'Perspicacia: «Merodac-baladán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Merodac-balad%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米罗达巴拉但”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%BD%97%E8%BE%BE%E5%B7%B4%E6%8B%89%E4%BD%86/
 - title: 2 Reyes 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/20/
   type: bible
+  zh:
+    title: 列王纪下 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/20/
 - title: Isaías 39 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/39/
   type: bible
+  zh:
+    title: 以赛亚书 39（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/39/
 relations:
 - type: kin
   person: baladan
@@ -36,6 +50,8 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛39:1和王下20:12称他为巴拉但的儿子。
 - type: holds_office
   office: king
   place: babilonia
@@ -48,7 +64,18 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛39:1称他为巴比伦王。《洞悉圣经》记载他统治约十二年，从撒珥根二世登上亚述王位时开始，还有九个月的另一段统治。
 checked_on: '2026-09-30'
 status: verified
 not_claimed:
 - 'Que buscara una alianza de Judá contra Asiria: Perspicacia solo dice que algunos historiadores, como Josefo, lo creen.'
+
+zh:
+  name: 米罗达巴拉但
+  not_claimed:
+  - 他寻求与犹大结盟对抗亚述：《洞悉圣经》只说有些历史学家，比如约瑟夫，是这样认为的。
+  reason: 《洞悉圣经》“米罗达巴拉但”第1、4段；赛39:1、2和王下20:12、13。
+  summary: 巴比伦王，巴拉但的儿子。他听说希西家病愈，就送去书信和礼物，犹大王把所有的宝物都给他的使者看了。
+  checked_on: '2026-11-27'
+  status: pending

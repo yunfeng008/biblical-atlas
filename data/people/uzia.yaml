@@ -3,6 +3,8 @@ id: uzia
 name: Uzía
 names:
 - name: Uzía
+  zh:
+    name: 乌西亚
 perspicacia: '1200004534'
 summary: Asteratita, uno de los guerreros poderosos de David; probablemente era de Astarot, al este del Jordán.
 reason: Perspicacia «Uzía» y «Asteratita»; 1Cr 11:44.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Uzía»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz%C3%ADa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌西亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%A5%BF%E4%BA%9A/
 - title: 'Perspicacia: «Asteratita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asteratita/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚斯他罗人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E4%BB%96%E7%BD%97%E4%BA%BA/
 relations:
 - type: lived_in
   place: astarot
@@ -28,6 +36,8 @@ relations:
   reason: '1Cr 11:44 lo llama asteratita; Perspicacia «Uzía» y «Asteratita»: probablemente de Astarot.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:44称他为亚斯他录人；《洞悉圣经》“乌西亚”和“亚斯他录人”：他很可能来自亚斯他录。
 - type: tie
   person: david
   word: master
@@ -37,5 +47,14 @@ relations:
   reason: '1Cr 11:44: figura entre los valientes de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:44：他列在大卫的勇士当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 乌西亚
+  reason: 《洞悉圣经》“乌西亚”和“亚斯他录人”；代上11:44。
+  summary: 亚斯他录人，大卫的一位勇士；他很可能来自约旦河东的亚斯他录。
+  checked_on: '2026-11-27'
+  status: pending

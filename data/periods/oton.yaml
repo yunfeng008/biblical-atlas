@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 69 e.c.
+  zh:
+    text: '公元69年'
 places:
 - roma
 summary: Gobierna en el año 69, entre Galba y Vitelio. Perspicacia no une ningún suceso bíblico a su reinado.
@@ -20,3 +22,10 @@ sources:
 search: Otón emperador
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '奥托，罗马皇帝'
+  summary: '他在69年执政，在迦勒巴和维特里乌斯之间。《洞悉圣经》没有把任何圣经事件和他的统治联系起来。'
+  reason: '《洞悉圣经》“凯撒”条的附框和“罗马”条的名单只给他公元69年这一年，和维特里乌斯一样。'
+  search: '奥托 皇帝'
+  checked_on: '2026-11-25'
+  status: pending

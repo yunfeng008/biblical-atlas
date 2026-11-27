@@ -2,6 +2,8 @@
 id: el-faraon-manda-echar-al-nilo-a-los-ninos
 title: El faraón manda echar al Nilo a los niños hebreos
 date:
+  zh:
+    text: '公元前1597年至1593年之间（叙事时间：接生婆的计划失败之后、摩西出生之前）'
   from: -1596
   to: -1592
   precision: range
@@ -32,5 +34,15 @@ links:
 - title: Éxodo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/1/
   type: bible
+  zh:
+    title: '出埃及记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '法老下令把希伯来男婴丢进尼罗河'
+  summary: '以色列人不断增多，法老就吩咐所有埃及人把每个刚出生的希伯来男婴丢进尼罗河，留下女婴活着。'
+  reason: '《洞悉圣经》“出埃及”中“法老的命令”一节：这个命令是在接生婆的命令失败之后颁布的，亚伦公元前1597年出生时还没有生效。摩西在公元前1593年出生时，这个命令正在生效（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

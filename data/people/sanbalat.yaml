@@ -3,6 +3,8 @@ id: sanbalat
 name: Sanbalat
 names:
 - name: Sanbalat
+  zh:
+    name: 参巴拉
 date:
   from: -454
   to: -454
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 455 a.e.c.
+  zh:
+    text: 公元前455年
 summary: Horonita que se burló de Nehemías y conspiró para detener la reparación del muro de Jerusalén. Un papiro de Elefantina
   nombra a un Sanbalat gobernador de Samaria; se cree que es él.
 reason: Perspicacia «Sanbalat» y «Nehemías», núm. 3 (Ne 2:10, 19; 4:7-9; 6:1-14).
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Sanbalat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sanbalat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“桑巴拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A1%91%E5%B7%B4%E6%8B%89/
 - title: Nehemías 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/2/
   type: bible
+  zh:
+    title: 尼希米记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/2/
 not_claimed:
 - Que el Sanbalat del papiro de Elefantina sea con seguridad el de Nehemías.
 perspicacia: '1200003826'
@@ -37,6 +47,8 @@ history:
   change: El enlace a la Biblia pasa de Nehemías 1, donde Sanbalat no sale, a Nehemías 2, donde aparece por primera vez (Ne
     2:10).
   source: nehemias-2
+  zh:
+    change: 圣经链接由尼希米记1章（参巴拉没有出现）改为尼希米记2章，他第一次出现的地方（尼2:10）。
 checked_on: '2026-10-14'
 status: verified
 relations:
@@ -51,6 +63,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   inferred: false
   sources:
   - nehemias-2
@@ -60,6 +74,8 @@ relations:
   reason: 'Ne 2:10, 19: le molesta la llegada de Nehemías, se burla de la obra y lo acusa de rebelarse contra el rey.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼2:10、19：尼希米的到来让他不高兴，他讥笑这工程，还控告尼希米背叛王。
 - type: tie
   person: tobias-el-ammonita
   word: ally
@@ -71,6 +87,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   inferred: false
   sources:
   - nehemias-4
@@ -79,6 +97,8 @@ relations:
     para atacar Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼4:3：多比雅站在他旁边一起讥笑；尼4:7、8：他们两人和阿拉伯人、亚扪人、亚实突人结盟，要攻打耶路撒冷。
 - type: tie
   person: guesem
   word: ally
@@ -90,6 +110,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   inferred: false
   sources:
   - nehemias-2
@@ -99,3 +121,14 @@ relations:
     que hace Guésem; Perspicacia «Guésem».'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼2:19；6:1-7：他们一起讥笑这工程，一起派人送阿挪的信息，参巴拉写下了基善提出的控告；《洞悉圣经》“基善”。
+
+zh:
+  name: 参巴拉
+  not_claimed:
+  - 象岛纸草文献上的参巴拉肯定就是尼希米那位参巴拉。
+  reason: 《洞悉圣经》“参巴拉”和“尼希米”第3条（尼2:10、19；4:7-9；6:1-14）。
+  summary: 和伦人，讥笑尼希米，密谋阻止耶路撒冷城墙的修复。象岛的一份纸草文献提到一位撒马利亚省长参巴拉，人们认为那就是他。
+  checked_on: '2026-11-27'
+  status: pending

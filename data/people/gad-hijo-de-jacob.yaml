@@ -3,6 +3,8 @@ id: gad-hijo-de-jacob
 name: Gad
 names:
 - name: Gad
+  zh:
+    name: 迦得
 disambiguation: Gad hijo de Jacob; no la tribu ni el profeta Gad de los días de David.
 summary: Hijo de Jacob y de Zilpá, sierva de Lea. Nació en Padán-aram hacia 1770 a.e.c. Fue con sus hermanos a Egipto por
   grano y se estableció allí con su familia en 1728.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Gad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦得”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%BE%97/
 - title: Génesis 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/30/
   type: bible
+  zh:
+    title: 创世记 30（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/30/
 relations:
 - type: kin
   person: jacob
@@ -38,6 +46,8 @@ relations:
   reason: 'Perspicacia «Gad», párr. 2: hijo de Jacob y Zilpá (Gé 30:9-11).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“迦得”第2段：他是雅各和悉帕的儿子（创30:9-11）。
 - type: born_in
   place: haran
   inferred: true
@@ -48,6 +58,8 @@ relations:
   reason: 'Perspicacia «Gad», párr. 2: nació en Padán-aram, donde Jacob vivía junto a Harán (Gé 30:11; 35:26).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“迦得”第2段：他生在巴旦亚兰，雅各住在哈兰附近（创30:11；35:26）。
 - type: kin
   person: zilpa
   word: mother
@@ -60,6 +72,8 @@ relations:
   reason: 'Gé 30:10, 11: hijo que Zilpá le dio a Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创30:10、11：悉帕给雅各生的儿子。
 - type: lived_in
   place: egipto
   inferred: false
@@ -68,6 +82,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: entra en Egipto con la casa de Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他随雅各一家进入埃及。
 - type: lived_in
   place: gosen
   inferred: false
@@ -78,6 +94,8 @@ relations:
     con su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创47:4-6、11：法老让约瑟的兄弟们住在歌珊（兰塞地），约瑟把他们和父亲一起安顿在那里。
 - type: died_in
   place: egipto
   inferred: false
@@ -86,12 +104,24 @@ relations:
   reason: 'Éx 1:1, 6: llegó a Egipto con Jacob y allí murió, como sus hermanos y toda aquella generación.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出1:1、6：他随雅各到了埃及，在那里去世，和兄弟们及那一代人一样。
 perspicacia: 1200001583#1
 history:
 - date: '2026-09-29'
   change: La razón de dónde nació cita Gé 30:11, donde nace, en lugar de Gé 29:4 y 31:41, que no lo nombran.
   source: genesis-30
+  zh:
+    change: 出生地的出处改引创30:11（他出生在那里），取代创29:4和31:41（没有提到他）。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - gad-profeta
+
+zh:
+  disambiguation: 雅各的儿子迦得；不是迦得支派，也不是大卫时代的先知迦得。
+  name: 迦得
+  reason: 《洞悉圣经》“迦得”第1条，第2段；创30:9-11和46:16。
+  summary: 雅各和利亚的使女悉帕的儿子，约在公元前1770年生在巴旦亚兰。他和兄弟们去埃及买粮，公元前1728年和家人一起在那里定居。
+  checked_on: '2026-11-27'
+  status: pending

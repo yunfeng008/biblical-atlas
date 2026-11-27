@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: tras la vuelta de Moisés a Egipto y antes de la Pascua)'
+  zh:
+    text: '公元前1514至1513年（叙事时间：摩西回到埃及之后、逾越节之前）'
 narrative_order:
   series: exodo
   order: 9001
@@ -30,5 +32,15 @@ links:
 - title: Éxodo 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/9/
   type: bible
+  zh:
+    title: '出埃及记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/9/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '第五灾：埃及的牲畜死了'
+  summary: '耶和华宣告第二天要降灾，瘟疫杀死了在田野的埃及牲畜。以色列的一头牲畜也没死。法老派人去核实，却仍不放百姓走。'
+  reason: '研究3把荆棘丛定在约公元前1514年，把出埃及和逾越节定在公元前1513年。《洞悉圣经》“神和女神”一节（十灾）：这灾羞辱了牛形的神。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: joel-hijo-de-samuel
 name: Joel
 names:
 - name: Joel
+  zh:
+    name: 约珥
 perspicacia: 1200002481#5
 disambiguation: Primogénito del profeta Samuel; no Joel el profeta, hijo de Petuel, ni los otros Joel que numera Perspicacia.
 distinct_from:
@@ -30,9 +32,15 @@ links:
 - title: 'Perspicacia: «Joel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%8F%A5/
 - title: 1 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/8/
   type: bible
+  zh:
+    title: 撒母耳记上 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/8/
 relations:
 - type: kin
   person: samuel
@@ -44,6 +52,8 @@ relations:
   reason: 1Sa 8:1, 2 lo da como el hijo mayor de Samuel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上8:1、2说他是撒母耳的长子。
 - type: kin
   person: abias-hijo-de-samuel
   word: brother
@@ -54,6 +64,8 @@ relations:
   reason: 1Sa 8:2 nombra a Abías como el segundo hijo de Samuel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上8:2说亚比雅是撒母耳的次子。
 - type: holds_office
   place: beer-seba
   office: judge
@@ -63,5 +75,15 @@ relations:
   reason: '1Sa 8:2: Joel y Abías eran jueces en Beer-Seba.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上8:2：约珥和亚比雅在别是巴作士师。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约珥
+  disambiguation: 先知撒母耳的长子；不是先知毗土珥的儿子约珥，也不是《洞悉圣经》编号的其他约珥。
+  summary: 撒母耳的长子。父亲年老的时候，立他和兄弟亚比雅在别是巴作士师，但他贪图不义之财，收受贿赂，屈枉正直。
+  reason: 《洞悉圣经》“约珥”第5条；撒上8:1-5。《洞悉圣经》补充说，代上6:28马所拉文本读作瓦实尼，是抄写错误。
+  checked_on: '2026-11-27'
+  status: pending

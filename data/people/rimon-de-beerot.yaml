@@ -3,6 +3,8 @@ id: rimon-de-beerot
 name: Rimón
 names:
 - name: Rimón
+  zh:
+    name: '临门'
 perspicacia: 1200003734#1
 disambiguation: El padre de los asesinos de Is-Bóset; no las ciudades llamadas Rimón ni el dios sirio.
 summary: Benjamita de Beerot, padre de Recab y Baaná, los que asesinaron a Is-Bóset.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Rimón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rim%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“临门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%90%B3%E9%97%A8/'
 - title: 2 Samuel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/4/
   type: bible
+  zh:
+    title: '撒母耳记下 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/撒母耳记下/4/'
 relations:
 - type: lived_in
   place: beerot
@@ -27,5 +35,14 @@ relations:
   reason: '2Sa 4:2: Rimón el beerotita; Perspicacia «Rimón», núm. 1, dice que era de Beerot.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '撒下4:2：比录人临门；《洞悉圣经》“临门”第1项说他来自比录。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '临门'
+  disambiguation: '刺杀伊施波设者的父亲；不是名为临门的城市，也不是叙利亚的神。'
+  summary: '比录的便雅悯人，利甲和巴拿的父亲，这两人刺杀了伊施波设。'
+  reason: '《洞悉圣经》“临门”第1项；撒下4:2、5、9。'
+  checked_on: '2026-11-27'
+  status: pending

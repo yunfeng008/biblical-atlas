@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 30 e.c.
+  zh:
+    text: '公元30年'
 narrative_order:
   series: jesus
   order: 4
@@ -52,6 +54,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 30 e.c.
+    zh:
+      text: '公元30年'
   note: Llama a los cuatro en la orilla y cura en la ciudad.
   reason: 'Mr 1:16-21: llama a Pedro, Andrés, Santiago y Juan junto al mar y entran en Capernaúm. Fechas de los sucesos llamada-de-cuatro-pescadores
     y curaciones-en-capernaum.'
@@ -60,6 +64,9 @@ stops:
   - tnm-a7-c
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在岸边呼召四个人，在城里治病。'
+    reason: '可1:16-21：他在海边呼召彼得、安得烈、雅各和约翰，一起进了迦百农。日期见“呼召四个渔夫”和“在迦百农治病”事件。'
 - order: 2
   place: galilea
   reference: Mr 1:39-45; Mt 4:23; Lu 4:42, 43
@@ -71,6 +78,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 30 e.c.
+    zh:
+      text: '公元30年'
   note: Pueblos vecinos y sus sinagogas; cura a un leproso.
   reason: 'Mr 1:38, 39: va por toda Galilea predicando; la nota de estudio lo llama su primera gira con los cuatro. Fechas
     de los sucesos primera-gira-por-galilea y curacion-de-un-leproso.'
@@ -80,6 +89,9 @@ stops:
   - tnm-a7-c
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '周围的村镇和它们的会堂；他治好一个麻风病人。'
+    reason: '可1:38、39：他走遍加利利传道；学习注释称之为他和四个人的第一次出巡。日期见“第一次加利利之行”和“治愈麻风病人”事件。'
 - order: 3
   place: capernaum
   reference: Mr 2:1-22
@@ -91,6 +103,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 30 e.c.
+    zh:
+      text: '公元30年'
   note: Cura a un paralítico y llama a Mateo.
   reason: Mr 2:1 dice que días después vuelve a entrar en Capernaúm. Fechas de los sucesos curacion-de-un-paralitico y llamada-de-mateo.
   sources:
@@ -98,3 +112,12 @@ stops:
   - tnm-a7-c
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他治好一个瘫痪的人，呼召马太。'
+    reason: '可2:1说过了几天，他又进了迦百农。日期见“治愈瘫痪的人”和“呼召马太”事件。'
+zh:
+  name: '第一次加利利之行'
+  summary: '他在海边呼召四个渔夫，在迦百农治好许多人。清早他出去，在加利利各会堂传道，几天后又回到迦百农，治好一个瘫痪的人，呼召马太。'
+  reason: '可1、2章给出次序。日期见“呼召四个渔夫”“在迦百农治病”“第一次加利利之行”“治愈麻风病人”“治愈瘫痪的人”和“呼召马太”事件（表A7-C）。'
+  checked_on: '2026-11-25'
+  status: pending

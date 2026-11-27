@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1473 y 1301 a.e.c. (tiempo narrativo: en tiempos de los jueces y en vida de Boaz)'
+  zh:
+    text: '公元前1473年至公元前1301年之间（叙事时间：在士师时代，波阿斯在世时）'
 narrative_order:
   series: rut
   order: 1019
@@ -33,5 +35,15 @@ links:
 - title: Rut 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/rut/1/
   type: bible
+  zh:
+    title: '路得记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%BE%97%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '拿俄米和路得来到伯利恒'
+  summary: '拿俄米和路得在开始收大麦的时候进入伯利恒。全城都惊动了，拿俄米请大家叫她玛拉，因为她空手回来。'
+  reason: '得1:19-22；大麦在尼散月收割（图版B15）。士师时代，在进入迦南（公元前1473年，研究3）之后，波阿斯在世时：根据《洞悉圣经》“波阿斯1”，是公元前14世纪。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: hasabias-levita-firmante
 name: Hasabías
 names:
 - name: Hasabías
+  zh:
+    name: 哈沙比雅
 perspicacia: 1200001900#8
 summary: Levita, quizá de la descendencia del Hasabías merarita, que selló la promesa nacional de fidelidad en tiempos de
   Nehemías (455 a.e.c.).
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Hasabías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hasab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈沙比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%B2%99%E6%AF%94%E9%9B%85/
 relations:
 - type: same_as
   person: hasabneya-levita-de-la-confesion
@@ -26,6 +31,8 @@ relations:
     Peshitta.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哈沙尼雅”第2条：认罪的利未人也许是一位哈沙比雅，就像尼10:11那位，据叙利亚语《伯西大译本》。
 - type: same_as
   person: hasabias-principe-de-queila
   certainty: possible
@@ -36,6 +43,8 @@ relations:
   reason: 'Perspicacia «Hasabías», núm. 8: el levita de Ne 10:11 quizá es el núm. 11, el príncipe de Queilá.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哈沙比雅”第8条：尼10:11的利未人也许就是第11条，即基伊拉的首领。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -50,3 +59,11 @@ distinct_from:
 - hasabias-merarita
 - hasabias-padre-de-azricam
 disambiguation: Hasabías, levita que selló la promesa de Ne 10 (Perspicacia «Hasabías», núm. 8).
+
+zh:
+  disambiguation: 签了尼10章之约的利未人哈沙比雅（《洞悉圣经》“哈沙比雅”第8条）。
+  name: 哈沙比雅
+  reason: 《洞悉圣经》“哈沙比雅”第8条；尼10:11。
+  summary: 利未人，也许是米拉利人哈沙比雅的后裔；尼希米时代（公元前455年），他签了全国忠信的书面承诺。
+  checked_on: '2026-11-27'
+  status: pending

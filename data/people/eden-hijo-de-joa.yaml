@@ -3,6 +3,8 @@ id: eden-hijo-de-joa
 name: Edén
 names:
 - name: Edén
+  zh:
+    name: 伊甸
 perspicacia: 1200001256#3
 summary: Levita guersonita, hijo de Joá, que respondió a la llamada de Ezequías para limpiar el templo. Después repartió contribuciones
   santas bajo Coré, el portero del este.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Edén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ed%C3%A9n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊甸”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E7%94%B8/
 relations:
 - type: kin
   person: joa-levita-de-ezequias
@@ -27,6 +32,8 @@ relations:
     su hijo.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下29:12：“约阿的儿子伊甸”，紧接在细玛的儿子约阿之后；《洞悉圣经》“约阿”第2条说约阿和儿子一起工作。
 - inferred: false
   type: accompanies
   person: core-hijo-de-imna
@@ -36,5 +43,14 @@ relations:
   reason: '2Cr 31:15: repartía las porciones en las ciudades de los sacerdotes bajo la dirección de Coré.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:15：他在祭司各城按份分发东西，听可拉指挥。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 伊甸
+  reason: 《洞悉圣经》“伊甸”第3条；代下29:12；31:14、15。
+  summary: 革顺的利未人，约阿的儿子，响应希西家的号召洁净圣殿。后来在东边的守门人可拉手下分发圣物。
+  checked_on: '2026-11-27'
+  status: pending

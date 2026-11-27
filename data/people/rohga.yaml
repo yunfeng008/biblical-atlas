@@ -3,6 +3,8 @@ id: rohga
 name: Rohgá
 names:
 - name: Rohgá
+  zh:
+    name: '罗迦'
 perspicacia: '1200003758'
 summary: Aserita, el segundo de los hijos de Sémer que nombra la lista.
 reason: Perspicacia «Rohgá»; 1Cr 7:30, 34.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Rohgá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rohg%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“罗迦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E8%BF%A6/'
 relations:
 - type: kin
   person: somer-hijo-de-heber
@@ -23,5 +28,13 @@ relations:
   reason: 1Cr 7:34 lo nombra entre los hijos de Sémer, el Somer del versículo 32.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上7:34把他列为示默的儿子之一，示默即第32节的朔默。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '罗迦'
+  summary: '亚设人，名单所列示默儿子中的第二个。'
+  reason: '《洞悉圣经》“罗迦”；代上7:30、34。'
+  checked_on: '2026-11-27'
+  status: pending

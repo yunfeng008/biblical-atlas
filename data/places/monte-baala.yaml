@@ -3,6 +3,8 @@ id: monte-baala
 name: Monte Baalá
 names:
 - name: Monte Baalá
+  zh:
+    name: 巴烈山
 type: mountain
 lat: 31.841389
 lon: 34.785833
@@ -21,5 +23,15 @@ links:
 - title: 'Perspicacia: «Baalá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴烈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E7%83%88/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: 穆加尔，OpenBible 的第一个定点，《洞悉圣经》认为可能。
+  name: 巴烈山
+  reason: 《洞悉圣经》“巴烈”第2条；书15:11。它不是巴烈，基列耶琳的另一个名字。OpenBible：只取这个点。
+  summary: 犹大西北端的一座山，在西克仑和雅比聂之间，在北边界上。可能是索烈溪北边的穆加尔山丘。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: beninu
 name: Beninú
 names:
 - name: Beninú
+  zh:
+    name: 比尼努
 perspicacia: '1200000639'
 summary: Levita, o su antepasado, que figura al final de la lista de levitas que sellaron la promesa de 455 a.e.c.
 reason: Perspicacia «Beninú»; Ne 10:13.
@@ -13,5 +15,15 @@ links:
 - title: 'Perspicacia: «Beninú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Benin%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比尼努”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%B0%BC%E5%8A%AA/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 比尼努
+  reason: 《洞悉圣经》“比尼努”；尼10:13。
+  summary: 利未人，或他的祖先，列在签了公元前455年约的利未人名单末尾。
+  checked_on: '2026-11-27'
+  status: pending

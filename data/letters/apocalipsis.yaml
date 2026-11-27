@@ -23,11 +23,15 @@ recipients:
   - sardis
   - filadelfia
   - laodicea
+  zh:
+    text: '亚细亚省的七个会众（启1:11）。'
 context_origin:
   summary: Juan, exiliado en Patmos por dar testimonio de Jesús, escribe las visiones hacia 96, en forma de carta.
   sources:
   - it-revelacion-a-juan
   - it-juan
+  zh:
+    summary: '约翰因给耶稣作见证而被流放到拔摩，约在96年写下这些异象，写成书信的形式。'
 context_destination:
   summary: En la primera visión, Jesús glorificado da a Juan un mensaje para cada una de las siete congregaciones, con elogios
     y correcciones.
@@ -35,6 +39,8 @@ context_destination:
   - it-revelacion-a-juan
   - si-apocalipsis
   - re-5
+  zh:
+    summary: '在第一个异象里，荣耀的耶稣给约翰信息，要传给七个会众中的每一个，有称赞也有纠正。'
 reason: La Tabla y el estudio 3 dan Patmos y c. 96; Perspicacia «Revelación a Juan, Una» (párr. 2, 3 y 10).
 sources:
 - tnm-tabla
@@ -47,15 +53,28 @@ links:
 - title: 'Perspicacia: «Revelación a Juan, Una»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Revelaci%C3%B3n-a-Juan-Una/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“启示录”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%AF%E7%A4%BA%E5%BD%95/'
 - title: Apocalipsis 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/apocalipsis/1/
   type: bible
+  zh:
+    title: '启示录 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%90%AF%E7%A4%BA%E5%BD%95/1/'
 history:
 - date: '2026-10-14'
   change: Decía que los mensajes iban antes de las visiones. «Toda Escritura», libro 66, párr. 6 y 8, y el libro Apocalipsis,
     cap. 5, los ponen dentro de la primera visión, de Ap 1:10 a 3:22.
   source: si-apocalipsis
+  zh:
+    change: '先前说这些信息在异象之前发出。《圣经全部是受上帝感示的，都是有益的》第66卷第6、8段和《启示录——高潮即将来临》第5章把它们放在第一个异象之内，即启1:10至3:22。'
 people:
 - antipas-de-pergamo
 checked_on: '2026-10-14'
 status: verified
+zh:
+  book: '启示录'
+  reason: '圣经卷目和研究3给出拔摩和约96年；《洞悉圣经》“启示录”（第2、3、10段）。'
+  checked_on: '2026-11-25'
+  status: pending

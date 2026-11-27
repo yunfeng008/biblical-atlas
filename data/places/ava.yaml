@@ -3,6 +3,8 @@ id: ava
 name: Avá
 names:
 - name: Avá
+  zh:
+    name: '亚瓦'
 type: city
 lat: 34.684722
 lon: 36.690556
@@ -26,5 +28,17 @@ links:
 - title: 'Perspicacia: «Avá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Av%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚瓦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%93%A6/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '亚瓦'
+  summary: '公元前8世纪亚述统治下的叙利亚北部城市。亚述从那里迁人定居撒马利亚的城镇。'
+  reason: '《洞悉圣经》“亚瓦”和“伊瓦”；王下17:24、31。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible的第一个鉴定，将其与卡夫尔阿亚的伊瓦等同。《洞悉圣经》只说它在叙利亚北部。'
+  not_claimed:
+  - '是否就是拉伯沙基和西拿基立书信中所列被征服城市中的伊瓦：《洞悉圣经》认为有可能，但不肯定，因此分为两个条目。'
+  checked_on: '2026-11-25'
+  status: pending

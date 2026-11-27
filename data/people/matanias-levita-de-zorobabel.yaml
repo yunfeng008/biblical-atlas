@@ -3,6 +3,8 @@ id: matanias-levita-de-zorobabel
 name: Matanías
 names:
 - name: Matanías
+  zh:
+    name: 玛他尼雅
 perspicacia: null
 summary: Levita del regreso de 537 a.e.c., guiado por Zorobabel, que dirigía con sus hermanos las canciones de acción de gracias.
   Perspicacia lo ve como representante de la casa del núm. 2 o un homónimo.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Matanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Matan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛探雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8E%A2%E9%9B%85/
 relations: []
 checked_on: '2026-10-14'
 status: verified
@@ -31,3 +36,11 @@ distinct_from:
 - matanias-portero
 disambiguation: El levita del regreso de 537 que dirigía las canciones de acción de gracias (Ne 12:8), sin número propio en
   Perspicacia «Matanías»; no los demás Matanías que registra.
+
+zh:
+  disambiguation: 公元前537年归回、带领感恩歌唱的利未人（尼12:8），在《洞悉圣经》“玛他尼雅”中没有自己的编号；不是其他的玛他尼雅。
+  name: 玛他尼雅
+  reason: 《洞悉圣经》“玛他尼雅”第2条；尼12:1、8。
+  summary: 公元前537年归回的利未人，由所罗巴伯率领，他和兄弟们一起带领感恩的歌唱。《洞悉圣经》认为他是第2条那家的代表或同名者。
+  checked_on: '2026-11-27'
+  status: pending

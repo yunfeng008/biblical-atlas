@@ -4,6 +4,9 @@ name: Nabal
 names:
 - name: Nabal
   note: 'La nota de 1Sa 25:25 da su sentido: insensato o estúpido.'
+  zh:
+    name: 拿八
+    note: 撒上25:25的注释给出这个名字的意思：愚顽或愚蠢。
 perspicacia: '1200003155'
 summary: Ganadero rico de Maón, descendiente de Caleb, que en Carmelo tenía mil cabras y tres mil ovejas. Negó ayuda a David
   y lo insultó; su esposa Abigaíl evitó la matanza, y a los diez días Jehová le quitó la vida.
@@ -20,12 +23,21 @@ links:
 - title: 'Perspicacia: «Nabal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nabal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿八”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%85%AB/
 - title: 1 Samuel 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/25/
   type: bible
+  zh:
+    title: 撒母耳记上 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/25/
 - title: 1 Samuel 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/30/
   type: bible
+  zh:
+    title: 撒母耳记上 30（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/30/
 relations:
 - type: kin
   person: abigail-esposa-de-david
@@ -41,6 +53,8 @@ relations:
   reason: '1Sa 25:3: su esposa se llamaba Abigaíl.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上25:3：他的妻子名叫亚比该。
 - type: lived_in
   place: maon
   inferred: false
@@ -50,6 +64,8 @@ relations:
   reason: '1Sa 25:2: hombre rico de Maón cuyos rebaños pastaban en Carmelo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上25:2：玛安的富人，他的羊群在迦密吃草。
 - type: kin
   person: caleb-hijo-de-jefune
   word: ancestor
@@ -61,6 +77,8 @@ relations:
     remite al hijo de Jefuné.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上25:3称他为迦勒人，《洞悉圣经》“迦勒人”解释为迦勒的后代；那节经文指向耶孚尼的儿子。
 - type: lived_in
   place: carmelo-de-juda
   inferred: false
@@ -73,5 +91,14 @@ relations:
     esquilaban.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上30:5称他为迦密人拿八。按《洞悉圣经》“拿八”，他的羊在犹大的迦密吃草，在那里剪毛。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 拿八
+  reason: 《洞悉圣经》“拿八”和“迦勒人”；撒上25:2-38。
+  summary: 玛安的富户，迦勒的后代，在迦密有一千只山羊和三千只绵羊。他拒绝帮助大卫，还侮辱大卫；他的妻子亚比该避免了一场杀戮，十天后耶和华取了他的性命。
+  checked_on: '2026-11-27'
+  status: pending

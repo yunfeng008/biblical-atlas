@@ -3,6 +3,8 @@ id: lamec-hijo-de-metusael
 name: Lamec
 names:
 - name: Lamec
+  zh:
+    name: 拉麦
 disambiguation: Lamec hijo de Metusael, de la línea de Caín; no Lamec hijo de Matusalén, el padre de Noé.
 distinct_from:
 - lamec-padre-de-noe
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Lamec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lamec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉麦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E9%BA%A6/
 - title: Génesis 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/4/
   type: bible
+  zh:
+    title: 创世记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/4/
 relations:
 - type: kin
   person: metusael
@@ -30,6 +38,8 @@ relations:
   reason: 'Gé 4:18: Metusael fue padre de Lamec.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创4:18：米土沙利生了拉麦。
 - type: kin
   person: ada-esposa-de-lamec
   word: wife
@@ -39,6 +49,8 @@ relations:
   reason: 'Gé 4:19: Adá fue la primera de sus dos esposas.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创4:19：亚大是他的两个妻子中的第一个。
 - type: kin
   person: zila
   word: wife
@@ -48,5 +60,15 @@ relations:
   reason: 'Gé 4:19: Zilá fue la segunda de sus dos esposas.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创4:19：洗拉是他的两个妻子中的第二个。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 拉麦
+  disambiguation: 米土沙利的儿子拉麦，该隐一系；不是玛土撒拉的儿子、挪亚的父亲拉麦。
+  summary: 该隐的后代，圣经里第一个有两个妻子（亚大和洗拉）的人。他的日子和亚当有一部分重合。他作了一首诗，说自己是出于自卫杀人。
+  reason: 《洞悉圣经》“拉麦”第1条；创4:18-24。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: abisur
 name: Abisur
 names:
 - name: Abisur
+  zh:
+    name: 亚比述
 perspicacia: '1200000053'
 summary: Hijo de Samái, de la casa de Jerahmeel en Judá. Con su esposa Abihail tuvo a Ahbán y Molid.
 reason: Perspicacia «Abisur»; 1Cr 2:28, 29.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Abisur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abisur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比述”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E8%BF%B0/
 relations:
 - type: kin
   person: samai-hijo-de-onam
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:28: hijo de Samái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:28：沙买的儿子。
 - type: kin
   person: abihail-esposa-de-abisur
   word: wife
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 2:29: Abihail era su esposa.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:29：亚比亥是他的妻子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚比述
+  reason: 《洞悉圣经》“亚比述”；代上2:28、29。
+  summary: 沙买的儿子，属犹大耶拉篾家。他和妻子亚比亥生了亚办和摩利。
+  checked_on: '2026-11-27'
+  status: pending

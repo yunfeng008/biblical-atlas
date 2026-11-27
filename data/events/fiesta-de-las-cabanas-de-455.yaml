@@ -2,6 +2,8 @@
 id: fiesta-de-las-cabanas-de-455
 title: Israel celebra la Fiesta de las Cabañas en Jerusalén
 date:
+  zh:
+    text: '公元前455年提斯利月15日至22日'
   from: -454
   to: -454
   precision: month
@@ -32,5 +34,15 @@ links:
 - title: Nehemías 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/8/
   type: bible
+  zh:
+    title: '尼希米记 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/8/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '以色列在耶路撒冷庆祝住棚节'
+  summary: '归回的人用树枝在屋顶、院子、圣殿的院子和水门、以法莲门的广场上搭棚。七天的每一天都宣读律法，第八天举行严肃会。'
+  reason: '尼8:14：七月；《洞悉圣经》「住棚节」条把它定在以他念月（即提斯利月）15日至21日，22日举行集会。年份：《米书兰》第18条。未提任何人名。顺序108016：第2日之后。'
+  checked_on: '2026-11-25'
+  status: pending

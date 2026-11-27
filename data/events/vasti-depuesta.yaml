@@ -2,6 +2,8 @@
 id: vasti-depuesta
 title: Asuero repudia a la reina Vasti
 date:
+  zh:
+    text: '亚哈随鲁第三年（公元前493年）'
   from: -492
   to: -492
   precision: year
@@ -44,16 +46,30 @@ links:
 - title: 'Perspicacia: «Ester, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ester-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以斯帖记”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/'
 history:
 - date: '2026-10-14'
   change: Est 1:1-4, los 180 días en que el rey mostró su riqueza, pasan a un suceso propio (asuero-muestra-la-riqueza-de-su-reino);
     este queda en el banquete de siete días y la caída de Vasti.
   source: ester-1
+  zh:
+    change: '以斯帖记1:1-4，即王展示财富的一百八十天，已移至一个单独事件（asuero-muestra-la-riqueza-de-su-reino）；这一事件则留在为期七天的宴席和瓦实提被废之事中。'
 - date: '2026-10-14'
   change: El resumen se ciñe a Est 1:5-22 y nombra a Memucán, cuyo consejo decide la caída de Vasti.
   source: ester-1
+  zh:
+    change: '摘要只限于以斯帖记1:5-22，并提到米母干，他的建议决定了瓦实提的废黜。'
 narrative_order:
   series: ester
   order: 1005
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '亚哈随鲁废黜王后瓦实提'
+  summary: '在书珊的一次宴席第七日，亚哈随鲁派人召瓦实提来炫耀她的美貌。她拒绝了；王听从米母干的建议，把她废去王后之位，并传诏书通告各省。'
+  reason: '《洞悉圣经》「亚哈随鲁」第3条和「以斯帖记」中「历史背景」一节：书卷开头的事件发生在王第三年，即公元前493年。'
+  checked_on: '2026-11-25'
+  status: pending

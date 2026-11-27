@@ -3,6 +3,8 @@ id: gozan
 name: Gozán
 names:
 - name: Gozán
+  zh:
+    name: '歌散'
 type: region
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   note: Punto de OpenBible de Tell Halaf; solo tomamos el punto.
   coord_source: openbible:a924b16
   coord_url: https://www.openbible.info/geo/ancient/a924b16/gozan
+  zh:
+    name: '古撒拿（哈拉夫遗址），在上哈布尔河'
+    reason: '据《洞悉圣经》，许多学者认为它就是托勒密说的戈撒尼提斯和亚述的古撒拿，与哈拉夫遗址有关。'
+    note: 'OpenBible 的哈拉夫遗址点；我们只取这个点。'
 summary: Tierra del norte de Mesopotamia cuyos habitantes vencieron los reyes de Asiria, según presumió Senaquerib ante Ezequías.
   El río Gozán de los destierros de Israel tiene su propia ficha.
 reason: 'Perspicacia «Gozán», párr. 1 y 2; Is 37:12; 2Re 19:12. Allí es más que una ciudad, porque sus habitantes cuentan
@@ -38,22 +44,43 @@ links:
 - title: 'Perspicacia: «Gozán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Goz%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“歌散”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E6%95%A3/'
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: '列王纪下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/'
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: '以赛亚书 37（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/'
 history:
 - date: '2026-09-30'
   change: 'El punto de Tell Halaf pasa a ser uno de dos candidatos: Perspicacia «Gozán» también apunta al río Qezel Ouzan,
     y cuando jw.org duda entre sitios el mapa no pone punto.'
   source: it-gozan
+  zh:
+    change: '哈拉夫遗址的点改为两个候选地点之一：《洞悉圣经》“歌散”也指向奎泽尔·乌赞河，jw.org 在地点之间犹豫时，地图就不标点。'
 - date: '2026-10-15'
   change: 'El río Gozán pasa a su propia ficha (rio-gozan), con el candidato del Qezel Ouzan: Perspicacia «Gozán» dice que
     el nombre designaba un lugar y un río.'
   source: it-gozan
+  zh:
+    change: '歌散河移到它自己的条目（rio-gozan），候选地点是奎泽尔·乌赞河：《洞悉圣经》“歌散”说，这个名字既指一个地方，也指一条河。'
 checked_on: '2026-10-15'
 status: verified
 not_claimed:
 - 'Que Gozán sea la Guzana asiria, hoy Tell Halaf: Perspicacia lo da como opinión de muchos eruditos, no como suya.'
+zh:
+  name: '歌散'
+  summary: '美索不达米亚北部的一片土地，亚述王打败了那里的居民，西拿基立在希西家面前曾这样夸口。以色列人被掳时提到的歌散河另有条目。'
+  reason: '《洞悉圣经》“歌散”第1、2段；赛37:12；王下19:12。那里不只是一座城，因为它的居民被列在被打败的列国当中。OpenBible：只有一个点。'
+  not_claimed:
+  - '歌散就是亚述的古撒拿、今天的哈拉夫遗址：《洞悉圣经》只说这是许多学者的看法，不是它自己的定论。'
+  checked_on: '2026-11-25'
+  status: pending

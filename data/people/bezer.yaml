@@ -3,6 +3,8 @@ id: bezer
 name: Bézer
 names:
 - name: Bézer
+  zh:
+    name: 比悉
 perspicacia: '1200000723#1'
 summary: Aserita, uno de los hijos de Zofá.
 reason: Perspicacia «Bézer», núm. 1; 1Cr 7:30, 36, 37.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Bézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/B%C3%A9zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比悉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%82%89/
 relations:
 - type: kin
   person: zofa
@@ -23,5 +28,14 @@ relations:
   reason: 1Cr 7:36, 37 lo cuenta entre los hijos de Zofá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:36、37把他算在琐法的儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 比悉
+  reason: 《洞悉圣经》“比悉”第1条；代上7:30、36、37。
+  summary: 亚设人，琐法的儿子之一。
+  checked_on: '2026-11-27'
+  status: pending

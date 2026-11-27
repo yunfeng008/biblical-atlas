@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: '829-740 a.e.c. (tiempo narrativo: después de Jezreel y antes de la caída de Samaria)'
+  zh:
+    text: '公元前829–740年（叙事时间：在耶斯列之后、撒玛利亚陷落之前）'
 narrative_order:
   series: oseas
   order: 3001
@@ -32,5 +34,15 @@ links:
 - title: Oseas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/3/
   type: bible
+  zh:
+    title: '何西阿书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/3/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '何西阿买回歌篾，接她回来'
+  summary: '耶和华吩咐何西阿再爱他行淫的妻子。他用十五舍客勒银子和一贺梅珥半大麦把她买回来，要求她很长一段时间不归任何别的男人。'
+  reason: '在歌篾的三个孩子之后。《洞悉圣经》“歌篾”第2条和“何西阿书”第5段认为那妇人就是歌篾；这卷书在撒玛利亚公元前740年陷落之前完成。'
+  checked_on: '2026-11-25'
+  status: pending

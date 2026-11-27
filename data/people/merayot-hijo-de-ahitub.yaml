@@ -3,6 +3,8 @@ id: merayot-hijo-de-ahitub
 name: Merayot
 names:
 - name: Merayot
+  zh:
+    name: 米拉约
 perspicacia: 1200002989#2
 summary: Sacerdote, hijo de Ahitub, al parecer el padre de Sadoc en la línea de los sumos sacerdotes posterior a David.
 reason: Perspicacia «Merayot», núm. 2, y «Ahitub», núm. 3; 1Cr 9:11.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Merayot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Merayot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米拉约”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%8B%89%E7%BA%A6/
 relations:
 - type: kin
   person: ahitub-padre-de-merayot
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 9:11: Merayot, hijo de Ahitub.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:11：米拉约是亚希突的儿子。
 - type: holds_office
   office: priest
   inferred: true
@@ -35,6 +42,8 @@ relations:
   reason: Perspicacia «Merayot», núm. 2, lo llama sacerdote; 1Cr 9:11.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米拉约”第2条称他为祭司；代上9:11。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -42,3 +51,11 @@ distinct_from:
 - merayot-familia-sacerdotal
 disambiguation: 'Merayot núm. 2 de Perspicacia: sacerdote, hijo de Ahitub, al parecer el padre de Sadoc en la línea de los
   sumos sacerdotes posterior a David. No los demás Merayot que numera Perspicacia.'
+
+zh:
+  disambiguation: 《洞悉圣经》第2条的米拉约：祭司，亚希突的儿子，看来是撒督的父亲，属大卫之后的大祭司谱系。不是其他的米拉约。
+  name: 米拉约
+  reason: 《洞悉圣经》“米拉约”第2条和“亚希突”第3条；代上9:11。
+  summary: 祭司，亚希突的儿子，看来是撒督的父亲，属大卫之后的大祭司谱系。
+  checked_on: '2026-11-27'
+  status: pending

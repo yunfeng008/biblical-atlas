@@ -3,8 +3,13 @@ id: zoar
 name: Zóar
 names:
 - name: Zóar
+  zh:
+    name: '琐珥'
 - name: Bela
   note: Nombre anterior de la ciudad, según parece (Gé 14:2, 8).
+  zh:
+    name: '比拉'
+    note: '按创14:2、8，这座城以前的名字，看来是这样。'
 type: city
 lat: null
 lon: null
@@ -27,6 +32,10 @@ candidates:
   note: 'Centro: punto de es-Safi en OpenBible. Radio nuestro.'
   coord_source: openbible:aacfcda
   coord_url: https://www.openbible.info/geo/ancient/aacfcda/zoar
+  zh:
+    name: '死海南端，在摩押山区边'
+    reason: '《洞悉圣经》认为它在摩押或很靠近摩押，往死海南端去，靠近摩押山区（第3段）。'
+    note: '中心：OpenBible 的萨菲点。半径是我们定的。'
 - name: es-Safi, en el delta del Zered
   geometry:
     type: point
@@ -39,6 +48,9 @@ candidates:
   reason: Perspicacia recoge que Yohanan Aharoni la identifica con este sitio (párr. 3).
   coord_source: openbible:aacfcda
   coord_url: https://www.openbible.info/geo/ancient/aacfcda/zoar
+  zh:
+    name: '萨菲，在撒烈三角洲'
+    reason: '《洞悉圣经》收录了约哈南·亚哈罗尼把它认定为这个地方的说法（第3段）。'
 - name: Bajo el sector sur del mar Salado
   geometry:
     type: zone
@@ -54,6 +66,10 @@ candidates:
   note: 'Centro: punto de OpenBible al sur de la península de El-Lisan. Radio nuestro.'
   coord_source: openbible:a4a5cce
   coord_url: https://www.openbible.info/geo/ancient/a4a5cce/valley-of-siddim
+  zh:
+    name: '在盐海南部以下'
+    reason: '几位学者认为它和另外几座平原城市都沉到了水下（“琐珥”第3段）。'
+    note: '中心：OpenBible 在利桑半岛以南的点。半径是我们定的。'
 summary: Ciudad del Distrito del Jordán, al parecer llamada antes Bela, en el extremo de una llanura fértil. Su rey se rebeló
   contra Kedorlaomer; más tarde Lot se refugió en ella y se salvó.
 reason: Perspicacia «Zóar», párr. 2 y 3; Gé 13:10; 14:2, 8. Su sitio se discute.
@@ -69,8 +85,20 @@ links:
 - title: 'Perspicacia: «Zóar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Z%C3%B3ar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“琐珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%90%90%E7%8F%A5/'
 - title: Génesis 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/19/
   type: bible
+  zh:
+    title: '创世记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/19/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '琐珥'
+  summary: '约旦平原地区的一座城，看来以前叫比拉，在一片肥沃平原的尽头。它的王反叛基大老玛；后来罗得逃到那里，得救了。'
+  reason: '《洞悉圣经》“琐珥”第2、3段；创13:10；14:2、8。它的位置有争议。'
+  checked_on: '2026-11-25'
+  status: pending

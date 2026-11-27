@@ -3,9 +3,14 @@ id: kesalon
 name: Kesalón
 names:
 - name: Kesalón
+  zh:
+    name: 基撒仑
 - name: Kesla (Kesalón)
   modern: true
   note: Lugar con el que Perspicacia suele identificar hoy la población, al oeste de Jerusalén.
+  zh:
+    name: 基斯拉（基撒仑）
+    note: 《洞悉圣经》一般认为今天这个地方就是那个居民点，在耶路撒冷以西。
 type: city
 lat: 31.781111
 lon: 35.051111
@@ -23,5 +28,14 @@ links:
 - title: 'Perspicacia: «Kesalón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kesal%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基撒仑”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E6%92%92%E4%BB%91/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 基撒仑
+  reason: 《洞悉圣经》“基撒仑”和“耶林”；书15:10。OpenBible：只取这个点。
+  summary: 犹大北边界上的居民点，在耶林山的山坡上。今天一般认为就是基斯拉，在耶路撒冷以西约17公里。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jedaya-de-tiempos-de-david
 name: Jedayá
 names:
 - name: Jedayá
+  zh:
+    name: 耶大雅
 perspicacia: 1200002356#3
 disambiguation: El de la segunda división sacerdotal (1Cr 24:7); no el Jedayá que volvió del destierro y aportó para la corona.
 distinct_from:
@@ -22,6 +24,9 @@ links:
 - title: 'Perspicacia: «Jedayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeday%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶大雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%A4%A7%E9%9B%85/
 relations:
 - type: kin
   person: aaron
@@ -33,6 +38,8 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:7 da a esta casa el segundo.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:1先列出亚伦的子孙，分成各个班次；24:7把第二班分给这个父家。
 - type: holds_office
   office: priest
   inferred: false
@@ -42,5 +49,15 @@ relations:
   reason: '1Cr 24:7: encabeza una de las casas sacerdotales de 24:4-6; Perspicacia «Jedayá» lo trata como sacerdote.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:7：他是代上24:4-6所列祭司父家之一的首领；《洞悉圣经》“耶大雅”把他当作祭司。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 耶大雅
+  disambiguation: 第二祭司班次的那位（代上24:7）；不是从被掳归回、为冠冕捐献的那位耶大雅。
+  summary: 大卫时代的祭司。《洞悉圣经》把他的父家当作一个父家，这个父家抽签得了二十四个祭司班次中的第二班。
+  reason: 《洞悉圣经》“耶大雅”第3条；代上24:7。
+  checked_on: '2026-11-27'
+  status: pending

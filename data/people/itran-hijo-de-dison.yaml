@@ -3,6 +3,8 @@ id: itran-hijo-de-dison
 name: Itrán
 names:
 - name: Itrán
+  zh:
+    name: 益兰
 perspicacia: 1200002242#1
 disambiguation: Itrán hijo de Disón; no Itrán, descendiente de Aser.
 summary: Hijo del jeque Disón y descendiente de Seír el horeo.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Itrán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Itr%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“益兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%8A%E5%85%B0/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: dison
@@ -30,7 +38,17 @@ relations:
   reason: 'Gé 36:26: hijo de Disón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:26：他是底顺的儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - itran-de-aser
+
+zh:
+  disambiguation: 底顺的儿子益兰；不是亚设的后裔益兰。
+  name: 益兰
+  reason: 《洞悉圣经》“益兰”第1条；创36:26。
+  summary: 族长底顺的儿子，是西珥的何利人的后裔。
+  checked_on: '2026-11-27'
+  status: pending

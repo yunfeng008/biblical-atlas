@@ -4,9 +4,15 @@ name: Guelilot
 names:
 - name: Guelilot
   note: Nombre de Jos 18:17.
+  zh:
+    name: '基利录'
+    note: '书18:17的名字。'
 - name: Guilgal
   note: Nombre que da Jos 15:7 al punto de la frontera frente a la subida de Adumim; Perspicacia lo hace corresponder con
     Guelilot.
+  zh:
+    name: '吉甲'
+    note: '书15:7给亚杜冥坡对面那个边界点起的名字；《洞悉圣经》认为它就是基利录。'
 type: region
 lat: null
 lon: null
@@ -28,6 +34,10 @@ candidates:
   coord_source: openbible:a0c9a06
   coord_url: https://www.openbible.info/geo/ancient/a0c9a06/geliloth
   note: Punto de Talʽat ed-Damm en la ficha «Geliloth» de OpenBible.
+  zh:
+    name: '在塔拉特·达姆附近，亚杜冥坡'
+    reason: '有人认为它是塔拉特·达姆附近、基立溪里的一处小地方，在耶利哥西南。'
+    note: 'OpenBible“基利录”条目里塔拉特·达姆的点。'
 - name: El Guilgal de cerca de Jericó
   geometry:
     type: point
@@ -43,6 +53,10 @@ candidates:
   coord_source: openbible:ab94aea
   coord_url: https://www.openbible.info/geo/ancient/ab94aea/gilgal-1
   note: Primer punto de la ficha «Gilgal 1» de OpenBible (Khirbet el-Mefjir).
+  zh:
+    name: '耶利哥附近的吉甲'
+    reason: '另一些人认为它是营地那个吉甲的另一个名字，在耶利哥附近。'
+    note: 'OpenBible“吉甲1”条目的第一个点（凯尔贝特·梅弗吉尔）。'
 summary: Punto de la frontera entre Judá y Benjamín, enfrente de la subida de Adumim. Jos 15:7 lo llama Guilgal. Quizá era
   otro nombre del Guilgal cercano a Jericó, o un paraje junto a esa subida.
 reason: 'Perspicacia «Guelilot» y «Guilgal», núm. 1, último párr.; Jos 15:7; 18:17. Perspicacia no elige sitio. OpenBible:
@@ -57,11 +71,26 @@ links:
 - title: 'Perspicacia: «Guelilot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guelilot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基利录”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%88%A9%E5%BD%95/'
 - title: 'Perspicacia: «Guilgal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guilgal/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“吉甲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%89%E7%94%B2/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '基利录'
+  summary: '犹大和便雅悯边界上的点，在亚杜冥坡对面。书15:7叫它吉甲。可能是耶利哥附近那个吉甲的另一个名字，也可能是那个坡边的一处地方。'
+  reason: '《洞悉圣经》“基利录”和“吉甲”第1条最后一段；书15:7；18:17。《洞悉圣经》没有选定地点。OpenBible：只取这些点。'
+  checked_on: '2026-11-25'
+  status: pending

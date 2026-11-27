@@ -11,6 +11,8 @@ date:
   text: c. 925 a.e.c.
   note: 'Cuenta nuestra: Perspicacia «Ben-hadad», núm. 2, pone el sitio un lustro antes de que Acab muriera, y A6-A cierra
     su reinado hacia 920 a.e.c.; 920 + 5 = 925.'
+  zh:
+    note: '我们的推算：《洞悉圣经》“便哈达”第2条把围城放在亚哈死前五年，附录A6-A把他的统治结束定在约公元前920年；920+5=925。'
 narrative_order:
   series: 1-reyes
   order: 20013
@@ -36,5 +38,15 @@ links:
 - title: 1 Reyes 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/20/
   type: bible
+  zh:
+    title: '列王纪上 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/20/'
 checked_on: '2026-09-30'
 status: pending
+
+zh:
+  title: '亚哈在撒玛利亚附近击败便哈达'
+  summary: '一位先知告诉亚哈，他要靠省长手下的二百三十二个少年人得胜。他们正午出击，那时便哈达正和众王饮酒；亚兰人逃跑，他骑马带着几个骑兵逃走了。'
+  reason: '《洞悉圣经》“便哈达”第2条第1段和“亚哈”第1条第6段。和围城同一年；日期是我们自己推算的。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: sema-hijo-de-elpaal
 name: Sema
 names:
 - name: Sema
+  zh:
+    name: 示玛
 perspicacia: 1200003998#3
 disambiguation: Sema hijo de Elpaal, benjamita de Ayalón; no los otros Sema que numera Perspicacia, de Judá, de Rubén y de
   días de Nehemías.
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Sema»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sema/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B/
 relations:
 - type: kin
   person: elpaal
@@ -26,6 +31,8 @@ relations:
   reason: 1Cr 8:13 lo cuenta entre los hijos de Elpaal.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:13把他算在以利巴力的儿子当中。
 - type: lived_in
   place: ayalon
   inferred: false
@@ -34,6 +41,8 @@ relations:
   reason: '1Cr 8:13: encabezaba casas paternas de los que vivían en Ayalón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:13：他率领住在亚雅仑的各父家。
 - type: same_as
   person: simei-padre-de-jaquim
   certainty: probable
@@ -45,9 +54,19 @@ relations:
   reason: 'Perspicacia «Sema», núm. 3, y «Simeí», núm. 5: al parecer, el Sema de 1Cr 8:13 es el Simeí de 8:21.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“示玛”第3条和“示每”第5条：看来代上8:13的示玛就是8:21的示每。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - sema-hijo-de-hebron
 - sema-hijo-de-joel
 - sema-junto-a-esdras
+
+zh:
+  disambiguation: 以利巴力的儿子示玛，住在亚雅仑的便雅悯人；不是《洞悉圣经》列出的其他示玛，属犹大、流便和尼希米时代的那几位。
+  name: 示玛
+  reason: 《洞悉圣经》“示玛”第3条；代上8:12、13。
+  summary: 便雅悯人，以利巴力的儿子，是住在亚雅仑的一个家族的首领，帮助赶走了迦特人。《洞悉圣经》认为他很可能就是21节的示每。
+  checked_on: '2026-11-27'
+  status: pending

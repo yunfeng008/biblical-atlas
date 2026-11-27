@@ -3,6 +3,8 @@ id: zebadias-hijo-de-ismael
 name: Zebadías
 names:
 - name: Zebadías
+  zh:
+    name: 西巴第雅
 perspicacia: 1200004670#7
 disambiguation: El hijo de Ismael que Jehosafat puso con los jueces de Jerusalén; no los benjamitas, el hijo de Asahel, el
   portero coreíta ni los de Esdras.
@@ -25,6 +27,9 @@ links:
 - title: 'Perspicacia: «Zebadías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zebad%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西巴第雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%B7%B4%E7%AC%AC%E9%9B%85/
 relations:
 - type: kin
   person: ismael-padre-de-zebadias
@@ -36,6 +41,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下19:11：以实玛利的儿子西巴第雅。
 - type: holds_office
   office: leader
   place: jerusalen
@@ -47,5 +54,15 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下19:11说他是犹大家的首领，负责王的事；《洞悉圣经》“西巴第雅”第7条称他为首领。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 以实玛利的儿子西巴第雅，约沙法派他和耶路撒冷的审判官在一起，不是便雅悯人、亚撒黑的儿子西巴第雅、守门的可拉族人西巴第雅，也不是以斯拉时代的西巴第雅。
+  name: 西巴第雅
+  reason: 《洞悉圣经》“西巴第雅”第7条；代下19:8-11。
+  summary: 以实玛利的儿子，犹大家的首领。约沙法派他带领耶路撒冷的审判官处理王的事。
+  checked_on: '2026-11-27'
+  status: pending

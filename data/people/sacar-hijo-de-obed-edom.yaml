@@ -3,6 +3,8 @@ id: sacar-hijo-de-obed-edom
 name: Sacar
 names:
 - name: Sacar
+  zh:
+    name: '撒迦'
 perspicacia: 1200003784#2
 disambiguation: El hijo de Obed-Edom, portero (1Cr 26:4); no Sacar el hararita, llamado también Sarar (Perspicacia «Sacar»,
   núm. 1 y 2).
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Sacar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sacar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒迦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E7%94%B2/'
 relations:
 - type: kin
   person: obed-edom-coreita
@@ -26,7 +31,16 @@ relations:
   reason: '1Cr 26:4: el cuarto de los hijos de Obed-Edom.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上26:4：俄别以东儿子中的第四个。'
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - sarar
+zh:
+  name: '撒迦'
+  disambiguation: '俄别以东之子、守门人（代上26:4）；不是哈拉人撒迦，又名沙拉（《洞悉圣经》“撒迦”第1、2条）。'
+  summary: '利未人，俄别以东的第四个儿子，大卫时代担任守门人。'
+  reason: '《洞悉圣经》“撒迦”第2条；代上26:4。'
+  checked_on: '2026-11-27'
+  status: pending

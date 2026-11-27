@@ -3,8 +3,13 @@ id: bozcat
 name: Bozcat
 names:
 - name: Bozcat
+  zh:
+    name: 伯斯加
 - name: Bozqat
   note: Grafía de Perspicacia.
+  zh:
+    name: 波斯加
+    note: 《洞悉圣经》的拼法。
 type: city
 lat: 31.536874
 lon: 34.913176
@@ -24,5 +29,16 @@ links:
 - title: 'Perspicacia: «Bozqat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bozqat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“波斯加”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E6%96%AF%E5%8A%A0/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 伯斯加
+  summary: 犹大的一座城，名单把它排在伊矶伦和拉吉之间，可能在示非拉。约西亚王的外祖父亚大雅就是那里的人。有人把它放在达瓦伊迈，在希伯仑以西约19公里。
+  reason: 《洞悉圣经》“波斯加”；书15:39；王下22:1。OpenBible：只取这个点。
+  coord_note: 达瓦伊迈，OpenBible 唯一的定点；《洞悉圣经》把它当作一个提议。
+  checked_on: '2026-11-25'
+  status: pending

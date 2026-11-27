@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: entre 917 y 913 a.e.c.
+  zh:
+    text: '公元前917–913年之间'
 narrative_order:
   series: jehoram-de-israel
   order: 1
@@ -32,6 +34,8 @@ history:
 - date: '2026-10-02'
   change: 'Jehosafat pasa de ir en todo el viaje a ir desde el camino de Edom: Jehoram sale solo de Samaria y se le une por el camino.'
   source: 2-reyes-3
+  zh:
+    change: '约沙法由参加全程改为从以东的路加入：约兰独自从撒马利亚出发，在路上与他会合。'
 checked_on: '2026-10-02'
 status: verified
 stops:
@@ -46,6 +50,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 917 y 913 a.e.c.
+    zh:
+      text: '公元前917–913年之间'
   note: Jehoram pide por mensaje la ayuda de Jehosafat, que se une a la marcha por el camino de Edom; el rey de Edom no tiene nombre.
   reason: '2Re 3:6: Jehoram sale de Samaria. Fecha del suceso tres-reyes-marchan-contra-moab.'
   sources:
@@ -53,6 +59,9 @@ stops:
   - it-jehoram
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '约兰用书信请求约沙法帮助，约沙法从以东的路加入行军；以东王没有名字。'
+    reason: '王下3:6：约兰从撒马利亚出发。日期见“三王进军攻打摩押”事件。'
 - order: 2
   place: edom
   reference: 2Re 3:8-20
@@ -64,6 +73,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 917 y 913 a.e.c.
+    zh:
+      text: '公元前917–913年之间'
   note: Por el camino del desierto de Edom, nombre que ya tiene la ficha. Allí consultan a Eliseo.
   reason: '2Re 3:8, 9, 20: rodeo de siete días y agua que llega desde Edom. Fecha del suceso tres-reyes-marchan-contra-moab.'
   sources:
@@ -71,6 +82,9 @@ stops:
   - it-eliseo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '走以东旷野的路，这个名字在档案里已有。他们在那里求问以利沙。'
+    reason: '王下3:8、9、20：绕行七天，水从以东来。日期见“三王进军攻打摩押”事件。'
 - order: 3
   place: moab
   reference: 2Re 3:21-25
@@ -82,6 +96,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 917 y 913 a.e.c.
+    zh:
+      text: '公元前917–913年之间'
   note: null
   reason: '2Re 3:24: los israelitas entran en Moab. Fecha del suceso tres-reyes-marchan-contra-moab.'
   sources:
@@ -89,6 +105,8 @@ stops:
   - it-mesa
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王下3:24：以色列人进入摩押。日期见“三王进军攻打摩押”事件。'
 - order: 4
   place: quir-de-moab
   reference: 2Re 3:25-27
@@ -100,6 +118,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 917 y 913 a.e.c.
+    zh:
+      text: '公元前917–913年之间'
   note: Quir-Haréset. Tras el sacrificio de Mesá, vuelven a su tierra.
   reason: 2Re 3:25 los deja ante Quir-Haréset. Fecha del suceso mesa-sacrifica-a-su-primogenito-en-quir-hareset.
   sources:
@@ -108,3 +128,12 @@ stops:
   - it-mesa
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '吉珥哈列设。米沙献祭之后，他们回到自己的土地。'
+    reason: '王下3:25说他们来到吉珥哈列设前面。日期见“米沙在吉珥哈列设献长子为祭”事件。'
+zh:
+  name: '三王攻打摩押'
+  summary: '亚哈死后，摩押反叛。约兰从撒马利亚出发，和约沙法、以东王同去；在以东旷野走了七天没有水，以利沙预告水要来。他们进入摩押，围困吉珥哈列设。'
+  reason: '王下3:6-27给出次序：撒马利亚、以东的路、摩押和吉珥哈列设。日期见“三王进军攻打摩押”和“米沙在吉珥哈列设献长子为祭”事件。约沙法从以东的路加入（王下3:7-9）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: después de 1070 a.e.c.
+  zh:
+    text: '公元前1070年之后'
 narrative_order:
   series: 2-samuel
   order: 6016
@@ -34,8 +36,21 @@ links:
 - title: 'Perspicacia: «Mical»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mical/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“米甲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%94%B2/'
 - title: 2 Samuel 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/6/
   type: bible
+  zh:
+    title: '撒母耳记下 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/6/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '米甲因大卫在约柜前跳舞而轻视他'
+  summary: '扫罗的女儿米甲从窗户看见大卫跳舞，就轻视他。后来她责备他在婢女面前露体；大卫回答说他是在耶和华面前庆祝，耶和华拣选了他。米甲没有生孩子。'
+  reason: '约柜到达耶路撒冷的同一天，1070年之后（研究3）。《洞悉圣经》“大卫”第23段，和“米甲”。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: hena
 name: Hená
 names:
 - name: Hená
+  zh:
+    name: '希拿'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,10 @@ candidates:
   note: Primera identificación de OpenBible, Anah; solo tomamos el punto.
   coord_source: openbible:aab9a5e
   coord_url: https://www.openbible.info/geo/ancient/aab9a5e/hena
+  zh:
+    name: '亚拿，在幼发拉底河中游'
+    reason: '七十士译本读作亚拿，是幼发拉底河中游的一座城（《洞悉圣经》“希拿”）。'
+    note: 'OpenBible 的首选认定，亚纳；我们只取这个点。'
 - name: En Siria, cerca de Hamat
   geometry:
     type: point
@@ -38,6 +44,10 @@ candidates:
   note: Segunda identificación de OpenBible, a menos de 75 km de Hama; solo tomamos el punto.
   coord_source: openbible:aab9a5e
   coord_url: https://www.openbible.info/geo/ancient/aab9a5e/hena
+  zh:
+    name: '在叙利亚，哈马附近'
+    reason: '按《洞悉圣经》，好几位研究者认为它更可能在叙利亚，像西法瓦音和以瓦一样。'
+    note: 'OpenBible 的第二认定，在哈马不到75公里处；我们只取这个点。'
 - name: Aná, en el Éufrates medio
   geometry:
     type: point
@@ -52,6 +62,10 @@ candidates:
   note: Punto de OpenBible en Anah, la primera identificación de su ficha.
   coord_source: openbible:aab9a5e
   coord_url: https://www.openbible.info/geo/ancient/aab9a5e/hena
+  zh:
+    name: '亚拿，在幼发拉底河中游'
+    reason: '《洞悉圣经》“希拿”：七十士译本写的是亚拿，是幼发拉底河中段河边的一座城。'
+    note: 'OpenBible 在亚纳的点，是它条目的首选认定。'
 - name: En Siria, cerca de Hamat
   geometry:
     type: zone
@@ -67,6 +81,10 @@ candidates:
   note: Zona de la segunda identificación de OpenBible, a menos de 75 km de Hamat, con centro en su punto de Hama.
   coord_source: openbible:aab9a5e
   coord_url: https://www.openbible.info/geo/ancient/aab9a5e/hena
+  zh:
+    name: '在叙利亚，哈马附近'
+    reason: '《洞悉圣经》“希拿”提到，好几位学者主张把希拿、西法瓦音和以瓦放在叙利亚。'
+    note: 'OpenBible 第二认定的区域，在哈马不到75公里处，以哈马的点为中心。'
 summary: Ciudad o región que los asirios conquistaron y que Senaquerib nombró junto a Sefarvaim e Ivá para asustar a Ezequías.
   No se sabe si estaba en el Éufrates medio o en Siria.
 reason: Perspicacia «Hená»; Is 37:13; 2Re 18:34; 19:13. Dos candidatos, porque Perspicacia no elige entre ellos.
@@ -80,11 +98,26 @@ links:
 - title: 'Perspicacia: «Hená»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hen%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E6%8B%BF/'
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: '列王纪下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/'
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: '以赛亚书 37（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '希拿'
+  summary: '亚述人征服的城市或地区，西拿基立提到它和西法瓦音、以瓦放在一起，吓唬希西家。不知道它在幼发拉底河中游还是在叙利亚。'
+  reason: '《洞悉圣经》“希拿”；赛37:13；王下18:34；19:13。有两个候选地点，因为《洞悉圣经》没有在两者之间选定。'
+  checked_on: '2026-11-25'
+  status: pending

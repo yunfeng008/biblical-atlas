@@ -9,12 +9,16 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: el mismo día de la derrota junto a Ebenézer)'
+  zh:
+    text: '约公元前1173年至公元前1117年之间（叙事时间：在以便以谢旁边战败的同一天）'
 narrative_order:
   series: 1-samuel
   order: 4012
   elapsed:
     days: 0
     reason: '1Sa 4:12-18: un benjaminita corre desde la batalla y llega a Siló aquel mismo día con la noticia.'
+    zh:
+      reason: '撒上4:12-18：一个便雅悯人从战场跑来，当天就带着消息来到示罗。'
 places:
 - silo
 people:
@@ -37,13 +41,28 @@ links:
 - title: 1 Samuel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/4/
   type: bible
+  zh:
+    title: '撒母耳记上 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/4/'
 - title: 'Perspicacia: «Elí, I»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/El%C3%AD-I/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以利1”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A91/'
 history:
 - date: '2026-09-29'
   change: 'Empezaba c. 1180 y se ordenaba antes de Jefté. Ahora empieza c. 1173: Jefté juzga en los primeros años de Samuel,
     y aquí Samuel ya es un profeta conocido.'
   source: it-jefte
+  zh:
+    change: '以前从约公元前1180年开始，排在耶弗他之前。现在从约公元前1173年开始：耶弗他在撒母耳幼年时作士师，而在这里撒母耳已经是众所周知的先知。'
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: '以利听说非利士人掳走约柜，就死了'
+  summary: '一个便雅悯人从前线跑到示罗，衣服撕裂。以利眼睛瞎了，98岁，在路边等候；听说约柜被夺走，他从座位上摔下来，折断脖子死了。'
+  reason: '撒上4:12-18；《洞悉圣经》“以利1”：他作以色列的士师40年。日期：耶弗他大约从1173年开始作士师，那时撒母耳还是孩子（“耶弗他”）；扫罗在1117年受膏（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

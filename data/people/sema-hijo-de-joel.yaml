@@ -3,6 +3,8 @@ id: sema-hijo-de-joel
 name: Sema
 names:
 - name: Sema
+  zh:
+    name: 示玛
 perspicacia: 1200003998#2
 disambiguation: Sema hijo de Joel (1Cr 5:8); no es ninguno de los otros Sema que numera Perspicacia «Sema».
 distinct_from:
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Sema»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sema/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B/
 relations:
 - type: kin
   person: joel-el-rubenita
@@ -29,5 +34,15 @@ relations:
   reason: '1Cr 5:8: «hijo de Joel»; Perspicacia «Joel», núm. 3, es el mismo Joel de 5:4.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:8：“约珥的儿子”；《洞悉圣经》“约珥”第3条说那就是5:4的约珥。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 约珥的儿子示玛（代上5:8）；不是《洞悉圣经》“示玛”列出的其他示玛。
+  name: 示玛
+  reason: 《洞悉圣经》“示玛”第2条；代上5:8。
+  summary: 流便人，约珥的儿子，比拉的祖父，比拉住在亚罗珥和尼波之间。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: mesec
 name: Mesec
 names:
 - name: Mesec
+  zh:
+    name: 米设
 type: region
 lat: 39.655
 lon: 31.994167
@@ -25,8 +27,23 @@ links:
 - title: 'Perspicacia: «Mesec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米设”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%AE%BE/
 - title: Salmo 120 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/120/
   type: bible
+  zh:
+    title: 诗篇 120（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/120/
 checked_on: '2026-10-13'
 status: verified
+zh:
+  coord_note: OpenBible 的代表点，在小亚细亚中部，代表整个米设地。
+  name: 米设
+  not_claimed:
+  - 诗人真的住在米设：《洞悉圣经》把诗120:5读作一个好斗野蛮民族的形象。
+  reason: 《洞悉圣经》“米设”第1条第1和第2段：这个名字传给了他的后代和他们的土地。诗120:5。OpenBible：只取这个点。
+  summary: 米设的后代之地，米设是雅弗的儿子，在巴勒斯坦以北。以西结把它和土巴一起提到，说是好战的民族；《洞悉圣经》把它跟小亚细亚的穆斯库人联系起来。
+  checked_on: '2026-11-25'
+  status: pending

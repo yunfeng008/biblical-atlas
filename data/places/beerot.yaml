@@ -4,6 +4,9 @@ name: Beerot
 names:
 - name: Beerot
   note: Significa «pozos», según Perspicacia.
+  zh:
+    name: '比录'
+    note: '据《洞悉圣经》，意为“井”。'
 type: city
 lat: null
 lon: null
@@ -26,6 +29,10 @@ candidates:
   coord_source: openbible:a046454
   coord_url: https://www.openbible.info/geo/ancient/a046454/beeroth
   note: Primera resolución de la segunda identificación de la ficha «Beeroth» de OpenBible (Al Bira).
+  zh:
+    name: '拉玛附近的比拉'
+    reason: '据《洞悉圣经》，其他人将其定于此地，在基遍东北偏北约8公里处，靠近以法莲边界；有丰富的水泉。'
+    note: 'OpenBible“比录”条目第二个认定的第一种解析（比拉）。'
 - name: Khirbet el-Burj
   geometry:
     type: point
@@ -40,6 +47,10 @@ candidates:
   coord_source: openbible:a046454
   coord_url: https://www.openbible.info/geo/ancient/a046454/beeroth
   note: Primera resolución de la primera identificación de la ficha «Beeroth» de OpenBible.
+  zh:
+    name: '基尔贝特布尔吉'
+    reason: '《洞悉圣经》记载有些人将其定于此地，在其他提议以南。'
+    note: 'OpenBible“比录”条目第一个认定的第一个解析。'
 - name: Nabi Samwil
   geometry:
     type: point
@@ -54,6 +65,10 @@ candidates:
   coord_source: openbible:a046454
   coord_url: https://www.openbible.info/geo/ancient/a046454/beeroth
   note: Primera resolución de la tercera identificación de la ficha «Beeroth» de OpenBible.
+  zh:
+    name: '拿比萨姆维尔'
+    reason: '《洞悉圣经》将其作为南部另一提议，靠近基尔贝特布尔吉。'
+    note: 'OpenBible“比录”条目第三个认定的第一个解析。'
 summary: Una de las cuatro ciudades heveas que, por medio de Gabaón, lograron con astucia el pacto con Josué. Después fue
   de Benjamín, quizá como ciudad de frontera, y se repobló tras el exilio.
 reason: 'Perspicacia «Beerot», párr. 1 y 2; Jos 9:17; 18:25. Perspicacia no elige entre Khirbet el-Burj o Nabi Samwil, al sur,
@@ -72,11 +87,26 @@ links:
 - title: 'Perspicacia: «Beerot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beerot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比录”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%BD%95/'
 - title: Josué 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/9/
   type: bible
+  zh:
+    title: '约书亚记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/9/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '比录'
+  summary: '四个希未人城市之一，他们通过基遍用诡计与约书亚立约。后来属便雅悯，可能作为边城，被掳后重新有人居住。'
+  reason: '《洞悉圣经》“比录”第1、2段；书9:17；18:25。《洞悉圣经》未在南部基尔贝特布尔吉或拿比萨姆维尔与北部比拉之间做出选择。OpenBible：仅取这些点。'
+  checked_on: '2026-11-25'
+  status: pending

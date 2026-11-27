@@ -3,6 +3,8 @@ id: goa
 name: Goá
 names:
 - name: Goá
+  zh:
+    name: '歌亚'
 type: region
 lat: null
 lon: null
@@ -24,6 +26,14 @@ candidates:
   reason: 'Perspicacia «Goá»: Jeremías la nombra con Gareb al describir cómo crecería Jerusalén; hoy no se sabe dónde estaba.'
   coord_source: calculation
   note: 'Centro: el punto de OpenBible de Jerusalén. Radio nuestro, que abarca la ciudad ampliada.'
+  zh:
+    name: '耶路撒冷周边'
+    reason: '《洞悉圣经》“歌亚”：耶利米提到它和迦立，说耶路撒冷会怎样扩大；今天不知道它在哪里。'
+    note: '中心：OpenBible 的耶路撒冷点。我们划的半径，涵盖扩大后的城市。'
+  zh:
+    name: '耶路撒冷周边'
+    reason: '《洞悉圣经》“歌亚”：耶利米提到它和迦立，说耶路撒冷会怎样扩大；今天不知道它在哪里。'
+    note: '中心：OpenBible 的耶路撒冷点。我们划的半径，涵盖扩大后的城市。'
 summary: Lugar que Jer 31:39 nombra junto a la colina de Gareb al trazar la Jerusalén reconstruida y ampliada. No se sabe
   dónde estaba.
 reason: 'Perspicacia «Goá»; Jer 31:38, 39. Sin punto: Perspicacia desconoce su ubicación; la zona solo dice que estaba en
@@ -36,5 +46,23 @@ links:
 - title: 'Perspicacia: «Goá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Go%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“歌亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E4%BA%9A/'
+  zh:
+    title: '《洞悉圣经》“歌亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E4%BA%9A/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '歌亚'
+  summary: '耶利米在描绘重建和扩大的耶路撒冷时，与迦立山一起提到的地方（耶31:39）。不知道它在哪里。'
+  reason: '《洞悉圣经》“歌亚”；耶31:38、39。没有定位点：《洞悉圣经》不知道它的位置；这个区域只说明它在耶路撒冷周边。'
+  checked_on: '2026-11-25'
+  status: pending
+zh:
+  name: '歌亚'
+  summary: '耶利米在描绘重建和扩大的耶路撒冷时，与迦立山一起提到的地方（耶31:39）。不知道它在哪里。'
+  reason: '《洞悉圣经》“歌亚”；耶31:38、39。没有定位点：《洞悉圣经》不知道它的位置；这个区域只说明它在耶路撒冷周边。'
+  checked_on: '2026-11-25'
+  status: pending

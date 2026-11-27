@@ -3,9 +3,14 @@ id: anatot
 name: Anatot
 names:
 - name: Anatot
+  zh:
+    name: '亚拿突'
 - name: Ras el-Kharrubeh
   modern: true
   note: Sitio donde Perspicacia cree que estaba la ciudad levita, a unos 800 m de la aldea de Anata, que conserva el nombre.
+  zh:
+    name: '拉斯卡鲁贝'
+    note: '《洞悉圣经》认为利未城所在的遗址，距保有该名称的阿纳塔村约800米。'
 type: city
 lat: 31.80752
 lon: 35.25758
@@ -37,8 +42,20 @@ links:
 - title: 'Perspicacia: «Anatot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Anatot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚拿突”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%BF%E7%AA%81/'
 - title: Jeremías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/1/
   type: bible
+  zh:
+    title: '耶利米书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/1/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '亚拿突'
+  summary: '便雅悯境内的一座利未城，在耶路撒冷东北偏北约5公里。是先知耶利米的城，有人在那里威胁要杀他。'
+  reason: '《洞悉圣经》“亚拿突”，第3条：据信位于拉斯卡鲁贝，靠近阿纳塔村；耶1:1和11:21。OpenBible：仅取该点。'
+  checked_on: '2026-11-25'
+  status: pending

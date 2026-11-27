@@ -3,6 +3,8 @@ id: damaris
 name: Dámaris
 names:
 - name: Dámaris
+  zh:
+    name: '大马哩'
 date:
   from: 50
   to: 50
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 50 e.c.
+  zh:
+    text: '约公元50年'
 not_claimed:
 - 'Que fuera esposa de Dionisio: Perspicacia dice que nombrarlos juntos no basta para concluirlo.'
 summary: Mujer que oyó a Pablo en el Areópago de Atenas y se hizo creyente. Perspicacia cree que no era griega y
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Dámaris»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/D%C3%A1maris/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“大马哩”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E9%A9%AC%E5%93%A9/'
 - title: Hechos 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/17/
   type: bible
+  zh:
+    title: '使徒行传 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/17/'
 perspicacia: '1200001112'
 checked_on: '2026-09-29'
 status: verified
@@ -40,3 +50,13 @@ relations:
   reason: Está entre los que se unen a Pablo en Atenas (Hch 17:34).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '她在雅典归附保罗的人当中（徒17:34）。'
+zh:
+  name: '大马哩'
+  summary: '女子，在雅典的亚略巴古听保罗讲道，成了信徒。《洞悉圣经》认为她不是希腊人，也许是个知名人物。'
+  reason: '《洞悉圣经》“大马哩”；徒17:33、34。保罗在50年经过雅典，前往哥林多（研究3，第24段）。'
+  not_claimed:
+  - '她是丢尼修的妻子：《洞悉圣经》说，只把两人并列提到不足以这样断定。'
+  checked_on: '2026-11-25'
+  status: pending

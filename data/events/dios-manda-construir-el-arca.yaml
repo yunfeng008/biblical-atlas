@@ -2,6 +2,8 @@
 id: dios-manda-construir-el-arca
 title: Dios manda a Noé construir el arca
 date:
+  zh:
+    text: '公元前2420年至2410年之间（叙事时间：大洪水前约40或50年）'
   from: -2419
   to: -2409
   precision: range
@@ -35,8 +37,21 @@ links:
 - title: 'Perspicacia: «Arca»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arca/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“方舟”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%96%B9%E8%88%9F/'
 - title: Génesis 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/6/
   type: bible
+  zh:
+    title: '创世记 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/6/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '上帝吩咐挪亚造方舟'
+  summary: '上帝告诉挪亚这个义人，在一个暴力的世界里，他要带来洪水。他给出方舟的尺寸，长300肘、宽50肘、高30肘，吩咐他把家人和动物带进去。挪亚照做了。'
+  reason: '《洞悉圣经》“挪亚”第3段：他接到命令时，三个儿子都已结婚（创6:18），所以离公元前2370年的大洪水（研究3）也许还有40或50年。'
+  checked_on: '2026-11-25'
+  status: pending

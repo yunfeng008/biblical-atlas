@@ -3,6 +3,8 @@ id: moises
 name: Moisés
 names:
 - name: Moisés
+  zh:
+    name: 摩西
 date:
   from: -1592
   to: -1472
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1593-1473 a.e.c.
+  zh:
+    text: 公元前1593-1473年
 summary: Levita nacido en Egipto y criado en la corte del faraón. Pasó cuarenta años en Madián. Dios lo usó para sacar a
   Israel de Egipto y lo hizo mediador del pacto de la Ley. Murió en el monte Nebo.
 reason: 'Perspicacia «Moisés», párr. 2, 5, 6, 20 y 30: nace en 1593 y muere en 1473 a.e.c., a los 120 años. El cuadro del
@@ -149,9 +153,15 @@ links:
 - title: 'Perspicacia: «Moisés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mois%C3%A9s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“摩西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E8%A5%BF/
 - title: Éxodo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/2/
   type: bible
+  zh:
+    title: 出埃及记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/2/
 relations:
 - type: kin
   person: aaron
@@ -173,6 +183,8 @@ relations:
   reason: 'Perspicacia «Moisés», párr. 2: Aarón era tres años mayor que él (Éx 6:20).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“摩西”第2段：亚伦比他大三岁（出6:20）。
 - type: kin
   person: levi-hijo-de-jacob
   word: great_grandfather
@@ -183,6 +195,8 @@ relations:
   reason: 'Perspicacia «Moisés», párr. 2: su padre Amram era nieto de Leví a través de Cohat (Éx 6:16-20).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“摩西”第2段：他的父亲暗兰是利未经哥辖而出的孙子（出6:16-20）。
 - type: born_in
   place: egipto
   date:
@@ -193,6 +207,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1593 a.e.c.
+    zh:
+      text: 公元前1593年
   inferred: false
   sources:
   - it-moises
@@ -202,6 +218,8 @@ relations:
   reason: 'Perspicacia «Moisés», párr. 2: nació en Egipto en 1593 a.e.c.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“摩西”第2段：他生于公元前1593年的埃及。
 - type: lived_in
   place: madian
   date:
@@ -212,6 +230,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1553-c. 1514 a.e.c.
+    zh:
+      text: 公元前1553年–约公元前1514年
   inferred: false
   sources:
   - si-3
@@ -225,6 +245,8 @@ relations:
     años.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 研究3：他于公元前1553年逃往米甸，约公元前1514年看见荆棘；《洞悉圣经》“摩西”第6段：他在那里住了四十年。
 - type: died_in
   place: monte-nebo
   date:
@@ -235,6 +257,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1473 a.e.c.
+    zh:
+      text: 公元前1473年
   inferred: false
   sources:
   - it-moises
@@ -243,6 +267,8 @@ relations:
   reason: 'Perspicacia «Moisés», párr. 30: en 1473 a.e.c. subió al monte Nebo, vio la Tierra Prometida y murió (Dt 34:1-5).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“摩西”第30段：公元前1473年，他登上尼波山，望见应许之地，然后去世（申34:1-5）。
 - type: kin
   person: amram-hijo-de-cohat
   word: father
@@ -259,6 +285,8 @@ relations:
   reason: 'Éx 2:1, 2: hijo de un levita; Perspicacia «Moisés» y «Amram», núm. 1, lo nombran.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 出2:1、2：一位利未人的儿子；《洞悉圣经》“摩西”和“暗兰”第1条提到他。
 - type: kin
   person: jokebed
   word: mother
@@ -273,6 +301,8 @@ relations:
   reason: 'Éx 2:1, 2: lo dio a luz una hija de Leví; Perspicacia «Moisés» y «Jokébed» la nombran.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 出2:1、2：一位利未的女儿生了他；《洞悉圣经》“摩西”和“约基别”提到她。
 - type: lived_in
   place: egipto
   inferred: false
@@ -286,6 +316,8 @@ relations:
   reason: 'Éx 2:10, 11: se crió como hijo de la hija del faraón y vivió en Egipto hasta que huyó.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 出2:10、11：他被当作法老女儿的儿子抚养，在埃及生活，直到逃走。
 - type: kin
   person: zipora
   word: wife
@@ -300,6 +332,8 @@ relations:
   reason: 'Éx 2:21: Reuel lo casó con Ziporá, una de sus hijas.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出2:21：流珥把女儿西坡拉嫁给他。
 - type: kin
   person: jetro
   word: father_in_law
@@ -315,6 +349,8 @@ relations:
   reason: 'Éx 2:21: se casa con la hija de Reuel, que la nota de 2:18 identifica con Jetró.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出2:21：他娶了流珥的女儿，2:18的注释把流珥认作叶忒罗。
 - type: lived_in
   place: desierto-de-sinai
   date:
@@ -325,6 +361,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1513-1512 a.e.c.
+    zh:
+      text: 公元前1513-1512年
   inferred: false
   sources:
   - numeros-3
@@ -334,6 +372,8 @@ relations:
     1512 a.e.c. (el estudio 3 y Perspicacia «Sinaí»).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民3:14、38：他在西奈旷野、会幕东边扎营，以色列在那里住了将近一年，从公元前1513年到1512年（研究3和《洞悉圣经》“西奈”）。
 - type: lived_in
   place: llanuras-deserticas-de-moab
   inferred: false
@@ -346,6 +386,8 @@ relations:
     discursos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 申1:1、5：摩西在摩押地、约旦河边向以色列人讲话；《洞悉圣经》“摩押”把他最后的讲话放在那里。
 - type: holds_office
   office: leader
   inferred: false
@@ -356,6 +398,8 @@ relations:
     caudillo de la nación.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 他带领百姓，直到耶和华指定约书亚代替他作领袖（申31:2、3、14）。《洞悉圣经》“摩西”称他为民族的领袖。
 - type: holds_office
   office: prophet
   inferred: false
@@ -366,10 +410,21 @@ relations:
     profeta.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 申34:10说，以色列再没有兴起一位像他一样的先知；《洞悉圣经》“摩西”说，神立他为先知。
 perspicacia: '1200003118'
 history:
 - date: '2026-09-29'
   change: 'Grafía: la razón de su parentesco con Leví escribe Cohat, como Éx 6:16 en la TNM; Qohat es la grafía de Perspicacia.'
   source: exodo-6
+  zh:
+    change: 拼写：他与利未的亲属关系的理由写作“哥辖”，与新世界译本出6:16的写法一致；《洞悉圣经》的拼写是“哥辖”。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 摩西
+  reason: 《洞悉圣经》“摩西”第2、5、6、20、30段：生于公元前1593年，死于公元前1473年，享年120岁。研究3的表给出相同的年份。
+  summary: 生在埃及、在法老宫廷长大的利未人。他在米甸住了四十年。神用他把以色列带出埃及，立他为律法之约的中保。他死在尼波山。
+  checked_on: '2026-11-27'
+  status: pending

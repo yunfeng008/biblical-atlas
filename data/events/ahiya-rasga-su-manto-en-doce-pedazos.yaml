@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: al final del reinado de Salomón, ya construido el Montículo)'
+  zh:
+    text: '公元前1014年至998年之间（叙事时间：在所罗门统治末期，米罗已经建成）'
 narrative_order:
   series: 1-reyes
   order: 11026
@@ -36,8 +38,21 @@ links:
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: '列王纪上 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/11/'
 - title: 'Perspicacia: «Jeroboán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerobo%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶罗波安”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%BD%97%E6%B3%A2%E5%AE%89/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '亚希雅在耶罗波安面前把外袍撕成十二片'
+  summary: '耶罗波安是约瑟家工程的监工，从耶路撒冷出来。在田野里，亚希雅独自把新外袍撕成十二片，给他十片，应许他得十个支派，如果他顺从，就建立一个王朝。'
+  reason: '王上11:26–39；《洞悉圣经》“耶罗波安”第1条第2段和“亚希雅”第7条。米罗（11:27）在二十年的工程（9:10、24）之后建成，工程在公元前1014年结束（《洞悉圣经》“所罗门”）。田野没有提到名字。'
+  checked_on: '2026-11-25'
+  status: 'pending'

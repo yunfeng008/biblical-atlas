@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 34 e.c. (tiempo narrativo: después de Pentecostés y antes de la conversión de Saulo)'
+  zh:
+    text: '公元33至34年之间（叙事时间：五旬节之后、扫罗归信之前）'
 narrative_order:
   series: hechos
   order: 608
@@ -39,3 +41,12 @@ note: 'Las fuentes no dan año: el tramo sale del orden del relato entre dos suc
 search: discurso de Esteban
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '司提反被控，在公会面前自辩'
+  summary: '司提反行神迹，在辩论中胜过几个会堂的犹太人。有人用假见证把他带到公会面前，他在那里从亚伯拉罕讲起，回顾以色列的历史，谴责他的审判者。'
+  reason: '《洞悉圣经》“司提反”（第5、6段）、《为上帝的王国作彻底的见证》第6章和徒7:1的学习注释（它指出那位大祭司是谁）。'
+  search: '司提反的讲道'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '资料没有给出年份：这个时间段是按叙事顺序推定的，夹在研究3定过年份的两件事之间（33年五旬节和34年扫罗归信）。'

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 659 y 648 a.e.c. (tiempo narrativo: al principio del reinado de Josías, antes de sus reformas)'
+  zh:
+    text: '公元前659–648年之间（叙事时间：在约西亚作王之初，他的改革之前）'
 narrative_order:
   series: sofonias
   order: 1001
@@ -50,19 +52,40 @@ links:
 - title: Sofonías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Sofon%C3%ADas/1/
   type: bible
+  zh:
+    title: '西番雅书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%A5%BF%E7%95%AA%E9%9B%85%E4%B9%A6/1/'
 - title: Sofonías 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Sofon%C3%ADas/2/
   type: bible
+  zh:
+    title: '西番雅书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%A5%BF%E7%95%AA%E9%9B%85%E4%B9%A6/2/'
 - title: Sofonías 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Sofon%C3%ADas/3/
   type: bible
+  zh:
+    title: '西番雅书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%A5%BF%E7%95%AA%E9%9B%85%E4%B9%A6/3/'
 - title: 'Perspicacia: «Sofonías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sofon%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西番雅书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%95%AA%E9%9B%85%E4%B9%A6/'
 history:
 - date: '2026-09-29'
   change: La razón decía que no consta dónde habló; «Toda Escritura», libro 36, párr. 3, lo pone en Judá por el primer
     versículo.
   source: si-sofonias
+  zh:
+    change: '原因原来写没有记载他在哪里讲的；《圣经全部是受上帝感示的，都是有益的》第36卷第3段按第一节把他放在犹大。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '西番雅宣告耶和华的日子'
+  summary: '西番雅警告，耶和华的日子要临到拜偶像的犹大，以及非利士人、摩押、亚扪、古实和亚述。他请谦卑人寻求耶和华，应许要恢复谦卑的余民。'
+  reason: '《洞悉圣经》“西番雅书”和《圣经全部是受上帝感示的，都是有益的》第36卷：在犹大（第3段），在约西亚的日子，他从659年开始作王（附录A6-B），在他的改革之前。研究3和表格把这卷书的结束定在648年之前。'
+  checked_on: '2026-11-25'
+  status: pending

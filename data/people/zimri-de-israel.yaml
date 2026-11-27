@@ -3,6 +3,8 @@ id: zimri-de-israel
 name: Zimrí
 names:
 - name: Zimrí
+  zh:
+    name: 心利
 disambiguation: Quinto rey de Israel; no es el simeonita Zimrí de Números 25.
 date:
   from: -950
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 951 a.e.c.
+  zh:
+    text: 约公元前951年
 summary: 'Jefe de carros que mató a Elá y a la casa de Baasá. Reinó siete días: cuando el ejército hizo rey a Omrí y cercó
   Tirzá, quemó el palacio con él dentro.'
 reason: Perspicacia «Zimrí», núm. 3; 1Re 16:9-20.
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Zimrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zimr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“心利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BF%83%E5%88%A9/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 relations:
 - type: succeeds
   person: ela-de-israel
@@ -37,6 +47,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 他在杀了以拉后作了王（王上16:10）。
 - type: died_in
   place: tirza
   inferred: false
@@ -46,6 +58,8 @@ relations:
   reason: Murió en el palacio incendiado de Tirzá (1Re 16:18).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 他死在得撒着火的王宫里（王上16:18）。
 - type: tie
   person: ela-de-israel
   word: master
@@ -56,6 +70,8 @@ relations:
   reason: '1Re 16:9: Zimrí era siervo de Elá, jefe de la mitad de sus carros.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:9：心利是以拉的臣仆，统领以拉一半的战车。
 perspicacia: 1200004737#3
 checked_on: '2026-10-12'
 status: verified
@@ -63,3 +79,11 @@ distinct_from:
 - zimri-hijo-de-salu
 - zimri-hijo-de-zerah
 - zimri-hijo-de-jehoada
+
+zh:
+  disambiguation: 以色列的第五位王心利，不是民25章的西缅人心利。
+  name: 心利
+  reason: 《洞悉圣经》“心利”第3条；王上16:9-20。
+  summary: 战车长，杀了以拉和巴沙全家。他只统治了七天：军队拥立暗利为王，围困得撒，他放火烧了王宫，自己葬身火海。
+  checked_on: '2026-11-27'
+  status: pending

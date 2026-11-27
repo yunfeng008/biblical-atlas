@@ -11,6 +11,8 @@ date:
   text: Otoño de 32 e.c., después de la Fiesta de los Tabernáculos
   detail:
     season: autumn
+  zh:
+    text: '公元32年秋天，住棚节之后'
 places:
 - judea
 people:
@@ -36,23 +38,45 @@ history:
   change: 'El suceso se parte en dos escenas: aquí queda la conversación con el experto en la Ley (Lu 10:25-37); la visita
     a Marta y María pasa a en-casa-de-marta-y-maria.'
   source: lucas-10
+  zh:
+    change: '这件事拆成两个场景：这里留下与律法专家的对话（路10:25-37）；探望马大和马利亚归入 en-casa-de-marta-y-maria。'
 - date: '2026-09-29'
   change: 'Betania sale del suceso: el diálogo con el experto en la Ley no pasa allí; Betania queda en en-casa-de-marta-y-maria.'
   source: lucas-10
+  zh:
+    change: '伯大尼从这件事去掉：与律法专家的对话不是在那里发生的；伯大尼留在 en-casa-de-marta-y-maria。'
 - date: '2026-09-29'
   change: Marta y María salen de la escena de la parábola y pasan a en-casa-de-marta-y-maria.
   source: lucas-10
+  zh:
+    change: '马大和马利亚从比喻的场景中去掉，归入 en-casa-de-marta-y-maria。'
 - date: '2026-09-29'
   change: El pasaje se ciñe a la parábola; Lu 10:38-42 pasa al suceso nuevo.
   source: lucas-10
+  zh:
+    change: '经文段落只限于比喻；路10:38-42归入新立的事件。'
 - date: '2026-09-29'
   change: El resumen ya no cuenta la visita a Marta, que es un suceso aparte.
   source: lucas-10
+  zh:
+    change: '概述不再讲探望马大，那是另一件单独的事。'
 - date: '2026-09-29'
   change: La razón ya no habla de Betania, que pasa al suceso nuevo.
   source: lucas-10
+  zh:
+    change: '原因不再提伯大尼，伯大尼归入新立的事件。'
 - date: '2026-09-29'
   change: jy cap. 74 y Perspicacia «Betania» tratan la visita a Marta; pasan al suceso nuevo.
   source: lucas-10
+  zh:
+    change: '《耶稣》第74章和《洞悉圣经》“伯大尼”讲的是探望马大；归入新立的事件。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '律法专家问谁是他的邻人'
+  summary: '一位律法专家问怎样才能承受永生，谁是他的邻人。耶稣用好撒玛利亚人的比喻回答他：一个撒玛利亚人救助了在去耶利哥的路上被打劫的人。'
+  reason: '附录A7-E的表格给出了时间和地点（犹太，32年秋天）。同一行还包括探望马大，因为地点和人物变了，另立一件事。'
+  search: '好撒玛利亚人'
+  checked_on: '2026-11-25'
+  status: pending

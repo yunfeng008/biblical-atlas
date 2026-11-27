@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: después de 443 a.e.c. - 2 a.e.c.
+  zh:
+    text: '公元前443年之后–公元前2年'
 summary: Cuatro siglos sin libro bíblico. Grecia y después Roma dominan Judea, se empieza la traducción griega de la Septuaginta
   y el templo vuelve a dedicarse.
 reason: El cuadro del estudio 3 pone en este tramo la Septuaginta (c. 280), la nueva dedicación del templo (165) y el dominio
@@ -20,3 +22,11 @@ search: Septuaginta Grecia Roma Judea
 checked_on: '2026-09-28'
 status: verified
 note: 'El año frontera se repite a propósito: es el último de una época y el primero de la siguiente.'
+zh:
+  name: '从玛拉基到马太之间'
+  summary: '四百年没有圣经书卷写成。希腊后来罗马统治犹地，七十士译本（希腊文译本）开始翻译，圣殿重新献殿。'
+  reason: '研究3的图表把七十士译本（约公元前280年）、圣殿重新献殿（公元前165年）和罗马统治耶路撒冷（公元前63年）放在这段时间里。'
+  search: '七十士译本 希腊 罗马 犹地'
+  note: '分界年份是特意重复的：它既是上一个时期的最后一年，也是下一个时期的第一年。'
+  checked_on: '2026-11-27'
+  status: pending

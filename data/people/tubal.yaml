@@ -3,6 +3,8 @@ id: tubal
 name: Tubal
 names:
 - name: Tubal
+  zh:
+    name: 土八
 perspicacia: '1200004488'
 disambiguation: El hijo de Jafet; no el pueblo ni la tierra de Tubal que nombra Ezequiel.
 summary: Uno de los siete hijos de Jafet. Su nombre pasó a un pueblo del norte, casi siempre citado con Mesec, que Perspicacia
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Tubal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tubal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“杜巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9D%9C%E5%B7%B4/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: jafet
@@ -30,5 +38,15 @@ relations:
   reason: Gé 10:2 lo nombra entre los hijos de Jafet.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:2把他列在雅弗的儿子们当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 雅弗的儿子土八，不是结书提到的土八民族和土八地。
+  name: 土八
+  reason: 《洞悉圣经》“土八”第1和第2条；创10:2。
+  summary: 雅弗七个儿子之一。他的名字传给了一个北方的民族，几乎总是和米设一起提到，《洞悉圣经》把他们定位在小亚细亚东部。
+  checked_on: '2026-11-27'
+  status: pending

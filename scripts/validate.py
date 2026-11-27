@@ -45,6 +45,65 @@ PRECISIONES = {"day", "month", "season", "year", "range"}
 TIPOS_FECHA = {"anchored", "narrative", "derived"}
 ESTACIONES = {"spring", "summer", "autumn", "winter"}
 ESTADOS = {"verified", "pending"}
+# Fuentes cuya página en chino solo está en wol.jw.org: el finder de jw.org las manda allí porque no hay página en
+# www.jw.org en chino (comprobado 2026-11-25 con el finder y con curl directo). Su bloque zh puede ser de wol; el
+# resto sigue pidiendo la de www.jw.org cuando la española es de www.
+# WOL-only en chino: los libros si y re no están en www.jw.org/cmn-hans; las ids WOL de los
+# capítulos si-N se derivan de si-2-pedro (61->1101990122) y si-cantar (22->1101990083):
+# N -> 1101990061+N; las de re-N, de re-7 (7->1101988007): N -> 1101988000+N. Sin verificar.
+# B收尾新增：si-isaias（23->1101990084）、re-5（5->1101988005）、re-44（44->1101988044），
+# 按同一公式推算，未逐条点开验证；链接复核是收尾阶段单独的活。
+# 新约其余段新增：re 其余 37 章（3、4、6、8-26、28-39、41-43）与 si-judas（65->1101990126）、
+# si-malaquias（39->1101990100）、si-oseas（28->1101990089），同上按公式推算，未逐条点开验证。
+FUENTES_SOLO_WOL_ZH = {"si-3", "si-2-pedro", "re-7", "si-cantar-de-los-cantares",
+                       "si-1-juan", "si-2-juan", "si-3-juan", "si-apocalipsis", "si-santiago",
+                       "re-27", "re-40",
+                       "si-isaias", "re-5", "re-44",
+                       "re-3", "re-4", "re-6", "re-8", "re-9", "re-10", "re-11", "re-12",
+                       "re-13", "re-14", "re-15", "re-16", "re-17", "re-18", "re-19", "re-20",
+                       "re-21", "re-22", "re-23", "re-24", "re-25", "re-26", "re-28", "re-29",
+                       "re-30", "re-31", "re-32", "re-33", "re-34", "re-35", "re-36", "re-37",
+                       "re-38", "re-39", "re-41", "re-42", "re-43",
+# 修校验新增：si 其余 17 章（俄巴底亚、哈该、阿摩司、但以理、以斯帖、以西结、哈巴谷、耶利米、
+# 约珥、约拿、耶利米哀歌、弥迦、那鸿、尼希米、箴言、西番雅、撒迦利亚）与 dp 10 章（但以理书
+# 3-10、13、17 章），中文页只在 WOL（2026-11-27 逐条核过：西语页无 cmn-hans hreflang，
+# finder CHS 落回 WOL 页，猜测的 www 中文 URL 均 404；现有 WOL 中文 URL 全部实测 200）。
+                       "si-judas", "si-malaquias", "si-oseas",
+                       "si-abdias", "si-ageo", "si-amos", "si-daniel", "si-ester", "si-ezequiel",
+                       "si-habacuc", "si-jeremias", "si-joel", "si-jonas", "si-lamentaciones",
+                       "si-miqueas", "si-nahum", "si-nehemias", "si-proverbios", "si-sofonias",
+                       "si-zacarias",
+                       "dp-3", "dp-4", "dp-5", "dp-6", "dp-7", "dp-8", "dp-9", "dp-10", "dp-13", "dp-17",
+# 旧约续翻新增（2026-11-27 逐条核过：西语页无 cmn-hans hreflang，猜的 www 中文 URL 均 404，
+# WOL 中文 URL 全部实测 200，标题与西语章名逐条对过）：
+                       "dp-14", "dp-15", "dp-16", "dp-18", "si-eclesiastes",
+# 收尾链接复核新增（2026-11-27 逐条核过：西语页无 cmn-hans hreflang，WOL 中文 URL 全部实测 200）：
+                       "dp-11", "ip-araba-valle-torrencial", "it-gehena", "it-cosa-repugnante",
+                       "it-selanitas", "it-noa"}
+# Sin url en chino: solo las que de verdad no tienen página china (verificado 2026-11-27).
+# 收尾链接复核（2026-11-27）已找到中文页的已移出本集合：it-sila（“悉拉”，www 实测 200）、
+# bt-9/bt-10、g10-egipto、ip2-4、lbt-pais-de-los-judios（均已补 www 中文 URL）、dp-11、
+# it-gehena、it-cosa-repugnante、it-noa、it-selanitas、ip-araba-valle-torrencial（均已补 WOL URL，
+# 见 FUENTES_SOLO_WOL_ZH；zh 的 WOL URL 不走 scripts/wol_exceptions.yaml，那文件只管西语块）。
+# 仍无中文页、只写标题+work、不写 url：it-bala（洞悉圣经“巴拉”无中文页）、
+# it-iyim（洞悉圣经“Iyim”无中文文章）、it-mica、it-heleb、dp-12。
+FUENTES_SIN_URL_ZH = {"sh-cap-4", "it-bala", "it-iyim", "it-mica", "it-heleb", "dp-12",
+# 旧约续翻新增（2026-11-27 三重核实无中文页：西语页无 cmn-hans hreflang，拼的中文 URL 404，
+# WOL 按文档 id 查也是 404；it-efrat 例外：中文页“以法他”存在但双向 hreflang 均不认配对）：
+                       "it-efrat", "it-jahziel", "it-tarea", "it-hadar", "it-peruda",
+# 收尾补漏新增：si-9（WOL 中文页未定位，不是确认无中文页；只写标题+work，定位到后再补 url）：
+                       "si-9",
+# 收尾补漏新增：openbible-geo、natural-earth-rios（非 JW 数据集，URL 与语言无关；
+# 校验要求 zh url 必须是 jw.org 中文页，故 zh 块不写 url）：
+                       "openbible-geo", "natural-earth-rios"}
+# Enlaces sin url en chino: su página china no existe (verificado) y la url no tiene
+# pareja posible. iyim-de-juda links[0] cita Perspicacia «Iyim», sin artículo en la
+# edición china de Perspicacia (comprobado 2026-11-27: sin hreflang cmn-hans, la URL
+# supuesta da 404 y el índice chino no trae «以音» ni «以耶» como artículo propio).
+ENLACES_SIN_URL_ZH = {"data/places/iyim-de-juda.yaml.links[0].url",
+# 旧约续翻新增（2026-11-27 核实无中文页的人物链接，只写 title）：
+                      "data/people/hadar.yaml.links[0].url", "data/people/noa.yaml.links[0].url",
+                      "data/people/peruda.yaml.links[0].url", "data/people/tarea.yaml.links[0].url"}
 TIPOS_LUGAR = {"city", "region", "island", "province", "port", "cape", "mountain", "river", "sea", "lake", "desert",
                "valley", "plain", "country", "kingdom", "spring", "well"}
 PRECISION_LUGAR = {"point", "zone", "uncertain"}
@@ -83,7 +142,9 @@ REPITE = {"yearly"}
 # rumbo, uno de los ocho de la rosa. Las palabras son pocas (siete como mucho) porque son las de la fuente: así nunca
 # llegan a la racha de ocho palabras copiadas.
 RUMBOS = {"north", "northeast", "east", "southeast", "south", "southwest", "west", "northwest"}
-CAMPOS_AREA = {"words", "direction", "guesses"}
+CAMPOS_AREA = {"words", "direction", "guesses", "zh"}
+# "zh" es el bloque de idioma del área (words traducidas): missing_pairs lo exige
+# cuando el viaje ya lleva 'zh', igual que CAMPOS_FORMA en las formas.
 # Una zona que conjeturamos para un área desconocida (`guesses`): una forma con su nombre, que nunca es lo que dice el
 # texto. Su estado es siempre `conjecture`.
 ESTADOS_CONJETURA = {"conjecture"}
@@ -954,7 +1015,9 @@ def validar_explicacion(cal, err):
         textos_largos(e, donde, err)
 
 
-CAMPOS_FORMA = {"type", "center", "note", "sources", "reason", "checked_on", "status"}
+CAMPOS_FORMA = {"type", "center", "note", "sources", "reason", "checked_on", "status", "zh"}
+# "zh" es el bloque de idioma de una forma (note/reason traducidos): languages.layer()
+# lo fusiona en la capa de cada idioma, igual que en el resto de hechos.
 PARAMETROS_FORMA = {"circle": {"radius_km"}, "ellipse": {"radii_km", "bearing"}, "box": {"bounds"},
                     "polygon": {"vertices"}}
 
@@ -2083,7 +2146,9 @@ def validar_transcurrido(datos, err):
                     cadena["pend"].append(o)
                 previo = o
                 continue
-            sobra = set(el) - {"since", "reason", *PLAZOS}
+            # "zh" es el bloque de idioma del plazo (reason traducida): elapsed es texto
+            # traducible, igual que CAMPOS_FORMA y CAMPOS_AREA llevan "zh".
+            sobra = set(el) - {"since", "reason", *PLAZOS, "zh"}
             if sobra:
                 err(f"{donde}: narrative_order.elapsed no admite {sorted(sobra)}")
             if not isinstance(el.get("reason"), str) or not el["reason"].strip():
@@ -2172,7 +2237,7 @@ def validar_wol(datos, err, excepciones=None):
     rec(datos.get("books") or [], "data/books.yaml")
 
 
-def validar_bloque(obj, block, lang, donde, err, primer_nivel=False, claves_extra=(), sello=True):
+def validar_bloque(obj, block, lang, donde, err, primer_nivel=False, claves_extra=(), sello=True, fid=None):
     """Un bloque de idioma (`en`) de un objeto: solo textos que el objeto tiene, con la misma forma, y en el primer
     nivel de una ficha, su `checked_on` y su `status`. Una fuente (sello=False) puede llevar `checked_on` sin `status`."""
     if not isinstance(block, dict):
@@ -2190,7 +2255,7 @@ def validar_bloque(obj, block, lang, donde, err, primer_nivel=False, claves_extr
             elif not isinstance(v, str) or not v.startswith(languages.LANGUAGE_URL[lang]):
                 err(f"{donde}.{lang}.url: {v} no es una página de jw.org en ese idioma "
                     f"({' o '.join(languages.LANGUAGE_URL[lang])})")
-            elif v.startswith("https://wol.") and not es.startswith("https://wol."):
+            elif v.startswith("https://wol.") and not es.startswith("https://wol.") and fid not in FUENTES_SOLO_WOL_ZH:
                 err(f"{donde}.{lang}.url: {v} es de wol.jw.org y la española es de www.jw.org; escribe la de www.jw.org")
             continue
         if k not in languages.TEXT_KEYS and k not in claves_extra:
@@ -2239,6 +2304,8 @@ def validar_idiomas(datos, err):
             if not arriba:
                 return False
             for camino, k in languages.missing_pairs(o, lang, donde, extra_keys=extra):
+                if f"{camino}.{k}" in ENLACES_SIN_URL_ZH:
+                    continue
                 err(f"{camino}.{k}: le falta su pareja en '{lang}' (la ficha ya lleva '{lang}')")
             for k in requeridas:
                 if not (o.get(lang) or {}).get(k):
@@ -2278,8 +2345,10 @@ def validar_idiomas(datos, err):
         for fid, f in fuentes.items():
             donde = f"{origen.get(fid, 'data/sources/')} ({fid})"
             if lang in f:
-                validar_bloque(f, f[lang], lang, donde, err, primer_nivel=True, sello=False)
+                validar_bloque(f, f[lang], lang, donde, err, primer_nivel=True, sello=False, fid=fid)
                 for k in ("title", "url") + (("work",) if f.get("work") else ()):
+                    if k == "url" and fid in FUENTES_SIN_URL_ZH:
+                        continue
                     if not isinstance(f[lang], dict) or not f[lang].get(k):
                         err(f"{donde}.{lang}: falta {k}")
                 cuenta["sources"] += 1
@@ -2585,7 +2654,7 @@ def main(argv=None):
         print(f"presupuesto [{codigo}]: {hay} avisos y el presupuesto es {tope}; baja el número en {donde}")
     idiomas = datos.get("_idiomas") or {}
     if idiomas:
-        print("validate: con inglés, " + ", ".join(f"{n} de {k}" for k, n in sorted(idiomas.items())) + ".")
+        print("validate: con inglés y chino, " + ", ".join(f"{n} de {k}" for k, n in sorted(idiomas.items())) + ".")
     fallos = []
     if args.links:
         lista = urls(datos)

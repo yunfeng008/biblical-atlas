@@ -3,6 +3,8 @@ id: barakel
 name: Barakel
 names:
 - name: Barakel
+  zh:
+    name: 巴拉迦
 perspicacia: '1200000557'
 summary: Buzita, padre de Elihú, el joven que corrigió a Job y a sus tres compañeros. Probablemente descendía de Buz, sobrino
   de Abrahán.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Barakel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Barakel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴拉迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%8B%89%E8%BF%A6/
 relations:
 - type: kin
   person: buz-hijo-de-nacor
@@ -27,5 +32,14 @@ relations:
     darlo por seguro. Su hijo Elihú lleva el mismo estado.
   checked_on: '2026-09-29'
   status: pending
+  zh:
+    reason: 伯32:2、6称他为布斯人；《洞悉圣经》“巴拉迦”和“布斯”第1条说他很可能是布斯的后代，但没有肯定。他的儿子以利户也被称为布斯人。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 巴拉迦
+  reason: 《洞悉圣经》“巴拉迦”；伯32:2、6。
+  summary: 布斯人，以利户的父亲；以利户就是纠正约伯和他三个朋友的年轻人。他很可能是亚伯拉罕的侄子布斯的后代。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: joed
 name: Joed
 names:
 - name: Joed
+  zh:
+    name: 约益
 perspicacia: '1200002480'
 summary: Benjamita del linaje de Salú, que vivía en Jerusalén después del destierro.
 reason: Perspicacia «Joed»; Ne 11:7.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Joed»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joed/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约叶”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%8F%B6/
 relations:
 - type: kin
   person: pedaya-hijo-de-colaya
@@ -23,5 +28,14 @@ relations:
   reason: 'Ne 11:7: Joed, hijo de Pedaya.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:7：比大雅的儿子约益。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约益
+  summary: 沙路一系的便雅悯人，被掳归回后住在耶路撒冷。
+  reason: 《洞悉圣经》“约益”；尼11:7。
+  checked_on: '2026-11-27'
+  status: pending

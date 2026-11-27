@@ -2,6 +2,8 @@
 id: jacob-compra-un-campo-junto-a-siquem
 title: Jacob compra un campo junto a Siquem
 date:
+  zh:
+    text: '公元前1761年至1751年之间（叙事时间：雅各回到迦南之后、便雅悯出生之前）'
   from: -1760
   to: -1750
   precision: range
@@ -39,5 +41,15 @@ links:
 - title: Génesis 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/33/
   type: bible
+  zh:
+    title: '创世记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '雅各在示剑附近买了一块田'
+  summary: '雅各来到迦南的示剑，在城边安营，用一百块银子向哈抹的儿子们买了部分田地，在那里筑了一座坛。'
+  reason: '研究3：雅各在公元前1761年回到迦南。便雅悯在叙述中后来出生，他在雅各公元前1711年去世时是40到50岁（《洞悉圣经》“便雅悯”第1条），所以生于公元前1761年至1751年之间。'
+  checked_on: '2026-11-25'
+  status: pending

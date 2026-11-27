@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 o 32 e.c.
+  zh:
+    text: '公元31或32年'
 narrative_order:
   series: a7
   order: 44
@@ -40,5 +42,14 @@ history:
   change: 'El resumen añade lo que cuenta Mr 5:18-20: el hombre curado proclama por la Decápolis lo que Jesús hizo, y la Decápolis
     entra en lugares.'
   source: marcos-5
+  zh:
+    change: '概述加上可5:18-20记载的内容：得医治的人在低加坡里传扬耶稣为他做的事，低加坡列入地点。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '把鬼赶进猪群'
+  summary: '在东岸，耶稣使两个住在坟墓中间、非常凶暴的被鬼附的人得了自由。鬼进了猪群，猪群淹死在海里；当地人请他离开，得医治的人在低加坡传扬这事。'
+  reason: '附录A7-D第3行：加大拉地区。《洞悉圣经》“加大拉人”（第3-5段）解释了这个地区，以及为什么马可和路加只讲一个人。'
+  checked_on: '2026-11-25'
+  status: pending

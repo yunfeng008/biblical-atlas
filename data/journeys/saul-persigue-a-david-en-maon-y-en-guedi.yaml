@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+  zh:
+    text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于1078年）'
 companions: []
 summary: Los de Zif avisan a Saúl en Guibeá. Saúl baja tras David al desierto de Maón y casi lo alcanza, pero un ataque filisteo
   lo aparta. Después lo busca en En-Guedí, donde David le perdona la vida.
@@ -43,6 +45,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于1078年）'
   note: Los de Zif le dicen dónde se esconde David.
   reason: '1Sa 23:19: los de Zif suben a Guibeá, donde está Saúl. Fecha: la del suceso los-de-zif-delatan-a-david-ante-saul.'
   sources:
@@ -52,6 +56,9 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '西弗人告诉他大卫藏在哪里。'
+    reason: '撒上23:19：西弗人上到基比亚，扫罗在那里。日期：“西弗人向扫罗告密大卫”事件的日期。'
 - order: 2
   place: zif
   reference: 1Sa 23:24, 25
@@ -63,6 +70,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于1078年）'
   note: Los de Zif se le adelantan y él llega después.
   reason: '1Sa 23:24, 25: los de Zif van por delante a su ciudad y Saúl llega detrás en busca de David. Perspicacia «Zif»,
     núm. 3. Fecha: la del suceso los-de-zif-delatan-a-david-ante-saul.'
@@ -73,6 +82,9 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '西弗人先他一步到了他们的城，他随后才到。'
+    reason: '撒上23:24、25：西弗人先去他们的城，扫罗随后去找大卫。《洞悉圣经》“西弗”条第3条。日期：“西弗人向扫罗告密大卫”事件的日期。'
 - order: 3
   place: maon
   reference: 1Sa 23:25, 26
@@ -84,6 +96,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于1078年）'
   note: Lo persigue por el desierto de Maón.
   reason: '1Sa 23:25, 26: Saúl va tras David por el desierto de Maón. Fecha: la del suceso saul-persigue-a-david-en-el-desierto-de-maon.'
   sources:
@@ -93,6 +107,9 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在玛云旷野追赶大卫。'
+    reason: '撒上23:25、26：扫罗在玛云旷野追赶大卫。日期：“扫罗在玛云旷野追赶大卫”事件的日期。'
 - order: 4
   place: penasco-de-las-divisiones
   reference: 1Sa 23:26-28
@@ -104,6 +121,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于1078年）'
   note: Un mensajero le avisa de un ataque filisteo y deja de perseguirlo.
   reason: '1Sa 23:26-28: al otro lado del monte casi atrapa a David; por eso el sitio se llamó Peñasco de las Divisiones.
     Fecha: la del suceso saul-persigue-a-david-en-el-desierto-de-maon.'
@@ -114,6 +133,9 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '一个使者告诉他非利士人来攻打，他就停止追赶。'
+    reason: '撒上23:26-28：他在山的另一边几乎抓住大卫；那地方因此叫分开磐石。日期：“扫罗在玛云旷野追赶大卫”事件的日期。'
 - order: 5
   place: en-guedi
   reference: 1Sa 24:1-22
@@ -125,6 +147,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, antes de la muerte del rey)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，王去世之前）'
   note: Antes lucha contra los filisteos en un sitio que el texto no nombra. En la cueva, David le corta el borde de la túnica.
   reason: '1Sa 24:1, 2: de regreso de la lucha contra los filisteos, Saúl busca a David en En-Guedí con 3.000 hombres. Fecha:
     la del suceso david-perdona-la-vida-a-saul-en-en-guedi.'
@@ -136,6 +160,9 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他先在没有点名的地方和非利士人打仗。在洞里，大卫割下他外袍的一角。'
+    reason: '撒上24:1、2：他打完非利士人回来，带着3000人去隐·基底找大卫。日期：“大卫在隐·基底饶扫罗一命”事件的日期。'
 - order: 6
   place: guibea-de-benjamin
   reference: 1Sa 24:22
@@ -147,6 +174,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, antes de la muerte del rey)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，王去世之前）'
   note: El texto dice que se fue a su casa.
   reason: '1Sa 24:22 dice que Saúl se fue a su casa, y su casa estaba en Guibeá (1Sa 15:34; 23:19). Es deducción nuestra.
     Fecha: la del suceso saul-reconoce-que-david-sera-rey.'
@@ -157,4 +186,13 @@ stops:
   - si-3
   - it-jonatan
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '经文说他去自己的家了。'
+    reason: '撒上24:22说扫罗去自己的家，家在基比亚（撒上15:34；23:19）。这是我们的推断。日期：“扫罗承认大卫将作王”事件的日期。'
+zh:
+  name: '扫罗在玛云和隐·基底追赶大卫'
+  summary: '西弗人在基比亚向扫罗告密。扫罗下到玛云旷野追赶大卫，几乎抓住他，却被非利士人的进攻岔开。后来他在隐·基底找大卫，大卫在洞里饶他一命。'
+  reason: '撒上23:19-28和24:1-22按次序给出路线；《洞悉圣经》“扫罗”条第14段做了总结。西弗、玛云和隐·基底诸事件的日期。'
+  checked_on: '2026-11-27'
   status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 36 y 44 e.c. (tiempo narrativo: después de Cornelio y antes de la profecía de Ágabo)'
+  zh:
+    text: '公元36年至44年之间（叙事时间：哥尼流之后、亚迦布预言之前）'
 narrative_order:
   series: hechos
   order: 1119
@@ -31,3 +33,12 @@ note: Sin año en las fuentes; el tramo sale del orden del relato entre dos suce
 search: Antioquía Bernabé
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '好消息传到安提阿的希腊人那里'
+  summary: '那些分散的人到了腓尼基、塞浦路斯和安提阿。有些从塞浦路斯和古利奈来的人也向说希腊语的人传道，许多人信了。耶路撒冷派巴拿巴去那里。'
+  reason: '《为上帝的王国作彻底的见证》第9章（第19、20段）和徒11:20的学习注释。'
+  search: '安提阿 巴拿巴'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '资料没有给出年份；这段是按叙事次序排在两个已定年份的事件之间的。'

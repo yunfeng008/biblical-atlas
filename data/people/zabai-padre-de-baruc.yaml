@@ -3,6 +3,8 @@ id: zabai-padre-de-baruc
 name: Zabái
 names:
 - name: Zabái
+  zh:
+    name: 撒拜
 perspicacia: null
 summary: Padre del Baruc que reparó con empeño un tramo de la muralla de Jerusalén (Ne 3:20). Perspicacia ve probable que
   sea el Zabái de los hijos de Bebái que despidió a su esposa extranjera.
@@ -14,6 +16,16 @@ links:
 - title: 'Perspicacia: «Zabai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zabai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“萨拜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%90%A8%E6%8B%9C/
 relations: []
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 撒拜
+  reason: 尼3:20；《洞悉圣经》“撒拜”。
+  summary: 巴录的父亲，巴录热心修了一段耶路撒冷的城墙（尼3:20）。《洞悉圣经》认为他很可能就是比拜子孙中打发走外邦妻子的那个撒拜。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. principios de 2 a.e.c.
+  zh:
+    text: '约公元前2年初'
 companions: []
 summary: Poco después de la visita de Gabriel, María deja Nazaret con prisa, sube a una ciudad de Judá, en la región montañosa,
   pasa unos tres meses con Elisabet y regresa a su casa.
@@ -36,6 +38,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. principios de 2 a.e.c.
+    zh:
+      text: '约公元前2年初'
   note: Sale después del anuncio del ángel.
   reason: Lu 1:26 pone el anuncio en Nazaret, y el 39 dice que María se pone en camino poco después. Fecha del suceso anuncio-a-maria.
   sources:
@@ -43,6 +47,9 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '天使报喜之后她出发。'
+    reason: '路1:26把报喜定在拿撒勒，第39节说马利亚不久就动身上路。日期见“向马利亚报喜”事件。'
 - order: 2
   place: judea
   reference: Lu 1:39-56
@@ -54,6 +61,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. principios de 2 a.e.c.
+    zh:
+      text: '约公元前2年初'
   note: Una ciudad de Judá sin nombre. La nota de Lu 1:39 calcula tres o cuatro días de camino.
   reason: 'Lu 1:39, 40: entra en casa de Zacarías, en la región montañosa de Judá. Mismo lugar y misma fecha que el suceso
     maria-visita-a-elisabet.'
@@ -62,6 +71,9 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '犹大的一座没有名字的城。路1:39的注释算出要走三四天。'
+    reason: '路1:39、40：她进了撒迦利亚的家，在犹大的山区。地点和日期与“马利亚拜访以利沙伯”事件相同。'
 - order: 3
   place: nazaret
   reference: Lu 1:56
@@ -73,6 +85,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. principios de 2 a.e.c.
+    zh:
+      text: '约公元前2年初'
   note: Unos tres meses después.
   reason: Lu 1:56 dice que vuelve a su casa, que Lu 1:26, 27 sitúa en Nazaret. Fecha del suceso maria-visita-a-elisabet.
   sources:
@@ -80,3 +94,12 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '约三个月后。'
+    reason: '路1:56说她回自己的家，路1:26、27把她的家定在拿撒勒。日期见“马利亚拜访以利沙伯”事件。'
+zh:
+  name: '马利亚拜访以利沙伯'
+  summary: '加百列来访后不久，马利亚急忙离开拿撒勒，上犹大山区的一座城，在以利沙伯那里住了约三个月，才回家去。'
+  reason: '路1:26、39、40和56给出出发、到达和返回。日期见“向马利亚报喜”和“马利亚拜访以利沙伯”事件，依据表A7-A。'
+  checked_on: '2026-11-25'
+  status: pending

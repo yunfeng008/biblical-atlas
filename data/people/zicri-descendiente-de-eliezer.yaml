@@ -3,6 +3,8 @@ id: zicri-descendiente-de-eliezer
 name: Zicrí
 names:
 - name: Zicrí
+  zh:
+    name: 细基利
 perspicacia: 1200004728#6
 disambiguation: El levita de la línea de Eliezer (1Cr 26:25); no Zicrí hijo de Izhar ni el padre del rubenita Eliezer (Perspicacia
   «Zicrí»).
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Zicrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zicr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“齐基利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BD%90%E5%9F%BA%E5%88%A9/
 relations:
 - type: kin
   person: joram-descendiente-de-eliezer
@@ -26,6 +31,8 @@ relations:
   reason: 1Cr 26:25 lo da como hijo de Joram; Perspicacia «Zicrí», núm. 6, lo pone en la línea de Eliezer.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:25说他是约兰的儿子；《洞悉圣经》“细基利”第6条把他列在以利以谢一系。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -40,3 +47,11 @@ distinct_from:
 - zicri-padre-de-elisafat
 - zicri-padre-de-joel
 - zicri-de-la-casa-de-abias
+
+zh:
+  disambiguation: 以利以谢一系的利未人细基利（代上26:25），不是以斯哈的儿子细基利，也不是流便人以利以谢的父亲细基利（《洞悉圣经》“细基利”）。
+  name: 细基利
+  reason: 《洞悉圣经》“细基利”第6条；代上26:25。
+  summary: 摩西经以利以谢传下来的利未后代。他是示罗密的父亲或先祖，示罗密看管分别为圣之物的宝库。
+  checked_on: '2026-11-27'
+  status: pending

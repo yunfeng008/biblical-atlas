@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 940 y 920 a.e.c. (tiempo narrativo: durante el reinado de Acab)'
+  zh:
+    text: '公元前940至920年间（叙事时间：亚哈在位期间）'
 narrative_order:
   series: 1-reyes
   order: 17002
@@ -33,5 +35,15 @@ links:
 - title: 1 Reyes 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/18/
   type: bible
+  zh:
+    title: '列王纪上 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/18/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '耶洗别杀害耶和华的先知，俄巴底亚藏起一百人'
+  summary: '耶洗别下令杀害耶和华的先知。亚哈的管家俄巴底亚把其中一百人藏在两个洞里，每洞五十人，给他们送饼和水。'
+  reason: '王上18:4、13把它记为已经发生的事；《洞悉圣经》“耶洗别”第1条第3段把它和以利亚逃走（17:2、3）连在一起，那是在他宣布旱灾之后：所以这样排序。没有点名地点：出席者为空。亚哈在位期间（附录A6-A）。'
+  checked_on: '2026-11-25'
+  status: pending

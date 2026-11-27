@@ -3,6 +3,8 @@ id: efa-concubina-de-caleb
 name: Efá
 names:
 - name: Efá
+  zh:
+    name: 以法
 perspicacia: 1200001382#2
 summary: Concubina de Caleb, el nieto de Pérez, en Judá. Le dio a Harán y a Mozá. Perspicacia ve posible que Gazez fuera nieto
   suyo y no hijo.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Efá, II»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ef%C3%A1-II/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以法”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%B3%95/
 relations: []
 disambiguation: Efá, concubina de Caleb; no Efá hijo de Madián ni Efá hijo de Jahdái.
 distinct_from:
@@ -21,3 +26,11 @@ distinct_from:
 - efa-hijo-de-jahdai
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 迦勒的妾以法；不是米甸的儿子以法，也不是雅代的儿子以法。
+  name: 以法
+  reason: 《洞悉圣经》“以法二”第2条；代上2:46。
+  summary: 犹大法勒斯的孙子迦勒的妾。她给他生了哈兰和摩萨。《洞悉圣经》认为迦薛也许是他的孙子，不是儿子。
+  checked_on: '2026-11-27'
+  status: pending

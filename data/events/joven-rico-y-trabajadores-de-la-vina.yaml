@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Principios de 33 e.c., antes de la llegada a Betania
+  zh:
+    text: '公元33年初，来到伯大尼之前'
 places:
 - perea
 people:
@@ -40,3 +42,11 @@ narrative_order:
 search: El joven rico
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '少年财主；葡萄园工人的比喻'
+  summary: '一个少年财主不肯变卖财产跟从耶稣。耶稣讲到财富的危险，又讲了葡萄园工人的比喻：工人们得到的工钱都一样。'
+  reason: '附录A7-F的表格给出了时间和地点。《耶稣》第96、97章。年份：《洞悉圣经》“拉撒路”（第7段）把拉撒路复活定在33年初，附录A7-G把来到伯大尼定在33年尼散月8日。'
+  search: '少年财主'
+  checked_on: '2026-11-25'
+  status: pending

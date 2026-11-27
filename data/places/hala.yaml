@@ -3,8 +3,13 @@ id: hala
 name: Halá
 names:
 - name: Halá
+  zh:
+    name: '哈腊'
 - name: Halah
   note: Grafía de Perspicacia.
+  zh:
+    name: '哈腊'
+    note: '《洞悉圣经》的拼法。'
 type: region
 lat: null
 lon: null
@@ -25,6 +30,10 @@ candidates:
   reason: 'Perspicacia «Halah»: lugar adonde los reyes asirios llevaron a los israelitas; aún se desconoce dónde estaba.'
   note: Centro nuestro en el punto de Asiria de OpenBible. Radio nuestro.
   coord_source: calculation
+  zh:
+    name: '在亚述'
+    reason: '《洞悉圣经》“哈腊”：亚述王把以色列人带到的地方；今天还不知道它在哪里。'
+    note: '我们以 OpenBible 的亚述点为中心。我们划的半径。'
 coord_note: 'Sin punto: Perspicacia dice que no se sabe dónde estaba y solo recoge que hay quien la une a la Hallahu de los
   textos acadios.'
 summary: Lugar de Asiria adonde los reyes asirios llevaron a israelitas desterrados. No se conoce su emplazamiento.
@@ -39,6 +48,9 @@ links:
 - title: 'Perspicacia: «Halah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Halah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈腊”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%85%8A/'
 checked_on: '2026-10-12'
 status: verified
 history:
@@ -46,3 +58,12 @@ history:
   change: 'Pierde el punto de OpenBible (36.43173, 43.19459): jw.org dice que no se sabe dónde estaba y no nombra ese sitio.
     Queda como candidato lo que sí dice jw.org.'
   source: it-halah
+  zh:
+    change: '去掉 OpenBible 的点（36.43173, 43.19459）：jw.org 说不知道它在哪里，也没有提到那个地点。只保留 jw.org 说的候选地点。'
+zh:
+  name: '哈腊'
+  summary: '亚述的一处地方，亚述王把被掳的以色列人带到那里。不知道它的位置。'
+  reason: '《洞悉圣经》“哈腊”；王下17:6和18:11。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '没有点：《洞悉圣经》说不知道它在哪里，只提到有人把它和亚述文献里的哈拉胡连起来。'
+  checked_on: '2026-11-25'
+  status: pending

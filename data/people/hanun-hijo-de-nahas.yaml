@@ -3,6 +3,8 @@ id: hanun-hijo-de-nahas
 name: Hanún
 names:
 - name: Hanún
+  zh:
+    name: 哈嫩
 perspicacia: 1200001866#1
 disambiguation: El rey de Ammón (Perspicacia, núm. 1); no los dos Hanún que repararon el muro de Jerusalén con Nehemías.
 summary: Rey de Ammón, hijo y sucesor de Nahás. Creyó a sus príncipes que los consoladores de David eran espías, los humilló
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Hanún»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Han%C3%BAn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈嫩”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%AB%A9/
 - title: 2 Samuel 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/10/
   type: bible
+  zh:
+    title: 撒母耳记下 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/10/
 relations:
 - type: kin
   person: nahas-rey-de-ammon
@@ -31,6 +39,8 @@ relations:
   reason: '2Sa 10:1, 2: Hanún hijo de Nahás sucede a su padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下10:1、2：哈嫩是拿辖的儿子，继承了父亲的王位。
 - type: succeeds
   person: nahas-rey-de-ammon
   office: king
@@ -42,6 +52,8 @@ relations:
   reason: '2Sa 10:1: muere el rey de los ammonitas y su hijo Hanún reina en su lugar.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下10:1：亚扪王死了，他的儿子哈嫩接替他作王。
 - type: lived_in
   place: ammon
   inferred: false
@@ -52,6 +64,8 @@ relations:
   reason: '2Sa 10:1-3: rey de los ammonitas y señor de sus príncipes.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下10:1-3：亚扪人的王和他们首领的主人。
 - type: tie
   person: david
   word: enemy
@@ -63,8 +77,18 @@ relations:
   reason: '2Sa 10:4-6: humilla a los enviados de David y, al ver que se ha ganado su odio, contrata sirios contra él.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下10:4-6：他羞辱大卫的使者，看到自己已经招致大卫的仇恨，就雇佣亚兰人来攻打他。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - hanun-de-la-puerta-del-valle
 - hanun-hijo-de-zalaf
+
+zh:
+  disambiguation: 亚扪王（《洞悉圣经》第1条）；不是和尼希米一起修耶路撒冷城墙的那两个哈嫩。
+  name: 哈嫩
+  reason: 《洞悉圣经》“哈嫩”第1条；撒下10:1-14。
+  summary: 亚扪王，拿辖的儿子和继承人。他听信自己的首领，以为大卫派来的安慰者是探子，于是羞辱他们，又雇佣亚兰人为他攻打以色列，结果全都被打败。
+  checked_on: '2026-11-27'
+  status: pending

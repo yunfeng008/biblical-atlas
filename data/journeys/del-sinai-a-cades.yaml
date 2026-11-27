@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1512 a.e.c. (desde el 20 de iyar)
+  zh:
+    text: '公元前1512年（从以雅月20日起）'
 companions:
 - aaron
 - miriam-hermana-de-moises
@@ -47,6 +49,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 20 de ziv (iyar) de 1512 a.e.c.
+    zh:
+      text: '公元前1512年西弗月（以雅月）20日'
     detail:
       month: iyar
       day: 20
@@ -58,6 +62,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '云彩从会幕上升起，各支派按定好的次序出发。'
+    reason: '民10:11、12：第二年第二个月20日，云彩移动，百姓离开西奈旷野。日期见“以色列人离开西奈旷野”事件。'
 - order: 2
   place: tabera
   reference: Nú 10:33–11:3; Dt 9:22
@@ -69,6 +76,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: '公元前1512年'
   note: Tras tres días de marcha, un fuego de Jehová alcanza las afueras del campamento. La lista de Nú 33 no la nombra.
   reason: Nú 10:33 cuenta tres días de camino desde la montaña, y Nú 11:3 da nombre a Taberá. Fecha del suceso «Un fuego de
     Jehová arde en Taberá».
@@ -80,6 +89,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '走了三天后，耶和华的火烧到营的边缘。民33的名单没有提到它。'
+    reason: '民10:33说他们从山出发走了三天，民11:3给塔备拉起名。日期见“耶和华的火在塔备拉燃烧”事件。'
 - order: 3
   place: quibrot-hataava
   reference: Nú 11:4-34; Nú 33:16
@@ -91,6 +103,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: '公元前1512年'
   note: Piden carne; llegan codornices y una plaga. Jehová da de su espíritu a setenta ancianos.
   reason: Nú 11:34 pone nombre al lugar tras la plaga, y Nú 33:16 lo da como primera etapa desde el Sinaí. Fecha del suceso
     «Codornices y plaga en Quibrot-Hataavá».
@@ -101,6 +115,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们要肉吃；鹌鹑来了，瘟疫也来了。耶和华把他的灵赐给七十个长老。'
+    reason: '民11:34在瘟疫后给这地方起名，民33:16把它列为离开西奈后的第一站。日期见“基博罗哈他瓦的鹌鹑和瘟疫”事件。'
 - order: 4
   place: hazerot
   reference: Nú 11:35–12:15; Nú 33:17
@@ -112,6 +129,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: '公元前1512年'
   note: Míriam y Aarón hablan contra Moisés; Míriam pasa siete días fuera del campamento.
   reason: Nú 11:35 y 33:17 llevan al pueblo de Quibrot-Hataavá a Hazerot, y allí esperan hasta que Míriam vuelve (12:15).
     Fecha del suceso «Israel acampa en Hazerot».
@@ -123,6 +142,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '米利暗和亚伦说摩西的坏话；米利暗在营外待了七天。'
+    reason: '民11:35和33:17说百姓从基博罗哈他瓦来到哈洗录，他们在那里等到米利暗回来（12:15）。日期见“以色列人在哈洗录安营”事件。'
 - order: 5
   place: desierto-de-paran
   reference: Nú 12:16
@@ -134,6 +156,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: '公元前1512年'
   note: null
   reason: 'Nú 12:16: dejan Hazerot y acampan en el desierto de Parán. Fecha del suceso «Israel deja Hazerot y acampa en el
     desierto de Parán».'
@@ -143,6 +167,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '民12:16：他们离开哈洗录，在巴兰旷野安营。日期见“以色列人离开哈洗录，在巴兰旷野安营”事件。'
 - order: 6
   place: cades
   reference: Nú 13:1–14:45; Dt 1:19-46
@@ -154,6 +180,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: '公元前1512年'
   note: Salen los doce espías. Tras su informe, Jehová condena al pueblo a 40 años de desierto; los que suben sin permiso
     son derrotados hasta Hormá.
   reason: Nú 13:26 pone el campamento en Cadés, en Parán, y Dt 1:19 lo llama Cadés-Barnea. Sucesos  «Moisés envía a los doce
@@ -166,3 +194,12 @@ stops:
   - it-espias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '十二个探子出发。探子报告后，耶和华罚百姓在旷野四十年；那些未经许可上山的人被打败，一直追到何珥玛。'
+    reason: '民13:26说营地在巴兰的加低斯，申1:19称它为加低斯巴尼亚。事件见“摩西派十二个探子去迦南”和“耶和华罚以色列人在旷野四十年”。'
+zh:
+  name: '从西奈到加低斯'
+  summary: '来到西奈将近一年后，云彩升起，以色列人启程。他们经过塔备拉、基博罗哈他瓦和哈洗录，穿过巴兰旷野，来到加低斯，探子就是从那里出发的。'
+  reason: '民数记10至14章按次序记载各站，民33:16-18又以名单形式重复。研究3把这次行程定在公元前1512年，民10:11给出出发的日子。'
+  checked_on: '2026-11-25'
+  status: pending

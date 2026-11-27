@@ -3,6 +3,8 @@ id: mibhar
 name: Mibhar
 names:
 - name: Mibhar
+  zh:
+    name: 米哈
 perspicacia: '1200003028'
 summary: Hijo de Hagrí y guerrero poderoso de David. Hay quien cree que el nombre nace de una mala lectura de «Baní el gadita»;
   Perspicacia lo trata como hipótesis.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mibhar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mibhar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“弥伯哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BC%A5%E4%BC%AF%E5%93%88/
 relations:
 - type: kin
   person: hagri
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 11:38: Mibhar hijo de Hagrí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:38：哈基利的儿子米哈。
 - type: tie
   person: david
   word: master
@@ -33,5 +40,14 @@ relations:
   reason: '1Cr 11:38: figura entre los valientes de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:38：他列在大卫的勇士之中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 米哈
+  reason: 《洞悉圣经》“米哈”；代上11:38。
+  summary: 哈基利的儿子，大卫的勇士。有人认为这个名字源于对“迦得人巴尼”的误读；《洞悉圣经》把这当作一种假设。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,11 +9,15 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+  zh:
+    text: '约公元前1450年至约公元前1400年之间（叙事时间：约书亚死后不久，非尼哈仍任大祭司）'
 narrative_order:
   series: jueces-apendice
   order: 20001
   elapsed:
     reason: 'Jue 20:1: a raíz de los pedazos todo Israel sale y se reúne. El texto no dice cuánto tardan.'
+    zh:
+      reason: '士20:1：看到那些碎块，全以色列人都出来聚集。经文没有说用了多长时间。'
 places:
 - mizpa-de-benjamin
 people: []
@@ -37,13 +41,28 @@ links:
 - title: Jueces 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/20/
   type: bible
+  zh:
+    title: '士师记 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/20/'
 - title: Jueces 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/21/
   type: bible
+  zh:
+    title: '士师记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/21/'
 history:
 - date: '2026-09-29'
   change: 'Pasa de la serie jueces a jueces-apendice. Perspicacia «Jueces, Libro de», «Orden del libro», pone los capítulos
     19 a 21 poco después de morir Josué, aparte de los jueces; en su serie adelantaban Jue 1:8-11:3.'
   source: it-jueces
+  zh:
+    change: '从士师系列改到士师记附录系列。《洞悉圣经》“士师记”（“本书的次序”一节）说，第19至21章发生在约书亚死后不久，不属于士师的事迹；在原系列里，这些事排在士1:8-11:3之前。'
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: '以色列人在米斯巴聚集，攻打基比亚'
+  summary: '各支派从但到别是巴，从基列聚集在米斯巴，有四十万士兵。听了利未人的话，他们决定攻打基比亚，并发誓不把女儿嫁给便雅悯人。'
+  reason: '士20:1-11和士21:1、5的誓言；《洞悉圣经》“米斯巴”第3条。日期：《洞悉圣经》“士师记”（“本书的次序”一节）：约书亚死后不久（约公元前1450年）；最后是一代人的时间：非尼哈仍任大祭司（《洞悉圣经》“非尼哈”）。'
+  checked_on: '2026-11-25'
+  status: pending

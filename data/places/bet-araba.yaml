@@ -3,6 +3,8 @@ id: bet-araba
 name: Bet-Arabá
 names:
 - name: Bet-Arabá
+  zh:
+    name: '伯亚拉巴'
 type: city
 lat: 31.845782
 lon: 35.501718
@@ -26,8 +28,21 @@ links:
 - title: 'Perspicacia: «Bet-arabá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-arab%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯亚拉巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E4%BA%9A%E6%8B%89%E5%B7%B4/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '伯亚拉巴'
+  summary: '旷野中的一座城，位于死海北端，标记犹大与便雅悯的边界。列于犹大诸城，后列于便雅悯诸城，可能作为飞地。'
+  reason: '《洞悉圣经》“伯亚拉巴”；书15:6、61；18:21、22。其名仍见于耶利哥东南偏东约6公里的一处水泉。OpenBible：仅取这些点。'
+  coord_note: '隐加拉巴，OpenBible第一个认定：据《洞悉圣经》，那里留有名称痕迹。'
+  checked_on: '2026-11-25'
+  status: pending

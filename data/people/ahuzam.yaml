@@ -3,6 +3,8 @@ id: ahuzam
 name: Ahuzam
 names:
 - name: Ahuzam
+  zh:
+    name: 亚户散
 perspicacia: '1200000175'
 summary: Judaíta, el primero de los hijos que Naará le dio a Asjur.
 reason: Perspicacia «Ahuzam»; 1Cr 4:6.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Ahuzam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahuzam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚户撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%88%B7%E6%92%92/
 relations:
 - type: kin
   person: asjur
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 4:6: hijo de Asjur.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:6：亚施户的儿子。
 - type: kin
   person: naara
   word: mother
@@ -34,5 +41,14 @@ relations:
   reason: '1Cr 4:6: uno de los hijos de Naará.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:6：拿拉的儿子之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚户散
+  reason: 《洞悉圣经》“亚户散”；代上4:6。
+  summary: 犹大人，是拿拉给亚施户生的儿子中的长子。
+  checked_on: '2026-11-27'
+  status: pending

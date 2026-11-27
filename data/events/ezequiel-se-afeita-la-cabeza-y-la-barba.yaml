@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: 'entre 613 y 612 a.e.c. (tiempo narrativo: al acabar los días del asedio representado y antes de la visión del año
     sexto)'
+  zh:
+    text: '公元前613至612年间（叙事时间：象征围城的日子结束时、第六年的异象之前）'
 narrative_order:
   series: ezequiel
   order: 5001
@@ -38,5 +40,15 @@ links:
 - title: Ezequiel 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/5/
   type: bible
+  zh:
+    title: '以西结书 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/5/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '以西结剃光头和胡子，分开头发，作为攻击耶路撒冷的记号'
+  summary: '以西结用一把刀当作剃刀，剃了头和胡子，称了头发，分成三份：一份烧掉，一份用刀砍碎，一份撒向风中。又把几根头发藏在衣服里。'
+  reason: '结5:2：在象征围城的日子结束时。他是按《全部圣经都是受上帝感示而有益的》（第26册第11段）和《纯粹的崇拜》（第6章）做的。在公元前613年（研究3）到公元前612年第六年的异象那年之间（《守望台》，2007年）。'
+  checked_on: '2026-11-25'
+  status: pending

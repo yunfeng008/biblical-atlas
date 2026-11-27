@@ -3,6 +3,8 @@ id: seorim
 name: Seorim
 names:
 - name: Seorim
+  zh:
+    name: 西珥
 perspicacia: '1200003898'
 summary: Sacerdote al frente del cuarto de los 24 turnos sacerdotales sorteados en el reinado de David.
 reason: Perspicacia «Seorim»; 1Cr 24:8.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Seorim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seorim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“梭琳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A2%AD%E7%90%B3/
 relations:
 - type: kin
   person: aaron
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:8 da a esta casa el cuarto.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:1开列亚伦的子孙，按班次分派，24:8把第四班给了这个家。
 - type: holds_office
   office: priest
   inferred: false
@@ -33,5 +40,14 @@ relations:
   reason: '1Cr 24:8: encabeza una de las casas sacerdotales de 24:4-6; Perspicacia «Seorim» lo trata como sacerdote.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:8：他率领代上24:4-6中的一个祭司家；《洞悉圣经》“西珥”把他看作祭司。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 西珥
+  reason: 《洞悉圣经》“西珥”；代上24:8。
+  summary: 祭司，率领大卫在位时抽签分出的24个祭司班次中的第四班。
+  checked_on: '2026-11-27'
+  status: pending

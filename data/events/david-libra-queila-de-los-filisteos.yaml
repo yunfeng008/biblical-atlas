@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+  zh:
+    text: '公元前1107年至1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
 narrative_order:
   series: 1-samuel
   order: 23001
@@ -34,5 +36,15 @@ links:
 - title: 1 Samuel 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/23/
   type: bible
+  zh:
+    title: '撒母耳记上 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/23/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫救基伊拉脱离非利士人'
+  summary: '非利士人抢掠基伊拉的禾场。大卫两次求问耶和华，因为他的人害怕，就下去作战：打败他们，夺走他们的牲畜，救了那城。'
+  reason: '撒上23:1–5；《洞悉圣经》“基伊拉”。在公元前1107年（大卫出生，研究3）到公元前1078年（扫罗去世，《洞悉圣经》“约拿单”第2条）之间。'
+  checked_on: '2026-11-25'
+  status: 'pending'

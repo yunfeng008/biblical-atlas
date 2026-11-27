@@ -3,6 +3,8 @@ id: lael
 name: Lael
 names:
 - name: Lael
+  zh:
+    name: 拉伊
 perspicacia: '1200002663'
 summary: Levita cuyo hijo Eliasaf estuvo al frente de la casa paterna de los guersonitas mientras Israel andaba por el desierto.
 reason: Perspicacia «Lael»; Nú 3:24.
@@ -13,9 +15,15 @@ links:
 - title: 'Perspicacia: «Lael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉伊勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E4%BC%8A%E5%8B%92/
 - title: Números 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/3/
   type: bible
+  zh:
+    title: 民数记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/3/
 relations:
 - type: kin
   person: guerson
@@ -28,5 +36,14 @@ relations:
   reason: 'Nú 3:24: su hijo encabezaba la casa paterna de los guersonitas; Perspicacia «Lael» lo llama levita.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民3:24：他的儿子作革舜人父家的首领；《洞悉圣经》“拉伊勒”称他为利未人。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 拉伊
+  summary: 利未人，他的儿子以利雅萨在以色列人走旷野的时候作革舜人父家的首领。
+  reason: 《洞悉圣经》“拉伊勒”；民3:24。
+  checked_on: '2026-11-27'
+  status: pending

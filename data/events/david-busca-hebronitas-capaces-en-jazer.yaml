@@ -11,6 +11,9 @@ date:
   text: c. 1037 a.e.c. (año 40 del reinado de David)
   note: 1Cr 26:31 lo pone en el año 40 de David, el último de su reinado, y el capítulo 23 sitúa todo el bloque cuando hace
     rey a Salomón, que el estudio 3 fecha en 1037 a.e.c.
+  zh:
+    text: '约公元前1037年（大卫统治第40年）'
+    note: '代上26:31把这事放在大卫第40年，即他统治的最后一年，第23章把整段放在立所罗门为王的时候，研究3把那年定在公元前1037年。'
 narrative_order:
   series: 1-cronicas
   order: 26031
@@ -37,5 +40,14 @@ history:
   change: 'Sin after a salomon-rey: ya va tras 1Cr 22:6-19, que lo lleva. Repetido, cada uno volvía a cerrar el tramo en esa
     fecha y dejaba sin sitio al suceso anterior.'
   source: 1-cronicas-26
+  zh:
+    change: '去掉排在所罗门作王之后的次序：它已排在代上22:6–19之后，由那段经文衔接。重复出现时，每一个都把这段时间收尾在这个日期，让前面的事件没有位置。'
 checked_on: '2026-10-13'
 status: pending
+
+zh:
+  title: '大卫在雅谢寻找有能力的希伯仑人'
+  summary: '在大卫统治第40年，他叫人在希伯仑人中间寻找，在基列的雅谢找到有能力的人。立耶利雅和二千七百个兄弟管理流便人、迦得人和玛拿西半个支派。'
+  reason: '代上26:31、32；《洞悉圣经》“雅谢”：住在雅谢的希伯仑人被派去管理约旦河东。日期：大卫第40年，立所罗门为王的时候（研究3，公元前1037年）；所以排在所罗门作王之后。'
+  checked_on: '2026-11-25'
+  status: 'pending'

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 740 y 729 a.e.c. (tiempo narrativo: empieza el año en que cae Asdod y dura tres años)'
+  zh:
+    text: 公元前740–729年（叙事时间：从亚实突陷落那一年开始，持续三年）
 narrative_order:
   series: isaias
   order: 20002
@@ -34,5 +36,15 @@ links:
 - title: Isaías 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/20/
   type: bible
+  zh:
+    title: 以赛亚书 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/20/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 以赛亚赤身露脚行走，作为预兆
+  summary: 耶和华吩咐以赛亚脱下麻衣和鞋，他就这样行走了三年。这是一个警告：亚述要掳走埃及人和古实人，倚靠他们救不了任何人。
+  reason: 赛20:2把这件事放在亚实突陷落的时候；第3节说有三年。经文没有说他在哪里行走；这个预兆指向埃及和古实。《以赛亚的预言》（一）认为，他可能只脱了外衣。
+  checked_on: '2026-11-25'
+  status: pending

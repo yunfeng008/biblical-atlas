@@ -3,6 +3,8 @@ id: habacuc
 name: Habacuc
 names:
 - name: Habacuc
+  zh:
+    name: 哈巴谷
 date:
   from: -627
   to: -627
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 628 a.e.c. (?)
+  zh:
+    text: 约公元前628年（？）
 summary: Profeta de Judá que escribió el libro de Habacuc; su nombre quizá signifique «abrazo ardiente». Profetizó al comenzar
   el reinado de Jehoiaquim, antes de la batalla de Carquemis, y fue contemporáneo de Jeremías. No se sabe si era músico levita.
 reason: Perspicacia «Habacuc» y «Habacuc, Libro de»; «Toda Escritura», libro 35, párr. 2 y 3; Hab 1:1 y su nota al pie. La
@@ -30,21 +34,34 @@ links:
 - title: 'Perspicacia: «Habacuc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Habacuc/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈巴谷”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%B7%B4%E8%B0%B7/
 - title: Habacuc 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/habacuc/1/
   type: bible
+  zh:
+    title: 哈巴谷书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%88%E5%B7%B4%E8%B0%B7%E4%B9%A6/1/
 - title: 'Perspicacia: «Habacuc, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Habacuc-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈巴谷书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%B7%B4%E8%B0%B7%E4%B9%A6/
 perspicacia: '1200001789'
 history:
 - date: '2026-09-29'
   change: El resumen añade cuándo profetizó (comienzo del reinado de Jehoiaquim, antes de Carquemis), que fue contemporáneo
     de Jeremías y el sentido de su nombre.
   source: si-habacuc
+  zh:
+    change: 摘要补充了他发预言的时间（约雅敬统治初期、迦基米施之战前）、他是耶利米的同时代人，以及他名字的含义。
 - date: '2026-09-29'
   change: La razón cita también «Habacuc, Libro de» y «Toda Escritura», de donde salen la fecha y el contexto del resumen.
   source: it-habacuc-libro
+  zh:
+    change: 理由还引用了《洞悉圣经》“哈巴谷书”和《圣经全部是受上帝感示的，都是有益的》，摘要的日期和背景出自这两处。
 checked_on: '2026-09-29'
 status: verified
 relations:
@@ -60,3 +77,12 @@ relations:
     libro no lo dice.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》称他为犹大的希伯来先知，书目表和《圣经全部是受上帝感示的，都是有益的》说他在那里写了这本书。书本身没有这样说。
+
+zh:
+  name: 哈巴谷
+  reason: 《洞悉圣经》“哈巴谷”和“哈巴谷书”；《圣经全部是受上帝感示的，都是有益的》第35卷第2、3段；哈1:1及脚注。书目表标注“约公元前628年（？）”，带疑问。
+  summary: 犹大的先知，写了《哈巴谷书》；他的名字可能意思是“热烈的拥抱”。他在约雅敬统治初期、迦基米施之战前发预言，是耶利米的同时代人。不知道他是不是利未乐师。
+  checked_on: '2026-11-27'
+  status: pending

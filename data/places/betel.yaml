@@ -6,20 +6,38 @@ names:
   to: -1472
   note: Nombre cananeo de la ciudad (Gé 28:19). Desde 1473 a.e.c. el relato ya la llama Betel; Perspicacia dice que Luz dejó
     de usarse del todo cuando la tomó la casa de José (Jue 1:22-26), suceso sin año.
+  zh:
+    name: 路斯
+    note: 这座城的迦南名字（创28:19）。从公元前1473年起，记载就称它为伯特利；《洞悉圣经》说，约瑟家夺取它之后（士1:22-26），路斯这个名字就完全不用了，那件事没有年份。
 - name: Betel
   from: -1780
   note: Jacob llamó así al lugar de su campamento en 1781 a.e.c.; tras la conquista el nombre pasó a la ciudad.
+  zh:
+    name: 伯特利
+    note: 雅各在公元前1781年这样称呼他安营的地方；征服之后，这个名字传给了那座城。
 - name: El-betel
   note: Nombre que Jacob dio al lugar del altar a su regreso (Gé 35:7).
+  zh:
+    name: 伊勒伯特利
+    note: 雅各回来时给祭坛所在地起的名字（创35:7）。
 - name: Bet-Aven
   note: Nombre de desprecio que usa Oseas por la adoración falsa de la ciudad (Os 4:15).
+  zh:
+    name: 伯亚文
+    note: 何西阿因这座城的假敬拜而用的轻蔑名字（何4:15）。
 - name: Beitín
   modern: true
   note: Pueblo actual junto a cuyas ruinas sitúa Perspicacia la antigua Betel.
+  zh:
+    name: 贝廷
+    note: 今天的村子，《洞悉圣经》把古伯特利放在它旁边废墟的位置。
 parts:
 - name: Alón-Bacut
   near: true
   note: Roble al pie de la colina de Betel donde enterraron a Débora (Gé 35:8); la nota dice que significa «roble del llanto».
+  zh:
+    name: 亚伦巴古
+    note: 伯特利山丘脚下的橡树，底波拉葬在那里（创35:8）；注释说这个名字的意思是“哭泣的橡树”。
 type: city
 lat: 31.922778
 lon: 35.241389
@@ -73,19 +91,40 @@ links:
 - title: 'Perspicacia: «Betel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Betel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伯特利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E7%89%B9%E5%88%A9/
 - title: Génesis 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/28/
   type: bible
+  zh:
+    title: 创世记 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/28/
 - title: 'Perspicacia: «Bet-aven»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-aven/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伯亚闻”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E4%BA%9A%E9%97%BB/
 - title: 'Perspicacia: «Luz, II»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Luz-II/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“路斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B7%AF%E6%96%AF/
 history:
 - date: '2026-09-29'
   change: 'Se decide Luz: su límite se queda en 1473 a.e.c., cuando el relato vuelve a llamar Betel a la ciudad. La toma
     por la casa de José (Jue 1:22-26), que según Perspicacia pone fin al nombre Luz, no tiene año.'
   source: it-betel
+  zh:
+    change: 定下来用路斯：它的上限留在公元前1473年，那时记载重新称这座城为伯特利。约瑟家夺取它（士1:22-26），《洞悉圣经》说这件事终结了路斯这个名字，但它没有年份。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 伯特利
+  summary: 以法莲山区的一座城，在耶路撒冷以北约17公里，处在道路交汇处。雅各在那里梦见了天梯；几个世纪后，耶罗波安在那里立了一只金牛犊。
+  reason: 《洞悉圣经》“伯特利”（第3、7-9和15段）和创28:10-19。年份出自学习3（雅各逃亡，公元前1781年）和《洞悉圣经》（公元前1473年）。OpenBible：只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

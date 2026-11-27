@@ -3,9 +3,16 @@ id: santiago-hijo-de-zebedeo
 name: Santiago, hijo de Zebedeo
 names:
 - name: Santiago
+  zh:
+    name: '雅各'
 - name: Santiago, hijo de Zebedeo
+  zh:
+    name: '西庇太的儿子雅各'
 - name: Boanerges
   note: Sobrenombre compartido con su hermano Juan (Mr 3:17).
+  zh:
+    name: '半尼其'
+    note: '和他兄弟约翰共用的外号（可3:17）。'
 disambiguation: El hijo de Zebedeo. No es Santiago hijo de Alfeo, otro apóstol, ni Santiago el medio hermano de
   Jesús, que dirigía en Jerusalén.
 date:
@@ -17,6 +24,9 @@ date:
   chronology: tnm
   text: c. 30-44 e.c.
   note: Desde su llamada en 30 hasta su muerte en 44.
+  zh:
+    text: '约公元30–44年'
+    note: '从30年蒙召到44年去世。'
 summary: 'Apóstol, quizá el hermano mayor de Juan, y socio de Pedro en la pesca. Uno de los tres más cercanos a
   Jesús. Herodes Agripa I lo mató a espada hacia 44: el primero de los doce que murió mártir.'
 reason: Perspicacia «Santiago» (apartado 2, párr. 3 a 8) da la llamada en 30, el nombramiento en 31 y la muerte en
@@ -70,6 +80,8 @@ relations:
     menor, porque Santiago suele ir primero (párr. 21).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太10:2提到西庇太的儿子雅各，然后提到他的兄弟约翰。《洞悉圣经》“约翰”认为约翰年纪较小，因为雅各通常排在前面（第21段）。'
 - type: kin
   person: zebedeo
   word: father
@@ -89,6 +101,8 @@ relations:
   reason: Mt 10:2 lo llama hijo de Zebedeo.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太10:2称他为西庇太的儿子。'
 - type: died_in
   place: jerusalen
   date:
@@ -99,6 +113,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 44 e.c.
+    zh:
+      text: '约公元44年'
   inferred: true
   sources:
   - hechos-12
@@ -106,6 +122,8 @@ relations:
   reason: Hch 12:1-4 pone su muerte junto al arresto de Pedro, que estaba preso en Jerusalén; el versículo no nombra la ciudad.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒12:1–4把他的死和彼得被捕放在一起，彼得当时囚在耶路撒冷；那节经文没有提到城市。'
 - type: disciple_of
   person: jesus
   inferred: false
@@ -129,6 +147,8 @@ relations:
   reason: 'Mt 4:21, 22: deja la barca y a su padre para seguir a Jesús.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太4:21、22：他离开船和父亲，跟随耶稣。'
 - type: kin
   person: salome-discipula
   word: mother
@@ -141,13 +161,28 @@ relations:
   reason: Mt 27:56 cita a su madre sin dar su nombre; Perspicacia «Santiago», núm. 2, y la nota de Mr 15:40 creen que era Salomé.
   checked_on: '2026-09-29'
   status: pending
+  zh:
+    reason: '太27:56提到他的母亲，没有给名字；《洞悉圣经》“雅各”第2条和可15:40的注释认为那就是撒罗米。'
 links:
 - title: 'Perspicacia: «Santiago»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Santiago/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅各”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%90%84/'
 - title: Hechos 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/12/
   type: bible
+  zh:
+    title: '使徒行传 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/12/'
 perspicacia: 1200002313#2
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '西庇太的儿子雅各'
+  disambiguation: '西庇太的儿子。不是亚勒腓的儿子雅各（另一位使徒），也不是耶稣同母异父的兄弟雅各（在耶路撒冷领头）。'
+  summary: '使徒，可能是约翰的哥哥，捕鱼时和彼得合伙。他是离耶稣最近的三人之一。希律亚基帕一世约在44年用剑杀了他：他是十二使徒中第一位殉道的。'
+  reason: '《洞悉圣经》“雅各”（第2部分，第3–8段）给出30年蒙召、31年被任命和44年去世；徒12:2的学习注释证实了这一点。'
+  checked_on: '2026-11-25'
+  status: pending

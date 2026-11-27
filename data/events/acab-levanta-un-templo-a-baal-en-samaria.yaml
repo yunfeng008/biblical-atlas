@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 940 y c. 920 a.e.c. (tiempo narrativo: durante el reinado de Acab)'
+  zh:
+    text: '约公元前940至约公元前920年间（叙事时间：亚哈在位期间）'
 narrative_order:
   series: 1-reyes
   order: 16031
@@ -34,8 +36,21 @@ links:
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: '列王纪上 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/'
 - title: 'Perspicacia: «Acab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acab/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚哈”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '亚哈在撒玛利亚为巴力建庙'
+  summary: '亚哈娶了西顿王的女儿耶洗别为妻，就开始事奉巴力：他在撒玛利亚为巴力建庙，立祭坛，又造了亚舍拉神柱。'
+  reason: '王上16:31-33；《洞悉圣经》“亚哈”第1条和“耶洗别”第1条，认为这场婚姻是这种崇拜的起源。日期：亚哈在位期间，约公元前940-920年（附录A6-A）。'
+  checked_on: '2026-11-25'
+  status: pending

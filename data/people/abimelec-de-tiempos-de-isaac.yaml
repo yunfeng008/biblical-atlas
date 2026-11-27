@@ -3,6 +3,8 @@ id: abimelec-de-tiempos-de-isaac
 name: Abimélec
 names:
 - name: Abimélec
+  zh:
+    name: 亚比米勒
 perspicacia: 1200000045#2
 disambiguation: El Abimélec de Guerar en tiempos de Isaac; quizá otro que el que trató con Abrahán. Abimélec pudo ser un título
   de los reyes filisteos; el Salmo 34 lo da a Akís, rey de Gat, que es otro.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Abimélec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abim%C3%A9lec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比米勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E7%B1%B3%E5%8B%92/
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: 创世记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/
 relations:
 - type: lived_in
   place: guerar
@@ -33,6 +41,8 @@ relations:
   reason: 'Gé 26:1, 26: rey de los filisteos en Guerar.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创26:1、26：基拉耳的非利士王。
 - type: tie
   person: ahuzat
   word: adviser
@@ -43,5 +53,15 @@ relations:
   reason: 'Gé 26:26: Ahuzat, su consejero personal, fue con él desde Guerar a ver a Isaac.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创26:26：他的谋士亚户撒和他一起从基拉耳去见以撒。
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  disambiguation: 以撒时代基拉耳的亚比米勒；也许是和亚伯拉罕打交道的那位以外的另一位。亚比米勒可能是非利士王的称号；诗34把这个称号给了迦特王亚吉，那是另外一个人。
+  name: 亚比米勒
+  reason: 《洞悉圣经》“亚比米勒”第2条；创26:1-31。
+  summary: 以撒因饥荒住在基拉耳时的非利士王。他保护了以撒和利百加，后来请以撒离开，最终在别是巴和以撒立约和平。
+  checked_on: '2026-11-27'
+  status: pending

@@ -2,6 +2,8 @@
 id: abran-y-sarai-en-egipto
 title: Abrán y Sarái en Egipto
 date:
+  zh:
+    text: '公元前1943年至1933年之间（叙事时间：亚伯兰在迦南的头十年里）'
   from: -1942
   to: -1932
   precision: range
@@ -33,5 +35,15 @@ links:
 - title: Génesis 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/12/
   type: bible
+  zh:
+    title: '创世记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/12/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚伯兰和撒莱在埃及'
+  summary: '因严重的饥荒，亚伯兰下到埃及，求撒莱说她是他的妹妹。法老把她接到宫里，但耶和华降灾惩罚法老，他就把他们连同一切财物打发走了。'
+  reason: '在到达迦南（公元前1943年）与住满十年（研究3定在公元前1933年）之间。《洞悉圣经》“撒拉”第3、4段和“亚伯拉罕”第9段。'
+  checked_on: '2026-11-25'
+  status: pending

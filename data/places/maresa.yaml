@@ -3,14 +3,25 @@ id: maresa
 name: Maresá
 names:
 - name: Maresá
+  zh:
+    name: 玛利沙
 - name: Maresah
   note: Otra grafía que da la nota de Jos 15:44.
+  zh:
+    name: 玛利沙
+    note: 书15:44注释给出的另一种拼法。
 - name: Marisá
   note: Nombre que tuvo tras el exilio, cuando fue colonia sidonia y después fortaleza idumea (Perspicacia «Maresá, Maresah»,
     núm. 3).
+  zh:
+    name: 玛利撒
+    note: 被掳之后的名字，那时它是西顿人的殖民地，后来成了以土买人的堡垒（《洞悉圣经》“玛利沙”第3条）。
 - name: Tell Sandahannah (Tel Maresha)
   modern: true
   note: Sitio con el que Perspicacia identifica la ciudad, 1,5 km al sur de Beit Jibrin (Bet Guvrin).
+  zh:
+    name: 特尔·桑达汉纳（特尔·玛利沙）
+    note: 《洞悉圣经》认为这座城就是这个地方，在贝特·吉卜林（贝特·古夫林）以南1.5公里。
 type: city
 lat: 31.592963
 lon: 34.898241
@@ -32,12 +43,27 @@ links:
 - title: 'Perspicacia: «Maresá, Maresah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mares%C3%A1-Maresah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛利沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%88%A9%E6%B2%99/
 - title: Miqueas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/miqueas/1/
   type: bible
+  zh:
+    title: 弥迦书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BC%A5%E8%BF%A6%E4%B9%A6/1/
 history:
 - date: '2026-09-29'
   change: La razón cita también Miq 1:15, que nombra esta Maresá; la ficha se fundió con la de Miqueas.
   source: miqueas-1
+  zh:
+    change: 理由也引用弥1:15，它提到了这个玛利沙；这个条目跟弥迦的条目合并了。
 checked_on: '2026-10-13'
 status: verified
+zh:
+  coord_note: OpenBible 在特尔·桑达汉纳（特尔·玛利沙）的点。
+  name: 玛利沙
+  reason: 《洞悉圣经》“玛利沙”第3条；书15:44；代下11:8；14:9-13；弥1:15。OpenBible：只取这个点。
+  summary: 犹大示非拉的一座城，旁边有一条从海岸通向希伯仑的山谷。罗波安坚固了它，亚撒在它附近打败了古实人谢拉。
+  checked_on: '2026-11-25'
+  status: pending

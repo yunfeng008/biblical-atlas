@@ -3,6 +3,8 @@ id: piedra-de-bohan
 name: Piedra de Bohán
 names:
 - name: Piedra de Bohán
+  zh:
+    name: '波罕石'
 type: region
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
     de Bet-Arabá a la piedra.
   coord_source: calculation
   note: 'Centro: punto medio entre Bet-Arabá (ʽAin el-Gharabah) y el valle de Acor (el-Buqeiʽah) en OpenBible. Radio nuestro.'
+  zh:
+    name: '盐海西北端附近'
+    reason: '《洞悉圣经》把它定在盐海西北端附近，亚割低平原脚下；边界从伯亚拉巴延伸到那块石头。'
+    note: '中心：OpenBible中伯亚拉巴（艾因盖拉巴）与亚割谷（布盖阿）之间的中点。半径是我们定的。'
 summary: Piedra que servía de mojón entre Judá y Benjamín, cerca del extremo noroeste del mar Salado y quizá al pie de la
   llanura baja de Acor. Llevaba el nombre de Bohán, descendiente de Rubén.
 reason: 'Perspicacia «Bohán», núm. 1 y 2; Jos 15:6; 18:17. OpenBible no la recoge. Es un mojón: «región» es el tipo más cercano
@@ -38,8 +44,20 @@ links:
 - title: 'Perspicacia: «Bohán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Boh%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“波罕”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E7%BD%95/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '波罕石'
+  summary: '犹大和便雅悯交界处的一块界石，靠近死海西北端，也许在亚割低地脚下。这块石头以流便的后代波罕命名。'
+  reason: '《洞悉圣经》“波罕”第1、2条；书15:6；18:17。OpenBible未收录。它是一个地标：“区域”是列表中最接近的类型。'
+  checked_on: '2026-11-27'
+  status: pending

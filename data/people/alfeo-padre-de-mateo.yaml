@@ -3,6 +3,8 @@ id: alfeo-padre-de-mateo
 name: Alfeo
 names:
 - name: Alfeo
+  zh:
+    name: '亚勒腓'
 perspicacia: 1200000209#1
 disambiguation: El padre de Mateo, llamado también Leví (Mr 2:14). La nota de estudio de ese versículo lo separa del Alfeo
   que fue padre del apóstol Santiago.
@@ -18,8 +20,21 @@ links:
 - title: 'Perspicacia: «Alfeo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Alfeo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚勒腓”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%8B%92%E8%85%93/'
 - title: Marcos 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/marcos/2/
   type: bible
+  zh:
+    title: '马可福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%8F%AF%E7%A6%8F%E9%9F%B3/2/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚勒腓'
+  disambiguation: '马太的父亲，也叫利未（可2:14）。该节的学习注释把他和使徒雅各的父亲亚勒腓区分开来。'
+  summary: '税吏利未的父亲，利未就是后来成为使徒的马太。只有马可提到他的名字。'
+  reason: '《洞悉圣经》“亚勒腓”第1条；可2:14及学习注释。'
+  checked_on: '2026-11-25'
+  status: pending

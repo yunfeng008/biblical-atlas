@@ -4,6 +4,9 @@ name: Bokim
 names:
 - name: Bokim
   note: Significa «llorones», según la nota de Jue 2:5.
+  zh:
+    name: 波金
+    note: 意思是“哭泣的人”，见士2:5的注释。
 type: region
 lat: null
 lon: null
@@ -26,6 +29,10 @@ candidates:
     del Jordán.
   note: 'Centro: 15 km al oeste del punto de guilgal (31,8819; 35,4600), con un radio de 15 km. Cálculo nuestro.'
   coord_source: calculation
+  zh:
+    name: 吉甲以西
+    reason: 《洞悉圣经》从“从吉甲上到波金”推断，它可能在吉甲以西，在约旦河谷上面的高地。
+    note: 中心：吉甲点（31.8819；35.4600）以西15公里，半径15公里。我们算出来的。
 summary: Lugar donde el ángel de Jehová reprendió a Israel por pactar con los pueblos de la tierra. El pueblo lloró y ofreció
   sacrificios, y de ahí su nombre. No se sabe dónde estaba.
 reason: 'Perspicacia «Bokim»; Jue 2:1-5 y su nota. Sin punto: una zona al oeste de Guilgal.'
@@ -37,8 +44,21 @@ links:
 - title: 'Perspicacia: «Bokim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bokim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“波金”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E9%87%91/
 - title: Jueces 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/2/
   type: bible
+  zh:
+    title: 士师记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/2/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 波金
+  summary: 耶和华的天使在这里责备以色列人，因为他们和当地的民族立约。百姓哭了，献了祭，这就是它名字的由来。不知道它在哪里。
+  reason: 《洞悉圣经》“波金”；士2:1-5和注释。没有点：是吉甲以西的一片地区。
+  checked_on: '2026-11-25'
+  status: pending

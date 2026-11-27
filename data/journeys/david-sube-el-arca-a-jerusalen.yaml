@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1070 a.e.c. (tiempo narrativo: el Arca llega a Jerusalén después de 1070)'
+  zh:
+    text: '约公元前1070年（叙事时间：约柜在1070年之后到达耶路撒冷）'
 companions: []
 summary: David va con 30.000 hombres a Baale-Judá por el Arca. En la era de Nacón muere Uzá y el Arca se queda tres meses
   en casa de Obed-Edom. Luego los levitas la suben a hombros a la Ciudad de David.
@@ -45,6 +47,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1070 a.e.c. (tiempo narrativo: unos tres meses antes de que el Arca llegara a Jerusalén)'
+    zh:
+      text: '约公元前1070年（叙事时间：约柜到达耶路撒冷前约三个月）'
   note: Baale-Judá; sacan el Arca de la casa de Abinadab.
   reason: '2Sa 6:2 la llama Baale-Judá y 1Cr 13:6, Quiryat-Jearim. Fecha: la del suceso muerte-de-uza.'
   sources:
@@ -54,6 +58,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '巴拉犹大；他们从亚比拿达家里把约柜抬出来。'
+    reason: '撒下6:2称之为巴拉犹大，代上13:6称之为基列耶琳。日期见“乌撒之死”事件。'
 - order: 2
   place: perez-uza
   reference: 2Sa 6:6-11
@@ -65,6 +72,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1070 a.e.c. (tiempo narrativo: unos tres meses antes de que el Arca llegara a Jerusalén)'
+    zh:
+      text: '约公元前1070年（叙事时间：约柜到达耶路撒冷前约三个月）'
   note: La era de Nacón (Kidón en 1Cr 13:9). El Arca pasa tres meses en casa de Obed-Edom, un sitio sin nombre.
   reason: '2Sa 6:6-8: Uzá muere al tocar el Arca y el lugar recibe el nombre de Pérez-Uzá. Fecha: la del suceso muerte-de-uza.'
   sources:
@@ -75,6 +84,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '拿艮的禾场（代上13:9称之为基顿）。约柜在俄别以东家里放了三个月，那个地方没有名字。'
+    reason: '撒下6:6-8：乌撒摸约柜死了，那地方得了毗列斯乌撒的名字。日期见“乌撒之死”事件。'
 - order: 3
   place: jerusalen
   reference: 2Sa 6:12-19
@@ -86,6 +98,8 @@ stops:
     type: anchored
     chronology: tnm
     text: después de 1070 a.e.c.
+    zh:
+      text: '公元前1070年之后'
   note: Tres meses después, desde la casa de Obed-Edom.
   reason: '2Sa 6:12-17: David sube el Arca a la Ciudad de David y la pone en la tienda que le había preparado. Fecha: la del
     suceso david-sube-el-arca-a-la-ciudad-de-david.'
@@ -97,3 +111,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '三个月后，从俄别以东的家出发。'
+    reason: '撒下6:12-17：大卫把约柜抬到大卫城，放在他预备好的帐篷里。日期见“大卫把约柜抬到大卫城”事件。'
+zh:
+  name: '大卫把约柜抬上耶路撒冷'
+  summary: '大卫带着三万人去巴拉犹大抬约柜。在拿艮的禾场，乌撒死了，约柜在俄别以东家里放了三个月。后来利未人扛着约柜，把它抬到大卫城。'
+  reason: '撒下6:1-19、代上13章和15章。《洞悉圣经》“大卫”条第23段：第二次尝试在约三个月后，约柜由利未人扛着。研究3说约柜在1070年之后到达。'
+  checked_on: '2026-11-25'
+  status: pending

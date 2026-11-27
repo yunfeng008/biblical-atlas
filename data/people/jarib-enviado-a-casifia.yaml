@@ -3,6 +3,8 @@ id: jarib-enviado-a-casifia
 name: Jarib
 names:
 - name: Jarib
+  zh:
+    name: 雅立
 perspicacia: 1200002331#2
 disambiguation: El jefe que Esdras envió a Casifía (Esd 8:16), núm. 2 de Perspicacia; no Jarib hijo de Simeón, llamado también
   Jakín.
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Jarib»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jarib/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅立”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E7%AB%8B/
 relations:
 - type: accompanies
   person: esdras
@@ -30,6 +35,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: true
   sources:
   - esdras-8
@@ -38,5 +45,15 @@ relations:
     que iban con Esdras.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:15、16：他在亚哈瓦的营地，以斯拉派他去找利未人；《洞悉圣经》把他算在跟随以斯拉的人之中。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以斯拉派往加西斐亚的首领（拉8:16），《洞悉圣经》第2条；不是西缅的儿子雅立（又名雅斤）。
+  name: 雅立
+  reason: 《洞悉圣经》“雅立”第2条；拉8:15-20。
+  summary: 以斯拉一群人的首领。在公元前468年，他和其他使者从亚哈瓦出发去加西斐亚，利未人和圣殿仆役从那里回来，参加这次旅行（拉8:16-20）。
+  checked_on: '2026-11-27'
+  status: pending

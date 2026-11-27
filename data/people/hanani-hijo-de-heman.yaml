@@ -3,6 +3,8 @@ id: hanani-hijo-de-heman
 name: Hananí
 names:
 - name: Hananí
+  zh:
+    name: 哈拿尼
 perspicacia: 1200001852#1
 disambiguation: El hijo de Hemán del grupo 18 de músicos (1Cr 25:4, 25); no Hananí, el vidente que reprendió a Asá (Perspicacia
   «Hananí», núm. 1 y 2).
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Hananí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hanan%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拿尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E5%B0%BC/
 relations:
 - type: kin
   person: heman-hijo-de-joel
@@ -26,6 +31,8 @@ relations:
   reason: 1Cr 25:4, 25 lo cuenta entre los hijos de Hemán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:4、25把他算在希幔的儿子当中。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -33,3 +40,11 @@ distinct_from:
 - hanani-descendiente-de-imer
 - hanani-hermano-de-nehemias
 - hanani-musico-de-la-procesion
+
+zh:
+  disambiguation: 希幔的儿子、第十八组乐师的领队（代上25:4、25）；不是责备亚撒的先见哈拿尼（《洞悉圣经》“哈拿尼”第1、2条）。
+  name: 哈拿尼
+  reason: 《洞悉圣经》“哈拿尼”第1条；代上25:4、25。
+  summary: 希幔的儿子。按抽签，他在大卫时代带领圣所乐师的第十八组。
+  checked_on: '2026-11-27'
+  status: pending

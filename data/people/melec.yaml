@@ -3,6 +3,8 @@ id: melec
 name: Mélec
 names:
 - name: Mélec
+  zh:
+    name: 米勒
 perspicacia: '1200002972'
 summary: Benjamita, hijo de Miqueas; Jonatán, hijo de Saúl, era su bisabuelo.
 reason: Perspicacia «Mélec»; 1Cr 8:33-35.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mélec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/M%C3%A9lec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%8B%92/
 relations:
 - type: kin
   person: mica-hijo-de-mefiboset
@@ -25,5 +30,14 @@ relations:
   reason: 1Cr 8:35 lo cuenta entre los hijos de Micá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:35把他列在米迦的儿子中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 米勒
+  reason: 《洞悉圣经》“米勒”；代上8:33-35。
+  summary: 便雅悯人，米迦的儿子；扫罗的儿子约拿单是他的曾祖父。
+  checked_on: '2026-11-27'
+  status: pending

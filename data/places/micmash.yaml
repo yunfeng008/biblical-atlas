@@ -3,15 +3,26 @@ id: micmash
 name: Micmash
 names:
 - name: Micmash
+  zh:
+    name: 默玛
 - name: Micmás
   note: La otra forma del nombre que recoge el título de Perspicacia.
+  zh:
+    name: 密抹
+    note: 《洞悉圣经》标题收录的这个名字的另一种写法。
 - name: Mukhmas
   modern: true
   note: Pueblo con el que Perspicacia identifica la ciudad, al norte del Wadi Suweinit.
+  zh:
+    name: 姆赫马斯
+    note: 《洞悉圣经》认为这座城就是这个村子，在苏韦尼特河谷以北。
 parts:
 - name: Desfiladero de Micmash
   near: true
   note: El paso junto a la ciudad donde se apostaron los filisteos (1Sa 13:23); Perspicacia cree que es el Wadi Suweinit.
+  zh:
+    name: 密抹隘口
+    note: 城旁边的隘口，非利士人在那里布阵（撒上13:23）；《洞悉圣经》认为那就是苏韦尼特河谷。
 type: city
 lat: 31.872817
 lon: 35.276858
@@ -35,8 +46,21 @@ links:
 - title: 'Perspicacia: «Micmás, Micmash»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Micm%C3%A1s-Micmash/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“密抹，默玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AF%86%E6%8A%B9%E9%BB%98%E7%8E%9B/
 - title: 1 Samuel 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/13/
   type: bible
+  zh:
+    title: 撒母耳记上 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/13/
 checked_on: '2026-10-14'
 status: verified
+zh:
+  coord_note: OpenBible 在姆赫马斯的点，《洞悉圣经》认为这座城就是那里。
+  name: 默玛
+  reason: 《洞悉圣经》“密抹，默玛”第1至5段；撒上13:2、5、23；14:31。OpenBible：只取这个点。
+  summary: 便雅悯在山丘上的一座城，在耶路撒冷以北11公里，跟基比亚隔着一条深谷。非利士人在那里扎营对抗扫罗，约拿单在那里开始打败他们。
+  checked_on: '2026-11-25'
+  status: pending

@@ -10,6 +10,9 @@ date:
   chronology: tnm
   text: 'c. 1467 a.e.c. (tiempo narrativo: al acabar la conquista general, cuando empieza el reparto)'
   note: 'Límites: el final de la conquista general y la petición de Caleb en Guilgal, los dos en 1467 a.e.c. (estudio 3).'
+  zh:
+    text: '约公元前1467年（叙事时间：全面征服结束，分地开始的时候）'
+    note: '界限：全面征服结束和迦勒在吉甲提出请求，都在公元前1467年（研究3）。'
 narrative_order:
   series: josue
   order: 13001
@@ -50,8 +53,21 @@ links:
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: '约书亚记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/'
 - title: 'Perspicacia: «Josué»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Josu%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约书亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E4%B9%A6%E4%BA%9A/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华吩咐年老的约书亚分配土地'
+  summary: '约书亚已经很老了，还有土地没有攻取：非利士人和西顿人的土地，从黎巴嫩到利波哈末。耶和华应许要赶走他们，吩咐他把土地分给九个半支派。'
+  reason: '研究3：全面征服在公元前1467年结束，就是迦勒请求希伯仑的那一年。《洞悉圣经》“约书亚”：分配从吉甲开始。经文没有说耶和华在哪里说话；那些地方是还没有攻取的土地。'
+  checked_on: '2026-11-25'
+  status: pending

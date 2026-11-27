@@ -12,6 +12,8 @@ date:
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
     2 Samuel)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱，在与大卫立约之后、撒母耳记下结束之前）'
 companions: []
 summary: Muerto Absalón, Joab manda a un cusita con la noticia. Ahimáaz insiste en correr también, toma el camino del Distrito,
   adelanta al cusita y llega primero ante David, pero no le dice que su hijo ha muerto.
@@ -38,6 +40,8 @@ stops:
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
       2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱，在与大卫立约之后、撒母耳记下结束之前）'
   note: Sale desde donde está Joab, tras la batalla.
   reason: '2Sa 18:6, 19-23: Ahimáaz pide correr desde el campo de la batalla del bosque de Efraín. Fecha: la del suceso ahimaaz-y-el-cusita-llevan-la-noticia-a-david.'
   sources:
@@ -46,6 +50,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他从约押所在的战场出发。'
+    reason: '撒下18:6、19-23：亚希玛斯请求从以法莲树林的战场跑去报信。日期见“亚希玛斯和古实人把消息报给大卫”事件。'
 - order: 2
   place: distrito-del-jordan
   reference: 2Sa 18:23
@@ -58,6 +65,8 @@ stops:
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
       2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱，在与大卫立约之后、撒母耳记下结束之前）'
   note: Por este camino adelanta al cusita.
   reason: '2Sa 18:23: corre por el camino del distrito del Jordán. Fecha: la del suceso ahimaaz-y-el-cusita-llevan-la-noticia-a-david.'
   sources:
@@ -66,6 +75,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他走这条路，超过了古实人。'
+    reason: '撒下18:23：他跑约旦平原的路。日期见“亚希玛斯和古实人把消息报给大卫”事件。'
 - order: 3
   place: mahanaim
   reference: 2Sa 18:24-32
@@ -78,6 +90,8 @@ stops:
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
       2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱，在与大卫立约之后、撒母耳记下结束之前）'
   note: El rey está sentado entre las dos puertas.
   reason: '2Sa 17:24, 27 y 18:24: David esperaba en Mahanaim; Perspicacia «Mahanaim». Fecha: la del suceso ahimaaz-y-el-cusita-llevan-la-noticia-a-david.'
   sources:
@@ -88,3 +102,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '王坐在两扇城门之间。'
+    reason: '撒下17:24、27和18:24：大卫在玛哈念等候；《洞悉圣经》“玛哈念”条。日期见“亚希玛斯和古实人把消息报给大卫”事件。'
+zh:
+  name: '亚希玛斯把消息送到玛哈念'
+  summary: '押沙龙死后，约押派一个古实人去报信。亚希玛斯坚持也要跑去，走约旦平原的路，超过古实人，先到大卫面前，却没有告诉他儿子已经死了。'
+  reason: '撒下18:19-32；大卫在玛哈念等候（撒下17:24、27）。《洞悉圣经》“亚希玛斯”条第2条和“玛哈念”条。没有年份：约公元前1070–1040年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 625 y 582 a.e.c. (tiempo narrativo: durante el reinado de Nabucodonosor)'
+  zh:
+    text: '公元前625–582年之间（叙事时间：在尼布甲尼撒在位期间）'
 places:
 - quedar
 - hazor-de-arabia
@@ -30,10 +32,22 @@ links:
 - title: Jeremías 49 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/49/
   type: bible
+  zh:
+    title: '耶利米书 49（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/49/'
 history:
 - date: '2026-10-13'
   change: 'Sale de la serie jeremias (orden 49028): el capítulo no nombra rey ni da año, y el libro va por temas, así que
     nada lo sitúa antes o después de los demás.'
   source: it-jeremias-libro
+  zh:
+    change: '从耶利米系列中移出（顺序49028）：这一章没有提到王，也没有给年份，而且这卷书是按主题编排的，所以没有什么能把它排在其他事件之前或之后。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '尼布甲尼撒征服基达和夏琐诸国'
+  summary: '巴比伦王征服了基达和夏琐诸国，这些是北阿拉伯的民族。'
+  reason: '耶49:28说这事是既成事实，《洞悉圣经》“基达”证实了这一点，没有给年份：发生在他的统治期内，从625到582年（研究3；《洞悉圣经》“尼布甲尼撒”）。经文没有说是不是他亲自去的：没有人能定位。'
+  checked_on: '2026-11-25'
+  status: pending

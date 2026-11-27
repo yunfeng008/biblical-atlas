@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: después de tomar Rabá, en los últimos años del reinado de David)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：攻取拉巴之后，大卫作王的最后几年）'
 narrative_order:
   series: 2-samuel
   order: 21019
@@ -39,12 +41,26 @@ links:
 - title: 2 Samuel 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/21/
   type: bible
+  zh:
+    title: '撒母耳记下 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/21/'
 history:
 - date: '2026-10-12'
   change: 'Lahmí ya tiene ficha (1Cr 20:5): lleva el papel de quien muere.'
   source: 1-cronicas-20
+  zh:
+    change: '拉哈米已经有卡片了（代上20:5）：他是死去的那个人。'
 - date: '2026-10-12'
   change: La razón ya no dice que Lahmí no tiene ficha; cita 1Cr 20:5, que lo nombra.
   source: 1-cronicas-20
+  zh:
+    change: '原因不再说拉哈米没有卡片；原因引用代上20:5，那里提到了他。'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '以哈难在歌伯打倒一个巨人'
+  summary: '在歌伯的另一场战争中，以哈难用一根粗大的枪杆打倒了一个巨人。经文说那人是迦特人歌利亚；代上20:5说是拉哈米，歌利亚的兄弟。'
+  reason: '撒下21:19和代上20:5；按《洞悉圣经》“拉哈米”，死的人很可能是拉哈米。日期：攻取拉巴之后（代上20:4），在大卫作王的最后几件事当中（《洞悉圣经》“撒母耳记”）；撒母耳记下在约公元前1040年结束。'
+  checked_on: '2026-11-25'
+  status: pending

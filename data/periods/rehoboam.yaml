@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 997-980 a.e.c.
+  zh:
+    text: '公元前997–980年'
 places:
 - jerusalen
 summary: Primer rey del reino de Judá. Diecisiete años en Jerusalén.
@@ -28,5 +30,14 @@ history:
 - date: '2026-09-30'
   change: '1 Reyes 12 cuenta el comienzo del reinado, pero no cuánto duró: los 17 años están en 1Re 14:21.'
   source: 1-reyes-12
+  zh:
+    change: '王上12章讲他统治的开始，但没有说统治了多久：十七年在王上14:21。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '罗波安在犹大作王'
+  summary: '犹大王国的第一位王。在耶路撒冷作王十七年。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。王上12:17说他统治犹大；十七年见王上14:21。'
+  search: '罗波安 王'
+  checked_on: '2026-11-27'
+  status: pending

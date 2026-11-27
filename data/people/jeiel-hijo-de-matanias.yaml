@@ -3,6 +3,8 @@ id: jeiel-hijo-de-matanias
 name: Jeiel
 names:
 - name: Jeiel
+  zh:
+    name: 耶利
 perspicacia: 1200002406#6
 disambiguation: El levita asafita antepasado de Jahaziel (2Cr 20:14); no el benjamita de Gabaón, el rubenita, el hijo de Hotam
   ni los músicos de David.
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Jeiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9/
 relations:
 - type: kin
   person: matanias-antepasado-de-jahaziel
@@ -36,5 +41,15 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下20:14：耶利是玛探雅的儿子。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶利
+  disambiguation: 亚萨后裔的利未人，雅哈悉的祖先（代下20:14）；不是基遍的便雅悯人、流便人、何坦的儿子，也不是大卫手下的乐师。
+  summary: 亚萨后裔的利未人，玛探雅的儿子，雅哈悉的曾祖父；雅哈悉曾鼓励约沙法和犹大人不要惧怕。
+  reason: 《洞悉圣经》“耶利”第6条；代下20:14。
+  checked_on: '2026-11-27'
+  status: pending

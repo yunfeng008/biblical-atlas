@@ -3,6 +3,8 @@ id: adramelec-hijo-de-senaquerib
 name: Adramélec
 names:
 - name: Adramélec
+  zh:
+    name: 亚得米勒
 perspicacia: 1200000118#1
 disambiguation: El hijo de Senaquerib (Perspicacia «Adramélec», núm. 1). El núm. 2 es un dios de los sefarvitas, no una persona.
 summary: Hijo del rey asirio Senaquerib. Junto con Sarézer mató a espada a su padre cuando este adoraba a Nisroc, y los dos
@@ -17,12 +19,21 @@ links:
 - title: 'Perspicacia: «Adramélec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adram%C3%A9lec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚得米勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%BE%97%E7%B1%B3%E5%8B%92/
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: 以赛亚书 37（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: 列王纪下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/
 relations:
 - type: kin
   person: senaquerib
@@ -35,6 +46,8 @@ relations:
   reason: 'Is 37:38: Adramélec y Sarézer eran hijos de Senaquerib.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛37:38：亚得米勒和沙利色是西拿基立的儿子。
 - type: kin
   person: sarezer-hijo-de-senaquerib
   word: brother
@@ -46,6 +59,8 @@ relations:
   reason: Is 37:38 da a los dos como hijos de Senaquerib; Perspicacia «Adramélec», núm. 1, llama a Sarézer su hermano.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛37:38说两人都是西拿基立的儿子；《洞悉圣经》“亚得米勒”第1条称沙利色为他的兄弟。
 - type: kin
   person: esar-hadon
   word: brother
@@ -57,10 +72,22 @@ relations:
     del rey.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛37:38说两人都是西拿基立的儿子；《洞悉圣经》“亚得米勒”第1条说以撒哈顿是王的另一个儿子。
 history:
 - date: '2026-09-30'
   change: 'Se une con la ficha adramelec que creó 2 Reyes: suma 2Re 19:37 a sus fuentes. La desambiguación deja de citar 2Re
     17:31, que habla del dios y no de él.'
   source: 2-reyes-19
+  zh:
+    change: 和列王纪下创建的亚得米勒卡片合并：把王下19:37加进他的来源。辨别说明不再引用王下17:31，那节经文说的是那位神，不是他。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 西拿基立的儿子（《洞悉圣经》“亚得米勒”第1条）。第2条是西法瓦人的神，不是人。
+  name: 亚得米勒
+  reason: 《洞悉圣经》“亚得米勒”第1条；赛37:38；王下19:37。按以撒哈顿的一块铭文，他后来在逃亡之地打败了凶手。
+  summary: 亚述王西拿基立的儿子。他和沙利色在父亲拜尼斯洛时用刀杀了他，两人逃到亚拉腊地。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: nimrim
 name: Nimrim
 names:
 - name: Nimrim
+  zh:
+    name: 宁林
 - name: Aguas de Nimrim
   note: Así las nombra Is 15:6.
+  zh:
+    name: 宁林的水
+    note: 赛15:6这样叫它。
 type: river
 lat: null
 lon: null
@@ -26,6 +31,9 @@ candidates:
     wadi, unos 17 km al oeste-suroeste de Karak.
   coord_source: openbible:ace3edc
   coord_url: https://www.openbible.info/geo/ancient/ace3edc/nimrim
+  zh:
+    name: 恩·努迈拉河谷
+    reason: 《洞悉圣经》指出，预言中地点的顺序指向摩押南部；所以有人更倾向这条河谷，在卡拉克西南偏西约17公里。
 - name: Wadi Nimrin
   geometry:
     type: point
@@ -39,6 +47,9 @@ candidates:
   reason: Otros, por lo fértil de la zona, lo ponen en este wadi que baja al Jordán al norte del mar Muerto (Perspicacia «Nimrim»).
   coord_source: openbible:ace3edc
   coord_url: https://www.openbible.info/geo/ancient/ace3edc/nimrim
+  zh:
+    name: 宁林河谷
+    reason: 也有人因为那一带肥沃，把它放在这条流向约旦河的河谷，在死海以北（《洞悉圣经》“宁林”）。
 summary: Aguas de Moab que, según Isaías y Jeremías, se secarían por completo, en sentido figurado o porque el enemigo cegaría
   sus arroyos (Is 15:6; Jer 48:34). Se duda entre un wadi del sur y otro del norte.
 reason: Perspicacia «Nimrim»; «Las profecías de Isaías I», cap. 15, párr. 10; Is 15:6.
@@ -52,8 +63,20 @@ links:
 - title: 'Perspicacia: «Nimrim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nimrim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“宁林”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%81%E6%9E%97/
 - title: Isaías 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/15/
   type: bible
+  zh:
+    title: 以赛亚书 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/15/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: 宁林
+  reason: 《洞悉圣经》“宁林”；《以赛亚的预言一》第15章第10段；赛15:6。
+  summary: 摩押的水，按以赛亚和耶利米的说法，会完全干涸，是比喻说法，或因为敌人堵塞了它的溪流（赛15:6；耶48:34）。在南边的一条河谷和北边的一条河谷之间犹豫。
+  checked_on: '2026-11-25'
+  status: pending

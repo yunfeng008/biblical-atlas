@@ -3,6 +3,8 @@ id: gabriel
 name: Gabriel
 names:
 - name: Gabriel
+  zh:
+    name: '加百列'
 summary: Ángel de alto rango; con Miguel, el único con nombre en la Biblia. Explicó a Daniel la visión del carnero y el macho
   cabrío, le reveló las setenta semanas y anunció los nacimientos de Juan y de Jesús.
 reason: Perspicacia «Gabriel» (párr. 2 y 3); Lu 1:19, 26.
@@ -15,15 +17,23 @@ links:
 - title: 'Perspicacia: «Gabriel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gabriel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“加百列”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E7%99%BE%E5%88%97/'
 - title: Lucas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/1/
   type: bible
+  zh:
+    title: '路加福音 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/1/'
 perspicacia: '1200001582'
 history:
 - date: '2026-10-14'
   change: 'En su segunda visita a Daniel no explicó una visión anterior: le reveló las setenta semanas (Da 9:21-27; Perspicacia
     «Gabriel»).'
   source: daniel-9
+  zh:
+    change: '他第二次去见但以理时，并没有解释之前的一个异象：而是向但以理启示了七十个七（但9:21-27；《洞悉圣经》“加百列”）。'
 checked_on: '2026-10-14'
 status: verified
 relations:
@@ -37,6 +47,8 @@ relations:
     type: narrative
     chronology: tnm
     text: '551-550 a.e.c. (tiempo narrativo: tercer año de Belsasar)'
+    zh:
+      text: '公元前551–550年（叙事时间：伯沙撒第三年）'
   inferred: false
   sources:
   - daniel-8
@@ -45,6 +57,8 @@ relations:
     es la primera de sus dos apariciones a Daniel.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '但8:15-19：加百列在乌莱河边来到但以理面前，扶他起来，向他解释异象。《洞悉圣经》“加百列”：这是他两次向但以理显现中的第一次。'
 - type: appears_to
   person: daniel
   date:
@@ -55,6 +69,8 @@ relations:
     type: anchored
     chronology: tnm
     text: primer año de Darío el medo (c. 539-538 a.e.c.)
+    zh:
+      text: '玛代人大利乌第一年（约公元前539–538年）'
   inferred: false
   sources:
   - daniel-9
@@ -64,3 +80,11 @@ relations:
     la cuenta como su segunda aparición a Daniel.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '但9:21-23：但以理祷告时，加百列以人的形象来到他面前，使他明白。《洞悉圣经》“加百列”把这次算作他第二次向但以理显现。'
+zh:
+  name: '加百列'
+  summary: '高阶天使；和米迦勒一样，是圣经中仅有的两位具名的天使。他向但以理解释了公绵羊和公山羊的异象，启示了七十个七，并宣告了约翰和耶稣的诞生。'
+  reason: '《洞悉圣经》“加百列”（第2和3段）；路1:19、26。'
+  checked_on: '2026-11-25'
+  status: pending

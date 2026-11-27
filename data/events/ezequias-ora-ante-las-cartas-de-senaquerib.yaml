@@ -40,16 +40,34 @@ links:
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: '以赛亚书 37（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/'
 - title: 'Perspicacia: «Libná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Libn%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“立拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%AB%8B%E6%8B%BF/'
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: '列王纪下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/'
 history:
 - date: '2026-09-30'
   change: 'Se funde con el suceso de 2 Reyes, dueño del relato, que separa dos escenas: queda la oración en el templo (2Re
     19:14-19; Is 37:14-20), y las cartas desde Libná son senaquerib-envia-cartas-a-ezequias.'
   source: 2-reyes-19
+  zh:
+    change: '与列王纪下那件事合并，由列王纪下那件主导叙述，它把两个场景分开：留下在圣殿里的祷告（王下19:14-19；赛37:14-20），从立拿发来的信是 senaquerib-envia-cartas-a-ezequias。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '希西家把西拿基立的信展开在耶和华面前祷告'
+  summary: '希西家读了信，上到圣殿，把信展开在耶和华面前。求他拯救自己的百姓，好让万国都承认只有他是上帝。'
+  reason: '研究3：公元前732年。《洞悉圣经》“希西家”第1条“西拿基立在耶路撒冷失败”一节和“御前总长”第3段。希西家在圣殿里祷告（赛37:14）；信是在立拿写的，见上一件事。'
+  checked_on: '2026-11-25'
+  status: pending

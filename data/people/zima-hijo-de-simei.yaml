@@ -3,6 +3,8 @@ id: zima-hijo-de-simei
 name: Zimá
 names:
 - name: Zimá
+  zh:
+    name: 西玛
 perspicacia: null
 summary: Levita guersonita de la línea de Asaf, hijo de Simeí y padre de Etán. Perspicacia ve posible que sea el Zimá hijo
   de Jáhat.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Zimá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zim%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“辛玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BE%9B%E7%8E%9B/
 relations:
 - type: kin
   person: simei-hijo-de-jahat
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 6:42: Zimá, «hijo de Simeí».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:42：西玛，“示每的儿子”。
 - type: same_as
   person: zima-padre-de-joa
   certainty: possible
@@ -35,5 +42,14 @@ relations:
     que sean uno.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西玛”把雅哈的儿子、示每的儿子和代下29:12的西玛放在同一条目中，认为他们可能是一个人。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 西玛
+  reason: 《洞悉圣经》“西玛”；代上6:42。
+  summary: 亚萨一系的革顺族利未人，示每的儿子、以坦的父亲。《洞悉圣经》认为他可能是雅哈的儿子西玛。
+  checked_on: '2026-11-27'
+  status: pending

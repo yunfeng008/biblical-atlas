@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: de la Fiesta de los Tabernáculos de 32 e.c. a principios de 33
+  zh:
+    text: '从公元32年住棚节到33年初'
 narrative_order:
   series: jesus
   order: 13
@@ -53,6 +55,8 @@ stops:
     type: anchored
     chronology: tnm
     text: Fiesta de los Tabernáculos de 32 e.c.
+    zh:
+      text: '公元32年住棚节'
     detail:
       month: tisri
   note: Enlace con el viaje anterior.
@@ -63,6 +67,9 @@ stops:
   - tnm-a7-e
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '和上一次旅程衔接。'
+    reason: '约7:10到10:21：节期内他一直在耶路撒冷。日期见“32年住棚节”事件。'
 - order: 2
   place: judea
   reference: Lu 10:1-37
@@ -74,6 +81,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 32 e.c., después de los Tabernáculos
+    zh:
+      text: '公元32年秋天，住棚节之后'
     detail: &id001
       season: autumn
   note: Envía a los setenta de dos en dos.
@@ -83,6 +92,9 @@ stops:
   - tnm-a7-e
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他两个两个地差遣七十人。'
+    reason: '路10:1-37没有写明地点；表A7-E写“可能是犹太”。日期见“差遣七十人”事件。'
 - order: 3
   place: betania
   reference: Lu 10:38-42
@@ -94,6 +106,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 32 e.c., después de los Tabernáculos
+    zh:
+      text: '公元32年秋天，住棚节之后'
     detail: *id001
   note: Lucas dice «cierta aldea»; Jn 11:1 la identifica como la de Marta y María.
   reason: 'Lu 10:38: entra en la aldea donde Marta lo hospeda. Lugar y fecha del suceso en-casa-de-marta-y-maria.'
@@ -103,6 +117,9 @@ stops:
   - it-betania
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '路加说“某个村庄”；约11:1说明那是马大和马利亚的村庄。'
+    reason: '路10:38：他进了马大接待他的村庄。地点和日期见“在马大和马利亚家”事件。'
 - order: 4
   place: judea
   reference: Lu 11:1–13:21
@@ -114,6 +131,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 32 e.c., después de los Tabernáculos
+    zh:
+      text: '公元32年秋天，住棚节之后'
     detail: *id001
   note: Enseña a orar y sigue enseñando por la región.
   reason: Lu 11 a 13:21 no nombra el lugar; la tabla A7-E pone «probablemente Judea». Fecha del suceso envio-de-los-setenta,
@@ -125,6 +144,9 @@ stops:
   - tnm-a7-e
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他教人祷告，继续在那一带教导。'
+    reason: '路11到13:21没有写明地点；表A7-E写“可能是犹太”。日期见“差遣七十人”事件，是时间上最近的有日期的事件。'
 - order: 5
   place: jerusalen
   reference: Jn 10:22-39
@@ -136,6 +158,8 @@ stops:
     type: anchored
     chronology: tnm
     text: Fiesta de la Dedicación de 32 e.c.
+    zh:
+      text: '公元32年献殿节'
     detail:
       month: kislev
   note: Era invierno; intentan apedrearlo.
@@ -146,6 +170,9 @@ stops:
   - it-fiesta-dedicacion
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '那时是冬天；有人想用石头打他。'
+    reason: '约10:22、23：献殿节期间，他在耶路撒冷的圣殿里。日期见“32年献殿节”事件。'
 - order: 6
   place: betania-del-otro-lado-del-jordan
   reference: Jn 10:40-42
@@ -157,6 +184,8 @@ stops:
     type: anchored
     chronology: tnm
     text: después de la Dedicación de 32 e.c. y antes de la Pascua de 33
+    zh:
+      text: '公元32年献殿节之后、33年逾越节之前'
   note: Donde Juan bautizaba al principio.
   reason: 'Jn 10:40: vuelve al otro lado del Jordán y se queda allí. Fecha del suceso va-a-betania-del-otro-lado-del-jordan.'
   sources:
@@ -164,3 +193,12 @@ stops:
   - tnm-a7-f
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '约翰起初施浸的地方。'
+    reason: '约10:40：他回到约旦河对岸，留在那里。日期见“去约旦河对岸的伯大尼”事件。'
+zh:
+  name: '在犹太传道直到献殿节'
+  summary: '节期过后，他差遣七十个门徒，在犹太教导。他住在伯大尼的马大和马利亚家里，回到耶路撒冷过献殿节，有人想用石头打他，他就渡到约旦河对岸。'
+  reason: '路10到13章和约10章给出各站；次序和可能地点见表A7-E和A7-F。日期见“差遣七十人”“在马大和马利亚家”“32年献殿节”和“去约旦河对岸的伯大尼”事件。'
+  checked_on: '2026-11-25'
+  status: pending

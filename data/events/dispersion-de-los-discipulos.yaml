@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 34 e.c. (tiempo narrativo: después de Pentecostés y antes de la conversión de Saulo)'
+  zh:
+    text: '公元33至34年之间（叙事时间：五旬节之后、扫罗归信之前）'
 narrative_order:
   series: hechos
   order: 801
@@ -36,5 +38,16 @@ history:
 - date: '2026-09-29'
   change: Los versículos 2 y 3 son el entierro de Esteban y la campaña de Saulo, que tienen su propio suceso.
   source: hechos-8
+  zh:
+    change: '第2、3节是司提反的葬礼和扫罗的逼迫，各有自己的事件。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶路撒冷起逼迫：门徒分散'
+  summary: '司提反死后，耶路撒冷起了大逼迫。除了使徒以外，门徒都分散到犹太和撒玛利亚各地，所到之处传讲福音。'
+  reason: '《洞悉圣经》“约翰”（第30段）和“司提反”（第6段）；徒8:5的学习注释提醒说使徒留在了耶路撒冷。'
+  search: '逼迫 徒8 门徒分散'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '资料没有给出年份：这个时间段是按叙事顺序推定的，夹在研究3定过年份的两件事之间（33年五旬节和34年扫罗归信）。'

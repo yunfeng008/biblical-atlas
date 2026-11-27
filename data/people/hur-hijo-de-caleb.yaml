@@ -3,6 +3,8 @@ id: hur-hijo-de-caleb
 name: Hur
 names:
 - name: Hur
+  zh:
+    name: 户珥
 perspicacia: 1200002108#1
 disambiguation: Abuelo de Bezalel. Perspicacia lo cree probablemente el mismo Hur que acompañaba a Moisés y Aarón; no el rey
   de Madián.
@@ -21,17 +23,27 @@ links:
 - title: 'Perspicacia: «Hur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“户珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%88%B7%E7%8F%A5/
 - title: Éxodo 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/35/
   type: bible
+  zh:
+    title: 出埃及记 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/35/
 history:
 - date: '2026-10-12'
   change: El resumen daba sus padres solo como dato de Perspicacia; 1Cr 2:19, 20 y 50, 51 lo dicen en el texto y nombran a
     sus otros hijos.
   source: 1-cronicas-2
+  zh:
+    change: 摘要原来只按《洞悉圣经》提到他的父母；代上2:19、20和50、51在经文里说了，还提到他的其他儿子。
 - date: '2026-10-12'
   change: La razón añade los versículos de 1 Crónicas 2 que dan sus padres y sus hijos.
   source: 1-cronicas-2
+  zh:
+    change: 理由补充了代上2章的经文，说明他的父母和儿子。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -48,6 +60,8 @@ relations:
   reason: '1Cr 2:19, 50: Caleb y Efrat tuvieron a Hur.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:19、50：迦勒和以法他生了户珥。
 - type: kin
   person: efrata
   word: mother
@@ -59,6 +73,8 @@ relations:
   reason: '1Cr 2:19, 50: Hur es el primer hijo de Efrata.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:19、50：户珥是以法他的长子。
 - type: kin
   person: juda-hijo-de-jacob
   word: ancestor
@@ -70,3 +86,13 @@ relations:
     lejanos.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:1把他列在“犹大的儿子”之中；《洞悉圣经》“迦米”第2条解释说，这份名单包括远房后裔。
+
+zh:
+  disambiguation: 比撒列的祖父。《洞悉圣经》认为他很可能就是陪伴摩西和亚伦的户珥；不是米甸王。
+  name: 户珥
+  reason: 《洞悉圣经》“户珥”第1条；出31:2；代上2:19、20、50、51。
+  summary: 希斯仑的儿子迦勒和以法他的儿子，属犹大支派。他是乌利、朔巴、撒玛和哈列的父亲，是比撒列的祖父；比撒列主持了会幕的工程。
+  checked_on: '2026-11-27'
+  status: pending

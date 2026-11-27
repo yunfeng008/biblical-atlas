@@ -2,6 +2,8 @@
 id: jacob-llega-a-hebron
 title: Jacob llega a Hebrón, donde vive Isaac
 date:
+  zh:
+    text: '公元前1761年至1750年之间（叙事时间：便雅悯出生之后、约瑟被卖之前）'
   from: -1760
   to: -1749
   precision: range
@@ -33,5 +35,15 @@ links:
 - title: Génesis 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/35/
   type: bible
+  zh:
+    title: '创世记 35（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/35/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '雅各来到希伯仑，以撒住在那里'
+  summary: '雅各来到幔利附近的基列亚巴，就是希伯仑，他父亲以撒住在那里，亚伯拉罕也曾住在那里。'
+  reason: '《洞悉圣经》“雅各”第1条：也许在约瑟被卖（公元前1750年，研究3）之前，那时雅各已住在希伯仑。是在便雅悯出生（公元前1761年至1751年之间）后到达的。'
+  checked_on: '2026-11-25'
+  status: pending

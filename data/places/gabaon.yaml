@@ -3,16 +3,27 @@ id: gabaon
 name: Gabaón
 names:
 - name: Gabaón
+  zh:
+    name: 基遍
 - name: el-Jib
   modern: true
   note: Sitio con el que hoy se relaciona la ciudad; allí salieron asas de jarras con su nombre, según Perspicacia «Gabaón».
+  zh:
+    name: 吉卜村
+    note: 今天这座城和它联系起来的地方；按《洞悉圣经》“基遍”的说法，那里发现了刻有它名字的罐柄。
 parts:
 - name: Estanque de Gabaón
   note: Allí se enfrentaron los hombres de Abner y los de Joab (2Sa 2:13). Perspicacia no asegura que sea el gran pozo excavado
     en el-Jib.
+  zh:
+    name: 基遍池
+    note: 押尼珥的人和约押的人在那里对峙（撒下2:13）。《洞悉圣经》没有断定它就是吉卜村挖出的大井。
 - name: Grandes aguas de Gabaón
   note: 'Jer 41:12: allí alcanzó Johanán a Ismael. La nota al pie da también «el gran estanque»; Perspicacia «Gabaón» no dice
     qué eran.'
+  zh:
+    name: 基遍大水
+    note: 耶41:12：约哈难在那里追上以实玛利。脚注也给出“大池”；《洞悉圣经》“基遍”没有说它们是什么。
 type: city
 lat: 31.847451
 lon: 35.183351
@@ -47,18 +58,38 @@ links:
 - title: 'Perspicacia: «Gabaón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gaba%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基遍”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E9%81%8D/
 - title: 'Perspicacia: «Salomón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salom%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“所罗门”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%80%E7%BD%97%E9%97%A8/
 - title: 1 Reyes 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/3/
   type: bible
+  zh:
+    title: 列王纪上 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/3/
 history:
 - date: '2026-09-29'
   change: El resumen no decía nada de Josué 9 y 10, el pacto de los gabaonitas y el rescate de la ciudad.
   source: josue-9
+  zh:
+    change: 摘要原来没有提书9和10章，基遍人的约和这座城的得救。
 - date: '2026-09-29'
   change: La razón cita ahora el apartado de Perspicacia sobre Josué y los capítulos 9 y 10.
   source: josue-9
+  zh:
+    change: 理由现在引用了《洞悉圣经》关于约书亚的一节和第9、10章。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 基遍
+  summary: 希未人的一座城，后来属于便雅悯，在圣殿山西北偏北约9.5公里。它用诡计和约书亚讲和，约书亚后来把它从五王手里救出来。会幕曾在那里，所罗门在那里求智慧。
+  reason: 《洞悉圣经》“基遍”第1、2段：吉卜村，在那里发现了刻有它名字的罐柄；“和约书亚的关系”一节（书9:3-27；10:1-14）；“所罗门”第10段；王上3:4-5。OpenBible：只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

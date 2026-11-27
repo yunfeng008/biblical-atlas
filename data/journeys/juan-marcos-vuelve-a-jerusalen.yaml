@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+  zh:
+    text: '约公元47–48年之间（叙事时间：次序确定，日期约略）'
 companions: []
 summary: En Perga de Panfilia, Juan Marcos se separa de Pablo y Bernabé y vuelve a Jerusalén. Por eso, tiempo después, Pablo
   no quiso llevarlo en su siguiente viaje.
@@ -34,6 +36,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元47–48年之间（叙事时间：次序确定，日期约略）'
   note: Deja el primer viaje de Pablo.
   reason: 'Hch 13:13: llegan a Perga de Panfilia y allí los deja Juan. Lugar y fecha del suceso juan-marcos-se-vuelve.'
   sources:
@@ -41,6 +45,9 @@ stops:
   - it-marcos
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他离开保罗的第一次旅程。'
+    reason: '徒13:13：他们到了旁非利亚的别加，约翰在那里离开了他们。地点和日期见“约翰·马可回去”事件。'
 - order: 2
   place: jerusalen
   reference: Hch 13:13; 15:38
@@ -52,6 +59,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元47–48年之间（叙事时间：次序确定，日期约略）'
   note: null
   reason: Hch 13:13 dice que regresa a Jerusalén. Fecha del suceso juan-marcos-se-vuelve.
   sources:
@@ -59,3 +68,11 @@ stops:
   - hch-15
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '徒13:13说他回耶路撒冷去。日期见“约翰·马可回去”事件。'
+zh:
+  name: '约翰·马可在别加离开宣教队'
+  summary: '在旁非利亚的别加，约翰·马可离开保罗和巴拿巴，回耶路撒冷去。因此，过了一些时候，保罗不愿带他参加下一次旅程。'
+  reason: '徒13:13给出出发地和目的地；徒15:38又提到这件事。日期见“约翰·马可回去”事件。'
+  checked_on: '2026-11-25'
+  status: pending

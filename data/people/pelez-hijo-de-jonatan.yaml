@@ -3,6 +3,8 @@ id: pelez-hijo-de-jonatan
 name: Pélez
 names:
 - name: Pélez
+  zh:
+    name: 比勒
 perspicacia: 1200003423#2
 summary: Judaíta de la rama de Jerahmeel; su padre fue Jonatán, hijo de Jadá.
 reason: Perspicacia «Pélez», núm. 2; 1Cr 2:33.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Pélez»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/P%C3%A9lez/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比烈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E7%83%88/
 relations:
 - type: kin
   person: jonatan-hijo-de-jada
@@ -23,8 +28,18 @@ relations:
   reason: '1Cr 2:33: hijo de Jonatán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:33：约拿单的儿子。
 disambiguation: Pélez hijo de Jonatán, de Judá; no Pélez el rubenita, padre de On.
 distinct_from:
 - pelez-padre-de-on
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 约拿单的儿子比勒，属犹大；不是流便人比勒，利未人安的父亲。
+  name: 比勒
+  reason: 《洞悉圣经》“比勒”第2条；代上2:33。
+  summary: 犹大人，出自耶拉篾一脉；他父亲是约拿单，约拿单是雅大的儿子。
+  checked_on: '2026-11-27'
+  status: pending

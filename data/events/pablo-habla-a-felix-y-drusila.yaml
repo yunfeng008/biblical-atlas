@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: c. 56-58 e.c. (dos años de custodia)
+  zh:
+    text: '约公元56–58年（被拘押两年）'
 narrative_order:
   series: hechos
   order: 2424
@@ -35,3 +37,11 @@ sources:
 search: Félix Drusila Pablo
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗向腓力斯和土西拉讲论公义和节制'
+  summary: '腓力斯和妻子土西拉叫保罗来讲他的信仰。保罗讲到公义、节制和审判，腓力斯就害怕起来；两年里他常常叫保罗来，指望得些钱财。'
+  reason: '《洞悉圣经》“腓力斯”（第4段）和“土西拉”；徒24:24的学习注释。'
+  search: '腓力斯 土西拉 保罗'
+  checked_on: '2026-11-25'
+  status: pending

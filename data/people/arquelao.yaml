@@ -3,6 +3,8 @@ id: arquelao
 name: Arquelao
 names:
 - name: Arquelao
+  zh:
+    name: '亚基老'
 summary: Hijo de Herodes el Grande y de Maltace. Gobernó Judea, Samaria e Idumea como etnarca tras su padre; por su crueldad
   José evitó vivir bajo él. Augusto lo desterró en su noveno o décimo año.
 reason: Perspicacia «Arquelao» (párr. 2-4) y la nota de Mt 2:22.
@@ -20,6 +22,8 @@ relations:
   reason: 'Mt 2:22: Arquelao ocupa el trono de Judea en lugar de su padre, Herodes. Perspicacia «Arquelao», párr. 2.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太2:22：亚基老代替父亲希律登上犹太的王位。《洞悉圣经》“亚基老”第2段。'
 - type: succeeds
   person: herodes-el-grande
   inferred: false
@@ -31,13 +35,27 @@ relations:
   checked_on: '2026-09-29'
   office: ethnarch
   status: verified
+  zh:
+    reason: '太2:22：他代替父亲在犹太作王。“民族首领”这个职衔出自《洞悉圣经》“亚基老”：奥古斯都并没有立他为王。'
 links:
 - title: 'Perspicacia: «Arquelao»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arquelao/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚基老”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%9F%BA%E8%80%81/'
 - title: Mateo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/2/
   type: bible
+  zh:
+    title: '马太福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/2/'
 perspicacia: '1200000346'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚基老'
+  summary: '大希律和玛他基的儿子。父亲死后，他以民族首领的身份统治犹太、撒玛利亚和以土买；因他残暴，约瑟不敢住在他统治之下。奥古斯都在他执政第九或第十年把他流放。'
+  reason: '《洞悉圣经》“亚基老”（第2–4段）和太2:22的学习注释。'
+  checked_on: '2026-11-25'
+  status: pending

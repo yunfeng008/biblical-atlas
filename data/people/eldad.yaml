@@ -3,6 +3,8 @@ id: eldad
 name: Eldad
 names:
 - name: Eldad
+  zh:
+    name: 尔达德
 perspicacia: '1200001281'
 summary: Anciano de Israel, uno de los 70 que Moisés reunió para que le ayudaran con el pueblo. Se quedó en el campamento
   en vez de acudir a la tienda, y allí recibió el espíritu y profetizó, como Medad.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Eldad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eldad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊利达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%88%A9%E8%BE%BE/
 relations:
 - type: accompanies
   person: moises
@@ -26,6 +31,9 @@ relations:
     su carga.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民11:16、17、26：他登记在七十位长老当中，得了摩西的部分灵感，分担摩西的重担。
+    caption: 的助手
 - type: accompanies
   person: medad
   word: companion
@@ -37,5 +45,14 @@ relations:
   reason: 'Nú 11:26, 27: los dos se quedaron en el campamento y allí se pusieron a profetizar.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民11:26、27：他们两人留在营里，在那里开始说预言。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 尔达德
+  reason: 《洞悉圣经》“尔达德”；民11:16、17、24-29。
+  summary: 以色列的长老，是摩西召集来协助他管理百姓的七十人之一。他没有去会幕，而是留在营里，在那里得了灵感说预言，和米达一样。
+  checked_on: '2026-11-27'
+  status: pending

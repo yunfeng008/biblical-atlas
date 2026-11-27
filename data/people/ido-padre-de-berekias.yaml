@@ -3,6 +3,8 @@ id: ido-padre-de-berekias
 name: Idó
 names:
 - name: Idó
+  zh:
+    name: 易多
 perspicacia: 1200002135#4
 disambiguation: Abuelo del profeta Zacarías. No es el Idó de las visiones que consultó el compilador de Crónicas, ni el padre
   de Ahinadab, ni el jefe de los netineos de Casifía.
@@ -23,9 +25,15 @@ links:
 - title: 'Perspicacia: «Idó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Id%C3%B3/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊多”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%A4%9A/
 - title: Zacarías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Zacar%C3%ADas/1/
   type: bible
+  zh:
+    title: 撒迦利亚书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/1/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -46,3 +54,16 @@ relations:
     persona.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“易多”第4、5条：先知的祖父和跟着所罗巴伯回来的祭司可能是同一个人。
+
+zh:
+  disambiguation: 先知撒迦利亚的祖父。不是历代志编者查阅其著作的先见，也不是亚希拿达的父亲，也不是迦西斐雅尼提宁人的首领。
+  name: 易多
+  not_claimed:
+  - 他就是公元前537年跟着所罗巴伯回来的祭司易多：《洞悉圣经》“易多”认为有可能，不肯定。
+  - 易多是先知：《洞悉圣经》“比利家”第7条这样称呼他，但“易多”和“撒迦利亚”第20条把先知的称号给了他的孙子。
+  reason: 《洞悉圣经》“易多”第4条；亚1:1、7。
+  summary: 先知撒迦利亚的祖父，是他儿子比利家所生。撒迦利亚在为自己的信息注明日期时，把他列入世系。
+  checked_on: '2026-11-27'
+  status: pending

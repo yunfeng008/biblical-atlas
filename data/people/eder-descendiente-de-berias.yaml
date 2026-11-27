@@ -3,6 +3,8 @@ id: eder-descendiente-de-berias
 name: Éder
 names:
 - name: Éder
+  zh:
+    name: 以得
 perspicacia: 1200001257#1
 summary: Benjamita de la casa de Berías que vivió en Jerusalén.
 reason: Perspicacia «Éder», núm. 1; 1Cr 8:15, 16, 28.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Éder»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89der/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以德”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%BE%B7/
 relations:
 - type: kin
   person: berias-hijo-de-elpaal
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 8:16 lo pone entre los hijos de Berías; Perspicacia «Éder» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:16把他列在比利亚的儿子当中；《洞悉圣经》“以得”没有说明他是儿子还是后代。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -32,8 +39,18 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单中的父家首领们住在耶路撒冷。
 checked_on: '2026-10-12'
 status: verified
 disambiguation: Éder, benjamita de la casa de Berías; no el levita hijo de Musí.
 distinct_from:
 - eder-hijo-de-musi
+
+zh:
+  disambiguation: 比利亚家的便雅悯人以得；不是母示的儿子利未人以得。
+  name: 以得
+  reason: 《洞悉圣经》“以得”第1条；代上8:15、16、28。
+  summary: 比利亚家的便雅悯人，住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

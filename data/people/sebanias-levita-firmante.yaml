@@ -3,6 +3,8 @@ id: sebanias-levita-firmante
 name: Sebanías
 names:
 - name: Sebanías
+  zh:
+    name: 示巴尼
 perspicacia: 1200003971#4
 summary: Otro levita llamado Sebanías que selló la promesa de 455 a.e.c., por sí mismo o en nombre de un antepasado.
 reason: Perspicacia «Sebanías», núm. 4; Ne 10:12.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Sebanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seban%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“舍巴尼雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%88%8D%E5%B7%B4%E5%B0%BC%E9%9B%85/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -22,3 +27,11 @@ distinct_from:
 - sebanias-sacerdote-repatriado
 - sebanias-trompetista
 disambiguation: Sebanías, segundo levita Sebanías de la lista de Ne 10 (v. 12) (Perspicacia «Sebanías», núm. 4).
+
+zh:
+  disambiguation: 示巴尼，尼10章名单里第二位叫示巴尼的利未人（第12节）（《洞悉圣经》“示巴尼”第4条）。
+  name: 示巴尼
+  reason: 《洞悉圣经》“示巴尼”第4条；尼10:12。
+  summary: 另一位叫示巴尼的利未人，他签署了公元前455年的应许，代表他自己或一位先祖。
+  checked_on: '2026-11-27'
+  status: pending

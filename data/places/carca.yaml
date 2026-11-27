@@ -3,8 +3,13 @@ id: carca
 name: Carcá
 names:
 - name: Carcá
+  zh:
+    name: 加甲
 - name: Qarqá
   note: Grafía de Perspicacia; quizá significa «suelo».
+  zh:
+    name: 加甲
+    note: 《洞悉圣经》的拼法；可能意思是“土地”。
 type: region
 lat: 30.666667
 lon: 34.366667
@@ -24,5 +29,16 @@ links:
 - title: 'Perspicacia: «Qarqá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Qarq%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“加甲”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E7%94%B2/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 加甲
+  summary: 犹大南部边界上在亚达和押门之间的一个点。不知道它在哪里；有人把它放在一处古老坚固的水池附近，靠近人们认为押门在的地方。
+  reason: 《洞悉圣经》“加甲”；书15:3。OpenBible：只取这个点。
+  coord_note: 因盖塞默的点，OpenBible 唯一的定点，《洞悉圣经》把它给押门。《洞悉圣经》说，在那处泉水东南偏东约4公里有一处水池。
+  checked_on: '2026-11-25'
+  status: pending

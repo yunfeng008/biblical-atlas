@@ -3,6 +3,8 @@ id: bat-seba
 name: Bat-Seba
 names:
 - name: Bat-Seba
+  zh:
+    name: 拔示巴
 perspicacia: '1200000581'
 summary: Esposa de Urías el hitita e hija de Eliam. David cometió adulterio con ella y, muerto Urías, se casó con ella. Fue
   madre de Salomón y llegó a reina madre.
@@ -20,13 +22,21 @@ links:
 - title: 'Perspicacia: «Bat-seba»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bat-seba/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拔示巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%94%E7%A4%BA%E5%B7%B4/
 - title: Salmo 51 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/51/
   type: bible
+  zh:
+    title: 诗篇 51（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/51/
 history:
 - date: '2026-09-30'
   change: El resumen se escribe con palabras propias; repetía ocho palabras seguidas de 2Sa 11:3.
   source: 2-samuel-11
+  zh:
+    change: 摘要改用自己的话写；原先连续八个字重复撒下11:3。
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -41,6 +51,8 @@ relations:
     es seguro que sea el mismo Eliam (2Sa 11:3; 23:34).'
   checked_on: '2026-09-29'
   status: pending
+  zh:
+    reason: 《洞悉圣经》“拔示巴”和“亚希多弗”：她的父亲以连是亚希多弗的儿子，所以亚希多弗应该是她的祖父，不过不能肯定就是同一个以连（撒下11:3；23:34）。
 - type: kin
   person: eliam-padre-de-bat-seba
   word: father
@@ -52,6 +64,8 @@ relations:
   reason: 2Sa 11:3 la presenta como hija de Eliam.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下11:3说她是以连的女儿。
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -62,6 +76,8 @@ relations:
     su casa en Jerusalén, cerca del palacio.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下11:2—4：大卫从王宫的屋顶上看见她，她就回家去了；《洞悉圣经》“乌利亚”第1条说她的家在耶路撒冷，靠近王宫。
 - type: tie
   person: natan-profeta
   word: adviser
@@ -72,3 +88,12 @@ relations:
   reason: '1Re 1:11-14: Natán le aconseja cómo salvar su vida y la de Salomón y qué decirle al rey.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上1:11—14：拿单教她怎样保住自己和所罗门的性命，以及对王说什么。
+
+zh:
+  name: 拔示巴
+  reason: 《洞悉圣经》“拔示巴”；太1:6的注释认定她就是乌利亚的妻子。
+  summary: 赫人乌利亚的妻子，以连的女儿。大卫和她犯了奸淫，乌利亚死后娶了她。她是所罗门的母亲，后来成为太后。
+  checked_on: '2026-11-27'
+  status: pending

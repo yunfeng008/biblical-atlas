@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1077-1038 a.e.c.
+  zh:
+    text: '公元前1077–1038年'
 places:
 - hebron
 - jerusalen
@@ -25,3 +27,10 @@ sources:
 search: David rey
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '大卫统治全以色列'
+  summary: '作王四十年：先在希伯仑统治犹大，自公元前1070年起在耶路撒冷统治全以色列。'
+  reason: '附录B7给出公元前1077至1038年的统治；研究3定出希伯仑在公元前1077年、耶路撒冷在公元前1070年（撒下5:3-7）。'
+  search: '大卫 王'
+  checked_on: '2026-11-27'
+  status: pending

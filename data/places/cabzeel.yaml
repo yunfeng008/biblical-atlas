@@ -3,10 +3,18 @@ id: cabzeel
 name: Cabzeel
 names:
 - name: Cabzeel
+  zh:
+    name: 甲薛
 - name: Qabzeel
   note: Grafía de Perspicacia; quizá significa «Dios ha recogido».
+  zh:
+    name: 甲薛
+    note: 《洞悉圣经》的拼法；可能意思是“上帝已经收取”。
 - name: Jecabzeel
   note: Forma del nombre en Ne 11:25 (Perspicacia «Jeqabzeel»).
+  zh:
+    name: 耶甲薛
+    note: 尼11:25中这个名字的形式（《洞悉圣经》“耶甲薛”）。
 type: city
 lat: 31.28619
 lon: 34.93235
@@ -29,10 +37,23 @@ links:
 - title: 'Perspicacia: «Qabzeel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Qabzeel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“甲薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%94%B2%E8%96%9B/
 history:
 - date: '2026-09-29'
   change: 2Sa 23:20 en la TNM dice que Benaya hizo sus hazañas en Cabzeel; Perspicacia «Qabzeel» recoge esa lectura entre
     las posibles. El resumen decía solo que pudo ser su tierra.
   source: 2-samuel-23
+  zh:
+    change: 撒下23:20在新世界译本里说，比拿雅在甲薛行了他的事迹；《洞悉圣经》“甲薛”把这个读法收在可能的读法中间。摘要原来只说那里可能是他的家乡。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 甲薛
+  summary: 犹大最南端的一座城，可能在霍拉废墟，在别是巴东北偏东约10公里。新世界译本把大卫勇士比拿雅的事迹放在那里。尼11:25给出了这个名字的另一种形式。
+  reason: 《洞悉圣经》“甲薛”；书15:21；撒下23:20；尼11:25。OpenBible：只取这个点。
+  coord_note: 霍拉废墟（霍尔瓦特胡尔），OpenBible 的第一个定点，《洞悉圣经》把它当作暂定的。
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: acabadas las obras de Jerusalén y antes de morir Salomón)'
+  zh:
+    text: 公元前1014–998年之间（叙事时间：耶路撒冷的工程完工之后，所罗门去世之前）
 narrative_order:
   series: 1-reyes
   order: 9015
@@ -51,17 +53,34 @@ links:
 - title: 'Perspicacia: «Salomón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salom%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“所罗门”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%80%E7%BD%97%E9%97%A8/
 - title: 1 Reyes 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/9/
   type: bible
+  zh:
+    title: 列王纪上 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/9/
 history:
 - date: '2026-10-13'
   change: 'El pasaje de Crónicas pasa de 2Cr 8:3-11 a 2Cr 8:2, 4-11: el v. 2 cuenta la reconstrucción de las ciudades de Hiram,
     y el v. 3, la conquista de Hamat-Zobá, es ya un suceso propio.'
   source: 2-cronicas-8
+  zh:
+    change: 历代志的经文从代下8:3-11改成代下8:2、4-11：第2节讲重建希兰的城邑，第3节讲攻取哈马琐巴，那已是它自己的事件。
 - date: '2026-10-13'
   change: 'El resumen añade lo que solo da 2Cr 8:4, 5: Tadmor y Bet-Horón Alta junto a la Baja, como Perspicacia «Salomón»,
     apartado «Edificación a escala nacional».'
   source: 2-cronicas-8
+  zh:
+    change: 摘要补充了只有代下8:4、5才有的内容：达莫和上伯和仑连同下伯和仑，正如《洞悉圣经》“所罗门”中“全国规模的建造”一节。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 所罗门在全国建造城邑
+  summary: 所罗门让迦南人的后代作奴工，而不是以色列人。他修建耶路撒冷的城墙和米罗，设防夏琐、米吉多、基色和达莫，建造上伯和仑和下伯和仑、巴拉、他玛和储藏城。
+  reason: 《洞悉圣经》“所罗门”中“全国规模的建造”一节：这些工程接在官府建筑之后，“黎巴嫩林宫”把官府建筑定在公元前1027–1014年。所罗门死于998年。王上9:24：法老的女儿搬进自己的王宫。
+  checked_on: '2026-11-25'
+  status: pending

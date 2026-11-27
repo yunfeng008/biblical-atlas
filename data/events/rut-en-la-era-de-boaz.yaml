@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1473 y 1301 a.e.c. (tiempo narrativo: en tiempos de los jueces y en vida de Boaz)'
+  zh:
+    text: 公元前1473–1301年之间（叙事时间：士师时代，波阿斯在世时）
 narrative_order:
   series: rut
   order: 3001
@@ -34,5 +36,15 @@ links:
 - title: Rut 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/rut/3/
   type: bible
+  zh:
+    title: 路得记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%BE%97%E8%AE%B0/3/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 路得在禾场上求波阿斯娶她
+  summary: 按拿俄米的计策，路得躺在波阿斯脚边，求他尽至近亲属的本分娶她。他答应了，除非那位更近的亲属不肯，并送她带着大麦回去。
+  reason: 得3:1-18；《洞悉圣经》“路得”第5–9段。士师时代，在进入迦南（公元前1473年，研究3）之后，波阿斯在世时：按《洞悉圣经》“波阿斯”第1条，是公元前14世纪。
+  checked_on: '2026-11-25'
+  status: pending

@@ -38,13 +38,28 @@ links:
 - title: Jeremías 41 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/41/
   type: bible
+  zh:
+    title: '耶利米书 41（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/41/'
 - title: 'Perspicacia: «Kimham»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kimham/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“金罕”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%87%91%E7%BD%95/'
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 41016 a 941016: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: '叙事次序从41016改为941016：系列按事件的日期排列，因为这卷书是按主题、不是按事情发生的顺序编排的。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '剩下的人在伯利恒附近的金罕客店停留'
+  summary: '约哈难和众首领带着从基遍救出来的人——其中有妇女、孩子和宫廷官员，停在伯利恒附近的金罕客店，打算继续去埃及：他们因基大利之死害怕迦勒底人。'
+  reason: '耶41:16-18；《洞悉圣经》“伯利恒”和“金罕”。研究3第6段：公元前607年七月暗杀之后，剩下的人因害怕迦勒底人逃往埃及。《洞悉圣经》把雅撒尼雅算在那些首领之中，但这里没有提到他。按日期排序。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: lot
 name: Lot
 names:
 - name: Lot
+  zh:
+    name: 罗得
 date:
   from: -1942
   to: -1918
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1943-1919 a.e.c. (de la entrada en Canaán a la destrucción de Sodoma)
+  zh:
+    text: 公元前1943–1919年（从进入迦南到所多玛被毁）
 summary: Sobrino de Abrahán, hijo de su hermano Harán. Fue con él de Ur a Canaán y luego se instaló cerca de Sodoma. Unos
   ángeles lo sacaron antes de la destrucción; de él vienen moabitas y ammonitas.
 reason: 'Perspicacia «Lot», párr. 1 a 6; Gé 11:27-31; 13:5-12; 19:1-38. El estudio 3: Abrahán cruza el Éufrates en 1943 a.e.c.,
@@ -28,9 +32,15 @@ links:
 - title: 'Perspicacia: «Lot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“罗得”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E5%BE%97/
 - title: Génesis 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/11/
   type: bible
+  zh:
+    title: 创世记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/11/
 relations:
 - type: kin
   person: abrahan
@@ -45,6 +55,8 @@ relations:
   reason: 'Perspicacia «Lot», párr. 1: hijo de Harán, hermano de Abrahán (Gé 11:27).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“罗得”第1段：哈兰的儿子，亚伯拉罕的兄弟（创11:27）。
 - type: kin
   person: tare
   word: grandfather
@@ -55,6 +67,8 @@ relations:
   reason: 'Perspicacia «Lot», párr. 1 y 2: nieto de Taré, con quien salió de Ur (Gé 11:31).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“罗得”第1和2段：他拉的孙子，和他拉一起离开吾珥（创11:31）。
 - type: lived_in
   place: sodoma
   inferred: false
@@ -67,6 +81,8 @@ relations:
   reason: 'Perspicacia «Lot», párr. 3 a 5: vivía en Sodoma cuando lo capturaron y cuando llegaron los ángeles (Gé 14:12; 19:1).'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“罗得”第3至5段：他被掳和天使来的时候都住在所多玛（创14:12；19:1）。
 - type: kin
   person: haran-hijo-de-tare
   word: father
@@ -76,6 +92,8 @@ relations:
   reason: 'Gé 11:27, 31: Harán fue padre de Lot.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创11:27、31：哈兰是罗得的父亲。
 - type: kin
   person: milca-hija-de-haran
   word: sister
@@ -86,6 +104,8 @@ relations:
   reason: 'Perspicacia «Milcá», núm. 1: era hermana de Lot; los dos eran hijos de Harán (Gé 11:27, 29).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“密迦”第1条：她是罗得的姐妹；两个都是哈兰的孩子（创11:27、29）。
 - type: kin
   person: isca
   word: sister
@@ -96,6 +116,8 @@ relations:
   reason: 'Perspicacia «Iscá»: era hermana de Lot; los dos eran hijos de Harán (Gé 11:27, 29).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“益迦”：她是罗得的姐妹；两个都是哈兰的孩子（创11:27、29）。
 - type: lived_in
   place: ur
   inferred: false
@@ -104,6 +126,8 @@ relations:
   reason: 'Gé 11:31: Taré se llevó a su nieto Lot de Ur de los caldeos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创11:31：他拉带着孙子罗得离开迦勒底的吾珥。
 - type: lived_in
   place: haran
   inferred: false
@@ -114,6 +138,8 @@ relations:
   reason: 'Gé 11:31: al llegar a Harán comenzaron a vivir allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创11:31：到了哈兰，他们就住在那里。
 - type: accompanies
   person: abrahan
   inferred: false
@@ -125,6 +151,8 @@ relations:
   checked_on: '2026-09-29'
   word: companion
   status: verified
+  zh:
+    reason: 创12:4和13:1、5：他跟着亚伯兰从哈兰到迦南，下到埃及，又跟着他回来。
 - type: lived_in
   place: egipto
   inferred: false
@@ -134,6 +162,8 @@ relations:
   reason: 'Gé 13:1: salió de Egipto con Abrán y Sarái.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创13:1：他跟着亚伯兰和撒莱出了埃及。
 - type: lived_in
   place: distrito-del-jordan
   inferred: false
@@ -143,6 +173,8 @@ relations:
   reason: 'Gé 13:10-12: eligió el Distrito del Jordán y se fue a vivir cerca de sus ciudades.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创13:10-12：他选了约旦河的平原，住在那里的城市附近。
 - type: lived_in
   place: zoar
   inferred: false
@@ -152,11 +184,22 @@ relations:
   reason: 'Gé 19:23, 30: llegó a Zóar al salir el sol y vivió allí hasta que el miedo lo llevó a los montes.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创19:23、30：太阳出来的时候他到了琐珥，住在那里，直到害怕进了山里。
 perspicacia: '1200002776'
 history:
 - date: '2026-09-29'
   change: 'Las citas de Génesis 13 y 19 van separadas por punto y coma: con la coma y la «y», el sitio no las reconocía y
     Lot no salía en esos capítulos.'
   source: genesis-13
+  zh:
+    change: 创世记13章和19章的引用用分号隔开：用逗号加“和”，网站认不出来，罗得就不会出现在那两章里。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 罗得
+  summary: 亚伯拉罕的侄子，他兄弟哈兰的儿子。他跟着亚伯拉罕从吾珥到迦南，后来住在所多玛附近。天使在他被毁之前把他带出来；摩押人和亚扪人从他而来。
+  reason: 《洞悉圣经》“罗得”第1至6段；创11:27-31；13:5-12；19:1-38。研究3：亚伯拉罕在公元前1943年过幼发拉底河，罗得和他在一起（创12:4）；罗得在公元前1933年之前得救，所多玛在公元前1919年受审判。
+  checked_on: '2026-11-27'
+  status: pending

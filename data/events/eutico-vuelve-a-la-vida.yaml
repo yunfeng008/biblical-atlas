@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: primavera de 56 e.c.
+  zh:
+    text: '公元56年春天'
 narrative_order:
   series: hechos
   order: 2007
@@ -35,8 +37,20 @@ history:
 - date: '2026-09-29'
   change: 'Era narrativa; el estudio 3 (párr. 26) pone el paso por Troas entre la Pascua y el Pentecostés de 56: es anclada.'
   source: si-3
+  zh:
+    change: '原来是叙事时间；研究3（第26段）把经过特罗亚的时间定在56年逾越节和五旬节之间：这是锚定年份的事件。'
 - date: '2026-09-29'
   change: La razón nombra la fuente del año.
   source: si-3
+  zh:
+    change: '原因中点明了给出年份的来源。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '犹推古在特罗亚复活'
+  summary: '保罗讲论一直到午夜。犹推古睡着了，从三楼掉下去，被人抬起来时已经死了；保罗伏在他身上，使他活了过来。'
+  reason: '《洞悉圣经》“犹推古”：这是圣经记载的最后一次复活。研究3（第26段）把经过特罗亚的时间定在56年逾越节和五旬节之间。'
+  search: '犹推古 特罗亚'
+  checked_on: '2026-11-25'
+  status: pending

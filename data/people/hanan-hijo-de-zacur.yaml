@@ -3,6 +3,8 @@ id: hanan-hijo-de-zacur
 name: Hanán
 names:
 - name: Hanán
+  zh:
+    name: 哈难
 perspicacia: 1200001850#10
 summary: Levita de confianza, hijo de Zacur y nieto de Matanías, que ayudaba a Selemías, Sadoc y Pedaya a repartir a los levitas
   sus porciones.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Hanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Han%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%8D%97/
 relations:
 - type: kin
   person: zacur-hijo-de-matanias
@@ -25,6 +30,8 @@ relations:
   reason: 'Ne 13:13: Hanán, hijo de Zacur, hijo de Matanías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼13:13：撒刻的儿子、玛他尼雅的孙子哈难。
 - type: kin
   person: matanias-abuelo-de-hanan
   word: grandfather
@@ -34,6 +41,8 @@ relations:
   reason: 'Ne 13:13: Hanán, hijo de Zacur, hijo de Matanías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼13:13：撒刻的儿子、玛他尼雅的孙子哈难。
 - type: accompanies
   person: selemias-encargado-de-los-almacenes
   word: fellow_worker
@@ -43,6 +52,8 @@ relations:
   reason: 'Ne 13:13: era el ayudante de Selemías, Sadoc y Pedaya en los almacenes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼13:13：他是示利米雅、撒督和毗大雅在库房里的助手。
 - type: accompanies
   person: sadoc-copista
   word: fellow_worker
@@ -52,6 +63,8 @@ relations:
   reason: 'Ne 13:13: era el ayudante de Selemías, Sadoc y Pedaya en los almacenes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼13:13：他是示利米雅、撒督和毗大雅在库房里的助手。
 - type: accompanies
   person: pedaya-encargado-de-los-almacenes
   word: fellow_worker
@@ -61,6 +74,8 @@ relations:
   reason: 'Ne 13:13: era el ayudante de Selemías, Sadoc y Pedaya en los almacenes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼13:13：他是示利米雅、撒督和毗大雅在库房里的助手。
 - type: same_as
   person: hanan-levita-que-explico-la-ley
   certainty: possible
@@ -71,6 +86,8 @@ relations:
   reason: 'Perspicacia «Hanán», núm. 10: quizá es el núm. 6, el levita que explicaba la Ley.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哈难”第10条：他可能就是第6条、讲解律法的利未人。
 - type: same_as
   person: hanan-levita-firmante
   certainty: possible
@@ -81,6 +98,8 @@ relations:
   reason: 'Perspicacia «Hanán», núm. 10: quizá es el núm. 7, el levita firmante.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哈难”第10条：他可能就是第7条、签署约定的利未人。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -93,3 +112,11 @@ distinct_from:
 - hanan-segundo-cabeza-del-pueblo
 disambiguation: 'Hanán núm. 10 de Perspicacia: el ayudante de los almacenes (Ne 13:13); no los demás Hanán que registra Perspicacia
   «Hanán».'
+
+zh:
+  disambiguation: 《洞悉圣经》“哈难”第10条：库房的助手（尼13:13）；不是《洞悉圣经》“哈难”条下记录的其他哈难。
+  name: 哈难
+  reason: 《洞悉圣经》“哈难”第10条；尼13:13。
+  summary: 可信赖的利未人，撒刻的儿子、玛他尼雅的孙子，帮助示利米雅、撒督和毗大雅把各份分给利未人。
+  checked_on: '2026-11-27'
+  status: pending

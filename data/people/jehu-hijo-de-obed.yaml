@@ -3,6 +3,8 @@ id: jehu-hijo-de-obed
 name: Jehú
 names:
 - name: Jehú
+  zh:
+    name: 耶户
 perspicacia: 1200002401#4
 summary: Hijo de Obed y padre de Azarías, de la familia de Jerahmeel en Judá. Su línea venía de Atái, hijo del egipcio Jarhá.
 reason: Perspicacia «Jehú», núm. 4; 1Cr 2:38.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jehú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeh%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%88%B7/
 relations:
 - type: kin
   person: obed-hijo-de-eflal
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:38: Obed fue su padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:38：俄备得是他的父亲。
 disambiguation: Jehú hijo de Obed, de Judá; no Jehú, el rey de Israel, ni el profeta Jehú hijo de Hananí.
 distinct_from:
 - jehu-hijo-de-hanani
@@ -31,3 +38,11 @@ distinct_from:
 - jehu-hijo-de-josibias
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶户
+  disambiguation: 犹大人俄备得的儿子耶户；不是以色列王耶户，也不是哈拿尼的儿子先知耶户。
+  summary: 俄备得的儿子，亚撒利雅的父亲，属犹大的耶拉篾家族。他的世系出自埃及人雅哈的儿子亚太。
+  reason: 《洞悉圣经》“耶户”第4条；代上2:38。
+  checked_on: '2026-11-27'
+  status: pending

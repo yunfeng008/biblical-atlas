@@ -3,6 +3,8 @@ id: berias-hijo-de-efrain
 name: Berías
 names:
 - name: Berías
+  zh:
+    name: 比利亚
 perspicacia: 1200000653#2
 disambiguation: Berías hijo de Efraín; no Berías hijo de Aser, el benjamita hijo de Elpaal ni el levita.
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Berías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ber%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%88%A9%E4%BA%9A/
 relations:
 - type: kin
   person: efrain
@@ -29,5 +34,15 @@ relations:
   reason: '1Cr 7:23: Efraín tuvo este hijo con su esposa y lo llamó Berías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:23：以法莲和妻子生了这个儿子，给他起名叫比利亚。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 以法莲的儿子比利亚；不是亚设的儿子比利亚、便雅悯人以利巴力的儿子或利未人。
+  name: 比利亚
+  reason: 《洞悉圣经》“比利亚”第2条；代上7:20—23。
+  summary: 以法莲的儿子，出生在他几个哥哥被迦特人杀死之后。他的名字让人想起家中的灾祸。
+  checked_on: '2026-11-27'
+  status: pending

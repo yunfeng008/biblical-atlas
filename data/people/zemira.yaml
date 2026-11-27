@@ -3,6 +3,8 @@ id: zemira
 name: Zemirá
 names:
 - name: Zemirá
+  zh:
+    name: 洗米拉
 perspicacia: '1200004693'
 summary: Benjamita de la casa de Béker y cabeza de familia. Con sus hermanos sumaba 20.200 guerreros.
 reason: Perspicacia «Zemirá»; 1Cr 7:6, 8.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Zemirá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zemir%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“萨米拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%90%A8%E7%B1%B3%E6%8B%89/
 relations:
 - type: kin
   person: beker-hijo-de-benjamin
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 7:8 lo pone entre los hijos de Béker; Perspicacia «Zemirá» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:8把他列在比结的儿子们当中；《洞悉圣经》“洗米拉”没有说明他是儿子还是后代。
 - type: born_in
   place: egipto
   inferred: true
@@ -34,5 +41,14 @@ relations:
     Jacob en 1728 a.e.c.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚利米”第1条：代上7:8比结的九个儿子都生在埃及，是雅各在公元前1728年到达之后生的。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 洗米拉
+  reason: 《洞悉圣经》“洗米拉”；代上7:6、8。
+  summary: 比结家族的便雅悯人，是一个家族的首领。他和兄弟们加起来有二万零二百名战士。
+  checked_on: '2026-11-27'
+  status: pending

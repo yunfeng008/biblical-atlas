@@ -3,6 +3,8 @@ id: himeneo
 name: Himeneo
 names:
 - name: Himeneo
+  zh:
+    name: '许米乃'
 perspicacia: '1200002120'
 date:
   from: 56
@@ -12,6 +14,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 56 y 65 e.c. (tiempo narrativo: de su expulsión, tras el aviso de Mileto, a 2 Timoteo)'
+  zh:
+    text: '约公元56–65年之间（叙事时间：从米利都嘱托之后他被开除，到提摩太后书）'
 summary: Cristiano del siglo I que abandonó la verdad. Pablo lo entregó a Satanás junto con Alejandro, es decir, lo expulsó.
   Hacia 65 seguía enseñando con Fileto que la resurrección ya había ocurrido.
 reason: 'Perspicacia «Himeneo»: probable expulsión y su enseñanza con Fileto (2Ti 2:16-18); «Alejandro», núm. 5, da la expulsión
@@ -27,19 +31,31 @@ links:
 - title: 'Perspicacia: «Himeneo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Himeneo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“许米乃”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%AE%B8%E7%B1%B3%E4%B9%83/'
 - title: 1 Timoteo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-timoteo/1/
   type: bible
+  zh:
+    title: '提摩太前书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/提摩太前书/1/'
 history:
 - date: '2026-10-13'
   change: 'La fecha llega a 65 y no a 64: hacia 65, en 2Ti 2:17, 18, Himeneo seguía enseñando con Fileto; la nota dice que
     había pasado un año o más.'
+  zh:
+    change: '日期到65年而不是64年：约在65年，提后2:17、18说许米乃仍和腓理徒一起教导；注释说已经过了一年或更久。'
   source: 2-timoteo-2
 - date: '2026-10-13'
   change: 'El resumen añade lo que cuenta 2Ti 2:17, 18: con Fileto, enseñaba que la resurrección ya había sucedido.'
+  zh:
+    change: '摘要加上提后2:17、18的内容：他和腓理徒一起教导说复活已经过去。'
   source: 2-timoteo-2
 - date: '2026-10-13'
   change: La razón nombra 2Ti 2:16-18 y su nota, que sostienen la fecha y el resumen nuevos.
+  zh:
+    change: 'reason 现在提到提后2:16-18及其注释，支持新的日期和摘要。'
   source: 2-timoteo-2
 checked_on: '2026-10-13'
 status: verified
@@ -60,3 +76,11 @@ relations:
   reason: 'La nota de 2Ti 2:18: parece que Himeneo y Fileto estaban entre los falsos maestros de Éfeso.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '提后2:18的注释：许米乃和腓理徒看来在以弗所的假教师当中。'
+zh:
+  name: '许米乃'
+  summary: '一世纪的基督徒，离弃了真理。保罗把他和亚历山大一起交给撒但，也就是开除他。约在65年，他仍和腓理徒一起教导说复活已经过去。'
+  reason: '《洞悉圣经》“许米乃”：他可能被开除，以及他和腓理徒的教导（提后2:16-18）；“亚历山大”第5条把开除当作事实。提后2:17的注释：一年之后他仍是这样。日期：从约56年的嘱托到提摩太后书。'
+  checked_on: '2026-11-25'
+  status: pending

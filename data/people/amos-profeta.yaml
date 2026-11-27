@@ -3,6 +3,8 @@ id: amos-profeta
 name: Amós
 names:
 - name: Amós
+  zh:
+    name: 阿摩司
 disambiguation: El profeta de Tecoa; no es Amós, antepasado de Jesús (Lu 3:25).
 date:
   from: -828
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 829-804 a.e.c.
+  zh:
+    text: 约公元前829-804年
 summary: Ganadero de Tecoa, en Judá, al que Jehová mandó profetizar contra el reino de Israel. El sacerdote Amasías de Betel
   intentó echarlo del país.
 reason: Perspicacia «Amós», núm. 1, párr. 1, 2, 5 y 6; Am 1:1 y 7:10-15. Su profecía cae entre 829 y 804; la Tabla cierra el
@@ -32,12 +36,21 @@ links:
 - title: 'Perspicacia: «Amós»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Am%C3%B3s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“阿摩司”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E6%91%A9%E5%8F%B8/
 - title: Amós 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/1/
   type: bible
+  zh:
+    title: 阿摩司书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/1/
 - title: 'Perspicacia: «Amós, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Am%C3%B3s-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“阿摩司书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/
 relations:
 - type: lived_in
   place: tecoa
@@ -49,9 +62,19 @@ relations:
   reason: Am 1:1 lo sitúa entre los ganaderos de Tecoa.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 摩1:1说他是提哥亚的牧人之一。
 perspicacia: 1200000246#1
 checked_on: '2026-09-30'
 status: verified
 distinct_from:
 - amos-hijo-de-nahum
 - amoz
+
+zh:
+  disambiguation: 提哥亚的先知；不是耶稣的先祖阿摩司（路3:25）。
+  name: 阿摩司
+  reason: 《洞悉圣经》“阿摩司”第1条第1、2、5、6段；摩1:1和7:10-15。他的预言在829至804年之间；书卷表把这卷书的完成定在约804年。
+  summary: 犹大提哥亚的牧人，耶和华派他去向以色列王国说预言。伯特利的祭司亚玛谢想把他赶出那地。
+  checked_on: '2026-11-27'
+  status: pending

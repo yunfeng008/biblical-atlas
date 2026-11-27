@@ -5,6 +5,9 @@ names:
 - name: Manasés
   note: Territorio de la tribu que descendía de Manasés, hijo de José. Media tribu se asentó al este del Jordán y la otra
     media al oeste.
+  zh:
+    name: 玛拿西
+    note: 玛拿西支派的领土，玛拿西是约瑟的儿子。半个支派住在约旦河东，另半个住在约旦河西。
 type: region
 lat: null
 lon: null
@@ -28,6 +31,10 @@ candidates:
   note: 'Centro calculado por nosotros: punto medio entre Siquem (32,2136 N; 35,2819 E) y Meguido (32,5853 N; 35,1844 E) de
     OpenBible. El radio de 25 km también es nuestro.'
   coord_source: calculation
+  zh:
+    name: 西边的半个支派，在以法莲以北
+    note: 我们算的中心：OpenBible 的示剑（北纬32.2136度，东经35.2819度）和米吉多（北纬32.5853度，东经35.1844度）的中点。25公里的半径也是我们定的。
+    reason: 《洞悉圣经》：南边跟以法莲接壤，北边跟亚设和以萨迦接壤，西边是地中海；在以萨迦境内有米吉多等城市。
 - name: 'Media tribu del este: Basán y parte de Galaad'
   geometry:
     type: zone
@@ -43,6 +50,10 @@ candidates:
   note: 'Centro: el punto de Basán de OpenBible. El radio de 40 km es nuestro.'
   coord_source: openbible:aa7a40a
   coord_url: https://www.openbible.info/geo/ancient/aa7a40a/bashan
+  zh:
+    name: 东边的半个支派：巴珊和基列的一部分
+    note: 中心：OpenBible 的巴珊的点。40公里的半径是我们定的。
+    reason: 《洞悉圣经》：东边的产业包括巴珊和基列的一部分，玛哈念在跟迦得的边界上。
 summary: 'Territorio de la tribu de Manasés, partido en dos por el Jordán: al este, Basán y parte de Galaad; al oeste, una
   franja al norte de Efraín que llegaba hasta el Mediterráneo.'
 reason: Perspicacia «Manasés», núm. 2, apartado «Herencia de la tierra»; Sl 108:8. Zonas calculadas por nosotros.
@@ -70,11 +81,28 @@ links:
 - title: 'Perspicacia: «Manasés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Manas%C3%A9s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛拿西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8B%BF%E8%A5%BF/
 - title: Salmo 108 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/108/
   type: bible
+  zh:
+    title: 诗篇 108（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/108/
 - title: Salmo 60 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/60/
   type: bible
+  zh:
+    title: 诗篇 60（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/60/
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: 玛拿西
+  not_claimed:
+  - 我们不画它的边界；地图上的区域只是在领土内的一个参考。
+  reason: 《洞悉圣经》“玛拿西”第2条“分得土地”部分；诗108:8。区域是我们算的。
+  summary: 玛拿西支派的领土，被约旦河分成两半：东边是巴珊和基列的一部分；西边是从以法莲以北到地中海的一条地带。
+  checked_on: '2026-11-25'
+  status: pending

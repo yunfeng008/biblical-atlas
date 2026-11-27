@@ -3,6 +3,8 @@ id: hezion
 name: Hezión
 names:
 - name: Hezión
+  zh:
+    name: 希旬
 perspicacia: '1200002012'
 not_claimed:
 - 'Que Hezión sea el Rezón de 1Re 11:23: Perspicacia solo recoge que hay quien lo piensa.'
@@ -15,8 +17,23 @@ links:
 - title: 'Perspicacia: «Hezión»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hezi%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希旬”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E6%97%AC/
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: 列王纪上 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 希旬
+  not_claimed:
+  - 希旬就是王上11:23的利逊：《洞悉圣经》只提到有人这样认为。
+  reason: 《洞悉圣经》“希旬”；王上15:18。
+  summary: 叙利亚王便哈达一世的祖父，是他儿子塔伯利们所生。圣经只在这个家谱里提到他。
+  checked_on: '2026-11-27'
+  status: pending

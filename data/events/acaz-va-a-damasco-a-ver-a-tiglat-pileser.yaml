@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y 746 a.e.c. (tiempo narrativo: tras la toma de Damasco, en el reinado de Acaz)'
+  zh:
+    text: '公元前762至746年间（叙事时间：大马士革被攻陷之后，亚哈斯在位期间）'
 narrative_order:
   series: 2-reyes
   order: 16012
@@ -37,8 +39,21 @@ links:
 - title: 2 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/16/
   type: bible
+  zh:
+    title: '列王纪下 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/16/'
 - title: 'Perspicacia: «Acaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acaz/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚哈斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88%E6%96%AF/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '亚哈斯去大马士革见提格拉·毗列色三世'
+  summary: '亚哈斯去大马士革见亚述王。他在那里看见一座祭坛，就把祭坛的样式和建造方法画成图样寄给祭司乌利亚。'
+  reason: '王下16:10；《洞悉圣经》“亚哈斯”第1条认为，他是作为臣属的王去朝见的。没有具体年份：在大马士革被攻陷之后，亚哈斯在位期间（公元前762-746年，附录A6-B）。'
+  checked_on: '2026-11-25'
+  status: pending

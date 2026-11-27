@@ -3,6 +3,8 @@ id: itran-de-aser
 name: Itrán
 names:
 - name: Itrán
+  zh:
+    name: 益兰
 perspicacia: 1200002242#2
 disambiguation: Itrán de Aser; no Itrán hijo de Disón, descendiente de Seír el horeo.
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Itrán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Itr%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“益兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%8A%E5%85%B0/
 relations:
 - type: kin
   person: zofa
@@ -28,6 +33,8 @@ relations:
     Zofah.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:37把他列在琐法的儿子之中；《洞悉圣经》“益兰”第2条称他为经由琐法出自亚设的后裔。
 - type: same_as
   person: jeter-de-aser
   certainty: probable
@@ -39,5 +46,15 @@ relations:
   reason: Perspicacia «Itrán», núm. 2, y «Jéter», núm. 4, ven probable que Itrán (1Cr 7:37) y Jéter (7:38) sean la misma persona.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“益兰”第2条和“益帖”第4条认为，益兰（代上7:37）和益帖（7:38）很可能是同一个人。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚设的益兰；不是底顺的儿子益兰（西珥的何利人的后裔）。
+  name: 益兰
+  reason: 《洞悉圣经》“益兰”第2条；代上7:30、36、37。
+  summary: 琐法的家族的亚设人。《洞悉圣经》认为他很可能就是第38节的益帖。
+  checked_on: '2026-11-27'
+  status: pending

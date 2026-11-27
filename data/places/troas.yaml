@@ -3,6 +3,8 @@ id: troas
 name: Troas
 names:
 - name: Troas
+  zh:
+    name: '特罗亚'
 type: port
 lat: 39.75194
 lon: 26.15861
@@ -23,8 +25,20 @@ links:
 - title: 'Perspicacia: «Troas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Troas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“特洛阿斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E6%B4%9B%E9%98%BF%E6%96%AF/'
 - title: Hechos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/16/
   type: bible
+  zh:
+    title: '使徒行传 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/16/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '特罗亚'
+  summary: '小亚细亚西北部的主要港口；保罗在这里看见马其顿人的异象，其他旅程中也回来过。'
+  reason: '《洞悉圣经》“特洛阿斯”描述此地；见徒16:8-10。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

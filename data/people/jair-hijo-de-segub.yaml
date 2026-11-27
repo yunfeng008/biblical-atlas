@@ -3,6 +3,8 @@ id: jair-hijo-de-segub
 name: Jaír
 names:
 - name: Jaír
+  zh:
+    name: 睚珥
 perspicacia: 1200002305#1
 disambiguation: Jaír, el que tomó Havot-Jaír en tiempos de Moisés; no el juez Jaír, quizá descendiente suyo, ni el padre de
   Mardoqueo, ni el de Elhanán.
@@ -19,12 +21,21 @@ links:
 - title: 'Perspicacia: «Jaír»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ja%C3%ADr/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“崖珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B4%96%E7%8F%A5/
 - title: 'Perspicacia: «Havot-jaír»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Havot-ja%C3%ADr/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈沃特崖珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%B2%83%E7%89%B9%E5%B4%96%E7%8F%A5/
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: 民数记 32（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/
 relations:
 - type: kin
   person: manases-hijo-de-jose
@@ -39,6 +50,8 @@ relations:
     de Hezrón (1Cr 2:21, 22).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 民32:41称他为玛拿西的儿子，即后裔。《洞悉圣经》“睚珥”第1条：这来自希斯仑的玛拿西妻子（代上2:21、22）。
 - type: kin
   person: segub-hijo-de-hezron
   word: father
@@ -48,6 +61,8 @@ relations:
   reason: '1Cr 2:22: Segub fue padre de Jaír.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:22：西割生了睚珥。
 - type: kin
   person: hezron-hijo-de-perez
   word: grandfather
@@ -57,6 +72,8 @@ relations:
   reason: '1Cr 2:21, 22: hijo de Segub, el hijo de Hezrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:21、22：他是西割的儿子，西割是希斯仑的儿子。
 - type: kin
   person: makir-hijo-de-manases
   word: great_grandfather
@@ -66,13 +83,25 @@ relations:
   reason: '1Cr 2:21-23: Segub era nieto de Makir por su madre; el v. 23 cuenta a Jaír entre los descendientes de Makir.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:21-23：西割的母亲是玛吉的孙女；第23节把睚珥算在玛吉的后裔之中。
 history:
 - date: '2026-10-12'
   change: Añade al padre de Elhanán, nuevo homónimo de Perspicacia «Jaír», núm. 4.
   source: 1-cronicas-20
+  zh:
+    change: 加上伊勒哈难的父亲——《洞悉圣经》“睚珥”第4条的新同名者。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - jair-juez
 - jair-padre-de-elhanan
 - jair-padre-de-mardoqueo
+
+zh:
+  disambiguation: 睚珥，摩西时代夺取哈倭特睚珥的人；不是士师睚珥（也许是他的后裔），也不是末底改的父亲，也不是伊勒哈难的父亲。
+  name: 睚珥
+  reason: 《洞悉圣经》“睚珥”第1条和“哈倭特睚珥”；民32:41。档案 id 用的是他父亲西割的名字（代上2:22）。
+  summary: 摩西的同代人，夺取了基列的帐篷村庄，给它们起名哈倭特睚珥。他被算在玛拿西支派，虽然按父系他出自犹大，经由希斯仑。
+  checked_on: '2026-11-27'
+  status: pending

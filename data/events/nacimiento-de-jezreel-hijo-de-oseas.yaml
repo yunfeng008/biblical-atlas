@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: '829-791 a.e.c. (tiempo narrativo: tras la boda y antes del fin de la casa de Jehú)'
+  zh:
+    text: '公元前829–791年（叙事时间：婚后、耶户家结束之前）'
 narrative_order:
   series: oseas
   order: 1003
@@ -36,5 +38,15 @@ links:
 - title: Oseas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/1/
   type: bible
+  zh:
+    title: '何西阿书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/1/'
 checked_on: '2026-10-03'
 status: verified
+
+zh:
+  title: '耶斯列出生，何西阿的儿子'
+  summary: '歌篾给何西阿生了一个儿子。耶和华给他起名叫耶斯列：他很快要向耶户家追讨耶斯列的血债，终结以色列国的统治，在耶斯列谷折断他们的弓。'
+  reason: '婚后出生（从829年起）。何1:4宣告耶户家很快要受罚；《洞悉圣经》“耶斯列”第4条认为这应验在沙龙杀死撒迦利亚的时候，约公元前791年，按附录A6-B。'
+  checked_on: '2026-11-25'
+  status: pending

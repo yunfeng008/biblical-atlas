@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+  zh:
+    text: 公元前1070–约公元前1040年之间（叙事时间：押沙龙叛乱之后，大卫已在耶路撒冷作王）
 narrative_order:
   series: 2-samuel
   order: 20001
@@ -34,5 +36,15 @@ links:
 - title: 2 Samuel 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/20/
   type: bible
+  zh:
+    title: 撒母耳记下 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/20/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 示巴煽动以色列人反叛大卫
+  summary: 比基利的儿子示巴吹号，宣告以色列与大卫无份。北方的支派跟随他；犹大陪王从约旦河回到耶路撒冷。
+  reason: 撒下20:1、2。“那里”看来是指吉甲的争论（撒下19:40-43）；没有具名地点，不定位任何人。年代：从1070年（研究3）到约1040年，撒母耳记下结束（各卷书年表）。
+  checked_on: '2026-11-25'
+  status: pending

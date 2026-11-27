@@ -3,6 +3,8 @@ id: cisterna-de-sira
 name: Cisterna de Sirá
 names:
 - name: Cisterna de Sirá
+  zh:
+    name: 西拉井
 type: well
 lat: 31.541919
 lon: 35.098819
@@ -22,8 +24,22 @@ links:
 - title: 'Perspicacia: «Sirá, Cisterna de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sir%C3%A1-Cisterna-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“锡拉水池”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%94%A1%E6%8B%89%E6%B0%B4%E6%B1%A0/
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: 撒母耳记下 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/3/
 checked_on: '2026-10-19'
 status: verified
+
+zh:
+  name: 西拉井
+  summary: 希伯仑附近的一口水池或水井。约押的使者在那里追上押尼珥，让他回城，约押在城里杀了他。
+  reason: 《洞悉圣经》“锡拉水池”；撒下3:26、27。OpenBible：只取这个点。
+  coord_note: 因撒拉，OpenBible 的第一个定点：在希伯仑西北约2.5公里的一处泉水或水井，《洞悉圣经》只认为可能。
+  checked_on: '2026-11-25'
+  status: pending

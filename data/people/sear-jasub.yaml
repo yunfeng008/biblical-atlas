@@ -4,6 +4,9 @@ name: Sear-Jasub
 names:
 - name: Sear-Jasub
   note: 'La nota de Is 7:3 da su sentido: «solo un resto volverá».'
+  zh:
+    name: 施亚雅述
+    note: 赛7:3的注释给出他名字的意思：“剩下的余民必归回。”
 perspicacia: '1200003969'
 summary: Primer hijo de Isaías. Fue con su padre a llevar a Acaz el mensaje de Jehová. Su nombre anunciaba que solo un resto
   volvería del destierro, como pasó en 537 a.e.c.
@@ -17,9 +20,15 @@ links:
 - title: 'Perspicacia: «Sear-jasub»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sear-jasub/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“施亚雅述”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%96%BD%E4%BA%9A%E9%9B%85%E8%BF%B0/
 - title: Isaías 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/7/
   type: bible
+  zh:
+    title: 以赛亚书 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/7/
 relations:
 - type: kin
   person: isaias
@@ -31,6 +40,8 @@ relations:
   reason: 'Is 7:3: Jehová manda a Isaías salir con su hijo Sear-Jasub.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛7:3：耶和华吩咐以赛亚带着儿子施亚雅述出去。
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -41,5 +52,14 @@ relations:
     Sear-Jasub como uno de ellos.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《全部圣经》第23卷第3段说以赛亚和妻子、至少两个儿子住在耶路撒冷；赛7:3提到施亚雅述是其中一个儿子。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 施亚雅述
+  reason: 《洞悉圣经》“施亚雅述”和“以赛亚”中论他家庭的一节；赛7:3和8:18。
+  summary: 以赛亚的长子。他和父亲一起去给亚哈斯传达耶和华的信息。他的名字宣告只有余民会从被掳之地归回，公元前537年果然如此。
+  checked_on: '2026-11-27'
+  status: pending

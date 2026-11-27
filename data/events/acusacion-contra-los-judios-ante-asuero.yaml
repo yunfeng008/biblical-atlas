@@ -2,6 +2,8 @@
 id: acusacion-contra-los-judios-ante-asuero
 title: Acusan a los judíos ante Asuero
 date:
+  zh:
+    text: '公元前530至528年之间（叙事时间：亚哈随鲁统治初期，很可能是冈比西斯，他在位期间为公元前529至522年）'
   from: -529
   to: -527
   precision: range
@@ -34,5 +36,15 @@ links:
 - title: Esdras 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/4/
   type: bible
+  zh:
+    title: '以斯拉记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/4/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '犹太人在亚哈随鲁面前被控告'
+  summary: '亚哈随鲁统治初期，犹太人的仇敌写信控告住在犹大和耶路撒冷的人。经文没有记载王如何回应。'
+  reason: '《洞悉圣经》“波斯，波斯人”和“亚达薛西”第1条认为这位亚哈随鲁是冈比西斯，按“亚哈随鲁”第2条，他于公元前529至522年在位。犹大没有有档案的人物：在场人物为空。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: lahad
 name: Lahad
 names:
 - name: Lahad
+  zh:
+    name: 拉哈
 perspicacia: '1200002664'
 summary: Judaíta, segundo hijo de Jáhat que se nombra; con su hermano Ahumái dio origen a los zoratitas.
 reason: Perspicacia «Lahad»; 1Cr 4:2.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Lahad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lahad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E5%93%88/
 relations:
 - type: kin
   person: jahat-hijo-de-reaya
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 4:2: Jáhat fue padre de Lahad.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:2：雅哈生了拉哈。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 拉哈
+  summary: 犹大人，雅哈点名的第二个儿子；他和兄弟亚户买成了琐拉人的祖先。
+  reason: 《洞悉圣经》“拉哈”；代上4:2。
+  checked_on: '2026-11-27'
+  status: pending

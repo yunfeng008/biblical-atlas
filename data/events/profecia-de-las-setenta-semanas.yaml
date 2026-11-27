@@ -2,6 +2,8 @@
 id: profecia-de-las-setenta-semanas
 title: Daniel recibe la profecía de las setenta semanas
 date:
+  zh:
+    text: '玛代人大利乌第一年（约公元前539-538年）'
   from: -538
   to: -537
   precision: range
@@ -32,20 +34,37 @@ links:
 - title: 'Perspicacia: «Daniel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Daniel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“但以理”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%86%E4%BB%A5%E7%90%86/'
 - title: Daniel 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/9/
   type: bible
+  zh:
+    title: '但以理书 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/9/'
 history:
 - date: '2026-10-14'
   change: 'La oración de los versículos 3 a 19 es parte de la misma escena: Gabriel llega mientras Daniel sigue orando (Da
     9:20, 21).'
   source: daniel-9
+  zh:
+    change: '第3至19节的祷告是同一场景的一部分：加百列来到时但以理仍在祷告（但9:20、21）。'
 - date: '2026-10-14'
   change: La razón dice dónde estaba Daniel y por qué el suceso va en el segundo tramo de la serie daniel, tras la caída de
     Babilonia y Da 6.
   source: dp-11
+  zh:
+    change: '理由说明但以理当时在哪里，以及为什么这件事排在但以理系列的第二个阶段，即巴比伦陷落和但6之后。'
 narrative_order:
   series: daniel
   order: 109001
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '但以理得到七十个七的预言'
+  summary: '玛代人大利乌在位第一年，但以理从耶利米的话明白七十年的荒凉期已经结束。他为耶路撒冷祷告，加百列就向他揭示了但9:24-27的七十个七。'
+  reason: '大利乌第一年，在巴比伦被攻取和居鲁士第一年之间（《洞悉圣经》「大流士」第1条和「居鲁士」）；但以理仍在巴比伦（《要留意但以理的预言！》第11章）。此事排在狮子坑之后。'
+  checked_on: '2026-11-25'
+  status: pending

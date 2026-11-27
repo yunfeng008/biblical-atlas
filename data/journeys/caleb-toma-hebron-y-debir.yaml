@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: del reparto de 1467 al final del libro de Josué)'
+  zh:
+    text: '公元前1467年到1450年之间（叙事时间：从1467年分地到约书亚记结束）'
 companions: []
 summary: Caleb, con 85 años, pide Hebrón a Josué en Guilgal. Echa de la ciudad a los tres hijos de Anac y sube contra Debir,
   que conquista Otniel; Caleb le da por esposa a su hija Acsá.
@@ -49,6 +51,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他想起摩西在加低斯巴尼亚向他作的应许。'
+    reason: '书14:6：犹大人到吉甲见约书亚，迦勒求希伯仑。日期见“迦勒求希伯仑，约书亚给了他”事件。'
 - order: 2
   place: hebron
   reference: Jos 15:13, 14; Jue 1:10, 20
@@ -60,6 +65,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: después del reparto de 1467 y antes de que se acabara el libro de Josué)'
+    zh:
+      text: '公元前1467年到1450年之间（叙事时间：1467年分地之后、约书亚记结束之前）'
   note: Echa a Sesái, Ahimán y Talmái.
   reason: 'Jos 15:14: Caleb expulsa de Hebrón a los tres hijos de Anac. Sin año propio: fecha del suceso «Caleb echa de Hebrón
     a los tres hijos de Anac».'
@@ -70,6 +77,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他赶走示筛、亚希幔和挞买。'
+    reason: '书15:14：迦勒把亚衲的三个儿子赶出希伯仑。没有具体年份：日期见“迦勒把亚衲的三个儿子赶出希伯仑”事件。'
 - order: 3
   place: debir
   reference: Jos 15:15-19; Jue 1:11-15
@@ -81,6 +91,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: después del reparto de 1467 y antes de que se acabara el libro de Josué)'
+    zh:
+      text: '公元前1467年到1450年之间（叙事时间：1467年分地之后、约书亚记结束之前）'
   note: Otniel toma la ciudad y se casa con Acsá.
   reason: 'Jos 15:15: desde Hebrón, Caleb sube contra Debir, antes Quiryat-Séfer. Fecha del suceso «Otniel toma Debir y se
     casa con Acsá».'
@@ -91,3 +103,12 @@ stops:
   - it-otniel
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '俄陀聂攻取那城，娶了押撒。'
+    reason: '书15:15：迦勒从希伯仑上去攻打底璧，旧名基列西弗。日期见“俄陀聂攻取底璧，娶押撒为妻”事件。'
+zh:
+  name: '迦勒攻取希伯仑和底璧'
+  summary: '85岁的迦勒在吉甲向约书亚求希伯仑。他把亚衲的三个儿子赶出那城，又上去攻打底璧，俄陀聂攻取了底璧；迦勒把女儿押撒嫁给了他。'
+  reason: '书14:6-15和15:13-19记述请求和两次征服，士1:10-15也记述了。研究3把分地定在公元前1467年；其余没有具体年份。'
+  checked_on: '2026-11-25'
+  status: pending

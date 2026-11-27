@@ -3,11 +3,19 @@ id: dibon
 name: Dibón
 names:
 - name: Dibón
+  zh:
+    name: 底本
 - name: Dibón-Gad
   note: Así sale entre las etapas de Nú 33:45, 46; Perspicacia cree que el nombre compuesto se lo dieron los gaditas al reconstruirla.
+  zh:
+    name: 底本迦得
+    note: 它在民33:45、46的路程中这样出现；《洞悉圣经》认为，迦得人重建它时给它起了这个复合名字。
 - name: Dhiban
   modern: true
   note: Ciudad actual con la que Perspicacia identifica Dibón, unos 5 km al norte del Arnón; allí apareció la Piedra Moabita.
+  zh:
+    name: 底班
+    note: 今天的城市，《洞悉圣经》把底本定为它，在亚嫩河以北约5公里；摩押石碑在那里出现。
 type: city
 lat: 31.502236
 lon: 35.776574
@@ -31,21 +39,43 @@ links:
 - title: 'Perspicacia: «Dibón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dib%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底本”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E6%9C%AC/
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: 民数记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: 民数记 32（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: 民数记 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/
 history:
 - date: '2026-09-30'
   change: Añade que Isaías la condena como ciudad moabita, menos de dos siglos después de Mesá (Perspicacia «Dibón», núm.
     1, párr. 4).
   source: isaias-15
+  zh:
+    change: 加上以赛亚谴责它为摩押的城，那时离米沙不到两个世纪（《洞悉圣经》“底本”第1条第4段）。
 checked_on: '2026-10-12'
 status: verified
 coord_note: Punto de OpenBible en Tell Dhiban, con que hoy se identifica, unos 5 km al norte del Arnón. Allí apareció la Piedra
   Moabita.
+
+zh:
+  name: 底本
+  summary: 死海东边的一座城，在亚嫩河以北约5公里，西宏从摩押夺去，以色列后来夺取。摩押石碑在1868年在那里发现。以赛亚时代它又是摩押的城。
+  reason: 《洞悉圣经》“底本”第1条；民21:30。今天是底班。OpenBible：只取这个点。
+  coord_note: OpenBible 在特尔底班的点，今天把它定为底本，在亚嫩河以北约5公里。摩押石碑在那里发现。
+  checked_on: '2026-11-25'
+  status: pending

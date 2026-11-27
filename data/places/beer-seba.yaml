@@ -3,14 +3,25 @@ id: beer-seba
 name: Beer-Seba
 names:
 - name: Beer-Seba
+  zh:
+    name: '别是巴'
 - name: Beer-seba
   note: Grafía de Perspicacia.
+  zh:
+    name: '别是巴'
+    note: '《洞悉圣经》的拼写。'
 - name: Tell es-Sabaʽ (Tel Beʼer Shevaʽ)
   modern: true
   note: Tell con el que Perspicacia identifica la ciudad de los jueces, 4 km al este de la ciudad moderna de Beʼer Shevaʽ.
+  zh:
+    name: '特尔萨巴（特尔别是巴）'
+    note: '《洞悉圣经》用以认定士师时代城市的遗址，位于现代城市贝尔谢巴以东4公里。'
 parts:
 - name: Sibá
   note: Nombre que Isaac dio al pozo que cavaron sus siervos; de él viene el de la ciudad.
+  zh:
+    name: '示巴'
+    note: '以撒给仆人所挖的井起的名字；城市之名由此而来。'
 type: city
 lat: 31.244722
 lon: 34.840833
@@ -44,8 +55,20 @@ links:
 - title: 'Perspicacia: «Beer-seba»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beer-seba/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“别是巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%AB%E7%A4%BA%E5%B7%B4/'
 - title: Génesis 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/21/
   type: bible
+  zh:
+    title: '创世记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/21/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '别是巴'
+  summary: '犹大南部的一口井，后来成为城市，位于希伯仑西南约45公里。亚伯拉罕和以撒曾住在那里。它标志着土地的南端：“从但到别是巴”。'
+  reason: '《洞悉圣经》“别是巴”第2、3、5、6段；创21:31-33。OpenBible：仅取这些点。'
+  checked_on: '2026-11-25'
+  status: pending

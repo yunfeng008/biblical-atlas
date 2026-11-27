@@ -3,6 +3,8 @@ id: adiel-simeonita
 name: Adiel
 names:
 - name: Adiel
+  zh:
+    name: 亚叠
 perspicacia: 1200000097#2
 disambiguation: Adiel simeonita (núm. 2 de Perspicacia); no el padre de Azmávet ni el sacerdote.
 summary: Uno de los jefes de Simeón que, en el siglo VIII a.e.c., en días de Ezequías, echaron a los camitas de la zona de
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Adiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚底业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%BA%95%E4%B8%9A/
 relations:
 - type: lived_in
   place: guedor-de-simeon
@@ -24,8 +29,18 @@ relations:
   reason: '1Cr 4:41: los jefes de la lista se establecieron en los pastos de Guedor.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:41：名单上的首领在基多的草场上定居下来。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - adiel-hijo-de-jahzera
 - adiel-padre-de-azmavet
+
+zh:
+  disambiguation: 西缅人亚叠（《洞悉圣经》第2条）；不是押斯马威的父亲，也不是祭司。
+  name: 亚叠
+  reason: 《洞悉圣经》“亚叠”；代上4:34-41。
+  summary: 西缅的一位首领；公元前八世纪希西家时代，他们把含人赶出了基多一带。
+  checked_on: '2026-11-27'
+  status: pending

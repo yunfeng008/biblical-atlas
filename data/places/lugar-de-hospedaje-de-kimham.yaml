@@ -3,6 +3,8 @@ id: lugar-de-hospedaje-de-kimham
 name: Lugar de hospedaje de Kimham
 names:
 - name: Lugar de hospedaje de Kimham
+  zh:
+    name: 金罕的客栈
 type: region
 lat: null
 lon: null
@@ -23,6 +25,10 @@ candidates:
   reason: Jer 41:17 lo pone cerca de Belén; ni el texto ni Perspicacia «Kimham» dan el sitio.
   note: Centro nuestro en el punto de Belén. Radio nuestro.
   coord_source: calculation
+  zh:
+    name: 伯利恒附近
+    note: 我们以伯利恒的点为中心。半径是我们定的。
+    reason: 耶41:17把它放在伯利恒附近；经文和《洞悉圣经》“金罕”都没有给出地点。
 coord_note: 'Sin punto: solo se sabe que estaba cerca de Belén. El punto de OpenBible era el de la ciudad.'
 summary: Parada cerca de Belén donde el resto de Judá se detuvo en 607 a.e.c., camino de Egipto. No se sabe si el nombre viene
   del Kimham de los días de David.
@@ -35,12 +41,27 @@ links:
 - title: 'Perspicacia: «Kimham»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kimham/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“金罕”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%87%91%E7%BD%95/
 - title: Jeremías 41 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/41/
   type: bible
+  zh:
+    title: 耶利米书 41（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/41/
 checked_on: '2026-10-02'
 status: verified
 history:
 - date: '2026-10-02'
   change: 'Pierde el punto, que era el de Belén: el texto solo dice que estaba cerca. Queda una zona candidata.'
   source: it-kimham
+  zh:
+    change: 失去这个点，它原来是伯利恒的点：经文只说它在附近。剩下一个候选区域。
+zh:
+  coord_note: 没有点：只知道它在伯利恒附近。OpenBible 的点是那座城的点。
+  name: 金罕的客栈
+  reason: 耶41:17把它放在伯利恒附近。《洞悉圣经》“金罕”不知道指的是哪个金罕。OpenBible：只取这个点。
+  summary: 伯利恒附近的歇脚处，公元前607年，犹大的余民在去埃及的路上在那里停留。不知道这个名字是不是来自大卫时代的金罕。
+  checked_on: '2026-11-25'
+  status: pending

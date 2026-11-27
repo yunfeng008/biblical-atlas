@@ -3,6 +3,8 @@ id: aaron
 name: Aarón
 names:
 - name: Aarón
+  zh:
+    name: 亚伦
 date:
   from: -1596
   to: -1473
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1597-1474 a.e.c.
+  zh:
+    text: 公元前1597-1474年
 summary: Hermano mayor de Moisés y su portavoz ante el faraón. Dios lo escogió como primer sumo sacerdote de Israel. Murió
   en el monte Hor a los 123 años, en el año cuarenta del éxodo.
 reason: 'Perspicacia «Aarón», párr. 2 a 4, 7 y 17: nace en Egipto en 1597 y muere en 1474 a.e.c. Nú 20:22-29.'
@@ -92,9 +96,15 @@ links:
 - title: 'Perspicacia: «Aarón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aar%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚伦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BC%A6/
 - title: Números 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/20/
   type: bible
+  zh:
+    title: 民数记 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/20/
 relations:
 - type: kin
   person: levi-hijo-de-jacob
@@ -106,6 +116,8 @@ relations:
   reason: 'Perspicacia «Aarón», párr. 2: sus padres eran de la tribu de Leví, su bisabuelo (Éx 6:16-20).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伦”第2段：他的父母属于利未支派，曾祖父是利未（出6:16-20）。
 - type: born_in
   place: egipto
   date:
@@ -116,6 +128,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1597 a.e.c.
+    zh:
+      text: 公元前1597年
   inferred: false
   sources:
   - it-aaron
@@ -123,6 +137,8 @@ relations:
   reason: 'Perspicacia «Aarón», párr. 2: nació en Egipto en 1597 a.e.c., hijo de Amram y Jokébed (Éx 6:16-20).'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伦”第2段：公元前1597年生于埃及，是暗兰和约基别的儿子（出6:16-20）。
 - type: accompanies
   person: moises
   word: companion
@@ -137,6 +153,8 @@ relations:
   reason: 'Sl 77:20: Dios guio a su pueblo como a un rebaño por mano de Moisés y Aarón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 诗77:20：上帝像带领羊群一样，借摩西和亚伦的手带领他的子民。
 - type: kin
   person: amram-hijo-de-cohat
   word: father
@@ -151,6 +169,8 @@ relations:
   reason: 'Éx 6:20: hijo de Amram.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:20：暗兰的儿子。
 - type: kin
   person: jokebed
   word: mother
@@ -163,6 +183,8 @@ relations:
   reason: 'Éx 6:20: hijo de Jokébed.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:20：约基别的儿子。
 - type: kin
   person: eliseba
   word: wife
@@ -174,6 +196,8 @@ relations:
   reason: 'Éx 6:23: se casó con Eliseba, hija de Aminadab.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:23：他娶了亚米拿达的女儿以利沙巴为妻。
 - type: lived_in
   place: egipto
   inferred: false
@@ -183,6 +207,8 @@ relations:
   reason: 'Perspicacia «Aarón», párr. 2 y 4: nació en Egipto y allí se enfrentó al faraón a los 83 años (Éx 7:7).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伦”第2、4段：他生于埃及，在那里83岁时与法老对质（出7:7）。
 - type: kin
   person: uziel-hijo-de-cohat
   word: uncle
@@ -193,6 +219,8 @@ relations:
   reason: Le 10:4 llama a Uziel tío de Aarón.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 利10:4称乌薛为亚伦的叔叔。
 - type: lived_in
   place: desierto-de-sinai
   date:
@@ -203,6 +231,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1513-1512 a.e.c.
+    zh:
+      text: 公元前1513-1512年
   inferred: false
   sources:
   - numeros-3
@@ -212,6 +242,8 @@ relations:
     año, de 1513 a 1512 a.e.c. (el estudio 3 y Perspicacia «Sinaí»).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民3:14、38：他和儿子们在会幕东边、西奈旷野安营，以色列人在那里住了将近一年，即公元前1513至1512年（研究3和《洞悉圣经》“西奈”）。
 - type: died_in
   place: monte-hor
   date:
@@ -225,6 +257,8 @@ relations:
     detail:
       month: ab
       day: 1
+    zh:
+      text: 公元前1474年阿布月1日
   inferred: false
   sources:
   - numeros-20
@@ -237,6 +271,15 @@ relations:
   reason: 'Nú 20:28: murió en la cima del monte Hor; Perspicacia «Aarón», párr. 4 y 19, da el año y el día.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民20:28：他死在何珥山顶；《洞悉圣经》“亚伦”第4、19段给出了年份和日期。
 perspicacia: '1200000005'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 亚伦
+  reason: 《洞悉圣经》“亚伦”第2至4、7、17段：公元前1597年生于埃及，公元前1474年去世。民20:22-29。
+  summary: 摩西的哥哥，在法老面前替摩西说话。上帝拣选他作以色列第一任大祭司。他在出埃及第四十年死于何珥山，享年123岁。
+  checked_on: '2026-11-27'
+  status: pending

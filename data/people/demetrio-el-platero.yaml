@@ -3,6 +3,8 @@ id: demetrio-el-platero
 name: Demetrio el platero
 names:
 - name: Demetrio
+  zh:
+    name: '底米丢'
 date:
   from: 55
   to: 55
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 55 e.c.
+  zh:
+    text: '约公元55年'
 disambiguation: El platero de Éfeso (Hch 19). No es el cristiano Demetrio que Juan recomienda en su tercera carta.
 distinct_from:
 - demetrio-de-3-juan
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Demetrio»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Demetrio/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“底米丢”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E7%B1%B3%E4%B8%A2/'
 - title: Hechos 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/19/
   type: bible
+  zh:
+    title: '使徒行传 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/19/'
 perspicacia: 1200001152#1
 checked_on: '2026-09-29'
 status: verified
@@ -41,3 +51,12 @@ relations:
   reason: Perspicacia lo llama platero de la ciudad de Éfeso.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》称他为以弗所城的银匠。'
+zh:
+  name: '底米丢'
+  disambiguation: '以弗所的银匠（徒19章）。他不是约翰三书里约翰推荐的那位基督徒底米丢。'
+  summary: '以弗所的银匠，制作亚底米的银龛。担心生意受损，他煽动工匠，在约55年挑起了剧场的暴动。'
+  reason: '《洞悉圣经》“底米丢”第1条和徒19:24的学习注释；徒19:23-41。'
+  checked_on: '2026-11-25'
+  status: pending

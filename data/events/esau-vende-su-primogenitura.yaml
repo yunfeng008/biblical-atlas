@@ -2,6 +2,8 @@
 id: esau-vende-su-primogenitura
 title: Esaú vende su derecho de primogénito
 date:
+  zh:
+    text: '公元前1858年至1781年之间（叙事时间：双胞胎成年后、以撒祝福之前）'
   from: -1857
   to: -1780
   precision: range
@@ -33,5 +35,15 @@ links:
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: '创世记 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '以扫卖了长子的名分'
+  summary: '以扫从田间回来，筋疲力尽，向雅各要他煮的红豆汤。雅各要他用长子的名分来换；以扫起誓给了他，吃了喝了就走了，一点也不看重。'
+  reason: '没有人给出年份。这事发生在双胞胎（生于公元前1858年）成年后、雅各公元前1781年逃往哈兰（研究3）之前，在祝福之后。'
+  checked_on: '2026-11-25'
+  status: pending

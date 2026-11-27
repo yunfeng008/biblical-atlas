@@ -3,11 +3,19 @@ id: sitim
 name: Sitim
 names:
 - name: Sitim
+  zh:
+    name: '什亭'
 - name: Abel-Sitim
   note: Nombre completo según parece; Perspicacia remite de Abel-sitim a Sitim.
+  zh:
+    name: '亚伯什亭'
+    note: '看来是全名；《洞悉圣经》从亚伯什亭指向什亭。'
 - name: Tell el-Hammam
   modern: true
   note: Sitio que Perspicacia prefiere para Sitim, antes que Tell el-Kefrein, al nordeste del mar Muerto.
+  zh:
+    name: '特尔哈曼'
+    note: '《洞悉圣经》倾向的什亭遗址，而不是特尔凯夫林，在死海东北。'
 type: city
 lat: 31.84018
 lon: 35.67368
@@ -36,13 +44,31 @@ links:
 - title: 'Perspicacia: «Sitim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sitim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“什亭”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%80%E4%BA%AD/'
 - title: Números 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/25/
   type: bible
+  zh:
+    title: '民数记 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/25/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
 not_claimed:
 - 'Que sea el valle de las Acacias de Joe 3:18: Perspicacia «Sitim» lo trata aparte, como núm. 2, y es la ficha valle-de-las-acacias.'
+zh:
+  name: '什亭'
+  summary: '摩押平原的地方，在死海东北，以色列人在那里安营，然后渡过约旦河。许多以色列人在那里陷入淫乱和拜毗珥的巴力。'
+  reason: '《洞悉圣经》“什亭”第1条：更倾向于认定为特尔哈曼，在伯耶西末东北。民25:1。OpenBible 我们只取这个点。'
+  coord_note: 'OpenBible 把它放在特尔哈曼，就是《洞悉圣经》倾向的遗址。摩押的旷野平原用同一个点。'
+  not_claimed:
+  - '它就是珥3:18的金合欢谷：《洞悉圣经》“什亭”把它另作第2条处理，是“金合欢谷”条目。'
+  checked_on: '2026-11-25'
+  status: pending

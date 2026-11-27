@@ -3,6 +3,8 @@ id: tare
 name: Taré
 names:
 - name: Taré
+  zh:
+    name: 他拉
 disambiguation: El padre de Abrahán; no el campamento de Israel en el desierto que lleva el mismo nombre.
 date:
   from: -2017
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 2018-c. 1943 a.e.c. (del nacimiento de Abrahán a su muerte en Harán)
+  zh:
+    text: 公元前2018–约公元前1943年（从亚伯拉罕出生到他死在哈兰）
 summary: Padre de Abrahán, Nacor y Harán, de la línea de Sem. Vivía en Ur de los caldeos y en un tiempo sirvió a otros dioses.
   Fue con Abrahán hasta Harán y murió allí a los 205 años.
 reason: 'Perspicacia «Taré», núm. 1, párr. 2 y 3; Gé 11:26-32 y Jos 24:2. El estudio 3 pone el nacimiento de Abrahán en
@@ -28,9 +32,15 @@ links:
 - title: 'Perspicacia: «Taré»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tar%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“他拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E6%8B%89/
 - title: Génesis 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/11/
   type: bible
+  zh:
+    title: 创世记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/11/
 relations:
 - type: lived_in
   place: ur
@@ -41,6 +51,8 @@ relations:
   reason: 'Perspicacia «Taré», párr. 3: su familia creció en Ur de los caldeos, donde él vivía (Gé 11:28).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“他拉”第3段：他的家人在吾珥长大，他住在那里（创11:28）。
 - type: died_in
   place: haran
   date:
@@ -51,6 +63,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 1943 a.e.c.
+    zh:
+      text: 约公元前1943年
   inferred: false
   sources:
   - it-tare
@@ -59,6 +73,8 @@ relations:
   reason: Gé 11:32 dice que murió en Harán; Perspicacia «Taré», párr. 3, pone su muerte hacia 1943 a.e.c.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创11:32说他死在哈兰；《洞悉圣经》“他拉”第3段把他的死定在约公元前1943年。
 - type: kin
   person: nacor-hijo-de-serug
   word: father
@@ -70,6 +86,8 @@ relations:
   reason: 'Gé 11:24: Nacor fue padre de Taré a los 29 años.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创11:24：拿鹤二十九岁生了他拉。
 - type: lived_in
   place: haran
   inferred: false
@@ -78,6 +96,16 @@ relations:
   reason: 'Gé 11:31: al llegar a Harán comenzaron a vivir allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创11:31：他们到了哈兰，就住在那里。
 perspicacia: '1200004368'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚伯拉罕的父亲他拉，不是旷野中以色列营地那个同名的他拉。
+  name: 他拉
+  reason: 《洞悉圣经》“他拉”第1条，第2和第3段；创11:26-32和书24:2。研究3把亚伯拉罕的出生定在公元前2018年；《洞悉圣经》“他拉”第1条：他死在哈兰，约在1943年。
+  summary: 亚伯拉罕、拿鹤和哈兰的父亲，属闪一系。他住在迦勒底的吾珥，一度侍奉别的神。他和亚伯拉罕一起到了哈兰，在那里去世，享年二百零五岁。
+  checked_on: '2026-11-27'
+  status: pending

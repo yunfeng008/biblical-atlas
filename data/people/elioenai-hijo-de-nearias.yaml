@@ -3,6 +3,8 @@ id: elioenai-hijo-de-nearias
 name: Elioenái
 names:
 - name: Elioenái
+  zh:
+    name: 以利约乃
 perspicacia: 1200001311#1
 disambiguation: Elioenái hijo de Nearías (núm. 1 de Perspicacia); no el jefe simeonita de los días de Ezequías.
 summary: Descendiente de Salomón, hijo de Nearías y padre de siete hijos que cierran la línea de David en las Escrituras Hebreas.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Elioenai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elioenai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利约奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E7%BA%A6%E5%A5%88/
 relations:
 - type: kin
   person: nearias-hijo-de-semaya
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 3:23: uno de los tres hijos de Nearías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:23：他是尼利雅的三个儿子之一。
 distinct_from:
 - elioenai-simeonita
 - elioenai-hijo-de-beker
@@ -33,3 +40,11 @@ distinct_from:
 - elioenai-trompetista-de-la-inauguracion
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 尼利雅的儿子以利约乃（《洞悉圣经》第1条）；不是希西家时代的西缅首领。
+  name: 以利约乃
+  reason: 《洞悉圣经》“以利约乃”；代上3:23。
+  summary: 所罗门的后代，尼利雅的儿子，七个儿子的父亲；大卫的家谱在希伯来圣经里到他们为止。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: colhoze-hijo-de-hazaya
 name: Colhozé
 names:
 - name: Colhozé
+  zh:
+    name: 哥荷西
 perspicacia: 1200001006#2
 summary: Judaíta, hijo de Hazaya, del linaje de Maaseya. Perspicacia ve posible que sea el padre del Salún que reparó el muro
   (Ne 3:15).
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Colhozé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Colhoz%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“科何西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A7%91%E4%BD%95%E8%A5%BF/
 relations:
 - type: kin
   person: hazaya
@@ -25,6 +30,8 @@ relations:
   reason: 'Ne 11:5: Colhozé, hijo de Hazaya; Perspicacia «Colhozé», núm. 2.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:5：哈赛雅的儿子哥荷西；《洞悉圣经》“哥荷西”第2条。
 - type: same_as
   person: colhoze-padre-de-salun
   certainty: possible
@@ -35,5 +42,14 @@ relations:
   reason: 'Perspicacia «Colhozé», núm. 2: el de Ne 11:5 quizá es el núm. 1, el padre de Salún.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哥荷西”第2条：尼11:5那位也许就是第1条修城墙的沙仑的父亲。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 哥荷西
+  reason: 《洞悉圣经》“哥荷西”第2条；尼11:5。
+  summary: 犹大人，哈赛雅的儿子，出自玛西雅的家系。《洞悉圣经》认为他可能就是修城墙的沙仑的父亲（尼3:15）。
+  checked_on: '2026-11-27'
+  status: pending

@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 81-96 e.c.
+  zh:
+    text: '公元81–96年'
 places:
 - roma
 summary: Persigue con dureza a los cristianos, sobre todo en sus tres últimos años. Se cree que en su reinado Juan fue desterrado
@@ -23,3 +25,10 @@ sources:
 search: Domiciano
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '图密善，罗马皇帝'
+  summary: '他严酷地迫害基督徒，尤其是在最后三年。人们认为在他统治期间，约翰被流放到拔摩岛，在那里写了启示录。'
+  reason: '《洞悉圣经》“凯撒”和“年表”条给出公元81–96年，按传统把约翰的流放归于他；研究3（第29段）描述他的迫害。'
+  search: '图密善'
+  checked_on: '2026-11-25'
+  status: pending

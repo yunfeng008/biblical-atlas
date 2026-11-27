@@ -3,6 +3,8 @@ id: benaya-padre-de-pelatias
 name: Benaya
 names:
 - name: Benaya
+  zh:
+    name: 比拿雅
 perspicacia: 1200000632#8
 disambiguation: Benaya padre de Pelatías, el príncipe de la visión de Eze 11 (núm. 8 de Perspicacia); no el hijo de Jehoiadá,
   el piratonita, el músico, el trompetista ni el simeonita.
@@ -28,8 +30,22 @@ links:
 - title: 'Perspicacia: «Benaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Benaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比拿雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%BF%E9%9B%85/
 - title: Ezequiel 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/11/
   type: bible
+  zh:
+    title: 以西结书 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/11/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 毗拉提的父亲比拿雅，结11异象中的首领（《洞悉圣经》第8条）；不是耶何耶大的儿子、比拉顿人、乐师、吹号者或西缅人。
+  name: 比拿雅
+  reason: 《洞悉圣经》“比拿雅”第8条；结11:1、13。
+  summary: 他的儿子毗拉提是耶路撒冷的首领，在以西结的异象中，针对恶谋士的信息发出后死了。圣经没有再提到他。
+  checked_on: '2026-11-27'
+  status: pending

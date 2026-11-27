@@ -3,8 +3,13 @@ id: lebo-hamat
 name: Lebó-Hamat
 names:
 - name: Lebó-Hamat
+  zh:
+    name: 利巴哈末
 - name: Entrada de Hamat
   note: Otra traducción que da la nota de Nú 13:21; Perspicacia la entiende como el límite sur del territorio de Hamat.
+  zh:
+    name: 哈马口
+    note: 民13:21的注释给出的另一种译法；《洞悉圣经》把它理解为哈马领土的南界。
 type: region
 lat: null
 lon: null
@@ -25,6 +30,10 @@ candidates:
   coord_source: openbible:a5eb047
   coord_url: https://www.openbible.info/geo/ancient/a5eb047/lebo-hamath
   note: Punto de Labweh, primera resolución de OpenBible, que queda a esa altura.
+  zh:
+    name: 拉布韦，在巴勒贝克和利比拉之间
+    note: 拉布韦的点，OpenBible 的第一个解析，就在那个高度上。
+    reason: 《洞悉圣经》收录的一种意见把它放在巴勒贝克到利比拉路程的中段。
 - name: Extremo sur del valle de la Bekaa
   geometry:
     type: zone
@@ -40,6 +49,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: 20 km con rumbo 340° desde el punto de OpenBible para el monte Hermón (33,4000 N; 35,8500 E), que da 33.569
     N; 35.7762 E, al sur de la Bekaa. El radio de 25 km es nuestro.'
+  zh:
+    name: 比卡谷地的南端
+    note: 中心：从 OpenBible 给黑门山的点（北纬33.4000度，东经35.8500度）向340°方向20公里，得到北纬33.569度，东经35.7762度，在比卡谷地以南。25公里的半径是我们定的。
+    reason: 《洞悉圣经》收录的另一种意见：分隔黎巴嫩和安提黎巴嫩的山谷的最南端。
 - name: Paso entre Homs y el mar
   geometry:
     type: zone
@@ -55,6 +68,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: 32 km con rumbo 320° desde el punto de OpenBible para Riblá (34,4595 N; 36,5726 E), que da 34.6798 N; 36.3477
     E, en el paso al oeste de Homs. El radio de 25 km es nuestro.'
+  zh:
+    name: 霍姆斯和大海之间的关口
+    note: 中心：从 OpenBible 给利比拉的点（北纬34.4595度，东经36.5726度）向320°方向32公里，得到北纬34.6798度，东经36.3477度，在霍姆斯以西的山口。25公里的半径是我们定的。
+    reason: 另一种意见把它推得更靠北，到连接霍姆斯和海岸的山口（《洞悉圣经》）。
 summary: Paso en el límite sur del reino de Hamat. Fue el punto más al norte que alcanzaron los espías y, más tarde, la frontera
   norte de la conquista de Josué.
 reason: 'Perspicacia «Hamat, hamateo», apartado del punto de entrada de Hamat; Nú 13:21 y su nota. No elige sitio: van las
@@ -74,14 +91,32 @@ links:
 - title: 'Perspicacia: «Hamat, hamateo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hamat-hamateo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈马”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E9%A9%AC/
 - title: Amós 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/6/
   type: bible
+  zh:
+    title: 阿摩司书 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/6/
 - title: Números 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/13/
   type: bible
+  zh:
+    title: 民数记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/13/
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: 民数记 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: 利巴哈末
+  reason: 《洞悉圣经》“哈马，哈马人”中关于哈马口的部分；民13:21和它的注释。不选定地点：三种意见都列为候选地点。
+  summary: 哈马王国南界的关口。探子到达的最北点，后来成了约书亚征服地的北界。
+  checked_on: '2026-11-25'
+  status: pending

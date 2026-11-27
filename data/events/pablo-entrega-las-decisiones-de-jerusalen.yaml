@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 49-50 e.c. (tiempo narrativo: tras sumarse Timoteo en Listra y antes de cruzar a Europa en la primavera de 50)'
+  zh:
+    text: '约公元49–50年（叙事时间：提摩太在路司得加入之后、50年春天渡海去欧洲之前）'
 narrative_order:
   series: hechos
   order: 1604
@@ -37,10 +39,22 @@ links:
 - title: Hechos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/16/
   type: bible
+  zh:
+    title: '使徒行传 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/16/'
 search: decisiones de los apóstoles y ancianos
 history:
 - date: '2026-09-29'
   change: 'El primer lugar pasa de Galacia a Listra: el reparto sigue a la llegada de Timoteo allí (Hch 16:1-4).'
   source: hch-16
+  zh:
+    change: '第一地点从加拉太改为路司得：按提摩太在那里加入的时间（徒16:1-4）来分配。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '把耶路撒冷的决定传给各会众'
+  summary: '他们走遍各城，把使徒和耶路撒冷长老所定的事传给弟兄，各会众在信仰上得到坚固，人数天天增加。'
+  reason: '徒16:4、5没有提到城市名；《为上帝的王国作彻底的见证》第15章第13段把这次访问定在加拉太省。路司得排在第一位：提摩太在那里加入（16:1-3）。时间界限见《洞悉圣经》“提摩太”和研究3第24段。'
+  search: '使徒 长老 的决定'
+  checked_on: '2026-11-25'
+  status: pending

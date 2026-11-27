@@ -3,6 +3,8 @@ id: joas-descendiente-de-sela
 name: Joás
 names:
 - name: Joás
+  zh:
+    name: 约阿施
 perspicacia: 1200002474#2
 disambiguation: Joás de la línea de Selá (núm. 2 de Perspicacia); no los reyes Jehoás ni el padre de Gedeón.
 summary: Descendiente de Judá por Selá que, según el texto, se casó con una mujer moabita.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Joás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jo%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约阿斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E9%98%BF%E6%96%AF/
 relations:
 - type: kin
   person: sela-hijo-de-juda
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 4:21, 22: entre los «hijos» de Selá; Perspicacia lo da como descendiente suyo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:21、22：他列在示拉的“儿子们”当中；《洞悉圣经》认为他是示拉的后代。
 distinct_from:
 - jehoas-de-israel
 - joas-padre-de-gedeon
@@ -35,3 +42,11 @@ distinct_from:
 - joas-hijo-de-semaa
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 约阿施
+  disambiguation: 示拉一系的约阿施（《洞悉圣经》第2条）；不是约阿施王，也不是基甸的父亲。
+  summary: 犹大的后代，经示拉传下来，经文说他娶了一个摩押女子。
+  reason: 《洞悉圣经》“约阿施”；代上4:22。
+  checked_on: '2026-11-27'
+  status: pending

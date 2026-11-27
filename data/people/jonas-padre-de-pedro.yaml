@@ -4,8 +4,14 @@ name: Jonás
 names:
 - name: Jonás
   note: Así lo nombra Jesús en Mt 16:17.
+  zh:
+    name: '约拿'
+    note: '耶稣在太16:17这样称呼他。'
 - name: Juan
   note: La TNM lo llama así en Jn 1:42 y 21:15-17; otros manuscritos antiguos dicen Joná.
+  zh:
+    name: '约翰'
+    note: '新世界译本在约1:42和21:15-17这样称呼他；其他古手抄本写作“约拿”。'
 perspicacia: 1200002503#2
 disambiguation: El padre de Simón Pedro y de Andrés, al que Jn 1:42 y 21:15-17 llaman Juan (Perspicacia «Juan», núm. 2). No
   es el profeta Jonás, hijo de Amitái, ni ninguno de los otros Juan.
@@ -28,15 +34,33 @@ links:
 - title: 'Perspicacia: «Jonás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jon%C3%A1s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8B%BF/'
 - title: 'Perspicacia: «Juan»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Juan/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约翰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%BF%B0/'
 - title: Mateo 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/16/
   type: bible
+  zh:
+    title: '马太福音 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/16/'
 history:
 - date: '2026-09-29'
   change: Amitái con la grafía de la TNM (Jon 1:1); Amitai es la de Perspicacia.
   source: jonas-1
+  zh:
+    change: '“亚米太”按新世界译本的拼写（拿1:1）；《洞悉圣经》拼作 Amitai。'
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '约拿'
+  disambiguation: '西门·彼得和安得烈的父亲，约1:42和21:15-17称他为约翰（《洞悉圣经》“约翰”第2条）。不是先知约拿（亚米太的儿子），也不是其他任何一位约翰。'
+  summary: '西门·彼得和他的兄弟安得烈（两位使徒）的父亲。只在提到彼得的家世时出现。'
+  reason: '《洞悉圣经》“约拿”第2条和“约翰”第2条讲的是同一个人。太16:17提到他的名字；约1:42的学习注释解释了手抄本为什么交替使用这两个名字。'
+  checked_on: '2026-11-25'
+  status: pending

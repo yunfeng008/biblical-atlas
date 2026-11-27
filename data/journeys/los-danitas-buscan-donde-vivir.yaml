@@ -12,6 +12,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: poco antes de que los danitas tomaran Lais, en vida de Josué)'
+  zh:
+    text: '公元前1467年到约1450年之间（叙事时间：但人攻取拉亿之前不久，约书亚在世时）'
 companions: []
 summary: Sin tierra donde vivir, los danitas de Zorá y Estaol mandan cinco espías. Pasan por la casa de Miqueas, ven Lais
   tranquila y confiada, y vuelven a animar a los suyos a tomarla.
@@ -39,6 +41,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: poco antes de que los danitas tomaran Lais, en vida de Josué)'
+    zh:
+      text: '公元前1467年到约1450年之间（叙事时间：但人攻取拉亿之前不久，约书亚在世时）'
   note: Salida de los cinco espías, de Zorá y de la cercana Estaol.
   reason: 'Jue 18:2: los cinco son hombres de Zorá y Estaol. Suceso los-espias-danitas-consultan-al-levita-de-miqueas.'
   sources:
@@ -47,6 +51,9 @@ stops:
   - it-estaol
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '五个探子从琐拉和附近的以实陶出发。'
+    reason: '士18:2：这五个人是琐拉和以实陶的人。“但族探子向米迦的利未人求问”事件。'
 - order: 2
   place: region-montanosa-de-efrain
   reference: Jue 18:2-6
@@ -58,6 +65,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: poco antes de que los danitas tomaran Lais, en vida de Josué)'
+    zh:
+      text: '公元前1467年到约1450年之间（叙事时间：但人攻取拉亿之前不久，约书亚在世时）'
   note: Pasan la noche en casa de Miqueas y piden al joven levita que consulte a Dios.
   reason: 'Jue 18:2-6: duermen junto a la casa de Miqueas. Suceso los-espias-danitas-consultan-al-levita-de-miqueas.'
   sources:
@@ -65,6 +74,9 @@ stops:
   - it-miqueas
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们在米迦家过夜，请年轻的利未人求问神。'
+    reason: '士18:2-6：他们在米迦家附近过夜。“但族探子向米迦的利未人求问”事件。'
 - order: 3
   place: dan
   reference: Jue 18:7
@@ -76,6 +88,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: poco antes de que los danitas tomaran Lais, en vida de Josué)'
+    zh:
+      text: '公元前1467年到约1450年之间（叙事时间：但人攻取拉亿之前不久，约书亚在世时）'
   note: Lais, que después se llamará Dan. Ven un pueblo tranquilo, confiado y sin aliados.
   reason: Jue 18:7. Suceso los-espias-danitas-exploran-lais; Perspicacia «Lais».
   sources:
@@ -84,6 +98,9 @@ stops:
   - it-dan
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '拉亿，后来改名叫但。他们看见那里的人安静太平，没有盟友。'
+    reason: '士18:7。“但族探子侦察拉亿”事件；《洞悉圣经》“拉亿”条。'
 - order: 4
   place: zora
   reference: Jue 18:8-11
@@ -95,6 +112,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: poco antes de que los danitas tomaran Lais, en vida de Josué)'
+    zh:
+      text: '公元前1467年到约1450年之间（叙事时间：但人攻取拉亿之前不久，约书亚在世时）'
   note: Llegada. Animan a los suyos a marchar. Los 600 que salen de aquí van en sus sucesos y, desde Efraín, en el viaje
     de Jonatán.
   reason: Jue 18:8 los hace volver a Zorá y Estaol, y 18:11 hace salir de allí a los 600. Sucesos los-espias-danitas-exploran-lais
@@ -104,3 +123,13 @@ stops:
   - it-zora
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '到达。他们鼓励族人出发。从这里出发的600人由他们的事件记述，从以法莲起由约拿单的行程记述。'
+    reason: '士18:8说他们回到琐拉和以实陶，18:11说600人从那里出发。“但族探子侦察拉亿”和“但人在玛哈尼·但安营”事件。'
+zh:
+  name: '五个但族探子从琐拉到拉亿再回来'
+  group: '五个但族探子'
+  summary: '但人没有土地可住，琐拉和以实陶的但人派出五个探子。他们经过米迦的家，看见拉亿安静太平，就回去鼓励族人去攻取它。'
+  reason: '士18:1-11给出各站。600人的行军由他们的事件记述，从以法莲到但那段由约拿单的行程记述。《洞悉圣经》“士师记”条把攻取拉亿放在约书亚在世时（研究3）。'
+  checked_on: '2026-11-27'
+  status: pending

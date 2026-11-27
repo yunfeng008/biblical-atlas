@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+  zh:
+    text: '公元前1943至1933年（叙事时间：亚伯兰在迦南的头十年）'
 narrative_order:
   series: genesis
   order: 15001
@@ -35,5 +37,15 @@ links:
 - title: Génesis 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/15/
   type: bible
+  zh:
+    title: '创世记 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/15/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶和华在剖开的牲畜之间与亚伯兰立约'
+  summary: '亚伯兰没有儿子，怕以利以谢继承产业。耶和华应许给他一个儿子和像星星一样多的后裔，亚伯兰就信了。在剖开的牲畜之间，上帝立约把从埃及河到幼发拉底河之地赐给他。'
+  reason: '在营救罗得之后，亚伯兰在迦南十年届满之前，研究3把十年定在公元前1933年；他于公元前1943年到达。经文没有点名地点。《洞悉圣经》“亚伯拉罕”第12段。'
+  checked_on: '2026-11-25'
+  status: pending

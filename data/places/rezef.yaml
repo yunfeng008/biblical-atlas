@@ -3,6 +3,8 @@ id: rezef
 name: Rézef
 names:
 - name: Rézef
+  zh:
+    name: '利薛'
 type: city
 lat: 35.627778
 lon: 38.756389
@@ -23,11 +25,27 @@ links:
 - title: 'Perspicacia: «Rézef»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/R%C3%A9zef/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利色”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E8%89%B2/'
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: '列王纪下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/'
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: '以赛亚书 37（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '利薛'
+  summary: '西拿基立致信希西家时，列在亚述诸王所毁坏的地方之中的一个地方。同名的地方有好几个；其中一个靠近歌珊，位于幼发拉底河以西。'
+  reason: '《洞悉圣经》“利色”；赛37:12；王下19:12。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在雷萨法（幼发拉底河以西）的地点：即据《洞悉圣经》一些人提出的鲁萨法。有几个地方叫此名，不知是哪一个。'
+  checked_on: '2026-11-27'
+  status: pending

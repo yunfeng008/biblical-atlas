@@ -9,6 +9,9 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1473 a.e.c. (tiempo narrativo: en las llanuras de Moab, tras vencer a Sehón y a Og)'
+  zh:
+    text: '约公元前1473年（叙事时间：在摩押平原，战胜西宏和噩之后）'
+    note: '界限：战胜噩，约公元前1473年（《洞悉圣经》“巴珊”第5段），和民数记在摩押平原结束，在1473年（研究3），在申1:3的演讲之前。'
   note: 'Límites: la victoria sobre Og, hacia 1473 a.e.c. (Perspicacia «Basán», párr. 5), y el final de Números en las llanuras
     de Moab, en 1473 (estudio 3), antes de los discursos de Dt 1:3.'
 narrative_order:
@@ -39,5 +42,15 @@ links:
 - title: Números 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/36/
   type: bible
+  zh:
+    title: '民数记 36（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/36/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '西罗非哈的女儿们嫁在本支派内'
+  summary: '基列家族的首领担心西罗非哈女儿们的产业会转到别的支派。耶和华吩咐摩西，叫她们嫁在本支派内，她们就嫁给了堂兄弟。'
+  reason: '民36:13把这些决定放在摩押平原，摩西在公元前1473年在那里写完民数记（研究3）。《洞悉圣经》“西罗非哈”和“玛拉”第1条。'
+  checked_on: '2026-11-25'
+  status: pending

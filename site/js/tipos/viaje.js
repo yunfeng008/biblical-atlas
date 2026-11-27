@@ -19,18 +19,18 @@ function filasParadas(v, ps) {
     const s = conPunto.get(p);
     // Un destino en paralelo lo dice en su fila: no es la etapa que sigue a la de encima.
     const desde = p.branches_from != null ? BE.L[(v.paradas || []).find((x) => x.orden === p.branches_from)?.lugar]?.nombre : null;
-    const paralelo = desde ? `en paralelo desde ${esc(desde)} · ` : '';
-    if (s?.lugar.area) return BE.botonSel(`parada:${s.key}`, `${s.vecina && s.i < s.vecina.i ? 'Origen' : 'Destino'}: ${s.lugar.nombre}`, `${esc(s.p.referencia)} · la fuente no dice dónde`);
-    if (s) return BE.botonSel(`parada:${s.key}`, `${p.orden}. ${s.lugar.nombre}`, `${paralelo}${esc(s.p.referencia)}${s.narrativa ? ' · fecha aproximada' : ` · ${esc(s.p.fecha?.texto || '')}`}`);
+    const paralelo = desde ? `${BE.t('en paralelo desde {desde} · ', { desde: esc(desde) })}` : '';
+    if (s?.lugar.area) return BE.botonSel(`parada:${s.key}`, BE.t('{etiqueta}: {lugar}', { etiqueta: BE.t(s.vecina && s.i < s.vecina.i ? 'Origen' : 'Destino'), lugar: s.lugar.nombre }), `${esc(s.p.referencia)} · ${BE.t('la fuente no dice dónde')}`);
+    if (s) return BE.botonSel(`parada:${s.key}`, `${p.orden}. ${s.lugar.nombre}`, `${paralelo}${esc(s.p.referencia)}${s.narrativa ? BE.t(' · fecha aproximada') : ` · ${esc(s.p.fecha?.texto || '')}`}`);
     const l = BE.L[p.lugar];
-    return l ? BE.botonSel(`lugar:${l.id}`, `${p.orden}. ${l.nombre}`, `${paralelo}${esc(p.referencia || '')} · fuera de la línea de tiempo`) : '';
+    return l ? BE.botonSel(`lugar:${l.id}`, `${p.orden}. ${l.nombre}`, `${paralelo}${esc(p.referencia || '')}${BE.t(' · fuera de la línea de tiempo')}`) : '';
   });
 }
 /** Dónde va un acompañante que no hace todo el viaje: «de Listra a Berea y en Corinto». Vacío si va en todo. */
 function tramosDe(v, id) {
   const lugar = (n) => { const p = (v.paradas || []).find((x) => x.orden === n); return BE.L[p?.lugar]?.nombre || p?.unknown_area?.words || `la parada ${n}`; };
   return (v.tramos_companeros || []).filter((c) => c.persona === id)
-    .map((c) => (c.desde === c.hasta ? `en ${lugar(c.desde)}` : `de ${lugar(c.desde)} a ${lugar(c.hasta)}`)).join(' y ');
+    .map((c) => (c.desde === c.hasta ? BE.t('en {lugar}', { lugar: lugar(c.desde) }) : BE.t('de {a} a {b}', { a: lugar(c.desde), b: lugar(c.hasta) }))).join(BE.t(' y '));
 }
 function fichaViaje(id) {
   const v = BE.D.viajes.find((x) => x.id === id);
@@ -40,16 +40,16 @@ function fichaViaje(id) {
   const tramo = (p) => { const t = tramosDe(v, p.id); return t ? ` <span class="be-muted">(${esc(t)})</span>` : ''; };
   return `${BE.migas(BE.nombreDueno(v, true), v.nombre)}${BE.cerrarHtml()}
     <section class="be-card"><div class="be-card__pad">
-      <div class="be-card__eyebrow">${BE.esGrupo(BE.duenoViaje(v)) ? `Viaje ${esc(/^el /.test(v.grupo) ? `del ${v.grupo.slice(3)}` : `de ${v.grupo}`)}` : 'Viaje'} · ${BE.paradasConLugar(v)} paradas</div>
+      <div class="be-card__eyebrow">${BE.esGrupo(BE.duenoViaje(v)) ? BE.t('Viaje de {grupo}', { grupo: v.grupo.replace(/^el /, '') }) : BE.t('Viaje')} · ${BE.t('{n} paradas', { n: BE.paradasConLugar(v) })}</div>
       <h2 class="be-card__title">${esc(v.nombre)}</h2>
       ${v.resumen ? `<p class="be-card__body">${esc(v.resumen)}</p>` : ''}
       ${BE.frasesParalelos(v).map((f) => `<p class="be-card__sub paralelos">${esc(f.texto)}</p>`).join('')}
-      ${comp.length ? `<p class="be-card__sub">Con ${comp.map((p) => `<button type="button" class="enlace-titulo" data-sel="persona:${esc(p.id)}">${esc(p.nombre)}</button>${tramo(p)}`).join(', ')}</p>` : ''}
+      ${comp.length ? `<p class="be-card__sub">${BE.t('Con {personas}', { personas: comp.map((p) => `<button type="button" class="enlace-titulo" data-sel="persona:${esc(p.id)}">${esc(p.nombre)}</button>${tramo(p)}`).join(', ') })}</p>` : ''}
       <div class="fila-chips">${BE.chipsCitas(v.referencia)}<span class="be-chrono be-chrono--tnm">${esc(v.fecha?.texto || fechaCorta(v.fecha))}</span></div>
     </div></section>
-    <section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Paradas</h3>
+    <section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Paradas')}</h3>
       <ol class="be-list paradas">${filas.map((f) => `<li>${f}</li>`).join('')}</ol></div></section>
-    ${BE.porQueHtml({ razon: v.razon || 'La referencia del viaje enlaza el relato; cada parada lleva su propia fuente.', fuentes: v.fuentes })}`;
+    ${BE.porQueHtml({ razon: v.razon || BE.t('La referencia del viaje enlaza el relato; cada parada lleva su propia fuente.'), fuentes: v.fuentes })}`;
 }
 
 const buscaViaje = (id) => BE.D.viajes.find((v) => v.id === id);

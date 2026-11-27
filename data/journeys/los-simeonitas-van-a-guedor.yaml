@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 746 y 716 a.e.c. (tiempo narrativo: en los días de Ezequías)'
+  zh:
+    text: '公元前746年到716年之间（叙事时间：希西家在位期间）'
 companions:
 - jamlec
 - josa
@@ -38,12 +40,18 @@ history:
 - date: '2026-10-12'
   change: Los compañeros que nombra el texto ya tienen ficha y van con él.
   source: 1-cronicas-4
+  zh:
+    change: '经文提到的一同去的人已经有档案了，和他一起去。'
 - date: '2026-10-12'
   change: Ya hay suceso para este viaje; se quita «sin suceso».
   source: 1-cronicas-4
+  zh:
+    change: '这次行程已经有事件了，去掉“没有事件”。'
 - date: '2026-10-12'
   change: Los otros jefes ya tienen ficha y van en companions.
   source: 1-cronicas-4
+  zh:
+    change: '其他首领已经有档案了，列在同行者里。'
 checked_on: '2026-10-12'
 status: verified
 stops:
@@ -58,12 +66,17 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 746 y 716 a.e.c. (tiempo narrativo: en los días de Ezequías)'
+    zh:
+      text: '公元前746年到716年之间（叙事时间：希西家在位期间）'
   note: Sus ciudades, de Beer-Seba a Asán, con sus poblados.
   reason: '1Cr 4:28-33 da las ciudades donde vivían antes de salir. Sin suceso: fecha por el reinado de Ezequías.'
   sources:
   - 1-cronicas-4
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他们的城，从别是巴到亚珊，还有周围的村庄。'
+    reason: '代上4:28-33列出他们出发前住的城。没有事件：按希西家在位时期定日期。'
 - order: 2
   place: guedor-de-simeon
   reference: 1Cr 4:39-41
@@ -75,6 +88,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 746 y 716 a.e.c. (tiempo narrativo: en los días de Ezequías)'
+    zh:
+      text: '公元前746年到716年之间（叙事时间：希西家在位期间）'
   note: La Septuaginta lee Guerar. No es la Guedor de la montaña de Judá.
   reason: '1Cr 4:39-41: llegan a la entrada de Guedor y se establecen allí; Perspicacia «Guedor», núm. 5. Sin suceso: fecha
     por el reinado de Ezequías.'
@@ -85,3 +100,12 @@ stops:
   - it-ezequias
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    note: '七十士译本读作基拉耳。这不是犹大山地的基多。'
+    reason: '代上4:39-41：他们到了基多的入口，在那里定居；《洞悉圣经》“基突”条第5条。没有事件：按希西家在位时期定日期。'
+zh:
+  name: '西缅人去基多'
+  summary: '在希西家在位的日子，米所巴和其他十二位西缅首领带着人口众多的家族去找牧场。他们在基多附近、山谷以东找到美好安静的土地，灭了含族人和米乌尼人，住在那里。'
+  reason: '代上4:34-41；《洞悉圣经》“米所巴”条。日期：经文提到的希西家在位时期（代上4:41），按附表A6-B。'
+  checked_on: '2026-11-27'
+  status: pending

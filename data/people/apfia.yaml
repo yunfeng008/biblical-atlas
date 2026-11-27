@@ -3,6 +3,8 @@ id: apfia
 name: Apfia
 names:
 - name: Apfia
+  zh:
+    name: '亚腓亚'
 perspicacia: '1200000313'
 date:
   from: 60
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 60-61 e.c. (fecha de la carta a Filemón)
+  zh:
+    text: '约公元60–61年（腓利门书的写作日期）'
 summary: Cristiana a la que Pablo saluda como «nuestra hermana» al escribir a Filemón. Perspicacia cree que era de la casa
   de Filemón y ve posible que fuera su esposa.
 reason: Perspicacia «Apfia» y «Filemón», párr. 2; Flm 2. La fecha es la de la carta, hacia 60-61 según la Tabla de los libros.
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Apfia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Apfia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚腓亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%85%93%E4%BA%9A/'
 - title: Filemón 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Filem%C3%B3n/1/
   type: bible
+  zh:
+    title: '腓利门书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%85%93%E5%88%A9%E9%97%A8%E4%B9%A6/1/'
 relations:
 - type: lived_in
   place: colosas
@@ -38,5 +48,13 @@ relations:
     casa, que sitúa en Colosas.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '门2在腓利门家里聚会的会众旁边提到她；《洞悉圣经》“腓利门”把她算在这个家里，该家在歌罗西。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '亚腓亚'
+  summary: '女基督徒，保罗写信给腓利门时向她问安，称她为“我们的姊妹”。《洞悉圣经》认为她属于腓利门的家，很可能是他的妻子。'
+  reason: '《洞悉圣经》“亚腓亚”和“腓利门”第2段；门2。日期是这封信的写作日期，按书卷表约在60–61年。'
+  checked_on: '2026-11-25'
+  status: pending

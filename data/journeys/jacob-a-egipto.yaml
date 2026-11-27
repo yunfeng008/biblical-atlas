@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1728 a.e.c.
+  zh:
+    text: '公元前1728年'
 companions:
 - ruben-hijo-de-jacob
 - simeon-hijo-de-jacob
@@ -58,6 +60,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1728 a.e.c.
+    zh:
+      text: '公元前1728年'
   note: Gé 46:1 no nombra el punto de salida.
   reason: 'Perspicacia «Jacob» dice que se trasladó a Hebrón antes de la venta de José, sin precisar cuándo, y «José» lo pone
     allí cuando envía a su hijo (Gé 37:14). Deducción: pendiente.'
@@ -69,6 +73,9 @@ stops:
   - si-3
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '创46:1没有提到出发点。'
+    reason: '《洞悉圣经》“雅各”条说他在约瑟被卖之前搬到希伯仑，没有说具体时间，“约瑟”条说他派儿子去时（创37:14）住在那里。推断，待定。'
 - order: 2
   place: beer-seba
   reference: Gé 46:1-5
@@ -80,6 +87,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1728 a.e.c.
+    zh:
+      text: '公元前1728年'
   note: Ofrece sacrificios, y Dios le habla de noche en una visión.
   reason: Gé 46:1-5 lo hace llegar a Beer-Seba y salir de allí. Fecha del suceso «Dios habla a Jacob en Beer-Seba».
   sources:
@@ -88,6 +97,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他献祭，上帝夜间在异象中向他说话。'
+    reason: '创46:1-5说他来到别是巴，又从那里出发。日期见“上帝在别是巴向雅各说话”事件。'
 - order: 3
   place: gosen
   reference: Gé 46:28–47:12
@@ -99,6 +111,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1728 a.e.c.
+    zh:
+      text: '公元前1728年'
   note: José lo abraza en Gosén y lo presenta al faraón; se instalan en la tierra de Ramesés. Sin punto en el mapa.
   reason: Gé 46:28, 29 pone el encuentro en Gosén, y Gé 47:6, 11 da esa tierra a la familia. Fecha de los sucesos del encuentro
     y de la instalación.
@@ -113,3 +127,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '约瑟在歌珊拥抱他，把他引见给法老；他们住在拉美西斯地。地图上没有标出。'
+    reason: '创46:28、29说相会在歌珊，创47:6、11把那片地给这一家人。日期见相会和安顿的事件。'
+zh:
+  name: '雅各全家迁往埃及'
+  summary: '雅各130岁时，带着全家坐法老的车出发。在别是巴，上帝告诉他不要害怕下埃及去；犹大先去告诉约瑟，约瑟在歌珊迎接他。'
+  reason: '创46:1至47:12给出各站；创47:9说他在法老面前时130岁。《洞悉圣经》“年表”条和研究3把到达埃及定在公元前1728年。'
+  checked_on: '2026-11-25'
+  status: pending

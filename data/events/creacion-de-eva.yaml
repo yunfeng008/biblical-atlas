@@ -2,6 +2,8 @@
 id: creacion-de-eva
 title: Creación de Eva
 date:
+  zh:
+    text: '公元前4026年至3896年之间（叙事时间：亚当受造之后，仍在第六个创造日里、塞特出生之前）'
   from: -4025
   to: -3895
   precision: range
@@ -38,5 +40,15 @@ links:
 - title: Génesis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/2/
   type: bible
+  zh:
+    title: '创世记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/2/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '夏娃受造'
+  summary: '亚当给动物起名，却找不到伴侣。上帝使他沉睡，用他的一根肋骨造了女人，把她带到他面前；亚当接她为妻，上帝祝福了他们二人。'
+  reason: '研究3（第13段）把她放在亚当受造和他给动物起名之后，在第六日的范围里。《洞悉圣经》“夏娃”第3段。没有年份：界限是塞特的出生。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -2,6 +2,8 @@
 id: esdras-regresa-468
 title: Esdras vuelve a Jerusalén con sacerdotes y levitas
 date:
+  zh:
+    text: '公元前468年（阿布月1日到达）'
   from: -467
   to: -467
   precision: day
@@ -67,30 +69,53 @@ links:
 - title: 'Perspicacia: «Esdras»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esdras/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以斯拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%AF%E6%8B%89/'
 - title: Esdras 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/7/
   type: bible
+  zh:
+    title: '以斯拉记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/7/'
 history:
 - date: '2026-10-13'
   change: 'Pasa a ser solo la llegada a Jerusalén: la salida de Babilonia y lo que ocurre en el Ahavá tienen sus propios sucesos,
     y la fecha ya era la de la llegada.'
   source: esdras-8
+  zh:
+    change: '改为只是到达耶路撒冷：离开巴比伦和在亚哈瓦发生的事各有自己的事件，日期本来就是到达的日期。'
 - date: '2026-10-13'
   change: Añade a los que llegaron con Esdras según Esd 8:1-30.
   source: esdras-8
+  zh:
+    change: '加上拉8:1-30所记与以斯拉同来的人。'
 - date: '2026-10-13'
   change: Los demás versículos pasan a los sucesos de la salida, del Ahavá y de la entrega en el templo; la salida del Ahavá
     (Esd 8:31) queda en el viaje regreso-de-esdras.
   source: esdras-8
+  zh:
+    change: '其余经文归入离开、亚哈瓦和圣殿献上的事件；离开亚哈瓦（拉8:31）留在旅程 regreso-de-esdras。'
 - date: '2026-10-14'
   change: El resumen cuenta solo la llegada (Esd 7:8, 9; 8:32); la salida del Ahavá el día 12 del primer mes queda en el viaje
     regreso-de-esdras.
   source: esdras-8
+  zh:
+    change: '摘要只叙述到达（拉7:8、9；8:32）；正月12日离开亚哈瓦留在旅程 regreso-de-esdras。'
 - date: '2026-10-13'
   change: La razón sigue al nuevo alcance del suceso.
   source: esdras-8
+  zh:
+    change: '理由随事件新范围调整。'
 narrative_order:
   series: esdras
   order: 8032
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '以斯拉带着祭司和利未人回到耶路撒冷'
+  summary: '亚达薛西第七年五月一日，以斯拉和同行的人到达耶路撒冷，在那里休息三天，然后在圣殿献上所带的。'
+  reason: '研究3，事件表（468）；《洞悉圣经》“以斯拉”第1条。拉7:8、9和8:32：他们在亚达薛西第七年五月一日到达，住了三天。'
+  checked_on: '2026-11-25'
+  status: pending

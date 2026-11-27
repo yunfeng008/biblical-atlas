@@ -33,8 +33,21 @@ links:
 - title: 'Perspicacia: «Noé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/No%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“挪亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8C%AA%E4%BA%9A/'
 - title: Génesis 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/5/
   type: bible
+  zh:
+    title: '创世记 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/5/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '挪亚出生'
+  summary: '拉麦182岁生了一个儿子，给他起名叫挪亚，盼望他能使他们从耶和华咒诅之地上的辛苦工作中得安慰。'
+  reason: '研究3的图表把挪亚的出生定在公元前2970年（创5:28、29），《洞悉圣经》“挪亚”第1段给出同一年。'
+  checked_on: '2026-11-25'
+  status: pending

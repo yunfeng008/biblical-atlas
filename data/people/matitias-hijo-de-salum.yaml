@@ -3,6 +3,8 @@ id: matitias-hijo-de-salum
 name: Matitías
 names:
 - name: Matitías
+  zh:
+    name: 玛提提雅
 perspicacia: 1200002941#2
 summary: Levita coreíta, primogénito de Salum. Tras el destierro tenía a su cargo lo que se cocinaba en sartenes para el santuario.
 reason: Perspicacia «Matitías», núm. 2; 1Cr 9:31.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Matitías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Matit%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛他提雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E4%BB%96%E6%8F%90%E9%9B%85/
 relations:
 - type: kin
   person: salum-jefe-de-los-porteros
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 9:31: primogénito de Salum el coreíta.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:31：可拉人沙龙的长子。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -30,3 +37,11 @@ distinct_from:
 - matitias-descendiente-de-nebo
 - matitias-junto-a-esdras
 disambiguation: 'Matitías núm. 2 de Perspicacia: levita coreíta, primogénito de Salum. No los demás Matitías que numera Perspicacia.'
+
+zh:
+  disambiguation: 《洞悉圣经》第2条的玛提提雅：可拉族的利未人，沙龙的长子。不是《洞悉圣经》所列的其他玛提提雅。
+  name: 玛提提雅
+  reason: 《洞悉圣经》“玛提提雅”第2条；代上9:31。
+  summary: 可拉族的利未人，沙龙的长子。被掳归回后，他负责圣所里用煎盘烹制的东西。
+  checked_on: '2026-11-27'
+  status: pending

@@ -2,6 +2,8 @@
 id: templo-terminado-515
 title: Se termina el segundo templo
 date:
+  zh:
+    text: '公元前515年亚达月3日（可能是3月6日）'
   from: -514
   to: -514
   precision: day
@@ -37,19 +39,36 @@ links:
 - title: 'Perspicacia: «Templo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Templo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“圣殿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9C%A3%E6%AE%BF/'
 - title: Esdras 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/6/
   type: bible
+  zh:
+    title: '以斯拉记 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/6/'
 history:
 - date: '2026-10-13'
   change: Esd 6:13 pasa a dario-manda-apoyar-la-obra-del-templo; la inauguración (Esd 6:16-18) y la Pascua (6:19-22) son escenas
     aparte, con sus propios sucesos.
   source: esdras-6
+  zh:
+    change: '以斯拉记6:13移至 dario-manda-apoyar-la-obra-del-templo 事件；落成礼（以斯拉记6:16-18）和逾越节（6:19-22）是分开的场景，各有自己的事件。'
 - date: '2026-10-13'
   change: 'La inauguración y la Pascua salen del resumen: ahora son inauguracion-del-segundo-templo y pascua-de-515.'
   source: esdras-6
+  zh:
+    change: '落成礼和逾越节已从摘要中移出：现在它们是 inauguracion-del-segundo-templo 和 pascua-de-515 事件。'
 narrative_order:
   series: esdras
   order: 6014
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '第二圣殿落成'
+  summary: '重建的圣殿在大利乌一世第六年亚达月3日完工，这有赖于先知哈该和撒迦利亚的鼓励以及王的支持。它存立了将近五百年。'
+  reason: '《洞悉圣经》「圣殿」中「所罗巴伯建造的圣殿」一节，以及「大流士」第2条；以斯拉记6:15给出亚达月3日。研究3，事件表。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -2,6 +2,8 @@
 id: empiezan-los-siete-anos-de-hambre
 title: Empiezan los siete años de hambre
 date:
+  zh:
+    text: '公元前1731年至1729年之间（叙事时间：七年丰年结束时、饥荒第二年即公元前1728年之前）'
   from: -1730
   to: -1728
   precision: range
@@ -34,5 +36,15 @@ links:
 - title: Génesis 41 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/41/
   type: bible
+  zh:
+    title: '创世记 41（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/41/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '七年饥荒开始'
+  summary: '丰年结束，饥荒临到各国。法老叫百姓去找约瑟，约瑟打开粮仓；全地的人都来埃及向他买粮。'
+  reason: '在公元前1737年受任命七年后、公元前1728年之前，那时雅各在饥荒第二年到达埃及（研究3）。我们留了一年的余地。'
+  checked_on: '2026-11-25'
+  status: pending

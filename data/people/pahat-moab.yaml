@@ -3,8 +3,13 @@ id: pahat-moab
 name: Pahat-Moab
 names:
 - name: Pahat-Moab
+  zh:
+    name: 巴哈摩押
 - name: Pahat-moab
   note: Grafía de Perspicacia.
+  zh:
+    name: 巴哈摩押
+    note: 《洞悉圣经》的拼法。
 perspicacia: '1200003361'
 summary: Fundador de una familia israelita; su nombre significa «gobernador de Moab». Sus descendientes, 2.812 según Esd 2
   y 2.818 según Ne 7, formaron uno de los grupos más numerosos del regreso de 537 a.e.c.
@@ -21,11 +26,23 @@ links:
 - title: 'Perspicacia: «Pahat-moab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pahat-moab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴哈摩押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%93%88%E6%91%A9%E6%8A%BC/
 history:
 - date: '2026-10-14'
   change: El resumen daba como hecho la cifra de Esd 2; Ne 7 da otra. Perspicacia «Nehemías, Libro de» ve posible que las
     dos listas salgan de registros distintos.
   source: nehemias-7
+  zh:
+    change: 摘要原来把拉2章的数字当作事实；尼7章给出另一个数字。《洞悉圣经》“尼希米记”认为两份名单可能出自不同的记录。
 checked_on: '2026-10-14'
 status: verified
 relations: []
+
+zh:
+  name: 巴哈摩押
+  reason: 《洞悉圣经》“巴哈摩押”；拉2:6。
+  summary: 一个以色列家族的始祖，名字意思是“摩押的省长”。他的后代按拉2章有2812人，按尼7章有2818人，是公元前537年回归的人当中人数最多的群体之一。
+  checked_on: '2026-11-27'
+  status: pending

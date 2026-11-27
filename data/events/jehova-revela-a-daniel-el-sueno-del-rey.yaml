@@ -9,12 +9,16 @@ date:
   type: anchored
   chronology: tnm
   text: 606-605 a.e.c.
+  zh:
+    text: 公元前606–605年
 narrative_order:
   series: daniel
   order: 2017
   elapsed:
     days: 0
     reason: 'Da 2:17-19 y dp, cap. 4, párr. 4: vuelve a su casa y esa misma noche recibe la visión.'
+    zh:
+      reason: 但2:17-19和《留意但以理的预言》第4章第4段：他回家，当天晚上就得了异象。
 places:
 - babilonia
 people:
@@ -35,8 +39,21 @@ links:
 - title: Daniel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/2/
   type: bible
+  zh:
+    title: 但以理书 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/2/
 - title: 'Perspicacia: «Nabucodonosor, Nabucodorosor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nabucodonosor-Nabucodorosor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼布甲尼撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%83%E7%94%B2%E5%B0%BC%E6%92%92/
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: 耶和华向但以理揭示王的梦
+  summary: 但以理把事情告诉哈拿尼雅、米沙利和亚撒利雅，请他们求天上的上帝施恩。夜里，他在异象中得了启示，知道这个秘密，但以理就赞美上帝赐他智慧。
+  reason: 但2:17-23；《留意但以理的预言》第4章第4段。王的梦的日期见但2:1（《留意但以理的预言》第4章第2段）。
+  checked_on: '2026-11-25'
+  status: pending

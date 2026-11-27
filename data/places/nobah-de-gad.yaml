@@ -4,6 +4,9 @@ name: Nóbah
 names:
 - name: Nóbah
   note: El lugar junto a Jogbehá; no es la Quenat que Nóbah llamó con su nombre (Perspicacia «Nóbah», núm. 2 y 3).
+  zh:
+    name: 挪巴
+    note: 约比哈旁边的那个地方；不是挪巴用自己的名字命名的基纳特（《洞悉圣经》“挪巴”第2和第3条）。
 type: city
 lat: null
 lon: null
@@ -25,6 +28,10 @@ candidates:
   reason: Perspicacia lo pone al este del Jordán, cerca de Jogbehá, en el territorio de Gad; su sitio exacto no se conoce.
   coord_source: calculation
   note: 'Centro: el punto de Jogbehá de OpenBible (32,0135 N; 35,8558 E). El radio es nuestro.'
+  zh:
+    name: 在约比哈附近
+    note: 中心：OpenBible 的约比哈的点（北纬32.0135度，东经35.8558度）。半径是我们定的。
+    reason: 《洞悉圣经》把它放在约旦河东、约比哈附近，在迦得的领土上；确切地点不知道。
 summary: Lugar de Gad al este del Jordán, cerca de Jogbehá. Gedeón subió por el camino que pasa al este de Nóbah y Jogbehá
   para caer sobre el campamento de Madián.
 reason: Perspicacia «Nóbah», núm. 3; Jue 8:11. OpenBible lo identifica primero con Quenat, que Perspicacia separa, así que
@@ -36,8 +43,20 @@ links:
 - title: 'Perspicacia: «Nóbah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%B3bah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“挪巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8C%AA%E5%B7%B4/
 - title: Jueces 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/8/
   type: bible
+  zh:
+    title: 士师记 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/8/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 挪巴
+  reason: 《洞悉圣经》“挪巴”第3条；士8:11。OpenBible 先把它认定为基纳特，《洞悉圣经》把两者分开，所以我们不取它的点。
+  summary: 约旦河东迦得的一个地方，靠近约比哈。基甸沿着挪巴和约比哈以东的路上去，袭击米甸人的营地。
+  checked_on: '2026-11-25'
+  status: pending

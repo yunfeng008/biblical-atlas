@@ -3,6 +3,8 @@ id: kedorlaomer
 name: Kedorlaomer
 names:
 - name: Kedorlaomer
+  zh:
+    name: 基大老玛
 perspicacia: '1200000928'
 summary: Rey de Elam que dominaba hasta la frontera de Egipto. Tras doce años de vasallaje, cinco reyes se le rebelaron; los
   venció con tres aliados, pero Abrán lo sorprendió y rescató a Lot.
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Kedorlaomer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kedorlaomer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基度劳玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%BA%A6%E5%8A%B3%E7%8E%9B/
 relations:
 - type: lived_in
   place: elam
@@ -25,5 +30,14 @@ relations:
   reason: Gé 14:1, 9 lo llama rey de Elam.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:1、9称他为以拦王。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 基大老玛
+  summary: 以拦王，统治直到埃及边境。十二年臣服之后，五个王背叛他；他和三个盟友打败了他们，但亚伯兰突袭了他，救回了罗得。
+  reason: 《洞悉圣经》“基度劳玛”第2和3段，和“以拦”（“历史”部分）；创14:1-17。他的势力在公元前1943年之前就到了西边。
+  checked_on: '2026-11-27'
+  status: pending

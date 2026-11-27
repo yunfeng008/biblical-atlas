@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 940 y 921 a.e.c. (tiempo narrativo: después del Carmelo y antes de la viña de Nabot)'
+  zh:
+    text: '公元前940–921年之间（叙事时间：在迦密山之后、拿伯的葡萄园之前）'
 narrative_order:
   series: 1-reyes
   order: 19003
@@ -34,5 +36,15 @@ links:
 - title: 1 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/19/
   type: bible
+  zh:
+    title: '列王纪上 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/19/'
 checked_on: '2026-10-01'
 status: verified
+
+zh:
+  title: '以利亚逃到旷野，一位天使给他吃的'
+  summary: '因为害怕，以利亚一直逃到犹大的别是巴，把仆人留在那里，在旷野走了一天。他在罗腾树下求死；一位天使两次给他吃的，他就这样走到何烈山。'
+  reason: '《洞悉圣经》“以利亚”第1条，“逃离耶洗别”一节；“何烈”第3段：他去过别是巴，罗腾树在一日路程外的无名旷野。日期：在迦密山之后，在呼召以利沙和拿伯的葡萄园之前（附录A6-A）。'
+  checked_on: '2026-11-25'
+  status: pending

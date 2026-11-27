@@ -3,9 +3,14 @@ id: pua-partera
 name: Pua
 names:
 - name: Pua
+  zh:
+    name: '普阿'
 - name: Puá
   note: Grafía de Perspicacia. Su nombre hebreo es distinto del de los otros dos Puá, pero en español los tres se escriben
     igual.
+  zh:
+    name: '普阿'
+    note: '《洞悉圣经》的写法。她的希伯来名字与另外两个普阿不同，但在西班牙语中三者的写法相同。'
 perspicacia: 1200003574#2
 disambiguation: Pua, la partera hebrea de Éx 1; no Puvá, hijo de Isacar, ni el padre del juez Tolá, a quienes la TNM también
   llama Pua.
@@ -24,9 +29,15 @@ links:
 - title: 'Perspicacia: «Puá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pu%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“普阿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%99%AE%E7%93%A6/'
 - title: Éxodo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/1/
   type: bible
+  zh:
+    title: '出埃及记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/出埃及记/1/'
 relations:
 - type: lived_in
   place: egipto
@@ -37,6 +48,8 @@ relations:
   reason: 'Éx 1:15: partera de las hebreas en Egipto, en tiempos de la esclavitud.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '出1:15：在埃及的希伯来接生妇，处于奴役时期。'
 - type: accompanies
   person: sifra
   word: female_companion
@@ -47,5 +60,14 @@ relations:
   reason: 'Éx 1:15: las dos parteras a las que habló el rey; Perspicacia «Puá», núm. 2, llama a Sifrá su compañera.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '出1:15：王对她们两个接生妇说话；《洞悉圣经》“普阿”第2项称施弗拉是她的同伴。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '普阿'
+  disambiguation: '普阿，出1章中的希伯来接生妇；不是以萨迦的儿子普瓦，也不是士师陀拉的父亲，后两者《新世界译本》也译作普阿。'
+  summary: '在埃及的希伯来接生妇。她与施弗拉一起违抗王的命令，王曾吩咐她们在希伯来妇人生男孩时把他杀死。因她们敬畏上帝，上帝就赐给她们自己的家。'
+  reason: '《洞悉圣经》“普阿”第2项和“接生妇”；出1:15-21。《新世界译本》把这三个人都写作普阿；本条目id带有特征说明，因为写法无法区分他们。'
+  checked_on: '2026-11-27'
+  status: pending

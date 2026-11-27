@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 997 y c. 976 a.e.c. (tiempo narrativo: poco después de que Jeroboán instituyera su culto en Betel)'
+  zh:
+    text: '公元前997至约公元前976年间（叙事时间：耶罗波安在伯特利设立敬拜后不久）'
 narrative_order:
   series: 1-reyes
   order: 13011
@@ -30,9 +32,23 @@ links:
 - title: 1 Reyes 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/13/
   type: bible
+  zh:
+    title: '列王纪上 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/13/'
 - title: 'Perspicacia: «Betel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Betel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯特利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E7%89%B9%E5%88%A9/'
 search: profeta viejo de Betel hombre de Dios
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '伯特利的老先知欺骗神人'
+  summary: '伯特利的一位老先知在一棵树下追上神人，假称天使传话，把他带回家吃饭。在饭桌上，他宣布神人不会葬在祖先的坟墓里。'
+  reason: '和针对祭坛的宣告同一天（王上13:11）。没有人物：两位先知在经文里和《洞悉圣经》“伯特利”里都没有名字，“伯特利”概述了这次欺骗。'
+  search: '伯特利的老先知 神人'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1933 y 1932 a.e.c. (tiempo narrativo: a los diez años en Canaán y antes de nacer Ismael)'
+  zh:
+    text: '公元前1933至1932年（叙事时间：在迦南十年后、以实玛尔出生之前）'
 narrative_order:
   series: genesis
   order: 16001
@@ -34,5 +36,15 @@ links:
 - title: Génesis 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/16/
   type: bible
+  zh:
+    title: '创世记 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/16/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '撒莱把夏甲给亚伯兰为妻'
+  summary: '撒莱没有孩子，就把埃及婢女夏甲给亚伯兰，好借她得孩子。夏甲怀孕后轻看主母；撒莱苦待她，夏甲就逃走了。'
+  reason: '创16:3：亚伯兰在迦南已住了十年；研究3把这节经文与公元前1933年并列引用，以实玛尔生于公元前1932年。没有说在迦南什么地方，所以没有给任何人定位。'
+  checked_on: '2026-11-25'
+  status: pending

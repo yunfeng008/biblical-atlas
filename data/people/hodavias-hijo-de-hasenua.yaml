@@ -3,6 +3,8 @@ id: hodavias-hijo-de-hasenua
 name: Hodavías
 names:
 - name: Hodavías
+  zh:
+    name: 何大维雅
 perspicacia: 1200002048#3
 summary: Benjamita, hijo de Hasenuá, antepasado de Salú, que vivió en Jerusalén después del destierro.
 reason: Perspicacia «Hodavías», núm. 3; 1Cr 9:7.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Hodavías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hodav%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何达威雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E8%BE%BE%E5%A8%81%E9%9B%85/
 relations:
 - type: kin
   person: hasenua-padre-de-hodavias
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 9:7: Hodavías, hijo de Hasenuá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:7：何大维雅是哈苏努的儿子。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -31,3 +38,11 @@ distinct_from:
 - hodavias-levita
 disambiguation: 'Hodavías núm. 3 de Perspicacia: benjamita, hijo de Hasenuá, antepasado de Salú, que vivió en Jerusalén después
   del destierro. No los demás Hodavías que numera Perspicacia.'
+
+zh:
+  disambiguation: 《洞悉圣经》“何大维雅”第3条：便雅悯人，哈苏努的儿子，沙龙的先祖，沙龙被掳归回后住在耶路撒冷。不是它编号的其他何大维雅。
+  name: 何大维雅
+  reason: 《洞悉圣经》“何大维雅”第3条；代上9:7。
+  summary: 便雅悯人，哈苏努的儿子，沙龙的先祖；沙龙被掳归回后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

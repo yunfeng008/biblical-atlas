@@ -3,6 +3,8 @@ id: azarel-descendiente-de-binui
 name: Azarel
 names:
 - name: Azarel
+  zh:
+    name: 亚撒勒
 perspicacia: 1200000485#4
 summary: Israelita de los hijos de Binuí. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Azarel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azarel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒列”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒列/
 relations:
 - type: kin
   person: binui-cabeza-de-familia
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:41把他列在宾内的子孙中；《洞悉圣经》“亚撒勒”第4条。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El de los hijos de Binuí de Esd 10:41; no los demás Azarel que registra Perspicacia.
@@ -34,3 +41,11 @@ distinct_from:
 - uziel-hijo-de-heman
 - azarel-hijo-de-ahzai
 - azarel-musico-de-la-procesion
+
+zh:
+  disambiguation: 拉10:41提到的宾内的子孙中的亚撒勒；不是《洞悉圣经》记载的其他亚撒勒。
+  name: 亚撒勒
+  reason: 《洞悉圣经》“亚撒勒”第4条；拉10:41、44。
+  summary: 宾内的子孙中的以色列人。他娶了外邦女子为妻；以斯拉纠正这些婚姻时（公元前468—467年），他把她们连同儿女都打发走了。
+  checked_on: '2026-11-27'
+  status: pending

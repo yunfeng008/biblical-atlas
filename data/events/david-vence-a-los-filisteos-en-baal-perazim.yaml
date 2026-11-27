@@ -11,6 +11,9 @@ date:
   text: 'c. 1070 a.e.c. (tiempo narrativo: tras tomar Sion y antes de subir el Arca)'
   note: 'Límites: Perspicacia «Baal-perazim» lo pone algún tiempo después de tomar Sion, en 1070 (estudio 3), y «David», párr.
     22-23, antes de subir el Arca, después de 1070.'
+  zh:
+    text: '约公元前1070年（叙事时间：攻取锡安之后、约柜上运之前）'
+    note: '界限：《洞悉圣经》“巴力毗拉心”把这事放在攻取锡安之后一段时间，在公元前1070年（研究3）；“大卫”第22–23段放在约柜上运之前，在公元前1070年之后。'
 narrative_order:
   series: 2-samuel
   order: 5017
@@ -38,8 +41,21 @@ links:
 - title: 'Perspicacia: «Baal-perazim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal-perazim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴力比拉辛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8A%9B%E6%AF%94%E6%8B%89%E8%BE%9B/'
 - title: 2 Samuel 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/5/
   type: bible
+  zh:
+    title: '撒母耳记下 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/5/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '大卫在巴力毗拉心打败非利士人'
+  summary: '听说大卫作了以色列王，非利士人上来，在利乏音谷布阵。耶和华吩咐他进攻；大卫打败他们，带走他们丢下的偶像，后来那些偶像被烧掉。'
+  reason: '《洞悉圣经》“巴力比拉辛”和“大卫”第22–23段：在攻取锡安之后、约柜搬运之前。“亚杜兰”第3段：大卫在这些战争中以那个地方为基地。'
+  checked_on: '2026-11-25'
+  status: 'pending'

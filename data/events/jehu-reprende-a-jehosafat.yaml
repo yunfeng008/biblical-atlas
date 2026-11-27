@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 920 a.e.c. (tiempo narrativo: al volver de Ramot-Galaad)'
+  zh:
+    text: 约公元前920年（叙事时间：从拉末·基列回来时）
 narrative_order:
   series: 2-cronicas
   order: 19001
@@ -35,5 +37,15 @@ links:
 - title: 2 Crónicas 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/19/
   type: bible
+  zh:
+    title: 历代志下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/19/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 先知耶户在约沙法从拉末·基列回来时责备他
+  summary: 约沙法平安回到耶路撒冷的王宫，先见耶户出来迎接他：耶和华恼怒，因为他帮助了恨耶和华的人。不过，耶和华也看重他除掉了神柱。
+  reason: 代下19:1把这个场景放在亚哈战死那场仗回来的时候，约公元前920年（亚哈之死，附表A6-A）。《洞悉圣经》“约沙法”第3条：责备他是因为他与亚哈结盟。
+  checked_on: '2026-11-25'
+  status: pending

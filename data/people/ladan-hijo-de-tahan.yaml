@@ -3,6 +3,8 @@ id: ladan-hijo-de-tahan
 name: Ladán
 names:
 - name: Ladán
+  zh:
+    name: 拉但
 perspicacia: 1200002660#1
 disambiguation: Ladán de Efraín, antepasado de Josué; no Ladán, el levita guersonita.
 summary: Efraimita, hijo de Tahán y padre de Amihud; antepasado de Josué hijo de Nun.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Ladán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lad%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉但”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E4%BD%86/
 relations:
 - type: kin
   person: tahan-hijo-de-telah
@@ -24,7 +29,17 @@ relations:
   reason: '1Cr 7:25, 26: Ladán era hijo de Tahán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:25、26：拉但是他罕的儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - ladan-hijo-de-guerson
+
+zh:
+  name: 拉但
+  disambiguation: 以法莲的拉但，约书亚的先祖；不是革舜人的利未人拉但。
+  summary: 以法莲人，他罕的儿子，亚米忽的父亲；嫩的儿子约书亚的先祖。
+  reason: 《洞悉圣经》“拉但”第1条；代上7:22、26、27。
+  checked_on: '2026-11-27'
+  status: pending

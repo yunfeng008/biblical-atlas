@@ -3,6 +3,8 @@ id: uzi-hijo-de-bani
 name: Uzí
 names:
 - name: Uzí
+  zh:
+    name: 乌西
 perspicacia: 1200004533#5
 summary: Levita descendiente de Asaf que supervisaba a los levitas de Jerusalén y el servicio del templo algún tiempo después
   del destierro.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Uzí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%A5%BF/
 relations:
 - type: kin
   person: bani-hijo-de-hasabias
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 11:22: Uzí, hijo de Baní.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:22：巴尼的儿子乌西。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -32,6 +39,8 @@ relations:
   reason: 'Ne 11:22: supervisor de los levitas de Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:22：耶路撒冷利未人的监督。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -42,3 +51,11 @@ distinct_from:
 - uzi-hijo-de-micri
 - uzi-sacerdote-de-la-inauguracion
 disambiguation: Uzí, supervisor de los levitas de Jerusalén (Ne 11:22) (Perspicacia «Uzí», núm. 5).
+
+zh:
+  disambiguation: 耶路撒冷利未人的监督乌西（尼11:22）（《洞悉圣经》“乌西”第5条）。
+  name: 乌西
+  reason: 《洞悉圣经》“乌西”第5条；尼11:22。
+  summary: 亚萨后代的利未人，在被掳归回后一段时间监督耶路撒冷的利未人和圣殿的服侍。
+  checked_on: '2026-11-27'
+  status: pending

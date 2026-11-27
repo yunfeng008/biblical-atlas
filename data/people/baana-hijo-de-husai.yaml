@@ -3,6 +3,8 @@ id: baana-hijo-de-husai
 name: Baaná
 names:
 - name: Baaná
+  zh:
+    name: 巴拿
 perspicacia: 1200000524#2
 disambiguation: Baaná hijo de Husái, comisario de Salomón; no Baaná hijo de Ahilud, otro comisario, ni el hijo de Rimón ni
   el netofatita.
@@ -22,6 +24,9 @@ links:
 - title: 'Perspicacia: «Baaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%8B%BF/
 relations:
 - type: kin
   person: husai
@@ -33,6 +38,8 @@ relations:
   reason: '1Re 4:16: Baaná hijo de Husái; Perspicacia dice que es Husái el compañero de David.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:16：户筛的儿子巴拿；《洞悉圣经》说这就是大卫的同伴户筛。
 - type: tie
   person: salomon
   word: master
@@ -42,5 +49,15 @@ relations:
   reason: '1Re 4:7, 16: uno de los doce comisarios del rey Salomón.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:7、16：所罗门王的十二个督办官之一。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 户筛的儿子巴拿，所罗门的督办官；不是亚希律的儿子巴拿（另一位督办官），也不是临门的儿子或尼陀法人。
+  name: 巴拿
+  reason: 《洞悉圣经》“巴拿”第2条；王上4:7、16。
+  summary: 户筛的儿子；户筛是大卫的朋友。他是所罗门在北方亚设和比亚绿的督办官。
+  checked_on: '2026-11-27'
+  status: pending

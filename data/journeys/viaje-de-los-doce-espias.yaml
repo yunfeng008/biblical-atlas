@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1512 a.e.c. (40 días, en la época de las primeras uvas)
+  zh:
+    text: '公元前1512年（40天，在初熟葡萄的季节）'
 companions:
 - caleb-hijo-de-jefune
 - samua-hijo-de-zacur
@@ -52,6 +54,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: '公元前1512年'
   note: Moisés elige a un jefe por tribu y les explica qué deben mirar.
   reason: Nú 13:3 los envía desde el desierto de Parán, y 13:26 llama Cadés a ese campamento. Perspicacia «Espías» fecha el
     envío en 1512 a.e.c.; suceso «Moisés envía a los doce espías a Canaán».
@@ -61,6 +65,9 @@ stops:
   - it-espias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '摩西从每个支派选一个首领，告诉他们要看什么。'
+    reason: '民13:3说他们从巴兰旷野出发，13:26把那营地叫作加低斯。《洞悉圣经》“探子”条把派遣定在公元前1512年；“摩西派十二个探子去迦南”事件。'
 - order: 2
   place: desierto-de-zin
   reference: Nú 13:21
@@ -72,6 +79,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: '公元前1512年'
   note: Extremo sur del recorrido.
   reason: Nú 13:21 da el desierto de Zin como punto de arranque de la exploración. Fecha del suceso «Los espías recorren Canaán
     y cortan un racimo en Escol».
@@ -80,6 +89,9 @@ stops:
   - it-espias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '行程最南端。'
+    reason: '民13:21说寻的旷野是探察的起点。“探子走遍迦南，在以实各砍下一串葡萄”事件的日期。'
 - order: 3
   place: negueb
   reference: Nú 13:17, 22
@@ -91,6 +103,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: '公元前1512年'
   note: null
   reason: Moisés les manda subir al Négueb (13:17) y 13:22 dice que lo hicieron. Fecha del suceso «Los espías recorren Canaán
     y cortan un racimo en Escol».
@@ -98,6 +112,8 @@ stops:
   - numeros-13
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '摩西吩咐他们上南地（13:17），13:22说他们照办了。“探子走遍迦南，在以实各砍下一串葡萄”事件的日期。'
 - order: 4
   place: hebron
   reference: Nú 13:22
@@ -109,12 +125,17 @@ stops:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: '公元前1512年'
   note: Allí viven Ahimán, Sesái y Talmái, de los anaquim.
   reason: 'Nú 13:22: desde el Négueb llegan a Hebrón. Fecha del suceso «Los espías recorren Canaán y cortan un racimo en Escol».'
   sources:
   - numeros-13
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '亚衲族人亚希幔、示筛和挞买住在那里。'
+    reason: '民13:22：他们从南地到了希伯仑。“探子走遍迦南，在以实各砍下一串葡萄”事件的日期。'
 - order: 5
   place: valle-de-escol
   reference: Nú 13:23, 24; Dt 1:24, 25
@@ -126,6 +147,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: '公元前1512年'
   note: Cortan un racimo que llevan entre dos en una barra, además de granadas e higos.
   reason: Nú 13:23 y Dt 1:24 nombran el valle de Escol. Perspicacia «Escol» lo sitúa tal vez un poco al norte de Hebrón. Fecha
     del suceso «Los espías recorren Canaán y cortan un racimo en Escol».
@@ -135,6 +158,9 @@ stops:
   - it-escol
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们砍下一串葡萄，两个人用杠子抬着，还带了石榴和无花果。'
+    reason: '民13:23和申1:24提到以实各谷。《洞悉圣经》“以实各”条认为它可能在希伯仑北边不远。“探子走遍迦南，在以实各砍下一串葡萄”事件的日期。'
 - order: 6
   place: rehob
   reference: Nú 13:21
@@ -146,6 +172,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: '公元前1512年'
   note: Cerca de Lebó-Hamat.
   reason: 'Nú 13:21 da Rehob como extremo norte. El texto no dice cuándo llegaron: el orden tras Escol es nuestro, y Perspicacia
     «Espías» cree que se repartieron por parejas.'
@@ -155,6 +183,9 @@ stops:
   - it-espias
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '靠近哈马口。'
+    reason: '民13:21说利合是最北端。经文没有说他们什么时候到：在以实各之后，是我们排的顺序；《洞悉圣经》“探子”条认为他们是两人一组分开走的。'
 - order: 7
   place: cades
   reference: Nú 13:25-33; Dt 1:25
@@ -166,6 +197,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: '公元前1512年'
   note: Enseñan el fruto; el informe de diez de ellos asusta al pueblo.
   reason: 'Nú 13:25, 26: a los 40 días vuelven a Cadés. Fecha del suceso «Los espías vuelven a Cadés con un informe que asusta
     al pueblo».'
@@ -175,3 +208,12 @@ stops:
   - it-espias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们把果子拿给大家看；十个人的报告吓坏了百姓。'
+    reason: '民13:25、26：过了40天，他们回到加低斯。“探子回到加低斯，报告吓坏了百姓”事件的日期。'
+zh:
+  name: '十二个探子走遍迦南'
+  summary: '摩西派十二个首领，每支派一个，去探察迦南。40天里，他们从寻的旷野走到利合，在希伯仑看见亚衲族人，带着以实各的一大串葡萄回到加低斯。'
+  reason: '民13章给出任务、行程和返回，申1:22-25又讲了一遍。《洞悉圣经》“探子”条把派遣定在公元前1512年。约书亚是这次行程的领队，另外十一个人是同伴。'
+  checked_on: '2026-11-27'
+  status: pending

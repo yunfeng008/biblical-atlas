@@ -12,6 +12,8 @@ date:
   type: anchored
   chronology: tnm
   text: primavera de 1473 a.e.c.
+  zh:
+    text: '公元前1473年春天'
   detail:
     season: spring
 companions: []
@@ -40,6 +42,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 1473 a.e.c.
+    zh:
+      text: '公元前1473年春天'
     detail:
       season: spring
   note: Salida, del campamento de Israel en las llanuras de Moab.
@@ -49,6 +53,9 @@ stops:
   - it-sitim
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '出发，从摩押平原上以色列的营地出发。'
+    reason: '书2:1：他从什亭派他们去。“喇合藏起探子”事件；《洞悉圣经》“什亭”条第1条。'
 - order: 2
   place: jerico
   reference: Jos 2:1-21
@@ -60,6 +67,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 1473 a.e.c.
+    zh:
+      text: '公元前1473年春天'
     detail:
       season: spring
   note: En casa de Rahab, sobre la muralla. Ella los oculta bajo el lino del techo y les hace jurar.
@@ -70,6 +79,9 @@ stops:
   - it-jerico
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '在喇合的家，就在城墙上。她把他们藏在房顶的麻秸底下，要他们起誓。'
+    reason: '书2:1-21。“喇合藏起探子”事件；《洞悉圣经》“喇合”条第1条。'
 - order: 3
   place: sitim
   reference: Jos 2:22-24; 3:1
@@ -81,6 +93,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 1473 a.e.c.
+    zh:
+      text: '公元前1473年春天'
     detail:
       season: spring
   note: Llegada. Antes se esconden tres días en la región montañosa y luego vadean el Jordán.
@@ -91,3 +105,13 @@ stops:
   - it-sitim
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '到达。他们先在山区藏了三天，然后渡过约旦河。'
+    reason: '书2:23说他们回到约书亚面前，书3:1说他在什亭。“两个探子回到约书亚那里”事件。'
+zh:
+  name: '两个探子从什亭到耶利哥'
+  group: '约书亚派去的两个探子'
+  summary: '约书亚秘密派两个人从什亭去侦察耶利哥。喇合藏起他们，又用绳子把他们从城墙上缒下去；他们在山里藏了三天，渡过约旦河，向约书亚报告。'
+  reason: '书2章给出各站，书3:1说约书亚第二天还在什亭。《洞悉圣经》“喇合”条第1条和“探子”条把这次任务定在公元前1473年春天。'
+  checked_on: '2026-11-27'
+  status: pending

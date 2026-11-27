@@ -3,8 +3,13 @@ id: sibecai
 name: Sibecái
 names:
 - name: Sibecái
+  zh:
+    name: 西比该
 - name: Sibecai
   note: Grafía de Perspicacia.
+  zh:
+    name: Sibecai
+    note: 《洞悉圣经》的拼法。
 perspicacia: '1200004106'
 summary: Husatita, uno de los guerreros poderosos de David. Cuando Israel combatía a los filisteos en Gob, acabó con Saf,
   un gigante de los refaím. Más tarde estuvo al frente de la octava división del ejército.
@@ -20,6 +25,9 @@ links:
 - title: 'Perspicacia: «Sibecai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sibecai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西比该”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%AF%94%E8%AF%A5/
 relations:
 - type: tie
   person: david
@@ -34,6 +42,8 @@ relations:
   reason: '2Sa 21:15, 22: los gigantes cayeron a manos de David y de sus siervos, entre ellos Sibecái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下21:15、22：巨人们死在大卫和他的仆人手里，西比该就是其中之一。
 - type: kin
   person: zerah-hijo-de-juda
   word: ancestor
@@ -45,5 +55,14 @@ relations:
     del ejército de David.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:11说他是谢拉族人；《洞悉圣经》“谢拉”第3条把大卫军中的两位军长算在犹大的这个家族里。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 西比该
+  reason: 《洞悉圣经》“西比该”和“户沙人”；撒下21:18、22；代上27:11。
+  summary: 户沙人，大卫的勇士之一。以色列人在歌伯和非利士人作战时，他杀了利乏音巨人撒弗。后来他率领军队的第八班。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: guispa
 name: Guispá
 names:
 - name: Guispá
+  zh:
+    name: 基斯巴
 perspicacia: '1200001713'
 summary: Uno de los dos que estaban al frente de los siervos del templo en tiempos de Nehemías, cuando estos vivían en Ofel.
 reason: Perspicacia «Guispá»; Ne 11:21.
@@ -13,5 +15,15 @@ links:
 - title: 'Perspicacia: «Guispá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guisp%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基斯帕”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E6%96%AF%E5%B8%95/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 基斯巴
+  reason: 《洞悉圣经》“基斯巴”；尼11:21。
+  summary: 尼希米时代圣殿仆役的两位负责人之一，当时他们住在俄斐勒。
+  checked_on: '2026-11-27'
+  status: pending

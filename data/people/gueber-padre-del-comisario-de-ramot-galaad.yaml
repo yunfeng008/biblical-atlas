@@ -3,6 +3,8 @@ id: gueber-padre-del-comisario-de-ramot-galaad
 name: Guéber
 names:
 - name: Guéber
+  zh:
+    name: 基别
 perspicacia: null
 disambiguation: 'Guéber, padre del comisario de Salomón en Ramot-Galaad (1Re 4:13). Perspicacia no le da entrada propia: en
   «Guéber» lo cree probablemente Guéber hijo de Urí.'
@@ -16,5 +18,16 @@ links:
 - title: 'Perspicacia: «Guéber»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gu%C3%A9ber/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%88%AB/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 基别，所罗门在基列拉末的官员的父亲（王上4:13）。《洞悉圣经》没有给他单独的条目：在“基别”条下认为他很可能就是乌利的儿子基别。
+  name: 基别
+  reason: 《洞悉圣经》“基别”；王上4:7、13。
+  summary: 所罗门那位官员的父亲，那位官员负责基列的拉末、睚珥的村庄和亚珥歌伯地区。经文没有给出儿子的名字。
+  checked_on: '2026-11-27'
+  status: pending

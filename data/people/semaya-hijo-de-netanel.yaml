@@ -3,6 +3,8 @@ id: semaya-hijo-de-netanel
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#4
 disambiguation: El secretario de los levitas (1Cr 24:6); no Semaya el profeta de los días de Rehoboam ni los demás Semaya
   que numera Perspicacia.
@@ -44,6 +46,9 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 relations:
 - type: kin
   person: netanel-padre-de-semaya
@@ -55,6 +60,8 @@ relations:
   reason: 1Cr 24:6 lo llama Semaya hijo de Netanel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:6称他为拿坦业的儿子示玛雅。
 - type: holds_office
   office: secretary
   inferred: false
@@ -66,5 +73,15 @@ relations:
     rey y al del jefe del ejército, y «Semaya», núm. 4, lo presenta así.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 代上24:6称他为利未人的书记；《洞悉圣经》“书记”把这个职位和王的书记、军长的书记并列，“示玛雅”第4条也这样介绍他。
 checked_on: '2026-10-15'
 status: verified
+
+zh:
+  disambiguation: 利未人的书记（代上24:6）；不是罗波安时代的先知示玛雅，也不是《洞悉圣经》列出的其他示玛雅。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第4条；代上24:6。
+  summary: 利未人，拿坦业的儿子，利未人的书记。他在大卫、众首领、撒督和亚希米勒面前抽签分班时，记录了各祭司家族的名字。
+  checked_on: '2026-11-27'
+  status: pending

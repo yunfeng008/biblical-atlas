@@ -17,12 +17,24 @@ stops:
     - Éfeso
     answer: Corinto
     explanation: La Tabla de los libros y el estudio 3 la sitúan en Corinto, hacia el año 50.
+    zh:
+      text: '保罗第一封写给帖撒罗尼迦人的信，是从哪座城市写出的？'
+      options:
+      - '雅典'
+      - '哥林多'
+      - '以弗所'
+      answer: '哥林多'
+      explanation: '书卷表和研究3都把它定在哥林多，大约公元50年。'
+  zh:
+    text: '公元50年秋天，保罗与西拉、提摩太一起，从哥林多写信给帖撒罗尼迦的会众，他先前不得不在夜间离开那里。这可能是圣经中他的第一封信。'
 - sel: letter:2-tesalonicenses
   t: 51.3
   text: 'Hacia 51, todavía en Corinto, les escribe otra vez: algunos creían que el día de Jehová ya estaba encima.'
   passages:
   - 2Te 1:1
   - 2Te 2:1, 2
+  zh:
+    text: '约公元51年，保罗仍在哥林多，再次写信给他们：有些人以为耶和华的日子已经临近了。'
 - sel: letter:galatas
   t: 51.5
   text: Entre 50 y 52 escribe a las congregaciones de Galacia, las que fundó con Bernabé, contra quienes exigían
@@ -31,6 +43,9 @@ stops:
   - Gál 1:1, 2
   - Gál 2:1-10
   unknown: 'Si la escribió desde Corinto o desde Antioquía de Siria: Perspicacia admite las dos.'
+  zh:
+    text: '公元50年到52年之间，保罗写信给加拉太的各会众，这些会众是他与巴拿巴一起建立的，信中反对那些要求受割礼的人。'
+    unknown: '不知道这封信是写于哥林多还是叙利亚的安提阿：《洞悉圣经》承认两种可能。'
 - sel: letter:1-corintios
   t: 55.3
   text: En 55, en Éfeso, Pablo recibe noticias de divisiones en Corinto y escribe su primera carta. Estéfanas y
@@ -38,6 +53,8 @@ stops:
   passages:
   - 1Co 1:10-12
   - 1Co 16:8, 17
+  zh:
+    text: '公元55年，保罗在以弗所，听到哥林多有纷争的消息，就写了第一封信。司提反和其他两位弟兄来见过他。'
 - sel: letter:2-corintios
   t: 55.7
   text: Final del verano de 55, en Macedonia. Tito le trae buenas noticias de Corinto y Pablo escribe su segunda
@@ -45,6 +62,8 @@ stops:
   passages:
   - 2Co 2:12, 13
   - 2Co 7:5-7
+  zh:
+    text: '公元55年夏末，保罗在马其顿。提多从哥林多带来好消息，保罗就写了第二封信。'
 - sel: letter:romanos
   t: 56.1
   text: Hacia 56, en Corinto, dicta a Tercio la carta a Roma, una ciudad que todavía no conocía. Recomienda a Febe,
@@ -60,17 +79,31 @@ stops:
     - Lucas
     answer: Tercio
     explanation: 'Ro 16:22: Tercio, que escribió la carta, añade su propio saludo.'
+    zh:
+      text: '写罗马书时，是谁实际执笔？'
+      options:
+      - '德丢'
+      - '提摩太'
+      - '路加'
+      answer: '德丢'
+      explanation: '罗16:22：德丢写了这封信，并加上了他自己的问候。'
+  zh:
+    text: '约公元56年，保罗在哥林多，口授信给罗马，由德丢执笔，这座城他还不认识。信中推荐了坚革哩的非比。'
 - sel: place:roma
   t: 59.2
   text: Hacia 59 Pablo llega preso a Roma. Durante dos años, en una casa alquilada, recibe visitas y escribe varias
     cartas.
   passages:
   - Hch 28:16, 30, 31
+  zh:
+    text: '约公元59年，保罗以囚犯的身份到达罗马。在一间租来的房子里住了两年，接待来访的人，写了好几封信。'
 - sel: letter:efesios
   t: 60.5
   text: Desde Roma escribe a Éfeso, donde había trabajado tres años. Tíquico lleva la carta.
   passages:
   - Ef 6:21, 22
+  zh:
+    text: '保罗从罗马写信给以弗所，他曾在那里工作三年。推基古把信送去。'
 - sel: letter:colosenses
   t: 60.6
   text: A Colosas, una ciudad que no había visitado, le escribe por las noticias de Epafras. Tíquico y Onésimo
@@ -78,6 +111,8 @@ stops:
   passages:
   - Col 1:7, 8
   - Col 4:7-9
+  zh:
+    text: '保罗写信给歌罗西，一座他没有去过的城市，起因是以巴弗带来的消息。推基古和阿尼西母把信送去。'
 - sel: letter:filemon
   t: 60.7
   text: 'Con Onésimo va también una carta para su amo Filemón, en Colosas: Pablo le pide que lo reciba como a un
@@ -92,6 +127,16 @@ stops:
     - Tito
     answer: Onésimo
     explanation: 'Perspicacia «Onésimo»: Pablo le dio la carta para Filemón al enviarlo de vuelta.'
+    zh:
+      text: '谁把信送给了腓利门？'
+      options:
+      - '阿尼西母'
+      - '以巴弗'
+      - '提多'
+      answer: '阿尼西母'
+      explanation: '《洞悉圣经》“阿尼西母”：保罗打发他回去时，把给腓利门的信交给了他。'
+  zh:
+    text: '阿尼西母还带了一封信给他在歌罗西的主人腓利门：保罗请他把阿尼西母当作弟兄接纳。'
 - sel: letter:filipenses
   t: 60.8
   text: Los filipenses le mandan un regalo con Epafrodito, que enferma en Roma. Ya curado, vuelve a Filipos con
@@ -99,12 +144,17 @@ stops:
   passages:
   - Flp 2:25-30
   - Flp 4:18
+  zh:
+    text: '腓立比人托以巴弗提给保罗送了一份礼物，以巴弗提在罗马病了。病好后，他带着这封信回腓立比。'
 - sel: letter:hebreos
   t: 61.0
   text: Hacia 61, desde Italia, al parecer Roma, escribe a los cristianos hebreos de Judea.
   passages:
   - Heb 13:23, 24
   unknown: La carta no lleva el nombre del escritor; Perspicacia la atribuye a Pablo por su contenido.
+  zh:
+    text: '约公元61年，保罗从意大利，大概是罗马，写信给犹地的希伯来基督徒。'
+    unknown: '这封信没有写作者的名字；《洞悉圣经》根据内容把它归于保罗。'
 - sel: letter:1-timoteo
   t: 62.5
   text: Ya libre, Pablo deja a Tito en Creta y a Timoteo en Éfeso. Entre 61 y 64, al parecer desde Macedonia, escribe
@@ -113,11 +163,16 @@ stops:
   - 1Ti 1:3
   - Tit 1:5
   unknown: 'El orden de sus viajes en estos años: Hechos ya no los cuenta.'
+  zh:
+    text: '获释后，保罗把提多留在克里特，把提摩太留在以弗所。公元61年到64年之间，他大概从马其顿写信给他们两人。'
+    unknown: '这些年里他行程的次序，使徒行传没有再记载。'
 - sel: letter:2-timoteo
   t: 65.0
   text: Hacia 65, preso otra vez en Roma, escribe su última carta. Solo Lucas está con él y siente cerca su muerte.
   passages:
   - 2Ti 4:6-11
+  zh:
+    text: '约公元65年，保罗再次在罗马坐牢，写了最后一封信。只有路加在他身边，他感到离世的日子近了。'
 sources:
 - tnm-tabla
 - si-3
@@ -141,5 +196,13 @@ history:
   change: 'La parada de 1 Tesalonicenses ya no da por seguro que sea su primera carta: la nota de estudio de 1Te 2:13, la
     publicación más reciente, lo da como probable.'
   source: 1-tesalonicenses-2
+  zh:
+    change: '帖撒罗尼迦前书那站不再肯定这是他的第一封信：帖前2:13的学习注释，是最新的出版物，说这只是可能。'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '保罗的书信与收到书信的城市'
+  reason: '地点和日期出自书卷表、研究3和每封信的《洞悉圣经》条目；每站都跟从该信的档案卡。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -2,6 +2,9 @@
 id: mardoqueo-instituye-la-fiesta-de-purim
 title: Mardoqueo instituye la fiesta de Purim
 date:
+  zh:
+    text: '公元前483年（我们推算）'
+    note: '斯9:17-21：他在安息的日子，即第十二年亚达月14日和15日之后写信；按《洞悉圣经》「普珥节」，这些日子落在公元前483年。'
   from: -482
   to: -482
   precision: year
@@ -38,9 +41,23 @@ links:
 - title: Ester 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/9/
   type: bible
+  zh:
+    title: '以斯帖记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/9/'
 - title: 'Perspicacia: «Purim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Purim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“普珥节”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%99%AE%E7%8F%A5%E8%8A%82/'
 search: Purim fiesta de las suertes Mardoqueo cartas
 checked_on: '2026-10-14'
 status: pending
+
+zh:
+  title: '末底改设立普珥节'
+  summary: '末底改把所发生的事写下来，并送信给帝国的犹太人：每年亚达月14日和15日要设宴、送礼庆祝。他们因哈曼所掣的「普珥」而称之为普珥节。'
+  reason: '斯9:20-28；《洞悉圣经》「普珥节」和「末底改」第2条。书珊：斯9:4赋予他在王宫中的权柄。年份是我们推算的。'
+  search: '普珥节 掣签节 末底改 书信'
+  checked_on: '2026-11-25'
+  status: pending

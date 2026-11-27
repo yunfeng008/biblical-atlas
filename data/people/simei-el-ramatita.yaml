@@ -3,6 +3,8 @@ id: simei-el-ramatita
 name: Simeí
 names:
 - name: Simeí
+  zh:
+    name: 示每
 perspicacia: 1200004047#10
 disambiguation: Simeí el ramatita, encargado de las viñas de David; no el benjaminita hijo de Guerá, ni el hijo de Elá, ni
   el levita hijo de Guersón, ni el hermano de David.
@@ -37,9 +39,15 @@ links:
 - title: 'Perspicacia: «Simeí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示每”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%AF%8F/
 - title: 'Perspicacia: «Ramatita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ramatita/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉玛人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E7%8E%9B%E4%BA%BA/
 relations:
 - type: tie
   person: david
@@ -50,5 +58,15 @@ relations:
   reason: '1Cr 27:27, 31: tenía a su cargo las viñas; era uno de los que administraban la hacienda del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:27、31：他负责管理葡萄园，是管理王产业的人之一。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 管理大卫葡萄园的拉玛人示每，不是便雅悯人基拉的儿子示每，也不是以拉的儿子示每、革顺的儿子利未人示每，或大卫的兄弟示每。
+  name: 示每
+  reason: 《洞悉圣经》“示每”第10条和“拉玛人”；代上27:27。
+  summary: 拉玛人，负责管理大卫王的葡萄园。《洞悉圣经》说他来自某个叫拉玛的城，但不能确定是哪一个。
+  checked_on: '2026-11-27'
+  status: pending

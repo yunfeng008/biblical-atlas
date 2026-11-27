@@ -33,8 +33,20 @@ history:
   change: 'La fecha pasa de narrativa a anclada: Perspicacia «Áquila», párr. 2, pone el viaje de Corinto a Éfeso hacia la
     primavera de 52.'
   source: it-aquila
+  zh:
+    change: '日期从叙事日期改为有锚定的日期：《洞悉圣经》“亚居拉”第2段把从哥林多到以弗所的旅程定在约52年春天。'
 - date: '2026-09-29'
   change: La razón dice qué fuente da el año.
   source: hch-18
+  zh:
+    change: '理由说明是哪个来源给出了年份。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在以弗所短暂停留'
+  summary: '保罗在以弗所的会堂里和犹太人辩论。他们请他留下来，但他告别他们，答应如果耶和华愿意就再来；亚居拉和百基拉留在那里。'
+  reason: '《洞悉圣经》“亚细亚”（第4段）和“亚居拉”（第2段），后者把这次旅程定在约52年春天。'
+  search: '保罗 以弗所 会堂'
+  checked_on: '2026-11-25'
+  status: pending

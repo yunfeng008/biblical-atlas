@@ -3,6 +3,8 @@ id: matanias-portero
 name: Matanías
 names:
 - name: Matanías
+  zh:
+    name: 玛他尼雅
 perspicacia: null
 summary: Levita que en días del sumo sacerdote Joiaquim vigilaba como portero los almacenes situados en las entradas del templo.
   Perspicacia no le da número propio.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Matanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Matan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛探雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8E%A2%E9%9B%85/
 relations: []
 checked_on: '2026-10-14'
 status: verified
@@ -31,3 +36,11 @@ distinct_from:
 - matanias-levita-de-zorobabel
 disambiguation: El portero de los almacenes del templo en días de Joiaquim (Ne 12:25), sin número propio en Perspicacia «Matanías»;
   no los demás Matanías que registra.
+
+zh:
+  disambiguation: 约雅金时代圣殿仓库的守门人（尼12:25），在《洞悉圣经》“玛他尼雅”中没有自己的编号；不是其他的玛他尼雅。
+  name: 玛他尼雅
+  reason: 《洞悉圣经》“玛他尼雅”第2条；尼12:25、26。
+  summary: 利未人，在约雅金大祭司时代看守圣殿入口处仓库的门。《洞悉圣经》没有给他单独的编号。
+  checked_on: '2026-11-27'
+  status: pending

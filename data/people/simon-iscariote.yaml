@@ -3,7 +3,11 @@ id: simon-iscariote
 name: Simón Iscariote
 names:
 - name: Simón Iscariote
+  zh:
+    name: '加略人西门'
 - name: Simón
+  zh:
+    name: '西门'
 perspicacia: 1200004131#1
 disambiguation: El padre de Judas Iscariote. No es el apóstol Simón Pedro, ni Simón el cananita, ni los demás Simón que numera
   Perspicacia.
@@ -27,11 +31,27 @@ links:
 - title: 'Perspicacia: «Simón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sim%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E9%97%A8/'
 - title: Juan 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/6/
   type: bible
+  zh:
+    title: '约翰福音 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/6/'
 - title: Juan 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/13/
   type: bible
+  zh:
+    title: '约翰福音 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/13/'
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '加略人西门'
+  disambiguation: '加略人犹大的父亲。不是使徒西门彼得，不是奋锐党的西门，也不是《洞悉圣经》列举的其他西门。'
+  summary: '使徒犹大的父亲，就是出卖耶稣的那位犹大。约翰给父子二人都加上了“加略人”这个称号；圣经没有再讲他的事。'
+  reason: '《洞悉圣经》“西门”第1条和“犹大”第4条第1和6段；约6:71；13:2、26。'
+  checked_on: '2026-11-25'
+  status: pending

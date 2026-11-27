@@ -3,6 +3,8 @@ id: azarel-hijo-de-ahzai
 name: Azarel
 names:
 - name: Azarel
+  zh:
+    name: 亚撒勒
 perspicacia: 1200000485#5
 summary: Sacerdote de la casa de Imer, padre o antepasado de Amashái, que vivía en Jerusalén cuando gobernaba Nehemías.
 reason: Perspicacia «Azarel», núm. 5; Ne 11:13.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Azarel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azarel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒列”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒列/
 relations:
 - type: same_as
   person: azarel-musico-de-la-procesion
@@ -24,6 +29,8 @@ relations:
   reason: 'Perspicacia «Azarel», núm. 6: el músico de la procesión del muro quizá es el núm. 5, el de Ne 11:13.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚撒勒”第6条：城墙游行的乐师可能就是第5条、尼11:13的那位。
 - type: kin
   person: ahzai
   word: father
@@ -33,6 +40,8 @@ relations:
   reason: 'Ne 11:13: Azarel, hijo de Ahzái.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:13：亚撒勒是哈赛的儿子。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -41,3 +50,11 @@ distinct_from:
 - azarel-hijo-de-jeroham
 - uziel-hijo-de-heman
 disambiguation: Azarel, sacerdote de la casa de Imer, padre o antepasado de Amashái (Perspicacia «Azarel», núm. 5).
+
+zh:
+  disambiguation: 祭司亚撒勒，音麦家的人，亚玛帅的父亲或祖先（《洞悉圣经》“亚撒勒”第5条）。
+  name: 亚撒勒
+  reason: 《洞悉圣经》“亚撒勒”第5条；尼11:13。
+  summary: 音麦家的祭司，亚玛帅的父亲或祖先；尼希米执政时住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

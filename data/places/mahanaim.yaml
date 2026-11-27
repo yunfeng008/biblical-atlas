@@ -4,6 +4,9 @@ name: Mahanaim
 names:
 - name: Mahanaim
   note: La nota de Gé 32:2 explica que significa «dos campamentos».
+  zh:
+    name: 玛哈念
+    note: 创32:2的注释解释说，意思是“两座营”。
 type: city
 lat: null
 lon: null
@@ -25,6 +28,10 @@ candidates:
   note: Primera identificación de OpenBible; solo tomamos el punto.
   coord_source: openbible:ae5bfe9
   coord_url: https://www.openbible.info/geo/ancient/ae5bfe9/mahanaim
+  zh:
+    name: 特尔·达哈卜·加尔比，在雅博河北岸
+    note: OpenBible 的第一个定点；我们只取这个点。
+    reason: 《洞悉圣经》“玛哈念”收录了一位考古学家的看法，认为它在这个土丘，在约旦河以东约12公里。
 - name: Khirbet Mahneh, unos 19 km al norte del Jaboq
   geometry:
     type: point
@@ -39,6 +46,10 @@ candidates:
   note: Punto de Khirbet Mehna en OpenBible; solo tomamos el punto.
   coord_source: openbible:ae5bfe9
   coord_url: https://www.openbible.info/geo/ancient/ae5bfe9/mahanaim
+  zh:
+    name: 基尔贝特·马赫内，在雅博河以北约19公里
+    note: OpenBible 的基尔贝特·梅赫纳的点；我们只取这个点。
+    reason: 《洞悉圣经》“玛哈念”：有人这样认定它，但许多人认为它离雅博河太远了，在北边。
 summary: Lugar al este del Jordán donde unos ángeles salieron al encuentro de Jacob cuando volvía de Harán. Más tarde hubo
   allí una ciudad, capital de Is-Bóset y refugio de David.
 reason: 'Perspicacia «Mahanaim», párr. 1 y 2; Gé 32:1, 2. OpenBible: solo el punto.'
@@ -59,17 +70,34 @@ links:
 - title: 'Perspicacia: «Mahanaim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mahanaim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛哈念”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%93%88%E5%BF%B5/
 - title: Génesis 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/32/
   type: bible
+  zh:
+    title: 创世记 32（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/32/
 history:
 - date: '2026-09-29'
   change: Is-bóset pasa a Is-Bóset, la grafía de la TNM en 2Sa 2:8-12.
   source: 2-samuel-2
+  zh:
+    change: 伊施波设改为新世界译本在撒下2:8-12的拼法。
 - date: '2026-10-02'
   change: 'Pierde el punto: Perspicacia dice que su ubicación es incierta y recoge dos sitios, que pasan a candidatos.'
   source: it-mahanaim
+  zh:
+    change: 失去这个点：《洞悉圣经》说它的位置不确定，收录了两个地点，它们成了候选地点。
 checked_on: '2026-10-12'
 status: verified
 coord_note: 'Sin punto: Perspicacia dice que su ubicación exacta es incierta, al este del Jordán y al parecer al norte del
   Jaboq, y recoge dos propuestas.'
+zh:
+  coord_note: 没有点：《洞悉圣经》说它的确切位置不确定，在约旦河以东，看来在雅博河以北，收录了两个提议。
+  name: 玛哈念
+  reason: 《洞悉圣经》“玛哈念”第1和第2段；创32:1、2。OpenBible：只取这个点。
+  summary: 约旦河东的地方，雅各从哈兰回来时，天使在那里迎接他。后来那里有了一座城，是伊施波设的首都，也是大卫的避难所。
+  checked_on: '2026-11-25'
+  status: pending

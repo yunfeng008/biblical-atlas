@@ -2,6 +2,9 @@
 id: jehova-da-las-leyes-de-lo-puro-y-lo-impuro
 title: Jehová da a Moisés y a Aarón las leyes sobre lo puro y lo impuro
 date:
+  zh:
+    text: '公元前1512年亚笔月（尼散月）'
+    note: '月份是约数，是最可能的一个。利未记涵盖的时间介于尼散月1日（出40:17）与西弗月1日（民1:1）之间；只有利8-10章有确切的日子。'
   from: -1511
   to: -1511
   precision: month
@@ -41,8 +44,21 @@ links:
 - title: 'Perspicacia: «Levítico, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lev%C3%ADtico-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利未记”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%9C%AA%E8%AE%B0/'
 - title: Levítico 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Lev%C3%ADtico/11/
   type: bible
+  zh:
+    title: '利未记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%A9%E6%9C%AA%E8%AE%B0/11/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶和华把洁净与不洁净的律法给摩西和亚伦'
+  summary: '耶和华告诉摩西和亚伦，什么动物可以吃，生产的妇人如何洁净，麻风病在人、衣服和房屋上如何检查和洁净，什么漏症使人不洁净。'
+  reason: '利11:1、13:1、14:33和15:1把这些律法同时交给两个人。《洞悉圣经》“利未记”：这本书在公元前1512年的一个月里，从一月1日到二月1日，营地在西奈附近。'
+  checked_on: '2026-11-25'
+  status: pending

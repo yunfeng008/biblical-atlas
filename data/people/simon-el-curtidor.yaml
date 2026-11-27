@@ -3,6 +3,8 @@ id: simon-el-curtidor
 name: Simón el curtidor
 names:
 - name: Simón
+  zh:
+    name: '西门'
 disambiguation: El curtidor de Jope (Hch 9:43). No es Simón Pedro, su huésped, ni Simón el mago, ni los demás Simón que numera
   Perspicacia.
 summary: Curtidor de Jope con casa junto al mar. Pedro se alojó con él bastantes días en 36; en su azotea tuvo la
@@ -32,13 +34,21 @@ relations:
   reason: 'Hch 10:6: su casa estaba junto al mar.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒10:6：他的房子在海边。'
 links:
 - title: 'Perspicacia: «Simón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sim%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E9%97%A8/'
 - title: Hechos 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/10/
   type: bible
+  zh:
+    title: '使徒行传 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/10/'
 perspicacia: 1200004131#9
 date:
   from: 36
@@ -48,5 +58,14 @@ date:
   type: anchored
   chronology: tnm
   text: 36 e.c.
+  zh:
+    text: '公元36年'
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '硝皮匠西门'
+  disambiguation: '约帕的硝皮匠（徒9:43）。不是西门彼得（他的房客），不是行邪术的西门，也不是《洞悉圣经》列举的其他西门。'
+  summary: '约帕的硝皮匠，房子在海边。36年彼得在他家住了好些日子；在他家的房顶上，彼得见了异象，预备去哥尼流家。'
+  reason: '《洞悉圣经》“西门”第9部分（第10段），和徒10:6的学习注释，注释解释了为什么很多犹太人回避硝皮匠。'
+  checked_on: '2026-11-25'
+  status: pending

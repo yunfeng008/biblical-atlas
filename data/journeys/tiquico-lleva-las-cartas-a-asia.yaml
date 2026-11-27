@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 60-61 e.c.
+  zh:
+    text: '约公元60–61年'
 narrative_order:
   series: tiquico
   order: 1
@@ -39,6 +41,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 60-61 e.c.
+    zh:
+      text: '约公元60–61年'
   note: null
   reason: 'Perspicacia «Tíquico»: Pablo lo manda desde su encierro en Roma. Suceso pablo-envia-a-tiquico-a-efeso-y-colosas,
     c. 60-61.'
@@ -48,6 +52,8 @@ stops:
   - it-tiquico
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“推基古”：保罗从罗马的监禁中派他去。见“保罗派推基古去以弗所和歌罗西”事件，约60–61年。'
 - order: 2
   place: efeso
   reference: Ef 6:21, 22
@@ -59,6 +65,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 60-61 e.c.
+    zh:
+      text: '约公元60–61年'
   note: El texto no dice en qué orden visitó las dos ciudades; ponemos Éfeso primero por el camino.
   reason: 'Ef 6:21, 22: Tíquico les contará cómo está Pablo. El orden respecto a Colosas es nuestro, no del texto. Suceso
     pablo-envia-a-tiquico-a-efeso-y-colosas.'
@@ -67,6 +75,9 @@ stops:
   - it-tiquico
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '经文没有说他先去哪座城；按路程，我们把以弗所放在前面。'
+    reason: '弗6:21、22：推基古会告诉他们保罗的近况。先去哪座城是我们定的，不是经文说的。见“保罗派推基古去以弗所和歌罗西”事件。'
 - order: 3
   place: colosas
   reference: Col 4:7-9
@@ -78,6 +89,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 60-61 e.c.
+    zh:
+      text: '约公元60–61年'
   note: Onésimo vuelve a casa de Filemón.
   reason: 'Col 4:7-9: Tíquico y Onésimo les darán las noticias de Roma. Suceso pablo-envia-a-tiquico-a-efeso-y-colosas, c.
     60-61.'
@@ -87,3 +100,12 @@ stops:
   - it-onesimo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '阿尼西母回到腓利门家里。'
+    reason: '西4:7-9：推基古和阿尼西母会告诉他们罗马的消息。见“保罗派推基古去以弗所和歌罗西”事件，约60–61年。'
+zh:
+  name: '推基古把信带到以弗所和歌罗西'
+  summary: '保罗第一次在罗马坐监时，派推基古带着给以弗所和歌罗西的信去。阿尼西母和他同去，回到主人那里，带着给腓利门的信。'
+  reason: '《洞悉圣经》“推基古”和“阿尼西母”讲述这次派遣；见“保罗派推基古去以弗所和歌罗西”事件，约60–61年。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: anatot-hijo-de-beker
 name: Anatot
 names:
 - name: Anatot
+  zh:
+    name: 亚拿突
 perspicacia: 1200000269#1
 disambiguation: Anatot hijo de Béker; no el cabeza del pueblo de días de Nehemías.
 summary: Benjamita, hijo de Béker.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Anatot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Anatot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚拿突”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%BF%E7%AA%81/
 relations:
 - type: kin
   person: beker-hijo-de-benjamin
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 7:8 lo cuenta entre los hijos de Béker.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:8把他列在比结的儿子当中。
 - type: born_in
   place: egipto
   inferred: true
@@ -34,7 +41,17 @@ relations:
     Jacob en 1728 a.e.c.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚利米”第1条：代上7:8提到的比结的九个儿子都生在埃及，是雅各于公元前1728年到达之后生的。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - anatot-cabeza-del-pueblo
+
+zh:
+  disambiguation: 比结的儿子亚拿突；不是尼希米时代的百姓首领。
+  name: 亚拿突
+  reason: 《洞悉圣经》“亚拿突”第1条；代上7:6、8。
+  summary: 便雅悯人，比结的儿子。
+  checked_on: '2026-11-27'
+  status: pending

@@ -30,8 +30,21 @@ links:
 - title: 'Perspicacia: «Noé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/No%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“挪亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8C%AA%E4%BA%9A/'
 - title: Génesis 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/6/
   type: bible
+  zh:
+    title: '创世记 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/6/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '上帝给那个世界120年'
+  summary: '耶和华看到人的邪恶不断增长，为造了人而伤心，就定下120年的期限，之后要把人从地上除掉。只有挪亚蒙他悦纳。'
+  reason: '研究3的图表把创6:3的宣告放在公元前2490年。《洞悉圣经》“挪亚”第3段把它看作一道司法判决，是在挪亚第一个儿子出生约二十年前颁布的。'
+  checked_on: '2026-11-25'
+  status: pending

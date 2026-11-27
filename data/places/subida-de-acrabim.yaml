@@ -3,11 +3,19 @@ id: subida-de-acrabim
 name: Subida de Acrabim
 names:
 - name: Subida de Acrabim
+  zh:
+    name: '亚克拉滨坡'
 - name: Aqrabim
   note: Grafía de Perspicacia; quizá significa «escorpiones», por los que abundan allí o por las curvas del camino.
+  zh:
+    name: '亚克拉滨'
+    note: '《洞悉圣经》的写法；也许意思是“蝎子”，因为那里蝎子多，或因为路弯曲。'
 - name: Naqb es-Safa (Maʽale ʽAqrabbim)
   modern: true
   note: Nombre actual del paso, según Perspicacia «Aqrabim».
+  zh:
+    name: '纳克卜萨法（马阿勒亚克拉滨）'
+    note: '按《洞悉圣经》“亚克拉宾”，这是这个山口今天的名字。'
 type: mountain
 lat: 30.906602
 lon: 35.131259
@@ -29,8 +37,21 @@ links:
 - title: 'Perspicacia: «Aqrabim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aqrabim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚克拉宾”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%85%8B%E6%8B%89%E5%AE%BE/'
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: '民数记 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚克拉滨坡'
+  summary: '犹大东南的斜坡，靠近寻的旷野，从别是巴去亚拉巴的路从那里下坡。它是迦南的南界。'
+  reason: '《洞悉圣经》“亚克拉宾”；民34:4。死海南端西南偏西约29公里。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 在马阿勒亚克拉滨（纳克卜萨法）的点，人们这样认定它。这是个山口：“山”是列表里最接近的类型。'
+  checked_on: '2026-11-25'
+  status: pending

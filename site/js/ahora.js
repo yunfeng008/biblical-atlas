@@ -26,7 +26,7 @@ function potenciasEn(ps, t) {
 }
 const nombreCorto = (p) => p.nombre.split(',')[0];
 /** «Egipto o Asiria (cambio sin fechar)» cuando hay más de una. */
-const textoPotencias = (r) => (r.potencias.length > 1 ? `${r.potencias.map(nombreCorto).join(' o ')} (cambio sin fechar)` : r.potencia?.nombre || '');
+const textoPotencias = (r) => (r.potencias.length > 1 ? BE.t('{potencias} (cambio sin fechar)', { potencias: r.potencias.map(nombreCorto).join(BE.t(' o ')) }) : r.potencia?.nombre || '');
 function resumen(t) {
   const ps = BE.D.periodos || [];
   const ultimo = (xs) => xs.sort((a, b) => tramo(b.fecha)[0] - tramo(a.fecha)[0])[0] || null;
@@ -68,9 +68,9 @@ function fraseAhora(t) {
   const mandan = r.gobierno.filter((p) => p.tipo === 'emperador' || p.tipo === 'rey').slice(0, 2).map((p) => p.nombre.split(',')[0]);
   partes.push(...mandan);
   const w = BE.dondeEsta(t);
-  if (w) partes.push(`Pablo ${w.parada ? 'en' : 'hacia'} ${w.parada ? w.en.lugar.nombre : w.sig.lugar.nombre}`);
-  else if (conPablo(t)) partes.push('Sin datos de Pablo');
-  const otros = r.lugares.flatMap((g) => g.xs.filter((x) => x.persona !== 'pablo').map((x) => `${BE.PERS[x.persona].nombre.replace(/^([^,]+), (.+)$/, '$1 ($2)')} en ${g.lugar.nombre}`));
+  if (w) partes.push(BE.t(w.parada ? '{persona} en {lugar}' : '{persona} hacia {lugar}', { persona: BE.PERS.pablo?.nombre || 'Pablo', lugar: w.parada ? w.en.lugar.nombre : w.sig.lugar.nombre }));
+  else if (conPablo(t)) partes.push(BE.t('Sin datos de {persona}', { persona: BE.PERS.pablo?.nombre || 'Pablo' }));
+  const otros = r.lugares.flatMap((g) => g.xs.filter((x) => x.persona !== 'pablo').map((x) => BE.t('{persona} en {lugar}', { persona: BE.PERS[x.persona].nombre.replace(/^([^,]+), (.+)$/, '$1 ($2)'), lugar: g.lugar.nombre })));
   partes.push(...otros.slice(0, w ? 1 : 2));
   partes.push(...r.gobierno.filter((p) => p.tipo === 'gobernador').slice(0, 1).map((p) => p.nombre));
   return partes.join(' · ');
@@ -93,23 +93,23 @@ const boton = (sel, texto, clase = '') => `<button type="button" class="enlace-t
 function filasResumen(r, { max = 5 } = {}) {
   const filas = [];
   if (r.potencia || r.era) {
-    const pot = r.potencias.length > 1 ? `${r.potencias.map((p) => boton(`periodo:${p.id}`, nombreCorto(p))).join(' o ')} <span class="be-muted" title="Las fuentes no fechan cuándo pasó el poder de una a otra">(cambio sin fechar)</span>` : r.potencia ? boton(`periodo:${r.potencia.id}`, r.potencia.nombre) : '';
-    filas.push(['Época', [pot, r.era && boton(`periodo:${r.era.id}`, r.era.nombre)].filter(Boolean).join(' · ')]);
+    const pot = r.potencias.length > 1 ? `${r.potencias.map((p) => boton(`periodo:${p.id}`, nombreCorto(p))).join(BE.t(' o '))} <span class="be-muted" title="${esc(BE.t('Las fuentes no fechan cuándo pasó el poder de una a otra'))}">${BE.t('(cambio sin fechar)')}</span>` : r.potencia ? boton(`periodo:${r.potencia.id}`, r.potencia.nombre) : '';
+    filas.push([BE.t('Época'), [pot, r.era && boton(`periodo:${r.era.id}`, r.era.nombre)].filter(Boolean).join(' · ')]);
   }
-  if (r.gobierno.length) filas.push(['Gobierno', r.gobierno.map((p) => `${boton(`periodo:${p.id}`, p.nombre)}${p.tipo !== 'rey' && p.tipo !== 'emperador' && !BE.norm(p.nombre).includes(BE.norm(NOMBRE_TIPO[p.tipo])) ? ` <span class="be-muted">(${esc(NOMBRE_TIPO[p.tipo].toLowerCase())})</span>` : ''}`).join(', ')]);
+  if (r.gobierno.length) filas.push([BE.t('Gobierno'), r.gobierno.map((p) => `${boton(`periodo:${p.id}`, p.nombre)}${p.tipo !== 'rey' && p.tipo !== 'emperador' && !BE.norm(p.nombre).includes(BE.norm(NOMBRE_TIPO[p.tipo])) ? ` <span class="be-muted">(${esc(BE.t(NOMBRE_TIPO[p.tipo]).toLowerCase())})</span>` : ''}`).join(', ')]);
   for (const g of r.lugares.slice(0, max)) {
     filas.push([esc(g.lugar.nombre), g.xs.map((x) => {
       const p = BE.PERS[x.persona];
       const edad = BE.edad(x.persona, r.t);
-      return `${boton(`persona:${x.persona}`, p.nombre)}${x.w.estimada ? '<span class="be-muted" title="Fecha estimada: sabemos el orden, no el día"> (c.)</span>' : ''}${edad ? `<span class="be-muted"> · ${esc(edad.texto)}</span>` : ''}`;
+      return `${boton(`persona:${x.persona}`, p.nombre)}${x.w.estimada ? `<span class="be-muted" title="${esc(BE.t('Fecha estimada: sabemos el orden, no el día'))}">${BE.t(' (c.)')}</span>` : ''}${edad ? `<span class="be-muted"> · ${esc(edad.texto)}</span>` : ''}`;
     }).join(', '), `lugar:${g.lugar.id}`]);
   }
-  if (r.lugares.length > max) filas.push(['Y más', `${r.lugares.length - max} lugares con personas en esta fecha`]);
-  if (r.camino.length) filas.push(['De camino', r.camino.slice(0, 4).map((x) => `${boton(`persona:${x.persona}`, BE.PERS[x.persona].nombre)} <span class="be-muted">de ${esc(x.w.en.lugar.nombre)} a ${esc(x.w.sig.lugar.nombre)} (c.)</span>`).join('<br>')]);
-  if (r.ahora.length) filas.push(['Qué pasa', r.ahora.slice(0, 3).map((e) => `${boton(`evento:${e.id}`, e.titulo)}${BE.chipsCitas((e.pasajes || []).slice(0, 1).join('; '))}`).join('<br>')]);
-  if (r.antes && !r.ahora.includes(r.antes.e)) filas.push(['Antes', `${boton(`evento:${r.antes.e.id}`, r.antes.e.titulo)} <span class="be-muted">· ${esc(r.antes.e.fecha?.texto || '')}, hace ${esc(BE.duracion(r.t - r.antes.v[1]))}</span>`]);
-  if (r.despues) filas.push(['Qué viene', `${boton(`evento:${r.despues.e.id}`, r.despues.e.titulo)} <span class="be-muted">· ${esc(r.despues.e.fecha?.texto || '')}, dentro de ${esc(BE.duracion(r.despues.v[0] - r.t))}</span>`]);
-  if (r.sinLugar.length) filas.push(['Sin lugar', `${r.sinLugar.map((p) => boton(`persona:${p.id}`, p.nombre)).join(', ')} <span class="be-muted">· activos en esta fecha; los datos no dicen dónde</span>`]);
+  if (r.lugares.length > max) filas.push([BE.t('Y más'), BE.t('{n} lugares con personas en esta fecha', { n: r.lugares.length - max })]);
+  if (r.camino.length) filas.push([BE.t('De camino'), r.camino.slice(0, 4).map((x) => `${boton(`persona:${x.persona}`, BE.PERS[x.persona].nombre)} <span class="be-muted">${BE.t('de {a} a {b}', { a: esc(x.w.en.lugar.nombre), b: esc(x.w.sig.lugar.nombre) })}${BE.t(' (c.)')}</span>`).join('<br>')]);
+  if (r.ahora.length) filas.push([BE.t('Qué pasa'), r.ahora.slice(0, 3).map((e) => `${boton(`evento:${e.id}`, e.titulo)}${BE.chipsCitas((e.pasajes || []).slice(0, 1).join('; '))}`).join('<br>')]);
+  if (r.antes && !r.ahora.includes(r.antes.e)) filas.push([BE.t('Antes'), `${boton(`evento:${r.antes.e.id}`, r.antes.e.titulo)} <span class="be-muted">· ${esc(r.antes.e.fecha?.texto || '')}, ${esc(BE.t('hace {duracion}', { duracion: BE.duracion(r.t - r.antes.v[1]) }))}</span>`]);
+  if (r.despues) filas.push([BE.t('Qué viene'), `${boton(`evento:${r.despues.e.id}`, r.despues.e.titulo)} <span class="be-muted">· ${esc(r.despues.e.fecha?.texto || '')}, ${esc(BE.t('dentro de {duracion}', { duracion: BE.duracion(r.despues.v[0] - r.t) }))}</span>`]);
+  if (r.sinLugar.length) filas.push([BE.t('Sin lugar'), `${r.sinLugar.map((p) => boton(`persona:${p.id}`, p.nombre)).join(', ')} <span class="be-muted">· ${BE.t('activos en esta fecha; los datos no dicen dónde')}</span>`]);
   return filas;
 }
 const kv = (filas) => `<dl class="be-kv ahora-kv">${filas.map(([k, v, sel]) => `<dt>${sel ? `<button type="button" class="enlace-titulo" data-sel="${esc(sel)}">${k}</button>` : k}</dt><dd>${v}</dd>`).join('')}</dl>`;
@@ -119,17 +119,17 @@ function fichaResumen(t) {
   const antesP = [...BE.P].reverse().find((s) => s.b < t), despuesP = BE.P.find((s) => s.a > t);
 
   const titulo = r.potencia ? `${BE.fmtMes(t, BE.span() < 4)} · ${textoPotencias(r)}` : BE.fmtMes(t, BE.span() < 4);
-  return `${BE.migas('Ahora mismo', BE.fmtMes(t))}
+  return `${BE.migas(BE.t('Ahora mismo'), BE.fmtMes(t))}
     <section class="be-card ahora"><div class="be-card__pad">
-      <div class="be-card__eyebrow">Ahora mismo · lo que dicen los datos</div>
+      <div class="be-card__eyebrow">${BE.t('Ahora mismo · lo que dicen los datos')}</div>
       <h2 class="be-card__title">${esc(titulo)}</h2>
-      ${filas.length ? kv(filas) : '<p class="be-card__body">No tenemos datos con fecha para este momento. No rellenamos el hueco: estos son los hechos fechados más cercanos.</p>'}
-      ${!filas.length && (r.antes || r.despues) ? `<div class="be-list">${r.antes ? BE.botonSel(`evento:${r.antes.e.id}`, `Antes: ${r.antes.e.titulo}`, esc(r.antes.e.fecha?.texto || '')) : ''}${r.despues ? BE.botonSel(`evento:${r.despues.e.id}`, `Después: ${r.despues.e.titulo}`, esc(r.despues.e.fecha?.texto || '')) : ''}</div>` : ''}
+      ${filas.length ? kv(filas) : `<p class="be-card__body">${BE.t('No tenemos datos con fecha para este momento. No rellenamos el hueco: estos son los hechos fechados más cercanos.')}</p>`}
+      ${!filas.length && (r.antes || r.despues) ? `<div class="be-list">${r.antes ? BE.botonSel(`evento:${r.antes.e.id}`, BE.t('Antes: {titulo}', { titulo: r.antes.e.titulo }), esc(r.antes.e.fecha?.texto || '')) : ''}${r.despues ? BE.botonSel(`evento:${r.despues.e.id}`, BE.t('Después: {titulo}', { titulo: r.despues.e.titulo }), esc(r.despues.e.fecha?.texto || '')) : ''}</div>` : ''}
     </div></section>
     ${conPablo(t) ? `<section class="be-card ficha-sec"><div class="be-card__pad">
-        <h3 class="be-card__eyebrow">No sabemos dónde estaba Pablo en esta fecha</h3>
-        <p class="be-card__body">Los datos no lo sitúan en ${esc(BE.fmtMes(t))}; no inventamos una posición: estas son las paradas con fecha más cercanas.</p>
-        <div class="be-list">${antesP ? BE.botonSel(`parada:${antesP.key}`, `Antes: ${antesP.lugar.nombre}`, esc(antesP.p.referencia)) : ''}${despuesP ? BE.botonSel(`parada:${despuesP.key}`, `Después: ${despuesP.lugar.nombre}`, esc(despuesP.p.referencia)) : ''}</div>
+        <h3 class="be-card__eyebrow">${BE.t('No sabemos dónde estaba {persona} en esta fecha', { persona: BE.PERS.pablo?.nombre || 'Pablo' })}</h3>
+        <p class="be-card__body">${BE.t('Los datos no lo sitúan en {fecha}; no inventamos una posición: estas son las paradas con fecha más cercanas.', { fecha: BE.fmtMes(t) })}</p>
+        <div class="be-list">${antesP ? BE.botonSel(`parada:${antesP.key}`, BE.t('Antes: {titulo}', { titulo: antesP.lugar.nombre }), esc(antesP.p.referencia)) : ''}${despuesP ? BE.botonSel(`parada:${despuesP.key}`, BE.t('Después: {titulo}', { titulo: despuesP.lugar.nombre }), esc(despuesP.p.referencia)) : ''}</div>
       </div></section>` : ''}${cartasCercaHtml()}`;
 }
 function fichaAhora() {
@@ -140,8 +140,8 @@ function fichaAhora() {
 function cartasCercaHtml() {
   const cs = BE.D.cartas.filter((c) => BE.cartaVisible(c, E.t));
   if (!cs.length) return '';
-  return `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Cartas cerca de esta fecha</h3>
-    <div class="be-list">${cs.map((c) => BE.botonSel(`carta:${c.id}`, c.libro, `${esc(BE.origenesCarta(c).map((id) => BE.L[id].nombre).join(' o '))} → ${esc(BE.destinosCarta(c).map((id) => BE.L[id].nombre).join(', ') || 'destino no indicado')} · ${esc(fechaCorta(c.fecha))}`)).join('')}</div></div></section>`;
+  return `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Cartas cerca de esta fecha')}</h3>
+    <div class="be-list">${cs.map((c) => BE.botonSel(`carta:${c.id}`, c.libro, `${esc(BE.origenesCarta(c).map((id) => BE.L[id].nombre).join(BE.t(' o ')))} → ${esc(BE.destinosCarta(c).map((id) => BE.L[id].nombre).join(', ') || BE.t('destino no indicado'))} · ${esc(fechaCorta(c.fecha))}`)).join('')}</div></div></section>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -165,11 +165,11 @@ function pintarVistaAhora() {
   if (clave === claveVista) return;
   claveVista = clave;
   const filas = filasResumen(r, { max: 4 });
-  if (w) filas.splice(r.gobierno.length ? 2 : 1, 0, ['Pablo', `${w.parada ? 'en' : 'hacia'} ${boton(`lugar:${(w.parada ? w.en : w.sig).lugar.id}`, (w.parada ? w.en : w.sig).lugar.nombre)}${w.estimada ? ' <span class="be-muted">(c.)</span>' : ''}`]);
+  if (w) filas.splice(r.gobierno.length ? 2 : 1, 0, [BE.PERS.pablo?.nombre || 'Pablo', `${BE.t(w.parada ? '{persona} en {lugar}' : '{persona} hacia {lugar}', { persona: BE.PERS.pablo?.nombre || 'Pablo', lugar: boton(`lugar:${(w.parada ? w.en : w.sig).lugar.id}`, (w.parada ? w.en : w.sig).lugar.nombre) })}${w.estimada ? ` <span class="be-muted">${BE.t('(c.)')}</span>` : ''}`]);
   $('#vista-ahora').innerHTML = `<div class="be-float ahora-flotante">
-    <div class="ahora-cabecera"><span class="be-card__eyebrow">${ICONO_RELOJ} Ahora mismo</span><button type="button" class="menu-x" data-ahora="cerrar" aria-label="Cerrar «Ahora mismo»">×</button></div>
+    <div class="ahora-cabecera"><span class="be-card__eyebrow">${ICONO_RELOJ} ${BE.t('Ahora mismo')}</span><button type="button" class="menu-x" data-ahora="cerrar" aria-label="${esc(BE.t('Cerrar «Ahora mismo»'))}">×</button></div>
     <div class="ahora-fecha">${esc(BE.fmtMes(E.t, BE.span() < 4))}</div>
-    ${filas.length ? kv(filas) : '<p class="be-muted">No tenemos datos con fecha para este momento.</p>'}</div>`;
+    ${filas.length ? kv(filas) : `<p class="be-muted">${BE.t('No tenemos datos con fecha para este momento.')}</p>`}</div>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -215,7 +215,7 @@ function pintarSincronia() {
   const vista = $('#vista-sincronia');
   const eps = epocas();
   if (!eps.length) {
-    vista.innerHTML = `<div class="sinc-cabecera"><span class="sinc-pregunta">Sincronía por lugar</span><span class="be-spacer"></span><button type="button" class="be-btn be-btn--sm" data-sinc="cerrar">Cerrar ×</button></div><p class="sinc-vacio">Todavía no hay épocas (imperios o eras) en los datos.</p>`;
+    vista.innerHTML = `<div class="sinc-cabecera"><span class="sinc-pregunta">${BE.t('Sincronía por lugar')}</span><span class="be-spacer"></span><button type="button" class="be-btn be-btn--sm" data-sinc="cerrar">${BE.t('Cerrar')} ×</button></div><p class="sinc-vacio">${BE.t('Todavía no hay épocas (imperios o eras) en los datos.')}</p>`;
     return;
   }
   let ep = eps.find((p) => p.id === S.periodo);
@@ -249,7 +249,7 @@ function pintarSincronia() {
   };
   const rombo = (t, clase, sel, texto, titulo) => `<button type="button" class="sinc-rombo ${clase}" style="left:${pct(t)}%" data-sel="${esc(sel)}" data-a="${t}" data-b="${t}" title="${esc(titulo)}"><i></i><span>${esc(texto)}</span></button>`;
   if (gob.length) {
-    filas.push('<div class="sinc-grupo">Corte y gobierno</div>');
+    filas.push(`<div class="sinc-grupo">${BE.t('Corte y gobierno')}</div>`);
     for (const tipo of GOBIERNO) {
       const ps = gob.filter((p) => p.tipo === tipo).sort((x, y) => tramo(x.fecha)[0] - tramo(y.fecha)[0]);
       const fin = [];
@@ -261,16 +261,16 @@ function pintarSincronia() {
         fin[i] = tr[1];
         filasTipo[i].push(p);
       }
-      filasTipo.forEach((lista, i) => filas.push(`<div class="sinc-fila"><div class="sinc-nombre">${esc(NOMBRE_TIPO[tipo])}${i ? ` <small>${i + 1}</small>` : ''}</div><div class="sinc-pista">${lista.map((p) => {
+      filasTipo.forEach((lista, i) => filas.push(`<div class="sinc-fila"><div class="sinc-nombre">${esc(BE.t(NOMBRE_TIPO[tipo]))}${i ? ` <small>${i + 1}</small>` : ''}</div><div class="sinc-pista">${lista.map((p) => {
         const tr = tramo(p.fecha);
         const abierto = p.fecha.hasta == null ? ' abierta' : '';
         return barra(tr[0], tr[1], `sinc-periodo${abierto}${p.fecha.tipo === 'narrativa' ? ' narrativa' : ''}${p.fecha.aprox ? ' aprox' : ''}`, `periodo:${p.id}`, p.nombre, `${p.nombre} · ${p.fecha.texto || fechaCorta(p.fecha)}`);
       }).join('')}</div></div>`));
     }
     const alts = BE.lineaEstado.secular ? gob.flatMap((p) => (p.alternativas || []).map((alt) => ({ p, alt }))) : [];
-    if (alts.length) filas.push(`<div class="sinc-fila"><div class="sinc-nombre sinc-secular">Secular <small>nota</small></div><div class="sinc-pista">${alts.map(({ p, alt }) => {
+    if (alts.length) filas.push(`<div class="sinc-fila"><div class="sinc-nombre sinc-secular">${BE.t('Secular')} <small>${BE.t('nota')}</small></div><div class="sinc-pista">${alts.map(({ p, alt }) => {
       const tr = tramo(alt.fecha);
-      return barra(tr[0], tr[1], 'sinc-alt', `periodo:${p.id}`, `${p.nombre} · ${alt.fecha.texto || ''}`, `Fecha secular, solo como nota: ${alt.fecha.texto || ''}. ${alt.nota || ''}`);
+      return barra(tr[0], tr[1], 'sinc-alt', `periodo:${p.id}`, `${p.nombre} · ${alt.fecha.texto || ''}`, BE.t('Fecha secular, solo como nota: {fecha}. {nota}', { fecha: alt.fecha.texto || '', nota: alt.nota || '' }));
     }).join('')}</div></div>`);
   }
   // Personas por lugar.
@@ -279,18 +279,18 @@ function pintarSincronia() {
     const pm = porLugar.get(lid);
     if (!pm?.size) continue;
     alguien = true;
-    filas.push(`<div class="sinc-grupo"><button type="button" class="enlace-titulo" data-sel="lugar:${esc(lid)}">En ${esc(BE.L[lid].nombre)}</button></div>`);
+    filas.push(`<div class="sinc-grupo"><button type="button" class="enlace-titulo" data-sel="lugar:${esc(lid)}">${BE.t('En {lugar}', { lugar: esc(BE.L[lid].nombre) })}</button></div>`);
     const personas = [...pm.entries()].sort((x, y) => Math.min(...x[1].map((s) => s.a)) - Math.min(...y[1].map((s) => s.a)));
     for (const [pid, ss] of personas) {
       const p = BE.PERS[pid];
       filas.push(`<div class="sinc-fila"><div class="sinc-nombre">${boton(`persona:${pid}`, p.nombre)}</div><div class="sinc-pista">${ss.map((s) => {
         const texto = s.larga ? (s.fecha?.texto || s.titulo) : s.titulo;
-        return barra(Math.max(s.a, a), Math.min(s.b, b), `sinc-estancia${s.narrativa ? ' estimada' : ''}${s.larga ? ' larga' : ''}`, s.sel, texto, `${s.titulo} · ${s.lugar.nombre}${s.fecha?.texto ? ` · ${s.fecha.texto}` : ''}${s.narrativa ? ' · fecha estimada' : ''}`, BE.colorPersona(pid));
+        return barra(Math.max(s.a, a), Math.min(s.b, b), `sinc-estancia${s.narrativa ? ' estimada' : ''}${s.larga ? ' larga' : ''}`, s.sel, texto, `${s.titulo} · ${s.lugar.nombre}${s.fecha?.texto ? ` · ${s.fecha.texto}` : ''}${s.narrativa ? BE.t(' · fecha estimada') : ''}`, BE.colorPersona(pid));
       }).join('')}</div></div>`);
     }
   }
   if (hechos.length) {
-    filas.push('<div class="sinc-grupo">Hechos fechados</div>');
+    filas.push(`<div class="sinc-grupo">${BE.t('Hechos fechados')}</div>`);
     const fin = [], filasH = [];
     for (const h of hechos) {
       const x = pct(h.m), ancho = (h.e.titulo.length * 0.6 + 6) * 0.1;   // estimación en % para no pisar etiquetas
@@ -299,9 +299,9 @@ function pintarSincronia() {
       fin[i] = x + ancho * 1.4 + 2;
       filasH[i].push(h);
     }
-    filasH.forEach((lista, i) => filas.push(`<div class="sinc-fila"><div class="sinc-nombre">${i ? '' : 'Sucesos'}</div><div class="sinc-pista">${lista.map(({ e, m }) => {
+    filasH.forEach((lista, i) => filas.push(`<div class="sinc-fila"><div class="sinc-nombre">${i ? '' : BE.t('Sucesos')}</div><div class="sinc-pista">${lista.map(({ e, m }) => {
       const calc = e.fecha?.tipo === 'derivada';
-      return rombo(m, calc ? 'calculo' : '', `evento:${e.id}`, `${fmtAnio(Math.floor(m)).replace(' e.c.', '')} ${e.titulo}${calc ? ' · sin verificar' : ''}`, `${e.titulo} · ${e.fecha?.texto || ''}${calc ? ' · cálculo nuestro, sin verificar' : ''}`);
+      return rombo(m, calc ? 'calculo' : '', `evento:${e.id}`, `${fmtAnio(Math.floor(m)).replace(' e.c.', '')} ${e.titulo}${calc ? BE.t(' · sin verificar') : ''}`, `${e.titulo} · ${e.fecha?.texto || ''}${calc ? BE.t(' · cálculo nuestro, sin verificar') : ''}`);
     }).join('')}</div></div>`));
   }
   // Eje.
@@ -312,16 +312,17 @@ function pintarSincronia() {
   const eje = `<div class="sinc-fila sinc-eje"><div class="sinc-nombre"></div><div class="sinc-pista">${ticks.sort((x, y) => x - y).map((t) => `<span class="sinc-tick" style="left:${pct(t)}%">${esc(fmtAnio(t))}</span>`).join('')}</div></div>`;
   const vecinos = !alguien && S.lugar !== 'todo' ? lugaresOrden.slice(0, 4) : [];
   const opcionesLugar = [...lugaresOrden.map((x) => x.id), ...(porLugar.has(S.lugar) || S.lugar === 'todo' ? [] : [S.lugar])];
+  const selLugar = `<select data-sinc="lugar" aria-label="${esc(BE.t('Lugar'))}">${opcionesLugar.map((id) => `<option value="${esc(id)}"${id === S.lugar ? ' selected' : ''}>${esc(BE.L[id]?.nombre || id)}</option>`).join('')}<option value="todo"${S.lugar === 'todo' ? ' selected' : ''}>${BE.t('todos los lugares')}</option></select>`;
+  const selPeriodo = `<select data-sinc="periodo" aria-label="${esc(BE.t('Época'))}">${eps.map((p) => `<option value="${esc(p.id)}"${p.id === ep.id ? ' selected' : ''}>${esc(p.nombre)} (${esc(p.fecha.texto || fechaCorta(p.fecha))})</option>`).join('')}</select>`;
   vista.innerHTML = `<div class="sinc-cabecera">
-      <span class="sinc-pregunta">¿Quién había en <select data-sinc="lugar" aria-label="Lugar">${opcionesLugar.map((id) => `<option value="${esc(id)}"${id === S.lugar ? ' selected' : ''}>${esc(BE.L[id]?.nombre || id)}</option>`).join('')}<option value="todo"${S.lugar === 'todo' ? ' selected' : ''}>todos los lugares</option></select>
-      en la época de <select data-sinc="periodo" aria-label="Época">${eps.map((p) => `<option value="${esc(p.id)}"${p.id === ep.id ? ' selected' : ''}>${esc(p.nombre)} (${esc(p.fecha.texto || fechaCorta(p.fecha))})</option>`).join('')}</select>?</span>
+      <span class="sinc-pregunta">${BE.t('¿Quién había en {lugar} en la época de {periodo}?', { lugar: selLugar, periodo: selPeriodo })}</span>
       <span class="be-spacer"></span>
-      <span class="sinc-nota">Las fechas en rayado son estimadas; «sin verificar» es un cálculo nuestro.</span>
-      <button type="button" class="be-btn be-btn--sm" data-sinc="cerrar">Cerrar <span aria-hidden="true">×</span></button>
+      <span class="sinc-nota">${BE.t('Las fechas en rayado son estimadas; «sin verificar» es un cálculo nuestro.')}</span>
+      <button type="button" class="be-btn be-btn--sm" data-sinc="cerrar">${BE.t('Cerrar')} <span aria-hidden="true">×</span></button>
     </div>
     <div class="sinc-cuerpo"><div class="sinc-tabla" style="--etiq:${ETIQ}px" data-a="${a}" data-b="${b}">
       ${eje}${filas.join('')}
-      ${vecinos.length || !filas.length ? `<div class="sinc-vacio">No sabemos de nadie en ${esc(BE.L[S.lugar]?.nombre || 'este lugar')} en esta época.${vecinos.length ? ` Sí hay datos en: ${vecinos.map((v) => `<button type="button" class="be-chip" data-sinc-lugar="${esc(v.id)}">${esc(BE.L[v.id].nombre)} · ${v.n}</button>`).join(' ')}` : ''}</div>` : ''}
+      ${vecinos.length || !filas.length ? `<div class="sinc-vacio">${BE.t('No sabemos de nadie en {lugar} en esta época.', { lugar: esc(BE.L[S.lugar]?.nombre || BE.t('este lugar')) })}${vecinos.length ? ` ${BE.t('Sí hay datos en:')} ${vecinos.map((v) => `<button type="button" class="be-chip" data-sinc-lugar="${esc(v.id)}">${esc(BE.L[v.id].nombre)} · ${v.n}</button>`).join(' ')}` : ''}</div>` : ''}
       <div class="sinc-cursor" aria-hidden="true"></div>
     </div></div>`;
   cursorSincronia();
@@ -354,8 +355,8 @@ BE.inicios.push(() => {
     const b = document.createElement('button');
     b.type = 'button'; b.id = 'ahora-boton'; b.className = 'be-btn be-btn--icon be-btn--ghost linea-boton';
     b.setAttribute('aria-pressed', 'false');
-    b.setAttribute('aria-label', 'Ahora mismo: quién está dónde en esta fecha');
-    b.title = 'Ahora mismo: quién está dónde en esta fecha';
+    b.setAttribute('aria-label', BE.t('Ahora mismo: quién está dónde en esta fecha'));
+    b.title = BE.t('Ahora mismo: quién está dónde en esta fecha');
     b.innerHTML = ICONO_RELOJ;
     b.addEventListener('click', () => ponerAhora(!ahoraAbierta));
     botones.prepend(b);

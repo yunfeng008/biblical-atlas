@@ -11,6 +11,8 @@ date:
   text: Pascua de 44 e.c.
   detail:
     month: nisan
+  zh:
+    text: '公元44年逾越节'
 narrative_order:
   series: hechos
   order: 1212
@@ -42,6 +44,18 @@ links:
 - title: Hechos 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/12/
   type: bible
+  zh:
+    title: '使徒行传 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/12/'
 search: Pedro casa de María Rode
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '彼得敲马利亚家的门，罗大认出他的声音'
+  summary: '获释后，彼得去约翰马可的母亲马利亚家，那里有许多人在祷告。罗大认出他的声音，跑进去报信，连门都没开。彼得讲了经过，请他们告诉雅各，就离开了。'
+  reason: '和获释是同一夜（研究3第20段）。《洞悉圣经》“罗大”和“马利亚”第5条；徒12:17的学习注释认为，这里的雅各是耶稣的同母兄弟。'
+  search: '彼得 马利亚家 罗大'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '徒12:17没有说彼得后来去了哪里。雅各不在这家里：彼得吩咐人去告诉他。'

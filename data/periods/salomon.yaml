@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1037-998 a.e.c.
+  zh:
+    text: '公元前1037–998年'
 places:
 - jerusalen
 summary: Cuarenta años de reinado sobre todo Israel desde Jerusalén; en su cuarto año empezó el templo.
@@ -27,3 +29,10 @@ sources:
 search: Salomón rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '所罗门统治全以色列'
+  summary: '从耶路撒冷统治全以色列四十年；他作王第四年开始建造圣殿。'
+  reason: '附录B7和《洞悉圣经》“所罗门”条（第1段）给出公元前1037–998年；王上11:42说他作王四十年。'
+  search: '所罗门 王'
+  checked_on: '2026-11-27'
+  status: pending

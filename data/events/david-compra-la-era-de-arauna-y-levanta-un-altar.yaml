@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：接近大卫统治的末期）'
 narrative_order:
   series: 2-samuel
   order: 24018
@@ -41,13 +43,27 @@ links:
 - title: 2 Samuel 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/24/
   type: bible
+  zh:
+    title: '撒母耳记下 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/24/'
 history:
 - date: '2026-10-12'
   change: 'El resumen solo seguía a 2 Samuel: se añade el fuego del cielo de 1Cr 21:26, y el precio pasa a la razón, porque
     2Sa 24:24 y 1Cr 21:25 dan cifras distintas.'
   source: 1-cronicas-21
+  zh:
+    change: '摘要原来只按撒母耳记下：补上代上21:26天上降火的情节，价格移到原因里，因为撒下24:24和代上21:25给出的数字不同。'
 - date: '2026-10-12'
   change: La razón cita 1 Crónicas y explica, con Perspicacia «Arauna», por qué los dos relatos dan otro precio.
   source: 1-cronicas-21
+  zh:
+    change: '原因引用了历代志上，并根据《洞悉圣经》“亚劳拿”解释两处记载的价格为什么不同。'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '大卫买下亚劳拿的禾场，筑起祭坛'
+  summary: '按迦得的吩咐，大卫上到耶布斯人亚劳拿（又叫阿珥楠）的禾场。他不肯白白接受：付了钱，筑起祭坛，献上祭物；耶和华用天上的火回应，瘟疫止住了。'
+  reason: '撒下24:18–25；代上21:18–30。《洞悉圣经》“亚劳拿”认为，五十舍客勒银子付的是祭坛的地方和祭牲，六百舍客勒金子付的是圣殿的院子。统治末期：在公元前1070年到约公元前1040年之间（研究3）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

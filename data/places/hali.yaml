@@ -3,6 +3,8 @@ id: hali
 name: Halí
 names:
 - name: Halí
+  zh:
+    name: '哈利'
 type: city
 lat: 32.771772
 lon: 35.155668
@@ -21,8 +23,21 @@ links:
 - title: 'Perspicacia: «Halí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hal%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%88%A9/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈利'
+  summary: '亚设边界上的地方，在希勒甲和比田之间。有人把它和阿利勒遗址联系起来，在海法东南偏东约17公里，亚柯平原东边。'
+  reason: '《洞悉圣经》“哈利”；书19:25。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 在凯尔贝特·拉斯·阿里（阿利勒遗址）的点。'
+  checked_on: '2026-11-25'
+  status: pending

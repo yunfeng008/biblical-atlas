@@ -3,6 +3,8 @@ id: patros
 name: Patrós
 names:
 - name: Patrós
+  zh:
+    name: '帕特罗斯'
 type: region
 lat: 24.1
 lon: 32.7
@@ -25,5 +27,15 @@ links:
 - title: 'Perspicacia: «Patrós»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Patr%C3%B3s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴特罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E7%89%B9%E7%BD%97/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '帕特罗斯'
+  summary: '上埃及：孟斐斯以南的尼罗河谷，直到色弗尼，即今阿斯旺，与古实交界。以赛亚将它列为耶和华从中招聚他子民余民的地区之一。'
+  reason: '《洞悉圣经》“帕特罗斯”第1段：此名与“南方之地”有关，赛11:11中埃及、帕特罗斯和古实的顺序证实了这一点。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible为上埃及的代表性点，《洞悉圣经》把该地区认定为巴忒罗。'
+  checked_on: '2026-11-27'
+  status: pending

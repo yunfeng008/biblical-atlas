@@ -3,6 +3,8 @@ id: nob
 name: Nob
 names:
 - name: Nob
+  zh:
+    name: 挪伯
 type: city
 lat: 31.7925
 lon: 35.244167
@@ -26,11 +28,27 @@ links:
 - title: 'Perspicacia: «Nob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nob/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“挪伯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8C%AA%E4%BC%AF/
 - title: 1 Samuel 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/21/
   type: bible
+  zh:
+    title: 撒母耳记上 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/21/
 - title: 1 Samuel 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/22/
   type: bible
+  zh:
+    title: 撒母耳记上 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/22/
 checked_on: '2026-10-14'
 status: verified
+zh:
+  coord_note: OpenBible 的第一个定点拉斯·梅沙里夫，在斯科普斯山上：《洞悉圣经》收录的同一个可疑提议。
+  name: 挪伯
+  reason: 《洞悉圣经》“挪伯”第1和第2段，和“亚希米勒”第1条；撒上21:1-9。OpenBible 的坐标：我们只取这个点。
+  summary: 便雅悯的祭司城，靠近亚拿突，可以望见耶路撒冷，当时会幕就在那里。祭司亚希米勒在那里把圣饼和歌利亚的剑给了大卫。
+  checked_on: '2026-11-25'
+  status: pending

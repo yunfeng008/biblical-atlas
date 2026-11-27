@@ -3,6 +3,8 @@ id: ana-profetisa
 name: Ana
 names:
 - name: Ana
+  zh:
+    name: '亚拿'
 disambiguation: Profetisa, hija de Fanuel (Lu 2:36); no es Ana, la madre de Samuel.
 summary: Profetisa de la tribu de Aser que enviudó tras siete años de matrimonio. Con 84 años seguía yendo al templo a diario,
   y al ver al niño Jesús habló de él a quienes esperaban la liberación.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Ana»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ana/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%BF/'
 - title: Lucas 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/2/
   type: bible
+  zh:
+    title: '路加福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/2/'
 perspicacia: 1200001861#2
 checked_on: '2026-09-29'
 status: verified
@@ -31,6 +39,8 @@ relations:
   reason: Lu 2:36 la llama hija de Fanuel.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路2:36称她为法内力的女儿。'
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -40,5 +50,14 @@ relations:
   reason: Lu 2:37 dice que no se apartaba del templo; Perspicacia «Ana» (núm. 2) cree que pasaba allí el día entero.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路2:37说她总不离开圣殿；《洞悉圣经》“亚拿”（第2条）认为她整天都在那里。'
 distinct_from:
 - ana-madre-de-samuel
+zh:
+  name: '亚拿'
+  disambiguation: '女先知，法内力的女儿（路2:36）；不是撒母耳的母亲哈拿。'
+  summary: '亚设支派的女先知，结婚七年后守寡。84岁时仍每天去圣殿，看见婴孩耶稣后，就向等候得救的人讲论他。'
+  reason: '《洞悉圣经》“亚拿”（第2条）和路2:36-38。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,9 +3,14 @@ id: ijon
 name: Ijón
 names:
 - name: Ijón
+  zh:
+    name: '以云'
 - name: Tell ed-Dibbin
   modern: true
   note: Sitio con el que Perspicacia relaciona por lo general la ciudad, unos 15 km al nornoroeste de Dan.
+  zh:
+    name: '迪宾废丘'
+    note: '《洞悉圣经》一般认为这座城就是这个遗址，在但以北偏西北约15公里。'
 type: city
 lat: 33.345278
 lon: 35.59
@@ -26,8 +31,21 @@ links:
 - title: 'Perspicacia: «Ijón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ij%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以云”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E4%BA%91/'
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: '列王纪上 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '以云'
+  summary: '以色列北部的一座城，在但以北偏西北约15公里。巴沙在位时，亚兰王便哈达一世的军队攻取了它；近两百年后，提革拉·毗列色三世攻取了它，把那里的人掳走。'
+  reason: '《洞悉圣经》“以云”；王上15:20；王下15:29。OpenBible：只有一个点。'
+  coord_note: '迪宾废丘，OpenBible 的首选认定：就是《洞悉圣经》给的迪宾废丘。'
+  checked_on: '2026-11-25'
+  status: pending

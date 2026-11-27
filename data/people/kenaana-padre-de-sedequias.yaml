@@ -3,6 +3,8 @@ id: kenaana-padre-de-sedequias
 name: Kenaaná
 names:
 - name: Kenaaná
+  zh:
+    name: 基拿拿
 perspicacia: 1200000937#1
 disambiguation: El padre del profeta Sedequías; no es el benjamita Kenaaná de 1Cr 7:10.
 summary: Padre de Sedequías, el profeta falso que animó a Acab a atacar Ramot-Galaad.
@@ -15,7 +17,18 @@ links:
 - title: 'Perspicacia: «Kenaaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kenaan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基纳拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%BA%B3%E6%8B%BF/
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - kenaana-hijo-de-bilhan
+
+zh:
+  name: 基拿拿
+  disambiguation: 先知西底家的父亲；不是代上7:10便雅悯人基拿拿。
+  summary: 西底家的父亲；西底家是假先知，鼓动亚哈去攻打拉末·基列。
+  reason: 《洞悉圣经》“基纳拿”第1条；王上22:11、24和代下18:10、23。
+  checked_on: '2026-11-27'
+  status: pending

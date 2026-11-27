@@ -3,6 +3,8 @@ id: abdias-padre-de-ismaya
 name: Abdías
 names:
 - name: Abdías
+  zh:
+    name: 俄巴底亚
 perspicacia: 1200003287#2
 disambiguation: Abdías el zabulonita, padre de Ismayá; no el mayordomo de Acab ni el profeta.
 distinct_from:
@@ -27,6 +29,17 @@ links:
 - title: 'Perspicacia: «Abdías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abd%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄巴底亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E5%B7%B4%E5%BA%95%E4%BA%9A/
 relations: []
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 西布伦人俄巴底亚，以斯玛雅的父亲；不是亚哈的家宰，也不是先知。
+  name: 俄巴底亚
+  reason: 《洞悉圣经》“俄巴底亚”第2条；代上27:19。
+  summary: 西布伦人，他的儿子以斯玛雅在大卫时代作了该支派的首领。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jafia-hijo-de-david
 name: Jafía
 names:
 - name: Jafía
+  zh:
+    name: 雅非亚
 perspicacia: 1200002324#2
 disambiguation: Jafía hijo de David (núm. 2 de Perspicacia); no el rey de Lakís ni el lugar de Zabulón.
 distinct_from:
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Jafía»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jaf%C3%ADa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅非亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E9%9D%9E%E4%BA%9A/
 relations:
 - type: kin
   person: david
@@ -30,6 +35,8 @@ relations:
   reason: '2Sa 5:13-16: uno de los hijos que David tuvo en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下5:13-16：他是大卫在耶路撒冷所生的儿子之一。
 - type: born_in
   place: jerusalen
   inferred: false
@@ -40,5 +47,15 @@ relations:
   reason: '2Sa 5:13-16: nació en Jerusalén, después de que David dejara Hebrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下5:13-16：他生在耶路撒冷，是大卫离开希伯仑之后。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 大卫的儿子雅非亚（《洞悉圣经》第2条）；不是拉吉王，也不是西布伦的地方。
+  name: 雅非亚
+  reason: 《洞悉圣经》“雅非亚”第2条；撒下5:14、15。历代志：代上3:7和14:6。
+  summary: 大卫在耶路撒冷所生的儿子。只出现在他的儿子名单里。
+  checked_on: '2026-11-27'
+  status: pending

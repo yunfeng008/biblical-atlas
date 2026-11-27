@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: c. 1948 a.e.c.
   note: 'Taré tenía 130 años al nacer Abrahán en 2018 a.e.c. y unos 200 al salir de Ur: 2018 menos 70 da 1948 a.e.c.'
+  zh:
+    note: '亚伯拉罕生于公元前2018年时，他拉130岁；离开吾珥时约200岁：2018减70得公元前1948年。'
 narrative_order:
   series: genesis
   order: 11031
@@ -39,8 +41,21 @@ links:
 - title: 'Perspicacia: «Abrahán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abrah%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚伯拉罕”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95/'
 - title: Génesis 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/11/
   type: bible
+  zh:
+    title: '创世记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/11/'
 checked_on: '2026-10-14'
 status: pending
+
+zh:
+  title: '他拉离开吾珥，定居哈兰'
+  summary: '他拉带着儿子亚伯兰、儿媳撒莱和孙子罗得离开迦勒底的吾珥，前往迦南。到了哈兰，他们就住在那里。'
+  reason: '《洞悉圣经》“亚伯拉罕”第5段和第6段：亚伯拉罕出生时（公元前2018年，研究3），他拉130岁；离开吾珥时约200岁。亚伯兰后来在公元前1943年过幼发拉底河，那时他拉已死在哈兰。'
+  checked_on: '2026-11-25'
+  status: pending

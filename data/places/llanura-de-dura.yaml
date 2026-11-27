@@ -3,6 +3,8 @@ id: llanura-de-dura
 name: Llanura de Dura
 names:
 - name: Dura
+  zh:
+    name: 杜拉
 type: plain
 lat: null
 lon: null
@@ -23,6 +25,9 @@ candidates:
   reason: Perspicacia recoge que algunos eruditos la ven como la más probable de muchas propuestas. Coordenada de OpenBible.
   coord_source: openbible:a3bcd66
   coord_url: https://www.openbible.info/geo/ancient/a3bcd66/dura
+  zh:
+    name: 图鲁尔·杜拉，在巴比伦东南约10公里
+    reason: 《洞悉圣经》收录了有学者的看法，认为在许多提议中，这个最有可能。OpenBible 的坐标。
 summary: Llanura del distrito de Babilonia donde Nabucodonosor levantó la imagen de oro ante la que Sadrac, Mesac y Abednego
   no quisieron inclinarse. No se sabe con certeza dónde estaba.
 reason: 'Perspicacia «Dura»: en el distrito de Babilonia (Da 3:1), con un nombre frecuente en Mesopotamia que impide identificarla
@@ -35,9 +40,20 @@ links:
 - title: 'Perspicacia: «Dura»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dura/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“杜拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9D%9C%E6%8B%89/
 history:
 - date: '2026-10-14'
   change: La razón cita también La Atalaya de julio de 2023, que sitúa la llanura en las afueras de la ciudad.
   source: w23-lo-sabia-ladrillos-de-babilonia
+  zh:
+    change: 理由也引用2023年7月的《守望台》，它把这片平原放在城郊。
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: 杜拉平原
+  reason: 《洞悉圣经》“杜拉”：在巴比伦地区（但3:1），这个名字在美索不达米亚很常见，所以不能毫无疑问地确定它是哪里。2023年7月的《守望台》把它放在巴比伦城郊。
+  summary: 巴比伦地区的一片平原，尼布甲尼撒在那里立了金像，沙得拉、米煞、亚伯尼歌不肯跪拜。不知道确切位置。
+  checked_on: '2026-11-25'
+  status: pending

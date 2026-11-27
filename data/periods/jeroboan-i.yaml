@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 997-c. 976 a.e.c.
+  zh:
+    text: '公元前997年–约公元前976年'
 places:
 - siquem
 - tirza
@@ -27,9 +29,20 @@ history:
   change: Perspicacia «Jeroboán» pone su muerte cerca de 977 a.e.c.; A6-A, más reciente, empieza el reinado de Nadab hacia
     976.
   source: tnm-a6-a
+  zh:
+    change: '《洞悉圣经》“耶罗波安”条把他的去世放在约公元前977年附近；较新的附表A6-A从约公元前976年开始算拿答登基。'
 - date: '2026-09-30'
   change: '1 Reyes 12 cuenta cómo lo hicieron rey, pero no cuánto reinó: los 22 años están en 1Re 14:20.'
   source: 1-reyes-12
+  zh:
+    change: '王上12章讲他如何被立为王，但没有说他作王多久：二十二年在王上14:20。'
 search: Jeroboán rey
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '耶罗波安在以色列作王'
+  summary: '十个支派王国的第一位王；作王二十二年。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。王上12:20记载他被立为王；二十二年见王上14:20。'
+  search: '耶罗波安 王'
+  checked_on: '2026-11-27'
+  status: pending

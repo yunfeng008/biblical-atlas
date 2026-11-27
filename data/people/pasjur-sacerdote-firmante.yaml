@@ -3,6 +3,8 @@ id: pasjur-sacerdote-firmante
 name: Pasjur
 names:
 - name: Pasjur
+  zh:
+    name: 巴施户珥
 perspicacia: 1200003396#5
 summary: Sacerdote, o antepasado de uno, que respaldó con su sello la promesa de 455 a.e.c., entre cuyos puntos estaba no
   casarse con gente de los pueblos vecinos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Pasjur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pasjur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴施户珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%96%BD%E6%88%B7%E7%8F%A5/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 10:8 cierra la lista: «esos son los sacerdotes».'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼10:8结束那份名单：“这些是祭司。”
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -31,3 +38,11 @@ distinct_from:
 - pasjur-hijo-de-malkias
 - pasjur-padre-de-guedalias
 disambiguation: Pasjur, sacerdote que, él o un descendiente, selló la promesa de Ne 10 (Perspicacia «Pasjur», núm. 5).
+
+zh:
+  disambiguation: 巴施户珥，祭司，他本人或一位后代在尼10章的应许上盖了印（《洞悉圣经》“巴施户珥”第5条）。
+  name: 巴施户珥
+  reason: 《洞悉圣经》“巴施户珥”第5条；尼10:3。
+  summary: 祭司，或某位祭司的先祖，他用印支持了公元前455年的应许，应许的内容之一是不和周围民族的人通婚。
+  checked_on: '2026-11-27'
+  status: pending

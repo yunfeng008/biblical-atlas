@@ -3,6 +3,8 @@ id: jafet
 name: Jafet
 names:
 - name: Jafet
+  zh:
+    name: 雅弗
 summary: Hijo de Noé, quizá el mayor, nacido hacia 2470 a.e.c. Sobrevivió al Diluvio con su esposa y después tuvo siete
   hijos, de los que salieron pueblos del norte y del oeste.
 reason: Perspicacia «Jafet», párr. 2 y 3; Gé 5:32 y 10:1-5. El año de nacimiento solo vale si era el mayor, como cree Perspicacia.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Jafet»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jafet/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅弗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%BC%97/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: noe
@@ -35,6 +43,15 @@ relations:
   reason: 'Perspicacia «Jafet», párr. 2 y 3: hijo de Noé que entró con él en el arca (Gé 7:13).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“雅弗”第2和3段：他是挪亚的儿子，和挪亚一起进了方舟（创7:13）。
 perspicacia: '1200002323'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅弗
+  reason: 《洞悉圣经》“雅弗”第2和3段；创5:32和10:1-5。出生年份只有在他是长子的情况下才成立，《洞悉圣经》这样认为。
+  summary: 挪亚的儿子，也许是长子，约生于公元前2470年。他和妻子一起在洪水中活了下来，后来生了七个儿子，北方和西方的民族从他们而来。
+  checked_on: '2026-11-27'
+  status: pending

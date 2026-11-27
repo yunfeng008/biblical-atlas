@@ -3,6 +3,8 @@ id: juda-musico-de-la-procesion
 name: Judá
 names:
 - name: Judá
+  zh:
+    name: 犹大
 perspicacia: 1200002538#9
 summary: Músico sacerdotal de la procesión de la inauguración del muro de Jerusalén.
 reason: Perspicacia «Judá», núm. 9; Ne 12:31, 35, 36.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Judá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jud%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“犹大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: Perspicacia «Judá», núm. 9, lo llama músico sacerdotal (Ne 12:36).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“犹大”第9条称他为祭司乐师（尼12:36）。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -34,3 +41,11 @@ distinct_from:
 - juda-levita-de-zorobabel
 disambiguation: 'Judá núm. 9 de Perspicacia: el músico de la procesión del muro (Ne 12:36); no los demás Judá que registra
   Perspicacia «Judá».'
+
+zh:
+  name: 犹大
+  disambiguation: 《洞悉圣经》第9条犹大：城墙游行中的乐师（尼12:36）；不是《洞悉圣经》“犹大”记载的其他犹大。
+  summary: 耶路撒冷城墙落成游行中的祭司乐师。
+  reason: 《洞悉圣经》“犹大”第9条；尼12:31、35、36。
+  checked_on: '2026-11-27'
+  status: pending

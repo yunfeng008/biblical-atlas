@@ -9,12 +9,16 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 920 y c. 917 a.e.c. (tiempo narrativo: tras Ramot-Galaad y antes de la alianza con Ocozías de Israel)'
+  zh:
+    text: '约公元前920至约公元前917年间（叙事时间：拉末·基列之战后、与以色列王亚哈谢结盟之前）'
 narrative_order:
   series: 2-cronicas
   order: 20020
   elapsed:
     days: 1
     reason: '2Cr 20:20: salen temprano a la mañana siguiente.'
+    zh:
+      reason: '代下20:20：第二天一早出发。'
 places:
 - tecoa
 - desierto-de-jeruel
@@ -38,5 +42,16 @@ links:
 - title: 2 Crónicas 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/20/
   type: bible
+  zh:
+    title: '历代志下 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/20/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '亚扪、摩押和西珥人在犹大面前自相残杀'
+  summary: '犹大出发到提哥亚的旷野，歌唱的人走在军队前面。他们赞美的时候，耶和华设下埋伏：亚扪人和摩押人先灭了西珥人，然后自相残杀。收拾战利品用了三天。'
+  reason: '在会众聚集的第二天（代下20:20）。《洞悉圣经》“提哥亚”：提哥亚的旷野在城东面，看来是犹大旷野的一部分。日期见 muerte-de-acab 和 las-naves-de-jehosafat-se-destrozan-en-ezion-gueber 两件事。'
+  checked_on: '2026-11-25'
+  status: pending
+

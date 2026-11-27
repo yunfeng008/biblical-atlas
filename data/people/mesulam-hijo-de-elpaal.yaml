@@ -3,6 +3,8 @@ id: mesulam-hijo-de-elpaal
 name: Mesulam
 names:
 - name: Mesulam
+  zh:
+    name: 米书兰
 perspicacia: 1200003014#1
 disambiguation: Mesulam hijo de Elpaal, benjamita; no el abuelo de Safán ni los muchos otros Mesulam.
 distinct_from:
@@ -35,6 +37,9 @@ links:
 - title: 'Perspicacia: «Mesulam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesulam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米书兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E4%B9%A6%E5%85%B0/
 relations:
 - type: kin
   person: elpaal
@@ -45,6 +50,8 @@ relations:
   reason: 1Cr 8:18 lo cuenta entre los hijos de Elpaal.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:18把他列在以利巴力的儿子中。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -53,5 +60,15 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单上的父家长老住在耶路撒冷。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以利巴力的儿子米书兰，便雅悯人；不是沙番的祖父，也不是其他许多米书兰。
+  name: 米书兰
+  reason: 《洞悉圣经》“米书兰”第1条；代上8:17、18、28。
+  summary: 便雅悯人，是以利巴力的儿子，住在耶路撒冷的一家之长。
+  checked_on: '2026-11-27'
+  status: pending

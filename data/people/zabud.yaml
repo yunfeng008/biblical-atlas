@@ -3,6 +3,8 @@ id: zabud
 name: Zabud
 names:
 - name: Zabud
+  zh:
+    name: 撒布
 perspicacia: '1200004648'
 summary: Hijo de Natán, sacerdote y amigo del rey Salomón. Perspicacia lo llama su consejero sacerdotal.
 reason: Perspicacia «Zabud»; 1Re 4:5.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Zabud»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zabud/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒布得”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E5%B8%83%E5%BE%97/
 relations:
 - type: kin
   person: natan-padre-de-zabud
@@ -24,6 +29,8 @@ relations:
   reason: '1Re 4:5: Zabud hijo de Natán.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:5：拿单的儿子撒布。
 - type: holds_office
   office: priest
   inferred: false
@@ -33,6 +40,8 @@ relations:
   reason: '1Re 4:5: Zabud era sacerdote.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:5：撒布是祭司。
 - type: tie
   person: salomon
   word: friend
@@ -43,6 +52,8 @@ relations:
   reason: 1Re 4:5 lo llama amigo del rey; Perspicacia entiende que era su consejero.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:5称他为王的朋友；《洞悉圣经》认为他是王的谋士。
 - type: tie
   person: salomon
   word: master
@@ -52,5 +63,14 @@ relations:
   reason: '1Re 4:2, 5: está entre los altos funcionarios de Salomón.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:2、5：他列在所罗门的高官当中。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 撒布
+  reason: 《洞悉圣经》“撒布”；王上4:5。
+  summary: 拿单的儿子，祭司，所罗门王的朋友。《洞悉圣经》称他为王的祭司谋士。
+  checked_on: '2026-11-27'
+  status: pending

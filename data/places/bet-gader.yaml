@@ -3,6 +3,8 @@ id: bet-gader
 name: Bet-Gader
 names:
 - name: Bet-Gader
+  zh:
+    name: '伯迦得'
 type: city
 lat: 31.632629
 lon: 35.092145
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Bet-gader»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-gader/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯迦得”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E8%BF%A6%E8%BE%BE/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '伯迦得'
+  summary: '看来是犹大的一座城，哈勒是它的“父”。《洞悉圣经》认为可能与基德有关，约书亚曾击败基德王。'
+  reason: '《洞悉圣经》“伯迦得”；代上2:51。OpenBible：仅取该点。'
+  coord_note: '基尔贝特杰杜尔，OpenBible的第一个认定，将其视为基德的另一名称；即基多的点。《洞悉圣经》仅说可能与基德有关。'
+  checked_on: '2026-11-25'
+  status: pending

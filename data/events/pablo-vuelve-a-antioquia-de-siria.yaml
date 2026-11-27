@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: probablemente verano de 52 e.c.
+  zh:
+    text: '可能是公元52年夏天'
   detail:
     season: summer
 narrative_order:
@@ -32,5 +34,15 @@ links:
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/18/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗回到叙利亚的安提阿'
+  summary: '回到他出发的城市，第二次旅程就结束了。保罗在那里住了一段时间，然后出发开始第三次旅程。'
+  reason: '研究3第24段：回到安提阿大概在52年夏天；第26段：他在那里住了一段时间后又出发。'
+  checked_on: '2026-11-25'
+  status: pending

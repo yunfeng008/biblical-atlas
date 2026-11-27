@@ -3,6 +3,8 @@ id: temeni
 name: Temení
 names:
 - name: Temení
+  zh:
+    name: 提米尼
 perspicacia: '1200004358'
 summary: Hijo de Asjur y de Naará, de la tribu de Judá.
 reason: Perspicacia «Temení»; 1Cr 4:6.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Temení»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Temen%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“提米尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E7%B1%B3%E5%B0%BC/
 relations:
 - type: kin
   person: asjur
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 4:6: hijo de Asjur.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:6：亚施户的儿子。
 - type: kin
   person: naara
   word: mother
@@ -34,5 +41,14 @@ relations:
   reason: '1Cr 4:6: uno de los hijos de Naará.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:6：拿拉的儿子之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 提米尼
+  reason: 《洞悉圣经》“提米尼”；代上4:6。
+  summary: 亚施户和拿拉的儿子，属犹大支派。
+  checked_on: '2026-11-27'
+  status: pending

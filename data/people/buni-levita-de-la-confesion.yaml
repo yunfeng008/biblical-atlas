@@ -3,6 +3,8 @@ id: buni-levita-de-la-confesion
 name: Buní
 names:
 - name: Buní
+  zh:
+    name: 布尼
 perspicacia: 1200000840#2
 disambiguation: El Buní de la plataforma de los levitas (Ne 9:4); no el antepasado de un levita de Jerusalén ni el cabeza
   del pueblo de ese nombre.
@@ -16,8 +18,19 @@ links:
 - title: 'Perspicacia: «Buní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bun%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“布尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%83%E5%B0%BC/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - buni-cabeza-del-pueblo
 - buni-padre-de-hasabias
+
+zh:
+  disambiguation: 利未人台子上的布尼（尼9:4）；不是耶路撒冷一位利未人的祖先，也不是同名的百姓首领。
+  name: 布尼
+  reason: 《洞悉圣经》“布尼”第2条；尼9:4。
+  summary: 以斯拉和尼希米时代杰出的利未人；百姓认罪时，他从利未人的台子上向耶和华呼求。
+  checked_on: '2026-11-27'
+  status: pending

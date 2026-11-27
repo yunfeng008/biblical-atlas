@@ -4,6 +4,9 @@ name: Ayalón
 names:
 - name: Ayalón
   note: Ayalón de Zabulón, donde enterraron al juez Elón; no la ciudad de Dan.
+  zh:
+    name: '亚雅仑'
+    note: '西布伦的亚雅仑，士师以伦葬于此；不是但的城。'
 type: city
 lat: null
 lon: null
@@ -28,6 +31,10 @@ candidates:
   note: 'Centro: el de la zona de la ficha zabulon, el punto de Gat-Héfer de OpenBible. Radio nuestro. No tomamos el sitio
     que propone OpenBible porque jw.org no lo nombra.'
   coord_source: calculation
+  zh:
+    name: '下加利利的西布伦地'
+    reason: '士12:12将其置于西布伦地，《洞悉圣经》“亚雅仑”第2条不知其位置。'
+    note: '中心：西布伦条目区域的中心，即OpenBible的迦特希弗点。半径由我们设定。不采用OpenBible提出的地点，因为jw.org未提及。'
 summary: Lugar de la tierra de Zabulón donde enterraron al juez Elón. No se sabe dónde estaba. No es la Ayalón de Dan.
 reason: Perspicacia «Ayalón», núm. 2; Jue 12:12. Zona calculada por nosotros.
 sources:
@@ -39,8 +46,20 @@ links:
 - title: 'Perspicacia: «Ayalón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ayal%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚雅仑”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E9%9B%85%E4%BB%91/'
 - title: Jueces 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/12/
   type: bible
+  zh:
+    title: '士师记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/12/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚雅仑'
+  summary: '西布伦地的一处地方，士师以伦葬于此。位置不详。不是但的亚雅仑。'
+  reason: '《洞悉圣经》“亚雅仑”，第2条；士12:12。区域由我们计算。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: ofni
 name: Ofní
 names:
 - name: Ofní
+  zh:
+    name: '俄弗尼'
 type: city
 lat: 31.961944
 lon: 35.215556
@@ -21,8 +23,21 @@ links:
 - title: 'Perspicacia: «Ofní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ofn%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“俄弗尼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E5%BC%97%E5%B0%BC/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '俄弗尼'
+  summary: '便雅悯的一座城，通常与约瑟夫所说的吉夫纳相联系，位于吉夫纳。若然，它就是以法莲境内的一块飞地，或便雅悯的边界更往北延伸，靠近伯特利。'
+  reason: '《洞悉圣经》“俄弗尼”；书18:24。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在吉夫纳的地点，即约瑟夫的戈夫纳，在伯特利西北偏北约5公里。'
+  checked_on: '2026-11-27'
+  status: pending

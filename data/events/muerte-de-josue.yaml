@@ -34,8 +34,20 @@ history:
 - date: '2026-09-29'
   change: 'Se añade dónde lo enterraron, Timnat-Sérah (Jos 24:30), que faltaba: el suceso no tenía lugar.'
   source: josue-24
+  zh:
+    change: '补上了埋葬地点亭拿西拉（书24:30），之前缺失：这件事原来没有地点。'
 - date: '2026-09-29'
   change: La razón dice de dónde sale el lugar del entierro, Perspicacia «Timnat-sérah» y Jos 24:30.
   source: josue-24
+  zh:
+    change: '原因说明了埋葬地点的来源：《洞悉圣经》“亭拿西拉”和书24:30。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约书亚去世'
+  summary: '约书亚110岁去世，去世前叫百姓只侍奉耶和华。人们把他葬在亭拿西拉，就是他在以法莲山地的城。大约在这个时候，以他的名字命名的书也写完了。'
+  reason: '研究3的表格把约书亚去世和他的书的完成放在约公元前1450年；诸书年表给出的日期相同。《洞悉圣经》“亭拿西拉”：他们把他葬在他建造的城里。'
+  search: '约书亚之死'
+  checked_on: '2026-11-25'
+  status: pending

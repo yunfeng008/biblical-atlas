@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Principios de 33 e.c., antes de la llegada a Betania
+  zh:
+    text: '公元33年初，来到伯大尼之前'
 places:
 - perea
 people:
@@ -37,5 +39,15 @@ history:
   change: La razón atribuía el año 33 a la tabla A7-F, que solo da «después de la Dedicación del 32». El año sale de jy cap.
     98; A7-G da el límite de Betania.
   source: lucas-18
+  zh:
+    change: '原因原来把33年归于附录A7-F的表格，它只说“32年修殿节之后”。年份出自《耶稣》第98章；附录A7-G给出伯大尼这个界限。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '第三次预告他的死'
+  summary: '往耶路撒冷上山的路上，耶稣第三次预告，他会被交给人，受戏弄，被处死，第三天复活。'
+  reason: '附录A7-F把它定在32年修殿节之后，可能在比利亚，附录A7-G定在来到伯大尼之前。年份：《耶稣》第98章说他们经比利亚去过33年的逾越节。'
+  search: '第三次预告他的死'
+  checked_on: '2026-11-25'
+  status: pending

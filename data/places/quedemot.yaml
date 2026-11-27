@@ -4,10 +4,16 @@ name: Quedemot
 names:
 - name: Quedemot
   note: De una raíz que significa «este», según Perspicacia.
+  zh:
+    name: '基底莫'
+    note: '按《洞悉圣经》，源自一个意为“东”的词根。'
 parts:
 - name: Desierto de Quedemot
   near: true
   note: La región desértica que rodeaba la ciudad, desde donde Moisés envió mensajeros a Sehón (Dt 2:26).
+  zh:
+    name: '基低莫旷野'
+    note: '环绕该城的荒漠地区，摩西从那里派使者去见西宏（申2:26）。'
 type: city
 lat: 31.61555
 lon: 35.87159
@@ -31,8 +37,21 @@ links:
 - title: 'Perspicacia: «Quedemot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quedemot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基底莫”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%BA%95%E8%8E%AB/'
 - title: Deuteronomio 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/2/
   type: bible
+  zh:
+    title: '申命记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/2/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基底莫'
+  summary: '约旦河东的一座城，靠近亚嫩谷的起点，周围的旷野因它得名。原属吕便，后来归给米拉利的利未人。'
+  reason: '《洞悉圣经》“基底莫”；申2:26。该位置是《洞悉圣经》所收录的学者提议。OpenBible：仅取该点。'
+  coord_note: '卡斯尔扎法兰的点，OpenBible的第四个解析结果：这是《洞悉圣经》给出的可能地点，在底本东北约16公里。'
+  checked_on: '2026-11-27'
+  status: pending

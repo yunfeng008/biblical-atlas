@@ -3,6 +3,8 @@ id: eliab-hijo-de-palu
 name: Eliab
 names:
 - name: Eliab
+  zh:
+    name: 以利押
 perspicacia: 1200001292#2
 disambiguation: El rubenita padre de Datán y Abiram; no el principal de Zabulón hijo de Helón, ni el hermano mayor de David,
   ni el levita antepasado de Samuel, que Perspicacia «Eliab» trata aparte.
@@ -18,12 +20,21 @@ links:
 - title: 'Perspicacia: «Eliab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%8A%BC/
 - title: Números 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/16/
   type: bible
+  zh:
+    title: 民数记 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/16/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 relations:
 - type: kin
   person: palu
@@ -35,6 +46,8 @@ relations:
   reason: Perspicacia «Eliab», núm. 2, lo da como hijo de Palú, según el segundo censo del desierto.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以利押”第2条按旷野第二次人口登记说他是法路的儿子。
 - type: kin
   person: ruben-hijo-de-jacob
   word: grandfather
@@ -45,10 +58,14 @@ relations:
   reason: 'Nú 26:5, 8: Palú, su padre, era hijo de Rubén.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:5、8：他的父亲法路是流便的儿子。
 history:
 - date: '2026-09-29'
   change: El otro hijo, Nemuel, lo da el propio texto (Nú 26:9), no Perspicacia.
   source: numeros-26
+  zh:
+    change: 另一个儿子尼母利出自经文本身（民26:9），不是《洞悉圣经》的说法。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -57,3 +74,11 @@ distinct_from:
 - elihu-hijo-de-tohu
 - eliab-el-gadita
 - eliab-musico
+
+zh:
+  disambiguation: 流便人、大坍和亚比兰的父亲以利押；不是希伦的儿子、西布伦的首领，也不是大卫的长兄，也不是撒母耳的利未先祖，《洞悉圣经》“以利押”另有专条。
+  name: 以利押
+  reason: 《洞悉圣经》“以利押”第2条；民16:1、12；26:8、9。
+  summary: 流便人，法路的儿子。他的儿子大坍和亚比兰加入可拉的叛乱，在地裂开时和家人一起死去。民26:9还提到他另一个儿子尼母利。
+  checked_on: '2026-11-27'
+  status: pending

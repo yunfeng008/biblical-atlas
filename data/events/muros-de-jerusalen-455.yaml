@@ -2,6 +2,8 @@
 id: muros-de-jerusalen-455
 title: Se termina la muralla de Jerusalén
 date:
+  zh:
+    text: '公元前455年以禄月二十五日'
   from: -454
   to: -454
   precision: day
@@ -31,40 +33,69 @@ links:
 - title: 'Perspicacia: «Nehemías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nehem%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼希米”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%8C%E7%B1%B3/'
 - title: Nehemías 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/6/
   type: bible
+  zh:
+    title: '尼希米记 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/6/'
 history:
 - date: '2026-10-14'
   source: nehemias-2
+  zh:
+    change: '剩下工程的结尾（尼6:15、16）。尼2转到四个自己的事件，尼3、4和6:1-14转到它们自己的事件：工程从阿布月四日到以禄月二十五日（《洞悉圣经》“尼希米”第3条）。'
   change: 'Queda el final de la obra (Ne 6:15, 16). Ne 2 pasa a cuatro sucesos propios, y Ne 3, 4 y 6:1-14 a los suyos: la
     obra va del 4 de ab al 25 de elul (Perspicacia «Nehemías», núm. 3).'
 - date: '2026-10-14'
   source: nehemias-2
+  zh:
+    change: '书珊从地点中去掉：与王的会面是 nehemias-pide-permiso-a-artajerjes 事件；工程发生在耶路撒冷。'
   change: 'Susa sale de los lugares: la audiencia con el rey es el suceso nehemias-pide-permiso-a-artajerjes; la obra pasa
     en Jerusalén.'
 - date: '2026-10-14'
   source: nehemias-2
+  zh:
+    change: '亚达薛西和参巴拉从人物中去掉：王的许可和嘲笑有自己的事件；尼6:15、16只提到尼希米和一般的敌人。'
   change: 'Artajerjes y Sanbalat salen de las personas: el permiso del rey y las burlas tienen sus sucesos; Ne 6:15, 16 solo
     nombra a Nehemías y a los enemigos en general.'
 - date: '2026-10-14'
   source: nehemias-2
+  zh:
+    change: '摘要只限于工程的结尾：许可、旅程、嘲笑和攻击有自己的事件。'
   change: 'El resumen se ciñe al final de la obra: el permiso, el viaje, las burlas y los ataques tienen sus sucesos.'
 - date: '2026-10-14'
   source: nehemias-6
+  zh:
+    change: '事件留在工程的结尾（尼6:15、16），标题说明了这一点。'
   change: El suceso queda en el final de la obra (Ne 6:15, 16) y el título lo dice.
 - date: '2026-10-14'
   source: nehemias-6
+  zh:
+    change: '理由引用结尾的经文并给出叙述顺序。'
   change: La razón cita el versículo del final y da el orden del relato.
 - date: '2026-10-14'
   source: nehemias-2
+  zh:
+    change: '圣经链接从尼希米记第1章（没有记载工程）转到尼希米记第6章，那里工程完成（尼6:15）。'
   change: El enlace a la Biblia pasa de Nehemías 1, que no cuenta la obra, a Nehemías 6, donde se termina (Ne 6:15).
 - date: '2026-10-14'
   change: 'El suceso es ahora solo el final de la obra (Ne 6:15): el texto de la fecha deja de abarcar del 4 de ab al 25 de
     elul.'
   source: nehemias-6
+  zh:
+    change: '事件现在只是工程的结尾（尼6:15）：日期文本不再涵盖从阿布月四日到以禄月二十五日。'
 narrative_order:
   series: nehemias
   order: 106015
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶路撒冷城墙竣工'
+  summary: '公元前455年以禄月二十五日，经过52天的工程，城墙完工。周围列国看见，士气低落，承认上帝在其中。但以理书9章的七十个七从这一年算起。'
+  reason: '尼6:15：以禄月二十五日完工，共52天。《洞悉圣经》“尼希米”第3条：约在阿布月四日开工；“亚达薛西”第2条和研究3：第二十年是公元前455年。顺序106015，在尼6:1-14之后。'
+  checked_on: '2026-11-25'
+  status: pending

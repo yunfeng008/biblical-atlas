@@ -3,6 +3,8 @@ id: barias
 name: Barías
 names:
 - name: Barías
+  zh:
+    name: 巴利雅
 perspicacia: '1200000562'
 summary: Descendiente lejano de David por Salomón, hijo de Semaya.
 reason: Perspicacia «Barías»; 1Cr 3:22.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Barías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%88%A9%E4%BA%9A/
 relations:
 - type: kin
   person: semaya-hijo-de-secanias
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 3:22: uno de los hijos de Semaya.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:22：示玛雅的儿子之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 巴利雅
+  reason: 《洞悉圣经》“巴利雅”；代上3:22。
+  summary: 大卫经所罗门一系的远代后裔，示玛雅的儿子。
+  checked_on: '2026-11-27'
+  status: pending

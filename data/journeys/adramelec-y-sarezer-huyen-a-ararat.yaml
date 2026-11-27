@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 732 y 684 a.e.c. (tiempo narrativo: después de volver a Nínive y antes de que su nieto Asurbanipal tomara Tebas)'
+  zh:
+    text: '公元前732年到684年之间（叙事时间：回到尼尼微之后、孙子亚述巴尼拔攻取底比斯之前）'
 companions:
 - sarezer-hijo-de-senaquerib
 summary: Adramélec y Sarézer matan a espada a su padre Senaquerib mientras él se inclina ante Nisroc en Nínive, y escapan
@@ -39,6 +41,8 @@ stops:
     chronology: tnm
     text: 'entre 732 y 684 a.e.c. (tiempo narrativo: después de volver a Nínive y antes de que su nieto Asurbanipal tomara
       Tebas)'
+    zh:
+      text: '公元前732年到684年之间（叙事时间：回到尼尼微之后、孙子亚述巴尼拔攻取底比斯之前）'
   note: En el templo de su dios Nisroc.
   reason: '2Re 19:36, 37: el crimen ocurre en Nínive, donde el rey se había quedado. Suceso muerte-de-senaquerib.'
   sources:
@@ -47,6 +51,9 @@ stops:
   - it-adramelec
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在他的神尼斯洛的庙里。'
+    reason: '王下19:36、37：凶案发生在尼尼微，王就留在那里。“西拿基立之死”事件。'
 - order: 2
   place: ararat
   reference: 2Re 19:37; Is 37:38
@@ -59,6 +66,8 @@ stops:
     chronology: tnm
     text: 'entre 732 y 684 a.e.c. (tiempo narrativo: después de volver a Nínive y antes de que su nieto Asurbanipal tomara
       Tebas)'
+    zh:
+      text: '公元前732年到684年之间（叙事时间：回到尼尼微之后、孙子亚述巴尼拔攻取底比斯之前）'
   note: null
   reason: '2Re 19:37: los dos huyen a la tierra de Ararat. Mismo suceso ancla.'
   sources:
@@ -68,3 +77,11 @@ stops:
   - it-sarezer
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王下19:37：两人逃到亚拉腊地。同一锚定事件。'
+zh:
+  name: '亚得米勒和沙利色逃往亚拉腊'
+  summary: '亚得米勒和沙利色在尼尼微用刀杀了他们的父亲西拿基立，当时他正在尼斯洛庙里跪拜，然后逃到亚拉腊地。以撒哈顿接替他作王。'
+  reason: '王下19:37和赛37:38给出尼尼微和亚拉腊。日期见“西拿基立之死”事件，在回到尼尼微（732年）和亚述巴尼拔攻取底比斯之间。'
+  checked_on: '2026-11-25'
+  status: pending

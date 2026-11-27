@@ -2,6 +2,8 @@
 id: esdras-sale-de-babilonia-468
 title: Esdras sale de Babilonia con los que vuelven
 date:
+  zh:
+    text: '公元前468年尼散月1日'
   from: -467
   to: -467
   precision: day
@@ -54,8 +56,21 @@ links:
 - title: 'Perspicacia: «Esdras»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esdras/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以斯拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%AF%E6%8B%89/'
 - title: Esdras 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/7/
   type: bible
+  zh:
+    title: '以斯拉记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/7/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '以斯拉和归回的人离开巴比伦'
+  summary: '正月一日，以斯拉离开巴比伦。同行的有宗族首领、祭司和利未人，还有歌唱的、守门的和殿役。'
+  reason: '拉7:7、9和8:1给出日期和与他同上的人；《洞悉圣经》“以斯拉”第1条说约有1,500名男子及其家眷。年份见研究3。'
+  checked_on: '2026-11-25'
+  status: pending

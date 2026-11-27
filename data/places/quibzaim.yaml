@@ -3,9 +3,14 @@ id: quibzaim
 name: Quibzaim
 names:
 - name: Quibzaim
+  zh:
+    name: '基伯先'
 - name: Jocmeam
   note: Por lo visto, 1Cr 6:68 la llama así (Perspicacia «Joqmeam», núm. 1, y «Quibzaim»); no es la región de Jocmeam de los
     comisarios de Salomón.
+  zh:
+    name: '约克米暗'
+    note: '看来代上6:68这样称呼它（《洞悉圣经》“约缅”第1条和“基比撒因”）；这不是所罗门官员辖区中的约缅地区。'
 type: city
 lat: 32.13993
 lon: 35.48497
@@ -25,8 +30,21 @@ links:
 - title: 'Perspicacia: «Quibzaim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quibzaim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基伯先”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E4%BC%AF%E5%85%88/'
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: '约书亚记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基伯先'
+  summary: '以法莲的一座城，给了哥辖族的利未人。看来就是代上6:68所称的约缅。'
+  reason: '《洞悉圣经》“基比撒因”；书21:22。OpenBible：仅取该点。'
+  coord_note: 'OpenBible将其置于约克缅所在地（特尔马扎尔）。《洞悉圣经》未给出其位置。'
+  checked_on: '2026-11-27'
+  status: pending

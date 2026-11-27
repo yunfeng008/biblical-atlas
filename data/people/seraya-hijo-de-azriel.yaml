@@ -3,6 +3,8 @@ id: seraya-hijo-de-azriel
 name: Seraya
 names:
 - name: Seraya
+  zh:
+    name: 西莱雅
 perspicacia: 1200003904#4
 disambiguation: Uno de los enviados de Jehoiaquim contra Jeremías; no Seraya hijo de Nerías, ni el sacerdote principal, ni
   el hijo de Tanhúmet, ni el secretario de David.
@@ -26,9 +28,15 @@ links:
 - title: 'Perspicacia: «Seraya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seraya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西莱雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E8%8E%B1%E9%9B%85/
 - title: Jeremías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/36/
   type: bible
+  zh:
+    title: 耶利米书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/36/
 relations:
 - type: kin
   person: azriel-padre-de-seraya
@@ -41,6 +49,8 @@ relations:
   reason: Jer 36:26 lo llama Seraya hijo de Azriel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶36:26称他为亚斯列的儿子西莱雅。
 - type: tie
   person: jehoiaquim
   word: master
@@ -51,5 +61,15 @@ relations:
   reason: 'Jer 36:26: el rey le manda prender a Baruc y a Jeremías; Perspicacia «Seraya», núm. 4, lo da por enviado de Jehoiaquim.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶36:26：王命令他捉拿巴录和耶利米；《洞悉圣经》“西莱雅”第4条说他是约雅敬派去的。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 约雅敬派去捉拿耶利米的人之一；不是尼利亚的儿子西莱雅，也不是大祭司，也不是坦户蔑的儿子，也不是大卫的书记。
+  name: 西莱雅
+  reason: 《洞悉圣经》“西莱雅”第4条；耶36:26。
+  summary: 亚斯列的儿子。公元前624年底，约雅敬派他和耶拉篾、示利米雅去捉拿耶利米和巴录，但没有找到他们。
+  checked_on: '2026-11-27'
+  status: pending

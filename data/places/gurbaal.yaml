@@ -3,6 +3,8 @@ id: gurbaal
 name: Gurbaal
 names:
 - name: Gurbaal
+  zh:
+    name: '古珥巴力'
 type: city
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   coord_source: openbible:a763368
   coord_url: https://www.openbible.info/geo/ancient/a763368/gurbaal
   note: OpenBible usa para Gurbaal el punto representativo de Edom; el radio de 60 km es nuestro.
+  zh:
+    name: '在以东，按 OpenBible'
+    reason: '《洞悉圣经》不知道它确切在哪里；OpenBible 把它放在以东，没有给具体地点。'
+    note: 'OpenBible 用以东的代表点来标古珥巴力；60公里半径是我们划的。'
 summary: Lugar habitado por árabes en tiempos del rey Uzías, que con la ayuda de Dios los venció. No se sabe con certeza dónde
   estaba.
 reason: Perspicacia «Gurbaal»; 2Cr 26:7. Sin sitio conocido, va una zona alrededor del punto de Edom que da OpenBible.
@@ -36,5 +42,14 @@ links:
 - title: 'Perspicacia: «Gurbaal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gurbaal/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“古珥巴力”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%A4%E7%8F%A5%E5%B7%B4%E5%8A%9B/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '古珥巴力'
+  summary: '乌西雅王在位时阿拉伯人住的地方，乌西雅靠上帝的帮助打败了他们。不知道它确切在哪里。'
+  reason: '《洞悉圣经》“古珥巴力”；代下26:7。没有已知位置，只在 OpenBible 给的以东点周围画一个区域。'
+  checked_on: '2026-11-25'
+  status: pending

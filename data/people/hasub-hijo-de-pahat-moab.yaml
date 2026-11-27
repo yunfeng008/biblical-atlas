@@ -3,6 +3,8 @@ id: hasub-hijo-de-pahat-moab
 name: Hasub
 names:
 - name: Hasub
+  zh:
+    name: 哈述
 perspicacia: 1200001910#1
 disambiguation: El de la familia de Pahat-Moab que reparó la Torre de los Hornos (Ne 3:11), núm. 1 de Perspicacia «Hasub»;
   no los otros Hasub que numera.
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Hasub»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hasub/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈述”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%BF%B0/
 relations:
 - type: kin
   person: pahat-moab
@@ -33,5 +38,15 @@ relations:
   reason: Ne 3:11 lo llama hijo de Pahat-Moab; Perspicacia «Pahat-moab» lo da como miembro de esa familia.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:11称他为巴哈摩押的儿子；《洞悉圣经》“巴哈摩押”说他是那个家族的成员。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 巴哈摩押家族的人，修补了炉楼（尼3:11），《洞悉圣经》“哈述”第1条；不是它编号的其他哈述。
+  name: 哈述
+  reason: 《洞悉圣经》“哈述”第1条和“巴哈摩押”；尼3:11。
+  summary: 巴哈摩押家族的人。他和玛基雅一起修补了炉楼和城墙的另一段，在尼希米的带领下。
+  checked_on: '2026-11-27'
+  status: pending

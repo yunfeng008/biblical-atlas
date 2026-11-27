@@ -3,6 +3,8 @@ id: memucan
 name: Memucán
 names:
 - name: Memucán
+  zh:
+    name: 米母干
 perspicacia: '1200002977'
 summary: Príncipe de Persia y Media, portavoz de los siete consejeros de Asuero. Sostuvo que la falta de Vasti dañaba a todo
   el imperio y propuso apartarla, para que las esposas respetaran a sus maridos.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Memucán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Memuc%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米慕干”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%85%95%E5%B9%B2/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 米母干
+  reason: 《洞悉圣经》“米母干”；斯1:13-22。
+  summary: 波斯和玛代的亲王，是亚哈随鲁七位谋士的发言人。他认为瓦实提的过失损害了整个帝国，并提议废黜她，好让妻子们敬重丈夫。
+  checked_on: '2026-11-27'
+  status: pending

@@ -2,6 +2,9 @@
 id: nabucodonosor-recobra-el-juicio-y-el-reino
 title: Nabucodonosor recobra el juicio y el reino
 date:
+  zh:
+    text: '约公元前597至582年之间（叙事时间：失去理智七年后，死前）'
+    note: '我们的推算：梦最早在公元前605年，疯狂一年后开始（但4:29），持续七年（《洞悉圣经》“疯狂”）：公元前597年；他的死于公元前582年结束该段。'
   from: -596
   to: -581
   precision: range
@@ -16,6 +19,8 @@ narrative_order:
   elapsed:
     years: 7
     reason: 'Da 4:32-34: al acabar los siete tiempos; Perspicacia «Locura» los cuenta como siete años.'
+    zh:
+      reason: '但4:32-34：七个时期结束时；《洞悉圣经》“疯狂”把七个时期算作七年。'
 places:
 - babilonia
 people:
@@ -36,8 +41,21 @@ links:
 - title: Daniel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/4/
   type: bible
+  zh:
+    title: '但以理书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/4/'
 - title: 'Perspicacia: «Nabucodonosor, Nabucodorosor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nabucodonosor-Nabucodorosor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼布甲尼撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%83%E7%94%B2%E5%B0%BC%E6%92%92/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '尼布甲尼撒恢复理智和王权'
+  summary: '期限过后，王恢复理智，赞美至高者，并带着更大的尊荣回到王位。之后，他向全帝国传扬上帝对他所做之事的记述。'
+  reason: '但4:34-37。《要留意但以理的预言！》第6章第2段说，王在痊愈后不久就传阅了但4:1-3的记述；因此那段放在这里，而不是开头。'
+  checked_on: '2026-11-25'
+  status: pending

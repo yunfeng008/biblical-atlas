@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: en el reinado de Saúl, antes de la unción de David)'
+  zh:
+    text: '公元前1117年至公元前1078年之间（叙事时间：扫罗作王期间，大卫受膏之前）'
 narrative_order:
   series: 1-samuel
   order: 15001
@@ -32,5 +34,15 @@ links:
 - title: 1 Samuel 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/15/
   type: bible
+  zh:
+    title: '撒母耳记上 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/15/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华吩咐扫罗消灭亚玛力人'
+  summary: '撒母耳提醒扫罗，是他按耶和华的吩咐膏了扫罗，并把耶和华的命令告诉他：要消灭亚玛力人和他们所有的东西，因为他们在以色列出埃及的时候攻击了以色列。'
+  reason: '撒上15:1-3没有说命令是在哪里下的，所以没有指明地点。日期：按《洞悉圣经》“亚甲”第1条，扫罗从公元前1117年到公元前1078年作王；从他公元前1117年受膏开始（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

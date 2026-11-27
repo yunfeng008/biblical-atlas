@@ -3,6 +3,8 @@ id: lotan
 name: Lotán
 names:
 - name: Lotán
+  zh:
+    name: 罗坍
 perspicacia: '1200002777'
 summary: El primero de los hijos de Seír el horeo en la lista de Gé 36:20, y jeque en Edom. Timná era su hermana; Horí y Hemam,
   sus hijos.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Lotán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lot%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“罗坦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E5%9D%A6/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: seir
@@ -30,6 +38,8 @@ relations:
   reason: 'Gé 36:20: hijo de Seír el horeo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:20：何利人西珥的儿子。
 - type: lived_in
   place: seir
   inferred: false
@@ -39,5 +49,14 @@ relations:
   reason: 'Gé 36:21, 29, 30: jeque horeo en la tierra de Seír.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:21、29、30：西珥地的何利族长。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 罗坍
+  summary: 创36:20名单里何利人西珥的儿子中的第一个，是以东的族长。亭纳是他的姐妹；何利和希幔是他的儿子。
+  reason: 《洞悉圣经》“罗坦”；创36:20、22、29。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: jesus-hijo-de-eliezer
 name: Jesús
 names:
 - name: Jesús
+  zh:
+    name: '耶稣'
 - name: José
   note: Así leen algunos manuscritos antiguos, según la nota de Lu 3:29 y Perspicacia.
+  zh:
+    name: '约瑟'
+    note: '按路3:29的学习注释和《洞悉圣经》，一些古手抄本这样写。'
 perspicacia: 1200002450#2
 disambiguation: Jesús hijo de Eliezer (Lu 3:29), antepasado de Jesucristo; no es Jesucristo. Algunos manuscritos lo llaman
   José, y tampoco es ninguno de los José de Perspicacia ni Bernabé.
@@ -34,9 +39,15 @@ links:
 - title: 'Perspicacia: «Jesús»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jes%C3%BAs/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶稣”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%A8%A3/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: eliezer-hijo-de-jorim
@@ -47,5 +58,14 @@ relations:
   reason: 'Lu 3:29: Jesús, hijo de Eliezer.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:29：耶稣是以利以谢的儿子。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '耶稣'
+  disambiguation: '以利以谢的儿子耶稣（路3:29），耶稣基督的先祖；不是耶稣基督。一些手抄本称他为约瑟，他也不是《洞悉圣经》中的任何一位约瑟或巴拿巴。'
+  summary: '耶稣基督的先祖，似乎属于马利亚一支。学习注释提醒，这个名字相当于约书亚。'
+  reason: '《洞悉圣经》“耶稣”第2条；路3:29。'
+  checked_on: '2026-11-25'
+  status: pending

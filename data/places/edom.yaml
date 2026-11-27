@@ -3,15 +3,26 @@ id: edom
 name: Edom
 names:
 - name: Edom
+  zh:
+    name: 以东
 - name: Territorio de Edom
   note: La nota de Gé 32:3 da la lectura literal «campo de Edom».
+  zh:
+    name: 以东领土
+    note: 创32:3的注释给出字面读法“以东的田野”。
 - name: Región montañosa de Esaú
   note: Así la llama Abdías (Abd 8, 9, 19, 21), en paralelo con Edom. «Toda Escritura» recuerda que su tierra se llamaba también
     monte Seír.
+  zh:
+    name: 以扫山区
+    note: 俄巴底亚这样称呼它（俄8、9、19、21），和以东平行。《全本圣经》提醒说，它的土地也叫西珥山。
 parts:
 - name: Desierto de Edom
   note: '2Re 3:8: el camino por el que los tres reyes rodearon el sur del mar Muerto hacia Moab, según Perspicacia «Moab,
     moabitas».'
+  zh:
+    name: 以东旷野
+    note: 王下3:8：三王绕过死海南边往摩押去的路，见《洞悉圣经》“摩押，摩押人”。
 type: country
 lat: 30.745843
 lon: 35.603919
@@ -66,11 +77,28 @@ links:
 - title: 'Perspicacia: «Edom»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Edom/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以东”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E4%B8%9C/
 - title: Génesis 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/32/
   type: bible
+  zh:
+    title: 创世记 32（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/32/
 - title: Salmo 60 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/60/
   type: bible
+  zh:
+    title: 诗篇 60（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/60/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 以东
+  summary: 以东人的领土，他们是以扫的后代，在死海南边。它因以东这个名字得名，以东是以扫的别号，包括西珥山区。
+  reason: 《洞悉圣经》“以东”第1、2段和“西珥”第2条；创32:3和36:1、8、43。OpenBible：只取这个点。
+  coord_note: OpenBible 给这个国家的代表点；和波斯拉的点一致。
+  checked_on: '2026-11-25'
+  status: pending

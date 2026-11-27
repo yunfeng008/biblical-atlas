@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la victoria de David sobre Edom)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：大卫战胜以东之后）'
 companions: []
 summary: Cuando Joab mata a los varones de Edom, el niño Hadad, de sangre real, escapa con siervos de su padre. Pasan por
   Madián y Parán, donde se les unen hombres, y el faraón lo acoge en Egipto.
@@ -35,6 +37,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la victoria de David sobre Edom)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫战胜以东之后）'
   note: Huye de la matanza que hace Joab.
   reason: '1Re 11:15-17: la huida empieza en Edom. Fecha del suceso hadad-el-edomita-huye-a-egipto.'
   sources:
@@ -43,6 +47,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他逃避约押的杀戮。'
+    reason: '王上11:15-17：逃亡从以东开始。日期见“以东人哈达逃往埃及”事件。'
 - order: 2
   place: madian
   reference: 1Re 11:18
@@ -54,6 +61,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la victoria de David sobre Edom)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫战胜以东之后）'
   note: null
   reason: '1Re 11:18: salen de Madián. Fecha del suceso hadad-el-edomita-huye-a-egipto.'
   sources:
@@ -61,6 +70,8 @@ stops:
   - it-madian
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王上11:18：他们离开米甸。日期见“以东人哈达逃往埃及”事件。'
 - order: 3
   place: desierto-de-paran
   reference: 1Re 11:18
@@ -72,6 +83,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la victoria de David sobre Edom)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫战胜以东之后）'
   note: Allí se les unen algunos hombres.
   reason: '1Re 11:18: llegan a Parán y se llevan hombres de allí. Fecha del suceso hadad-el-edomita-huye-a-egipto.'
   sources:
@@ -79,6 +92,9 @@ stops:
   - it-paran
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '一些人在那里加入他们。'
+    reason: '王上11:18：他们来到巴兰，带着那里的人一起走。日期见“以东人哈达逃往埃及”事件。'
 - order: 4
   place: egipto
   reference: 1Re 11:18-22
@@ -90,6 +106,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la victoria de David sobre Edom)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫战胜以东之后）'
   note: El faraón le da casa, comida y tierras, y lo casa con la hermana de la reina Tahpenés.
   reason: '1Re 11:18-22: llega ante el faraón y vive en Egipto. Fecha del suceso hadad-el-edomita-huye-a-egipto.'
   sources:
@@ -97,3 +115,12 @@ stops:
   - it-hadad
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '法老给他房屋、食物和土地，把王后他比匿的妹妹嫁给他。'
+    reason: '王上11:18-22：他来到法老面前，住在埃及。日期见“以东人哈达逃往埃及”事件。'
+zh:
+  name: '哈达逃往埃及'
+  summary: '约押杀死以东的男丁后，还是孩子的王室后裔哈达和父亲的臣仆一起逃走。他们经过米甸和巴兰，有人加入他们，法老在埃及接纳他。'
+  reason: '王上11:15-18按次序给出各站。日期见“以东人哈达逃往埃及”事件。'
+  checked_on: '2026-11-25'
+  status: pending

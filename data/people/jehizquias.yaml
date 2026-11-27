@@ -3,6 +3,8 @@ id: jehizquias
 name: Jehizquías
 names:
 - name: Jehizquías
+  zh:
+    name: 耶希西家
 perspicacia: '1200002368'
 date:
   from: -759
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 760 a.e.c.
+  zh:
+    text: 约公元前760年
 summary: Uno de los jefes de Efraín que, tras oír al profeta Oded, no dejaron entrar en Samaria a los cautivos de Judá. Los
   vistieron, les dieron de comer y los devolvieron.
 reason: Perspicacia «Jehizquías»; 2Cr 28:12-15. Fecha según Perspicacia «Jehohanán», núm. 4.
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Jehizquías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehizqu%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶希西家”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%B8%8C%E8%A5%BF%E5%AE%B6/
 - title: 2 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: 历代志下 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/28/
 relations:
 - type: kin
   person: salum-padre-de-jehizquias
@@ -37,6 +47,8 @@ relations:
   reason: '2Cr 28:12: Jehizquías hijo de Salum.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:12：沙龙的儿子耶希西家。
 - type: holds_office
   office: leader
   inferred: false
@@ -46,5 +58,14 @@ relations:
   reason: 2Cr 28:12 lo cuenta entre los jefes de los efraimitas que se enfrentaron al ejército.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:12把他算在起来对抗军队的以法莲首领当中。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶希西家
+  summary: 以法莲的首领之一；听了先知俄德的话，他们没有让犹大的俘虏进入撒玛利亚，而是给他们穿衣、供食，把他们送了回去。
+  reason: 《洞悉圣经》“耶希西家”；代下28:12-15。日期按《洞悉圣经》“耶何哈南”第4条。
+  checked_on: '2026-11-27'
+  status: pending

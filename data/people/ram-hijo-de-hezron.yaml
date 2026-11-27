@@ -3,8 +3,13 @@ id: ram-hijo-de-hezron
 name: Ram
 names:
 - name: Ram
+  zh:
+    name: '兰'
 - name: Arní
   note: Así lo llama Lucas en la genealogía de Jesús (Lu 3:33), según Perspicacia.
+  zh:
+    name: '亚尼'
+    note: '据《洞悉圣经》，路加在耶稣的谱系中这样称呼他（路3:33）。'
 perspicacia: 1200003629#1
 disambiguation: Ram hijo de Hezrón, de Judá; no el hijo de Jerahmeel ni el antepasado de Elihú.
 summary: Descendiente de Judá por Pérez y Hezrón; vivió cuando Israel estaba en Egipto. Fue padre de Aminadab y antepasado
@@ -20,6 +25,9 @@ links:
 - title: 'Perspicacia: «Ram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ram/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“兰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%85%B0/'
 relations:
 - type: kin
   person: hezron-hijo-de-perez
@@ -33,6 +41,8 @@ relations:
   reason: Rut 4:19.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '得4:19。'
 - type: kin
   person: caleb-hijo-de-hezron
   word: brother
@@ -42,8 +52,17 @@ relations:
   reason: '1Cr 2:9: Ram y Kelubái son hijos de Hezrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上2:9：兰和迦勒都是希斯仑的儿子。'
 distinct_from:
 - ram-antepasado-de-elihu
 - ram-hijo-de-jerahmeel
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '兰'
+  disambiguation: '犹大支派希斯仑的儿子兰；不是耶拉篾的儿子，也不是以利户的祖先。'
+  summary: '犹大支派的后代，世系经法勒斯和希斯仑；他生活在以色列人在埃及的时候。他生了亚米拿达，是拿顺、波阿斯、大卫和耶稣的祖先。'
+  reason: '《洞悉圣经》“兰”第1条；得4:19。'
+  checked_on: '2026-11-27'
+  status: pending

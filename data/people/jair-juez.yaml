@@ -3,6 +3,8 @@ id: jair-juez
 name: Jaír
 names:
 - name: Jaír
+  zh:
+    name: 睚珥
 perspicacia: 1200002305#2
 disambiguation: Jaír el galaadita, juez de Israel; no el Jaír que tomó Havot-Jaír en tiempos de Moisés, ni el padre de Mardoqueo,
   ni el de Elhanán.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Jaír»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ja%C3%ADr/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“崖珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B4%96%E7%8F%A5/
 - title: Jueces 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/10/
   type: bible
+  zh:
+    title: 士师记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/10/
 relations:
 - type: succeeds
   person: tola-hijo-de-pua
@@ -34,6 +42,8 @@ relations:
   reason: 'Jue 10:3: después de Tolá surgió Jaír y juzgó a Israel.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 士10:3：陀拉之后，睚珥兴起，审判以色列。
 - type: lived_in
   place: galaad
   inferred: false
@@ -43,6 +53,8 @@ relations:
   reason: Jue 10:3 lo llama galaadita, y 10:4 pone en Galaad las ciudades de sus hijos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士10:3称他为基列人，10:4说他众子的城在基列。
 - type: died_in
   place: camon
   inferred: false
@@ -52,6 +64,8 @@ relations:
   reason: 'Jue 10:5: murió y lo enterraron en Camón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士10:5：他死了，葬在加们。
 - type: kin
   person: jair-hijo-de-segub
   word: ancestor
@@ -63,5 +77,15 @@ relations:
     del Jaír que tomó Havot-Jaír.'
   checked_on: '2026-09-29'
   status: pending
+  zh:
+    reason: 《洞悉圣经》“睚珥”第2条：因为他是基列人，又因他众子的城（士10:3、4），他很可能出自夺取哈倭特睚珥的睚珥。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 基列人睚珥，以色列的士师；不是摩西时代夺取哈倭特睚珥的睚珥，也不是末底改的父亲，也不是伊勒哈难的父亲。
+  name: 睚珥
+  reason: 《洞悉圣经》“睚珥”第2条，把他算作第七位士师；士10:3-5。
+  summary: 基列人，在陀拉之后审判以色列22年。他有三十个儿子，三十头驴，三十座城，叫哈倭特睚珥。他葬在加们。
+  checked_on: '2026-11-27'
+  status: pending

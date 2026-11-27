@@ -2,6 +2,8 @@
 id: asuero-muestra-la-riqueza-de-su-reino
 title: Asuero muestra a sus príncipes la riqueza de su reino
 date:
+  zh:
+    text: '亚哈随鲁第三年（公元前493年）'
   from: -492
   to: -492
   precision: year
@@ -30,5 +32,15 @@ links:
 - title: 'Perspicacia: «Ester, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ester-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以斯帖记”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '亚哈随鲁向首领们展示其国度的财富'
+  summary: '在他第三年，统治从印度到埃塞俄比亚127个省份的亚哈随鲁王在书珊宴请首领和臣仆、波斯和米底亚军队的将领以及贵族；180天向他们展示他的荣耀。'
+  reason: '《洞悉圣经》「以斯帖记」，「历史背景」节：最初的事件发生在王第三年，即公元前493年。他认为第3节的宴席可能就是第5节为期七天的宴席。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: sama-hijo-de-ague
 name: Samá
 names:
 - name: Samá
+  zh:
+    name: 沙玛
 - name: Samah
   note: Otra grafía, que da la nota de 2Sa 23:11 y usa Perspicacia.
+  zh:
+    name: 沙玛
+    note: 另一个拼法，见撒下23:11的注释，《洞悉圣经》也用这个拼法。
 perspicacia: 1200003942#3
 disambiguation: Samá hijo de Agué, uno de los tres primeros guerreros de David; no Samá el harodita, ni el hermano de David,
   ni el hijo de Reuel.
@@ -24,6 +29,9 @@ links:
 - title: 'Perspicacia: «Samah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E7%8E%9B/
 relations:
 - type: kin
   person: ague
@@ -34,6 +42,8 @@ relations:
   reason: '2Sa 23:11: Samá, hijo de Agué el hararita.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下23:11：亚基的儿子、哈拉人沙玛。
 - type: tie
   person: david
   word: master
@@ -43,5 +53,15 @@ relations:
   reason: '2Sa 23:11, 12: figura entre los tres guerreros poderosos de David.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下23:11、12：他被列在大卫的三个大能勇士当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚基的儿子沙玛，大卫最初的三个勇士之一；不是哈律人沙玛，也不是大卫的兄弟，也不是流珥的儿子沙玛。
+  name: 沙玛
+  reason: 《洞悉圣经》“沙玛”第3条；撒下23:11-17、33。
+  summary: 哈拉人，大卫最初的三个勇士之一。他在利希独自守住一块扁豆田，抵挡非利士人。《洞悉圣经》认为他就是历代志上的沙基，约拿单的父亲。
+  checked_on: '2026-11-27'
+  status: pending

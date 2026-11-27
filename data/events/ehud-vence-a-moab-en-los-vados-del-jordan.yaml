@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：约书亚死后、耶弗他开始审判以色列之前）'
 narrative_order:
   series: jueces
   order: 3026
@@ -36,5 +38,15 @@ links:
 - title: Jueces 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/3/
   type: bible
+  zh:
+    title: '士师记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/3/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以笏在约旦河渡口击败摩押'
+  summary: '以笏逃到以法莲山区的西拉，在那里吹响号角。以色列人跟随他下山，封锁了约旦河的渡口，杀了约一万摩押人。之后太平八十年。'
+  reason: '《洞悉圣经》“以笏”第2条和“西拉”。界限：约书亚之死，约公元前1450年（研究3）；耶弗他，约公元前1173年（《洞悉圣经》“耶弗他”）。'
+  checked_on: '2026-11-25'
+  status: pending

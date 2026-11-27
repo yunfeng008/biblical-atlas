@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 10
+  zh:
+    text: '公元33年尼散月10日'
 places:
 - betania
 people:
@@ -37,3 +39,11 @@ sources:
 search: Vuelve a Betania para pasar la noche
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '回伯大尼过夜'
+  summary: '傍晚时分，尼散月10日开始了，耶稣带着十二门徒离开耶路撒冷，在伯大尼过夜。那几天的每个晚上都是这样。'
+  reason: '附录B12-A把这天晚上定在伯大尼，附录A7-G把这一周定在33年；路21:37的学习注释说他们住在那里，《耶稣》第115章讲到六个夜晚。'
+  search: '回伯大尼过夜'
+  checked_on: '2026-11-25'
+  status: pending

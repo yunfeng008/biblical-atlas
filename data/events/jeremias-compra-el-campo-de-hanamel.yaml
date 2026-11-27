@@ -40,13 +40,28 @@ links:
 - title: Jeremías 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/32/
   type: bible
+  zh:
+    title: 耶利米书 32（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/32/
 - title: 'Perspicacia: «Hanamel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hanamel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拿默”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E9%BB%98/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 32001 a 832001: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从32001改成832001：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米向哈拿蔑买他在亚拿突的田
+  summary: 在围攻期间，耶利米囚在护卫院里，向他的表弟哈拿蔑买了亚拿突的田，有契约和见证，巴录保管契约：耶和华应许犹大人将来还要买地。
+  reason: 耶32:1、2：西底家第十年，耶路撒冷被围；《洞悉圣经》“沙龙”第10条把这一年定在公元前608年。接着耶37:21，那节把耶利米带到护卫院，在那里按“监狱”的说法，他可以会客、谈生意。
+  checked_on: '2026-11-25'
+  status: pending

@@ -34,8 +34,21 @@ links:
 - title: 2 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/14/
   type: bible
+  zh:
+    title: '列王纪下 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/14/'
 - title: 'Perspicacia: «Uzías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“乌西雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%A5%BF%E9%9B%85/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '犹大众民立亚撒利雅为王'
+  summary: '亚玛谢死后，犹大众民立他儿子亚撒利雅（又叫乌西雅）为王，那时他十六岁。'
+  reason: '王下14:21；《洞悉圣经》“乌西雅”第3条第2段。研究3和附录A6-A的表格把他开始作王定在公元前829年。经文没有说在哪里拥立他。'
+  checked_on: '2026-11-25'
+  status: pending

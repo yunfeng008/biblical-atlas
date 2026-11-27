@@ -3,6 +3,8 @@ id: asaya-hijo-de-haguias
 name: Asaya
 names:
 - name: Asaya
+  zh:
+    name: 亚帅雅
 perspicacia: 1200000399#1
 disambiguation: Asaya hijo de Haguías (1Cr 6:29, 30); no es ninguno de los otros Asaya que numera Perspicacia «Asaya».
 distinct_from:
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Asaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92%E9%9B%85/
 relations:
 - type: kin
   person: haguias
@@ -30,6 +35,8 @@ relations:
   reason: '1Cr 6:29, 30: «su hijo Asaya», tras Haguías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:29、30：“他的儿子亚帅雅”，在哈该亚之后。
 - type: kin
   person: merari
   word: ancestor
@@ -39,5 +46,15 @@ relations:
   reason: 1Cr 15:6 lo pone al frente de los meraritas, descendientes de Merarí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上15:6让他领导米拉利的后代、米拉利人。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 哈该亚的儿子亚帅雅（代上6:29、30）；不是《洞悉圣经》“亚帅雅”编号的其他亚帅雅。
+  name: 亚帅雅
+  reason: 《洞悉圣经》“亚帅雅”第1条；代上6:29、30；15:6、11-14。
+  summary: 米拉利的利未人，哈该亚的儿子、一个父系家族的首领。大卫时代，约柜终于上耶路撒冷时，他率领220位兄弟。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,9 +3,14 @@ id: adan
 name: Adán
 names:
 - name: Adán
+  zh:
+    name: '亚当'
 - name: Tell ed-Damiyeh (Tel Damiyaʼ)
   modern: true
   note: Sitio con el que se suele identificar la ciudad, en la orilla este del Jordán, según Perspicacia «Adán», núm. 2.
+  zh:
+    name: '特尔达米耶（特尔达米亚）'
+    note: '据《洞悉圣经》“亚当”第2条，通常认定该城的地点，在约旦河东岸。'
 type: city
 lat: 32.103933
 lon: 35.546789
@@ -26,8 +31,21 @@ links:
 - title: 'Perspicacia: «Adán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ad%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚当”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%BD%93/'
 - title: Josué 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/3/
   type: bible
+  zh:
+    title: '约书亚记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/3/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚当'
+  summary: '撒拉但旁的城，在约旦河东岸，耶利哥东北偏北约28公里。河水在那里停住，使以色列人干地过河。'
+  reason: '《洞悉圣经》“亚当”第2条；书3:16。《新世界译本》图版B4将其定位于约旦河谷。OpenBible：仅取该点。'
+  coord_note: '特尔达米耶，在约旦河东岸，雅博河汇入处以南。据《洞悉圣经》这是通常的认定，也是OpenBible唯一的点。'
+  checked_on: '2026-11-25'
+  status: pending

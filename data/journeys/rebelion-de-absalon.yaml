@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱期间，大卫在耶路撒冷作王）'
 companions: []
 summary: Absalón pide permiso para cumplir un voto en Hebrón y allí se proclama rey. Entra en Jerusalén, prefiere el consejo
   de Husai, cruza el Jordán con Amasá al frente del ejército y muere en el bosque de Efraín.
@@ -46,6 +48,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱期间，大卫在耶路撒冷作王）'
   note: Pide permiso al rey.
   reason: '2Sa 15:7-9: Absalón pide al rey ir a Hebrón y el rey lo deja ir. Fecha: la del suceso absalon-se-proclama-rey-en-hebron.'
   sources:
@@ -55,6 +59,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他向王请求。'
+    reason: '撒下15:7-9：押沙龙求王让他去希伯仑，王答应了。日期：“押沙龙在希伯仑自立为王”事件的日期。'
 - order: 2
   place: hebron
   reference: 2Sa 15:9-12
@@ -66,6 +73,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱期间，大卫在耶路撒冷作王）'
   note: Van con él 200 hombres de Jerusalén que no saben nada.
   reason: '2Sa 15:9-12: en Hebrón ofrece sacrificios y sus espías lo proclaman rey. Fecha: la del suceso absalon-se-proclama-rey-en-hebron.'
   sources:
@@ -75,6 +84,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '有200个耶路撒冷人跟他同去，什么都不知道。'
+    reason: '撒下15:9-12：他在希伯仑献祭，他的探子宣布他为王。日期：“押沙龙在希伯仑自立为王”事件的日期。'
 - order: 3
   place: jerusalen
   reference: 2Sa 16:15–17:14
@@ -86,6 +98,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱期间，大卫在耶路撒冷作王）'
   note: Ahitofel va con él y Husai se le presenta.
   reason: '2Sa 16:15: Absalón llega a Jerusalén con los hombres de Israel. Fecha: la del suceso husai-se-presenta-ante-absalon.'
   sources:
@@ -96,6 +110,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '亚希多弗跟他同去，户筛来见他。'
+    reason: '撒下16:15：押沙龙带着以色列人进了耶路撒冷。日期：“户筛去见押沙龙”事件的日期。'
 - order: 4
   place: rio-jordan
   reference: 2Sa 17:24
@@ -108,6 +125,8 @@ stops:
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
       2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱期间，与大卫立约之后、撒母耳记下结束之前）'
   note: Amasá manda el ejército en lugar de Joab.
   reason: '2Sa 17:24, 25: Absalón pasa el Jordán al frente de los israelitas, con Amasá como jefe del ejército. Fecha: la
     del suceso absalon-cruza-el-jordan-con-amasa-al-frente-del-ejercito.'
@@ -117,6 +136,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '亚玛撒代替约押统领军队。'
+    reason: '撒下17:24、25：押沙龙率领以色列人渡过约旦河，亚玛撒为军长。日期：“押沙龙率领军队渡过约旦河，亚玛撒为军长”事件的日期。'
 - order: 5
   place: galaad
   reference: 2Sa 17:26
@@ -129,6 +151,8 @@ stops:
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
       2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱期间，与大卫立约之后、撒母耳记下结束之前）'
   note: null
   reason: '2Sa 17:26: Absalón y los israelitas acampan en la tierra de Galaad. Fecha: la del suceso absalon-cruza-el-jordan-con-amasa-al-frente-del-ejercito.'
   sources:
@@ -137,6 +161,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒下17:26：押沙龙和以色列人在基列地安营。日期：“押沙龙率领军队渡过约旦河，亚玛撒为军长”事件的日期。'
 - order: 6
   place: bosque-de-efrain
   reference: 2Sa 18:6-17
@@ -149,6 +175,8 @@ stops:
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
       2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱期间，与大卫立约之后、撒母耳记下结束之前）'
   note: Se le enreda la cabeza en un árbol y Joab lo mata.
   reason: '2Sa 18:6-17: la batalla se da en el bosque de Efraín, y allí muere Absalón. Fecha: la del suceso muerte-de-absalon.'
   sources:
@@ -158,3 +186,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他的头缠在树上，约押杀了他。'
+    reason: '撒下18:6-17：战斗发生在以法莲的树林里，押沙龙死在那里。日期：“押沙龙之死”事件的日期。'
+zh:
+  name: '押沙龙叛乱'
+  summary: '押沙龙请求去希伯仑还愿，在那里自立为王。他进入耶路撒冷，采纳户筛的计谋，率领以色列人渡过约旦河，亚玛撒为军长，最后死在以法莲的树林里。'
+  reason: '撒下15:7–18:17。《洞悉圣经》“押沙龙”条第10到15段。没有年份：在与大卫立约之后（1070年，图版B7）、撒母耳记下结束之前，约1040年（研究3）。'
+  checked_on: '2026-11-27'
+  status: pending

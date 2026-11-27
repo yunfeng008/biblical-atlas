@@ -3,6 +3,8 @@ id: tofel
 name: Tófel
 names:
 - name: Tófel
+  zh:
+    name: '陀弗'
 type: region
 lat: null
 lon: null
@@ -23,6 +25,10 @@ candidates:
   coord_source: openbible:a7ecf6c
   coord_url: https://www.openbible.info/geo/ancient/a7ecf6c/tophel
   note: Primera resolución de la ficha «Tophel» de OpenBible.
+  zh:
+    name: '塔菲拉，在死海东南'
+    reason: '《洞悉圣经》没有给它定位。这是 OpenBible 排在第一位的地点；jw.org没有任何出版物收录它。'
+    note: 'OpenBible 的“托菲勒”条目的第一个解析。'
 summary: Lugar que Dt 1:1 nombra entre los que sirven para situar dónde habló Moisés a Israel poco antes de morir. Hoy no
   se sabe dónde estaba.
 reason: 'Perspicacia «Tófel»; Dt 1:1. Perspicacia no lo sitúa: el punto de OpenBible va solo como candidato.'
@@ -34,8 +40,20 @@ links:
 - title: 'Perspicacia: «Tófel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/T%C3%B3fel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“陀弗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%99%80%E5%BC%97/'
 - title: Deuteronomio 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/1/
   type: bible
+  zh:
+    title: '申命记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '陀弗'
+  summary: '申1:1提到的地方，和其他地方一起标明摩西在临死前不久向以色列人讲话的地点。今天不知道它在哪里。'
+  reason: '《洞悉圣经》“陀弗”；申1:1。《洞悉圣经》没有给它定位：OpenBible 的点只作为可能地点。'
+  checked_on: '2026-11-25'
+  status: pending

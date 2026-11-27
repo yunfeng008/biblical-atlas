@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1512 y 1474 a.e.c. (tiempo narrativo: tras la sentencia de Cadés y en vida de Aarón)'
+  zh:
+    text: '公元前1512至1474年（叙事时间：加低斯的判决之后、亚伦在世时）'
 narrative_order:
   series: numeros
   order: 16035
@@ -42,8 +44,21 @@ links:
 - title: Números 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/16/
   type: bible
+  zh:
+    title: '民数记 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/16/'
 - title: 'Perspicacia: «Coré»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cor%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“可拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%AF%E6%8B%89/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '可拉和献香的250人死亡'
+  summary: '从耶和华那里出来的火烧灭了在会幕前献香的250人。可拉也在他们中间，在同一场火中死去。'
+  reason: '民16:35。《洞悉圣经》“可拉”第3条：他死在火里，不是被地吞了。日期：加低斯的判决之后（公元前1512年，《洞悉圣经》“加低斯”），亚伦于公元前1474年去世之前（《洞悉圣经》“亚伦”）。'
+  checked_on: '2026-11-25'
+  status: pending

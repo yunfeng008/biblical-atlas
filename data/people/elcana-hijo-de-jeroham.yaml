@@ -3,8 +3,13 @@ id: elcana-hijo-de-jeroham
 name: Elcaná
 names:
 - name: Elcaná
+  zh:
+    name: 以利加拿
 - name: Elqaná
   note: Grafía de Perspicacia.
+  zh:
+    name: 以利加拿
+    note: 《洞悉圣经》的拼法。
 perspicacia: 1200001326#4
 disambiguation: Elcaná hijo de Jeroham, padre del profeta Samuel; no el hijo de Coré ni los otros levitas de ese nombre.
 distinct_from:
@@ -28,9 +33,15 @@ links:
 - title: 'Perspicacia: «Elqaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elqan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利加拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E5%8A%A0%E6%8B%BF/
 - title: 1 Samuel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/1/
   type: bible
+  zh:
+    title: 撒母耳记上 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/1/
 relations:
 - type: kin
   person: jeroham-hijo-de-elihu
@@ -42,6 +53,8 @@ relations:
   reason: 1Sa 1:1 lo llama hijo de Jeroham.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上1:1说他是耶罗罕的儿子。
 - type: kin
   person: ana-madre-de-samuel
   word: wife
@@ -51,6 +64,8 @@ relations:
   reason: '1Sa 1:2: una de sus dos esposas se llamaba Ana.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上1:2：他的两个妻子之一叫哈拿。
 - type: kin
   person: penina
   word: wife
@@ -60,6 +75,8 @@ relations:
   reason: '1Sa 1:2: su otra esposa era Peniná, la que tenía hijos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上1:2：他的另一个妻子是毗尼拿，就是有儿子的那位。
 - type: lived_in
   place: ramataim-zofim
   inferred: false
@@ -71,5 +88,15 @@ relations:
     misma ciudad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上1:1、19和2:11：他是拉玛琐非人，回家住在拉玛。《洞悉圣经》“拉玛”第5条认为这两个地方是同一座城。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 耶罗罕的儿子以利加拿，先知撒母耳的父亲；不是可拉的儿子，也不是其他同名的利未人。
+  name: 以利加拿
+  reason: 《洞悉圣经》“以利加拿”第4条；撒上1:1-8、19-23；2:11、19-21。
+  summary: 哥辖家族的利未人，家在以法莲山区的拉玛，所以被称为以法莲人。他是哈拿和毗尼拿的丈夫、撒母耳的父亲，每年去示罗敬拜。
+  checked_on: '2026-11-27'
+  status: pending

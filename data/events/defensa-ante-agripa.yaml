@@ -42,11 +42,25 @@ history:
   change: La visita y la conversación de Festo con Agripa (Hch 25:13-22) pasan a su propio suceso; la audiencia empieza al
     día siguiente, en el v. 23.
   source: hch-25
+  zh:
+    change: '非斯都和亚基帕的会面与谈话（徒25:13-22）归到自己的事件；听审从第二天第23节开始。'
 - date: '2026-09-29'
   change: Va detrás de la visita (agripa-y-berenice-visitan-a-festo), que ocupa el 2513.
   source: hch-25
+  zh:
+    change: '这件事排在访问（agripa-y-berenice-visitan-a-festo）之后，那次访问占徒25:13。'
 - date: '2026-09-29'
   change: Hch 26:28 en la TNM dice «en poco tiempo me convencerías», no «casi»; la visita ya es otro suceso.
   source: hch-26
+  zh:
+    change: '徒26:28《新世界译本》说的是“再过不久你就劝服我了”，不是“差一点”；那次访问已是另一个事件。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗在亚基帕王面前自辩'
+  summary: '在该撒利亚的听审厅里，保罗在亚基帕、百妮基、非斯都和要人面前讲述自己的一生和归信经过。亚基帕说，再过不久他就要劝保罗做基督徒了；众人都认为他无罪，但他已经向凯撒上诉。'
+  reason: '《洞悉圣经》“希律”（第4节）和“百妮基”把这次访问定在约58年。'
+  search: '保罗 亚基帕 自辩'
+  checked_on: '2026-11-25'
+  status: pending

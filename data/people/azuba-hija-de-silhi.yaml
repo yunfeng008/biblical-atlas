@@ -3,6 +3,8 @@ id: azuba-hija-de-silhi
 name: Azubá
 names:
 - name: Azubá
+  zh:
+    name: 阿苏巴
 perspicacia: 1200000502#2
 disambiguation: La madre de Jehosafat; no es Azubá, la esposa de Caleb hijo de Hezrón (1Cr 2:18).
 summary: Hija de Silhí, esposa del rey Asá y madre de Jehosafat, rey de Judá.
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Azubá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azub%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“阿苏巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E8%8B%8F%E5%B7%B4/
 relations:
 - type: kin
   person: silhi
@@ -28,7 +33,17 @@ relations:
   reason: '1Re 22:42: Azubá hija de Silhí.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:42：示利希的女儿阿苏巴。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - azuba-esposa-de-caleb
+
+zh:
+  disambiguation: 约沙法的母亲；不是希斯仑的儿子迦勒的妻子阿苏巴（代上2:18）。
+  name: 阿苏巴
+  reason: 《洞悉圣经》“阿苏巴”第2条和“示利希”；王上22:42和代下20:31。
+  summary: 示利希的女儿，亚撒王的妻子、约沙法王（犹大王）的母亲。
+  checked_on: '2026-11-27'
+  status: pending

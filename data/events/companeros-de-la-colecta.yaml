@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Pascua de 56 e.c.
+  zh:
+    text: '公元56年逾越节'
 narrative_order:
   series: hechos
   order: 2004
@@ -43,5 +45,15 @@ history:
   change: El Gayo de Hch 20:4 es el de Derbe (Perspicacia «Gayo», núm. 2), no el macedonio de Hch 19:29; Perspicacia solo
     ve posible que sean el mismo.
   source: hch-20
+  zh:
+    change: '徒20:4的该犹是特庇的该犹（《洞悉圣经》“该犹”第2条），不是徒19:29的马其顿人该犹；《洞悉圣经》只说两人可能是同一人。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '七位同伴陪保罗前往亚西亚'
+  summary: '索帕特、亚里达古、西公都、该犹、提摩太、推基古和特罗非摩先行前往特罗亚。保罗和路加在节期之后离开腓立比，五天后与他们会合。'
+  reason: '徒20:4-6；研究3（第26段）把离开腓立比的时间定在56年的逾越节。《洞悉圣经》“该犹”（第2条）。'
+  search: '保罗的同伴 使徒行传20:4'
+  checked_on: '2026-11-25'
+  status: pending

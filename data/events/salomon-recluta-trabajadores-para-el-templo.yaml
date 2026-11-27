@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1037 y 1027 a.e.c. (tiempo narrativo: mientras se preparan los materiales y se levanta el templo)'
+  zh:
+    text: 公元前1037–1027年之间（叙事时间：预备材料、建造圣殿期间）
 narrative_order:
   series: 1-reyes
   order: 5013
@@ -38,5 +40,15 @@ links:
 - title: 1 Reyes 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/5/
   type: bible
+  zh:
+    title: 列王纪上 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/5/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 所罗门为圣殿招募工人
+  summary: 所罗门招募30,000名以色列人，在亚多尼兰手下轮流上黎巴嫩，每月10,000人。另外150,000人运石、凿石，希兰的工人和迦巴勒人为他预备木料和石头。
+  reason: 王上5:13-18；《洞悉圣经》“所罗门”和“圣殿”中建造和工人各节：搬运工和石匠不是以色列人。时间在1037年到工程结束的1027年之间（研究3）。经文没有说谁到了黎巴嫩。
+  checked_on: '2026-11-25'
+  status: pending

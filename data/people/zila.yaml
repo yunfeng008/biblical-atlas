@@ -3,6 +3,8 @@ id: zila
 name: Zilá
 names:
 - name: Zilá
+  zh:
+    name: 洗拉
 perspicacia: '1200004732'
 summary: Segunda esposa de Lamec, de la línea de Caín. Fue madre de Tubal-Caín y de Naamá. Lamec le dedicó su poema a ella
   y a Adá.
@@ -14,8 +16,21 @@ links:
 - title: 'Perspicacia: «Zilá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zil%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“齐拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BD%90%E6%8B%89/
 - title: Génesis 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/4/
   type: bible
+  zh:
+    title: 创世记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/4/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 洗拉
+  reason: 《洞悉圣经》“洗拉”；创4:19-23。
+  summary: 拉麦的第二个妻子，属该隐一系。她是土八·该隐和拿玛的母亲。拉麦把他的歌唱给她和亚大听。
+  checked_on: '2026-11-27'
+  status: pending

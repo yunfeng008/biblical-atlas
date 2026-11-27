@@ -3,6 +3,8 @@ id: azarias-hijo-de-sadoc
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#4
 disambiguation: Azarías hijo de Sadoc, funcionario de Salomón; no Azarías hijo de Natán, jefe de los comisarios, ni los demás
   Azarías que numera Perspicacia.
@@ -44,6 +46,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: kin
   person: sadoc-hijo-de-ahitub
@@ -55,6 +60,8 @@ relations:
   reason: '1Re 4:2: Azarías hijo de Sadoc.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:2：撒督的儿子亚撒利雅。
 - type: holds_office
   office: priest
   inferred: false
@@ -63,6 +70,8 @@ relations:
   reason: '1Re 4:2: Azarías era el sacerdote.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:2：亚撒利雅是祭司。
 - type: tie
   person: salomon
   word: master
@@ -72,5 +81,15 @@ relations:
   reason: '1Re 4:1, 2: está entre los altos funcionarios del rey Salomón.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:1、2：他是所罗门王的高级官员之一。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 撒督的儿子亚撒利雅，所罗门的官员；不是拿单的儿子亚撒利雅（督办官的首领），也不是《洞悉圣经》的其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第4条；王上4:2。
+  summary: 祭司撒督的儿子，所罗门手下的高级官员之一；经文称他为祭司。《洞悉圣经》认为他可能是亚希玛斯的兄弟。
+  checked_on: '2026-11-27'
+  status: pending

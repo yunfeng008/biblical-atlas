@@ -3,6 +3,8 @@ id: zibia
 name: Zibía
 names:
 - name: Zibía
+  zh:
+    name: 洗比亚
 perspicacia: '1200004726'
 summary: Benjamita, hijo de Saharaim y Hodes, cabeza de una familia de su tribu.
 reason: Perspicacia «Zibía»; 1Cr 8:1, 8-10.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Zibía»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zib%C3%ADa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%AF%94%E9%9B%85/
 relations:
 - type: kin
   person: saharaim
@@ -23,6 +28,8 @@ relations:
   reason: 1Cr 8:9, 10 lo cuenta entre los hijos de Saharaim.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:9、10把他列在沙哈连的儿子们当中。
 - type: kin
   person: hodes
   word: mother
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 8:9: su madre fue Hodes.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:9：他的母亲是贺得。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 洗比亚
+  reason: 《洞悉圣经》“洗比亚”；代上8:1、8-10。
+  summary: 便雅悯人，沙哈连和贺得的儿子，是本支派一个家族的首领。
+  checked_on: '2026-11-27'
+  status: pending

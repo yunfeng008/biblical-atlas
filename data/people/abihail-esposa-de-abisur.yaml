@@ -3,8 +3,13 @@ id: abihail-esposa-de-abisur
 name: Abihail
 names:
 - name: Abihail
+  zh:
+    name: 亚比亥
 - name: Abiháil
   note: Grafía de Perspicacia.
+  zh:
+    name: 亚比亥
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200000038#2
 summary: Mujer de Abisur, judaíta de la rama de Jerahmeel. Fue madre de Ahbán y de Molid.
 reason: Perspicacia «Abiháil», núm. 2; 1Cr 2:29.
@@ -15,6 +20,9 @@ links:
 - title: 'Perspicacia: «Abiháil»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abih%C3%A1il/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E5%93%88/
 relations: []
 disambiguation: Abihail, esposa de Abisur, de Judá; no Abihail, el levita merarita padre de Zuriel.
 distinct_from:
@@ -24,3 +32,11 @@ distinct_from:
 - abihail-padre-de-ester
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 犹大人亚比述的妻子亚比亥；不是米拉利利未人、苏列的父亲亚比亥。
+  name: 亚比亥
+  reason: 《洞悉圣经》“亚比亥”第2条；代上2:29。
+  summary: 亚比述的妻子，属耶拉篾支的犹大人。她是亚办和摩利的母亲。
+  checked_on: '2026-11-27'
+  status: pending

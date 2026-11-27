@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 617 a.e.c.
+  zh:
+    text: '公元前617年'
 companions:
 - nehusta
 - ezequiel
@@ -41,6 +43,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 617 a.e.c.
+    zh:
+      text: '公元前617年'
     detail:
       month: adar
   note: Sale de la ciudad y se entrega con su madre y su corte.
@@ -52,6 +56,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他出城，带着母亲和朝臣投降。'
+    reason: '王下24:10-12：他在耶路撒冷投降；《洞悉圣经》“尼布甲尼撒”条第7段把投降定在亚达月。“尼布甲尼撒把约雅斤掳到巴比伦”事件。'
 - order: 2
   place: babilonia
   reference: 2Re 24:15, 16; 2Cr 36:10
@@ -63,6 +70,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 617 a.e.c.
+    zh:
+      text: '公元前617年'
   note: Mismo traslado que el de Daniel y sus compañeros (daniel-a-babilonia).
   reason: '2Re 24:15 y 2Cr 36:10: lo llevan desterrado a Babilonia. Mismo suceso ancla.'
   sources:
@@ -72,3 +81,12 @@ stops:
   - it-nehusta
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '和但以理和他的同伴是同一批被掳者（但以理到巴比伦）。'
+    reason: '王下24:15和代下36:10：他被掳到巴比伦。同一个锚定事件。'
+zh:
+  name: '约雅斤被掳到巴比伦'
+  summary: '耶路撒冷被围困，约雅斤作王三个月后向尼布甲尼撒投降。他和母亲、妻子、官员、一万名被掳者和圣殿的宝物一起被带到巴比伦。'
+  reason: '王下24:8-16和代下36:9、10；《洞悉圣经》“约雅斤”条把但1:1、2并入这次围城。以西结就在这些被掳者当中（王下24:14-16；结1:1、2按约雅斤被掳的年份定他异象的日期）。“尼布甲尼撒把约雅斤掳到巴比伦”事件的日期。'
+  checked_on: '2026-11-27'
+  status: pending

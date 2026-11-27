@@ -3,6 +3,8 @@ id: abimael
 name: Abimael
 names:
 - name: Abimael
+  zh:
+    name: 亚比玛利
 perspicacia: '1200000044'
 summary: Hijo de Joctán y descendiente de Sem por Arpaksad. Es probable que él y sus hermanos dieran origen a trece tribus
   árabes.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Abimael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abimael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比玛珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E7%8E%9B%E7%8F%A5/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: joctan
@@ -29,5 +37,14 @@ relations:
   reason: Gé 10:28 lo cuenta entre los trece hijos de Joctán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:28把他列在约坍的十三个儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚比玛利
+  reason: 《洞悉圣经》“亚比玛利”；创10:28。
+  summary: 约坍的儿子，经由亚法撒的闪的后代。他和兄弟们很可能成为十三个阿拉伯部落的起源。
+  checked_on: '2026-11-27'
+  status: pending

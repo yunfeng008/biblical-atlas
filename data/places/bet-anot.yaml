@@ -3,9 +3,14 @@ id: bet-anot
 name: Bet-Anot
 names:
 - name: Bet-Anot
+  zh:
+    name: '伯亚诺'
 - name: Khirbet Beit ʽAnun
   modern: true
   note: Sitio con el que Perspicacia identifica hoy la ciudad, unos 6 km al nornoreste de Hebrón.
+  zh:
+    name: '基尔贝特贝特阿农'
+    note: '《洞悉圣经》现今认定该城的遗址，位于希伯仑东北偏北约6公里。'
 type: city
 lat: 31.56209
 lon: 35.12622
@@ -23,5 +28,14 @@ links:
 - title: 'Perspicacia: «Bet-anot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-anot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯亚诺”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E4%BA%9A%E8%AF%BA/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伯亚诺'
+  summary: '犹大山地的一座城，位于希伯仑东北偏北约6公里的基尔贝特贝特阿农。其名意为“回答之家”。'
+  reason: '《洞悉圣经》“伯亚诺”；书15:59。OpenBible：仅取这些点。'
+  checked_on: '2026-11-25'
+  status: pending

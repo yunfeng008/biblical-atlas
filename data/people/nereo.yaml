@@ -3,6 +3,8 @@ id: nereo
 name: Nereo
 names:
 - name: Nereo
+  zh:
+    name: '尼利亚'
 perspicacia: '1200003227'
 date:
   from: 56
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 56 e.c. (fecha de Romanos)
+  zh:
+    text: '约公元56年（罗马书的写作时间）'
 summary: Cristiano de Roma al que Pablo saluda junto con su hermana, cuyo nombre no da. El nombre sale en inscripciones de
   la casa del emperador.
 reason: Perspicacia «Nereo»; Ro 16:15. La fecha es la de Romanos, hacia 56 según la Tabla de los libros.
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Nereo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nereo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼柔”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E6%9F%94/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/16/'
 relations:
 - type: lived_in
   place: roma
@@ -36,5 +46,13 @@ relations:
   reason: Pablo lo saluda entre los cristianos de Roma (Ro 16:15).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '保罗在罗马的基督徒当中问候了他（罗16:15）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '尼利亚'
+  summary: '罗马的基督徒，保罗和他的姐妹一起问候了她，保罗没有提到姐妹的名字。他的名字出现在皇帝家的碑文上。'
+  reason: '《洞悉圣经》“尼柔”；罗16:15。日期是罗马书的写作时间，按圣经卷目约在56年。'
+  checked_on: '2026-11-25'
+  status: pending

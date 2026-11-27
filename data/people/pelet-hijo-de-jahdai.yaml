@@ -3,6 +3,8 @@ id: pelet-hijo-de-jahdai
 name: Pélet
 names:
 - name: Pélet
+  zh:
+    name: 毗力
 perspicacia: 1200003422#1
 summary: Hijo de Jahdái, en la rama de Caleb de la genealogía de Judá.
 reason: Perspicacia «Pélet», núm. 1; 1Cr 2:47.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Pélet»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/P%C3%A9let/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%88%97/
 relations:
 - type: kin
   person: jahdai
@@ -23,8 +28,18 @@ relations:
   reason: '1Cr 2:47: uno de los hijos de Jahdái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:47：雅代的儿子之一。
 checked_on: '2026-10-12'
 status: verified
 disambiguation: Pélet, hijo de Jahdái en la línea de Caleb; no el benjamita hijo de Azmávet.
 distinct_from:
 - pelet-hijo-de-azmavet
+
+zh:
+  disambiguation: 雅代的儿子毗力，属迦勒一脉；不是亚斯玛弗的儿子、便雅悯人比勒。
+  name: 毗力
+  reason: 《洞悉圣经》“毗力”第1条；代上2:47。
+  summary: 雅代的儿子，属于犹大谱系中迦勒的一支。
+  checked_on: '2026-11-27'
+  status: pending

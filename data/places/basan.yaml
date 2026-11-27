@@ -3,9 +3,14 @@ id: basan
 name: Basán
 names:
 - name: Basán
+  zh:
+    name: '巴珊'
 parts:
 - name: Montaña de Basán
   note: Así llama Sl 68:15 a su zona de montes; Perspicacia cree que puede ser el monte Haurán.
+  zh:
+    name: '巴珊山'
+    note: '诗68:15这样称呼其山区；《洞悉圣经》认为可能是豪兰山。'
 type: region
 lat: 32.781111
 lon: 35.934722
@@ -46,17 +51,39 @@ links:
 - title: 'Perspicacia: «Basán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bas%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴珊”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E7%8F%8A/'
 - title: Salmos 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/22/
   type: bible
+  zh:
+    title: '诗篇 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/22/'
 - title: Salmo 68 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/68/
   type: bible
+  zh:
+    title: '诗篇 68（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/68/'
 - title: Salmo 135 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/135/
   type: bible
+  zh:
+    title: '诗篇 135（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/135/'
 - title: Salmo 136 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/136/
   type: bible
+  zh:
+    title: '诗篇 136（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/136/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '巴珊'
+  summary: '加利利海以东的肥沃高原，在黑门山和基列之间，以牲畜闻名。以色列击败噩王后夺取了它，给了玛拿西支派。'
+  reason: '《洞悉圣经》“巴珊”，第1、2、5段。诗22:12用它的公牛作为力量的比喻。OpenBible：仅取该点。'
+  coord_note: 'OpenBible代表整个区域的点。'
+  checked_on: '2026-11-25'
+  status: pending

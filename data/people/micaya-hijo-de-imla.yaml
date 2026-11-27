@@ -3,6 +3,8 @@ id: micaya-hijo-de-imla
 name: Micaya
 names:
 - name: Micaya
+  zh:
+    name: 米迦雅
 perspicacia: 1200003034#2
 disambiguation: Profeta de tiempos de Acab, hijo de Imlá; no es Miqueas de Moréset, el del libro.
 distinct_from:
@@ -24,6 +26,9 @@ links:
 - title: 'Perspicacia: «Micaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Micaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米该雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%AF%A5%E9%9B%85/
 relations:
 - type: kin
   person: imla
@@ -36,6 +41,8 @@ relations:
   reason: '1Re 22:8, 9: Micaya hijo de Imlá.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:8、9：音拉的儿子米迦雅。
 - type: holds_office
   office: prophet
   inferred: false
@@ -46,6 +53,8 @@ relations:
   reason: '1Re 22:7, 8: Jehosafat pide un profeta de Jehová y Acab nombra a Micaya.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:7、8：约沙法要求一位耶和华的先知，亚哈提到了米迦雅。
 - type: tie
   person: amon-jefe-de-samaria
   word: custodian
@@ -57,6 +66,8 @@ relations:
   reason: '1Re 22:26, 27: Acab manda entregarlo a Amón, jefe de la ciudad, para tenerlo preso.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:26、27：亚哈命令把他交给城长亚们，关进监狱。
 - type: tie
   person: joas-hijo-del-rey
   word: custodian
@@ -68,5 +79,15 @@ relations:
   reason: '1Re 22:26, 27: Acab manda entregarlo también a Joás, el hijo del rey, para tenerlo preso.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:26、27：亚哈还命令把他交给王的儿子约阿施，关进监狱。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 亚哈时代的先知，音拉的儿子；不是摩利设人弥迦，那卷书的作者。
+  name: 米迦雅
+  reason: 《洞悉圣经》“米迦雅”第2条；王上22:8-28和代下18:7-27。
+  summary: 以色列的耶和华先知，音拉的儿子，亚哈恨他。在亚哈和约沙法面前，他预言以色列将没有牧人，亚哈将死在基列的拉末，因此被关进监狱。
+  checked_on: '2026-11-27'
+  status: pending

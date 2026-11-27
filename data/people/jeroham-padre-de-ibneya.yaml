@@ -3,6 +3,8 @@ id: jeroham-padre-de-ibneya
 name: Jeroham
 names:
 - name: Jeroham
+  zh:
+    name: 耶罗罕
 perspicacia: 1200002432#6
 summary: Benjamita, padre de Ibneyá, que vivió en Jerusalén después del destierro. Perspicacia ve posible que sea el Jeroham
   benjamita de la lista anterior de Crónicas.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jeroham»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeroham/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶罗罕”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%BD%97%E7%BD%95/
 relations:
 - type: same_as
   person: jeroham-padre-de-samserai
@@ -26,6 +31,8 @@ relations:
     de Crónicas.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶罗罕”第5条和第6条认为，以比尼雅的父亲（代上9:8）可能就是历代志上前面名单里的那个便雅悯人。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -36,3 +43,11 @@ distinct_from:
 - jeroham-padre-de-azarias
 disambiguation: 'Jeroham núm. 6 de Perspicacia: benjamita, padre de Ibneyá. No el sacerdote padre de Adaya ni el abuelo de
   Samuel.'
+
+zh:
+  name: 耶罗罕
+  disambiguation: 《洞悉圣经》第6条耶罗罕：便雅悯人，以比尼雅的父亲。不是祭司亚大雅的父亲，也不是撒母耳的祖父。
+  summary: 便雅悯人，以比尼雅的父亲，被掳归回后住在耶路撒冷。《洞悉圣经》认为他可能就是历代志上前面名单里的那个便雅悯人耶罗罕。
+  reason: 《洞悉圣经》“耶罗罕”第6条；代上9:8。
+  checked_on: '2026-11-27'
+  status: pending

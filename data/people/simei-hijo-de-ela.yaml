@@ -3,6 +3,8 @@ id: simei-hijo-de-ela
 name: Simeí
 names:
 - name: Simeí
+  zh:
+    name: 示每
 perspicacia: null
 disambiguation: 'Comisario de Salomón en Benjamín. Perspicacia no le da entrada propia: en «Simeí», núm. 11, lo ve probable
   en el partidario de David. No es Simeí hijo de Guerá, ni el de Guersón, ni Samá, hermano de David.'
@@ -36,6 +38,9 @@ links:
 - title: 'Perspicacia: «Simeí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示每”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%AF%8F/
 relations:
 - type: kin
   person: ela-padre-de-simei
@@ -47,6 +52,8 @@ relations:
   reason: '1Re 4:18: Simeí hijo de Elá.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:18：以拉的儿子示每。
 - type: tie
   person: salomon
   word: master
@@ -56,6 +63,8 @@ relations:
   reason: '1Re 4:7, 18: uno de los doce comisarios del rey Salomón.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:7、18：所罗门王的十二个官员之一。
 - type: same_as
   person: simei-partidario-de-david
   certainty: probable
@@ -66,5 +75,15 @@ relations:
   reason: Perspicacia «Simeí», núm. 11, ve probable que el comisario hijo de Elá (1Re 4:18) sea el Simeí que no apoyó a Adonías.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“示每”第11条认为，以拉的儿子官员示每（王上4:18）很可能就是没有支持亚多尼雅的那个示每。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 所罗门在便雅悯地的官员示每。《洞悉圣经》没有给他单独的条目：在“示每”第11条中认为他很可能就是忠于大卫的那位。不是基拉的儿子示每、革顺的儿子示每，也不是大卫的兄弟沙玛。
+  name: 示每
+  reason: 《洞悉圣经》“示每”第11条；王上4:7、18。
+  summary: 以拉的儿子，所罗门在便雅悯地的官员。《洞悉圣经》认为他很可能就是亚多尼雅夺位时仍忠于大卫的那个示每。
+  checked_on: '2026-11-27'
+  status: pending

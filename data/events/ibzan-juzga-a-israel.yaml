@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: después de Jefté y antes de Saúl)'
+  zh:
+    text: '约公元前1173年至公元前1117年之间（叙事时间：耶弗他之后、扫罗之前）'
 narrative_order:
   series: jueces
   order: 12008
@@ -32,5 +34,15 @@ links:
 - title: Jueces 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/12/
   type: bible
+  zh:
+    title: '士师记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/12/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以比赞审判以色列七年'
+  summary: '耶弗他之后，伯利恒人以比赞审判以色列七年。他把三十个女儿嫁到本族以外，又为三十个儿子娶了三十个女子。他死后葬在伯利恒。'
+  reason: '士12:8-10；《洞悉圣经》“以比赞”和“伯利恒”第2条：很可能是西布伦的伯利恒。日期：耶弗他之后，耶弗他约从公元前1173年开始审判（“耶弗他”）；扫罗之前，公元前1117年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

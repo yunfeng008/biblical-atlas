@@ -3,6 +3,8 @@ id: havila-cerca-de-sur
 name: Havilá
 names:
 - name: Havilá
+  zh:
+    name: '哈腓拉'
 type: region
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
   - openbible-geo
   reason: 'Perspicacia «Havilá», núm. 2: abarcaba al menos el noroeste de Arabia y llegaba cerca del Sinaí, donde estaba el
     desierto de Sur.'
+  zh:
+    name: '从书珥旷野到阿拉伯西北部'
+    reason: '《洞悉圣经》“哈腓拉”第2条：它至少包括阿拉伯西北部，一直靠近西奈，那里就是书珥旷野。'
+    note: '书珥（OpenBible acdbce0：30.4933, 32.9567）和提玛（acd48d6：27.6297, 38.5516）的中点。两地相距630公里；320公里半径覆盖这两处。'
 - name: Península arábiga
   geometry:
     type: zone
@@ -41,6 +47,9 @@ candidates:
   - openbible-geo
   reason: Perspicacia «Havilá», núm. 2, deja abierto que ocupara un área mucho mayor. El punto es la primera resolución de
     OpenBible para Havilá 2 (Gé 25:18); el radio es nuestro.
+  zh:
+    name: '阿拉伯半岛'
+    reason: '《洞悉圣经》“哈腓拉”第2条，留下它占了大得多的面积的可能。这个点是 OpenBible 给哈腓拉2（创25:18）的第一个结果；半径是我们划的。'
 summary: Tierra cerca de Sur que marcaba un extremo del territorio de los ismaelitas y de la zona donde Saúl batió a los amalequitas.
   Abarcaba al menos el noroeste de Arabia y quizá llegaba al Sinaí.
 reason: Perspicacia «Havilá», núm. 2; Gé 25:18; 1Sa 15:7. Perspicacia no da un sitio; va una zona.
@@ -53,12 +62,26 @@ links:
 - title: 'Perspicacia: «Havilá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Havil%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈腓拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%85%93%E6%8B%89/'
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: '创世记 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/'
 history:
 - date: '2026-09-29'
   change: 'El resumen añade 1Sa 15:7: Saúl batió a Amalec desde Havilá hasta Sur (Perspicacia «Havilá», núm. 2).'
   source: 1-samuel-15
+  zh:
+    change: '摘要加上撒上15:7：扫罗从哈腓拉到书珥击败了亚玛力人（《洞悉圣经》“哈腓拉”第2条）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈腓拉'
+  summary: '靠近书珥的土地，标志着以实玛利人领土的一端，也是扫罗击败亚玛力人的地区的一端。它至少包括阿拉伯西北部，也许一直到西奈。'
+  reason: '《洞悉圣经》“哈腓拉”第2条；创25:18；撒上15:7。《洞悉圣经》没有给位置；只给一个区域。'
+  checked_on: '2026-11-25'
+  status: pending

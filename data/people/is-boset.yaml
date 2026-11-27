@@ -4,11 +4,20 @@ name: Is-Bóset
 names:
 - name: Is-Bóset
   note: Perspicacia escribe Is-bóset y le da el sentido de «hombre de vergüenza».
+  zh:
+    name: 伊施波设
+    note: 《洞悉圣经》写作伊施波设，意思是“羞耻之人”。
 - name: Is-bóset
   note: Grafía de Perspicacia.
+  zh:
+    name: 伊施波设
+    note: 《洞悉圣经》的拼写。
 - name: Esbaal
   note: Nombre de 1Cr 8:33 y 9:39; la nota de 8:33 dice que es Is-Bóset. Perspicacia «Is-bóset» explica el cambio de «baal»
     por «bóset».
+  zh:
+    name: 伊施巴力
+    note: 代上8:33和9:39的名字；8:33的注释说他就是伊施波设。《洞悉圣经》“伊施波设”解释了“巴力”换成“波设”的原因。
 perspicacia: '1200002211'
 summary: Hijo de Saúl. Muerto su padre, Abner lo llevó a Mahanaim y lo hizo rey de todas las tribus salvo Judá. Tenía 40 años
   y reinó dos; al final lo asesinaron dos de sus capitanes.
@@ -26,15 +35,27 @@ links:
 - title: 'Perspicacia: «Is-bóset»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Is-b%C3%B3set/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊施波设”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%96%BD%E6%B3%A2%E8%AE%BE/
 - title: 2 Samuel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/2/
   type: bible
+  zh:
+    title: 撒母耳记下 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/2/
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: 撒母耳记下 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/3/
 - title: 2 Samuel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/4/
   type: bible
+  zh:
+    title: 撒母耳记下 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/4/
 relations:
 - type: kin
   person: saul
@@ -50,6 +71,8 @@ relations:
   reason: 2Sa 2:8, 10, 12 lo llaman hijo de Saúl.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下2:8、10、12称他为扫罗的儿子。
 - type: lived_in
   place: mahanaim
   inferred: false
@@ -61,6 +84,8 @@ relations:
     su reino.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下2:8、12：押尼珥把他带到玛哈念，他的仆人从那里出发。《洞悉圣经》“玛哈念”称那里是他王国的首都。
 - type: holds_office
   place: israel
   office: king
@@ -72,6 +97,8 @@ relations:
     type: narrative
     chronology: tnm
     text: 'c. 1078-1075 a.e.c. (tiempo narrativo: dos años de reinado)'
+    zh:
+      text: 约公元前1078-1075年（叙事时间：统治两年）
   inferred: false
   sources:
   - 2-samuel-2
@@ -82,6 +109,8 @@ relations:
     3, cree que empezó poco después de morir Saúl (1078), y «David», párr. 20, lo hace morir hacia 1075.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下2:9、10：他作以色列王，统治除犹大以外的所有支派，为期两年。《洞悉圣经》“伊施波设”第3段认为，他在扫罗死后不久（公元前1078年）开始作王；“大卫”第20段说他约在公元前1075年死去。
 - type: succeeds
   person: saul
   office: king
@@ -93,6 +122,8 @@ relations:
     rey.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“伊施波设”第1段称他为扫罗在王位上的继承人；撒下2:8-10：父亲死后，押尼珥立他作王。
 - type: kin
   person: abner
   word: great_uncle
@@ -105,6 +136,8 @@ relations:
     al contar la disputa por Rizpá (2Sa 3:6-11).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“押尼珥”说他是基士的兄弟，基士是伊施波设的祖父（代上8:33；9:39）；“伊施波设”在讲利斯巴之争时称他为亲属（撒下3:6-11）。
 - type: died_in
   place: mahanaim
   inferred: true
@@ -114,5 +147,14 @@ relations:
   reason: 2Sa 4:5-7 lo matan en su casa; Perspicacia «Mahanaim» cree que fue en esa ciudad, su capital.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下4:5-7：他在家里被杀；《洞悉圣经》“玛哈念”认为那就是那个城市，是他的首都。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 伊施波设
+  reason: 《洞悉圣经》“伊施波设”第1、3、4段；撒下2:8-10；4:5-7。
+  summary: 扫罗的儿子。父亲死后，押尼珥把他带到玛哈念，立他作王，统治除犹大以外的所有支派。他四十岁登基，统治两年；最后被自己的两位军长暗杀。
+  checked_on: '2026-11-27'
+  status: pending

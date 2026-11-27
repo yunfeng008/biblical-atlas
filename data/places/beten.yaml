@@ -3,9 +3,14 @@ id: beten
 name: Beten
 names:
 - name: Beten
+  zh:
+    name: 伯顿
 - name: Khirbet Ibtin
   modern: true
   note: Sitio con el que se suele identificar la ciudad, según Perspicacia «Beten».
+  zh:
+    name: 伊卜廷废墟
+    note: 《洞悉圣经》“比坦”说人们通常把这座城定在这里。
 type: city
 lat: 32.764076
 lon: 35.10658
@@ -24,8 +29,22 @@ links:
 - title: 'Perspicacia: «Beten»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beten/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比坦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%9D%A6/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 伯顿
+  summary: 亚设边界上的一座城，只有书19:25提到它。通常把它定在伊卜廷废墟，在亚柯平原的最南端。
+  reason: 《洞悉圣经》“比坦”；书19:25。OpenBible：只取这个点。
+  coord_note: OpenBible 在伊卜廷废墟的点。
+  checked_on: '2026-11-25'
+  status: pending

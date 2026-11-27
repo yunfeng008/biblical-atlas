@@ -3,6 +3,8 @@ id: ido-hombre-de-visiones
 name: Idó
 names:
 - name: Idó
+  zh:
+    name: 易多
 perspicacia: 1200002135#3
 disambiguation: Idó el hombre de visiones de los días de Salomón, Rehoboam y Abías (Perspicacia «Idó», núm. 3); no el padre
   de Ahinadab, ni el abuelo del profeta Zacarías, ni los Idó de 1 Crónicas.
@@ -25,6 +27,9 @@ links:
 - title: 'Perspicacia: «Idó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Id%C3%B3/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊多”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%A4%9A/
 checked_on: '2026-10-14'
 status: verified
 relations:
@@ -37,3 +42,13 @@ relations:
   reason: 2Cr 13:22 lo llama el profeta Idó; Perspicacia «Idó», núm. 3, hombre de visiones.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下13:22称他为先知易多；《洞悉圣经》“易多”第3条称他为先见。
+
+zh:
+  disambiguation: 所罗门、罗波安和亚比雅时代的先见易多（《洞悉圣经》“易多”第3条）；不是亚希拿达的父亲，也不是先知撒迦利亚的祖父，也不是历代志里的易多。
+  name: 易多
+  reason: 《洞悉圣经》“易多”第3条；代下9:29；12:15；13:22。
+  summary: 先见。历代志从他的著作中取材，记载所罗门、罗波安和亚比雅的统治；他的异象中有一些是关于尼八的儿子耶罗波安的。
+  checked_on: '2026-11-27'
+  status: pending

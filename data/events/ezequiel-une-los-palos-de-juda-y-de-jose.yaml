@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 607 y 593 a.e.c. (tiempo narrativo: tras la noticia de la caída de Jerusalén y antes de la visión del templo)'
+  zh:
+    text: 公元前607–593年（叙事时间：耶路撒冷陷落的消息传来之后，圣殿异象之前）
 narrative_order:
   series: ezequiel
   order: 237015
@@ -37,8 +39,21 @@ links:
 - title: Ezequiel 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/37/
   type: bible
+  zh:
+    title: 以西结书 37（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/37/
 - title: 'Perspicacia: «Ezequiel, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以西结书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: 以西结把犹大和约瑟的杖接在一起
+  summary: 在被掳的人面前，以西结在一根杖上写“为犹大”，在另一根杖上写“为约瑟”，把两根杖接在手中：耶和华要使两个王国成为一个国家，由一位王、他的仆人大卫统治。
+  reason: 在耶路撒冷陷落的消息（公元前607年）和圣殿异象（公元前593年）之间：《圣经全部是受上帝感示的，都是有益的》第26卷第24和27段。这是在被掳的人面前做的动作（《纯洁崇拜》第12章）；地点是根据《洞悉圣经》“以西结”推定的，和其他动作一样。
+  checked_on: '2026-11-25'
+  status: pending

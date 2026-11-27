@@ -3,8 +3,13 @@ id: azricam-hijo-de-azel
 name: Azricam
 names:
 - name: Azricam
+  zh:
+    name: 亚斯利甘
 - name: Azriqam
   note: Grafía de Perspicacia.
+  zh:
+    name: 亚斯利甘
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200000501#1
 disambiguation: Azricam hijo de Azel; no los otros Azricam que numera Perspicacia.
 summary: Benjamita, uno de los seis hijos de Azel, de la línea del rey Saúl por Jonatán.
@@ -17,6 +22,9 @@ links:
 - title: 'Perspicacia: «Azriqam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azriqam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚斯利甘”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E5%88%A9%E7%94%98/
 relations:
 - type: kin
   person: azel
@@ -28,9 +36,19 @@ relations:
   reason: 1Cr 8:38 lo cuenta entre los hijos de Azel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:38把他算在亚色的儿子当中。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - azricam-hijo-de-hasabias
 - azricam-hijo-de-nearias
 - azricam-jefe-del-palacio
+
+zh:
+  disambiguation: 亚色的儿子亚斯利甘；不是《洞悉圣经》编号的其他亚斯利甘。
+  name: 亚斯利甘
+  reason: 《洞悉圣经》“亚斯利甘”第1条；代上8:33—38。
+  summary: 便雅悯人，亚色的六个儿子之一，扫罗王经约拿单一系的后代。
+  checked_on: '2026-11-27'
+  status: pending

@@ -253,7 +253,7 @@ BE.parametros.push({
     chapter or its book. */
 BE.selDePasaje = () => (opens().length ? BE.parseSel(opens()[0]) : null);
 
-const label = (sel) => GROUPS.find(([k]) => k === kind(sel))?.[1] || '';
+const label = (sel) => { const l = GROUPS.find(([k]) => k === kind(sel))?.[1]; return l ? BE.t(l) : ''; };
 function dateOf(sel) {
   const s = BE.parseSel(sel);
   const t = BE.fechaSel?.(s);
@@ -266,30 +266,30 @@ function listHtml() {
   const a = active, cur = BE.selTexto(E.sel), n = a.found.length;
   const rows = a.found.map((s) => {
     const meta = esc([label(s), dateOf(s)].filter(Boolean).join(' · '));
-    if (s === cur) return `<div class="be-row fila-actual" aria-current="true"><span><span class="be-row__title">${esc(BE.nombreSel(BE.parseSel(s)))}</span><span class="be-row__meta">${meta} · abierto</span></span></div>`;
+    if (s === cur) return `<div class="be-row fila-actual" aria-current="true"><span><span class="be-row__title">${esc(BE.nombreSel(BE.parseSel(s)))}</span><span class="be-row__meta">${meta}${BE.t(' · abierto')}</span></span></div>`;
     return BE.botonSel(s, BE.nombreSel(BE.parseSel(s)), meta);
   });
-  const read = `<a class="be-wol" href="${BE.urlCita(cita(a.stretch))}" ${BE.EXTERNO}>Leer ${esc(a.readable)} en jw.org</a>`;
-  return `<section class="be-card pasaje-enlace" aria-label="${esc(`Lo que cita ${a.readable}`)}"><div class="be-card__pad">
-    <div class="be-card__eyebrow">Enlace al pasaje · ${esc(a.readable)}</div>
-    <p class="be-card__body">${n === 1 ? 'Lo cita esta ficha del atlas.' : `Lo citan ${n} fichas del atlas. Se abre la primera.`}</p>
+  const read = `<a class="be-wol" href="${BE.urlCita(cita(a.stretch))}" ${BE.EXTERNO}>${BE.t('Leer {cita} en jw.org', { cita: esc(a.readable) })}</a>`;
+  return `<section class="be-card pasaje-enlace" aria-label="${esc(BE.t('Lo que cita {readable}', { readable: a.readable }))}"><div class="be-card__pad">
+    <div class="be-card__eyebrow">${BE.t('Enlace al pasaje · {readable}', { readable: esc(a.readable) })}</div>
+    <p class="be-card__body">${n === 1 ? BE.t('Lo cita esta ficha del atlas.') : BE.t('Lo citan {n} fichas del atlas. Se abre la primera.', { n })}</p>
     ${n > 1 ? `<div class="be-list">${rows.slice(0, SHOWN).join('')}</div>` : ''}
-    ${n > SHOWN ? `<details class="pasaje-enlace__mas"${a.found.indexOf(cur) >= SHOWN ? " open" : ""}><summary>Ver las otras ${n - SHOWN}</summary><div class="be-list">${rows.slice(SHOWN).join('')}</div></details>` : ''}
+    ${n > SHOWN ? `<details class="pasaje-enlace__mas"${a.found.indexOf(cur) >= SHOWN ? " open" : ""}><summary>${BE.t('Ver las otras {n}', { n: n - SHOWN })}</summary><div class="be-list">${rows.slice(SHOWN).join('')}</div></details>` : ''}
   </div><div class="be-card__foot"><span class="be-spacer"></span>${read}</div></section>`;
 }
 /** The notice of a link that opens nothing: a book it does not know, a chapter or a verse its book lacks, two stretches. */
 function noticeHtml() {
   const a = active;
-  const what = a.error === 'book' ? `No reconozco «${esc(a.text)}» como pasaje de la Biblia.`
-    : a.error === 'stretches' ? `«${esc(a.text)}» junta tramos separados, y un enlace lleva uno solo.`
-      : a.error === 'chapter' ? `«${esc(a.text)}» nombra ${esc(a.book.nombre)}, pero le falta el capítulo.`
-      : `${esc(a.book?.nombre || 'Ese libro')} no tiene ese capítulo o ese versículo: «${esc(a.text)}».`;
+  const what = a.error === 'book' ? BE.t('No reconozco «{text}» como pasaje de la Biblia.', { text: esc(a.text) })
+    : a.error === 'stretches' ? BE.t('«{text}» junta tramos separados, y un enlace lleva uno solo.', { text: esc(a.text) })
+      : a.error === 'chapter' ? BE.t('«{text}» nombra {book}, pero le falta el capítulo.', { text: esc(a.text), book: esc(a.book.nombre) })
+      : BE.t('{book} no tiene ese capítulo o ese versículo: «{text}».', { book: esc(a.book?.nombre || BE.t('Ese libro')), text: esc(a.text) });
   return `<section class="be-card pasaje-enlace" role="status"><div class="be-card__pad">
-    <div class="be-card__eyebrow">Enlace al pasaje</div><p class="be-card__body">${what} Se escribe el libro y el capítulo, con el versículo si hace falta: <code>#p=Hch16:1</code> o <code>#p=Génesis12</code>.</p>
-  </div><div class="be-card__foot"><span class="be-spacer"></span><button type="button" class="be-btn be-btn--sm" data-pasaje-cerrar>Cerrar</button></div></section>`;
+    <div class="be-card__eyebrow">${BE.t('Enlace al pasaje')}</div><p class="be-card__body">${what} ${BE.t('Se escribe el libro y el capítulo, con el versículo si hace falta:')} <code>#p=Hch16:1</code> o <code>#p=Génesis12</code>.</p>
+  </div><div class="be-card__foot"><span class="be-spacer"></span><button type="button" class="be-btn be-btn--sm" data-pasaje-cerrar>${BE.t('Cerrar')}</button></div></section>`;
 }
 /** The line a chapter card opened by a passage that nothing cites carries: says so and links the passage on jw.org. */
-const noneHtml = (a) => `<p class="be-card__body pasaje-enlace" role="status">Ningún suceso, parada, carta ni viaje del atlas cita todavía <a href="${BE.urlCita(cita(a.stretch))}" ${BE.EXTERNO}>${esc(a.readable)}</a>.</p>`;
+const noneHtml = (a) => `<p class="be-card__body pasaje-enlace" role="status">${BE.t('Ningún suceso, parada, carta ni viaje del atlas cita todavía {readable}.', { readable: `<a href="${BE.urlCita(cita(a.stretch))}" ${BE.EXTERNO}>${esc(a.readable)}</a>` })}</p>`;
 /** A stretch in the shape BE.urlCita reads. */
 const cita = (r) => ({ libro: r.book, cap: r.c1, capFin: r.c2, verso: r.verses ? r.v1 : null, versoFin: r.verses ? r.v2 : null });
 
@@ -339,7 +339,7 @@ function shareButton() {
   if (!row || row.querySelector('[data-enlace-pasaje]') || !E.sel) return;
   const l = linkFor(E.sel);
   if (!l) return;
-  row.insertAdjacentHTML('beforeend', `<button type="button" class="be-btn be-btn--sm be-btn--ghost" data-enlace-pasaje title="${esc(`Copia el enlace que abre ${l.text} en el atlas`)}">Enlace al pasaje</button>`);
+  row.insertAdjacentHTML('beforeend', `<button type="button" class="be-btn be-btn--sm be-btn--ghost" data-enlace-pasaje title="${esc(BE.t('Copia el enlace que abre {text} en el atlas', { text: l.text }))}">${BE.t('Enlace al pasaje')}</button>`);
 }
 BE.pintores.push(shareButton);
 
@@ -348,8 +348,8 @@ document.addEventListener('click', async (e) => {
   if (!e.target.closest('[data-enlace-pasaje]')) return;
   const l = linkFor(E.sel);
   if (!l) return;
-  try { await navigator.clipboard.writeText(l.url); BE.avisar(`Enlace al pasaje copiado: abre ${l.text} en el atlas.`); }
-  catch { window.prompt('Copia el enlace al pasaje:', l.url); }
+  try { await navigator.clipboard.writeText(l.url); BE.avisar(BE.t('Enlace al pasaje copiado: abre {text} en el atlas.', { text: l.text })); }
+  catch { window.prompt(BE.t('Copia el enlace al pasaje:'), l.url); }
 });
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && active && !E.sel) { active = null; BE.guardarHash(); BE.programar(); }

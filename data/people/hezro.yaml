@@ -3,6 +3,8 @@ id: hezro
 name: Hezró
 names:
 - name: Hezró
+  zh:
+    name: 希斯罗
 perspicacia: '1200002014'
 summary: Carmelita, uno de los treinta guerreros de David.
 reason: Perspicacia «Hezró» y «Carmelita»; 2Sa 23:35.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Hezró»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hezr%C3%B3/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希斯罗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E6%96%AF%E7%BD%97/
 relations:
 - type: lived_in
   place: carmelo-de-juda
@@ -27,6 +32,8 @@ relations:
   reason: '2Sa 23:35: Hezró el carmelita; Perspicacia «Carmelita» remite a Carmelo, la ciudad de Judá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:35：迦密人希斯罗；《洞悉圣经》“迦密人”指向犹大的迦密城。
 - type: tie
   person: david
   word: master
@@ -37,5 +44,14 @@ relations:
   reason: '2Sa 23:35: uno de los treinta guerreros de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:35：大卫三十勇士之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 希斯罗
+  reason: 《洞悉圣经》“希斯罗”和“迦密人”；撒下23:35。
+  summary: 迦密人，是大卫三十勇士之一。
+  checked_on: '2026-11-27'
+  status: pending

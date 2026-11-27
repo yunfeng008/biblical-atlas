@@ -4,6 +4,9 @@ name: Atarot
 names:
 - name: Atarot
   note: 'Perspicacia «Atarot», núm. 3: otra que la de Gad y que la del límite sur de Efraín.'
+  zh:
+    name: '亚他绿'
+    note: '《洞悉圣经》“亚他绿”第3条：另一个不同于迦得的和以法莲南部边界的。'
 type: city
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
   note: 'Centro calculado por nosotros: punto medio entre Janóah (32,158 N; 35,361 E) y Naará (31,893 N; 35,425 E) de OpenBible.
     El radio de 15 km también es nuestro.'
   coord_source: calculation
+  zh:
+    name: '以法莲东北边界，雅挪与拿拉之间'
+    reason: '经文将其置于雅挪与拿拉之间；《洞悉圣经》只说它在以法莲东北边界。'
+    note: '中心由我们计算：OpenBible雅挪（北纬32.158；东经35.361）与拿拉（北纬31.893；东经35.425）之间的中点。15公里半径也是我们设定。'
 not_claimed:
 - 'No damos su sitio: la zona solo recoge el tramo de frontera entre Janóah y Naará.'
 summary: Ciudad del límite noreste de Efraín, en el tramo de frontera que iba de Janóah hacia Naará y Jericó. No se sabe dónde
@@ -41,8 +48,22 @@ links:
 - title: 'Perspicacia: «Atarot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atarot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚他绿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A1%94%E7%BD%97/'
 - title: Josué 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/16/
   type: bible
+  zh:
+    title: '约书亚记 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/16/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚他绿'
+  summary: '以法莲东北边界上的一座城，位于从雅挪往拿拉和耶利哥的边界段上。地点不详。'
+  reason: '《洞悉圣经》“亚他绿”第3条；书16:7。OpenBible将其等同于书16:2的亚他绿，而《洞悉圣经》将二者分开；因此我们给出一个区域。'
+  not_claimed:
+  - '未给出其地点：该区域仅涵盖雅挪与拿拉之间的边界段。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -4,6 +4,9 @@ name: Helbá
 names:
 - name: Helbá
   note: Algunos la creen la misma que Ahlab, según Perspicacia; va en ficha aparte porque no lo afirma.
+  zh:
+    name: '赫巴'
+    note: '有人认为它就是亚拉，见《洞悉圣经》；因为没有定论，另立条目。'
 type: city
 lat: 33.317804
 lon: 35.243368
@@ -23,8 +26,21 @@ links:
 - title: 'Perspicacia: «Helbá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Helb%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“赫巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B5%AB%E5%B7%B4/'
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: '士师记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '赫巴'
+  summary: '亚设境内的一座城，那个支派没有把迦南人从那里赶出去。有人把它放在推罗附近，认为它就是亚拉，但不能确定它的位置。'
+  reason: '《洞悉圣经》“赫巴”；士1:31、32。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 在马哈利卜废丘的点，在推罗东北约6公里，就是《洞悉圣经》说有人建议的地方。也是亚拉的那个点。'
+  checked_on: '2026-11-25'
+  status: pending

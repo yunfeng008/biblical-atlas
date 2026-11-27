@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 624-582 a.e.c.
+  zh:
+    text: '公元前624–582年'
 places:
 - babilonia
 summary: Cuarenta y tres años de reinado, siete de ellos con el rey sin juicio; en su año 19 cayó Jerusalén.
@@ -25,5 +27,14 @@ history:
 - date: '2026-10-14'
   change: Perspicacia «Nabucodonosor», párr. 1, incluye en los 43 años los siete de locura de Da 4.
   source: it-nabucodonosor
+  zh:
+    change: '《洞悉圣经》“尼布甲尼撒”条第1段把但4章的七年疯狂也算进43年里。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '尼布甲尼撒二世在巴比伦作王'
+  summary: '作王四十三年，其中七年王失去理智；他作王第19年，耶路撒冷陷落。'
+  reason: '《洞悉圣经》“尼布甲尼撒”条（第1段）给他43年，从公元前624年到公元前582年；登基之年在公元前625年（研究3）。'
+  search: '尼布甲尼撒 巴比伦王'
+  checked_on: '2026-11-27'
+  status: pending

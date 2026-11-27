@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+  zh:
+    text: '公元前1107年至公元前1078年之间（叙事时间：大卫逃避扫罗，扫罗死于1078年）'
 narrative_order:
   series: 1-samuel
   order: 20035
@@ -32,5 +34,15 @@ links:
 - title: 1 Samuel 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/20/
   type: bible
+  zh:
+    title: '撒母耳记上 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/20/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约拿单用箭通知大卫，两人告别'
+  summary: '约拿单带着一个仆童到田野去，射了一支箭，落在仆童前面，这是叫大卫离开的信号。两人哭着告别，在耶和华面前记念他们所起的誓。'
+  reason: '地点没有名字。时间：大卫逃亡期间（《洞悉圣经》“大卫”，“逃亡者”一节），在大卫出生于1107年（研究3）之后、扫罗和约拿单死于1078年（《洞悉圣经》“约拿单”第2条）之前。'
+  checked_on: '2026-11-25'
+  status: pending

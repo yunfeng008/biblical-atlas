@@ -3,6 +3,8 @@ id: sobab-hijo-de-caleb
 name: Sobab
 names:
 - name: Sobab
+  zh:
+    name: 朔罢
 perspicacia: 1200004074#1
 summary: Judaíta, segundo de los hijos de Caleb que nombra 1 Crónicas 2:18. Su padre era hermano de Jerahmeel.
 reason: Perspicacia «Sobab», núm. 1; 1Cr 2:18.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Sobab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sobab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“朔罢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%94%E7%BD%A2/
 relations:
 - type: kin
   person: caleb-hijo-de-hezron
@@ -23,6 +28,8 @@ relations:
   reason: 1Cr 2:18 lo cuenta entre los hijos que tuvo Caleb.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:18把他列在迦勒的儿子们当中。
 - type: kin
   person: ardon
   word: brother
@@ -32,8 +39,18 @@ relations:
   reason: '1Cr 2:18: Jéser, Sobab y Ardón, hijos de Caleb.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:18：耶设、朔罢和押顿是迦勒的儿子。
 disambiguation: Sobab hijo de Caleb, de Judá; no Sobab hijo de David, nacido en Jerusalén.
 distinct_from:
 - sobab-hijo-de-david
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 迦勒的儿子朔罢，属犹大，不是大卫的儿子朔罢（生在耶路撒冷）。
+  name: 朔罢
+  reason: 《洞悉圣经》“朔罢”第1条；代上2:18。
+  summary: 犹大人，代上2:18提到的迦勒的儿子中排第二。他的父亲是耶拉篾的兄弟。
+  checked_on: '2026-11-27'
+  status: pending

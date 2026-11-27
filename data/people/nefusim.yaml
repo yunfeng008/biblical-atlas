@@ -3,7 +3,11 @@ id: nefusim
 name: Nefusim
 names:
 - name: Nefusim
+  zh:
+    name: 尼孚新
 - name: Nefusesim
+  zh:
+    name: 尼孚先
 perspicacia: '1200003225'
 summary: Sus descendientes, siervos del templo o netineos, se cuentan entre los que volvieron de Babilonia en 537 a.e.c. Perspicacia
   ve posible que fuera ismaelita.
@@ -16,5 +20,15 @@ links:
 - title: 'Perspicacia: «Nefusesim, Nefusim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nefusesim-Nefusim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼普辛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E6%99%AE%E8%BE%9B/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 尼孚新
+  reason: 《洞悉圣经》“尼孚新、尼孚先”；拉2:50。
+  summary: 他的后代是圣殿仆役或尼提宁，算在公元前537年从巴比伦回来的人中。《洞悉圣经》认为他可能是以实玛利人。
+  checked_on: '2026-11-27'
+  status: pending

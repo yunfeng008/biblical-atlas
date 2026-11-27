@@ -3,6 +3,8 @@ id: micneya
 name: Micneyá
 names:
 - name: Micneyá
+  zh:
+    name: 米基尼雅
 perspicacia: '1200003049'
 summary: Levita que tocó el arpa en la procesión que subió el Arca a Jerusalén.
 reason: Perspicacia «Miqneyá», que la TNM escribe Micneyá; 1Cr 15:18, 21.
@@ -13,5 +15,15 @@ links:
 - title: 'Perspicacia: «Miqneyá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Miqney%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“弥克尼雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BC%A5%E5%85%8B%E5%B0%BC%E9%9B%85/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 米基尼雅
+  reason: 《洞悉圣经》“米基尼雅”，新世界译本作“米基尼雅”；代上15:18、21。
+  summary: 利未人，在抬约柜上耶路撒冷的队伍中弹竖琴。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: debir-de-acor
 name: Debir
 names:
 - name: Debir
+  zh:
+    name: 底璧
 type: region
 lat: 31.811544
 lon: 35.348784
@@ -22,5 +24,16 @@ links:
 - title: 'Perspicacia: «Debir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Debir/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底比尔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E6%AF%94%E5%B0%94/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 底璧
+  summary: 犹大在亚割谷北边的边界点。不知道它的地点；它的名字可能还留在托格雷特埃德卜尔，在耶利哥西南，还有底璧干河。
+  reason: 《洞悉圣经》“底比尔”第3条；书15:7。不是底璧城，也不是迦得的底璧。OpenBible：只取这个点。
+  coord_note: 托格雷特埃德卜尔，OpenBible 的第二个定点：就是《洞悉圣经》提到的地点。第一个是哈特鲁尔客栈。
+  checked_on: '2026-11-25'
+  status: pending

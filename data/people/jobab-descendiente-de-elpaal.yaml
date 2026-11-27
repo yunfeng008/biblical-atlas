@@ -3,6 +3,8 @@ id: jobab-descendiente-de-elpaal
 name: Jobab
 names:
 - name: Jobab
+  zh:
+    name: 约巴
 perspicacia: 1200002477#5
 disambiguation: Jobab de la casa de Elpaal; no Jobab hijo de Saharaim y Hodes, el rey de Edom, el rey de Madón ni el hijo
   de Joctán.
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Jobab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jobab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%B7%B4/
 relations:
 - type: kin
   person: elpaal
@@ -31,6 +36,8 @@ relations:
   reason: 1Cr 8:18 lo pone entre los hijos de Elpaal; Perspicacia «Jobab» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:18把他列在以利巴力的儿子当中；《洞悉圣经》“约巴”没有说明他是儿子还是后代。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -39,5 +46,15 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：名单里的父家首领住在耶路撒冷。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 约巴
+  disambiguation: 以利巴力家的约巴；不是沙哈连和赫得的儿子约巴，也不是以东王、玛顿王和约坍的儿子。
+  summary: 以利巴力家的便雅悯人，沙哈连的后代，耶路撒冷的家族首领。
+  reason: 《洞悉圣经》“约巴”第5条；代上8:18、28。
+  checked_on: '2026-11-27'
+  status: pending

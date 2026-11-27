@@ -3,6 +3,8 @@ id: vasti
 name: Vasti
 names:
 - name: Vasti
+  zh:
+    name: 瓦实提
 perspicacia: '1200004546'
 summary: Reina consorte de Asuero. En el tercer año del rey se negó a presentarse ante sus invitados en un banquete de Susa,
   y el rey, aconsejado por Memucán, la apartó como reina.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Vasti»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Vasti/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“瓦实提”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%93%A6%E5%AE%9E%E6%8F%90/
 relations:
 - type: holds_office
   office: queen
@@ -25,6 +30,8 @@ relations:
   reason: 'Est 1:9, 11, 12: el texto la llama la reina Vasti; Perspicacia «Vasti» la hace reina consorte de Asuero.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:9、11、12：经文称她为瓦实提王后；《洞悉圣经》“瓦实提”说她是亚哈随鲁的王后。
 - type: lived_in
   place: susa
   inferred: true
@@ -34,5 +41,14 @@ relations:
   reason: 'Est 1:2, 9: dio su banquete para las mujeres en la casa real de Asuero, que reinaba en el castillo de Susa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:2、9：她在亚哈随鲁的王宫为妇女设宴，亚哈随鲁在书珊城作王。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 瓦实提
+  reason: 《洞悉圣经》“瓦实提”；斯1:9-22；2:1、4、17。
+  summary: 亚哈随鲁的王后。在王统治的第三年，她拒绝在书珊的宴会上到宾客面前，王听了米母干的建议，把她废为王后。
+  checked_on: '2026-11-27'
+  status: pending

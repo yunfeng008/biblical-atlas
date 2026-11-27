@@ -3,6 +3,8 @@ id: noadias-profetisa
 name: Noadías
 names:
 - name: Noadías
+  zh:
+    name: 挪亚底
 perspicacia: 1200003265#2
 summary: Profetisa que en 455 a.e.c., con otros profetas, intentó una y otra vez asustar a Nehemías para frenar la reconstrucción
   del muro de Jerusalén.
@@ -14,8 +16,19 @@ links:
 - title: 'Perspicacia: «Noadías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Noad%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“挪第雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8C%AA%E7%AC%AC%E9%9B%85/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - noadias-hijo-de-binui
 disambiguation: 'Noadías núm. 2 de Perspicacia: la profetisa que intimidó a Nehemías (Ne 6:14), no el levita hijo de Binuí.'
+
+zh:
+  disambiguation: 《洞悉圣经》“挪亚底”第2条：恐吓尼希米的女先知（尼6:14），不是比努伊的儿子、利未人挪亚底。
+  name: 挪亚底
+  reason: 《洞悉圣经》“挪亚底”第2条；尼6:14。
+  summary: 女先知，公元前455年和别的先知一次又一次设法吓唬尼希米，要拦阻耶路撒冷城墙的重建。
+  checked_on: '2026-11-27'
+  status: pending

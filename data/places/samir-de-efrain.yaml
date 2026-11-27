@@ -3,6 +3,8 @@ id: samir-de-efrain
 name: Samir
 names:
 - name: Samir
+  zh:
+    name: '沙密'
 type: city
 lat: 32.276111
 lon: 35.195
@@ -21,8 +23,21 @@ links:
 - title: 'Perspicacia: «Samir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samir/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙密”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E5%AF%86/'
 - title: Jueces 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/10/
   type: bible
+  zh:
+    title: '士师记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/10/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '沙密'
+  summary: '以法莲山区的一个村庄，士师陀拉住在这里，也葬在这里。这与犹大的沙密不同。'
+  reason: '《洞悉圣经》“沙密”，第3条；士10:1、2。OpenBible坐标：仅取该点。'
+  coord_note: '《洞悉圣经》说，它可能在后来撒马利亚建立之处或附近；该点是OpenBible中这一认定所对应的点。'
+  checked_on: '2026-11-27'
+  status: pending

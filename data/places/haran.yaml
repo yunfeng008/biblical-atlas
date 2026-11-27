@@ -3,11 +3,19 @@ id: haran
 name: Harán
 names:
 - name: Harán
+  zh:
+    name: '哈兰'
 - name: Harranu
   note: Forma de las fuentes asirias.
+  zh:
+    name: '哈拉努'
+    note: '亚述文献里的形式。'
 - name: Harrán
   modern: true
   note: Pueblo actual del este de Turquía que, según Perspicacia, perpetúa el nombre de la ciudad antigua.
+  zh:
+    name: '哈兰'
+    note: '土耳其东部今天的村子，见《洞悉圣经》，它保留了古城的名字。'
 type: city
 lat: 36.864444
 lon: 39.032778
@@ -32,8 +40,20 @@ links:
 - title: 'Perspicacia: «Harán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Har%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈兰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%85%B0/'
 - title: Génesis 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/11/
   type: bible
+  zh:
+    title: '创世记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/11/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '哈兰'
+  summary: '美索不达米亚北部的一座城，亚伯兰住在那里，他拉死在那里；雅各在它附近找妻子。这个名字也指那个地区，今天土耳其东部的一个村子还保留着它。'
+  reason: '《洞悉圣经》“哈兰”（第6、7、9段）和《守望台》“哈兰：古代繁忙的活动中心”（第2-4段）。有人认为古城在稍北一点。OpenBible：只有一个点。'
+  checked_on: '2026-11-25'
+  status: pending

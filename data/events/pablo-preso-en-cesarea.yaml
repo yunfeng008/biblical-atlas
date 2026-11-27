@@ -33,8 +33,20 @@ history:
 - date: '2026-09-29'
   change: Los vv. 23-34 son el viaje (traslado-a-cesarea); la custodia empieza en el palacio de Herodes (v. 35).
   source: hch-23
+  zh:
+    change: '第23-34节是旅程（traslado-a-cesarea）；拘禁从希律的衙门开始（第35节）。'
 - date: '2026-09-29'
   change: Va después del traslado, que ahora ocupa el 2323.
   source: hch-23
+  zh:
+    change: '排在转送之后，转送现在占2323号。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗被囚在该撒利亚'
+  summary: '保罗在耶路撒冷被捕后，在该撒利亚被拘禁了两年，直到非斯都接替腓力斯做总督。'
+  reason: '研究3（第27段）讲到在该撒利亚拘禁两年，非斯都于58年到任。'
+  search: '保罗 拘禁 该撒利亚'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: uzi-hijo-de-micri
 name: Uzí
 names:
 - name: Uzí
+  zh:
+    name: 乌西
 perspicacia: 1200004533#4
 summary: Benjamita, hijo de Micrí. Su hijo Elá, o un descendiente suyo según Perspicacia, vivió en Jerusalén tras el destierro.
 reason: Perspicacia «Uzí», núm. 4; 1Cr 9:8.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Uzí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%A5%BF/
 relations:
 - type: kin
   person: micri
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 9:8: Uzí, hijo de Micrí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:8：米基利的儿子乌西。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -33,3 +40,11 @@ distinct_from:
 - uzi-de-la-casa-de-jedaya
 - uzi-sacerdote-de-la-inauguracion
 disambiguation: 'Uzí núm. 4 de Perspicacia: benjamita, hijo de Micrí. No los demás Uzí que numera Perspicacia.'
+
+zh:
+  disambiguation: 《洞悉圣经》第4条的乌西：便雅悯人，米基利的儿子。不是《洞悉圣经》列出的其他乌西。
+  name: 乌西
+  reason: 《洞悉圣经》“乌西”第4条；代上9:8。
+  summary: 便雅悯人，米基利的儿子。他的儿子以拉（按《洞悉圣经》的说法，也可能是他的一个后代）在被掳归回后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

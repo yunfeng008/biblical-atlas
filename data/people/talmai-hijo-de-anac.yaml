@@ -3,8 +3,13 @@ id: talmai-hijo-de-anac
 name: Talmái
 names:
 - name: Talmái
+  zh:
+    name: 他买
 - name: Talmai
   note: Grafía de Perspicacia.
+  zh:
+    name: 他买
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200004311#1
 date:
   from: -1511
@@ -14,6 +19,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1512 y c. 1450 a.e.c. (tiempo narrativo: de la visita de los espías a la toma de Hebrón por Caleb)'
+  zh:
+    text: 公元前1512年至约公元前1450年间（叙事时间：从探子探访到迦勒攻取希伯仑）
 disambiguation: Talmái el anaquita de Hebrón; no Talmái, rey de Guesur y abuelo de Absalón.
 summary: Anaquita de Hebrón, hermano de Ahimán y Sesái. Los espías lo encontraron en la ciudad, que Caleb conquistaría después.
 reason: 'Perspicacia «Talmai», núm. 1, y «Ahimán», núm. 1; Nú 13:22; Jos 15:14. Fecha: los espías lo ven en 1512 a.e.c. y Caleb
@@ -31,6 +38,9 @@ links:
 - title: 'Perspicacia: «Talmai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Talmai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“达迈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BE%BE%E8%BF%88/
 relations:
 - type: lived_in
   place: hebron
@@ -42,6 +52,8 @@ relations:
   reason: 'Nú 13:22: Talmái vivía en Hebrón cuando llegaron los espías.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民13:22：探子到达时，他买住在希伯仑。
 - type: kin
   person: anac
   word: ancestor
@@ -53,15 +65,29 @@ relations:
   reason: Jos 15:14 lo cuenta entre los tres hijos de Anac; Perspicacia «Anaq» lee el nombre como el de su progenie.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书15:14把他列在亚衲的三个儿子当中；《洞悉圣经》“亚衲”认为这个名字指的是他的后代。
 history:
 - date: '2026-09-29'
   change: 'Jos 15:14 lo muestra expulsado de Hebrón por Caleb, después de 1467 a.e.c.: la fecha pasa de 1512 a un rango hasta
     c. 1450, con Perspicacia «Ahimán», núm. 1.'
   source: josue-15
+  zh:
+    change: 书15:14说迦勒在公元前1467年后把他赶出希伯仑：日期从1512年改为直到约1450年的范围，依据《洞悉圣经》“亚希幔”第1条。
 - date: '2026-09-29'
   change: 'La razón explica el nuevo rango de fechas: de los espías, en 1512 a.e.c., a la toma de Hebrón por Caleb.'
   source: josue-15
+  zh:
+    change: 缘由说明了新的日期范围：从公元前1512年探子探访，到迦勒攻取希伯仑。
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
 - talmai-hijo-de-amihud
+
+zh:
+  disambiguation: 希伯仑的亚衲人他买，不是基述王他买（押沙龙的外祖父）。
+  name: 他买
+  reason: 《洞悉圣经》“他买”第1条和“亚希幔”第1条；民13:22；书15:14。日期：探子在公元前1512年见到他，迦勒在1467年后把他赶出希伯仑（研究3），在约公元前1450年之前（书卷表）。
+  summary: 希伯仑的亚衲人，亚希幔和示筛的兄弟。探子在城里见到了他，后来迦勒攻取了这座城。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: rafu
 name: Rafú
 names:
 - name: Rafú
+  zh:
+    name: '拉孚'
 perspicacia: '1200003650'
 summary: Benjamita, padre de Paltí, el jefe que representó a su tribu entre los doce espías enviados a Canaán.
 reason: Perspicacia «Rafú»; Nú 13:9.
@@ -13,5 +15,14 @@ links:
 - title: 'Perspicacia: «Rafú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Raf%C3%BA/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉孚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E5%AD%9A/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '拉孚'
+  summary: '便雅悯人，帕提的父亲；帕提是奉派去迦南的十二个探子中代表本支派的首领。'
+  reason: '《洞悉圣经》“拉孚”；民13:9。'
+  checked_on: '2026-11-27'
+  status: pending

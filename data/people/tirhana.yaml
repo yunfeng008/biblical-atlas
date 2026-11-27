@@ -3,6 +3,8 @@ id: tirhana
 name: Tirhaná
 names:
 - name: Tirhaná
+  zh:
+    name: 提哈拿
 perspicacia: '1200004423'
 summary: Judaíta, otro de los hijos que Caleb tuvo con Maacá, su concubina.
 reason: Perspicacia «Tirhaná»; 1Cr 2:48.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Tirhaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tirhan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“特哈拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E5%93%88%E6%8B%BF/
 relations:
 - type: kin
   person: caleb-hijo-de-hezron
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:48, 49: Maacá, la concubina de Caleb, lo dio a luz.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:48、49：迦勒的妾玛迦生了他。
 - type: kin
   person: maaca-concubina-de-caleb
   word: mother
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 2:48, 49: Maacá lo dio a luz.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:48、49：玛迦生了他。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 提哈拿
+  reason: 《洞悉圣经》“提哈拿”；代上2:48。
+  summary: 犹大人，迦勒和他的妾玛迦的另一个儿子。
+  checked_on: '2026-11-27'
+  status: pending

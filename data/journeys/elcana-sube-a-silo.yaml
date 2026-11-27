@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1180 a.e.c.
+  zh:
+    text: '约公元前1180年'
 repeats: yearly
 companions:
 - ana-madre-de-samuel
@@ -40,6 +42,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1180 a.e.c.
+    zh:
+      text: '约公元前1180年'
   note: Salida. Ramataim-Zofim, es decir, Ramá, su ciudad.
   reason: '1Sa 1:1, 3 hace a Elcaná de Ramataim-Zofim y dice que subía cada año desde su ciudad. Suceso ancla: ana-hace-un-voto-en-silo
     (c. 1180, tabla de libros).'
@@ -49,6 +53,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发地。拉玛琐非，也就是拉玛，他的家乡。'
+    reason: '撒上1:1、3说以利加拿是拉玛琐非人，每年从他的城上去。锚点事件：“哈拿在示罗求子并许愿”（约公元前1180年，书卷表）。'
 - order: 2
   place: silo
   reference: 1Sa 1:3-18
@@ -60,6 +67,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1180 a.e.c.
+    zh:
+      text: '约公元前1180年'
   note: Ana pide un hijo y promete dárselo a Jehová; Elí la bendice.
   reason: '1Sa 1:3, 9-18 sitúa en Siló el sacrificio anual y la oración de Ana. Suceso ancla: ana-hace-un-voto-en-silo (c.
     1180, tabla de libros).'
@@ -70,6 +79,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '哈拿求一个儿子，许愿把儿子献给耶和华；以利祝福她。'
+    reason: '撒上1:3、9-18说每年的献祭和哈拿的祷告都在示罗。锚点事件：“哈拿在示罗求子并许愿”（约公元前1180年，书卷表）。'
 - order: 3
   place: ramataim-zofim
   reference: 1Sa 1:19, 20
@@ -81,6 +93,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1180 a.e.c.
+    zh:
+      text: '约公元前1180年'
   note: Llegada. Ana concibe y da a luz a Samuel.
   reason: '1Sa 1:19 dice que vuelven a su casa en Ramá. Suceso ancla: nacimiento-de-samuel (c. 1180, tabla de libros).'
   sources:
@@ -89,3 +103,12 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达。哈拿怀孕，生下撒母耳。'
+    reason: '撒上1:19说他们回到拉玛的家里。锚点事件：“撒母耳出生”（约公元前1180年，书卷表）。'
+zh:
+  name: '以利加拿和哈拿上示罗'
+  summary: '以利加拿每年从拉玛上示罗去敬拜，带着他的妻子们。在其中一次行程中，哈拿求一个儿子，并把儿子许给耶和华；回到拉玛后，撒母耳出生。这次行程每年重复。'
+  reason: '撒母耳记上1:1-20给出各站，撒上1:3和7说上示罗是每年的事。书卷表把这段记载定在约公元前1180年，也就是许愿和出生的年份。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: después de 1070 a.e.c.
+  zh:
+    text: '公元前1070年之后'
 narrative_order:
   series: 2-samuel
   order: 6012
@@ -43,8 +45,21 @@ links:
 - title: 'Perspicacia: «Arca del pacto»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arca-del-pacto/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约柜”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%9F%9C/'
 - title: 2 Samuel 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/6/
   type: bible
+  zh:
+    title: '撒母耳记下 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/6/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '大卫把约柜抬到大卫城'
+  summary: '听说耶和华祝福俄别以东，大卫欢喜地把约柜抬上来。他穿着细麻布以弗得跳舞，把约柜放在预备好的帐幕里，献祭，祝福百姓，分发饼和果饼。'
+  reason: '研究3把约柜到达耶路撒冷定在公元前1070年之后（撒下6:15）。《洞悉圣经》“大卫”第23段和“约柜”：这次由利未人抬在肩上。'
+  checked_on: '2026-11-25'
+  status: 'pending'

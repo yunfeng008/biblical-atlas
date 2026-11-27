@@ -3,6 +3,8 @@ id: semaya-de-nehelam
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#13
 disambiguation: El falso profeta de Nehelam desterrado en Babilonia que escribió contra Jeremías; no es el profeta de Rehoboam
   ni el padre del profeta Uriya.
@@ -43,9 +45,15 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 - title: Jeremías 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/29/
   type: bible
+  zh:
+    title: 耶利米书 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/29/
 relations:
 - type: lived_in
   place: babilonia
@@ -57,6 +65,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶29:28、31：他从巴比伦写信给耶路撒冷，向被掳的人说预言。《洞悉圣经》“示玛雅”第13条：他于公元前617年和约雅斤一起被掳。
 - type: tie
   person: jeremias-profeta
   word: enemy
@@ -68,6 +78,8 @@ relations:
     type: narrative
     chronology: tnm
     text: 'entre 617 y 607 a.e.c. (tiempo narrativo: tras la carta de Jeremías a los desterrados y antes de caer Jerusalén)'
+    zh:
+      text: 公元前617到607年之间（叙事时间：耶利米写信给被掳的人之后、耶路撒冷陷落之前）
   inferred: true
   sources:
   - jeremias-29
@@ -76,5 +88,15 @@ relations:
     opositor de Jeremías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶29:24-28：他要求责备耶利米，把耶利米关进枷锁。《洞悉圣经》“示玛雅”第13条称他为耶利米的反对者。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 被掳到巴比伦的尼希兰假先知，写信反对耶利米；不是罗波安时代的先知，也不是先知乌利亚的父亲。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第13条；耶29:24-32。
+  summary: 尼希兰的假先知，和约雅斤一起被带到巴比伦。他写信给西番雅和耶路撒冷的祭司，要求把耶利米关进枷锁；耶和华宣告他和他的后代都看不到回归。
+  checked_on: '2026-11-27'
+  status: pending

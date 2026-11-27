@@ -3,6 +3,8 @@ id: semer-hijo-de-mahli
 name: Sémer
 names:
 - name: Sémer
+  zh:
+    name: 示麦
 perspicacia: 1200004004#2
 disambiguation: Sémer hijo de Mahlí (1Cr 6:46, 47); no es ninguno de los otros Sémer que numera Perspicacia «Sémer».
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Sémer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%A9mer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒默”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E9%BB%98/
 relations:
 - type: kin
   person: mahli-hijo-de-musi
@@ -27,5 +32,15 @@ relations:
   reason: '1Cr 6:46, 47: Sémer, «hijo de Mahlí».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:46、47：示麦，“抹利的儿子”。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 抹利的儿子示麦（代上6:46、47）；不是《洞悉圣经》“示麦”编号的其他示麦。
+  name: 示麦
+  reason: 《洞悉圣经》“示麦”第2条；代上6:46、47。
+  summary: 米拉利族利未人，抹利的儿子，以探的先祖。
+  checked_on: '2026-11-27'
+  status: pending

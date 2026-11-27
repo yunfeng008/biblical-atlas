@@ -3,11 +3,19 @@ id: zoan
 name: Zoan
 names:
 - name: Zoan
+  zh:
+    name: '琐安'
 - name: Tanis
   note: Nombre griego por el que se conoce más la ciudad.
+  zh:
+    name: '他尼斯'
+    note: '这座城更被人知的希腊语名字。'
 - name: San el-Hagar
   modern: true
   note: Pueblo actual junto a las ruinas de Tanis, el nombre griego de Zoan, según Perspicacia «Zoan».
+  zh:
+    name: '桑哈加尔'
+    note: '按《洞悉圣经》“琐安”，他尼斯废墟边今天的村庄，他尼斯是琐安的希腊语名字。'
 type: city
 lat: 30.976944
 lon: 31.88
@@ -32,8 +40,23 @@ links:
 - title: 'Perspicacia: «Zoan»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zoan/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“琐安”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%90%90%E5%AE%89/'
 - title: Salmo 78 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/78/
   type: bible
+  zh:
+    title: '诗篇 78（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/78/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '琐安'
+  summary: '尼罗河三角洲东北的古城，更为人知的名字是他尼斯，比希伯仑晚建七年（民13:22）。以赛亚和以西结还提到它；亚历山大兴起后它衰落了。'
+  reason: '《洞悉圣经》“琐安”第1、2、7、8段；民13:22；诗78:12、43。OpenBible：只取这个点。'
+  not_claimed:
+  - '摩西在琐安见法老：《洞悉圣经》提出了这个想法和怀疑它的理由。'
+  - '“琐安田”（诗78:12、43）是这座城的另一个名字：《洞悉圣经》把它和埃及地并列。'
+  checked_on: '2026-11-25'
+  status: pending

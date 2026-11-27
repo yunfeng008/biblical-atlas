@@ -3,6 +3,8 @@ id: adma
 name: Admá
 names:
 - name: Admá
+  zh:
+    name: '押玛'
 type: city
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   note: 'Centro: punto de OpenBible para el valle de Sidim. Radio nuestro.'
   coord_source: openbible:a41a054
   coord_url: https://www.openbible.info/geo/ancient/a41a054/admah
+  zh:
+    name: '死海南端之下（西订谷）'
+    reason: '《洞悉圣经》说许多学者认为它沉没于盐海之下，靠近南端。'
+    note: '中心：OpenBible西订谷的点。半径为我们所加。'
 - name: Uadis al este y sureste del mar Muerto
   geometry:
     type: zone
@@ -40,6 +46,10 @@ candidates:
   note: 'Centro: punto de Feifa en OpenBible; Perspicacia no nombra ese sitio. Radio nuestro.'
   coord_source: openbible:a41a054
   coord_url: https://www.openbible.info/geo/ancient/a41a054/admah
+  zh:
+    name: '死海以东和东南的干河'
+    reason: '《洞悉圣经》记载一些近代学者在这些干河认定其废墟。'
+    note: '中心：OpenBible费法的点；《洞悉圣经》未提该地。半径为我们所加。'
 summary: Una de las cinco ciudades del Distrito, en el límite del territorio cananeo. Su rey Sinab fue vencido con los de
   Sodoma y Gomorra, y Dios la destruyó junto con ellas.
 reason: Perspicacia «Admá»; Gé 10:19, 14:2 y Dt 29:23.
@@ -53,8 +63,20 @@ links:
 - title: 'Perspicacia: «Admá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adm%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“押玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E7%8E%9B/'
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: '创世记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '押玛'
+  summary: '平原五城之一，位于迦南地边界。其王示纳与所多玛、蛾摩拉的王一同被击败，神将其与它们一同毁灭。'
+  reason: '《洞悉圣经》“押玛”；创10:19、14:2和申29:23。'
+  checked_on: '2026-11-25'
+  status: pending

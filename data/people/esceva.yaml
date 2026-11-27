@@ -3,6 +3,8 @@ id: esceva
 name: Esceva
 names:
 - name: Esceva
+  zh:
+    name: '士基瓦'
 perspicacia: '1200003855'
 not_claimed:
 - 'Que Esceva estuviera en Éfeso: el texto solo sitúa allí a sus siete hijos.'
@@ -18,8 +20,22 @@ links:
 - title: 'Perspicacia: «Esceva»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esceva/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“士基瓦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A3%AB%E5%9F%BA%E7%93%A6/'
 - title: Hechos 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/19/
   type: bible
+  zh:
+    title: '使徒行传 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '士基瓦'
+  summary: '犹太人的大祭司。他的七个儿子是周游的赶鬼者，想在以弗所奉耶稣的名赶鬼，结果被鬼附的人打伤，衣服也被剥光。'
+  reason: '《洞悉圣经》“士基瓦”：除了他，没有别的祭司叫这个名字，除非这是某个希伯来名字对应的拉丁名字。徒19:13-16。'
+  not_claimed:
+  - '士基瓦在以弗所：经文只说他的七个儿子在那里。'
+  checked_on: '2026-11-25'
+  status: pending

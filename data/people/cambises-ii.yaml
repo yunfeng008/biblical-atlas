@@ -3,6 +3,8 @@ id: cambises-ii
 name: Cambises II
 names:
 - name: Cambises
+  zh:
+    name: 冈比西斯
 disambiguation: Hijo de Ciro el Grande; no Cambises I, padre de Ciro.
 date:
   from: -529
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 530-522 a.e.c.
+  zh:
+    text: 公元前530-522年
 summary: Hijo de Ciro, corregente desde 530 a.e.c. y después único rey; conquistó Egipto y murió en 522 al volver. Perspicacia
   ve probable que sea el Asuero de Esd 4:6.
 reason: Perspicacia «Persia, persas» (apartado «Desde la muerte de Ciro…»), «Darío», núm. 1, y «Asuero», núm. 2, que da 529-522
@@ -24,6 +28,9 @@ links:
 - title: 'Perspicacia: «Asuero»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asuero/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚哈随鲁”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88%E9%9A%8F%E9%B2%81/
 not_claimed:
 - 'Que el Asuero de Esd 4:6 sea con seguridad Cambises: Perspicacia dice que pudo serlo.'
 relations:
@@ -37,6 +44,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 《洞悉圣经》“居鲁士”：他任摄政王，父亲死后接续他成为唯一的王。
 - type: kin
   person: ciro
   word: father
@@ -48,5 +57,17 @@ relations:
     La Biblia no lo dice.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“居鲁士”和“波斯、波斯人”：他是居鲁士的儿子，任他的摄政王，父亲死后接续他成为唯一的王。圣经没有这样说。
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  disambiguation: 居鲁士大帝的儿子；不是居鲁士的父亲冈比西斯一世。
+  name: 冈比西斯二世
+  not_claimed:
+  - 拉4:6的亚哈随鲁肯定就是冈比西斯：《洞悉圣经》说他可能是。
+  reason: 《洞悉圣经》“波斯、波斯人”（“自居鲁士死后……”一节）、“大流士”第1条和“亚哈随鲁”第2条（给出529—522年，算上他的元年）。
+  summary: 居鲁士的儿子，从公元前530年起任摄政王，后来成为唯一的王；征服埃及，公元前522年在回国途中死去。《洞悉圣经》认为他很可能就是拉4:6的亚哈随鲁。
+  checked_on: '2026-11-27'
+  status: pending

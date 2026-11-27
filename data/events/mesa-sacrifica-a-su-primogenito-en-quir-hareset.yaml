@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: entre 917 y 913 a.e.c.
+  zh:
+    text: '公元前917–913年之间'
 narrative_order:
   series: 2-reyes
   order: 3021
@@ -38,8 +40,21 @@ links:
 - title: 2 Reyes 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/3/
   type: bible
+  zh:
+    title: '列王纪下 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/3/'
 - title: 'Perspicacia: «Quir de Moab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quir-de-Moab/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“摩押的吉珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E6%8A%BC%E7%9A%84%E5%90%89%E7%8F%A5/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '以色列蹂躏摩押，米沙在吉珥哈列设献长子为祭'
+  summary: '摩押人把红色的水看成血，以为列王都死了，就出来抢掠，结果逃跑了。以色列蹂躏摩押；米沙被围困在吉珥哈列设，就在城墙上烧了长子为祭，军队就撤退了。'
+  reason: '《洞悉圣经》“以利沙”把这次战役定在公元前917至913年之间；“摩押的吉珥”定在公元前十世纪末。死去的儿子没有人物卡片，也没有角色；经文没有说哪些王到了那城。'
+  checked_on: '2026-11-25'
+  status: pending

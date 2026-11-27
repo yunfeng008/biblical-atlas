@@ -3,6 +3,8 @@ id: hazor-hadata
 name: Hazor-Hadatá
 names:
 - name: Hazor-Hadatá
+  zh:
+    name: '夏琐哈大他'
 type: city
 lat: 31.373333
 lon: 35.233611
@@ -20,5 +22,15 @@ links:
 - title: 'Perspicacia: «Hazor-hadatá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hazor-hadat%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“夏琐哈达他”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%8F%E7%90%90%E5%93%88%E8%BE%BE%E4%BB%96/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '夏琐哈大他'
+  summary: '犹大南部的一座城，名字可能意思是“新村”。不知道它确切在哪里。'
+  reason: '《洞悉圣经》“夏琐哈达他”；书15:25。OpenBible：只有一个点。'
+  coord_note: '希斯仑山，OpenBible 的首选认定；《洞悉圣经》没有给它定位。'
+  checked_on: '2026-11-25'
+  status: pending

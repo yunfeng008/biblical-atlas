@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1761 y 1750 a.e.c. (tiempo narrativo: tras la vuelta de Jacob y antes de la venta de José)'
+  zh:
+    text: '公元前1761年到1750年之间（叙事时间：雅各回到迦南后、约瑟被卖之前）'
 companions:
 - lea
 - bilha
@@ -63,6 +65,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1761 y 1751 a.e.c. (tiempo narrativo: tras la vuelta de Jacob a Canaán y antes de nacer Benjamín)'
+    zh:
+      text: '公元前1761年到1751年之间（叙事时间：雅各回到迦南后、便雅悯出生之前）'
   note: Entierran los dioses extranjeros y los aretes bajo el árbol grande próximo a la ciudad.
   reason: Gé 35:1-4 pone la orden de Dios y la limpieza de ídolos junto a Siquem. Fecha narrativa del suceso «Jacob sube a
     Betel y levanta el altar de El-Betel».
@@ -72,6 +76,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们把外邦神像和耳环埋在大树下，靠近那座城。'
+    reason: '创35:1-4说上帝下令，在示剑附近清除偶像。叙事日期见“雅各上伯特利，筑起伊勒伯特利的坛”事件。'
 - order: 2
   place: betel
   reference: Gé 35:6-15
@@ -83,6 +90,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1761 y 1751 a.e.c. (tiempo narrativo: tras la vuelta de Jacob a Canaán y antes de nacer Benjamín)'
+    zh:
+      text: '公元前1761年到1751年之间（叙事时间：雅各回到迦南后、便雅悯出生之前）'
   note: Luz, es decir, Betel. Muere Débora, la nodriza de Rebeca; Dios confirma a Jacob el nombre de Israel.
   reason: Gé 35:6, 7 lo hace llegar a Luz y levantar allí el altar. Fecha narrativa de los sucesos de El-Betel y de la bendición.
   sources:
@@ -92,6 +101,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '路斯，也就是伯特利。利百加的乳母底波拉去世；上帝确认雅各的名字为以色列。'
+    reason: '创35:6、7说他来到路斯，在那里筑坛。叙事日期见伊勒伯特利和祝福的事。'
 - order: 3
   place: belen
   reference: Gé 35:16-20
@@ -103,6 +115,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1761 y 1751 a.e.c. (tiempo narrativo: tras la vuelta de Jacob a Canaán y antes de nacer Benjamín)'
+    zh:
+      text: '公元前1761年到1751年之间（叙事时间：雅各回到迦南后、便雅悯出生之前）'
   note: Aún lejos de Efrat, es decir, Belén, Raquel muere al dar a luz a Benjamín; Jacob pone una columna sobre su tumba.
   reason: Gé 35:16, 19 pone el parto en el camino a Efrat, que es Belén. Fecha narrativa del suceso «Muere Raquel al dar a
     luz a Benjamín».
@@ -114,6 +128,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '还没有到以法他，也就是伯利恒，拉结生便雅悯时去世；雅各在她的坟上立了一根柱子。'
+    reason: '创35:16、19说生产发生在去以法他的路上，以法他就是伯利恒。叙事日期见“拉结生便雅悯时去世”事件。'
 - order: 4
   place: torre-de-eder
   reference: Gé 35:21, 22
@@ -125,6 +142,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1761 y 1750 a.e.c. (tiempo narrativo: tras nacer Benjamín y antes de la venta de José)'
+    zh:
+      text: '公元前1761年到1750年之间（叙事时间：便雅悯出生后、约瑟被卖之前）'
   note: Acampa más allá de la torre; Perspicacia lo sitúa entre Belén y Hebrón.
   reason: Gé 35:21 lo hace acampar pasada la torre de Éder. Fecha narrativa del suceso «Rubén se acuesta con Bilhá».
   sources:
@@ -134,6 +153,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在塔后面安营；《洞悉圣经》把它定在伯利恒和希伯仑之间。'
+    reason: '创35:21说他安营在以得台后面。叙事日期见“流便与辟拉同寝”事件。'
 - order: 5
   place: mamre
   reference: Gé 35:27
@@ -145,6 +167,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1761 y 1750 a.e.c. (tiempo narrativo: tras nacer Benjamín y antes de la venta de José)'
+    zh:
+      text: '公元前1761年到1750年之间（叙事时间：便雅悯出生后、约瑟被卖之前）'
   note: En Quiryat-Arbá, es decir, Hebrón, donde vive Isaac.
   reason: Gé 35:27 lo hace llegar a Mamré, junto a Hebrón. Fecha narrativa del suceso «Jacob llega a Hebrón, donde vive Isaac».
   sources:
@@ -154,3 +178,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在基列亚巴，也就是希伯仑，以撒住在那里。'
+    reason: '创35:27说他来到幔利，靠近希伯仑。叙事日期见“雅各来到希伯仑，以撒住在那里”事件。'
+zh:
+  name: '从示剑到伯特利和希伯仑'
+  summary: '上帝叫雅各上伯特利去。他在示剑附近埋掉偶像，筑起伊勒伯特利的坛，往南走的路上，拉结生便雅悯时去世。他在以得台后面安营，来到幔利。'
+  reason: '创35:1-27按次序给出各站，在回到迦南和约瑟被卖（公元前1750年）之间。拉结和底波拉死在路上，便雅悯出生在路上：每个人物都在各自那一段的站点里。'
+  checked_on: '2026-11-25'
+  status: pending

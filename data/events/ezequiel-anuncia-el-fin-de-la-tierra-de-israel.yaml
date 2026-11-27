@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 613 y 612 a.e.c. (tiempo narrativo: tras la comisión de Ezequiel y antes de su visión del año sexto)'
+  zh:
+    text: '公元前613至612年间（叙事时间：以西结受差遣之后、第六年的异象之前）'
 narrative_order:
   series: ezequiel
   order: 7001
@@ -36,5 +38,15 @@ links:
 - title: Ezequiel 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/7/
   type: bible
+  zh:
+    title: '以西结书 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/7/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '以西结宣布以色列地的结局'
+  summary: '耶和华吩咐以西结宣告，结局临到以色列地：城外有刀剑，城内有饥荒和瘟疫。金银救不了任何人，圣所要被亵渎。'
+  reason: '《全部圣经都是受上帝感示而有益的》第26册第10和第11段用结7章结束围城的象征（4:1-7:27）。落在公元前613年搭模斯月的差遣和下一章公元前612年以禄月的异象之间；没有说他在哪里讲。'
+  checked_on: '2026-11-25'
+  status: pending

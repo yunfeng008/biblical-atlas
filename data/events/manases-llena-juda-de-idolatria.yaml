@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 716 y 661 a.e.c. (tiempo narrativo: durante el reinado de Manasés)'
+  zh:
+    text: '公元前716–661年之间（叙事时间：在玛拿西在位期间）'
 narrative_order:
   series: 2-reyes
   order: 21002
@@ -35,13 +37,28 @@ links:
 - title: 2 Reyes 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/21/
   type: bible
+  zh:
+    title: '列王纪下 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/21/'
 - title: 'Perspicacia: «Manasés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Manas%C3%A9s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“玛拿西”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8B%BF%E8%A5%BF/'
 history:
 - date: '2026-10-13'
   change: 2Cr 33:6 habla de sus hijos, en plural, y dice que los quemó en el valle del Hijo de Hinón; Perspicacia «Manasés»,
     núm. 4, también usa el plural. El valle entra en places.
   source: 2-cronicas-33
+  zh:
+    change: '代下33:6说到他的儿子们，用复数，说他在欣嫩子谷烧了他们；《洞悉圣经》“玛拿西”第4条也用复数。欣嫩子谷列入地点。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '玛拿西使犹大满了偶像崇拜'
+  summary: '玛拿西重建邱坛，为巴力和天上的万象立坛，甚至在圣殿里也立坛，把神柱放在殿中，在欣嫩谷焚烧自己的儿子，求问交鬼的和行巫术的，又流了许多无辜人的血。'
+  reason: '王下21:2-9、16；《洞悉圣经》“玛拿西”第4条第1段。这事发生在他作王期间，公元前716至661年（附录A6-B表），在他被掳和悔改之前（代下33:11-13）。'
+  checked_on: '2026-11-25'
+  status: pending

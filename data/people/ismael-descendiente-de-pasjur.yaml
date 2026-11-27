@@ -3,6 +3,8 @@ id: ismael-descendiente-de-pasjur
 name: Ismael
 names:
 - name: Ismael
+  zh:
+    name: 以实玛利
 perspicacia: 1200002215#6
 summary: Sacerdote de los hijos de Pasjur. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Ismael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ismael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以实玛利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9/
 relations:
 - type: kin
   person: pasjur-familia-sacerdotal
@@ -26,6 +31,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:22把他列在巴施户的儿子之中；《洞悉圣经》“以实玛利”第6条。这里的“儿子”指后裔，如《洞悉圣经》“哈琳”第1条所说。
 - type: holds_office
   office: priest
   sources:
@@ -35,6 +42,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:18-22：他列在众祭司的儿子名单里；《洞悉圣经》称他为祭司。
 checked_on: '2026-10-13'
 status: verified
 disambiguation: El sacerdote de los hijos de Pasjur de Esd 10:22; no los demás Ismael que registra Perspicacia.
@@ -44,3 +53,11 @@ distinct_from:
 - ismael-hijo-de-jehohanan
 - ismael-hijo-de-netanias
 - ismael-padre-de-zebadias
+
+zh:
+  disambiguation: 拉10:22巴施户子孙中的祭司以实玛利；不是《洞悉圣经》记载的其他以实玛利。
+  name: 以实玛利
+  reason: 《洞悉圣经》“以实玛利”第6条；拉10:22、44。
+  summary: 巴施户子孙中的祭司。他娶了外邦女子；以斯拉纠正这些婚姻时（公元前468-467年），他把妻子和儿女都打发走了。
+  checked_on: '2026-11-27'
+  status: pending

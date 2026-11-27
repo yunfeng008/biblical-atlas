@@ -3,8 +3,13 @@ id: amoc
 name: Amoc
 names:
 - name: Amoc
+  zh:
+    name: 亚木
 - name: Amoq
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 亚木
+    note: 《洞悉圣经》标题的拼写。
 perspicacia: '1200000243'
 summary: Uno de los sacerdotes principales que volvió del destierro con Zorobabel. En días de Joiaquim representaba a su familia
   Éber, que Perspicacia llama su hijo.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Amoq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amoq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚木”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%9C%A8/
 relations:
 - type: holds_office
   office: priest
@@ -25,5 +33,14 @@ relations:
   reason: 'Ne 12:1, 7: va entre los jefes de los sacerdotes que subieron con Zorobabel y Jesúa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:1、7：他属于随所罗巴伯和耶书亚上去的祭司首领。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 亚木
+  reason: 《洞悉圣经》“亚木”；尼12:1、7、20。
+  summary: 随所罗巴伯从流亡之地回来的主要祭司之一。约雅金时代，他代表自己的家族以伯，《洞悉圣经》称以伯为他的儿子。
+  checked_on: '2026-11-27'
+  status: pending

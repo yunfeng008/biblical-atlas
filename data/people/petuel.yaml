@@ -3,6 +3,8 @@ id: petuel
 name: Petuel
 names:
 - name: Petuel
+  zh:
+    name: '毗土珥'
 perspicacia: '1200003455'
 summary: Padre del profeta Joel. La Biblia solo lo nombra en la primera línea del libro de su hijo.
 reason: Perspicacia «Petuel»; Joe 1:1.
@@ -13,8 +15,20 @@ links:
 - title: 'Perspicacia: «Petuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Petuel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“毗土珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%9C%9F%E7%8F%A5/'
 - title: Joel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/joel/1/
   type: bible
+  zh:
+    title: '约珥书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/约珥书/1/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '毗土珥'
+  summary: '先知约珥的父亲。《圣经》只在他儿子书卷的第一行提到他。'
+  reason: '《洞悉圣经》“毗土珥”；珥1:1。'
+  checked_on: '2026-11-27'
+  status: pending

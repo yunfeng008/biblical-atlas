@@ -4,8 +4,14 @@ name: Ésec
 names:
 - name: Ésec
   note: Significa «discusión» o «contienda».
+  zh:
+    name: 埃色
+    note: 意思是“争论”或“相争”。
 - name: Éseq
   note: Grafía de Perspicacia.
+  zh:
+    name: 埃色
+    note: 《洞悉圣经》的拼法。
 type: well
 lat: null
 lon: null
@@ -27,6 +33,9 @@ candidates:
   - it-esec
   - openbible-geo
   reason: El texto lo pone en el valle de Guerar; OpenBible da un punto aproximado entre Guerar y Beer-Seba.
+  zh:
+    name: 基拉耳谷，在基拉耳和别是巴之间
+    reason: 经文把它放在基拉耳谷；OpenBible 在基拉耳和别是巴之间给出一个大概点。
 summary: Pozo de agua dulce que cavaron los siervos de Isaac en el valle de Guerar. Su nombre recuerda la disputa con los
   pastores de Guerar, que lo reclamaron.
 reason: 'Perspicacia «Éseq»: no se sabe dónde estaba exactamente; Gé 26:19, 20.'
@@ -38,8 +47,21 @@ links:
 - title: 'Perspicacia: «Éseq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89seq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“埃色”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%83%E8%89%B2/
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: 创世记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 埃色
+  summary: 以撒的仆人在基拉耳谷挖的一口淡水井。它的名字让人想起和基拉耳牧人争井的事，他们要夺这口井。
+  reason: 《洞悉圣经》“埃色”：不知道它的确切地点；创26:19、20。
+  checked_on: '2026-11-25'
+  status: pending

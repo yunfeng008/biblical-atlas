@@ -3,6 +3,8 @@ id: baruc-sacerdote-firmante
 name: Baruc
 names:
 - name: Baruc
+  zh:
+    name: 巴录
 perspicacia: 1200000571#3
 summary: Sacerdote cuyo nombre está en la promesa sellada de 455 a.e.c.; la selló él o un descendiente. Si fue él, Perspicacia
   no descarta que sea quien reparó el muro.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Baruc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baruc/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴录”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%BD%95/
 relations:
 - type: holds_office
   office: priest
@@ -23,9 +28,19 @@ relations:
   reason: 'Ne 10:8 cierra la lista: «esos son los sacerdotes».'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼10:8结束名单时说：“这些是祭司。”
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - baruc-hijo-de-colhoze
 - baruc-hijo-de-nerias
 disambiguation: Baruc, sacerdote que, él o un descendiente, selló la promesa de Ne 10 (Perspicacia «Baruc», núm. 3).
+
+zh:
+  disambiguation: 祭司巴录，他本人或一个后代签了尼10的约（《洞悉圣经》“巴录”第3条）。
+  name: 巴录
+  reason: 《洞悉圣经》“巴录”第3条；尼10:6。
+  summary: 祭司，他的名字在公元前455年签的约上；签约的是他本人或一个后代。如果是他本人，《洞悉圣经》不排除他就是修补城墙的那位。
+  checked_on: '2026-11-27'
+  status: pending

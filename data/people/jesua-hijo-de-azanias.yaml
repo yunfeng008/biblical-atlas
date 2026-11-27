@@ -3,6 +3,8 @@ id: jesua-hijo-de-azanias
 name: Jesúa
 names:
 - name: Jesúa
+  zh:
+    name: 耶书亚
 perspicacia: null
 summary: Levita hijo de Azanías, primero de los levitas que sellaron el arreglo fidedigno en 455 a.e.c. Perspicacia lo ve
   como representante de la casa levita de Jesúa o un homónimo, y probablemente el Jesúa hijo de Cadmiel de Ne 12:24.
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Jesúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jes%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶书亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%A6%E4%BA%9A/
 relations:
 - type: kin
   person: azanias
@@ -27,6 +32,8 @@ relations:
   reason: 'Ne 10:9: Jesúa, hijo de Azanías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼10:9：亚撒尼雅的儿子耶书亚。
 - type: same_as
   person: jesua-hijo-de-cadmiel
   certainty: probable
@@ -38,11 +45,15 @@ relations:
     el versículo llama hijo de Cadmiel.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶书亚”第5条：亚撒尼雅的儿子很可能就是尼12:24的耶书亚，利未人的首领，那节经文称他为甲篾的儿子。
 history:
 - date: '2026-10-15'
   change: 'Recibe un same_as probable con jesua-hijo-de-cadmiel, el jefe levita de Ne 12:24: Perspicacia «Jesúa», núm. 5,
     solo lo da como probable, así que van dos fichas.'
   source: it-jesua
+  zh:
+    change: 新增和耶书亚（甲篾的儿子）很可能的同一个人关系，他是尼12:24的利未人首领：《洞悉圣经》“耶书亚”第5条只说很可能，所以立两个条目。
 checked_on: '2026-10-15'
 status: verified
 distinct_from:
@@ -55,3 +66,11 @@ distinct_from:
 - jesua-padre-de-ezer
 disambiguation: El levita hijo de Azanías que selló en 455 a.e.c. (Ne 10:9), dentro del núm. 5 de Perspicacia «Jesúa» sin
   número propio; no los demás Jesúa que registra.
+
+zh:
+  name: 耶书亚
+  disambiguation: 在公元前455年盖印的利未人亚撒尼雅的儿子耶书亚（尼10:9），属于《洞悉圣经》“耶书亚”第5条、没有自己的编号；不是其他耶书亚。
+  summary: 利未人，亚撒尼雅的儿子，公元前455年第一个在忠信的安排上盖印的利未人。《洞悉圣经》认为他是耶书亚利未人家族的代表或同名的人，很可能就是尼12:24甲篾的儿子耶书亚。
+  reason: 《洞悉圣经》“耶书亚”第5条和“亚撒尼雅”；尼10:9；12:24。
+  checked_on: '2026-11-27'
+  status: pending

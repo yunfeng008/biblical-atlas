@@ -3,8 +3,13 @@ id: husim-hijo-de-dan
 name: Husim
 names:
 - name: Husim
+  zh:
+    name: 户伸
 - name: Suham
   note: Nombre de Números 26, según Perspicacia.
+  zh:
+    name: 书含
+    note: 据《洞悉圣经》，民数记26章的名字。
 perspicacia: 1200002117#1
 disambiguation: Husim hijo de Dan; no los benjamitas ni la esposa de Saharaim del mismo nombre.
 summary: Hijo de Dan, el único que da la lista de la casa de Jacob. Perspicacia lo identifica con el Suham de Números 26.
@@ -17,9 +22,15 @@ links:
 - title: 'Perspicacia: «Husim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Husim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“户伸”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%88%B7%E4%BC%B8/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: dan-hijo-de-jacob
@@ -32,6 +43,8 @@ relations:
   reason: 'Gé 46:23: el hijo de Dan era Husim.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:23：但的儿子是户伸。
 - type: lived_in
   place: egipto
   inferred: false
@@ -40,7 +53,17 @@ relations:
   reason: 'Gé 46:8, 26, 27: figura en la lista de la casa de Jacob que se instaló en Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他出现在雅各一家定居埃及的名单里。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - husim-esposa-de-saharaim
+
+zh:
+  disambiguation: 但的儿子户伸；不是便雅悯人，也不是沙哈连的妻子（同名）。
+  name: 户伸
+  reason: 《洞悉圣经》“户伸”第1条；创46:23。
+  summary: 但的儿子，是雅各一家名单里但唯一的儿子。《洞悉圣经》认为他就是民数记26章的书含。
+  checked_on: '2026-11-27'
+  status: pending

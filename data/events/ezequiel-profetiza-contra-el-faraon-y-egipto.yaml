@@ -14,6 +14,9 @@ date:
     month: tebet
     day: 12
   note: 'Eze 29:1: año 10, mes 10, día 12. «Tu palabra es la verdad» (2026) junta los años 10 y 11 en 607, pero su nota b pone tebet del año 11 en diciembre de 607; el del 10 es 608.'
+  zh:
+    text: '公元前608年提别月12日'
+    note: '结29:1：第10年，第10个月，第12天。《你的话就是真理》（2026年）把第10年和第11年都放在公元前607年，但它的注释b把第11年的提别月放在公元前607年12月；第10年的是公元前608年。'
 narrative_order:
   series: ezequiel
   order: 29001
@@ -49,12 +52,27 @@ links:
 - title: Ezequiel 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/29/
   type: bible
+  zh:
+    title: '以西结书 29（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/29/'
 - title: 'Perspicacia: «Ezequiel, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以西结书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/'
 history:
 - date: '2026-10-29'
   change: 'Se queda en tebet de 608 aunque «Tu palabra es la verdad» (2026) da 607 para los años 10 y 11 juntos: con su propia cuenta de Eze 33:21, el tebet del año 10 cae en 608.'
   source: gwt-ezequiel
+  zh:
+    change: '仍定在公元前608年提别月，虽然《你的话就是真理》（2026年）把第10年和第11年都放在公元前607年：按它自己对结33:21的算法，第10年的提别月落在公元前608年。'
 checked_on: '2026-10-29'
 status: pending
+
+zh:
+  title: '以西结向法老和全埃及说预言'
+  summary: '耶和华吩咐以西结向法老——尼罗河的大怪物说预言，它曾是以色列折断的芦苇。埃及要荒凉四十年，从密夺到色弗尼，后来要成为卑微的王国。'
+  reason: '结29:1给出日期；年份是我们自己推算的。以西结在巴比伦被掳的人中间说预言（《洞悉圣经》“以西结”）。《以西结书》说，这卷书按日期排列，只有结29:17-20例外。'
+  checked_on: '2026-11-25'
+  status: pending

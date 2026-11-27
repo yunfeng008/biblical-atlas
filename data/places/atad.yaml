@@ -3,10 +3,18 @@ id: atad
 name: Atad
 names:
 - name: Atad
+  zh:
+    name: '亚达'
 - name: Era de Atad
   note: Así la llama Gé 50:10, 11; Perspicacia cree que es un lugar, aunque Atad podría ser una persona.
+  zh:
+    name: '亚达的禾场'
+    note: '创50:10、11如此称呼；《洞悉圣经》认为是一个地方，尽管亚达可能是一个人。'
 - name: Abel-Mizraim
   note: Significa «duelo de los egipcios»; se lo pusieron los cananeos por el luto por Jacob (Gé 50:11).
+  zh:
+    name: '亚伯麦西'
+    note: '意为“埃及人的哀哭”；因雅各的哀悼，迦南人如此称呼（创50:11）。'
 type: region
 lat: null
 lon: null
@@ -31,6 +39,10 @@ candidates:
   note: 'Centro: punto de OpenBible para Atad, cerca de la desembocadura del Jordán. Radio nuestro, para abarcar las dos orillas.'
   coord_source: openbible:a2f186d
   coord_url: https://www.openbible.info/geo/ancient/a2f186d/atad
+  zh:
+    name: '约旦河地区，地点不详'
+    reason: '创50:10、11将其置于约旦河地区。《洞悉圣经》不知其地点，并说该表述适用于河两岸。'
+    note: '中心：OpenBible为亚达的点，靠近约旦河河口。半径为我们设定，以涵盖两岸。'
 summary: Era de la región del Jordán donde el cortejo que llevaba a Jacob a Canaán guardó siete días de duelo. Por eso los
   cananeos la llamaron Abel-Mizraim. No se sabe dónde estaba.
 reason: 'Perspicacia «Atad» (y «Abel-mizraim», que remite a ella); Gé 50:10, 11. Centro de la zona: punto de OpenBible.'
@@ -42,8 +54,20 @@ links:
 - title: 'Perspicacia: «Atad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atad/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚达”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E8%BE%BE/'
 - title: Génesis 50 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/50/
   type: bible
+  zh:
+    title: '创世记 50（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/50/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚达'
+  summary: '约旦河地区的一个禾场，护送雅各往迦南的队伍在此哀哭了七天。因此迦南人称之为亚伯麦西。地点不详。'
+  reason: '《洞悉圣经》“亚达”（及“亚伯麦西”，指向该条目）；创50:10、11。区域中心：OpenBible的点。'
+  checked_on: '2026-11-25'
+  status: pending

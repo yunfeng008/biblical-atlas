@@ -10,6 +10,9 @@ date:
   chronology: tnm
   text: 'entre 605 y c. 590 a.e.c. (tiempo narrativo: después del horno de Dura y al menos ocho años antes de morir el rey)'
   note: 'Cuenta nuestra: la locura llega doce meses después (Da 4:29), dura siete años (Perspicacia «Locura») y acaba antes de su muerte en 582; el sueño es, pues, de 590 como muy tarde.'
+  zh:
+    text: '公元前605–约公元前590年之间（叙事时间：在杜拉的火窑之后、王去世至少八年之前）'
+    note: '我们的推算：疯狂在十二个月后到来（但4:29），持续七年（《洞悉圣经》“疯狂”），在他公元前582年去世之前结束；所以这个梦最晚在590年。'
 narrative_order:
   series: daniel
   order: 4004
@@ -33,8 +36,21 @@ links:
 - title: Daniel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/4/
   type: bible
+  zh:
+    title: '但以理书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/4/'
 - title: 'Perspicacia: «Daniel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Daniel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“但以理”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%86%E4%BB%A5%E7%90%86/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '尼布甲尼撒梦见一棵大树，但以理解梦'
+  summary: '王在宫里梦见一棵巨大的树，天上的守望者吩咐把它砍倒。智者解不出来；但以理解释说，那棵树就是王自己，他要在野兽当中生活七个时期，并劝他改过。'
+  reason: '《洞悉圣经》“但以理”第2条把它放在火窑之后一段时间，“尼布甲尼撒”第1段把七个时期算在他的统治期内（公元前624–582年）。《要留意但以理的预言！》第6章第18段把它放在三位朋友高升之后。'
+  checked_on: '2026-11-25'
+  status: pending

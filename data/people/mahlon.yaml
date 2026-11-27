@@ -3,6 +3,8 @@ id: mahlon
 name: Mahlón
 names:
 - name: Mahlón
+  zh:
+    name: 玛伦
 perspicacia: '1200002852'
 summary: Hijo de Elimélec y Noemí. Se fue con su familia de Belén a Moab, se casó allí con la moabita Rut y murió sin dejar
   hijos.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Mahlón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mahl%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛伦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E4%BC%A6/
 relations:
 - type: kin
   person: elimelec
@@ -25,6 +30,8 @@ relations:
   reason: Rut 1:2.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得1:2。
 - type: kin
   person: noemi
   word: mother
@@ -34,6 +41,8 @@ relations:
   reason: Rut 1:2.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得1:2。
 - type: kin
   person: kilion
   word: brother
@@ -43,6 +52,8 @@ relations:
   reason: 'Rut 1:2: los dos hijos de Elimélec y Noemí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得1:2：以利米勒和拿俄米的两个儿子。
 - type: died_in
   place: moab
   inferred: false
@@ -51,6 +62,8 @@ relations:
   reason: 'Rut 1:4, 5: murió en Moab unos diez años después de llegar.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得1:4、5：到了摩押约十年后去世。
 - type: kin
   person: rut
   word: wife
@@ -60,5 +73,14 @@ relations:
   reason: Rut 4:10 llama a Rut viuda de Mahlón.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得4:10称路得为玛伦的遗孀。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 玛伦
+  reason: 《洞悉圣经》“玛伦”；得1:1-5和4:10。
+  summary: 以利米勒和拿俄米的儿子。他随家人从伯利恒去摩押，在那里娶了摩押女子路得，死时没有留下儿女。
+  checked_on: '2026-11-27'
+  status: pending

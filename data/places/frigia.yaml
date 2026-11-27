@@ -3,6 +3,8 @@ id: frigia
 name: Frigia
 names:
 - name: Frigia
+  zh:
+    name: '弗吕家'
 type: region
 lat: 39.0
 lon: 31.0
@@ -22,8 +24,20 @@ links:
 - title: 'Perspicacia: «Frigia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Frigia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“弗里吉亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BC%97%E9%87%8C%E5%90%89%E4%BA%9A/'
 - title: Hechos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/16/
   type: bible
+  zh:
+    title: '使徒行传 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/16/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '弗吕家'
+  summary: '小亚细亚内陆地区，1世纪时分属加拉太和亚细亚两个行省；保罗在两次旅程中穿过这里。'
+  reason: '《洞悉圣经》“弗里吉亚”描述此地；见徒16:6。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

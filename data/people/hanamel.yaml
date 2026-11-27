@@ -3,6 +3,8 @@ id: hanamel
 name: Hanamel
 names:
 - name: Hanamel
+  zh:
+    name: 哈拿篾
 perspicacia: '1200001849'
 date:
   from: -607
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 608 a.e.c.
+  zh:
+    text: 公元前608年
 summary: Primo del profeta Jeremías, hijo de su tío paterno Salum. En 608 a.e.c., mientras Babilonia sitiaba Jerusalén, fue
   al Patio de la Guardia y le vendió su campo de Anatot.
 reason: Perspicacia «Hanamel» y «Salum», núm. 10, que fecha la compra en 608 a.e.c.; Jer 32:7-12.
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Hanamel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hanamel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拿默”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E9%BB%98/
 - title: Jeremías 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/32/
   type: bible
+  zh:
+    title: 耶利米书 32（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/32/
 relations:
 - type: kin
   person: salum-tio-de-jeremias
@@ -37,6 +47,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶32:7介绍他是沙龙的儿子，沙龙是耶利米的叔叔。
 - type: kin
   person: jeremias-profeta
   word: cousin
@@ -47,5 +59,14 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶32:7、8、9和12：耶利米称他为叔叔的儿子。《洞悉圣经》“亚拿突”称他为耶利米的表兄弟。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈拿篾
+  reason: 《洞悉圣经》“哈拿篾”和“沙龙”第10条，该条把这次购买定在公元前608年；耶32:7-12。
+  summary: 先知耶利米的表兄弟，是他伯叔沙龙的儿子。公元前608年，巴比伦围攻耶路撒冷时，他到护卫院，把亚拿突的田地卖给了耶利米。
+  checked_on: '2026-11-27'
+  status: pending

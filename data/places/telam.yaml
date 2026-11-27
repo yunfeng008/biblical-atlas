@@ -4,6 +4,9 @@ name: Telam
 names:
 - name: Telam
   note: Lectura de doce manuscritos griegos; el texto hebreo masorético dice «desde hace mucho tiempo».
+  zh:
+    name: '特兰'
+    note: '十二份希腊语抄本的读法；希伯来马所拉文本作“自古以来”。'
 type: city
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
   note: 'Centro: punto de OpenBible para la Télem de Jos 15:24 (a6ef6a9, https://www.openbible.info/geo/ancient/a6ef6a9/telem).
     OpenBible no tiene ficha para la Telam de 1Sa 27:8. Radio de 10 km nuestro.'
   coord_source: calculation
+  zh:
+    name: '提连，在犹大南部'
+    reason: '《洞悉圣经》“特兰”看来把它和提拉因、提连联系起来。'
+    note: '中心：OpenBible 给书15:24的提连的点（a6ef6a9，https://www.openbible.info/geo/ancient/a6ef6a9/telem）。OpenBible 没有撒上27:8的特兰条目。10公里半径是我们定的。'
 summary: Sitio que marcaba un extremo del territorio de guesuritas, guirzitas y amalequitas, pueblos que David asaltaba desde
   Ziclag. Quizá guarde relación con Telaim y con Télem, en el sur de Judá.
 reason: Perspicacia «Telam»; 1Sa 27:8. Sin punto seguro.
@@ -39,8 +46,20 @@ links:
 - title: 'Perspicacia: «Telam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Telam/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“特兰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E5%85%B0/'
 - title: 1 Samuel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/27/
   type: bible
+  zh:
+    title: '撒母耳记上 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/27/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '特兰'
+  summary: '标明基述人、基色人和亚玛力人领土一端的地点，大卫从洗革拉出发袭击这些民族。也许和提拉因、和犹大南部的提连有关。'
+  reason: '《洞悉圣经》“特兰”；撒上27:8。没有可靠的点。'
+  checked_on: '2026-11-25'
+  status: pending

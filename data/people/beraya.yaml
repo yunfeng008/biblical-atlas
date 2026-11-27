@@ -3,6 +3,8 @@ id: beraya
 name: Berayá
 names:
 - name: Berayá
+  zh:
+    name: 比拉雅
 perspicacia: '1200000649'
 summary: Benjamita; su padre fue Simeí. Encabezaba una casa paterna en Jerusalén.
 reason: Perspicacia «Berayá»; 1Cr 8:21, 28.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Berayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beray%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比拉雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%89%E9%9B%85/
 relations:
 - type: kin
   person: simei-padre-de-jaquim
@@ -23,6 +28,8 @@ relations:
   reason: 1Cr 8:21 lo cuenta entre los hijos de Simeí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:21把他算在示每的儿子当中。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -31,5 +38,14 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单中父家的首领们住在耶路撒冷。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 比拉雅
+  reason: 《洞悉圣经》“比拉雅”；代上8:21、28。
+  summary: 便雅悯人；他的父亲是示每。他是住在耶路撒冷的一个父家的首领。
+  checked_on: '2026-11-27'
+  status: pending

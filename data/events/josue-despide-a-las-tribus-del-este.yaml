@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: acabado el reparto desde Siló y en vida de Josué)'
+  zh:
+    text: '公元前1467年至公元前1450年之间（叙事时间：从示罗分完地之后，约书亚还在世时）'
 narrative_order:
   series: josue
   order: 22001
@@ -30,5 +32,15 @@ links:
 - title: Josué 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/22/
   type: bible
+  zh:
+    title: '约书亚记 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/22/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约书亚送别约旦河东的支派'
+  summary: '分地完毕，约书亚称赞流便人、迦得人和玛拿西半个支派没有丢下弟兄，祝福他们，叫他们带着分得的战利品回家，要他们忠于耶和华。'
+  reason: '书22:1-8；《洞悉圣经》“玛拿西”，“历史”一节。经文没有说在哪里，但他们是从示罗出发的（书22:9）。日期：全面征服（公元前1467年）之后、约书亚去世（约公元前1450年，研究3）之前。'
+  checked_on: '2026-11-25'
+  status: pending

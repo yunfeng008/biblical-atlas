@@ -3,6 +3,8 @@ id: beeri-padre-de-judit
 name: Beerí
 names:
 - name: Beerí
+  zh:
+    name: 比利
 perspicacia: 1200000610#1
 disambiguation: Beerí el hitita, padre de Judit; no Beerí, el padre del profeta Oseas.
 summary: Hitita, padre de Judit, una de las primeras esposas de Esaú.
@@ -14,10 +16,24 @@ links:
 - title: 'Perspicacia: «Beerí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beer%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%88%A9/
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: 创世记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
 - beeri-padre-de-oseas
+
+zh:
+  disambiguation: 赫人比利，犹滴的父亲；不是先知何西阿的父亲比利。
+  name: 比利
+  reason: 《洞悉圣经》“比利”第1条；创26:34。
+  summary: 赫人，犹滴的父亲；犹滴是以扫头几个妻子之一。
+  checked_on: '2026-11-27'
+  status: pending

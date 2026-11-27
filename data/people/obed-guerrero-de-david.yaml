@@ -3,6 +3,8 @@ id: obed-guerrero-de-david
 name: Obed
 names:
 - name: Obed
+  zh:
+    name: 俄备得
 perspicacia: 1200003290#3
 disambiguation: Obed de 1Cr 11:47, guerrero de David; no el abuelo de David, hijo de Boaz, ni el portero coreíta.
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Obed»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Obed/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄备得”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E5%A4%87%E5%BE%97/
 relations:
 - type: tie
   person: david
@@ -29,5 +34,15 @@ relations:
   reason: '1Cr 11:47: figura entre los valientes de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:47：他被列在大卫的勇士当中。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 代上11:47的大卫勇士俄备得；不是大卫的祖父、波阿斯的儿子，也不是可拉族守门人。
+  name: 俄备得
+  reason: 《洞悉圣经》“俄备得”第3条；代上11:47。
+  summary: 大卫军队中的勇士之一。
+  checked_on: '2026-11-27'
+  status: pending

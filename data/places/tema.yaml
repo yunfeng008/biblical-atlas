@@ -3,9 +3,14 @@ id: tema
 name: Temá
 names:
 - name: Temá
+  zh:
+    name: '提玛'
 - name: Taima
   modern: true
   note: Oasis actual del norte de Arabia con el que Perspicacia hace corresponder Temá.
+  zh:
+    name: '泰玛'
+    note: '阿拉伯北部今天的绿洲，《洞悉圣经》把它和提玛对应起来。'
 type: city
 lat: 27.629703
 lon: 38.551626
@@ -26,8 +31,21 @@ links:
 - title: 'Perspicacia: «Temá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tem%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E7%8E%9B/'
 - title: Job 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/6/
   type: bible
+  zh:
+    title: '约伯记 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/6/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '提玛'
+  summary: '阿拉伯北部的绿洲，今天的泰玛，两条商队大路在那里交汇。伯6:19提到它的商队。看来拿波尼度在那里有第二个首都。'
+  reason: '《洞悉圣经》“提玛”第2条：在以旬迦别东南约400公里；引用伯6:19。OpenBible 的坐标：我们只取这个点。'
+  coord_note: 'OpenBible 给泰玛绿洲的点；《洞悉圣经》把提玛放在同一个绿洲。'
+  checked_on: '2026-11-25'
+  status: pending

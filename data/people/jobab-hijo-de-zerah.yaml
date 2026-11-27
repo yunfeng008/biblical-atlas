@@ -3,6 +3,8 @@ id: jobab-hijo-de-zerah
 name: Jobab
 names:
 - name: Jobab
+  zh:
+    name: 约巴
 perspicacia: 1200002477#2
 disambiguation: Jobab rey de Edom; no Jobab hijo de Joqtán ni Jobab rey de Madón.
 summary: Rey de Edom, hijo de Zérah de Bozrá. Sucedió a Bela antes de que Saúl subiera al trono de Israel.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Jobab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jobab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%B7%B4/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: zerah-de-bozra
@@ -30,6 +38,8 @@ relations:
   reason: 'Gé 36:33: Jobab hijo de Zérah de Bozrá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:33：波斯拉的谢拉的儿子约巴。
 - type: succeeds
   person: bela-hijo-de-beor
   inferred: false
@@ -41,6 +51,8 @@ relations:
   checked_on: '2026-10-12'
   office: king
   status: verified
+  zh:
+    reason: 创36:33：比拉死后，他接替比拉作王。
 - type: holds_office
   place: edom
   office: king
@@ -51,6 +63,8 @@ relations:
   reason: Reinó en Edom tras Bela (Gé 36:31, 33).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 比拉之后，他在以东作王（创36:31、33）。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -58,3 +72,11 @@ distinct_from:
 - jobab-hijo-de-joctan
 - jobab-descendiente-de-elpaal
 - jobab-hijo-de-saharaim
+
+zh:
+  name: 约巴
+  disambiguation: 以东王约巴；不是约坍的儿子约巴，也不是玛顿王约巴。
+  summary: 以东王，波斯拉的谢拉的儿子。在以色列人立扫罗为王之前，他接替比拉作王。
+  reason: 《洞悉圣经》“约巴”第2条；创36:33、34。
+  checked_on: '2026-11-27'
+  status: pending

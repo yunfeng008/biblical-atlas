@@ -4,6 +4,9 @@ name: Guíah
 names:
 - name: Guíah
   note: Perspicacia le da el sentido de «borboteo» o «brote».
+  zh:
+    name: '基亚'
+    note: '《洞悉圣经》解释它的意思是“汩汩声”或“涌出”。'
 type: region
 lat: 31.841047
 lon: 35.279535
@@ -22,8 +25,21 @@ links:
 - title: 'Perspicacia: «Guíah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gu%C3%ADah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E4%BA%9A/'
 - title: 2 Samuel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/2/
   type: bible
+  zh:
+    title: '撒母耳记下 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/2/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '基亚'
+  summary: '亚玛山前面的地方，约押和亚比筛追赶押尼珥时经过那里。有人把它放在基遍以东、便雅悯境内；它的位置不知道。'
+  reason: '《洞悉圣经》“基亚”；撒下2:24。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 只把它放在亚玛山不到10公里处，给它那个山丘的点。不知道它在哪里。'
+  checked_on: '2026-11-25'
+  status: pending

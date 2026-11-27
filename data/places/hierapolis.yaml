@@ -3,9 +3,14 @@ id: hierapolis
 name: Hierápolis
 names:
 - name: Hierápolis
+  zh:
+    name: '希拉波立'
 - name: Pamukkale
   modern: true
   note: Lugar actual de Turquía donde estaba la ciudad, según Perspicacia «Hierápolis».
+  zh:
+    name: '帕穆卡莱'
+    note: '土耳其如今的地方，这座城就在那里，据《洞悉圣经》“希拉波利斯”。'
 type: city
 lat: 37.926616
 lon: 29.127375
@@ -23,13 +28,27 @@ links:
 - title: 'Perspicacia: «Hierápolis»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hier%C3%A1polis/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希拉波利斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E6%8B%89%E6%B3%A2%E5%88%A9%E6%96%AF/'
 - title: Colosenses 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/colosenses/4/
   type: bible
+  zh:
+    title: '歌罗西书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%AD%8C%E7%BD%97%E8%A5%BF%E4%B9%A6/4/'
 history:
 - date: '2026-09-29'
   change: El resumen daba por seguro que Epafras llevó allí el cristianismo; Perspicacia «Hierápolis», párr. 2, solo lo presenta
     como probable (Col 4:12, 13).
   source: colosenses-4
+  zh:
+    change: '摘要原来肯定地说，以巴弗把基督教带到了那里；《洞悉圣经》“希拉波利斯”第2段只说这很可能（西4:12、13）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '希拉波立'
+  summary: '亚细亚省的城市，在吕库斯河谷，离老底嘉约10公里。保罗似乎没有到访过；基督教似乎是靠以巴弗的努力传到那里的。'
+  reason: '《洞悉圣经》“希拉波利斯”（第1和第2段）；西4:12、13。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

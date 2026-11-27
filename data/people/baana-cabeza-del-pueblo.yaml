@@ -3,8 +3,13 @@ id: baana-cabeza-del-pueblo
 name: Baaná
 names:
 - name: Baaná
+  zh:
+    name: 巴拿
 - name: Baanah
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 巴拿
+    note: 《洞悉圣经》标题的拼写。
 perspicacia: 1200000525#4
 summary: El último de los jefes del pueblo de la lista; él o un descendiente selló la promesa de 455 a.e.c. Perspicacia ve
   posible que sea el Baaná que volvió con Zorobabel.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Baanah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baanah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴阿拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E9%98%BF%E6%8B%BF/
 relations:
 - type: same_as
   person: baana-repatriado
@@ -27,6 +35,8 @@ relations:
   reason: 'Perspicacia «Baanah», núm. 4: el jefe de Ne 10:27 puede ser el núm. 3, el que volvió con Zorobabel.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“巴拿”第4条：尼10:27的首领可能是第3条、与所罗巴伯一同归回的那位。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -36,3 +46,11 @@ distinct_from:
 - baana-hijo-de-rimon
 - baana-padre-de-sadoc
 disambiguation: Baaná, último de los jefes del pueblo de Ne 10 (v. 27) (Perspicacia «Baanah», núm. 4).
+
+zh:
+  disambiguation: 尼10（27节）百姓首领中的最后一位巴拿（《洞悉圣经》“巴拿”第4条）。
+  name: 巴拿
+  reason: 《洞悉圣经》“巴拿”第4条；尼10:27。
+  summary: 名单中最后一位百姓首领；他或一个后代签了公元前455年的约。《洞悉圣经》认为他可能是与所罗巴伯一同归回的巴拿。
+  checked_on: '2026-11-27'
+  status: pending

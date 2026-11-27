@@ -4,6 +4,9 @@ name: Colina de Finehás
 names:
 - name: Colina de Finehás
   note: Perspicacia «Finehás», núm. 1, la escribe como nombre propio; la TNM dice «la colina de su hijo Finehás».
+  zh:
+    name: 非尼哈山
+    note: 《洞悉圣经》“非尼哈”第1条把它写作专名；新世界译本说“他儿子非尼哈的山”。
 type: mountain
 lat: null
 lon: null
@@ -26,6 +29,10 @@ candidates:
   note: 'Tomamos la misma zona que el territorio de Efraín: punto medio entre Siló y Siquem de OpenBible, con un radio de
     20 km, cálculo nuestro.'
   coord_source: calculation
+  zh:
+    name: 以法莲山区
+    reason: 书24:33只把它放在以法莲山区，jw.org 没有给它地点。
+    note: 我们取以法莲领土同样的地区：OpenBible 的示罗和示剑点之间的中点，半径20公里，是我们算出来的。
 summary: Colina de la región montañosa de Efraín que se había dado a Finehás, hijo de Eleazar. Allí enterraron a Eleazar.
 reason: 'Jos 24:33; Perspicacia «Finehás», núm. 1: tras enterrar allí a su padre, Finehás fue sumo sacerdote; «Efraín», núm.
   2: Eleazar fue enterrado en la región montañosa de Efraín.'
@@ -37,8 +44,21 @@ links:
 - title: 'Perspicacia: «Finehás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Fineh%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“非尼哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%9E%E5%B0%BC%E5%93%88/
 - title: Josué 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/24/
   type: bible
+  zh:
+    title: 约书亚记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/24/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 非尼哈山
+  summary: 以法莲山区的一座山，给了以利亚撒的儿子非尼哈。以利亚撒葬在那里。
+  reason: 书24:33；《洞悉圣经》“非尼哈”第1条：在那里埋葬了父亲之后，非尼哈作了大祭司；“以法莲”第2条：以利亚撒葬在以法莲山区。
+  checked_on: '2026-11-25'
+  status: pending

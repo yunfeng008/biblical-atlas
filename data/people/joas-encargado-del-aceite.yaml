@@ -3,6 +3,8 @@ id: joas-encargado-del-aceite
 name: Joás
 names:
 - name: Joás
+  zh:
+    name: 约阿施
 perspicacia: 1200002474#5
 disambiguation: Joás, encargado del aceite de David; no el padre de Gedeón, ni el de la corte de Acab, ni los reyes llamados
   también Jehoás.
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Joás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jo%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约阿斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E9%98%BF%E6%96%AF/
 relations:
 - type: tie
   person: david
@@ -33,5 +38,15 @@ relations:
   reason: '1Cr 27:28, 31: tenía a su cargo los almacenes de aceite; era uno de los que administraban la hacienda del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:28、31：他负责油库；是管理王的产业的人之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 约阿施
+  disambiguation: 大卫的油库主管约阿施；不是基甸的父亲，也不是亚哈宫里的约阿施和约阿施王。
+  summary: 大卫王的官员，负责油库。
+  reason: 《洞悉圣经》“约阿施”第5条；代上27:28。
+  checked_on: '2026-11-27'
+  status: pending

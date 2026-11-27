@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 o 32 e.c.
+  zh:
+    text: '公元31年或32年'
 narrative_order:
   series: jesus
   order: 7
@@ -48,6 +50,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 31 o 32 e.c.
+    zh:
+      text: '公元31年或32年'
   note: Enseña desde una barca, junto al mar.
   reason: Mr 4:1 lo pone enseñando a la orilla del mar. Lugar y fecha del suceso parabolas-del-reino, que lo sitúa en Capernaúm
     y el mar de Galilea.
@@ -57,6 +61,9 @@ stops:
   - tnm-a7-d
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在海边坐船教导。'
+    reason: '可4:1说他在海边教导。地点和日期见“王国的比喻”事件，地点在迦百农和加利利海。'
 - order: 2
   place: mar-de-galilea
   reference: Mr 4:35-41; Lu 8:22-25
@@ -68,6 +75,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 31 o 32 e.c.
+    zh:
+      text: '公元31年或32年'
   note: Calma la tormenta.
   reason: Mr 4:35 dice que al anochecer cruzan a la otra orilla. Fecha del suceso calma-la-tormenta.
   sources:
@@ -76,6 +85,9 @@ stops:
   - tnm-a7-d
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他平静风浪。'
+    reason: '可4:35说傍晚他们渡到对岸。日期见“平静风浪”事件。'
 - order: 3
   place: gadara
   reference: Mr 5:1-20; Lu 8:26-39
@@ -87,6 +99,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 31 o 32 e.c.
+    zh:
+      text: '公元31年或32年'
   note: Marcos y Lucas dicen región de los gerasenos, un nombre de la misma ficha.
   reason: Mr 5:1 los hace llegar a la región de los gerasenos, al otro lado del mar. Fecha del suceso demonios-a-los-cerdos.
   sources:
@@ -97,6 +111,9 @@ stops:
   - it-gerasenos
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '马可和路加说加大拉人的地区，是同一地点的名字。'
+    reason: '可5:1让他们到达海对岸加大拉人的地区。日期见“鬼附的人与猪群”事件。'
 - order: 4
   place: capernaum
   reference: Mr 5:21-43; Lu 8:40-56; Mt 9:18-34
@@ -108,6 +125,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 31 o 32 e.c.
+    zh:
+      text: '公元31年或32年'
   note: Cura a una mujer, resucita a la hija de Jairo y cura a dos ciegos.
   reason: Mr 5:21 lo devuelve a la otra orilla sin nombrar la ciudad; la tabla A7-D pone «probablemente Capernaúm». Fechas
     de los sucesos hija-de-jairo y dos-ciegos-y-un-mudo.
@@ -116,4 +135,13 @@ stops:
   - mateo-9
   - tnm-a7-d
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '他治好一个女人，使睚鲁的女儿复活，治好两个瞎子。'
+    reason: '可5:21让他回到对岸，没有写明城市；表A7-D写“可能是迦百农”。日期见“睚鲁的女儿”和“两个瞎子和一个哑巴”事件。'
+zh:
+  name: '渡到加大拉地区'
+  summary: '他在船上讲了比喻，傍晚渡湖，平静了风浪。他在加大拉地区释放一个被鬼附的人，回来后使睚鲁的女儿复活。'
+  reason: '可4、5章给出次序。日期见“王国的比喻”“平静风浪”“鬼附的人与猪群”“睚鲁的女儿”和“两个瞎子和一个哑巴”事件（表A7-D）。'
+  checked_on: '2026-11-25'
   status: pending

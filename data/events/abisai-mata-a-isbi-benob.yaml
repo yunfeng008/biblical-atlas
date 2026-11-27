@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: últimos sucesos del reinado de David)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：大卫统治末期的事件）'
 narrative_order:
   series: 2-samuel
   order: 21015
@@ -38,5 +40,15 @@ links:
 - title: 2 Samuel 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/21/
   type: bible
+  zh:
+    title: '撒母耳记下 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/21/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚比筛杀死以实比诺，救了大卫'
+  summary: '在另一次与非利士人的战争中，大卫疲乏了，巨人以实比诺想要杀他。亚比筛救了他，杀了巨人；他手下的人发誓，王再也不要出战了。'
+  reason: '撒下21:15–17；《洞悉圣经》“以实比诺”。经文没有提到地点。日期：统治末期的事件，那时已在耶路撒冷（公元前1070年），根据《洞悉圣经》“撒母耳记”上下；撒母耳记下约写成于公元前1040年。'
+  checked_on: '2026-11-25'
+  status: 'pending'

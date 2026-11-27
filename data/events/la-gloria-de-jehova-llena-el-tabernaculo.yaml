@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1 de abib (nisán) de 1512 a.e.c.
+  zh:
+    text: '公元前1512年亚笔月（尼散月）1日'
   detail:
     month: nisan
     day: 1
@@ -35,5 +37,15 @@ links:
 - title: Éxodo 40 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/40/
   type: bible
+  zh:
+    title: '出埃及记 40（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/40/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '云彩遮盖帐幕，耶和华的荣耀充满会幕'
+  summary: '工程完成后，云彩停在帐幕上，耶和华的荣耀充满会幕，摩西不能进去。从此云彩指示营地何时起行。'
+  reason: '与竖立会幕是同一天（出40:17、33、34；民9:15），研究3和《洞悉圣经》“会幕”把那天定在公元前1512年。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jadon
 name: Jadón
 names:
 - name: Jadón
+  zh:
+    name: 雅顿
 perspicacia: '1200002285'
 summary: Meronotita que reparó con Melatías un tramo de la muralla de Jerusalén en 455 a.e.c. Por lo visto era de los alrededores
   de Mizpá.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jadón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jad%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅顿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E9%A1%BF/
 relations:
 - type: lived_in
   place: mizpa-de-benjamin
@@ -26,5 +31,14 @@ relations:
     de Mizpá.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:7称他们为基遍人和米斯巴人；米拉提是基遍人，《洞悉圣经》“雅顿”把雅顿安置在米斯巴附近。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 雅顿
+  reason: 《洞悉圣经》“雅顿”和“米伦人”；尼3:7。
+  summary: 米伦人，在公元前455年和米拉提一起修补了耶路撒冷城墙的一段。看来他来自米斯巴一带。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: rehum-funcionario-persa
 name: Rehúm
 names:
 - name: Rehúm
+  zh:
+    name: '利宏'
 perspicacia: 1200003684#3
 disambiguation: El alto funcionario persa de Esd 4; no el Rehúm que volvió con Zorobabel ni el levita o el sacerdote del mismo
   nombre.
@@ -14,6 +16,8 @@ date:
   type: anchored
   chronology: tnm
   text: 522 a.e.c.
+  zh:
+    text: '公元前522年'
 summary: Alto funcionario del gobierno persa al oeste del Éufrates. Con Simsái escribió a Artajerjes contra Jerusalén y, con
   la respuesta del rey, fue allí a parar por la fuerza la obra.
 reason: Perspicacia «Rehúm», núm. 3; Esd 4:8-24. El estudio 3 fecha en 522 a.e.c. la prohibición de la obra.
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Rehúm»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Reh%C3%BAm/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利宏”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E5%AE%8F/'
 - title: Esdras 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/4/
   type: bible
+  zh:
+    title: '以斯拉记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/以斯拉记/4/'
 relations:
 - type: lived_in
   place: samaria
@@ -38,6 +48,8 @@ relations:
   reason: Esd 4:17 pone en Samaria a sus compañeros; Perspicacia «Rehúm», núm. 3, cree probable que él viviera allí.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '拉4:17把他的同伴置于撒玛利亚；《洞悉圣经》“利宏”第3项认为他很可能是那里的人。'
 - type: tie
   person: artajerjes-bardiya-o-gaumata
   word: master
@@ -49,6 +61,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 522 a.e.c.
+    zh:
+      text: '公元前522年'
   sources:
   - esdras-4
   - si-3
@@ -57,6 +71,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '拉4:11、14：上书给王的人自称他的仆人，并说他们吃王宫的盐。研读3的年份。'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -64,3 +80,10 @@ distinct_from:
 - rehum-hijo-de-bani
 - rehum-cabeza-del-pueblo
 - rehum-sacerdote-de-zorobabel
+zh:
+  name: '利宏'
+  disambiguation: '拉4中的波斯高级官员；不是随所罗巴伯归回的利宏，也不是同名的利未人或祭司。'
+  summary: '波斯政府幼发拉底河以西地区的高级官员。他与伸帅一起上书亚达薛西控告耶路撒冷，并奉王命到那里强行制止工程。'
+  reason: '《洞悉圣经》“利宏”第3项；拉4:8-24。研读3将禁止工程的年份定在公元前522年。'
+  checked_on: '2026-11-27'
+  status: pending

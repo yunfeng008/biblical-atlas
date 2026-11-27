@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 647 y 601 a.e.c. (tiempo narrativo: profecía del siglo VII a.e.c., tras la comisión de Jeremías)'
+  zh:
+    text: 公元前647–601年（叙事时间：公元前七世纪的预言，在耶利米蒙召之后）
 places:
 - moab
 people:
@@ -31,13 +33,28 @@ links:
 - title: Jeremías 48 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/48/
   type: bible
+  zh:
+    title: 耶利米书 48（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/48/
 - title: 'Perspicacia: «Moab, moabitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Moab-moabitas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“摩押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E6%8A%BC/
 history:
 - date: '2026-10-13'
   change: 'Sale de la serie jeremias (orden 48001): el capítulo no nombra rey ni da año, y el libro va por temas, así que
     nada lo sitúa antes o después de los demás.'
   source: it-jeremias-libro
+  zh:
+    change: 从耶利米系列中去掉（顺序48001）：这一章没有提到王，也没有给出年份，耶利米书又是按主题编排的，所以没有什么能把它放在其他事件之前或之后。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米宣告摩押要倾覆
+  summary: 耶和华借耶利米宣告，一个毁灭者要因摩押的骄傲和对以色列的嘲笑，一座城接一座城地蹂躏摩押；基抹和他的百姓要被掳去，但最后他要把他们的俘虏带回来。
+  reason: 经文没有给出年份和地点：没有把任何人定位到具体地点。《洞悉圣经》“尼波”和“巴力·米恩”把它放在公元前七世纪，研究3把耶利米蒙召定在公元前647年。
+  checked_on: '2026-11-25'
+  status: pending

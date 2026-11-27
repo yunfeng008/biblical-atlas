@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c. (desde el mes de tisri)
+  zh:
+    text: '公元前607年（从提斯利月起）'
 companions: []
 summary: Enviado por Baalís, rey de Ammón, Ismael mata al gobernador Guedalías en Mizpá y se lleva cautivos hacia Ammón. Johanán
   lo alcanza en Gabaón y libera a los cautivos, pero él escapa con ocho hombres.
@@ -36,6 +38,8 @@ stops:
     type: anchored
     chronology: tnm
     text: tisri de 607 a.e.c.
+    zh:
+      text: '公元前607年提斯利月'
     detail:
       month: tisri
   note: Jer 40:14 dice que lo envió Baalís, rey de los ammonitas.
@@ -47,6 +51,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '耶40:14说亚扪人的王巴利斯派他来。'
+    reason: '耶41:1-10：他在七月里在米斯巴杀死基大利，掳走剩下的人。日期见“以实玛利在米斯巴暗杀基大利”事件。'
 - order: 2
   place: gabaon
   reference: Jer 41:12-14
@@ -59,6 +66,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '基遍的大水；脚注也说“大水池”。'
+    reason: '耶41:12-14：约哈难在基遍水边遇见他，俘虏都跟约哈难走了。同一个月，与暗杀同一个月。'
 - order: 3
   place: ammon
   reference: Jer 41:15
@@ -70,6 +80,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: '公元前607年'
   note: null
   reason: 'Jer 41:15: escapa con ocho de sus hombres a la tierra de los ammonitas. Año del suceso asesinato-de-guedalias.'
   sources:
@@ -78,3 +90,11 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '耶41:15：他带着八个人逃往亚扪人的地方。年份见“以实玛利在米斯巴暗杀基大利”事件。'
+zh:
+  name: '以实玛利杀死基大利，逃往亚扪'
+  summary: '受亚扪王巴利斯指使，以实玛利在米斯巴杀死省长基大利，带着俘虏往亚扪去。约哈难在基遍追上他，解救了俘虏，但他带着八个人逃走了。'
+  reason: '耶41:1把暗杀放在第七个月；研究3把它定在公元前607年（事件见“以实玛利在米斯巴暗杀基大利”）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: ciudad-de-nacor
 name: Ciudad de Nacor
 names:
 - name: Ciudad de Nacor
+  zh:
+    name: 拿鹤城
 type: city
 lat: null
 lon: null
@@ -23,6 +25,9 @@ candidates:
   - it-nacor
   - openbible-geo
   reason: 'Perspicacia «Nacor», núm. 2, párr. 2: pudo ser la propia Harán, donde vivía Labán.'
+  zh:
+    name: 哈兰
+    reason: 《洞悉圣经》“拿鹤”第2条第2段：它可能是哈兰本身，拉班住在那里。
 - name: Una ciudad cerca de Harán, quizá la Nahur de las tablillas de Mari
   geometry:
     type: zone
@@ -36,6 +41,10 @@ candidates:
   sources:
   - it-nacor
   reason: 'Perspicacia «Nacor», núm. 2, párr. 2: o un lugar cercano, quizá la Nahur que citan las tablillas de Mari.'
+  zh:
+    name: 哈兰附近的一座城，可能是马里泥板上的纳胡尔
+    reason: 《洞悉圣经》“拿鹤”第2条第2段：或者附近的一个地方，可能是马里泥板提到的纳胡尔。
+    note: 中心在哈兰的点；50公里的半径，因为只说它在附近。
 summary: Ciudad de Mesopotamia donde el siervo de Abrahán buscó esposa para Isaac y donde Rebeca le dio de beber junto a un
   pozo. Pudo ser la misma Harán u otra ciudad cercana.
 reason: Perspicacia «Nacor», núm. 2, párr. 2, y «Rebeca», párr. 3; Gé 24:10. No hay un punto seguro.
@@ -48,8 +57,21 @@ links:
 - title: 'Perspicacia: «Nacor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nacor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿鹤”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E9%B9%A4/
 - title: Génesis 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/24/
   type: bible
+  zh:
+    title: 创世记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/24/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 拿鹤城
+  summary: 美索不达米亚的一座城，亚伯拉罕的仆人在那里为以撒找妻子，利百加在井边给他水喝。它可能是哈兰本身，也可能是附近的另一座城。
+  reason: 《洞悉圣经》“拿鹤”第2条第2段和“利百加”第3段；创24:10。没有一个可靠的点。
+  checked_on: '2026-11-25'
+  status: pending

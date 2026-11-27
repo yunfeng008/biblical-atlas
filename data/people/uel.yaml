@@ -3,6 +3,8 @@ id: uel
 name: Uel
 names:
 - name: Uel
+  zh:
+    name: 乌益勒
 perspicacia: '1200004501'
 summary: Israelita de los hijos de Baní. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Uel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌益”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E7%9B%8A/
 relations:
 - type: kin
   person: bani-antepasado-de-doce-repatriados
@@ -25,5 +30,14 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:34把他列在巴尼的子孙中；《洞悉圣经》“乌益勒”。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 乌益勒
+  reason: 《洞悉圣经》“乌益勒”；拉10:34、44。
+  summary: 巴尼子孙中的以色列人。他娶了外邦女子为妻，以斯拉纠正这些婚姻时（公元前468–467年），他把她们连同儿女都打发走了。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Principios de 33 e.c., antes de la llegada a Betania
+  zh:
+    text: '公元33年初，来到伯大尼之前'
 places:
 - perea
 people:
@@ -32,3 +34,11 @@ narrative_order:
 search: Santiago y Juan piden los primeros puestos
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '雅各和约翰求首位'
+  summary: '雅各和约翰带着母亲，求耶稣让他们在王国里坐在他的左右。耶稣教导说，最大的要做仆人，就像他来是要舍命一样。'
+  reason: '附录A7-F的表格给出了时间和地点。表格说“可能在比利亚”；《耶稣》第98章。'
+  search: '雅各和约翰求首位'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: pelatias-hijo-de-benaya
 name: Pelatías
 names:
 - name: Pelatías
+  zh:
+    name: 毗拉提
 perspicacia: 1200003420#2
 disambiguation: Pelatías hijo de Benaya, el príncipe que muere en la visión de Eze 11 (núm. 2 de Perspicacia); no el simeonita
   hijo de Isí ni el nieto de Zorobabel.
@@ -22,9 +24,15 @@ links:
 - title: 'Perspicacia: «Pelatías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pelat%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比拉提”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%89%E6%8F%90/
 - title: Ezequiel 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/11/
   type: bible
+  zh:
+    title: 以西结书 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/11/
 relations:
 - type: kin
   person: benaya-padre-de-pelatias
@@ -36,6 +44,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 结11:1、13称他为比拿雅的儿子毗拉提；《洞悉圣经》“比拿雅”第8条。
 - type: lived_in
   place: jerusalen
   sources:
@@ -45,6 +55,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 结11:1-3：他是谋划在这城里行恶的百姓首领之一，按11:3的注释，这城就是耶路撒冷。
 - type: died_in
   place: jerusalen
   inferred: true
@@ -55,5 +67,15 @@ relations:
   reason: 'Eze 11:1, 13: muere cuando Ezequiel acaba de profetizar contra los príncipes de la puerta del templo. Perspicacia
     «Pelatías», núm. 2, da la muerte sin el sitio; el lugar es deducción nuestra.'
   checked_on: '2026-10-13'
+  zh:
+    reason: 结11:1、13：以西结刚说完攻击圣殿门口首领们的预言，他就死了。《洞悉圣经》“毗拉提”第2条只说他死了，没有说地点；地点是我们推断的。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 比拿雅的儿子毗拉提，就是结11章异象中死去的首领（《洞悉圣经》第2条）；不是西缅人以示的儿子毗拉提，也不是所罗巴伯的孙子毗拉提。
+  name: 毗拉提
+  reason: 《洞悉圣经》“毗拉提”第2条；结11:1-13。异象的年份公元前612年，见《全部圣经》第26卷第12段。
+  summary: 耶路撒冷百姓的首领，比拿雅的儿子。以西结在异象中看见他和雅撒尼亚在一起谋划危害这城；先知刚讲完信息，毗拉提就死了。
+  checked_on: '2026-11-27'
+  status: pending

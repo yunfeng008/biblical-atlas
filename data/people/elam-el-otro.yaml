@@ -3,6 +3,8 @@ id: elam-el-otro
 name: Elam
 names:
 - name: Elam
+  zh:
+    name: 以拦
 perspicacia: 1200001274#5
 summary: 'El que Esdras llama «el otro Elam»: cabeza de una familia que volvió con Zorobabel, también con 1.254 descendientes.'
 reason: Perspicacia «Elam», núm. 5; Esd 2:31.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Elam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“埃兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%83%E5%85%B0/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -23,3 +28,11 @@ distinct_from:
 - elam-hijo-de-sem
 - elam-levita-de-la-inauguracion
 disambiguation: Elam núm. 5 de Perspicacia, «el otro Elam» de Esd 2:31; no el de Esd 2:7 ni el hijo de Sem.
+
+zh:
+  disambiguation: 《洞悉圣经》“以拦”第5条，拉2:31的“另一个以拦”；不是拉2:7的以拦，也不是闪的儿子以拦。
+  name: 以拦
+  reason: 《洞悉圣经》“以拦”第5条；拉2:31。
+  summary: 以斯拉所说的“另一个以拦”：一个家族的首领，随所罗巴伯回来，后代也是1254人。
+  checked_on: '2026-11-27'
+  status: pending

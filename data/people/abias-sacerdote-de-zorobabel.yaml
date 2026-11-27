@@ -3,6 +3,8 @@ id: abias-sacerdote-de-zorobabel
 name: Abías
 names:
 - name: Abías
+  zh:
+    name: 亚比雅
 perspicacia: 1200000041#8
 summary: Cabeza de familia sacerdotal entre los que volvieron con Zorobabel y Jesúa. Una generación más tarde, en días de
   Joiaquim y de Nehemías, Zicrí representaba a la casa de Abías.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Abías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 12:1, 7: va entre los jefes de los sacerdotes que subieron con Zorobabel y Jesúa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:1、7：他属于随所罗巴伯和耶书亚上去的祭司首领。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -36,3 +43,11 @@ distinct_from:
 - abias-sacerdote-firmante
 disambiguation: 'Abías núm. 8 de Perspicacia: el cabeza de familia sacerdotal del regreso con Zorobabel (Ne 12:4); no los
   demás Abías que registra Perspicacia «Abías».'
+
+zh:
+  disambiguation: 《洞悉圣经》第8条的亚比雅：随所罗巴伯回归的祭司家族首领（尼12:4）；不是《洞悉圣经》“亚比雅”记载的其他亚比雅。
+  name: 亚比雅
+  reason: 《洞悉圣经》“亚比雅”第8条；尼12:1-7、17。
+  summary: 随所罗巴伯和耶书亚回来的祭司家族的首领。再过一代，在约雅金和尼希米时代，心利代表亚比雅家族。
+  checked_on: '2026-11-27'
+  status: pending

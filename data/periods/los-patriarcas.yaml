@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 2370-1513 a.e.c.
+  zh:
+    text: '公元前2370–1513年'
 summary: Después del Diluvio la gente se dispersa desde Babel. Abrahán recibe la promesa, y su nieto Jacob baja con su familia
   a Egipto, donde acaban esclavos.
 reason: 'Estudio 3, párr. 8 a 11: el Diluvio empieza en 2370 a.e.c. e Israel sale de Egipto en 1513 a.e.c. Comparte con las
@@ -21,3 +23,11 @@ search: patriarcas Abrahán Isaac Jacob
 checked_on: '2026-09-28'
 status: verified
 note: 'El año frontera se repite a propósito: es el último de una época y el primero de la siguiente.'
+zh:
+  name: '列祖时期'
+  summary: '洪水之后，人从巴别分散各地。亚伯拉罕领受应许，他的孙子雅各带着全家下到埃及，最后在那里沦为奴隶。'
+  reason: '研究3第8至11段：洪水始于公元前2370年，以色列人出埃及在公元前1513年。与相邻时期共有的只有分界年份。'
+  search: '列祖 亚伯拉罕 以撒 雅各'
+  note: '分界年份是特意重复的：它既是上一个时期的最后一年，也是下一个时期的第一年。'
+  checked_on: '2026-11-27'
+  status: pending

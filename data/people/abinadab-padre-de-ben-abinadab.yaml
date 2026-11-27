@@ -3,6 +3,8 @@ id: abinadab-padre-de-ben-abinadab
 name: Abinadab
 names:
 - name: Abinadab
+  zh:
+    name: 亚比拿达
 perspicacia: 1200000046#4
 disambiguation: Abinadab, padre de un comisario de Salomón; no el de Quiryat-Jearim, ni el hijo de Jesé, ni el hijo de Saúl.
 distinct_from:
@@ -18,5 +20,16 @@ links:
 - title: 'Perspicacia: «Abinadab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abinadab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比拿达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E6%8B%BF%E8%BE%BE/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 所罗门一位官员的父亲亚比拿达；不是基列耶琳的那位、不是耶西的儿子，也不是扫罗的儿子。
+  name: 亚比拿达
+  reason: 《洞悉圣经》“亚比拿达”第4条；王上4:7、11。
+  summary: 便亚比拿达的父亲，便亚比拿达是所罗门在多珥山区的官员，娶了王的女儿他法为妻。
+  checked_on: '2026-11-27'
+  status: pending

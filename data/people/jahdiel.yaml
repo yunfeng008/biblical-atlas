@@ -3,6 +3,8 @@ id: jahdiel
 name: Jahdiel
 names:
 - name: Jahdiel
+  zh:
+    name: 雅叠
 perspicacia: '1200002293'
 summary: Jefe de familia manasita al este del Jordán, guerrero valiente. Sus descendientes, infieles a Jehová, acabaron desterrados
   por los asirios.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jahdiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jahdiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅叠”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%8F%A0/
 relations:
 - type: lived_in
   place: basan
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 5:23: los manasitas del este ocupaban la tierra de Basán a Baal-Hermón y el Hermón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:23：约旦河东的玛拿西人占据了从巴珊到巴力黑门和黑门的地。
 - type: kin
   person: manases-hijo-de-jose
   word: ancestor
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 5:23, 24: jefe de una familia manasita del este del Jordán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:23、24：他是约旦河东玛拿西一个家族的首领。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅叠
+  reason: 《洞悉圣经》“雅叠”；代上5:23-26。
+  summary: 约旦河东玛拿西家族的首领，是英勇的战士。他的后裔对耶和华不忠，最终被亚述人掳去。
+  checked_on: '2026-11-27'
+  status: pending

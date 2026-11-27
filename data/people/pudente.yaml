@@ -3,6 +3,8 @@ id: pudente
 name: Pudente
 names:
 - name: Pudente
+  zh:
+    name: '布田'
 perspicacia: '1200003578'
 date:
   from: 65
@@ -22,9 +24,15 @@ links:
 - title: 'Perspicacia: «Pudente»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pudente/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“布田”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%83%E7%94%B0/'
 - title: 2 Timoteo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-timoteo/4/
   type: bible
+  zh:
+    title: '提摩太后书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/提摩太后书/4/'
 relations:
 - type: accompanies
   person: pablo
@@ -46,5 +54,13 @@ relations:
     con él (2Ti 4:21).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“布田”把他列在保罗最后的日子里陪伴他的人当中；经文只说他和保罗一起问候（提后4:21）。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '布田'
+  summary: '保罗最后的日子里陪伴他的基督徒，从罗马向提摩太问候（提后4:21）。'
+  reason: '《洞悉圣经》“布田”；提后4:21。信的日期约在65年（圣经卷目）。'
+  checked_on: '2026-11-25'
+  status: pending

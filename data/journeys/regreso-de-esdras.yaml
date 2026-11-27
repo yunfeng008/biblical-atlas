@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 468 a.e.c. (del 1 de nisán al 1 de ab)
+  zh:
+    text: '公元前468年（尼散月初一到阿布月初一）'
 companions:
 - guersom-descendiente-de-finehas
 - daniel-descendiente-de-itamar
@@ -103,6 +105,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1 de nisán de 468 a.e.c.
+    zh:
+      text: '公元前468年尼散月初一'
     detail:
       month: nisan
       day: 1
@@ -113,6 +117,9 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '他带着王的信，王准许愿意去的人和他同去。'
+    reason: '拉7:6、9：他在正月初一离开巴比伦。“以斯拉在468年回归”事件的年份（研究3）。'
 - order: 2
   place: rio-ahava
   reference: Esd 8:15-31
@@ -124,6 +131,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 12 de nisán de 468 a.e.c. (salida hacia Jerusalén)
+    zh:
+      text: '公元前468年尼散月十二日（出发去耶路撒冷）'
     detail:
       month: nisan
       day: 12
@@ -136,6 +145,9 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '他们安营三天。从那里派人去卡西斐雅请利未人来（拉8:17），那是地图上没有定出的地方，他们在出发之前禁食。'
+    reason: '拉8:15、21和31：他在往亚哈瓦去的河边集合众人，正月十二日从那里出发。'
 - order: 3
   place: jerusalen
   reference: Esd 7:8, 9; 8:32-36
@@ -147,6 +159,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1 de ab de 468 a.e.c.
+    zh:
+      text: '公元前468年阿布月初一'
     detail:
       month: ab
       day: 1
@@ -158,3 +172,12 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '第四天，他们把带来的捐献在圣殿里点数过秤交出来。'
+    reason: '拉7:9和8:32：他在五月初一进入耶路撒冷。“以斯拉在468年回归”事件的日期。'
+zh:
+  name: '以斯拉回归'
+  summary: '祭司兼文士以斯拉拿着亚达薛西王的信，在亚哈瓦河边集合愿意回去的人，找来利未人，禁食求保护，四个月后没有护卫就到了耶路撒冷。'
+  reason: '研究3把以斯拉的回归定在公元前468年（“以斯拉在468年回归”事件）。拉7:9和8:31给出出发和到达的日子。'
+  checked_on: '2026-11-27'
+  status: pending

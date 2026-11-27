@@ -3,9 +3,14 @@ id: rio-abana
 name: Río Abaná
 names:
 - name: Río Abaná
+  zh:
+    name: '亚巴拿河'
 - name: Nahr Barada
   modern: true
   note: Río con el que Perspicacia identifica normalmente el Abaná; cruza el norte de Damasco.
+  zh:
+    name: '巴拉达河'
+    note: '《洞悉圣经》通常认为这条河就是亚巴拿河；它穿过大马士革北部。'
 type: river
 lat: 33.513542
 lon: 36.305
@@ -25,8 +30,21 @@ links:
 - title: 'Perspicacia: «Abaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aban%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚罢拿河”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%BD%A2%E6%8B%BF%E6%B2%B3/'
 - title: 2 Reyes 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/5/
   type: bible
+  zh:
+    title: '列王纪下 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/5/'
 checked_on: '2026-10-03'
 status: verified
+zh:
+  name: '亚巴拿河'
+  summary: '大马士革的河，叙利亚将军乃缦认为它和法珥法河比约旦河更好。通常认为是巴拉达河，从安提黎巴嫩山流下，穿过该城，灌溉绿洲。'
+  reason: '《洞悉圣经》“亚巴拿”第1、2段；王下5:12。OpenBible：仅取该点。'
+  coord_note: 'OpenBible中巴拉达河的代表点，即《洞悉圣经》认定与该河对应的河流。该点距大马士革的代表点0.3公里，因为根据《洞悉圣经》“亚巴拿”条目，这条河穿过该城北部。'
+  checked_on: '2026-11-27'
+  status: pending

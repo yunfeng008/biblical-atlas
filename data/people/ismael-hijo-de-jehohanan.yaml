@@ -3,6 +3,8 @@ id: ismael-hijo-de-jehohanan
 name: Ismael
 names:
 - name: Ismael
+  zh:
+    name: 以实玛利
 perspicacia: 1200002215#4
 disambiguation: Ismael hijo de Jehohanán, jefe de cien en la coronación de Jehoás; no Ismael hijo de Abrahán ni Ismael hijo
   de Netanías, el que mató a Guedalías.
@@ -20,6 +22,8 @@ date:
   type: anchored
   chronology: tnm
   text: 898 a.e.c.
+  zh:
+    text: 公元前898年
 summary: Hijo de Jehohanán. Fue uno de los cinco jefes de cien que se aliaron con Jehoiadá en 898 a.e.c. para quitar el trono
   a Atalía y coronar a Jehoás.
 reason: Perspicacia «Ismael», núm. 4; 2Cr 23:1. Año de la coronación de Jehoás, 898 a.e.c., según el estudio 3.
@@ -31,6 +35,9 @@ links:
 - title: 'Perspicacia: «Ismael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ismael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以实玛利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9/
 relations:
 - type: kin
   person: jehohanan-padre-de-ismael
@@ -42,5 +49,15 @@ relations:
   reason: 2Cr 23:1 lo llama Ismael hijo de Jehohanán.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下23:1称他为约哈难的儿子以实玛利。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 约哈难的儿子以实玛利，是约阿施加冕时的百夫长；不是亚伯拉罕的儿子以实玛利，也不是杀害基大利的尼探雅的儿子以实玛利。
+  name: 以实玛利
+  reason: 《洞悉圣经》“以实玛利”第4条；代下23:1。约阿施加冕的年份是公元前898年，据研究3。
+  summary: 约哈难的儿子。他是五位百夫长之一，公元前898年和耶何耶大结盟，废黜亚他利雅，拥立约阿施作王。
+  checked_on: '2026-11-27'
+  status: pending

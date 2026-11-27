@@ -3,6 +3,8 @@ id: saul
 name: Saúl
 names:
 - name: Saúl
+  zh:
+    name: 扫罗
 date:
   from: -1116
   to: -1077
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1117-c. 1078 a.e.c.
+  zh:
+    text: 公元前1117年–约公元前1078年
 summary: Benjamita, hijo de Quis. Samuel lo ungió como primer rey de Israel. Desobedeció a Jehová y fue rechazado; la víspera
   de caer ante los filisteos en el monte Guilboa, consultó a una médium en En-Dor.
 reason: Perspicacia «Saúl», párr. 1, 3 y 16; 1Sa 10:1, 24; 28:7-25. El estudio 3 fecha su unción en 1117 y pone hacia 1078
@@ -53,9 +57,15 @@ links:
 - title: 'Perspicacia: «Saúl»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sa%C3%BAl/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“扫罗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%AB%E7%BD%97/
 - title: 1 Samuel 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/10/
   type: bible
+  zh:
+    title: 撒母耳记上 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/10/
 relations:
 - type: lived_in
   place: guibea-de-benjamin
@@ -72,6 +82,8 @@ relations:
   reason: Perspicacia «Guibeah», núm. 2, dice que era su hogar (1Sa 10:26).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“基比亚”第2条说那里是他的家（撒上10:26）。
 - type: kin
   person: quis-hijo-de-ner
   word: father
@@ -89,6 +101,8 @@ relations:
   reason: Hch 13:21 lo llama Saúl hijo de Quis; Perspicacia «Quis», núm. 3.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 徒13:21称他为基士的儿子扫罗；《洞悉圣经》“基士”第3条。
 - type: kin
   person: ahinoam-hija-de-ahimaaz
   word: wife
@@ -99,6 +113,8 @@ relations:
   reason: '1Sa 14:50: la esposa de Saúl era Ahinoam.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上14:50：扫罗的妻子是亚希暖。
 - type: kin
   person: abner
   word: uncle
@@ -109,6 +125,8 @@ relations:
   reason: 1Sa 14:50 llama a Abner tío de Saúl; Perspicacia «Abner» lo confirma con 1 Crónicas, que hace a Quis hermano de Abner.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上14:50称押尼珥为扫罗的叔叔；《洞悉圣经》“押尼珥”用历代志证实了这一点，历代志说基士是押尼珥的兄弟。
 - type: died_in
   place: monte-guilboa
   inferred: false
@@ -122,6 +140,8 @@ relations:
     núm. 2, fecha la batalla en 1078.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上31:1-6：他被弓箭手射伤，在基利波山上伏在自己的刀上。《洞悉圣经》“约拿单”第2条把这场战役定在公元前1078年。
 - type: kin
   person: rizpa
   word: concubine
@@ -133,20 +153,37 @@ relations:
   reason: '2Sa 3:7: Saúl había tenido una concubina llamada Rizpá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下3:7：扫罗有一个名叫利斯巴的妾。
 perspicacia: '1200003847'
 history:
 - date: '2026-09-29'
   change: Se añade la consulta a la médium de En-Dor (1Sa 28:7-25), que 1Cr 10:13 da como una de las causas de su muerte.
   source: 1-samuel-28
+  zh:
+    change: 摘要补充了他求问隐多珥交鬼的人（撒上28:7-25），代上10:13把这列为他死亡的原因之一。
 - date: '2026-09-29'
   change: La fecha acababa en 1077, el año en que David empieza a reinar. Saúl murió antes, en la batalla en que cayó Jonatán
     en 1078 (Perspicacia «Jonatán», núm. 2); el estudio 3 cierra 1 Samuel hacia 1078.
   source: it-jonatan
+  zh:
+    change: 日期原来以公元前1077年（大卫开始作王的那一年）为终点。扫罗死得更早，死在约拿单战死的公元前1078年那场战役里（《洞悉圣经》“约拿单”第2条）；研究3把撒母耳记上结束于约公元前1078年。
 - date: '2026-09-29'
   change: La razón cita ahora de dónde sale el final de la fecha (1078) y la consulta de En-Dor.
   source: it-jonatan
+  zh:
+    change: 理由现在说明了日期终点（公元前1078年）的出处和隐多珥求问的事。
 checked_on: '2026-10-12'
 status: verified
 not_claimed:
 - 'Que un amalequita matara a Saúl: el relato dice que se echó sobre su espada, y Perspicacia «Saúl» llama mentira a lo que
   aquel contó a David.'
+
+zh:
+  name: 扫罗
+  not_claimed:
+  - 一个亚玛力人杀了扫罗：记载说他伏在自己的刀上，《洞悉圣经》“扫罗”说那人告诉大卫的话是谎言。
+  reason: 《洞悉圣经》“扫罗”第1、3、16段；撒上10:1、24；28:7-25。研究3把他受膏定在公元前1117年，把撒母耳记上的结尾定在约公元前1078年；约拿单在公元前1078年和他一起战死（《洞悉圣经》“约拿单”第2条）。
+  summary: 便雅悯人，基士的儿子。撒母耳膏立他为以色列第一位王。他违背耶和华而被弃绝；在基利波山败给非利士人前夜，他去隐多珥求问一个交鬼的人。
+  checked_on: '2026-11-27'
+  status: pending

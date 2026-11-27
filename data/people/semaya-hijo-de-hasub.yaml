@@ -3,6 +3,8 @@ id: semaya-hijo-de-hasub
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#16
 summary: Levita merarita, hijo de Hasub, que vivió en Jerusalén después del destierro en Babilonia.
 reason: Perspicacia «Semaya», núm. 16; 1Cr 9:14.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 relations:
 - type: kin
   person: hasub-hijo-de-azricam
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 9:14: Semaya, hijo de Hasub.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:14：哈述的儿子示玛雅。
 - type: kin
   person: merari
   word: ancestor
@@ -34,6 +41,8 @@ relations:
   reason: '1Cr 9:14: de los descendientes de Merarí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:14：他是米拉利的后代。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -44,6 +53,8 @@ relations:
   reason: '1Cr 9:14, 34: jefe de los levitas que vivían en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:14、34：他是住在耶路撒冷的利未人的首领。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -75,3 +86,11 @@ distinct_from:
 - semaya-sacerdote-de-la-inauguracion
 disambiguation: 'Semaya núm. 16 de Perspicacia: levita merarita, hijo de Hasub. No el descendiente de Jedutún ni el profeta
   de Rehoboam.'
+
+zh:
+  disambiguation: 《洞悉圣经》“示玛雅”第16条：米拉利族利未人，哈述的儿子。不是耶杜顿的后代，也不是罗波安时代的先知。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第16条；代上9:14。
+  summary: 米拉利族利未人，哈述的儿子，被掳到巴比伦之后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

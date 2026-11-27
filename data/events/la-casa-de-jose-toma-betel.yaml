@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1117 a.e.c. (tiempo narrativo: tras el reparto de la tierra y antes del primer rey)'
+  zh:
+    text: '公元前1467年至公元前1117年之间（叙事时间：分地之后、第一位王之前）'
 narrative_order:
   series: jueces
   order: 1022
@@ -31,5 +33,15 @@ links:
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: '士师记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约瑟家攻取伯特利'
+  summary: '约瑟家派探子去伯特利，那城以前叫路斯。一个出城的人把入口指给他们，换取性命；他们用刀夺取那城，放他和他的家人离开。'
+  reason: '《洞悉圣经》“伯特利”第1条：是约瑟家攻取了它；记载从1473年起就称它为伯特利，攻取之后路斯这个名字就不再用了。“路斯”（二）第1条。士1:22-25。界限：公元前1467年和公元前1117年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

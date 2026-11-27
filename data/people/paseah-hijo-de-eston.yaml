@@ -3,6 +3,8 @@ id: paseah-hijo-de-eston
 name: Paséah
 names:
 - name: Paséah
+  zh:
+    name: 巴西雅
 perspicacia: 1200003395#1
 disambiguation: Paséah hijo de Estón (núm. 1 de Perspicacia); no el antepasado de netineos ni el padre de Joiadá.
 summary: Judaíta de la línea de Kelub, hermano de Suha; hijo de Estón.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Paséah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pas%C3%A9ah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴西亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E8%A5%BF%E4%BA%9A/
 relations:
 - type: kin
   person: eston
@@ -25,8 +30,18 @@ relations:
   reason: '1Cr 4:12: Estón fue padre de Paséah.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:12：以斯顿是巴西雅的父亲。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - paseah-netineo
 - paseah-padre-de-joiada
+
+zh:
+  disambiguation: 以斯顿的儿子巴西雅（《洞悉圣经》第1条）；不是尼提宁人的先祖，也不是耶何耶大的父亲。
+  name: 巴西雅
+  reason: 《洞悉圣经》“巴西雅”；代上4:12。
+  summary: 犹大人，出自基绿一脉，是舒哈的兄弟；以斯顿的儿子。
+  checked_on: '2026-11-27'
+  status: pending

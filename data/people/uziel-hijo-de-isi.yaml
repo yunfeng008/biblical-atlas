@@ -3,6 +3,8 @@ id: uziel-hijo-de-isi
 name: Uziel
 names:
 - name: Uziel
+  zh:
+    name: 乌薛
 perspicacia: 1200004536#5
 disambiguation: Uziel hijo de Isí, simeonita (núm. 5 de Perspicacia); no el levita hijo de Cohat ni el orfebre de Nehemías.
 summary: Simeonita, hijo de Isí y contemporáneo de Ezequías. Con sus hermanos guió a 500 hombres al monte Seír para acabar
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Uziel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uziel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%96%9B/
 relations:
 - type: kin
   person: isi-simeonita
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 4:42: uno de los hijos de Isí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:42：以示的儿子之一。
 - type: lived_in
   place: seir
   inferred: false
@@ -34,6 +41,8 @@ relations:
   reason: '1Cr 4:42, 43: los simeonitas que guiaba se quedaron a vivir en el monte Seír.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:42、43：他带领的西缅人留下来住在西珥山。
 distinct_from:
 - uziel-hijo-de-cohat
 - uziel-de-benjamin
@@ -42,3 +51,11 @@ distinct_from:
 - uziel-hijo-de-harhaya
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以示的儿子乌薛，西缅人（《洞悉圣经》第5条），不是哥辖的儿子利未人乌薛，也不是尼希米时代的金匠乌薛。
+  name: 乌薛
+  reason: 《洞悉圣经》“乌薛”；代上4:42、43。
+  summary: 西缅人，以示的儿子，是希西家的同时代人。他和兄弟们带领五百人上西珥山，消灭残余的亚玛力人，在那里定居。
+  checked_on: '2026-11-27'
+  status: pending

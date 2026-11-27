@@ -3,6 +3,8 @@ id: david
 name: David
 names:
 - name: David
+  zh:
+    name: 大卫
 date:
   from: -1076
   to: -1037
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1077-1038 a.e.c.
+  zh:
+    text: 公元前1077-1038年
 summary: Hijo menor de Jesé, de Belén. Pastor ungido por Samuel, reinó siete años y medio en Hebrón y luego en Jerusalén,
   que tomó a los jebuseos. Jehová pactó con él un reino duradero.
 reason: Perspicacia «David», párr. 3, 4, 20 y 21; 2Sa 5:4-10. La lámina B7 da el reinado de 1077 a 1038 y el pacto hacia 1070.
@@ -107,9 +111,15 @@ links:
 - title: 'Perspicacia: «David»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/David/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“大卫”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E5%8D%AB/
 - title: 2 Samuel 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/5/
   type: bible
+  zh:
+    title: 撒母耳记下 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/5/
 relations:
 - type: born_in
   place: belen
@@ -120,6 +130,8 @@ relations:
   reason: 'Perspicacia «David», párr. 4: Belén era su pueblo natal.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“大卫”第4段：伯利恒是他的家乡。
 - type: succeeds
   person: saul
   inferred: false
@@ -134,6 +146,8 @@ relations:
   checked_on: '2026-10-12'
   office: king
   status: verified
+  zh:
+    reason: 公元前1077年，扫罗死后，犹大人膏他为王（撒下2:4）。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -152,6 +166,8 @@ relations:
   reason: Hizo de Jerusalén su capital y gobernó allí 33 años (2Sa 5:5-9).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 他以耶路撒冷为都，在那里统治33年（撒下5:5—9）。
 - type: kin
   person: jese
   word: father
@@ -174,6 +190,8 @@ relations:
   reason: Rut 4:17 y 22.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 得4:17、22。
 - type: kin
   person: bat-seba
   word: wife
@@ -188,6 +206,8 @@ relations:
     Salomón con ella.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下11:27：守丧期满，大卫把她接回家，娶了她；12:24称她为他的妻子。太1:6：他和她生了所罗门。
 - type: died_in
   place: jerusalen
   inferred: true
@@ -199,6 +219,8 @@ relations:
     da sepultado en la Ciudad de David (1Re 2:10).'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 徒2:29：他死了，被埋葬，他的坟墓直到今日还在我们这里。《洞悉圣经》“大卫”说他葬在大卫城（王上2:10）。
 - type: tie
   person: saul
   word: master
@@ -213,6 +235,8 @@ relations:
     lo llama jefe de la guardia del rey.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上16:21—23：他进入扫罗的侍奉，扫罗立他作拿兵器的，听他弹琴；撒上22:14亚希米勒称他为王的护卫长。
 - type: lived_in
   place: belen
   inferred: false
@@ -223,6 +247,8 @@ relations:
   reason: '1Sa 17:15: iba y venía a Belén para cuidar las ovejas de su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上17:15：他往返伯利恒，照看父亲的羊。
 - type: kin
   person: mical
   word: wife
@@ -238,6 +264,8 @@ relations:
   reason: '1Sa 18:27: Saúl le da a su hija Mical por esposa; 19:11 la llama esposa de David.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上18:27：扫罗把女儿米甲给他作妻子；19:11称她为大卫的妻子。
 - type: kin
   person: saul
   word: father_in_law
@@ -250,6 +278,8 @@ relations:
   reason: '1Sa 18:18-27: se convierte en yerno del rey al casarse con Mical.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上18:18—27：他娶米甲为妻，成为王的女婿。
 - type: lived_in
   place: queila
   inferred: false
@@ -261,6 +291,8 @@ relations:
     que vivía allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上23:5、7、13：救了基伊拉后，他留在城里，直到逃离扫罗；《洞悉圣经》“扫罗”和“大卫”说他住在那里。
 - type: kin
   person: abigail-esposa-de-david
   word: wife
@@ -276,6 +308,8 @@ relations:
   reason: '1Sa 25:39-42: la pide por esposa y ella se convierte en su esposa.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上25:39—42：他求娶她，她成了他的妻子。
 - type: kin
   person: ahinoam-esposa-de-david
   word: wife
@@ -291,6 +325,8 @@ relations:
   reason: '1Sa 25:43: también se había casado con Ahinoam, de Jezreel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上25:43：他也娶了耶斯列人亚希暖。
 - type: lived_in
   place: gat
   inferred: false
@@ -300,6 +336,8 @@ relations:
   reason: '1Sa 27:3: se instala en Gat con Akís, con sus hombres y sus familias.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上27:3：他带着部下和家眷住在迦特的亚吉那里。
 - type: lived_in
   place: ziclag
   inferred: false
@@ -312,6 +350,8 @@ relations:
   reason: '1Sa 27:6, 7: Akís le da Ziclag y vive en el campo filisteo un año y cuatro meses.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上27:6、7：亚吉把洗革拉给他，他在非利士地住了一年零四个月。
 - type: tie
   person: gad-profeta
   word: adviser
@@ -323,6 +363,8 @@ relations:
   reason: '1Sa 22:5: el profeta Gad aconseja a David que deje el refugio y vuelva a Judá; Perspicacia «Gad», núm. 3.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上22:5：先知迦得劝大卫离开避难所，回到犹大；《洞悉圣经》“迦得”第3条。
 - type: tie
   person: akis
   word: master
@@ -335,6 +377,8 @@ relations:
   reason: '1Sa 27:5, 12: David se llama siervo de Akís, y el rey cree que lo será siempre. Perspicacia «Akís», párr. 2.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上27:5、12：大卫自称亚吉的仆人，王以为他永远是自己的仆人。《洞悉圣经》“亚吉”第2段。
 - type: tie
   person: ahitofel
   word: adviser
@@ -347,6 +391,8 @@ relations:
   reason: 2Sa 15:12 llama a Ahitofel consejero de David, y 16:23 dice que su consejo se tenía como si viniera de Dios.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下15:12称亚希多弗为大卫的谋士，16:23说他的计谋被看作从神而来的。
 - type: lived_in
   place: hebron
   date:
@@ -357,6 +403,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1077-1070 a.e.c.
+    zh:
+      text: 公元前1077-1070年
   inferred: false
   sources:
   - 2-samuel-2
@@ -375,6 +423,8 @@ relations:
     3).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下2:1—3、11：他带着自己的人上希伯仑，在那里作王七年零六个月，公元前1077—1070年（研究3）。
 - type: kin
   person: zeruya
   word: sister
@@ -387,6 +437,8 @@ relations:
     media hermana.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:16说洗鲁雅是耶西众子的姐妹；《洞悉圣经》“洗鲁雅”和“大卫”认为她可能只是同父异母的姐妹。
 - type: kin
   person: maaca-hija-de-talmai
   word: wife
@@ -398,6 +450,8 @@ relations:
   reason: 2Sa 3:3 la da como madre de su hijo Absalón; Perspicacia «Maacá», núm. 5, la llama esposa de David.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:3说她是他儿子押沙龙的母亲；《洞悉圣经》“玛迦”第5条称她为大卫的妻子。
 - type: kin
   person: haguit
   word: wife
@@ -409,6 +463,8 @@ relations:
   reason: 2Sa 3:4 la da como madre de su hijo Adonías; Perspicacia «Haguit» la llama esposa de David.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:4说她是他儿子亚多尼雅的母亲；《洞悉圣经》“哈及”称她为大卫的妻子。
 - type: kin
   person: abital
   word: wife
@@ -420,6 +476,8 @@ relations:
   reason: 2Sa 3:4 la da como madre de su hijo Sefatías; Perspicacia «Abital» la cuenta entre sus esposas.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:4说她是他儿子示法提雅的母亲；《洞悉圣经》“亚比他”把她算在大卫的妻子当中。
 - type: kin
   person: egla
   word: wife
@@ -431,6 +489,8 @@ relations:
   reason: '2Sa 3:5: Itream era hijo de su esposa Eglá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:5：以特念是他妻子以格拉的儿子。
 - type: kin
   person: abigail-hija-de-nahas
   word: sister
@@ -441,6 +501,8 @@ relations:
   reason: 1Cr 2:13-16 la pone entre las hermanas de los hijos de Jesé; Perspicacia «Abigail», núm. 2, duda si era media hermana.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:13—16把她列在耶西众子的姐妹当中；《洞悉圣经》“亚比该”第2条怀疑她是不是同父异母的姐妹。
 - type: kin
   person: abisag
   word: concubine
@@ -454,6 +516,8 @@ relations:
     1:4).'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“所罗门”和“亚比煞”：她被看作大卫的妾，虽然他没有和她同房（王上1:4）。
 - type: tie
   person: jonatan-sobrino-de-david
   word: adviser
@@ -463,6 +527,8 @@ relations:
   reason: '1Cr 27:32: el rey tenía como consejero, además de secretario, a su sobrino Jonatán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:32：王的侄子约拿单除了作书记，还作他的谋士。
 - type: tie
   person: jehoiada-hijo-de-benaya
   word: adviser
@@ -473,6 +539,8 @@ relations:
   reason: '1Cr 27:34: después de Ahitofel, Jehoiadá hijo de Benaya fue consejero del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:34：亚希多弗之后，比拿雅的儿子耶何耶大作了王的谋士。
 - type: tie
   person: abiatar
   word: adviser
@@ -483,10 +551,21 @@ relations:
   reason: '1Cr 27:34: después de Ahitofel, también Abiatar; Perspicacia «Abiatar» lo cuenta entre los consejeros de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:34：亚希多弗之后还有亚比亚他；《洞悉圣经》“亚比亚他”把他算在大卫的谋士当中。
 perspicacia: '1200001130'
 history:
 - date: '2026-09-29'
   change: 'La relación con Bat-Seba la dice el texto (2Sa 11:27; 12:24): pasa a inferred false y la razón cita esos versículos.'
   source: 2-samuel-11
+  zh:
+    change: 和拔示巴的关系是经文说的（撒下11:27；12:24）：改为推断为假，原因引用这些经文。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 大卫
+  reason: 《洞悉圣经》“大卫”第3、4、20、21段；撒下5:4—10。图版B7给出他在位1077—1038年，约在1070年立约。
+  summary: 耶西最小的儿子，伯利恒人。受撒母耳膏立的牧人，在希伯仑作王七年半，后来在耶路撒冷作王，那城是他从耶布斯人手里夺来的。耶和华和他立了持久王国的约。
+  checked_on: '2026-11-27'
+  status: pending

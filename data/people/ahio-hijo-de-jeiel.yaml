@@ -3,6 +3,8 @@ id: ahio-hijo-de-jeiel
 name: Ahió
 names:
 - name: Ahió
+  zh:
+    name: 亚希约
 perspicacia: 1200000162#2
 disambiguation: Ahió hijo de Jeiel; no Ahió hijo de Berías ni Ahió hijo de Abinadab, que iba delante del Arca.
 distinct_from:
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Ahió»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahi%C3%B3/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希约”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E7%BA%A6/
 relations:
 - type: kin
   person: jeiel-de-gabaon
@@ -29,6 +34,8 @@ relations:
   reason: 1Cr 8:30, 31 lo cuenta entre los hijos de Jeiel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:30、31把他列在耶耳的儿子当中。
 - type: kin
   person: maaca-esposa-de-jeiel
   word: mother
@@ -40,5 +47,15 @@ relations:
   reason: 'Perspicacia «Ahió», núm. 2: hijo de Jeiel y de su esposa Maacá (1Cr 8:29, 30).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚希约”第2条：他是耶耳和他的妻子玛迦的儿子（代上8:29、30）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 耶耳的儿子亚希约；不是比利亚的儿子亚希约，也不是亚比拿达的儿子亚希约（走在约柜前面）。
+  name: 亚希约
+  reason: 《洞悉圣经》“亚希约”第2条；代上8:29-31。
+  summary: 便雅悯人，耶耳和他的妻子玛迦的儿子。
+  checked_on: '2026-11-27'
+  status: pending

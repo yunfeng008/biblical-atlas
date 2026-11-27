@@ -3,8 +3,13 @@ id: tifsa-del-norte
 name: Tifsá
 names:
 - name: Tifsá
+  zh:
+    name: '提弗萨'
 - name: Tifsah
   note: Grafía de Perspicacia.
+  zh:
+    name: '提弗萨'
+    note: '《洞悉圣经》的写法。'
 type: city
 lat: 35.95
 lon: 38.16667
@@ -23,7 +28,19 @@ links:
 - title: 'Perspicacia: «Tifsah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tifsah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提弗萨”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%BC%97%E8%90%A8/'
 checked_on: '2026-09-30'
 status: verified
 not_claimed:
 - 'Que sea la Tifsá que arrasó Menahem: esa es otra, al parecer cerca de Tirzá (Perspicacia «Tifsah», núm. 2).'
+zh:
+  name: '提弗萨'
+  summary: '所罗门统治北界的地方，在幼发拉底河这边。有人带着保留把它认定为狄卜塞，在河边，大约在阿勒颇东南偏东90公里。'
+  reason: '《洞悉圣经》“提弗萨”第1条；王上4:24。OpenBible：只取这个点。'
+  coord_note: '狄卜塞的点，是《洞悉圣经》收录的提议地点。'
+  not_claimed:
+  - '它就是米拿现攻破的提弗萨：那是另一座城，看来在得撒附近（《洞悉圣经》“提弗萨”第2条）。'
+  checked_on: '2026-11-25'
+  status: pending

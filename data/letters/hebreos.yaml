@@ -17,17 +17,23 @@ recipients:
   text: Cristianos hebreos de Judea
   places:
   - judea
+  zh:
+    text: '犹太的希伯来基督徒'
 people:
 - timoteo
 context_origin:
   summary: Final del primer encarcelamiento en Roma.
   sources:
   - si-3
+  zh:
+    summary: '第一次在罗马坐监的末期。'
 context_destination:
   summary: El templo seguía en pie con su sacerdocio. Unos cinco años después, las tropas de Cestio Galo atacaron
     Jerusalén.
   sources:
   - it-hebreos
+  zh:
+    summary: '圣殿仍在，祭司制度仍在。大约五年后，塞斯提乌斯·加卢斯的军队攻打耶路撒冷。'
 reason: La Tabla y el estudio 3 dan Roma y c. 61; Perspicacia «Hebreos» dice que se dirigió a los cristianos hebreos
   de Judea.
 sources:
@@ -39,8 +45,19 @@ links:
 - title: 'Perspicacia: «Hebreos, Carta a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hebreos-Carta-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希伯来书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E4%BC%AF%E6%9D%A5%E4%B9%A6/'
 - title: Hebreos 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hebreos/13/
   type: bible
+  zh:
+    title: '希伯来书 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B8%8C%E4%BC%AF%E6%9D%A5%E4%B9%A6/13/'
 checked_on: '2026-09-28'
 status: verified
+zh:
+  book: '希伯来书'
+  reason: '圣经卷目和研究3给出罗马和约61年；《洞悉圣经》“希伯来书”说这封信写给犹太的希伯来基督徒。'
+  checked_on: '2026-11-25'
+  status: pending

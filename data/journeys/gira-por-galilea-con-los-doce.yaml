@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 e.c., tras la Pascua
+  zh:
+    text: '公元31年，逾越节之后'
 narrative_order:
   series: jesus
   order: 6
@@ -60,6 +62,8 @@ history:
 - date: '2026-10-02'
   change: 'María Magdalena, Juana y Susana pasan de ir en todo el viaje a ir solo en la gira de Lu 8:1-3, la parada 3.'
   source: lucas-8
+  zh:
+    change: '抹大拉的马利亚、约亚拿和苏撒拿从全程同行改为只在路8:1-3的出巡（第3站）同行。'
 checked_on: '2026-10-02'
 status: verified
 stops:
@@ -74,6 +78,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 31 e.c., tras la Pascua
+    zh:
+      text: '公元31年，逾越节之后'
   note: El monte de la elección y del sermón está cerca de Capernaúm, según la tabla A7-C.
   reason: Lu 7:1 dice que, acabado el sermón, entra en Capernaúm, y la tabla A7-C pone cerca el monte. Fechas de los sucesos
     eleccion-de-los-doce, sermon-del-monte y siervo-del-oficial.
@@ -84,6 +90,9 @@ stops:
   - tnm-a7-c
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '选出使徒和讲道的那座山在迦百农附近，见表A7-C。'
+    reason: '路7:1说讲道完了，他进了迦百农，表A7-C把那座山定在附近。日期见“选出十二使徒”“登山宝训”和“军官的仆人”事件。'
 - order: 2
   place: nain
   reference: Lu 7:11-17
@@ -95,6 +104,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 31 e.c., tras la Pascua
+    zh:
+      text: '公元31年，逾越节之后'
   note: Resucita al hijo de una viuda.
   reason: 'Lu 7:11: poco después viaja a Naín con sus discípulos y mucha gente. Fecha del suceso resurreccion-en-nain.'
   sources:
@@ -102,6 +113,9 @@ stops:
   - tnm-a7-c
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他使一位寡妇的儿子复活。'
+    reason: '路7:11：不久后，他带着门徒和许多人去拿因。日期见“在拿因复活寡妇的儿子”事件。'
 - order: 3
   place: galilea
   reference: Lu 7:18–8:3; Mt 11:2–12:50
@@ -113,6 +127,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 31 e.c., tras la Pascua
+    zh:
+      text: '公元31年，逾越节之后'
   note: Recorre las ciudades y los pueblos de Galilea. María Magdalena, Juana y Susana van en esta gira (Lu 8:1-3).
   reason: Lu 8:1 dice que recorre ciudades y aldeas con los doce. Fechas de los sucesos juan-envia-discipulos, pecadora-unge-los-pies,
     segunda-gira-por-galilea, pecado-sin-perdon y madre-y-hermanos-lo-visitan.
@@ -124,3 +140,12 @@ stops:
   - tnm-a7-c
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他走遍加利利的城市和乡村。抹大拉的马利亚、约亚拿和苏撒拿参加这次出巡（路8:1-3）。'
+    reason: '路8:1说他走遍各城各乡，和十二个人在一起。日期见“约翰派门徒来”“罪妇膏耶稣的脚”“第二次加利利之行”“不可赦免的罪”和“母亲和弟兄来看他”事件。'
+zh:
+  name: '第二次加利利之行'
+  summary: '他在迦百农附近的一座山上选出十二个人，讲了登山宝训。他在拿因使一位寡妇的儿子复活，带着十二个人和几位帮助他们的妇女走遍各城各乡。'
+  reason: '路6到8章给出次序。日期见“选出十二使徒”“登山宝训”“军官的仆人”“在拿因复活寡妇的儿子”“约翰派门徒来”“罪妇膏耶稣的脚”“第二次加利利之行”“不可赦免的罪”和“母亲和弟兄来看他”事件（表A7-C）。抹大拉的马利亚、约亚拿和苏撒拿参加路8:1-3的出巡。'
+  checked_on: '2026-11-25'
+  status: pending

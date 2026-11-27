@@ -4,8 +4,14 @@ name: Bernabé
 names:
 - name: José
   note: Su nombre; Bernabé es un sobrenombre que le dieron los apóstoles.
+  zh:
+    name: '约瑟'
+    note: '他的名字；巴拿巴是使徒给他起的绰号。'
 - name: Bernabé
   note: Sobrenombre que significa «hijo del consuelo» (Hch 4:36); la nota de estudio lo liga a su don para animar a otros.
+  zh:
+    name: '巴拿巴'
+    note: '绰号的意思是“安慰之子”（徒4:36）；学习注释把它和他鼓励别人的恩赐联系起来。'
 disambiguation: José, el levita de Chipre al que los apóstoles pusieron el sobrenombre de Bernabé (Hch 4:36); no es ninguno
   de los demás José de la Biblia.
 summary: Levita nacido en Chipre, llamado José; los apóstoles le pusieron Bernabé. En Jerusalén vendió un terreno y dio el
@@ -31,28 +37,44 @@ links:
 - title: 'Perspicacia: «Bernabé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bernab%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴拿巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%8B%BF%E5%B7%B4/'
 - title: Hechos 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/13/
   type: bible
+  zh:
+    title: '使徒行传 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/13/'
 perspicacia: '1200000566'
 history:
 - date: '2026-09-29'
   change: Se añade el significado del sobrenombre (Hch 4:36).
   source: hechos-4
+  zh:
+    change: '加上绰号的意思（徒4:36）。'
 - date: '2026-09-29'
   change: Se añaden su nombre y la venta del terreno de Hch 4:36, 37.
   source: hechos-4
+  zh:
+    change: '加上他的名字和徒4:36、37卖地的事。'
 - date: '2026-09-29'
   change: La relación con Pablo hasta c. 49 cita ahora Hch 15:2, la subida juntos a Jerusalén, que ya entraba en su fecha
     y no tenía fuente.
   source: hch-15
+  zh:
+    change: '与保罗直到约49年的关系现在引用徒15:2，他们一起上耶路撒冷，这件事本来就在他的日期里，但没有出处。'
 - date: '2026-09-29'
   change: 'La relación con Pablo hasta c. 49 cita ahora Gál 2:1, 9, 13: suben juntos a Jerusalén, las columnas les dan la
     mano y Bernabé sigue a su lado en Antioquía.'
   source: galatas-2
+  zh:
+    change: '与保罗直到约49年的关系现在引用加2:1、9、13：他们一起上耶路撒冷，柱石向他们伸出右手表示联合，巴拿巴在安提阿仍和保罗在一起。'
 - date: '2026-10-15'
   change: Recibe `congregation_apostle`, el cargo nuevo para el sentido amplio de apóstol que Perspicacia «Apóstol» le da (Hch 14:4, 14).
   source: it-apostol
+  zh:
+    change: '他得到 `congregation_apostle` 这个新职务，对应《洞悉圣经》“使徒”条给他的广义使徒身份（徒14:4、14）。'
 checked_on: '2026-10-15'
 status: verified
 relations:
@@ -66,6 +88,8 @@ relations:
   reason: Hch 4:36 lo presenta como levita nativo de Chipre (Perspicacia «Bernabé», párr. 1).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒4:36说他是塞浦路斯本地的利未人（《洞悉圣经》“巴拿巴”第1段）。'
 - type: kin
   person: juan-marcos
   word: cousin
@@ -76,6 +100,8 @@ relations:
   reason: Col 4:10 llama a Marcos primo de Bernabé.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '西4:10称马可为巴拿巴的表弟。'
 - type: accompanies
   person: pablo
   date:
@@ -86,6 +112,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 36 e.c.
+    zh:
+      text: '约公元36年'
   inferred: false
   sources:
   - it-bernabe
@@ -93,6 +121,8 @@ relations:
   reason: Lo presenta a los apóstoles en Jerusalén (Hch 9:27; Gál 1:18, 19).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他在耶路撒冷把保罗引见给使徒（徒9:27；加1:18、19）。'
 - type: accompanies
   person: pablo
   date:
@@ -103,6 +133,8 @@ relations:
     type: narrative
     chronology: tnm
     text: hasta c. 49 e.c.
+    zh:
+      text: '到约公元49年'
   inferred: false
   sources:
   - it-bernabe
@@ -116,6 +148,8 @@ relations:
     por la circuncisión (Hch 11:25-30; 13:2; 15:2; Gál 2:1, 9, 13).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他去大数找保罗，在安提阿一起工作，把捐款送到耶路撒冷，一起走第一次旅程，又为割礼的事上耶路撒冷（徒11:25-30；13:2；15:2；加2:1、9、13）。'
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -126,6 +160,8 @@ relations:
   reason: Hch 4:36, 37 lo pone con los apóstoles en Jerusalén, y Hch 11:22 dice que la congregación de allí lo envió a Antioquía.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒4:36、37说他和使徒在耶路撒冷，徒11:22说那里的会众派他去安提阿。'
 - type: lived_in
   place: antioquia-de-siria
   inferred: false
@@ -139,6 +175,8 @@ relations:
     y maestros.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒11:22-26：他被派往安提阿，和扫罗在那里住了一整年；徒13:1把他列在安提阿的先知和教师当中。'
 - type: kin
   person: maria-madre-de-juan-marcos
   word: aunt
@@ -150,6 +188,8 @@ relations:
     Bernabé.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '西4:10称马可为巴拿巴的表弟；《洞悉圣经》“马利亚”第5条推断，马可的母亲是巴拿巴的姨母。'
 - type: holds_office
   office: congregation_apostle
   inferred: false
@@ -160,6 +200,8 @@ relations:
     Antioquía, fuera de los doce.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: '徒14:4、14和保罗一起称他为使徒。《洞悉圣经》“使徒”把他算作安提阿会众差遣的人，不属于十二使徒。'
 distinct_from:
 - jesus-hijo-de-eliezer
 - jose-de-arimatea
@@ -172,3 +214,10 @@ distinct_from:
 - jose-hijo-de-asaf
 - jose-descendiente-de-binui
 - jose-de-la-casa-de-sebanias
+zh:
+  name: '巴拿巴'
+  disambiguation: '约瑟，塞浦路斯的利未人，使徒给他起了巴拿巴这个绰号（徒4:36）；他不是圣经里其他的约瑟。'
+  summary: '塞浦路斯出生的利未人，本名约瑟；使徒给他起名巴拿巴。他在耶路撒冷卖了一块地，把钱交给使徒。他陪保罗走第一次旅程，又参加了49年的耶路撒冷会议。'
+  reason: '《洞悉圣经》“巴拿巴”说他是塞浦路斯的利未人、保罗的同伴；使徒行传13到15章讲述他们一起的旅程。'
+  checked_on: '2026-11-25'
+  status: pending

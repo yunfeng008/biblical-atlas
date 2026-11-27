@@ -3,8 +3,13 @@ id: husai
 name: Husái
 names:
 - name: Husái
+  zh:
+    name: 户筛
 - name: Husai
   note: Grafía de Perspicacia.
+  zh:
+    name: 户筛
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200002114'
 summary: Arkita, amigo leal de David. Cuando el rey huía de Absalón, volvió a Jerusalén por encargo suyo, fingió servir al
   nuevo rey y consiguió que el consejo de Ahitofel se desechara.
@@ -20,12 +25,21 @@ links:
 - title: 'Perspicacia: «Husai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Husai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“户筛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%88%B7%E7%AD%9B/
 - title: 2 Samuel 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/15/
   type: bible
+  zh:
+    title: 撒母耳记下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/15/
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记下 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/17/
 relations:
 - type: tie
   person: david
@@ -39,5 +53,14 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下15:37和16:16、17称他为大卫的朋友；脚注也给出“亲信”。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 户筛
+  reason: 《洞悉圣经》“户筛”；撒下15:32-37；16:16-19。
+  summary: 亚基人，是大卫忠实的朋友。大卫逃离押沙龙时，户筛奉大卫之命回到耶路撒冷，假装服侍新王，使亚希多弗的计谋被废弃。
+  checked_on: '2026-11-27'
+  status: pending

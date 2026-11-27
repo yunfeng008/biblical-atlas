@@ -3,18 +3,32 @@ id: raba
 name: Rabá
 names:
 - name: Rabá
+  zh:
+    name: '拉巴'
 - name: Rabá de los ammonitas
   note: Así la llama Dt 3:11.
+  zh:
+    name: '亚扪人的拉巴'
+    note: '申3:11这样称呼它。'
 - name: Filadelfia
   note: Nombre que le dio Tolomeo Filadelfo al reconstruirla en el siglo III a.e.c.; después fue una de las ciudades de la
     Decápolis.
+  zh:
+    name: '非拉铁非'
+    note: '托勒密·非拉铁非在公元前3世纪重建该城时所起的名称；后来成为十城区之一。'
 - name: Ammán
   modern: true
   note: Ciudad actual que ocupa el mismo sitio (Perspicacia «Rabá», núm. 1).
+  zh:
+    name: '安曼'
+    note: '占据同一地点的现代城市（《洞悉圣经》“拉巴”第1条）。'
 parts:
 - name: Ciudad de las aguas
   note: Parte de Rabá que tomó Joab antes de llamar a David (2Sa 12:27). Perspicacia «Rabá» piensa en la zona junto al agua
     o en el control de su suministro.
+  zh:
+    name: '水城'
+    note: '拉巴的一部分，约押在召大卫之前攻取了它（撒下12:27）。《洞悉圣经》“拉巴”条目认为是指水边区域或对其供水的控制。'
 type: city
 lat: 31.9547
 lon: 35.9343
@@ -42,18 +56,38 @@ links:
 - title: 'Perspicacia: «Rabá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rab%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E5%B7%B4/'
 - title: Deuteronomio 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/3/
   type: bible
+  zh:
+    title: '申命记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/3/'
 - title: Amós 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/1/
   type: bible
+  zh:
+    title: '阿摩司书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/1/'
 history:
 - date: '2026-09-29'
   change: El resumen añade el asedio de Joab y la conquista de David (2Sa 11:1; 12:26-31).
   source: 2-samuel-12
+  zh:
+    change: '摘要补充了约押的围攻和大卫的征服（撒下11:1；12:26-31）。'
 - date: '2026-09-29'
   change: La razón cita los pasajes del asedio y la conquista de Rabá (2Sa 11:1; 12:26-31).
   source: 2-samuel-12
+  zh:
+    change: '理由引用了拉巴被围困和攻取的经文（撒下11:1；12:26-31）。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '拉巴'
+  summary: '可能是亚扪人的首都，也是圣经提到的唯一亚扪城市，位于雅博河上游一条支流旁。那里存放着噩的铁床。约押围攻该城，大卫将其攻取。'
+  reason: '《洞悉圣经》“拉巴”第1条：位于今天安曼所在之处，在约旦河以东约37公里；申3:11；撒下11:1；12:26-31。OpenBible：仅取该点。'
+  coord_note: '是安曼的点，与OpenBible给整个亚扪的点相同。'
+  checked_on: '2026-11-27'
+  status: pending

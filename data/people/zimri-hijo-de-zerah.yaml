@@ -3,6 +3,8 @@ id: zimri-hijo-de-zerah
 name: Zimrí
 names:
 - name: Zimrí
+  zh:
+    name: 心利
 perspicacia: 1200004737#1
 summary: Hijo de Zérah y nieto de Judá y Tamar, de la tribu de Judá. Es el primero de los cinco hijos de Zérah que nombra
   1 Crónicas.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Zimrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zimr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“心利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BF%83%E5%88%A9/
 relations:
 - type: kin
   person: zerah-hijo-de-juda
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 2:6: el primero de los hijos de Zérah.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:6：谢拉的儿子中排第一。
 disambiguation: Zimrí hijo de Zérah, nieto de Judá; no Zimrí hijo de Salu, el simeonita de Sitim, ni el rey de Israel de siete
   días.
 distinct_from:
@@ -32,3 +39,11 @@ distinct_from:
 - zimri-hijo-de-jehoada
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 谢拉的儿子心利，犹大的孙子，不是撒路的儿子西缅人心利（什亭），也不是统治七天的以色列王心利。
+  name: 心利
+  reason: 《洞悉圣经》“心利”第1条；代上2:6。
+  summary: 谢拉的儿子，犹大和他玛的孙子，属犹大支派。他是代上列出的谢拉五个儿子中排第一的。
+  checked_on: '2026-11-27'
+  status: pending

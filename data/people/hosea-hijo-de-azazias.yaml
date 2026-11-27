@@ -3,6 +3,8 @@ id: hosea-hijo-de-azazias
 name: Hosea
 names:
 - name: Hosea
+  zh:
+    name: 何细亚
 perspicacia: 1200002090#2
 disambiguation: Hosea hijo de Azazías, príncipe de Efraín con David; no el último rey de Israel ni Josué, que antes se llamaba
   Hosea.
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Hosea»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hosea/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何西亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E8%A5%BF%E4%BA%9A/
 relations:
 - type: kin
   person: azazias-padre-de-hosea
@@ -29,6 +34,8 @@ relations:
   reason: '1Cr 27:20: Hosea hijo de Azazías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:20：何细亚是亚撒利雅的儿子。
 - type: holds_office
   office: leader
   inferred: false
@@ -37,5 +44,15 @@ relations:
   reason: '1Cr 27:20, 22: era el líder de los efraimitas, uno de los príncipes de las tribus de Israel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:20、22：他是以法莲人的首领，是以色列各支派的首领之一。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 亚撒利雅的儿子何细亚，大卫时代以法莲的首领；不是以色列最后一位王，也不是先前名叫何细亚的约书亚。
+  name: 何细亚
+  reason: 《洞悉圣经》“何细亚”第2条；代上27:20。
+  summary: 亚撒利雅的儿子。在大卫王时代，他是以法莲人的首领。
+  checked_on: '2026-11-27'
+  status: pending

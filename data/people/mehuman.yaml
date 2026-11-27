@@ -3,6 +3,8 @@ id: mehuman
 name: Mehumán
 names:
 - name: Mehumán
+  zh:
+    name: 米户幔
 perspicacia: '1200002966'
 summary: Funcionario de la corte de Asuero en Susa. Encabeza la lista de los siete a quienes el rey mandó traer a la reina
   Vasti al banquete.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mehumán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mehum%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米户幔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%88%B7%E5%B9%94/
 relations:
 - type: tie
   person: jerjes-i
@@ -25,5 +30,14 @@ relations:
   reason: 'Est 1:10: uno de los siete funcionarios de la corte que servían en persona al rey Asuero.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:10：王的七位贴身侍臣之一，服侍亚哈随鲁王。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 米户幔
+  reason: 《洞悉圣经》“米户幔”；斯1:10、11。
+  summary: 亚哈随鲁王在书珊的宫廷官员。他排在王派去带瓦实提王后赴宴的七人名单之首。
+  checked_on: '2026-11-27'
+  status: pending

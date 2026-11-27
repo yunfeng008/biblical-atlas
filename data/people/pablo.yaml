@@ -4,8 +4,14 @@ name: Pablo
 names:
 - name: Pablo
   note: Nombre romano.
+  zh:
+    name: '保罗'
+    note: '罗马名字。'
 - name: Saulo
   note: Nombre hebreo.
+  zh:
+    name: '扫罗'
+    note: '希伯来名字。'
 date:
   from: 33
   to: 65
@@ -14,6 +20,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 33-65 e.c. (de la muerte de Esteban a su último encierro en Roma)
+  zh:
+    text: '约公元33–65年（从司提反殉道到最后一次在罗马被囚）'
 not_claimed:
 - 'Que Pablo llegara a España: Perspicacia dice que no se sabe (Ro 15:24).'
 - 'El año y el lugar exactos de su muerte: Perspicacia solo lo cree probable bajo Nerón, poco después de c. 65.'
@@ -122,27 +130,41 @@ links:
 - title: 'Perspicacia: «Pablo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pablo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“保罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%9D%E7%BD%97/'
 - title: Hechos 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/9/
   type: bible
+  zh:
+    title: '使徒行传 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/9/'
 perspicacia: '1200003406'
 history:
 - date: '2026-09-29'
   change: 'Empieza en 33 y no en 34: Hch 7:58 y 8:1, 3 ya lo ponen en la muerte de Esteban y persiguiendo a la congregación,
     sucesos de 33-34.'
   source: hechos-7
+  zh:
+    change: '从33年开始，不是34年：徒7:58和8:1、3已经把他放在司提反殉道和迫害会众的事上，那是33–34年的事。'
 - date: '2026-09-29'
   change: El parentesco con Andrónico y Junias pasa a las fichas de ellos, sin grado y como dato del texto (Ro 16:7), igual
     que el de Herodión, Lucio y Sosípatro.
   source: romanos-16
+  zh:
+    change: '与安多尼古和犹尼亚的亲属关系移到他们各自的卡片，不注明亲等，只作为经文信息（罗16:7），希罗天、路求和索西帕特也一样。'
 - date: '2026-09-29'
   change: 'Los 15 días con Cefas (Gál 1:18) pasan de una compañía con el texto «visitante de» a la palabra `host`: Pedro fue
     su anfitrión.'
   source: galatas-1
+  zh:
+    change: '与矶法同住的15天（加1:18）从“拜访者”关系改为 host：彼得是他的主人。'
 - date: '2026-10-12'
   change: 'La reason de pablo/lived_in/corinto nombra ahora 1Te 1:1 y Perspicacia «Tesalonicenses», que ya estaban en sus
     sources: la carta sale de Corinto.'
   source: 1-tesalonicenses-1
+  zh:
+    change: 'pablo/lived_in/corinto 的 reason 现在提到帖前1:1和《洞悉圣经》“帖撒罗尼迦前书、后书”，这两处本来就在它的来源里：这封信是从哥林多发出的。'
 checked_on: '2026-10-15'
 status: verified
 relations:
@@ -156,6 +178,8 @@ relations:
   reason: Él mismo dice que nació en Tarso de Cilicia (Hch 21:39; 22:3); Perspicacia «Pablo», párr. 2.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他自己说生于基利家的大数（徒21:39；22:3）；《洞悉圣经》“保罗”，第2段。'
 - type: lived_in
   place: tarso
   date:
@@ -166,6 +190,8 @@ relations:
     type: narrative
     chronology: tnm
     text: entre c. 36 y c. 46 e.c.
+    zh:
+      text: '约公元36–46年之间'
   inferred: false
   sources:
   - it-pablo
@@ -176,6 +202,8 @@ relations:
   reason: Lo envían a Tarso desde Cesarea y Bernabé va allí a buscarlo años después (Hch 9:30; 11:25).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他们从该撒利亚把他送往大数，几年后巴拿巴去那里找他（徒9:30；11:25）。'
 - type: lived_in
   place: antioquia-de-siria
   date:
@@ -195,6 +223,8 @@ relations:
   reason: Trabaja un año en Antioquía con Bernabé y la usa después como base de sus viajes (Hch 11:26; 14:26; 18:22).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他和巴拿巴在安提阿工作一年，后来把它作为旅程的基地（徒11:26；14:26；18:22）。'
 - type: lived_in
   place: efeso
   date:
@@ -205,6 +235,8 @@ relations:
     type: anchored
     chronology: tnm
     text: invierno de 52-53 a 55 e.c.
+    zh:
+      text: '52–53年冬天到公元55年'
   inferred: false
   sources:
   - it-pablo
@@ -215,6 +247,8 @@ relations:
   reason: Unos tres años en Éfeso durante el tercer viaje (Hch 19:10; 20:31).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '第三次旅程期间在以弗所约三年（徒19:10；20:31）。'
 - type: lived_in
   place: roma
   date:
@@ -225,6 +259,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 59-61 e.c. (primer encierro en Roma)
+    zh:
+      text: '约公元59–61年（第一次在罗马被囚）'
   inferred: false
   sources:
   - it-pablo
@@ -240,6 +276,8 @@ relations:
   reason: Dos años en una casa alquilada, vigilado por un soldado (Hch 28:16, 30).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '在租来的房子里住了两年，由一名士兵看守（徒28:16、30）。'
 - type: disciple_of
   person: gamaliel-fariseo
   inferred: false
@@ -252,6 +290,8 @@ relations:
     2) lo repiten; La Atalaya de 1996, apartado «Cómo enseñaba», describe esa enseñanza.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒22:3说他在耶路撒冷受教于迦玛列门下。《洞悉圣经》“保罗”（第2段）和“迦玛列”（第2节）重复这一点；1996年《守望台》“他怎样教导”一节描述了这种教导。'
 - type: lived_in
   place: damasco
   date:
@@ -262,6 +302,8 @@ relations:
     type: narrative
     chronology: tnm
     text: 'entre c. 34 y 36 e.c. (tiempo narrativo: de la conversión a la huida de Damasco)'
+    zh:
+      text: '约公元34–36年之间（叙事时间：从归信到逃离大马士革）'
   inferred: false
   sources:
   - hch-9
@@ -274,6 +316,8 @@ relations:
     ciudad desde Arabia.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他和大马士革的门徒住在一起，在那里传道，直到逃走（徒9:19-25）；加1:17补充说他从阿拉伯回到这座城。'
 - type: tie
   person: judas-de-damasco
   word: host
@@ -293,6 +337,8 @@ relations:
   reason: 'Hch 9:11: Ananías lo encuentra en casa de Judas; Perspicacia «Recta» dice que se alojó allí un tiempo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒9:11：亚拿尼亚在犹大家里找到他；《洞悉圣经》“直街”说他在那里住了一段时间。'
 - type: lived_in
   place: corinto
   date:
@@ -303,6 +349,8 @@ relations:
     type: anchored
     chronology: tnm
     text: otoño de 50 a primavera de 52 e.c.
+    zh:
+      text: '公元50年秋天到52年春天'
   inferred: false
   sources:
   - hch-18
@@ -324,6 +372,8 @@ relations:
     «Tesalonicenses» deduce de las firmas de 1Te 1:1 que desde allí escribe la carta.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '徒18:3、11：他住在亚居拉和百基拉家里，停留一年零六个月（研究3，第24、25段）。《洞悉圣经》“帖撒罗尼迦前书、后书”从帖前1:1的署名推断，他是在那里写这封信的。'
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -334,6 +384,8 @@ relations:
   reason: 'Hch 22:3: se crió y se formó en Jerusalén con Gamaliel; Perspicacia «Pablo» (párr. 2) lo repite.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒22:3：他在耶路撒冷长大、受教于迦玛列门下；《洞悉圣经》“保罗”（第2段）重复这一点。'
 - type: lived_in
   place: cesarea
   date:
@@ -354,6 +406,8 @@ relations:
     23:33-35; 24:27). El estudio 3 (párr. 27) da 56-58.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '在该撒利亚被囚于希律的宫殿，从到达直到两年后非斯都接替腓力斯（徒23:33-35；24:27）。研究3（第27段）给出56–58年。'
 - type: kin
   person: abrahan
   word: ancestor
@@ -368,6 +422,8 @@ relations:
     judío.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '罗4:1：保罗称亚伯拉罕是我们的祖先，脚注说明是按肉体而言；他是以犹太人的身份说话。'
 - type: kin
   person: isaac
   word: ancestor
@@ -379,6 +435,8 @@ relations:
     suyo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '罗9:3、4、10：保罗称以色列人是他的骨肉亲属，把以撒也列为他们和他自己的祖先。'
 - type: kin
   person: benjamin-hijo-de-jacob
   word: ancestor
@@ -391,6 +449,8 @@ relations:
     con Flp 3:5.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '罗11:1把他放在便雅悯支派，该支派源自雅各的儿子；《洞悉圣经》“保罗”第1段和腓3:5重复这一点。'
 - type: tie
   person: gayo-de-corinto
   word: host
@@ -411,6 +471,8 @@ relations:
     de los libros.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '罗16:23：他写罗马书时，该犹接待他和整个哥林多会众，按圣经卷目约在56年。'
 - type: tie
   person: pedro
   word: host
@@ -431,6 +493,8 @@ relations:
     «Pedro», párr. 20, lo pone quizás en 36; el estudio 3, párr. 22, cuenta 34-36.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '加1:18：归信三年后，他上耶路撒冷去见矶法，和他住了15天。《洞悉圣经》“彼得”第20段认为可能在36年；研究3第22段算为34–36年。'
 - type: tie
   person: claudio-lisias
   word: custodian
@@ -452,6 +516,8 @@ relations:
     Félix con una carta (Hch 21:31-40; 22:24-30; 23:10, 23-30).
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '革老丢·吕西亚在圣殿里逮捕他，在营楼里审问他，把他从公会里带出来，派兵护送、附信送交腓力斯（徒21:31-40；22:24-30；23:10、23-30）。'
 - type: tie
   person: felix
   word: custodian
@@ -473,6 +539,8 @@ relations:
     24:23, 27).
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '腓力斯在该撒利亚接纳他，看管他两年，给予一定自由，直到非斯都到来（徒23:33-35；24:23、27）。'
 - type: tie
   person: festo
   word: custodian
@@ -491,6 +559,8 @@ relations:
   reason: 'Hch 25:4, 21: Festo, al llegar, manda que siga preso en Cesarea y lo tiene arrestado hasta enviarlo a César.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '徒25:4、21：非斯都一到，就下令继续把他囚在该撒利亚，关押他直到送往凯撒那里。'
 - type: tie
   person: julio
   word: custodian
@@ -511,6 +581,8 @@ relations:
     El viaje va de c. 58 a 59 (estudio 3, párr. 27).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒27:1、3：他们把他和其他囚犯交给尤流，尤流带他离开该撒利亚，在西顿让他见朋友。这段航程约在58–59年（研究3，第27段）。'
 - type: tie
   person: jason
   word: host
@@ -532,6 +604,8 @@ relations:
     «Jasón» incluye a Silas. Hacia 50, según el estudio 3.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '使徒行传记载耶孙接待他们住在他家里；帖前1:6的注释和《洞悉圣经》“帖撒罗尼迦”提到这一点，“耶孙”条也包括西拉。按研究3，约在50年。'
 - type: holds_office
   office: apostle
   inferred: false
@@ -546,6 +620,8 @@ relations:
     como apóstol de Jesucristo y cita este versículo al hablar de su trabajo.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '帖前2:6：保罗说，作为基督的使徒，他们本可以要求供养。《洞悉圣经》“保罗”称他为耶稣基督的使徒，谈到他的工作时引用这节经文。'
 - type: holds_office
   office: elder
   inferred: true
@@ -555,6 +631,8 @@ relations:
     de apóstol que a veces supervisaba a los ancianos de algunas congregaciones (1Co 4:18-21; 5:1-5).
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“长老”在基督徒会众一节，把他和彼得列为有使徒权柄的长老，有时监督某些会众的长老（林前4:18-21；5:1-5）。'
 - type: lived_in
   place: roma
   date:
@@ -565,6 +643,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 65 e.c. (preso por segunda vez)
+    zh:
+      text: '约公元65年（第二次被囚）'
   sources:
   - 2-timoteo-1
   - it-timoteo-cartas
@@ -576,6 +656,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '提后1:8、16、17：他以囚犯的身份写信，阿尼色弗在罗马寻找他，直到找到他。《洞悉圣经》“提摩太前书、后书”和研究3把这次囚禁定在约65年。'
 - type: tie
   person: filemon
   word: friend
@@ -587,3 +669,16 @@ relations:
     los dos, y «Filemón, Carta a» de su amistad personal.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '门17：他请腓利门像接纳朋友一样接纳阿尼西谋。门4、7、17的注释谈到两人的友谊，“腓利门书”也谈到他们的个人友谊。'
+zh:
+  name: '保罗'
+  summary: '耶稣基督的使徒，便雅悯支派的人，生于基利家的大数，是罗马公民。他做了三次宣教旅程，圣经卷目把14封书信归于他。'
+  reason: '《洞悉圣经》“保罗”给出他的支派、出身和两个名字；圣经卷目把他列为罗马书到希伯来书的作者。'
+  not_claimed:
+  - '保罗是否到过西班牙：《洞悉圣经》说不知道（罗15:24）。'
+  - '他去世的确切年份和地点：《洞悉圣经》只认为可能在尼禄统治下、约公元65年之后不久。'
+  - '保罗是否结过婚：他在旅途中没有妻子（林前7:8），林前7:7的学习注释只认为他可能是鳏夫。'
+  - '他身上带着耶稣的奴隶印记（加6:17）是否指伤疤：《洞悉圣经》“记号”认为可能，但也许是指他的传道生涯。'
+  checked_on: '2026-11-25'
+  status: pending

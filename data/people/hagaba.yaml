@@ -3,6 +3,8 @@ id: hagaba
 name: Hagabá
 names:
 - name: Hagabá
+  zh:
+    name: 哈迦巴
 perspicacia: '1200001810'
 summary: Sus descendientes, siervos del templo o netineos, se cuentan entre los que volvieron de Babilonia en 537 a.e.c.
 reason: Perspicacia «Hagabá»; Esd 2:45.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Hagabá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hagab%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈甲巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E7%94%B2%E5%B7%B4/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 哈迦巴
+  reason: 《洞悉圣经》“哈迦巴”；拉2:45。
+  summary: 他的后代是圣殿仆役（尼提宁人），属于公元前537年从巴比伦回来的人。
+  checked_on: '2026-11-27'
+  status: pending

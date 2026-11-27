@@ -3,6 +3,8 @@ id: ahiman-portero
 name: Ahimán
 names:
 - name: Ahimán
+  zh:
+    name: 亚希幔
 perspicacia: 1200000157#2
 summary: Levita portero de Jerusalén, de confianza, tras la vuelta del destierro.
 reason: Perspicacia «Ahimán», núm. 2; 1Cr 9:17, 18.
@@ -13,9 +15,20 @@ links:
 - title: 'Perspicacia: «Ahimán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahim%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希幔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E5%B9%94/
 relations: []
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - ahiman-hijo-de-anac
 disambiguation: 'Ahimán núm. 2 de Perspicacia: portero levita de después del destierro. No el anaquita de Hebrón.'
+
+zh:
+  disambiguation: 《洞悉圣经》第2条的亚希幔：流亡后的利未守门人。不是希伯仑的亚衲人。
+  name: 亚希幔
+  reason: 《洞悉圣经》“亚希幔”第2条；代上9:17、18。
+  summary: 流亡归回后耶路撒冷值得信赖的利未守门人。
+  checked_on: '2026-11-27'
+  status: pending

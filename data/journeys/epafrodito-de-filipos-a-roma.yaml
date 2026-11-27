@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 59-61 e.c.
+  zh:
+    text: '约公元59–61年'
 companions: []
 summary: La congregación de Filipos envía a Epafrodito con un regalo para Pablo, preso en Roma. Allí enferma y casi muere;
   ya curado, Pablo lo manda de vuelta con su carta.
@@ -33,6 +35,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 59-61 e.c. (primer encierro en Roma)
+    zh:
+      text: '约公元59–61年（第一次在罗马坐监）'
   note: null
   reason: 'Flp 2:25 y 4:18: los filipenses lo mandan con lo que querían dar a Pablo. Suceso epafrodito-lleva-a-pablo-el-regalo-de-filipos,
     c. 59-61.'
@@ -42,6 +46,8 @@ stops:
   - it-epafrodito
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '腓2:25和4:18：腓立比人派他带着要给保罗的东西去。见“以巴弗提把腓立比的礼物带给保罗”事件，约59–61年。'
 - order: 2
   place: roma
   reference: Flp 2:26, 27, 30
@@ -53,6 +59,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 59-61 e.c. (primer encierro en Roma)
+    zh:
+      text: '约公元59–61年（第一次在罗马坐监）'
   note: Se arriesgó la vida por la obra del Señor.
   reason: 'Flp 2:26, 27: estando con Pablo enferma de gravedad. Perspicacia lo sitúa en Roma. Suceso epafrodito-lleva-a-pablo-el-regalo-de-filipos.'
   sources:
@@ -60,6 +68,9 @@ stops:
   - it-epafrodito
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他为着主的工作冒生命危险。'
+    reason: '腓2:26、27：他在保罗那里病得很重。《洞悉圣经》把地点定在罗马。见“以巴弗提把腓立比的礼物带给保罗”事件。'
 - order: 3
   place: filipos
   reference: Flp 2:25, 28, 29
@@ -71,6 +82,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 60-61 e.c.
+    zh:
+      text: '约公元60–61年'
   note: Lleva la carta a los Filipenses.
   reason: 'Flp 2:25, 28: Pablo lo envía de vuelta para que se alegren al verlo. Suceso pablo-envia-a-epafrodito-de-vuelta-a-filipos,
     c. 60-61.'
@@ -79,3 +92,12 @@ stops:
   - it-epafrodito
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他带着给腓立比人的信回去。'
+    reason: '腓2:25、28：保罗派他回去，好让他们看见他就欢喜。见“保罗派以巴弗提回腓立比”事件，约60–61年。'
+zh:
+  name: '以巴弗提把腓立比的礼物带去'
+  summary: '腓立比会众派以巴弗提带着礼物去给坐监在罗马的保罗。他在那里病重，几乎死了；病好后，保罗派他带着信回去。'
+  reason: '《洞悉圣经》“以巴弗提”把这次探访定在约59–61年。见“以巴弗提把腓立比的礼物带给保罗”和“保罗派以巴弗提回腓立比”事件。'
+  checked_on: '2026-11-25'
+  status: pending

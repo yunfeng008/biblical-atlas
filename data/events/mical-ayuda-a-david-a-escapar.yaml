@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: tras la victoria sobre Goliat, en vida de Saúl, Jonatán y Samuel)'
+  zh:
+    text: '公元前1107年至公元前1078年之间（叙事时间：战胜歌利亚之后，扫罗、约拿单和撒母耳还在世时）'
 narrative_order:
   series: 1-samuel
   order: 19011
@@ -34,8 +36,21 @@ links:
 - title: 1 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/19/
   type: bible
+  zh:
+    title: '撒母耳记上 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/19/'
 - title: 'Perspicacia: «Mical»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mical/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“米甲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%94%B2/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '米甲帮助大卫逃脱扫罗的人'
+  summary: '扫罗派人监视大卫的房子，要在天亮时杀他。米甲把他从窗户缒下去，在床上放了一个家神像，说他病了。在扫罗面前，她推说大卫威胁她。'
+  reason: '撒上19:11-17和诗59的标题（第11节的出处）；《洞悉圣经》“米甲”。jw.org没有给出年份：在大卫出生（1107年，研究3）之后、约拿单去世（1078年，《洞悉圣经》“约拿单”第2条）之前。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -4,8 +4,14 @@ name: Priscila
 names:
 - name: Priscila
   note: Forma que usa Lucas.
+  zh:
+    name: '百基拉'
+    note: '路加用的形式。'
 - name: Prisca
   note: Forma más corta que usa Pablo.
+  zh:
+    name: '百基拉'
+    note: '保罗用的较短形式。'
 summary: Esposa de Áquila, siempre nombrada con él. Acogieron reuniones de la congregación en su casa, en Roma y
   en Éfeso.
 reason: Perspicacia «Prisca» explica las dos formas del nombre y su labor con Áquila.
@@ -19,23 +25,35 @@ links:
 - title: 'Perspicacia: «Prisca»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Prisca/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“百基拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%99%BE%E5%9F%BA%E6%8B%89/'
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/18/'
 perspicacia: '1200003556'
 history:
 - date: '2026-09-29'
   change: La relación con Roma solo hablaba de antes del decreto de Claudio; ahora cuenta también la vuelta hacia 56, con
     la congregación en su casa (Ro 16:3-5; Perspicacia «Prisca»).
   source: romanos-16
+  zh:
+    change: '与罗马的关系原来只讲革老丢谕令之前；现在也讲约56年回来，在他们家里有会众（罗16:3-5；《洞悉圣经》“百基拉”）。'
 - date: '2026-09-29'
   change: La relación con Pablo iba solo de 50 a 52. Ro 16:3, 4 los llama colaboradores hacia 56, y Perspicacia «Prisca» la
     alarga hasta la muerte de Pablo, unos quince años después.
   source: romanos-16
+  zh:
+    change: '与保罗的关系原来只到50–52年。罗16:3、4在约56年称他们为同工，《洞悉圣经》“百基拉”把这段关系延长到保罗去世，约十五年后。'
 - date: '2026-10-02'
   change: La vuelta a Roma hacia 56 y a Éfeso hacia 65 pasan del viaje viajes-de-aquila-y-priscila a dos relaciones lived_in
     con fecha. La de Roma anterior lleva la fecha del decreto de Claudio.
   source: romanos-16
+  zh:
+    change: '约56年回罗马、约65年回以弗所，从旅程 viajes-de-aquila-y-priscila 移到两条带日期的 lived_in 关系。较早的罗马一段用革老丢谕令的日期。'
 checked_on: '2026-10-13'
 status: verified
 relations:
@@ -49,6 +67,8 @@ relations:
   reason: 'Hch 18:2: llegó de Italia con su esposo tras el decreto de Claudio contra los judíos de Roma.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒18:2：革老丢颁布针对罗马犹太人的谕令后，她和丈夫从意大利来。'
 - type: lived_in
   place: corinto
   date:
@@ -66,6 +86,8 @@ relations:
   reason: 'Hch 18:2, 3: Pablo la encuentra en Corinto con Áquila y vive en su casa.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒18:2、3：保罗在哥林多遇到她和亚居拉，住在他们家里。'
 - type: lived_in
   place: efeso
   date:
@@ -84,6 +106,8 @@ relations:
   reason: 'Hch 18:18, 19, 26: se queda en Éfeso con Áquila; Perspicacia «Áquila» los sitúa allí hasta hacia 55.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒18:18、19、26：她和亚居拉留在以弗所；《洞悉圣经》“亚居拉”把他们放在那里直到约55年。'
 - type: lived_in
   place: efeso
   date:
@@ -103,6 +127,8 @@ relations:
     «Áquila» y la nota de estudio deducen que habían vuelto allí.
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    reason: '约在65年，保罗在罗马被囚，请在以弗所的提摩太（提前1:3）问候他们（提后4:19）。《洞悉圣经》“亚居拉”和学习注释推断他们已经回到那里。'
 - type: accompanies
   person: pablo
   word: fellow_worker
@@ -126,6 +152,8 @@ relations:
     arriesgó la vida por él; Perspicacia «Prisca» alarga el trato hasta su muerte.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '她在哥林多和保罗一起工作，和他一起上船去叙利亚（徒18:3、18）。罗16:3、4称她为同工，曾为他冒生命危险；《洞悉圣经》“百基拉”把这段交往延长到他去世。'
 - type: lived_in
   place: roma
   date:
@@ -145,6 +173,8 @@ relations:
     propio texto el que pone allí su casa. La nota de Ro 16:3 añade que habían vuelto.'
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    reason: '约在56年，保罗在给罗马的信中问候他们和在他们家里聚会的会众（罗16:3-5）：经文本身把他们的家放在那里。罗16:3的注释补充说他们已经回来。'
 - type: lived_in
   place: roma
   date:
@@ -155,6 +185,8 @@ relations:
     type: anchored
     chronology: tnm
     text: hasta 49 o principios de 50 e.c.
+    zh:
+      text: '到49年或50年年初'
   inferred: false
   sources:
   - hch-18
@@ -164,3 +196,11 @@ relations:
     no se sabe desde cuándo vivía allí.'
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    reason: '徒18:2：她和亚居拉住在罗马，直到革老丢的谕令，在49年或50年初。这个日期是谕令的日期：不知道她从什么时候起住在那里。'
+zh:
+  name: '百基拉'
+  summary: '亚居拉的妻子，总和他一起被提到。他们在罗马和以弗所的家里接待会众聚会。'
+  reason: '《洞悉圣经》“百基拉”解释名字的两种形式和她与亚居拉的工作。'
+  checked_on: '2026-11-25'
+  status: pending

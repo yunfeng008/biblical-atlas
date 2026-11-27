@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: David ya reina en Jerusalén)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：大卫已经在耶路撒冷作王）'
 companions: []
 summary: Cuando Hadadézer trae sirios de la región del Río, David reúne a todo Israel, cruza el Jordán y los derrota en Helam,
   donde muere Sobac. Los reyes que servían a Hadadézer hacen la paz con Israel.
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: David ya reina en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫已经在耶路撒冷作王）'
   note: Ya reina en Jerusalén.
   reason: '2Sa 10:17 no nombra la salida; ya reinaba en Jerusalén (2Sa 5:9-12). Es deducción nuestra. Fecha: la del suceso
     david-vence-a-los-sirios-en-helam.'
@@ -49,6 +53,9 @@ stops:
   - si-3
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '他已经在耶路撒冷作王。'
+    reason: '撒下10:17没有提到出发；他已经在耶路撒冷作王（撒下5:9-12）。是我们推断的。日期见“大卫在希兰击败亚兰人”事件。'
 - order: 2
   place: helam
   reference: 2Sa 10:17, 18
@@ -60,6 +67,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: David ya reina en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫已经在耶路撒冷作王）'
   note: Antes cruza el Jordán con todo Israel (2Sa 10:17). Muere Sobac, jefe del ejército sirio.
   reason: '2Sa 10:17, 18: cruza el Jordán, llega a Helam y vence a los sirios; Perspicacia «Helam». El cruce va en esta nota:
     solo se cruza. Fecha: la del suceso david-vence-a-los-sirios-en-helam.'
@@ -71,3 +80,12 @@ stops:
   - si-3
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他先和全体以色列人渡过约旦河（撒下10:17）。亚兰军的统帅朔法死在那里。'
+    reason: '撒下10:17、18：他渡过约旦河，到了希兰，击败亚兰人；《洞悉圣经》“希兰”条。渡河写在这一站的注释里：只是渡河。日期见“大卫在希兰击败亚兰人”事件。'
+zh:
+  name: '大卫在希兰击败亚兰人'
+  summary: '哈大底谢从大河一带带来亚兰人时，大卫集合全体以色列人，渡过约旦河，在希兰击败他们，朔法死在那里。服事哈大底谢的诸王与以色列讲和。'
+  reason: '撒下10:15-19和代上19:16-19；《洞悉圣经》“希兰”和“哈大底谢”条。经文没有提到出发地。约公元前1070–1040年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

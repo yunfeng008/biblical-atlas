@@ -3,6 +3,8 @@ id: refaya-hijo-de-jesaya
 name: Refayá
 names:
 - name: Refayá
+  zh:
+    name: '利法雅'
 perspicacia: 1200003694#4
 disambiguation: Refayá de la línea de Zorobabel (núm. 4 de Perspicacia); no el simeonita hijo de Isí ni los otros Refayá.
 summary: Vivió tras el destierro y descendía de David; 1Cr 3:21 lo da como hijo de Jesayá y padre de Arnán.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Refayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Refay%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利法雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%B3%95%E9%9B%85/'
 relations:
 - type: kin
   person: jesaya-hijo-de-hananias
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 3:21: el hijo de Jesayá fue Refayá (la nota dice que en hebreo es «los hijos»).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上3:21：耶筛雅的儿子是利法雅（注释说希伯来语为“众子”）。'
 distinct_from:
 - refaya-hijo-de-isi
 - rafa-hijo-de-binea
@@ -32,3 +39,10 @@ distinct_from:
 - refaya-hijo-de-hur
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '利法雅'
+  disambiguation: '所罗巴伯世系中的利法雅（《洞悉圣经》第4号）；不是西缅人以实的儿子，也不是其他利法雅。'
+  summary: '被掳后时期的人，大卫的后裔；代上3:21称他为耶筛雅的儿子、亚拿的儿子。'
+  reason: '《洞悉圣经》“利法雅”；代上3:21。'
+  checked_on: '2026-11-27'
+  status: pending

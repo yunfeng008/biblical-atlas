@@ -3,6 +3,8 @@ id: nafis
 name: Nafís
 names:
 - name: Nafís
+  zh:
+    name: 拿非施
 perspicacia: '1200003179'
 summary: Undécimo hijo de Ismael y cabeza de la tribu que llevó su nombre, que al parecer vivía al este o noreste de Canaán.
 reason: Perspicacia «Nafís»; Gé 25:15, 16.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Nafís»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Naf%C3%ADs/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿非施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E9%9D%9E%E6%96%BD/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: ismael-hijo-de-abrahan
@@ -29,5 +37,14 @@ relations:
   reason: 'Gé 25:13-16: uno de los doce hijos de Ismael.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:13-16：以实玛利的十二个儿子之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 拿非施
+  reason: 《洞悉圣经》“拿非施”；创25:15、16。
+  summary: 以实玛利的第十一个儿子，是以他命名的支派的首领，那支派似乎住在迦南东面或东北面。
+  checked_on: '2026-11-27'
+  status: pending

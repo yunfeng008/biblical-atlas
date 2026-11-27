@@ -3,6 +3,8 @@ id: pecahias
 name: Pecahías
 names:
 - name: Pecahías
+  zh:
+    name: 比加辖
 date:
   from: -779
   to: -777
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 780-778 a.e.c.
+  zh:
+    text: 约公元前780-778年
 summary: Hijo de Menahem. Mantuvo el culto a los becerros; Pécah, su ayudante, tramó su muerte y lo asesinó en Samaria.
 reason: Perspicacia «Peqahías» (grafía antigua del nombre); 2Re 15:22-26.
 sources:
@@ -21,9 +25,15 @@ links:
 - title: 'Perspicacia: «Peqahías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Peqah%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比加辖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%8A%A0%E8%BE%96/
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: 列王纪下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/
 relations:
 - type: kin
   person: menahem
@@ -35,6 +45,8 @@ relations:
   reason: Hijo y sucesor de Menahem (2Re 15:22).
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: 米拿现的儿子和继承人（王下15:22）。
 - type: succeeds
   person: menahem
   inferred: false
@@ -45,6 +57,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 他父亲死后他接续作王（王下15:22）。
 - type: lived_in
   place: samaria
   inferred: false
@@ -53,6 +67,8 @@ relations:
   reason: '2Re 15:23: reinó dos años en Samaria.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下15:23：他在撒马利亚作王两年。
 - type: died_in
   place: samaria
   inferred: false
@@ -61,6 +77,15 @@ relations:
   reason: '2Re 15:25: Pécah lo mató en Samaria, en la torre del palacio.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下15:25：比加在撒马利亚的王宫城楼里把他杀了。
 perspicacia: '1200003416'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 比加辖
+  reason: 《洞悉圣经》“比加辖”（名字的旧拼法）；王下15:22-26。
+  summary: 米拿现的儿子。他继续敬拜牛犊；他的助手比加密谋杀他，在撒马利亚把他杀了。
+  checked_on: '2026-11-27'
+  status: pending

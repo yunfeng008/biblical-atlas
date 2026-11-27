@@ -3,6 +3,8 @@ id: gueber
 name: Guéber
 names:
 - name: Guéber
+  zh:
+    name: 基别
 perspicacia: '1200001629'
 disambiguation: Guéber hijo de Urí, comisario de Salomón en Galaad (1Re 4:19). Perspicacia cree probable que sea también el
   padre del comisario de Ramot-Galaad (1Re 4:13).
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Guéber»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gu%C3%A9ber/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%88%AB/
 relations:
 - type: kin
   person: uri-padre-de-gueber
@@ -27,6 +32,8 @@ relations:
   reason: '1Re 4:19: Guéber hijo de Urí.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:19：基别是乌利的儿子。
 - type: tie
   person: salomon
   word: master
@@ -36,6 +43,8 @@ relations:
   reason: '1Re 4:7, 19: uno de los doce comisarios del rey Salomón.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:7、19：他是所罗门王十二位官员之一。
 - type: same_as
   person: gueber-padre-del-comisario-de-ramot-galaad
   certainty: probable
@@ -47,5 +56,15 @@ relations:
     sea Guéber hijo de Urí.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:13提到基别的儿子是基列拉末的官员；《洞悉圣经》“基别”认为他的父亲很可能就是乌利的儿子基别。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 乌利的儿子基别，所罗门在基列的官员（王上4:19）。《洞悉圣经》认为他很可能也是基列拉末那位官员的父亲（王上4:13）。
+  name: 基别
+  reason: 《洞悉圣经》“基别”；王上4:7、19。
+  summary: 乌利的儿子。所罗门在基列地的官员，负责西宏和噩的地。《洞悉圣经》认为他的儿子很可能就是基列拉末的官员。
+  checked_on: '2026-11-27'
+  status: pending

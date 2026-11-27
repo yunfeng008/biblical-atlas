@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 15
+  zh:
+    text: '公元33年尼散月15日（安息日）'
 places:
 - jerusalen
 people:
@@ -34,3 +36,11 @@ narrative_order:
 search: Sellan la tumba y ponen guardia
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '封住坟墓，派兵把守'
+  summary: '那个安息日，祭司长和法利赛人从彼拉多那里要来一队兵。他们封住坟墓的石头，留下士兵看守。'
+  reason: '附录A7-H的表格给出了日期和地点。约19:31的学习注释解释说尼散月15日是一个大安息日；附录B12-B。'
+  search: '封住坟墓 派兵把守'
+  checked_on: '2026-11-25'
+  status: pending

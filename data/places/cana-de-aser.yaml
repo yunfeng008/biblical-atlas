@@ -4,11 +4,20 @@ name: Caná
 names:
 - name: Caná
   note: Caná de Aser.
+  zh:
+    name: 加拿
+    note: 亚设的加拿。
 - name: Qaná
   note: Grafía de la nota de Jos 19:28 y de Perspicacia.
+  zh:
+    name: 加拿
+    note: 书19:28注释和《洞悉圣经》的拼法。
 - name: Qana
   modern: true
   note: Pueblo actual con el que Perspicacia suele identificar la Caná de Aser, unos 12 km al estesureste de Tiro.
+  zh:
+    name: 加拿
+    note: 今天的村子，《洞悉圣经》通常把亚设的加拿定在这里，在推罗东南偏东约12公里。
 type: city
 lat: 33.209167
 lon: 35.299167
@@ -26,8 +35,22 @@ links:
 - title: 'Perspicacia: «Qaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Qan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“加拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E6%8B%BF/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 加拿
+  summary: 亚设边界上的一座城，人们通常把它定为加拿，在推罗东南偏东约12公里。不是加利利的迦拿。
+  reason: 《洞悉圣经》“加拿”第2条；书19:28。OpenBible：只取这个点。
+  coord_note: OpenBible 在加拿的点。
+  checked_on: '2026-11-25'
+  status: pending

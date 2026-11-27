@@ -3,6 +3,8 @@ id: jeremias-hijo-de-habazinias
 name: Jeremías
 names:
 - name: Jeremías
+  zh:
+    name: 耶利米
 perspicacia: 1200002421#7
 disambiguation: El recabita padre de Jaazanías; no el profeta de Anatot ni Jeremías de Libná, el abuelo de Sedequías.
 distinct_from:
@@ -25,9 +27,15 @@ links:
 - title: 'Perspicacia: «Jeremías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3/
 - title: Jeremías 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/35/
   type: bible
+  zh:
+    title: 耶利米书 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/35/
 relations:
 - type: kin
   person: habazinias
@@ -40,5 +48,15 @@ relations:
   reason: Jer 35:3; Perspicacia «Jeremías», núm. 7, lo da por hijo de Habazinías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶35:3；《洞悉圣经》“耶利米”第7条认为他是哈巴洗尼雅的儿子。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 耶利米
+  disambiguation: 利甲人，雅撒尼亚的父亲；不是亚拿突的先知，也不是西底家的外祖父立拿人耶利米。
+  summary: 利甲人，哈巴洗尼雅的儿子，雅撒尼亚的父亲；雅撒尼亚是先知耶利米用酒试验的家族首领。
+  reason: 《洞悉圣经》“耶利米”第7条；耶35:3。
+  checked_on: '2026-11-27'
+  status: pending

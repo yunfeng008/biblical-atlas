@@ -3,6 +3,8 @@ id: bani-el-gadita
 name: Baní
 names:
 - name: Baní
+  zh:
+    name: 巴尼
 perspicacia: 1200000553#2
 disambiguation: Baní el gadita, guerrero de David; no el levita antepasado de Etán ni los cabezas de familia de tiempos de
   Esdras y Nehemías.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Baní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ban%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%B0%BC/
 relations:
 - type: tie
   person: david
@@ -25,6 +30,8 @@ relations:
   reason: '2Sa 23:36: uno de los treinta guerreros de David.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下23:36：大卫的三十个勇士之一。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -39,3 +46,11 @@ distinct_from:
 - bani-cabeza-del-pueblo
 - bani-levita-firmante
 - bani-hijo-de-hasabias
+
+zh:
+  disambiguation: 迦得人巴尼，大卫的勇士；不是利未人以坦的祖先，也不是以斯拉和尼希米时代的家族首领。
+  name: 巴尼
+  reason: 《洞悉圣经》“巴尼”第2条；撒下23:36。
+  summary: 迦得人，大卫的三十个勇士之一。
+  checked_on: '2026-11-27'
+  status: pending

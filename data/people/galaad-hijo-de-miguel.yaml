@@ -3,6 +3,8 @@ id: galaad-hijo-de-miguel
 name: Galaad
 names:
 - name: Galaad
+  zh:
+    name: 基列
 perspicacia: 1200001694#2
 disambiguation: Galaad hijo de Miguel (1Cr 5:14); no es ninguno de los otros Galaad que numera Perspicacia «Galaad».
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Galaad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Galaad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%88%97/
 relations:
 - type: kin
   person: miguel-hijo-de-jesisai
@@ -27,5 +32,15 @@ relations:
   reason: 1Cr 5:14 da la línea de padre a hijo, de Buz a Abihail.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:14按父子顺序列出，从布斯到亚比孩。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 米迦勒的儿子基列（代上5:14）；不是《洞悉圣经》“基列”条下编号的其他基列。
+  name: 基列
+  reason: 《洞悉圣经》“基列”第2条；代上5:14。
+  summary: 亚比孩家谱中的迦得人，米迦勒的儿子、雅罗亚的父亲。
+  checked_on: '2026-11-27'
+  status: pending

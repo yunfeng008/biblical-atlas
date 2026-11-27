@@ -3,6 +3,8 @@ id: het
 name: Het
 names:
 - name: Het
+  zh:
+    name: 赫
 perspicacia: '1200002009'
 summary: Segundo hijo de Canaán y bisnieto de Noé, padre de los hititas. A Efrón el hitita, de «los hijos de Het», le compró
   Abrahán el campo y la cueva de Macpelá.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Het»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Het/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“赫”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B5%AB/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: canaan
@@ -29,5 +37,14 @@ relations:
   reason: 'Gé 10:15: Canaán fue padre de Het, tras Sidón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:15：迦南生了赫，在西顿之后。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 赫
+  reason: 《洞悉圣经》“赫”；创10:15。
+  summary: 迦南的第二个儿子，挪亚的曾孙，赫人的父亲。亚伯拉罕向赫人以弗仑（“赫的子孙”之一）买了田地和麦比拉洞。
+  checked_on: '2026-11-27'
+  status: pending

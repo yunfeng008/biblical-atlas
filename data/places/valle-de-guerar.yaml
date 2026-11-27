@@ -3,6 +3,8 @@ id: valle-de-guerar
 name: Valle de Guerar
 names:
 - name: Valle de Guerar
+  zh:
+    name: '基拉耳谷'
 type: valley
 lat: 31.3821
 lon: 34.6065
@@ -21,8 +23,21 @@ links:
 - title: 'Perspicacia: «Éseq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89seq/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“埃色”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%83%E8%89%B2/'
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: '创世记 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '基拉耳谷'
+  summary: '基拉耳边的干河谷，以撒在那里安营，那是亚比米勒请他离开的时候。他的仆人在那里挖井，和基拉耳的牧人争执。'
+  reason: '创26:17-21；《洞悉圣经》“埃色”称它为基拉耳干河谷。OpenBible 的坐标：我们只取这个点。'
+  coord_note: 'OpenBible 在特尔哈拉尔的点，周围约3公里；这条山谷沿用基拉耳的认定。'
+  checked_on: '2026-11-25'
+  status: pending

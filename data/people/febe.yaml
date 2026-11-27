@@ -3,6 +3,8 @@ id: febe
 name: Febe
 names:
 - name: Febe
+  zh:
+    name: '非比'
 date:
   from: 56
   to: 56
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 56 e.c.
+  zh:
+    text: '约公元56年'
 summary: Ministra de la congregación de Cencreas. Pablo la recomienda a Roma porque había defendido a muchos, también
   a él. Tal vez llevó la carta o iba con quien la llevaba.
 reason: Perspicacia «Febe» (párr. 1); Ro 16:1, 2. La fecha es la de Romanos, escrita en Corinto hacia 56 según la Tabla de
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Febe»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Febe/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“非比”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%9E%E6%AF%94/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/16/'
 perspicacia: '1200003474'
 checked_on: '2026-09-29'
 status: verified
@@ -39,3 +49,11 @@ relations:
   reason: Ro 16:1 la sitúa en la congregación de Cencreas.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '罗16:1把她放在坚革哩会众里。'
+zh:
+  name: '非比'
+  summary: '坚革哩会众的女执事。保罗向罗马会众推荐她，因为她帮助过许多人，也帮助过保罗。这封信可能是由她带去的，或由和她同行的人带去。'
+  reason: '《洞悉圣经》“非比”（第1段）；罗16:1、2。日期是罗马书的写作日期，按书卷表，罗马书写于约56年，在哥林多。'
+  checked_on: '2026-11-25'
+  status: pending

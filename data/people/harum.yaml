@@ -3,6 +3,8 @@ id: harum
 name: Harum
 names:
 - name: Harum
+  zh:
+    name: 哈云
 perspicacia: '1200001895'
 summary: Hombre de Judá, padre de Aharhel.
 reason: Perspicacia «Harum»; 1Cr 4:8.
@@ -13,6 +15,16 @@ links:
 - title: 'Perspicacia: «Harum»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Harum/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈仑”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E4%BB%91/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈云
+  reason: 《洞悉圣经》“哈云”；代上4:8。
+  summary: 犹大人，亚哈黑的父亲。
+  checked_on: '2026-11-27'
+  status: pending

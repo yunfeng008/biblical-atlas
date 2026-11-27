@@ -3,6 +3,8 @@ id: guedalias
 name: Guedalías
 names:
 - name: Guedalías
+  zh:
+    name: 基大利
 disambiguation: El gobernador puesto por Babilonia; Perspicacia registra otros cuatro hombres con este nombre.
 date:
   from: -606
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c.
+  zh:
+    text: 公元前607年
 summary: Hijo de Ahicam. Nabucodonosor lo nombró gobernador de los que quedaron en Judá tras 607. Vivía en Mizpá, donde Ismael
   lo asesinó; entonces el resto huyó a Egipto.
 reason: Perspicacia «Guedalías», núm. 4, párr. 4 y 5; 2Re 25:22-26 y Jer 40-41. El estudio 3 sitúa su muerte en el séptimo
@@ -27,9 +31,15 @@ links:
 - title: 'Perspicacia: «Guedalías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guedal%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基大利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%A4%A7%E5%88%A9/
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: 列王纪下 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/
 relations:
 - type: lived_in
   place: mizpa-de-benjamin
@@ -42,6 +52,8 @@ relations:
   reason: Estableció su residencia en Mizpá (Jer 40:6-8).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 他在米斯巴安顿下来（耶40:6-8）。
 - type: died_in
   place: mizpa-de-benjamin
   inferred: false
@@ -52,6 +64,8 @@ relations:
   reason: Ismael lo mató en Mizpá (Jer 41:1-3).
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 以实玛利在米斯巴杀了他（耶41:1-3）。
 - type: kin
   person: ahicam
   word: father
@@ -66,6 +80,8 @@ relations:
   reason: '2Re 25:22: Guedalías, hijo de Ahicam, hijo de Safán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下25:22：基大利是亚希甘的儿子，亚希甘是沙番的儿子。
 - type: holds_office
   place: juda
   office: governor
@@ -77,6 +93,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: 公元前607年
   inferred: false
   sources:
   - 2-reyes-25
@@ -88,6 +106,8 @@ relations:
     gobernador.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下25:22：尼布甲尼撒让他管理留在犹大的人；《洞悉圣经》“基大利”第4条称他为总督。
 - type: tie
   person: nabucodonosor-ii
   word: master
@@ -99,6 +119,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: 公元前607年
   inferred: true
   sources:
   - jeremias-40
@@ -107,6 +129,8 @@ relations:
     nombró gobernador.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶40:5、7、9：巴比伦王让他管理；《洞悉圣经》“基大利”第4条说尼布甲尼撒任命他做总督。
 - type: tie
   person: baalis
   word: enemy
@@ -118,6 +142,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: 公元前607年
   inferred: true
   sources:
   - jeremias-40
@@ -126,11 +152,15 @@ relations:
     al rey ammonita.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶40:14：巴利斯派以实玛利去杀他；《洞悉圣经》“基大利”第4条说亚扪王不喜欢他的统治。
 perspicacia: 1200001632#4
 history:
 - date: '2026-09-30'
   change: El nombre del padre va con la grafía de la TNM, Ahicam (2Re 25:22); Ahiqam es la de Perspicacia.
   source: 2-reyes-25
+  zh:
+    change: 父亲的名字按《新世界译本》的拼法写作亚希甘（王下25:22）；Ahiqam 是《洞悉圣经》的拼法。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -138,3 +168,11 @@ distinct_from:
 - guedalias-hijo-de-pasjur
 - guedalias-hijo-de-jedutun
 - guedalias-de-la-casa-de-jesua
+
+zh:
+  disambiguation: 巴比伦任命的总督；《洞悉圣经》还记录了另外四位同名的人。
+  name: 基大利
+  reason: 《洞悉圣经》“基大利”第4条，第4、5段；王下25:22-26和耶40-41章。研究3把他的死定在公元前607年七月。
+  summary: 亚希甘的儿子。公元前607年之后，尼布甲尼撒任命他做留在犹大的百姓的总督。他住在米斯巴，以实玛利在那里刺杀了他；剩下的人随后逃往埃及。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: sostenes-companero-de-pablo
 name: Sóstenes
 names:
 - name: Sóstenes
+  zh:
+    name: '所提尼'
 perspicacia: null
 disambiguation: El hermano Sóstenes que envía 1 Corintios con Pablo desde Éfeso (1Co 1:1). Perspicacia no le da artículo propio
   y solo ve posible que sea el jefe de la sinagoga de Corinto golpeado ante Galión.
@@ -28,9 +30,15 @@ links:
 - title: 1 Corintios 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-corintios/1/
   type: bible
+  zh:
+    title: '哥林多前书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/哥林多前书/1/'
 - title: 'Perspicacia: «Corintios, Cartas a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Corintios-Cartas-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哥林多前书、后书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E4%B9%A6%E3%80%81%E5%90%8E%E4%B9%A6/'
 checked_on: '2026-10-02'
 status: verified
 relations:
@@ -53,6 +61,8 @@ relations:
     apóstol. La Tabla de los libros fecha la carta hacia 55.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '林前1:1：他和保罗一起向哥林多人问候，《洞悉圣经》“哥林多前书、后书”称他为使徒的同伴。圣经卷目把这封信定在约55年。'
 - type: lived_in
   place: efeso
   date:
@@ -72,3 +82,12 @@ relations:
     16:8; nota de estudio de 1Co 1:1).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '保罗写信时他和保罗在一起，保罗在以弗所写信，打算在那里留到五旬节（林前16:8；林前1:1的学习注释）。'
+zh:
+  name: '所提尼'
+  disambiguation: '和保罗一起从以弗所发出哥林多前书的弟兄所提尼（林前1:1）。《洞悉圣经》没有给他单独的条目，只认为他可能是那位在迦流面前被打的哥林多会堂主管。'
+  summary: '保罗称为“我们的弟兄”的基督徒，和保罗一起从以弗所向哥林多会众问候。也许他就是把保罗口授的书信写下来的人。'
+  reason: '林前1:1及其学习注释；《洞悉圣经》“哥林多前书、后书”称他为保罗的同伴，认为他很可能写下了口授的书信（林前16:21）。日期：哥林多前书的成书年份，约55年（圣经卷目）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jozabad-de-manases-2
 name: Jozabad
 names:
 - name: Jozabad
+  zh:
+    name: 约萨拔
 perspicacia: 1200002532#3
 disambiguation: Segundo de los dos Jozabad de Manasés en 1Cr 12:20 (Perspicacia núm. 3); no el otro, el guederatita ni los
   levitas.
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Jozabad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jozabad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约撒拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%92%92%E6%8B%94/
 relations:
 - type: tie
   person: david
@@ -36,5 +41,15 @@ relations:
   reason: '1Cr 12:20, 21: se pasó a David, lo ayudó contra los saqueadores y llegó a ser jefe en su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:20、21：他投奔大卫，帮助他打掠夺的人，作了大卫军中的首领。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约萨拔
+  disambiguation: 代上12:20玛拿西的两个约萨拔中的第二个（《洞悉圣经》第3条）；不是另一个，也不是基底拉人和利未人。
+  summary: 玛拿西的千夫长，离开扫罗，在大卫去洗革拉的时候投奔他。他和大卫一起打掠夺的队伍，作了大卫军中的首领。
+  reason: 《洞悉圣经》“约萨拔”第3条；代上12:19-21。
+  checked_on: '2026-11-27'
+  status: pending

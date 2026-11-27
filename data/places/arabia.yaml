@@ -3,6 +3,8 @@ id: arabia
 name: Arabia
 names:
 - name: Arabia
+  zh:
+    name: '阿拉伯'
 type: region
 lat: 30.07
 lon: 35.35
@@ -26,15 +28,32 @@ links:
 - title: 'Perspicacia: «Arabia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arabia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“阿拉伯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E6%8B%89%E4%BC%AF/'
 - title: Gálatas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A1latas/1/
   type: bible
+  zh:
+    title: '加拉太书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8A%A0%E6%8B%89%E5%A4%AA%E4%B9%A6/1/'
 history:
 - date: '2026-09-29'
   change: Añade que Gál 4:25 sitúa el monte Sinaí en Arabia, como recoge Perspicacia «Arabia».
   source: galatas-4
+  zh:
+    change: '补充：加4:25把西奈山放在阿拉伯境内，《洞悉圣经》“阿拉伯”也是这样说的。'
 - date: '2026-09-29'
   change: La razón cita también el párrafo de Perspicacia «Arabia» sobre el Sinaí y Gál 4:25.
   source: galatas-4
+  zh:
+    change: '理由也引用了《洞悉圣经》“阿拉伯”关于西奈和加4:25的那一段。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '阿拉伯'
+  summary: '阿拉伯半岛及其北部沙漠，包括西奈半岛：保罗称西奈为阿拉伯的山（加4:25）。他归信后去了阿拉伯，又回到大马士革；不知道去了哪一部分。'
+  reason: '《洞悉圣经》“阿拉伯”：关于加1:17，可能是叙利亚沙漠或半岛的任何地方；另一段说，西奈在阿拉伯境内（加4:25）。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: 'OpenBible 给出的阿拉伯佩特拉代表点，不标明保罗去了哪里。'
+  checked_on: '2026-11-25'
+  status: pending

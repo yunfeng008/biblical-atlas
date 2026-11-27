@@ -3,6 +3,8 @@ id: alfeo-padre-de-santiago
 name: Alfeo
 names:
 - name: Alfeo
+  zh:
+    name: '亚勒腓'
 perspicacia: 1200000209#2
 disambiguation: El padre del apóstol Santiago (Mt 10:3). Perspicacia lo separa de otro Alfeo, el padre de Mateo o Leví (Mr
   2:14).
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Alfeo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Alfeo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚勒腓”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%8B%92%E8%85%93/'
 - title: Mateo 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/10/
   type: bible
+  zh:
+    title: '马太福音 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/10/'
 relations:
 - type: same_as
   person: clopas
@@ -36,7 +44,18 @@ relations:
     un hombre con dos nombres o dos formas de un nombre arameo.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“革罗罢”认为很可能如此，约19:25的学习注释也提醒，许多专家都这么认为：一个人有两个名字，或一个亚兰名字有两种形式。'
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
 - alfeo-padre-de-mateo
+zh:
+  name: '亚勒腓'
+  disambiguation: '使徒雅各的父亲（太10:3）。《洞悉圣经》把他和另一个亚勒腓区分开来，后者是马太（又名利未）的父亲（可2:14）。'
+  summary: '雅各的父亲，这位使徒在十二使徒名单中排第九。《洞悉圣经》认为他很可能就是革罗罢，即另一位马利亚的丈夫。'
+  reason: '《洞悉圣经》“亚勒腓”第2条；太10:3。'
+  not_claimed:
+  - '亚勒腓和革罗罢是同一个人：《洞悉圣经》认为这是流传很广、很有可能的看法，但不是经文明确说的。'
+  checked_on: '2026-11-25'
+  status: pending

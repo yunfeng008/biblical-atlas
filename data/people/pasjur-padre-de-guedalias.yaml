@@ -3,6 +3,8 @@ id: pasjur-padre-de-guedalias
 name: Pasjur
 names:
 - name: Pasjur
+  zh:
+    name: 巴施户珥
 perspicacia: 1200003396#1
 disambiguation: El padre del príncipe Guedalías; no es Pasjur hijo de Malkías ni el sacerdote Pasjur hijo de Imer.
 distinct_from:
@@ -19,9 +21,23 @@ links:
 - title: 'Perspicacia: «Pasjur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pasjur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴施户珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%96%BD%E6%88%B7%E7%8F%A5/
 - title: Jeremías 38 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/38/
   type: bible
+  zh:
+    title: 耶利米书 38（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/38/
 relations: []
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 首领基大利的父亲巴施户珥；不是玛基雅的儿子巴施户珥，也不是祭司音麦的儿子巴施户珥。
+  name: 巴施户珥
+  reason: 《洞悉圣经》“巴施户珥”第1条；耶38:1。
+  summary: 基大利的父亲，基大利是几位首领之一，他们促使人把耶利米丢进蓄水池。
+  checked_on: '2026-11-27'
+  status: pending

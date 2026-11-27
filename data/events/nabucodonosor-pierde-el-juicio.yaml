@@ -10,12 +10,17 @@ date:
   chronology: tnm
   text: 'entre 604 y 582 a.e.c. (tiempo narrativo: los siete años de locura, del año después del sueño hasta recobrar el juicio)'
   note: 'Cuenta nuestra: empieza doce meses después del sueño (Da 4:29), que es de 605 como pronto, y dura siete años (Perspicacia «Locura»), hasta sanar antes de su muerte en 582 («Nabucodonosor»).'
+  zh:
+    text: '公元前604–582年之间（叙事时间：七年疯狂，从做梦后一年到恢复理智）'
+    note: '我们的推算：从做梦（但4:29）十二个月后开始，那梦最早在605年，持续七年（《洞悉圣经》“疯狂”），在他公元前582年去世之前恢复（“尼布甲尼撒”）。'
 narrative_order:
   series: daniel
   order: 4028
   elapsed:
     months: 12
     reason: 'Da 4:29: doce meses después del sueño, paseando por la azotea del palacio.'
+    zh:
+      reason: '但4:29：做梦十二个月后，王在王宫的屋顶上散步。'
 places:
 - babilonia
 people:
@@ -36,8 +41,21 @@ links:
 - title: Daniel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/4/
   type: bible
+  zh:
+    title: '但以理书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/4/'
 - title: 'Perspicacia: «Locura»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Locura/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“疯狂”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%96%AF%E7%8B%82/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '尼布甲尼撒失去理智'
+  summary: '在他夸耀自己建造的巴比伦时，天上有声音夺去他的王国。他疯了，被赶出人群，像野兽一样生活，吃草七年。'
+  reason: '但4:28-33。《洞悉圣经》“疯狂”说他疯了七年，“尼布甲尼撒”第1段说这七年都在他的统治期内。但以理在但5:20、21向伯沙撒提起这事。'
+  checked_on: '2026-11-25'
+  status: pending

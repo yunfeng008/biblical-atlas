@@ -3,8 +3,13 @@ id: ticva-padre-de-jahzeya
 name: Ticvá
 names:
 - name: Ticvá
+  zh:
+    name: 提革瓦
 - name: Tiqvá
   note: Grafía de Perspicacia.
+  zh:
+    name: 提革瓦
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200004403#2
 summary: Padre del Jahzeya que, con Jonatán, se opuso a lo acordado sobre las esposas extranjeras en los días de Esdras.
 reason: Perspicacia «Tiqvá», núm. 2; Esd 10:15.
@@ -15,9 +20,20 @@ links:
 - title: 'Perspicacia: «Tiqvá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tiqv%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“特瓦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E7%93%A6/
 relations: []
 checked_on: '2026-10-13'
 status: verified
 disambiguation: El padre de Jahzeya (Esd 10:15); no el suegro de Huldá.
 distinct_from:
 - ticva-hijo-de-harhas
+
+zh:
+  disambiguation: 雅哈谢的父亲提革瓦（拉10:15），不是户勒大的公公提革瓦。
+  name: 提革瓦
+  reason: 《洞悉圣经》“提革瓦”第2条；拉10:15。
+  summary: 雅哈谢的父亲，雅哈谢和约拿单一起反对以斯拉时代关于外邦妻子的决定。
+  checked_on: '2026-11-27'
+  status: pending

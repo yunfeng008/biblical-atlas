@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: en tiempos de los jueces, antes de Jefté)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：士师时代，耶弗他之前）'
 narrative_order:
   series: jueces
   order: 7016
@@ -47,9 +49,23 @@ links:
 - title: Jueces 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/7/
   type: bible
+  zh:
+    title: '士师记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/7/'
 - title: 'Perspicacia: «Gedeón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gede%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基甸”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%94%B8/'
 search: Gedeón cuernos jarrones antorchas victoria Madián
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '基甸率三百人击败米甸人'
+  summary: '在第二更开始的时候，三百人分三队包围营地，吹响号角，打破瓦瓶，举起火把。耶和华使敌人自相残杀，他们逃往伯示他、洗利拉和亚伯米何拉。'
+  reason: '《洞悉圣经》“基甸”第8段和“耶斯列”第5条，耶斯列条目说这场杀戮就发生在那山谷；士7:16-22。界限：士师记从约公元前1450年起（书卷表）；耶弗他从约公元前1173年起（《洞悉圣经》“耶弗他”）。'
+  search: '基甸 号角 瓦瓶 火把 战胜米甸'
+  checked_on: '2026-11-25'
+  status: pending

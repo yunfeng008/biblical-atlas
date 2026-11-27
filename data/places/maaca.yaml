@@ -3,10 +3,18 @@ id: maaca
 name: Maacá
 names:
 - name: Maacá
+  zh:
+    name: 玛迦
 - name: Maacat
   note: Otro nombre del reino según Perspicacia.
+  zh:
+    name: 玛迦特
+    note: 按《洞悉圣经》，是这个王国的另一个名字。
 - name: Aram-Maacá
   note: Así la llama 1Cr 19:6; Perspicacia «Maacá», núm. 10, la da por reino arameo.
+  zh:
+    name: 亚兰玛迦
+    note: 代上19:6这样叫它；《洞悉圣经》“玛迦”第10条把它当作亚兰王国。
 type: kingdom
 lat: 33.258051
 lon: 35.581007
@@ -30,8 +38,21 @@ links:
 - title: 'Perspicacia: «Maacá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maac%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%BF%A6/
 - title: Deuteronomio 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/3/
   type: bible
+  zh:
+    title: 申命记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/3/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  coord_note: OpenBible 用亚伯伯玛迦的点，可能在它的边界上。《洞悉圣经》把它放在黑门山南坡和胡勒盆地之间，从约旦河到叙利亚沙漠。
+  name: 玛迦
+  reason: 《洞悉圣经》“玛迦”第10条；申3:14提到玛迦人是睚珥所取之地的边界。OpenBible：只取这个点。
+  summary: 基述以北的亚兰小王国，靠近巴珊。分给玛拿西，但以色列没有赶走它的居民。几个世纪后，它的王受雇于亚扪人，跟大卫作战。
+  checked_on: '2026-11-25'
+  status: pending

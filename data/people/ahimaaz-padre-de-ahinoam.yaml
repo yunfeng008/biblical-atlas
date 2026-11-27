@@ -3,6 +3,8 @@ id: ahimaaz-padre-de-ahinoam
 name: Ahimáaz
 names:
 - name: Ahimáaz
+  zh:
+    name: 亚希玛斯
 perspicacia: 1200000156#1
 disambiguation: Ahimáaz suegro de Saúl; no Ahimáaz hijo del sacerdote Sadoc ni el comisario de Salomón casado con Basemat.
 summary: Padre de Ahinoam, la esposa del rey Saúl. No se sabe nada más de él.
@@ -14,11 +16,25 @@ links:
 - title: 'Perspicacia: «Ahimáaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahim%C3%A1az/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希玛斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E7%8E%9B%E6%96%AF/
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: 撒母耳记上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/
 checked_on: '2026-09-30'
 status: verified
 distinct_from:
 - ahimaaz-hijo-de-sadoc
 - ahimaaz-esposo-de-basemat
+
+zh:
+  disambiguation: 扫罗的岳父亚希玛斯；不是祭司撒督的儿子亚希玛斯，也不是娶了巴实抹的所罗门官员。
+  name: 亚希玛斯
+  reason: 《洞悉圣经》“亚希玛斯”第1条；撒上14:50。
+  summary: 亚希暖的父亲，亚希暖是扫罗王的妻子。除此之外对他一无所知。
+  checked_on: '2026-11-27'
+  status: pending

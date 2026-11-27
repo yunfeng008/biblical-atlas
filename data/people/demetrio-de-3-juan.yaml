@@ -3,6 +3,8 @@ id: demetrio-de-3-juan
 name: Demetrio, recomendado en 3 Juan
 names:
 - name: Demetrio
+  zh:
+    name: '底米丢'
 disambiguation: El Demetrio de 3 Juan. No es Demetrio, el platero de Éfeso que alborotó contra Pablo.
 date:
   from: 98
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 98 e.c.
+  zh:
+    text: '约公元98年'
 distinct_from:
 - demetrio-el-platero
 summary: Cristiano del que Juan habla bien en su carta a Gayo, hacia 98. Perspicacia sugiere que quizá llevó la
@@ -26,9 +30,22 @@ links:
 - title: 'Perspicacia: «Demetrio»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Demetrio/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“底米丢”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E7%B1%B3%E4%B8%A2/'
 - title: 3 Juan 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/3-juan/1/
   type: bible
+  zh:
+    title: '约翰三书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E4%B8%89%E4%B9%A6/1/'
 perspicacia: 1200001152#2
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '底米丢'
+  disambiguation: '约翰三书中的底米丢。不是在以弗所煽动众人反对保罗的银匠底米丢。'
+  summary: '约翰在写给该犹的信中称赞的基督徒，约在98年。《洞悉圣经》推测，这封信可能是由他带去的。'
+  reason: '《洞悉圣经》“底米丢”第2部分（第4段）；约三12。'
+  checked_on: '2026-11-25'
+  status: pending

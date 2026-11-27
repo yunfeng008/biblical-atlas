@@ -3,9 +3,14 @@ id: mar-rojo
 name: Mar Rojo
 names:
 - name: Mar Rojo
+  zh:
+    name: 红海
 - name: Mar de Egipto
   note: Así lo llama Is 11:15 al hablar de su golfo (lit. «lengua»). «Las profecías de Isaías I» ve ahí el golfo de Suez,
     un brazo del mar Rojo.
+  zh:
+    name: 埃及海
+    note: 赛11:15在讲它的海湾时这样叫它（字面意思是“舌头”）。《以赛亚的预言一》认为那里是苏伊士湾，是红海的一条臂。
 type: sea
 lat: 28.75
 lon: 33.0
@@ -36,20 +41,45 @@ links:
 - title: 'Perspicacia: «Mar Rojo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mar-Rojo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“红海”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A2%E6%B5%B7/
 - title: Salmo 136 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/136/
   type: bible
+  zh:
+    title: 诗篇 136（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/136/
 - title: Salmo 106 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/106/
   type: bible
+  zh:
+    title: 诗篇 106（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/106/
 - title: Éxodo 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/10/
   type: bible
+  zh:
+    title: 出埃及记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/10/
 - title: Éxodo 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/13/
   type: bible
+  zh:
+    title: 出埃及记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/13/
 - title: Éxodo 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/23/
   type: bible
+  zh:
+    title: 出埃及记 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/23/
 checked_on: '2026-10-14'
 status: verified
+zh:
+  coord_note: OpenBible 在苏伊士湾的点，是西北的臂；代表整片海。以色列过海的地点有自己的条目，红海渡海。
+  name: 红海
+  reason: 《洞悉圣经》“红海”第1和第2段；诗136:13-15。OpenBible 的坐标：我们只取这个点。
+  summary: 东北非和阿拉伯之间狭长的海，北边分出两个臂：苏伊士湾和亚喀巴湾。耶和华分开海水，让以色列过去，又把法老的军队淹没在海里。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: mesobab
 name: Mesobab
 names:
 - name: Mesobab
+  zh:
+    name: 米朔巴
 perspicacia: '1200003013'
 date:
   from: -745
@@ -12,6 +14,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 746 y 716 a.e.c. (tiempo narrativo: en los días de Ezequías)'
+  zh:
+    text: 公元前746年到公元前716年之间（叙事时间：希西家在位期间）
 summary: Jefe de una familia numerosa de Simeón. En días de Ezequías fue con otros jefes simeonitas a buscar pastos junto
   a Guedor, echaron a camitas y meunim y se quedaron en esa tierra.
 reason: Perspicacia «Mesobab»; 1Cr 4:34-41. Fecha por el reinado de Ezequías que nombra el texto (tabla A6-B).
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Mesobab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesobab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米所巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%89%80%E5%B7%B4/
 - title: 1 Crónicas 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/4/
   type: bible
+  zh:
+    title: 历代志上 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/4/
 relations:
 - type: lived_in
   place: guedor-de-simeon
@@ -37,5 +47,14 @@ relations:
   reason: '1Cr 4:41: los jefes de la lista se establecieron en los pastos de Guedor.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 代上4:41：名单上的首领们在基多的牧场定居下来。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 米朔巴
+  reason: 《洞悉圣经》“米朔巴”；代上4:34-41。日期按经文提到的希西家在位时期（A6-B表）。
+  summary: 西缅一个大家族的首领。在希西家时代，他和其他西缅首领一起到基多附近寻找牧场，赶走了含族人和米乌尼人，住在那地。
+  checked_on: '2026-11-27'
+  status: pending

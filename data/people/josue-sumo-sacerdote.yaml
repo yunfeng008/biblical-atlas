@@ -3,7 +3,11 @@ id: josue-sumo-sacerdote
 name: Josué (Jesúa), sumo sacerdote
 names:
 - name: Josué
+  zh:
+    name: 约书亚
 - name: Jesúa
+  zh:
+    name: 耶书亚
 disambiguation: El sumo sacerdote del regreso de Babilonia; no el hijo de Nun que sucedió a Moisés al frente de Israel.
 date:
   from: -536
@@ -13,6 +17,8 @@ date:
   type: anchored
   chronology: tnm
   text: de 537 a 515 a.e.c.
+  zh:
+    text: 公元前537–515年
 summary: Hijo de Jehozadac y nieto de Seraya. Volvió con Zorobabel en 537 a.e.c. y fue el primer sumo sacerdote de los repatriados;
   trabajó con él en el altar y en el templo.
 reason: 'Perspicacia «Jesúa», núm. 4, y «Josué», núm. 4: Esdras y Nehemías lo llaman Jesúa y Ageo y Zacarías, Josué. Ag 1:1
@@ -43,9 +49,15 @@ links:
 - title: 'Perspicacia: «Jesúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jes%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶书亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%A6%E4%BA%9A/
 - title: Ageo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ageo/1/
   type: bible
+  zh:
+    title: 哈该书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%88%E8%AF%A5%E4%B9%A6/1/
 relations:
 - type: lived_in
   place: jerusalen
@@ -57,6 +69,8 @@ relations:
     type: anchored
     chronology: tnm
     text: de 537 a 515 a.e.c.
+    zh:
+      text: 公元前537–515年
   inferred: false
   sources:
   - it-jesua
@@ -67,6 +81,8 @@ relations:
     el templo. El templo se acaba en 515 (estudio 3, tabla).'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶书亚”第4条：他作归回之民的大祭司，和所罗巴伯一起建坛、建殿。圣殿在公元前515年完工（研究3，表）。
 - type: accompanies
   person: zorobabel
   date:
@@ -77,6 +93,8 @@ relations:
     type: anchored
     chronology: tnm
     text: de 537 a 515 a.e.c.
+    zh:
+      text: 公元前537–515年
   inferred: false
   sources:
   - it-jesua
@@ -93,6 +111,8 @@ relations:
     tabla). Perspicacia «Jesúa» y «Zorobabel».
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉3:2、8和5:2把他们两个并列在建坛和建殿工程的最前面，圣殿在公元前515年完工（研究3，表）。《洞悉圣经》“耶书亚”和“所罗巴伯”。
 - type: kin
   person: jehozadac
   word: father
@@ -109,15 +129,21 @@ relations:
   reason: Ag 1:1, 12, 14 lo llaman hijo de Jehozadac.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 该1:1、12、14称他为约萨答的儿子。
 perspicacia: 1200002446#4
 history:
 - date: '2026-09-29'
   change: El padre se escribía Jehozadaq, grafía de Perspicacia; la TNM escribe Jehozadac (Ag 1:1; 1Cr 6:14) y el protocolo
     toma los nombres de la TNM.
   source: ageo-1
+  zh:
+    change: 父亲的名字原来用《洞悉圣经》的拼法；新世界译本写作约萨答（该1:1；代上6:14），规矩是名字取自新世界译本。
 - date: '2026-09-29'
   change: La desambiguación se escribe con palabras propias; repetía ocho palabras seguidas de una nota de estudio.
   source: it-josue
+  zh:
+    change: 辨别说明用自己的话写；原来连续八个词和一篇学习注释重复。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -136,3 +162,13 @@ distinct_from:
 not_claimed:
 - 'Que Josué llegara a ser rey: no venía de la línea de David, y su corona era figura del Brote, el Mesías (La Atalaya de
   2007 y de 2017).'
+
+zh:
+  name: 约书亚（耶书亚），大祭司
+  disambiguation: 从巴比伦回来的大祭司；不是接续摩西带领以色列的嫩的儿子约书亚。
+  summary: 约萨答的儿子，西莱雅的孙子。公元前537年和所罗巴伯一起回来，是归回之民的第一位大祭司；和他一起建坛、建殿。
+  reason: 《洞悉圣经》“耶书亚”第4条和“约书亚”第4条：以斯拉和尼希米称他为耶书亚，哈该和撒迦利亚称他为约书亚。该1:1在公元前520年提到他。圣殿在公元前515年完工（研究3，表）。
+  not_claimed:
+  - 约书亚会作王：他不是大卫的后代，他的冠冕是苗裔（弥赛亚）的预表（2007年和2017年的《守望台》）。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: azarel-el-coreita
 name: Azarel
 names:
 - name: Azarel
+  zh:
+    name: 亚撒勒
 perspicacia: 1200000485#1
 disambiguation: Azarel el coreíta, con David en Ziclag (1Cr 12:6); no el cantor, el príncipe de Dan hijo de Jeroham ni los
   de tiempos de Esdras.
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Azarel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azarel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒列”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒列/
 relations:
 - type: kin
   person: core-hijo-de-izhar
@@ -33,6 +38,8 @@ relations:
     este pasaje.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:6把他算在可拉后裔中；《洞悉圣经》“可拉后裔”说可拉后裔是可拉的后代，并引用这处经文。
 - type: tie
   person: david
   word: master
@@ -42,5 +49,15 @@ relations:
   reason: '1Cr 12:6: se unió a David y lo apoyó en la guerra.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:6：他归顺大卫，在战争中支持他。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 可拉后裔亚撒勒，在洗革拉和大卫在一起（代上12:6）；不是那位歌唱者、但支派的首领耶罗罕的儿子，也不是以斯拉时代的那些亚撒勒。
+  name: 亚撒勒
+  reason: 《洞悉圣经》“亚撒勒”第1条；代上12:6。
+  summary: 可拉后裔的战士，和其他勇士一起到洗革拉去支持大卫。
+  checked_on: '2026-11-27'
+  status: pending

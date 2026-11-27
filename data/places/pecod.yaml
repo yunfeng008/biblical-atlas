@@ -3,8 +3,13 @@ id: pecod
 name: Pecod
 names:
 - name: Pecod
+  zh:
+    name: '比割'
 - name: Peqod
   note: Grafía de Perspicacia. La TNM dice Pecod en Jer 50:21 y en Eze 23:23.
+  zh:
+    name: '比割'
+    note: '《洞悉圣经》的拼写。《新世界译本》在耶利米书50:21和以西结书23:23作比割。'
 type: region
 lat: 31.36112
 lon: 47.44964
@@ -28,12 +33,28 @@ links:
 - title: 'Perspicacia: «Peqod»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Peqod/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比割”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%89%B2/'
 history:
 - date: '2026-10-13'
   change: La nota daba Peqod como grafía de Ez 23:23, pero la TNM dice allí Pecod, igual que en Jer 50:21.
   source: ezequiel-23
+  zh:
+    change: '注释原将结23:23的写法列为比割，但《新世界译本》在那里作比割，与耶50:21相同。'
 - date: '2026-10-13'
   change: «Ez» no es una forma de libro que lean el sitio ni validate.py; con «Eze» la cita enlaza Ezequiel 23.
   source: ezequiel-23
+  zh:
+    change: '“Ez”不是网站和 validate.py 能识别的书卷形式；用“Eze”引用才能链接到以西结书23章。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '比割'
+  summary: '巴比伦附近地区，可能是碑文中的普库杜，靠近以拦。它的人要与巴比伦一起攻打耶路撒冷，耶利米预言巴比伦倾覆时它也要被毁灭。'
+  reason: '《洞悉圣经》“比割”；耶50:21和结23:23。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible在底格里斯河旁、乌鲁克以东的代表性点。《洞悉圣经》把它定在底格里斯河以东、其与克尔哈河交汇处以北，如果它就是亚述的普库杜的话。'
+  not_claimed:
+  - '若确定是普库杜，《洞悉圣经》把它作为常见认定，并提到耶50:21中它可能是巴比伦的诗意名称。'
+  checked_on: '2026-11-27'
+  status: pending

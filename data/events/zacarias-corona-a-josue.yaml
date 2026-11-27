@@ -2,6 +2,8 @@
 id: zacarias-corona-a-josue
 title: Zacarías corona al sumo sacerdote Josué
 date:
+  zh:
+    text: '公元前519至518年之间（叙事时间：在公元前519年细罢特月二十四日的异象之后）'
   from: -518
   to: -517
   precision: range
@@ -47,5 +49,15 @@ links:
 - title: Zacarías 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Zacar%C3%ADas/6/
   type: bible
+  zh:
+    title: '撒迦利亚书 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/6/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '撒迦利亚给大祭司约书亚加冠'
+  summary: '撒迦利亚用黑玳、多比雅和耶大雅从被掳归回的人带来的金银做一顶冠冕，戴在约书亚头上。他宣告那称为苗裔的，身兼君王和祭司，必建造圣殿。'
+  reason: '在519年的异象之后、518年的信息之前。《守望台》2017年说是在别人眼前给他加冠；2007年则说他没有作王，而是预表弥赛亚。'
+  checked_on: '2026-11-25'
+  status: pending

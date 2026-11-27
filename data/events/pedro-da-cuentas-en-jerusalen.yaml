@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 36 e.c. (poco después de la visita a Cornelio)
+  zh:
+    text: '公元36年（拜访哥尼流之后不久）'
 narrative_order:
   series: hechos
   order: 1101
@@ -36,8 +38,20 @@ history:
   change: 'Era narrativa de un solo año. El estudio 3 (párr. 19) cita Hch 11:1 junto a la conversión de Cornelio, en 36: la
     fecha es anclada.'
   source: si-3
+  zh:
+    change: '原来是只跨一年的叙事时间。研究3第19段把徒11:1和哥尼流归信的事放在一起，都在36年：这是锚定年份的事件。'
 - date: '2026-09-29'
   change: La razón nombra la fuente del año.
   source: si-3
+  zh:
+    change: '原因中点明了给出年份的来源。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '彼得在耶路撒冷解释哥尼流的事'
+  summary: '一些坚持要受割礼的人批评彼得跟未受割礼的人一起吃饭。他向他们讲述异象和在该撒利亚发生的事；他们就默然无声，荣耀上帝。'
+  reason: '《洞悉圣经》“彼得”第19段和“哥尼流”第5段。研究3第19段把徒11:1和哥尼流归信的事放在一起，都在36年。'
+  search: '彼得在耶路撒冷解释 哥尼流'
+  checked_on: '2026-11-25'
+  status: pending

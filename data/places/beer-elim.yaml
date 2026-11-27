@@ -4,6 +4,9 @@ name: Beer-Elim
 names:
 - name: Beer-Elim
   note: Perspicacia lo traduce como pozo de los árboles grandes.
+  zh:
+    name: '比珥以琳'
+    note: '《洞悉圣经》把它译为“大树之井”。'
 type: region
 lat: null
 lon: null
@@ -25,6 +28,9 @@ candidates:
   reason: Muchos estudiosos lo relacionan con el Beer de Nú 21:16, que Perspicacia sitúa probablemente en Wadi Thamad.
   coord_source: openbible:ac401ea
   coord_url: https://www.openbible.info/geo/ancient/ac401ea/beer-elim
+  zh:
+    name: '亚嫩河以北的塔马德干河'
+    reason: '许多学者把它与民21:16中的比珥联系起来，《洞悉圣经》可能将其定在塔马德干河。'
 summary: Lugar de Moab hasta donde llega el llanto por la desolación del país (Is 15:8). No se sabe dónde estaba.
 reason: 'Perspicacia «Beer-elim» y «Beer», núm. 1; Is 15:8. OpenBible: solo el punto.'
 not_claimed:
@@ -38,8 +44,22 @@ links:
 - title: 'Perspicacia: «Beer-elim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beer-elim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比珥以琳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E7%8F%A5%E4%BB%A5%E7%90%B3/'
 - title: Isaías 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/15/
   type: bible
+  zh:
+    title: '以赛亚书 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/15/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '比珥以琳'
+  summary: '摩押的一个地方，为该国荒凉的哀哭达到那里（赛15:8）。地点不明。'
+  reason: '《洞悉圣经》“比珥以琳”和“比珥”，第1条；赛15:8。OpenBible：仅取该点。'
+  not_claimed:
+  - '比珥以琳就是民21:16中的比珥：许多人相信，但《洞悉圣经》没有断言。'
+  checked_on: '2026-11-25'
+  status: pending

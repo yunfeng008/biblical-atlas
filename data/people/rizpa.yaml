@@ -3,6 +3,8 @@ id: rizpa
 name: Rizpá
 names:
 - name: Rizpá
+  zh:
+    name: '利斯巴'
 perspicacia: '1200003748'
 summary: Concubina de Saúl, hija de Ayá. Is-Bóset acusó a Abner de acostarse con ella. Años después veló durante meses los
   cuerpos de sus dos hijos, ejecutados por los gabaonitas.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Rizpá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rizp%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利斯巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%96%AF%E5%B7%B4/'
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: '撒母耳记下 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/撒母耳记下/3/'
 relations:
 - type: kin
   person: aya-padre-de-rizpa
@@ -30,5 +38,13 @@ relations:
   reason: '2Sa 3:7: Rizpá, hija de Ayá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '撒下3:7：亚雅的女儿利斯巴。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '利斯巴'
+  summary: '扫罗的妾，亚雅的女儿。伊施波设指控押尼珥与她同寝。多年后，她数月守护她两个被基遍人处死的儿子的尸体。'
+  reason: '《洞悉圣经》“利斯巴”；撒下3:7。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1037-998 a.e.c., en el reinado de Salomón
+  zh:
+    text: '公元前1037–998年，所罗门作王期间'
 places:
 - ofir
 - ezion-gueber
@@ -40,11 +42,24 @@ links:
 - title: 'Perspicacia: «Ofir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ofir/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“俄斐”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E6%96%90/'
 search: Ofir oro naves de Salomón
 history:
 - date: '2026-09-30'
   change: «Madera de algum» pasa a «madera de sándalo», la palabra de la TNM en 1Re 10:11, 12 y 2Cr 9:10, 11; Perspicacia
     «Algum» dice que el árbol se identifica tradicionalmente con el sándalo. Ezión-Guéber, con la grafía de la TNM.
   source: 1-reyes-10
+  zh:
+    change: '“亚谷木”改成“檀香木”，这是《新世界译本》在王上10:11、12和代下9:10、11用的词；《洞悉圣经》“亚谷”说，这种树传统上被认为是檀香木。以旬迦别按《新世界译本》的拼写。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '所罗门的船队从俄斐运来金子'
+  summary: '所罗门的船队从亚喀巴湾的以旬迦别出发，与希兰的水手一起前往俄斐，带回金子、檀香木和宝石。'
+  reason: '《洞悉圣经》“所罗门”（“他的财富和荣耀”一节）和“俄斐”讲了这些航行，但没有给出年份。附表B7把它们放在王国地图上，在所罗门作王期间，公元前1037–998年。'
+  search: '俄斐 金子 所罗门的船队'
+  checked_on: '2026-11-25'
+  status: pending

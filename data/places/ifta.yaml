@@ -3,8 +3,13 @@ id: ifta
 name: Iftá
 names:
 - name: Iftá
+  zh:
+    name: '伊弗他'
 - name: Iftah
   note: Grafía de Perspicacia, que la toma por forma breve de Iftah-el.
+  zh:
+    name: '伊弗他'
+    note: '《洞悉圣经》的拼法，它认为这是伊弗他耳的简称。'
 type: city
 lat: 31.57459
 lon: 35.01244
@@ -22,5 +27,15 @@ links:
 - title: 'Perspicacia: «Iftah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Iftah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伊弗他”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%BC%97%E4%BB%96/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伊弗他'
+  summary: '犹大在示非拉的一座城。有人建议它在塔库米亚，在希伯仑西北偏西约10公里。'
+  reason: '《洞悉圣经》“伊弗他”；书15:43。OpenBible：只有一个点。'
+  coord_note: '塔库米亚，OpenBible 的首选认定，《洞悉圣经》认为可能。'
+  checked_on: '2026-11-25'
+  status: pending

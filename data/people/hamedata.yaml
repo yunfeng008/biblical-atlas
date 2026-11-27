@@ -3,6 +3,8 @@ id: hamedata
 name: Hamedata
 names:
 - name: Hamedata
+  zh:
+    name: 哈米大他
 perspicacia: '1200001837'
 summary: Agaguita, padre de Hamán, el alto funcionario de Asuero que tramó acabar con los judíos en días de Mardoqueo y Ester.
 reason: Perspicacia «Hamedata» y «Agaguita»; Est 3:1, 10.
@@ -16,10 +18,25 @@ links:
 - title: 'Perspicacia: «Hamedata»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hamedata/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈米大他”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E7%B1%B3%E5%A4%A7%E4%BB%96/
 - title: Ester 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/9/
   type: bible
+  zh:
+    title: 以斯帖记 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/9/
 not_claimed:
 - 'Que fuera con seguridad amalequita, ni de qué Agag venía: Perspicacia «Agaguita» solo dice que así parece.'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 哈米大他
+  not_claimed:
+  - 他肯定是亚玛力人，也不知道他出自哪个亚甲：《洞悉圣经》“亚甲族人”只说似乎如此。
+  reason: 《洞悉圣经》“哈米大他”和“亚甲族人”；斯3:1、10。
+  summary: 亚甲族人，哈曼的父亲；哈曼是亚哈随鲁的高官，在末底改和以斯帖的时代图谋灭绝犹大人。
+  checked_on: '2026-11-27'
+  status: pending

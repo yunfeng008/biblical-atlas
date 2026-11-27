@@ -3,6 +3,8 @@ id: loida
 name: Loida
 names:
 - name: Loida
+  zh:
+    name: '罗以'
 date:
   from: 47
   to: 65
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 47-65 e.c. (de la primera visita de Pablo a Listra a 2 Timoteo)
+  zh:
+    text: '约公元47–65年（从保罗第一次访问路司得到提摩太后书）'
 summary: Abuela de Timoteo, probablemente por parte de madre. Pablo elogia su fe sin hipocresía. Es probable que se hiciera
   cristiana en la primera visita de Pablo a Listra y que ayudara a Eunice a instruir a Timoteo.
 reason: 'Perspicacia «Loida» y «Timoteo»; 2Ti 1:5 con su nota y 3:15. Que fuera madre de Eunice sale de versiones siriacas.
@@ -24,20 +28,36 @@ links:
 - title: 'Perspicacia: «Loida»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Loida/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“罗以”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E4%BB%A5/'
 - title: 2 Timoteo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-timoteo/1/
   type: bible
+  zh:
+    title: '提摩太后书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%90%8E%E4%B9%A6/1/'
 perspicacia: '1200002768'
 history:
 - date: '2026-10-13'
   change: Decía que enseñó a Timoteo con Eunice como hecho; la nota de 2Ti 1:5 solo lo ve posible y Perspicacia «Timoteo»
     probable. Se añade su probable conversión en la primera visita de Pablo, que da esa nota.
   source: 2-timoteo-1
+  zh:
+    change: '原来写她和友尼基一起教导提摩太是事实；提后1:5的注释只认为可能，《洞悉圣经》“提摩太”认为很可能。现加上她可能在保罗第一次访问路司得时归信，那条注释有此说法。'
 - date: '2026-10-13'
   change: La razón nombra la nota de 2Ti 1:5 y Perspicacia «Timoteo», de donde sale lo nuevo del resumen.
   source: 2-timoteo-1
+  zh:
+    change: '理由提到提后1:5的注释和《洞悉圣经》“提摩太”，摘要新增的内容出自那里。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '罗以'
+  summary: '提摩太的外祖母，可能是他母亲那边的人。保罗称赞她没有虚假的信心。她很可能在保罗第一次访问路司得时成为基督徒，并帮助友尼基教导提摩太。'
+  reason: '《洞悉圣经》“罗以”和“提摩太”；提后1:5和注释、3:15。她是友尼基母亲的说法出自叙利亚语译本。年份：研究3把保罗第一次巡回传道（经过路司得）定在47–48年，提摩太后书写于约65年。'
+  checked_on: '2026-11-25'
+  status: pending
 relations:
 - type: lived_in
   place: listra
@@ -48,3 +68,5 @@ relations:
   reason: 'Perspicacia: parece que la familia vivía en Listra (Hch 16:1, 2).'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '《洞悉圣经》：看来这家人住在路司得（徒16:1、2）。'

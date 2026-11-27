@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+  zh:
+    text: '公元前1473年至1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
 narrative_order:
   series: josue
   order: 10001
@@ -45,5 +47,15 @@ links:
 - title: Josué 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/10/
   type: bible
+  zh:
+    title: '约书亚记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/10/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '五个亚摩利王攻打基遍'
+  summary: '耶路撒冷王亚多尼洗德害怕了，因为基遍是大城，又有勇士，已经与以色列立约。他召集希伯仑、耶末、拉吉和伊矶伦的王，一起安营攻打基遍。'
+  reason: '在进入迦南（公元前1473年）到全面征服结束（公元前1467年）之间，研究3。《洞悉圣经》“约书亚”第1条：这是在艾城和以巴路山之后。'
+  checked_on: '2026-11-25'
+  status: 'pending'

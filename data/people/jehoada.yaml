@@ -3,8 +3,13 @@ id: jehoada
 name: Jehoadá
 names:
 - name: Jehoadá
+  zh:
+    name: 耶何阿达
 - name: Jará
   note: Así lo llama 1Cr 9:42; Perspicacia «Jará» lo identifica con Jehoadá.
+  zh:
+    name: 雅拉
+    note: 代上9:42这样称呼他；《洞悉圣经》“雅拉”认为他就是耶何阿达。
 perspicacia: '1200002369'
 summary: Benjamita, descendiente de Saúl por Jonatán y Merib-Baal. 1Cr 9:42 lo llama Jará.
 reason: Perspicacia «Jehoadá»; 1Cr 8:33-36.
@@ -17,6 +22,9 @@ links:
 - title: 'Perspicacia: «Jehoadá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehoad%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶何阿达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E9%98%BF%E8%BE%BE/
 relations:
 - type: kin
   person: acaz-hijo-de-mica
@@ -29,5 +37,14 @@ relations:
   reason: '1Cr 8:36: Acaz fue padre de Jehoadá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:36：亚哈斯是耶何阿达的父亲。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶何阿达
+  summary: 便雅悯人，经约拿单和米力巴力是扫罗的后裔。代上9:42称他为雅拉。
+  reason: 《洞悉圣经》“耶何阿达”；代上8:33-36。
+  checked_on: '2026-11-27'
+  status: pending

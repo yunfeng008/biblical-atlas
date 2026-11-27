@@ -3,6 +3,8 @@ id: matata
 name: Matatá
 names:
 - name: Matatá
+  zh:
+    name: '玛达他'
 perspicacia: '1200002932'
 summary: Hombre de Judá, hijo de Natán y nieto del rey David. Por él sigue la línea de María hasta Jesús.
 reason: Perspicacia «Matatá»; Lu 3:31.
@@ -13,9 +15,15 @@ links:
 - title: 'Perspicacia: «Matatá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Matat%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“玛他大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E4%BB%96%E5%A4%A7/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: natan-hijo-de-david
@@ -26,8 +34,17 @@ relations:
   reason: 'Lu 3:31: Matatá, hijo de Natán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:31：玛达他是拿单的儿子。'
 disambiguation: El hijo de Natán de la genealogía de Lu 3:31; no el Matatá de los hijos de Hasum de los días de Esdras.
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '玛达他'
+  disambiguation: '路3:31家谱里拿单的儿子；不是以斯拉时代哈顺子孙中的玛达他。'
+  summary: '犹大人，拿单的儿子，大卫王的孙子。马利亚一系经他延续到耶稣。'
+  reason: '《洞悉圣经》“玛他大”；路3:31。'
+  checked_on: '2026-11-25'
+  status: pending
 distinct_from:
 - matata-descendiente-de-hasum

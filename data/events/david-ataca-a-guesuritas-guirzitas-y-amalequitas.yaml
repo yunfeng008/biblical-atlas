@@ -11,6 +11,8 @@ date:
   text: c. 1080-1078 a.e.c.
   note: 'Cuenta nuestra: un año y cuatro meses entre los filisteos (1Sa 27:7), hasta subir a Hebrón poco después de morir Saúl
     en 1078 (Perspicacia «Jonatán», núm. 2; 2Sa 2:1-4). Contando hacia atrás, llegó a finales de 1080 o en 1079.'
+  zh:
+    note: '我们的推算：在非利士人中间一年零四个月（撒上27:7），直到扫罗死于公元前1078年（《洞悉圣经》“约拿单”第2条；撒下2:1–4）后不久上希伯仑。往回推算，他在公元前1080年底或1079年到达。'
 narrative_order:
   series: 1-samuel
   order: 27008
@@ -47,5 +49,15 @@ links:
 - title: 1 Samuel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/27/
   type: bible
+  zh:
+    title: '撒母耳记上 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/27/'
 checked_on: '2026-10-01'
 status: pending
+
+zh:
+  title: '大卫攻打基述人、基色人和亚玛力人，欺骗亚吉'
+  summary: '大卫出去掳掠从提拉到书珥、向着埃及居住的各族，不留一个活口。他告诉亚吉，自己攻打的是犹大南部，王就相信以色列已经恨恶他了。'
+  reason: '《洞悉圣经》“亚吉”第2段；“基色人”；“基述人”第2条；“耶拉蔑人”；“南地”：南地的亚玛力人。日期：我们的推算，十六个月（撒上27:7），直到扫罗死于公元前1078年（《洞悉圣经》“约拿单”第2条）后不久上希伯仑。'
+  checked_on: '2026-11-25'
+  status: 'pending'

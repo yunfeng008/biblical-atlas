@@ -3,6 +3,8 @@ id: dibri
 name: Dibrí
 names:
 - name: Dibrí
+  zh:
+    name: 底伯利
 perspicacia: '1200001174'
 summary: Israelita de la tribu de Dan, padre de Selomit. El hijo que ella tuvo con un egipcio fue apedreado en el desierto,
   poco después de salir de Egipto, por maldecir el nombre de Jehová.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Dibrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dibr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底伯利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E4%BC%AF%E5%88%A9/
 - title: Levítico 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Lev%C3%ADtico/24/
   type: bible
+  zh:
+    title: 利未记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%A9%E6%9C%AA%E8%AE%B0/24/
 relations:
 - type: kin
   person: dan-hijo-de-jacob
@@ -28,5 +36,14 @@ relations:
   reason: Le 24:11 pone a su hija en la tribu de Dan; Perspicacia «Dibrí» lo da a él como danita.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 利24:11把他的女儿放在但支派；《洞悉圣经》“底伯利”说他是但人。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 底伯利
+  reason: 《洞悉圣经》“底伯利”；利24:10—16、23。
+  summary: 但支派的以色列人，示罗密的父亲。她和一个埃及人生的儿子在出埃及后不久、旷野里因咒诅耶和华的名被石头打死。
+  checked_on: '2026-11-27'
+  status: pending

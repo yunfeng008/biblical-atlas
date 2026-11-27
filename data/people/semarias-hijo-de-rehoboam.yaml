@@ -3,6 +3,8 @@ id: semarias-hijo-de-rehoboam
 name: Semarías
 names:
 - name: Semarías
+  zh:
+    name: 示玛利雅
 perspicacia: 1200004001#2
 disambiguation: Semarías hijo de Rehoboam (2Cr 11:19); no el guerrero benjaminita que se unió a David en Ziclag ni los dos
   Semarías de los días de Esdras.
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Semarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E5%88%A9%E9%9B%85/
 relations:
 - type: kin
   person: rehoboam
@@ -31,6 +36,8 @@ relations:
   reason: '2Cr 11:19: hijo de Rehoboam.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:19：罗波安的儿子。
 - type: kin
   person: mahalat-hija-de-jerimot
   word: mother
@@ -41,6 +48,8 @@ relations:
   reason: '2Cr 11:19: Mahalat tuvo con Rehoboam a Jeús, Semarías y Zaham.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:19：玛哈拉和罗波安生了耶乌施、示玛利雅和撒罕。
 - type: kin
   person: zaham
   word: brother
@@ -50,9 +59,21 @@ relations:
   reason: '2Cr 11:19: los dos están entre los hijos que Mahalat dio a Rehoboam.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:19：他们两人都是玛哈拉给罗波安生的儿子。
 history:
 - date: '2026-10-13'
   change: 'Ya no cita Esdras 10, que no lo nombra: los homónimos de ese capítulo tienen ficha y van en distinct_from.'
   source: esdras-10
+  zh:
+    change: 不再引用拉10章，那一章没有提到他：那一章的同名人物已有卡片，列在distinct_from里。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 罗波安的儿子示玛利雅（代下11:19）；不是在洗革拉投奔大卫的便雅悯勇士，也不是以斯拉时代的两位示玛利雅。
+  name: 示玛利雅
+  reason: 《洞悉圣经》“示玛利雅”第2条；代下11:18、19。
+  summary: 罗波安和他的妻子玛哈拉的儿子，排在耶乌施和撒罕之间。经父亲，他是大卫的第三代后代。
+  checked_on: '2026-11-27'
+  status: pending

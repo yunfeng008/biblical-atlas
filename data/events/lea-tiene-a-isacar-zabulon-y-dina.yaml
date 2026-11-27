@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1774 y 1767 a.e.c. (tiempo narrativo: entre la boda de Jacob con Lea y el nacimiento de José)'
+  zh:
+    text: '公元前1774至1767年（叙事时间：雅各娶利亚之后、约瑟出生之前）'
 narrative_order:
   series: genesis
   order: 30014
@@ -42,5 +44,15 @@ links:
 - title: Génesis 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/30/
   type: bible
+  zh:
+    title: '创世记 30（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/30/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '流便的风茄；利亚生了以萨迦、西布伦和底拿'
+  summary: '收割麦子的时候，流便把风茄带给母亲。拉结向她要风茄，答应让雅各那夜与利亚同住。利亚生了以萨迦，又生了西布伦，后来生了底拿。'
+  reason: '在娶亲（公元前1774年）和约瑟出生（公元前1767年）之间，出自研究3。《洞悉圣经》：雅各于公元前1761年回到迦南时，以萨迦约8岁，底拿约6岁。'
+  checked_on: '2026-11-25'
+  status: pending

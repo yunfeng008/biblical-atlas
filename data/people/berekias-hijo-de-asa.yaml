@@ -3,6 +3,8 @@ id: berekias-hijo-de-asa
 name: Berekías
 names:
 - name: Berekías
+  zh:
+    name: 比利家
 perspicacia: 1200000650#5
 summary: Levita, hijo de Asá y nieto de Elcaná, de los que vivieron en Jerusalén después del destierro.
 reason: Perspicacia «Berekías», núm. 5; 1Cr 9:16.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Berekías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Berek%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比利基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%88%A9%E5%9F%BA%E9%9B%85/
 relations:
 - type: kin
   person: asa-hijo-de-elcana
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 9:16: Berekías, hijo de Asá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:16：亚撒的儿子比利家。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -32,6 +39,8 @@ relations:
   reason: '1Cr 9:16, 34: de los jefes de los levitas que vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:16、34：住在耶路撒冷的利未人首领之一。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -42,3 +51,11 @@ distinct_from:
 - berekias-hijo-de-mesilemot
 - berekias-hijo-de-mesezabel
 disambiguation: 'Berekías núm. 5 de Perspicacia: levita, hijo de Asá. No el padre del profeta Zacarías.'
+
+zh:
+  disambiguation: 《洞悉圣经》第5条比利家：利未人，亚撒的儿子。不是先知撒迦利亚的父亲。
+  name: 比利家
+  reason: 《洞悉圣经》“比利家”第5条；代上9:16。
+  summary: 利未人，亚撒的儿子、以利加拿的孙子，是被掳归回后住在耶路撒冷的人之一。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: bilga-sacerdote-de-zorobabel
 name: Bilgá
 names:
 - name: Bilgá
+  zh:
+    name: 璧迦
 perspicacia: 1200000735#2
 summary: Sacerdote del grupo de Zorobabel (537 a.e.c.). Una generación después, Samúa estaba al frente de su casa paterna.
 reason: Perspicacia «Bilgá», núm. 2; Ne 12:1, 5, 18.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Bilgá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bilg%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E8%BF%A6/
 relations:
 - type: holds_office
   office: priest
@@ -22,9 +27,19 @@ relations:
   reason: 'Ne 12:1, 7: va entre los jefes de los sacerdotes que subieron con Zorobabel y Jesúa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:1、7：他列在和所罗巴伯、耶书亚一起上来的祭司首领当中。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - bilga-de-tiempos-de-david
 disambiguation: 'Bilgá núm. 2 de Perspicacia: el sacerdote del regreso con Zorobabel (Ne 12:5); no los demás Bilgá que registra
   Perspicacia «Bilgá».'
+
+zh:
+  disambiguation: 《洞悉圣经》第2条璧迦：和所罗巴伯一起归回的祭司（尼12:5）；不是《洞悉圣经》“璧迦”记载的其他璧迦。
+  name: 璧迦
+  reason: 《洞悉圣经》“璧迦”第2条；尼12:1、5、18。
+  summary: 所罗巴伯队伍中的祭司（公元前537年）。一代之后，撒母亚是他父家的首领。
+  checked_on: '2026-11-27'
+  status: pending

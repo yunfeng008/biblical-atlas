@@ -3,6 +3,8 @@ id: bedan-hijo-de-ulam
 name: Bedán
 names:
 - name: Bedán
+  zh:
+    name: 比但
 perspicacia: 1200000600#2
 disambiguation: Bedán hijo de Ulam, manasita; no Bedán, el libertador de Israel que nombra Samuel.
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Bedán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bed%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比但”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E4%BD%86/
 relations:
 - type: kin
   person: ulam-de-manases
@@ -26,5 +31,15 @@ relations:
   reason: '1Cr 7:17: el hijo de Ulam fue Bedán (lit. «los hijos»).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:17：乌兰的儿子是比但（原文是“儿子们”）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 乌兰的儿子比但，玛拿西人；不是撒母耳提到的以色列拯救者比但。
+  name: 比但
+  reason: 《洞悉圣经》“比但”第2条；代上7:17。
+  summary: 玛拿西人，乌兰的儿子，基列的儿子玛吉的后代。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: mnason
 name: Mnasón
 names:
 - name: Mnasón
+  zh:
+    name: '拿孙'
 perspicacia: '1200003096'
 date:
   from: 56
@@ -22,9 +24,15 @@ links:
 - title: 'Perspicacia: «Mnasón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mnas%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拿孙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%AD%99/'
 - title: Hechos 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/21/
   type: bible
+  zh:
+    title: '使徒行传 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/21/'
 relations:
 - type: born_in
   place: chipre
@@ -35,6 +43,8 @@ relations:
   reason: Hch 21:16 lo llama Mnasón de Chipre; Perspicacia lo da como nativo de la isla.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒21:16称他为塞浦路斯人拿孙；《洞悉圣经》说他生于该岛。'
 - type: lived_in
   place: jerusalen
   date:
@@ -52,5 +62,13 @@ relations:
   reason: Perspicacia «Mnasón» entiende que los discípulos de Cesarea llevaron al grupo hasta su casa en Jerusalén (Hch 21:15-17).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“拿孙”认为，从该撒利亚来的门徒把一行人带到他在耶路撒冷的家（徒21:15-17）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '拿孙'
+  summary: '塞浦路斯的基督徒，很早就做了门徒。约在56年，保罗和同伴从第三次旅程回来，住在他耶路撒冷的家里。'
+  reason: '《洞悉圣经》“拿孙”；徒21:16称他为塞浦路斯人拿孙，是早期的门徒之一。'
+  checked_on: '2026-11-25'
+  status: pending

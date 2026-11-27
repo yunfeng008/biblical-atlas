@@ -3,6 +3,8 @@ id: lasa
 name: Lasa
 names:
 - name: Lasa
+  zh:
+    name: 拉沙
 type: city
 lat: null
 lon: null
@@ -23,6 +25,9 @@ candidates:
   reason: 'Perspicacia: por Jerónimo y la tradición judía muchos la ponen en Calirroe, bajo el uadi Zarqa Maín.'
   coord_source: openbible:adaef13
   coord_url: https://www.openbible.info/geo/ancient/adaef13/lasha
+  zh:
+    name: 卡利罗厄，在死海东岸
+    reason: 《洞悉圣经》：据耶柔米和犹太传统，许多人把它放在卡利罗厄，在扎卡·马因河谷之下。
 - name: Lais (Dan)
   geometry:
     type: point
@@ -36,6 +41,9 @@ candidates:
   reason: Perspicacia dice que otros la identifican con Lais, la ciudad que luego se llamó Dan.
   coord_source: openbible:adaef13
   coord_url: https://www.openbible.info/geo/ancient/adaef13/lasha
+  zh:
+    name: 莱斯（但）
+    reason: 《洞悉圣经》说，其他人认为它就是莱斯，就是后来叫但的那座城。
 summary: Lugar que marca el primer límite del territorio cananeo, cerca de Zeboyim o como punto final de esa frontera. No
   se conoce su ubicación exacta.
 reason: Perspicacia «Lasa»; Gé 10:19.
@@ -47,8 +55,20 @@ links:
 - title: 'Perspicacia: «Lasa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lasa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E6%B2%99/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 拉沙
+  reason: 《洞悉圣经》“拉沙”；创10:19。
+  summary: 标明迦南领土第一个边界的地方，靠近洗扁，或作为这条边界的终点。不知道确切位置。
+  checked_on: '2026-11-25'
+  status: pending

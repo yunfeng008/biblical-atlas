@@ -27,6 +27,8 @@ history:
 - date: '2026-09-29'
   change: La parada de Antípatris heredaba c. 56-58; el traslado sigue al arresto de 56 (estudio 3, párr. 27).
   source: si-3
+  zh:
+    change: '安提帕底一站原来继承约公元56–58年；这次押送紧接56年的被捕（研究3，第27段）。'
 checked_on: '2026-09-29'
 status: verified
 stops:
@@ -48,6 +50,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒21:27–23:30在行程中提到耶路撒冷。研究3给出日期：公元56年。'
 - order: 2
   place: antipatris
   reference: Hch 23:31
@@ -67,6 +71,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: 'OpenBible把安提帕底和亚弗2（Tell Ras el Ain）当作同一地点：同一地点在不同时期有不同的名字。'
+    reason: '徒23:31：士兵夜间把他带到安提帕底。这次押送紧接56年的被捕（研究3，第27段）。'
 - order: 3
   place: cesarea
   reference: Hch 23:33–26:32
@@ -78,6 +85,8 @@ stops:
     type: anchored
     chronology: tnm
     text: dos años bajo Félix; luego Festo
+    zh:
+      text: '在腓力斯手下两年；后来换成非斯都'
   note: null
   reason: 'Hch 23:33–26:32 nombra Cesarea en el recorrido. El estudio 3 da la fecha: dos años bajo Félix; luego Festo.'
   sources:
@@ -85,3 +94,11 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒23:33–26:32在行程中提到该撒利亚。研究3给出日期：在腓力斯手下两年，后来换成非斯都。'
+zh:
+  name: '被捕和被看守'
+  summary: '保罗在耶路撒冷的圣殿被捕，夜间被带到该撒利亚，在那里被看守了两年，直到非斯都接替腓力斯。'
+  reason: '研究3（第27段）把被捕定在56年五旬节后不久，把非斯都到任定在58年。'
+  checked_on: '2026-11-25'
+  status: pending

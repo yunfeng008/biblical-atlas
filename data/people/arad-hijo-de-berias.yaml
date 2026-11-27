@@ -3,6 +3,8 @@ id: arad-hijo-de-berias
 name: Arad
 names:
 - name: Arad
+  zh:
+    name: 亚拉
 perspicacia: 1200000329#1
 summary: Benjamita, hijo de Berías, uno de los jefes de la tribu que vivieron en Jerusalén.
 reason: Perspicacia «Arad», núm. 1; 1Cr 8:15, 16, 28.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Arad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚拉得”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%89%E5%BE%97/
 relations:
 - type: kin
   person: berias-hijo-de-elpaal
@@ -23,6 +28,8 @@ relations:
   reason: 1Cr 8:16 lo cuenta entre los hijos de Berías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:16把他列在比利亚的儿子当中。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -31,5 +38,14 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单上的父系家族首领住在耶路撒冷。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚拉
+  reason: 《洞悉圣经》“亚拉”第1条；代上8:15、16、28。
+  summary: 便雅悯人，比利亚的儿子，是住在耶路撒冷的支派首领之一。
+  checked_on: '2026-11-27'
+  status: pending

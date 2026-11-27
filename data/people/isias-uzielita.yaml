@@ -3,6 +3,8 @@ id: isias-uzielita
 name: Isías
 names:
 - name: Isías
+  zh:
+    name: 耶西雅
 perspicacia: 1200002231#3
 disambiguation: El uzielita hermano de Miqueas (1Cr 23:20; 24:25); no Isías el descendiente de Moisés de 1Cr 24:21.
 distinct_from:
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Isías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Is%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊示亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E7%A4%BA%E4%BA%9A/
 relations:
 - type: kin
   person: uziel-hijo-de-cohat
@@ -31,5 +36,15 @@ relations:
   reason: 1Cr 23:20 lo pone segundo entre los hijos de Uziel; Perspicacia «Isías», núm. 3, lo hace descendiente de Cohat.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:20把他列为乌薛众子中的第二个；《洞悉圣经》“耶西雅”第3条说他是哥辖的后裔。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 乌薛人，米该亚的兄弟（代上23:20；24:25）；不是代上24:21摩西的后裔耶西雅。
+  name: 耶西雅
+  reason: 《洞悉圣经》“耶西雅”第3条；代上23:20；24:25。
+  summary: 哥辖的利未人，出自乌薛家族，在他兄弟米该亚之后排第二。大卫安排了他的儿子们，其中有撒迦利亚。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 917 y c. 905 a.e.c. (tiempo narrativo: antes de que Guehazí se lo contara a Jehoram)'
+  zh:
+    text: '约公元前917年到约905年之间（叙事时间：基哈西告诉约兰之前）'
 narrative_order:
   series: eliseo
   order: 2
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 917 y c. 905 a.e.c. (tiempo narrativo: antes de que Guehazí se lo contara a Jehoram)'
+    zh:
+      text: '约公元前917年到约905年之间（叙事时间：基哈西告诉约兰之前）'
   note: La mujer lo encuentra en la montaña.
   reason: 2Re 4:25 pone a Eliseo en el monte Carmelo. Fecha del suceso eliseo-resucita-al-hijo-de-la-sunamita.
   sources:
@@ -48,6 +52,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '妇人在山上找到他。'
+    reason: '王下4:25说以利沙在迦密山。日期见“以利沙使书念妇人的儿子复活”事件。'
 - order: 2
   place: sunem
   reference: 2Re 4:31-37
@@ -59,6 +66,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 917 y c. 905 a.e.c. (tiempo narrativo: antes de que Guehazí se lo contara a Jehoram)'
+    zh:
+      text: '约公元前917年到约905年之间（叙事时间：基哈西告诉约兰之前）'
   note: Guehazí llega antes, pero el niño no reacciona.
   reason: 2Re 4:8 sitúa la casa en Sunem y 4:30-32 lleva allí a Eliseo. Fecha del suceso eliseo-resucita-al-hijo-de-la-sunamita.
   sources:
@@ -68,3 +77,12 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '基哈西先到，但孩子没有反应。'
+    reason: '王下4:8说那家在书念，4:30-32说以利沙到了那里。日期见“以利沙使书念妇人的儿子复活”事件。'
+zh:
+  name: '以利沙去书念'
+  summary: '儿子死了，书念妇人去迦密山找以利沙。他先打发基哈西带着他的杖去，自己和她一起到书念，祷告后使孩子复活。'
+  reason: '王下4:25-37：从迦密山到书念妇人在书念的家（王下4:8）。日期见“以利沙使书念妇人的儿子复活”事件。'
+  checked_on: '2026-11-25'
+  status: pending

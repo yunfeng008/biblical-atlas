@@ -3,6 +3,8 @@ id: havila-hijo-de-cus
 name: Havilá
 names:
 - name: Havilá
+  zh:
+    name: 哈腓拉
 perspicacia: 1200001921#3
 disambiguation: Havilá hijo de Cus; no Havilá hijo de Joctán ni la tierra de Havilá que rodeaba el Pisón.
 distinct_from:
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Havilá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Havil%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈腓拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%85%93%E6%8B%89/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: cus-hijo-de-cam
@@ -32,5 +40,15 @@ relations:
   reason: Gé 10:7 lo nombra entre los hijos de Cus.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:7把他列在古实的儿子之中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 古实的儿子哈腓拉；不是约坍的儿子哈腓拉，也不是环绕庇逊的哈腓拉地。
+  name: 哈腓拉
+  reason: 《洞悉圣经》“哈腓拉”第3条；创10:7。
+  summary: 古实的儿子，含的孙子。人们常把他的后裔和阿拉伯西南部的哈乌兰联系起来，也许还包括对面非洲的海岸。
+  checked_on: '2026-11-27'
+  status: pending

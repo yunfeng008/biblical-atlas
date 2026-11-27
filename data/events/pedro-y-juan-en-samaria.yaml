@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+  zh:
+    text: '公元33至36年之间（叙事时间：司提反死后、探望哥尼流之前）'
 narrative_order:
   series: hechos
   order: 814
@@ -34,3 +36,12 @@ note: 'Sin año en las fuentes: «poco después de la muerte de Esteban», segú
 search: Pedro y Juan en Samaria
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '彼得和约翰在撒玛利亚：第二把钥匙'
+  summary: '使徒派彼得和约翰去。他们按手在受了洗的人身上，那些人就领受了圣灵；彼得责备想用钱买这种能力的西门。他们回去的时候，在许多撒玛利亚村子传讲福音。'
+  reason: '《洞悉圣经》“彼得”（第19段）和《为上帝的王国作彻底的见证》第7章关于王国钥匙的专栏，它称这是第二把钥匙。'
+  search: '彼得和约翰在撒玛利亚'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '资料里没有年份：按引用的专栏所说，是“司提反死后不久”。'

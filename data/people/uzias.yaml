@@ -3,8 +3,13 @@ id: uzias
 name: Uzías
 names:
 - name: Uzías
+  zh:
+    name: 乌西雅
 - name: Azarías
   note: Otro nombre del mismo rey (2Re 15:1).
+  zh:
+    name: 亚撒利雅
+    note: 同一位王的另一个名字（王下15:1）。
 date:
   from: -828
   to: -776
@@ -13,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: 829-777 a.e.c.
+  zh:
+    text: 公元前829–777年
 summary: Hijo de Amasías, rey a los dieciséis años. Ganó guerras, cavó cisternas y amaba el campo. Por quemar incienso en
   el templo quedó leproso hasta su muerte.
 reason: Perspicacia «Uzías», núm. 3, párr. 2, 3, 5-7; 2Cr 26. Años de A6-A (829) y A6-B, donde Jotán lo sucede en 777.
@@ -31,9 +38,15 @@ links:
 - title: 'Perspicacia: «Uzías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%A5%BF%E9%9B%85/
 - title: 2 Crónicas 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/26/
   type: bible
+  zh:
+    title: 历代志下 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/26/
 relations:
 - type: kin
   person: amasias
@@ -48,6 +61,8 @@ relations:
   reason: Hijo de Amasías y Jecolías (2Cr 26:1-3).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 亚玛谢和耶可利雅的儿子（代下26:1-3）。
 - type: succeeds
   person: amasias
   inferred: false
@@ -59,6 +74,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 父亲死后，百姓立他作王（王下14:21）。
 - type: kin
   person: jehoram-de-juda
   word: ancestor
@@ -68,6 +85,8 @@ relations:
   reason: 'Mt 1:8 llama a Jehoram padre de Uzías; la nota aclara que es antepasado: en medio faltan Ocozías, Jehoás y Amasías.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 太1:8称约兰为乌西雅的父亲；脚注说明他是先祖：中间缺了亚哈谢、约阿施和亚玛谢。
 - type: kin
   person: jecolias
   word: mother
@@ -79,6 +98,8 @@ relations:
   reason: 2Re 15:2 da a Jecolías como su madre.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下15:2说耶可利雅是他的母亲。
 - type: kin
   person: jerusa
   word: wife
@@ -90,6 +111,8 @@ relations:
   reason: 'Perspicacia «Jerusá, Jerusah» y «Jotán», núm. 3: Jotán fue hijo de Uzías y de Jerusá (2Re 15:32, 33).'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶路沙”和“约坦”第3条：约坦是乌西雅和耶路沙的儿子（王下15:32、33）。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -99,6 +122,8 @@ relations:
   reason: '2Re 15:2: reinó 52 años en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下15:2：他在耶路撒冷统治五十二年。
 - type: died_in
   place: jerusalen
   inferred: true
@@ -108,6 +133,8 @@ relations:
   reason: 2Re 15:7 solo habla de su sepultura en la Ciudad de David; el lugar de la muerte se deduce del entierro.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下15:7只提到他葬在大卫城；死亡地点是从安葬推断的。
 - type: tie
   person: zacarias-consejero-de-uzias
   word: adviser
@@ -118,10 +145,14 @@ relations:
   reason: '2Cr 26:5: buscó a Dios en los días de Zacarías, que lo instruyó; Perspicacia «Zacarías», núm. 13, lo llama su consejero.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下26:5：他在撒迦利亚在世的日子寻求上帝，撒迦利亚教导他；《洞悉圣经》“撒迦利亚”第13条称撒迦利亚为他的谋士。
 history:
 - date: '2026-09-28'
   change: Perspicacia «Uzías» cerraba su reinado en 778 a.e.c.; A6-B, más reciente, empieza el de Jotán en 777.
   source: tnm-a6-a
+  zh:
+    change: 《洞悉圣经》“乌西雅”把他的统治结束于公元前778年；较新的A6-B表把约坦的统治开始于777年。
 perspicacia: 1200004535#3
 checked_on: '2026-10-14'
 status: verified
@@ -159,3 +190,11 @@ distinct_from:
 - azarias-sacerdote-firmante
 - uzias-hijo-de-zacarias
 - azarias-de-la-procesion-del-muro
+
+zh:
+  disambiguation: 犹大王乌西雅，也叫亚撒利雅，不是《洞悉圣经》列出的其他亚撒利雅，如拿单的儿子、撒督的儿子或约哈难的儿子（以法莲的首领）。
+  name: 乌西雅
+  reason: 《洞悉圣经》“乌西雅”第3条，第2、3、5-7段；代下26章。年份依据A6-A（829年）和A6-B，约坦在777年接替他。
+  summary: 亚玛谢的儿子，十六岁登基为王。他打胜仗、挖水池、热爱田野。因为在圣殿烧香，他患了麻风病，直到去世。
+  checked_on: '2026-11-27'
+  status: pending

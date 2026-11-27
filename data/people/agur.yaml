@@ -3,6 +3,8 @@ id: agur
 name: Agur
 names:
 - name: Agur
+  zh:
+    name: 亚古珥
 perspicacia: '1200000137'
 date:
   from: -1036
@@ -14,6 +16,9 @@ date:
   text: 'entre 1037 y 716 a.e.c. (tiempo narrativo: probablemente entre el reinado de Salomón y el de Ezequías)'
   note: 'Rango probable de Perspicacia «Agur». El estudio del libro 20, en cambio, no lo fecha: al no saberse quién fue, dice
     que su escrito no puede datarse.'
+  zh:
+    text: 约公元前1037至716年间（叙事时间：很可能在所罗门统治和希西家统治之间）
+    note: 《洞悉圣经》“亚古珥”认为大概是这个年代范围。书卷研究第20篇则没有给他断代：因为不知道他是谁，所以说他的著作无法断代。
 summary: Escribió el capítulo 30 de Proverbios, dirigido a Itiel y Ucal. Su padre fue Jaqué; fuera de ese primer versículo,
   la Biblia no dice nada de él.
 reason: Pr 30:1; Perspicacia «Agur» lo sitúa probablemente entre Salomón y Ezequías, cuyo reinado cierra en 716 la tabla A6-B.
@@ -32,9 +37,15 @@ links:
 - title: 'Perspicacia: «Agur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Agur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚古珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%8F%A4%E7%8F%A5/
 - title: Proverbios 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/proverbios/30/
   type: bible
+  zh:
+    title: 箴言 30（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%AE%B4%E8%A8%80/30/
 relations:
 - type: kin
   person: jaque
@@ -46,5 +57,17 @@ relations:
   reason: Pr 30:1 lo llama hijo de Jaqué.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 箴30:1称他为雅基的儿子。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 亚古珥
+  not_claimed:
+  - 亚古珥是所罗门的另一个名字：这是《洞悉圣经》提到但不接受的拉比式读法。
+  - 他来自玛撒：按《洞悉圣经》“玛撒”，箴30:1的希伯来语原词意思是重担般的信息。
+  reason: 箴30:1；《洞悉圣经》“亚古珥”把他放在所罗门和希西家之间，希西家的统治按A6-B年表结束于716年。书卷研究第20篇和2006年的《守望台》把他列在圣经作者当中。
+  summary: 他写了《箴言》第30章，是对以铁和乌甲说的。他的父亲是雅基；除了第一节经文，圣经没有再提到他。
+  checked_on: '2026-11-27'
+  status: pending

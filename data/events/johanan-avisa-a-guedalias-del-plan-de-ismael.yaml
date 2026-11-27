@@ -41,13 +41,28 @@ links:
 - title: Jeremías 40 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/40/
   type: bible
+  zh:
+    title: 耶利米书 40（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/40/
 - title: 'Perspicacia: «Guedalías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guedal%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基大利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%A4%A7%E5%88%A9/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 40013 a 940013: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从40013改成940013：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 约哈南告诉基大利以实玛利的阴谋
+  summary: 在米斯巴，军队的首领告诉基大利，亚扪王巴利斯派以实玛利来杀他。约哈南私下提出杀掉以实玛利，基大利却认为这是谎话。
+  reason: 耶40:13-16，在公元前607年七月谋杀之前（研究3）。按《洞悉圣经》的说法，答比匿的儿子西莱雅、约拿单和雅撒尼亚也在来报信的首领之中；经文只提到约哈南，我们不给他们定位。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

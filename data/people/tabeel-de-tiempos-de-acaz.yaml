@@ -3,6 +3,8 @@ id: tabeel-de-tiempos-de-acaz
 name: Tabeel
 names:
 - name: Tabeel
+  zh:
+    name: 他别
 perspicacia: 1200004293#1
 disambiguation: Padre del candidato de Siria e Israel al trono de Judá; no el que firmó la carta contra los judíos enviada
   a Artajerjes.
@@ -16,7 +18,18 @@ links:
 - title: 'Perspicacia: «Tabeel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tabeel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“他别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E5%88%AB/
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - tabeel-opositor-del-templo
+
+zh:
+  disambiguation: 叙利亚和以色列想立为犹大王的人选的父亲，不是签署反对犹太人、送给亚达薛西的信的那位他别。
+  name: 他别
+  reason: 《洞悉圣经》“他别”第1条；赛7:6。
+  summary: 一个无名之人的父亲，利汛和比加想立这个人作犹大王，取代亚哈斯。《洞悉圣经》把这次图谋定在公元前762–759年。
+  checked_on: '2026-11-27'
+  status: pending

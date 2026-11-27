@@ -3,6 +3,8 @@ id: tobiya-de-la-corona
 name: Tobiya
 names:
 - name: Tobiya
+  zh:
+    name: 多比雅
 perspicacia: 1200004438#2
 disambiguation: El repatriado que aportó oro y plata para la corona de Josué; no el levita al que Jehosafat mandó a enseñar
   la Ley por las ciudades de Judá.
@@ -14,6 +16,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 519 y 518 a.e.c. (tiempo narrativo: tras las visiones del 24 de sebat de 519)'
+  zh:
+    text: 公元前519–518年间（叙事时间：519年细罢月二十四日的异象之后）
 summary: Judío repatriado que llegó de Babilonia con Heldái y Jedayá. Su oro y su plata sirvieron para la corona del sumo
   sacerdote Josué, que quedó en el templo como recuerdo de ellos.
 reason: Perspicacia «Tobiya», núm. 2; Zac 6:10, 11, 14. La Atalaya de octubre de 2017 lo pone entre los que acababan de llegar
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Tobiya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tobiya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“多比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%9A%E6%AF%94%E9%9B%85/
 - title: Zacarías 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Zacar%C3%ADas/6/
   type: bible
+  zh:
+    title: 撒迦利亚书 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/6/
 relations:
 - type: lived_in
   place: babilonia
@@ -39,6 +49,8 @@ relations:
   reason: 'Zac 6:10: viene de Babilonia con lo que dio el pueblo desterrado. Perspicacia «Tobiya», núm. 2, lo llama repatriado.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 亚6:10：他和被掳的人所献的金银一起从巴比伦来。《洞悉圣经》“多比雅”第2条称他为回国的人。
 - type: accompanies
   person: heldai-de-la-corona
   word: companion
@@ -50,13 +62,25 @@ relations:
     type: narrative
     chronology: tnm
     text: 'entre 519 y 518 a.e.c. (tiempo narrativo: tras las visiones del 24 de sebat de 519)'
+    zh:
+      text: 公元前519–518年间（叙事时间：519年细罢月二十四日的异象之后）
   inferred: false
   sources:
   - zacarias-6
   reason: 'Zac 6:10: Heldái, Tobiya y Jedayá traen juntos de Babilonia lo que dieron los desterrados.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 亚6:10：黑玳、多比雅和耶大雅一起把被掳的人所献的金银从巴比伦带来。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - tobiya-levita-de-jehosafat
+
+zh:
+  disambiguation: 为约书亚的冠冕捐献金银的回国者多比雅，不是约沙法派去各城教导律法的利未人多比雅。
+  name: 多比雅
+  reason: 《洞悉圣经》“多比雅”第2条；亚6:10、11、14。《守望台》2017年10月刊把他列在刚从巴比伦回来的人当中。
+  summary: 从巴比伦回来的犹大人，和黑玳、耶大雅一起回来。他的金银用来打造大祭司约书亚的冠冕，冠冕留在圣殿里纪念他们。
+  checked_on: '2026-11-27'
+  status: pending

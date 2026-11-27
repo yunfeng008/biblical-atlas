@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1761 a.e.c.
+  zh:
+    text: '公元前1761年'
 companions: []
 summary: Al tercer día sabe Labán que Jacob se ha ido. Lo persigue siete días y lo alcanza en las montañas de Galaad, pero
   Dios le advierte en sueños; pactan en Galeed y Labán vuelve a su casa.
@@ -38,6 +40,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1761 a.e.c.
+    zh:
+      text: '公元前1761年'
   note: Estaba esquilando sus ovejas cuando Jacob se fue; reúne a sus parientes.
   reason: Gé 31:19-23 deja a Labán en casa al empezar la huida, y Perspicacia «Labán» lo hace vivir en Harán. Fecha del suceso
     «Labán alcanza a Jacob en los montes de Galaad».
@@ -48,6 +52,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '雅各走的时候，他正在剪羊毛；他召集亲属同去。'
+    reason: '创31:19-23说，雅各逃跑时拉班还在家里，《洞悉圣经》“拉班”条说他住在哈兰。“拉班在基列山地追上雅各”事件的日期。'
 - order: 2
   place: galaad
   reference: Gé 31:23-54
@@ -59,6 +66,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1761 a.e.c.
+    zh:
+      text: '公元前1761年'
   note: El montón de piedras del pacto se llama Galeed y también Atalaya.
   reason: Gé 31:23, 25 pone el encuentro en las montañas de Galaad. Fecha de los sucesos del encuentro y del pacto en Galeed.
   sources:
@@ -68,6 +77,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '立约的石堆叫迦累得，也叫米斯巴。'
+    reason: '创31:23、25说相见的地方在基列山地。相见和在迦累得立约诸事件的日期。'
 - order: 3
   place: haran
   reference: Gé 31:55
@@ -79,6 +91,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1761 a.e.c.
+    zh:
+      text: '公元前1761年'
   note: Antes de irse besa a sus hijas y a sus nietos y los bendice.
   reason: Gé 31:55 dice que Labán volvió a su hogar a la mañana siguiente. Fecha del suceso «Jacob y Labán pactan la paz en
     Galeed».
@@ -88,3 +102,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '走之前，他亲吻女儿和外孙，祝福他们。'
+    reason: '创31:55说，第二天早晨拉班回自己的家去了。“雅各和拉班在迦累得立约言和”事件的日期。'
+zh:
+  name: '拉班追赶雅各'
+  summary: '第三天，拉班才知道雅各走了。他追了七天，在基列山地追上雅各，但神在梦中警告他；他们在迦累得立约，拉班回自己的家去了。'
+  reason: '创31:22-55记述追赶、立约和返回，《洞悉圣经》“拉班”条说他的家在哈兰。基列诸事件的日期，公元前1761年。'
+  checked_on: '2026-11-27'
+  status: pending

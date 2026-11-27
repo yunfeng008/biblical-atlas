@@ -3,8 +3,13 @@ id: arie
 name: Arié
 names:
 - name: Arié
+  zh:
+    name: 亚利耶
 - name: Arieh
   note: Grafía de Perspicacia.
+  zh:
+    name: 亚利耶
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200000360'
 summary: Nombrado junto a Argob cuando Pécah mató al rey Pecahías en la torre del palacio de Samaria, hacia 778 a.e.c. Perspicacia
   ve posible que muriera con el rey.
@@ -16,10 +21,25 @@ links:
 - title: 'Perspicacia: «Arieh»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arieh/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚利耶”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%88%A9%E8%80%B6/
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: 列王纪下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/
 not_claimed:
 - 'Que Arié muriera con Pecahías: el texto solo lo nombra con el rey y Perspicacia lo da como posible.'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 亚利耶
+  not_claimed:
+  - 亚利耶和比加辖一起死了：经文只是把他和王一起提到，《洞悉圣经》认为可能。
+  reason: 《洞悉圣经》“亚利耶”；王下15:25。
+  summary: 比加在撒玛利亚王宫的塔楼里杀死比加辖王时（约公元前778年），他和亚珥歌一起被提到。《洞悉圣经》认为他可能和王一起死了。
+  checked_on: '2026-11-27'
+  status: pending

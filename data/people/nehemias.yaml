@@ -3,6 +3,8 @@ id: nehemias
 name: Nehemías
 names:
 - name: Nehemías
+  zh:
+    name: 尼希米
 disambiguation: El gobernador y escritor del libro de Nehemías; no el Nehemías de Esd 2:2 ni el hijo de Azbuc, príncipe de
   Bet-Zur.
 date:
@@ -13,6 +15,8 @@ date:
   type: anchored
   chronology: tnm
   text: de 456 a después de 443 a.e.c.
+  zh:
+    text: 从公元前456年到公元前443年之后
 summary: Hijo de Hacalías, copero de Artajerjes en Susa y después gobernador de Judá. En 455 a.e.c. reconstruyó el muro
   de Jerusalén en 52 días pese a Sanbalat y Tobías; en 443 volvió un tiempo al rey.
 reason: 'Perspicacia «Nehemías», núm. 3: noticias en kislev, permiso en nisán del año 20, muro del 4 de ab al 25 de elul
@@ -39,9 +43,15 @@ links:
 - title: 'Perspicacia: «Nehemías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nehem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼希米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%8C%E7%B1%B3/
 - title: Nehemías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/1/
   type: bible
+  zh:
+    title: 尼希米记 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/1/
 relations:
 - type: lived_in
   place: susa
@@ -53,6 +63,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 456-455 a.e.c.
+    zh:
+      text: 公元前456-455年
   inferred: false
   sources:
   - it-nehemias
@@ -64,6 +76,8 @@ relations:
     el año 20 de Artajerjes es 455 (estudio 3, párr. 19).'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: 尼1:1和《洞悉圣经》“书珊”：他在书珊城堡作酒政。尼希米记从公元前456年写起（书卷表）；亚达薛西二十年是公元前455年（研究3第19段）。
 - type: lived_in
   place: jerusalen
   date:
@@ -74,6 +88,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455-443 a.e.c.
+    zh:
+      text: 公元前455-443年
   inferred: false
   sources:
   - it-nehemias
@@ -83,6 +99,8 @@ relations:
   reason: 'Ne 5:14: gobernador de Judá del año 20 al 32 de Artajerjes (455-443). Años del estudio 3 (párr. 19 y tabla de sucesos).'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼5:14：从亚达薛西二十年到三十二年作犹大总督（公元前455—443年）。年份出自研究3（第19段和大事表）。
 - type: kin
   person: hacalias
   word: father
@@ -94,6 +112,8 @@ relations:
   reason: Ne 1:1 lo llama hijo de Hacalías.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼1:1称他为哈迦利亚的儿子。
 - type: kin
   person: hanani-hermano-de-nehemias
   word: brother
@@ -107,6 +127,8 @@ relations:
     suyo.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼1:2：哈拿尼是“我的一位兄弟”；《洞悉圣经》“哈拿尼”第4条和“尼希米”第3条认为他是他的兄弟。
 - type: tie
   person: artajerjes-i
   word: master
@@ -118,6 +140,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 456-455 a.e.c.
+    zh:
+      text: 公元前456-455年
   inferred: false
   sources:
   - nehemias-1
@@ -128,6 +152,8 @@ relations:
     Longimano.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼1:11和2:1：他是王的酒政，给王斟酒。《洞悉圣经》“尼希米”第3条和“酒政”：那王是亚达薛西·朗基马努斯。
 - type: tie
   person: artajerjes-i
   word: master
@@ -147,6 +173,10 @@ relations:
     type: anchored
     chronology: tnm
     text: 455-443 a.e.c.
+    zh:
+      text: 公元前455-443年
+  zh:
+    reason: 尼5:14：亚达薛西立他作犹大总督，从他作王第二十年到三十二年；《洞悉圣经》“亚达薛西”第2条给出公元前455年和443年。
 - type: tie
   person: artajerjes-i
   word: master
@@ -158,6 +188,8 @@ relations:
     type: anchored
     chronology: tnm
     text: año 32 de Artajerjes (443 a.e.c.)
+    zh:
+      text: 亚达薛西三十二年（公元前443年）
   inferred: false
   sources:
   - nehemias-13
@@ -167,6 +199,8 @@ relations:
     «Nehemías», núm. 3, lo llama copero de Artajerjes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼13:6：亚达薛西三十二年，他回到王那里，后来向王请假离开；《洞悉圣经》“尼希米”第3条称他为亚达薛西的酒政。
 - type: lived_in
   place: jerusalen
   date:
@@ -177,6 +211,8 @@ relations:
     type: anchored
     chronology: tnm
     text: poco después de 443 a.e.c.
+    zh:
+      text: 公元前443年之后不久
   inferred: false
   sources:
   - nehemias-13
@@ -185,14 +221,26 @@ relations:
     de 443 a.e.c.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼13:7：他在王那里住了一段时间后回到耶路撒冷；《洞悉圣经》“耶路撒冷”把他的措施定在公元前443年之后不久。
 perspicacia: 1200003212#3
 history:
 - date: '2026-10-14'
   change: 'Ne 3 no nombra al gobernador: la desambiguación deja de citar Ne 3:16 y nombra al hijo de Azbuc por su cargo, con
     la grafía Azbuc de la TNM.'
   source: nehemias-3
+  zh:
+    change: 尼3章没有提到总督：辨析不再引用尼3:16，改按官职称押卜的儿子，用新世界译本的拼写“押卜”。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - nehemias-repatriado
 - nehemias-hijo-de-azbuc
+
+zh:
+  disambiguation: 写尼希米记的总督；不是拉2:2的尼希米，也不是押卜的儿子、伯夙的首领。
+  name: 尼希米
+  reason: 《洞悉圣经》“尼希米”第3条：基斯流月得知消息，亚达薛西二十年尼散月获准，城墙从阿布月四日修到以禄月二十五日，三十二年离去。尼5:14说他作总督十二年。
+  summary: 哈迦利亚的儿子，在书珊作亚达薛西的酒政，后来作犹大总督。公元前455年，他在52天内重建耶路撒冷的城墙，尽管有参巴拉和多比雅反对；公元前443年他回王那里去了一段时间。
+  checked_on: '2026-11-27'
+  status: pending

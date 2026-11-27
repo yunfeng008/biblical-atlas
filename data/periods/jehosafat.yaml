@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 937-913 a.e.c.
+  zh:
+    text: '公元前937–913年'
 places:
 - jerusalen
 summary: Veinticinco años en Jerusalén, con paz y prosperidad relativas.
@@ -24,6 +26,15 @@ history:
 - date: '2026-09-28'
   change: Perspicacia «Jehosafat» y el estudio 3 daban 936 a.e.c.; la tabla A6-A, más reciente, da 937.
   source: tnm-a6-a
+  zh:
+    change: '《洞悉圣经》“约沙法”条和研究3给出公元前936年；较新的附表A6-A给出公元前937年。'
 search: Jehosafat rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '约沙法在犹大作王'
+  summary: '在耶路撒冷作王二十五年，相对平安繁荣。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。在位年数见王上22章。'
+  search: '约沙法 王'
+  checked_on: '2026-11-27'
+  status: pending

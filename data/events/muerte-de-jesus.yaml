@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元33年尼散月14日，下午约3点'
 places:
 - golgota
 people:
@@ -55,6 +57,17 @@ links:
 - title: 'Perspicacia: «Jesucristo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jesucristo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶稣基督”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%A8%A3%E5%9F%BA%E7%9D%A3/'
 search: Muerte de Jesús
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶稣之死'
+  summary: '古利奈人西门替他背十字架。在各各他，耶稣被钉在两个罪犯中间；经过三小时的黑暗，他在星期五下午约3点死去。'
+  reason: '附录A7-H的表格给出了日期和地点。《洞悉圣经》“耶稣基督”（第43段）确定了死亡的日期；可15:33的学习注释给出了时间。研究3也是同一天。'
+  search: '耶稣之死'
+  checked_on: '2026-11-25'
+  status: pending

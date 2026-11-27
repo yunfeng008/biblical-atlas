@@ -3,6 +3,8 @@ id: zimri-hijo-de-jehoada
 name: Zimrí
 names:
 - name: Zimrí
+  zh:
+    name: 心利
 perspicacia: 1200004737#4
 disambiguation: Zimrí hijo de Jehoadá, de la casa de Saúl; no Zimrí hijo de Salu, el simeonita, ni Zimrí, el rey de siete
   días.
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Zimrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zimr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“心利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BF%83%E5%88%A9/
 relations:
 - type: kin
   person: jehoada
@@ -32,5 +37,15 @@ relations:
   reason: 1Cr 8:36 lo da como hijo de Jehoadá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:36说他是耶何耶大的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 耶何耶大的儿子心利，属扫罗家族，不是撒路的儿子西缅人心利，也不是统治七天的王心利。
+  name: 心利
+  reason: 《洞悉圣经》“心利”第4条；代上8:33-36。
+  summary: 扫罗和约拿单的后代，摩撒的父亲。有人认为他就是统治了七天的心利，但《洞悉圣经》只是记录了这个看法。
+  checked_on: '2026-11-27'
+  status: pending

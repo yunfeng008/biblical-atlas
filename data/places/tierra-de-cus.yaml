@@ -4,6 +4,9 @@ name: Tierra de Cus
 names:
 - name: Tierra de Cus
   note: La de Gé 2:13. Más tarde Cus suele ser Etiopía (ficha etiopia), pero Perspicacia no da por hecho que aquí lo sea.
+  zh:
+    name: '古实地'
+    note: '创2:13的那片地。后来古实通常指埃塞俄比亚（“埃塞俄比亚”条目），但《洞悉圣经》没有肯定这里就是埃塞俄比亚。'
 type: region
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
   note: 'Centro: punto de OpenBible para Cus, la Etiopía antigua. El radio de 400 km es nuestro.'
   coord_source: openbible:ac5a1ec
   coord_url: https://www.openbible.info/geo/ancient/ac5a1ec/cush-1
+  zh:
+    name: '古埃塞俄比亚（努比亚）'
+    reason: '七十士译本在创2:13写了埃塞俄比亚。《洞悉圣经》“基训”说，按地理看来不可能。'
+    note: '中心：OpenBible 给古实（古埃塞俄比亚）的点。400公里半径是我们定的。'
 - name: Arabia, junto a Madián
   geometry:
     type: zone
@@ -43,6 +50,10 @@ candidates:
   note: 'Centro: punto de OpenBible para Madián. El radio de 200 km es nuestro.'
   coord_source: openbible:acc6d8e
   coord_url: https://www.openbible.info/geo/ancient/acc6d8e/midian
+  zh:
+    name: '阿拉伯，在米甸旁边'
+    reason: '哈巴谷把古珊和米甸并列，因此有人在阿拉伯找这个古实。'
+    note: '中心：OpenBible 给米甸的点。200公里半径是我们定的。'
 summary: 'Tierra que rodeaba el río Guihon. Su sitio es incierto: quizás la que ocupó Cus antes de Babel, una región de Asia
   ligada a los casitas o una parte de Arabia.'
 reason: Perspicacia «Cus», núm. 2, apartado «La tierra de Cus», y «Guihón», núm. 1; Gé 2:13. La propuesta de los casitas, en
@@ -57,8 +68,20 @@ links:
 - title: 'Perspicacia: «Cus»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cus/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“古实”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%A4%E5%AE%9E/'
 - title: Génesis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/2/
   type: bible
+  zh:
+    title: '创世记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/2/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '古实地'
+  summary: '环绕基训河的土地。位置不确定：也许是古实在巴别之前占有的地方、和加喜特人有关的一个亚洲地区，或阿拉伯的一部分。'
+  reason: '《洞悉圣经》“古实”第2条，“古实地”一节，和“基训”第1条；创2:13。加喜特人的说法，在亚洲高原或高加索，没有点。'
+  checked_on: '2026-11-25'
+  status: pending

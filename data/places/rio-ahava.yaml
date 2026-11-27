@@ -3,6 +3,8 @@ id: rio-ahava
 name: Río Ahavá
 names:
 - name: Ahavá
+  zh:
+    name: '亚哈瓦'
 type: river
 lat: null
 lon: null
@@ -23,6 +25,9 @@ candidates:
   reason: Perspicacia recoge que algunos lo sitúan en Hit, la antigua Is de Heródoto. Coordenada de OpenBible.
   coord_source: openbible:a6c3859
   coord_url: https://www.openbible.info/geo/ancient/a6c3859/ahava
+  zh:
+    name: '幼发拉底河旁的希特'
+    reason: '《洞悉圣经》记载，有人将其定位于希特，即希罗多德笔下的古以斯。OpenBible坐标。'
 - name: Al noroeste de Babilonia, a ocho o nueve días de camino
   geometry:
     type: zone
@@ -39,6 +44,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: 190 km al noroeste (rumbo 315°) del punto de OpenBible de Babilonia, unas ocho o nueve jornadas. Radio nuestro;
     abarca Hit.'
+  zh:
+    name: '巴比伦西北，约八九天路程'
+    reason: '《洞悉圣经》“亚哈瓦”：巴比伦西北的一条河或运河，距城八到九天路程（参拉7:9；8:15,31）。'
+    note: '圆心：从OpenBible巴比伦点向西北（315°方向）190公里处，约八九天路程。半径是我们定的；涵盖希特。'
 summary: Río o canal al noroeste de Babilonia, a ocho o nueve días de camino, donde Esdras reunió a los que volvían con
   él y proclamó un ayuno antes de salir en 468 a.e.c.
 reason: 'Perspicacia «Ahavá» (Esd 8:15, 21, 31): situación al noroeste de Babilonia y distancia; algunos creen que estaba
@@ -51,5 +60,14 @@ links:
 - title: 'Perspicacia: «Ahavá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahav%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚哈瓦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88%E7%93%A6/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '亚哈瓦河'
+  summary: '巴比伦西北的一条河或运河，约有八九天路程，以斯拉在那里聚集与他同回的人，并在公元前468年出发前宣告禁食。'
+  reason: '《洞悉圣经》“亚哈瓦”（拉8:15,21,31）：位于巴比伦西北及距离；有人认为它在希特。'
+  checked_on: '2026-11-27'
+  status: pending

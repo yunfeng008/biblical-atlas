@@ -34,35 +34,61 @@ links:
 - title: 'Perspicacia: «Isaías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isa%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以赛亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%B5%9B%E4%BA%9A/
 - title: Isaías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/1/
   type: bible
+  zh:
+    title: 以赛亚书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/1/
 search: Isaías empieza a profetizar
 history:
 - date: '2026-09-30'
   change: El resumen cuenta ya la visión y la comisión de Isaías 6, que es lo que citan sus pasajes.
   source: isaias-6
+  zh:
+    change: 摘要现在讲以赛亚书6章的异象和使命，也就是他的经文引用的内容。
 - date: '2026-09-30'
   change: La razón cita el capítulo 8 de «Las profecías de Isaías I» y explica por qué el suceso no sitúa a nadie.
   source: ip1-8
+  zh:
+    change: 原因引用了《以赛亚的预言》（一）第8章，并解释了为什么这件事没有把任何人定位到具体地点。
 - date: '2026-09-30'
   change: 'Uzías sale de people: Is 1:1 y 6:1 solo fechan la obra por su reinado y su muerte; no actúa en la escena, y sin
     present el sitio lo situaba en Jerusalén.'
   source: isaias-6
+  zh:
+    change: 乌西雅从人物中去掉：赛1:1和6:1只是按他的统治和去世来定传道的日期；他没有在场景中行动，没有在场者的话，地点就会把他定在耶路撒冷。
 - date: '2026-09-30'
   change: 'present vacío: «Las profecías de Isaías I», cap. 8, párr. 3, dice que no se revela dónde estaba Isaías al ver la
     visión.'
   source: ip1-8
+  zh:
+    change: 在场者为空：《以赛亚的预言》（一）第8章第3段说，以赛亚看见异象的时候在哪里没有启示出来。
 - date: '2026-09-30'
   change: El título dice ya lo que cuenta el suceso, la visión y la comisión de Is 6; Isaías profetizaba antes («Toda Escritura»,
     libro 23, párr. 2).
   source: isaias-6
+  zh:
+    change: 标题现在说的是这件事讲的内容——赛6章的异象和使命；以赛亚之前已经在传道了（《圣经全部是受上帝感示的，都是有益的》第23卷第2段）。
 - date: '2026-09-30'
   change: 'Sale Is 1:1: es el encabezamiento de todo el libro, no la escena de la visión.'
   source: isaias-1
+  zh:
+    change: 赛1:1去掉：那是整卷书的开头，不是异象那个场景。
 present: []
 narrative_order:
   series: isaias
   order: 6001
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 以赛亚看见耶和华坐在宝座上，愿去传话
+  summary: 乌西雅去世那一年，以赛亚在异象中看见耶和华坐在宝座上。一个撒拉弗用火炭洁净他的嘴唇，他愿去；耶和华告诉他，百姓不愿明白。
+  reason: 《以赛亚的预言》（一）第8章第1–3段把异象定在公元前778年，并说以赛亚在哪里没有记载。《圣经全部是受上帝感示的，都是有益的》第23卷第2段补充说，他之前已经在传道了（赛1:1）。
+  search: 以赛亚 开始传道
+  checked_on: '2026-11-25'
+  status: pending

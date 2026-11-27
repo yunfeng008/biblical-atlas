@@ -3,6 +3,8 @@ id: zacarias-descendiente-de-paros
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#22
 disambiguation: El cabeza de la casa de Parós que volvió con Esdras (Esd 8:3), núm. 22 de Perspicacia; no los otros Zacarías
   que numera.
@@ -46,6 +48,9 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 relations:
 - type: kin
   person: secanias-descendiente-de-paros
@@ -57,6 +62,8 @@ relations:
   reason: 'Esd 8:3: Zacarías era de los hijos de Secanías.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:3：撒迦利亚是示迦尼的子孙。
 - type: kin
   person: paros
   word: ancestor
@@ -69,6 +76,8 @@ relations:
     casa.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:3：示迦尼的子孙属法罗的子孙；《洞悉圣经》“撒迦利亚”第22条说他是这个家族的首领。
 - type: same_as
   person: zacarias-enviado-a-casifia
   certainty: possible
@@ -80,6 +89,8 @@ relations:
     (Esd 8:16).'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒迦利亚”第22条：他可能就是第21条，以斯拉派往迦西斐雅的首领之一（拉8:16）。
 - type: accompanies
   person: esdras
   date:
@@ -90,6 +101,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -97,5 +110,15 @@ relations:
   reason: 'Esd 8:1, 3: subió con Esdras con 150 varones.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:1、3：他和一百五十个男子一起随以斯拉上去。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 随以斯拉回来的法罗家族首领撒迦利亚（拉8:3），《洞悉圣经》第22条，不是《洞悉圣经》列出的其他撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第22条；拉8:1、3。
+  summary: 法罗家族的首领，随以斯拉回国：公元前468年，他带了一百五十个登记在册的男子同行。
+  checked_on: '2026-11-27'
+  status: pending

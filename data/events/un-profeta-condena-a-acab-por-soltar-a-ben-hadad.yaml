@@ -13,6 +13,8 @@ date:
     season: spring
   note: 'Cuenta nuestra: la primavera del año siguiente al sitio de Samaria (c. 925 a.e.c.; Perspicacia «Ben-hadad», núm.
     2). La nota de 1Re 20:26 lee «a principios de año» como primavera.'
+  zh:
+    note: '我们的推算：围攻撒玛利亚（约公元前925年；《洞悉圣经》“便哈达”第2条）之后第二年春天。王上20:26的注释把“年初”理解为春天。'
 narrative_order:
   series: 1-reyes
   order: 20035
@@ -36,5 +38,15 @@ links:
 - title: 1 Reyes 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/20/
   type: bible
+  zh:
+    title: '列王纪上 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/20/'
 checked_on: '2026-09-30'
 status: pending
+
+zh:
+  title: '一位先知因亚哈释放便哈达而谴责他'
+  summary: '一位先知门徒让人打伤自己，蒙住眼睛，在路上等亚哈。他用一个编造的案件让王自己判了自己的罪：他释放了便哈达，所以要偿命。亚哈闷闷不乐地回到撒玛利亚。'
+  reason: '《洞悉圣经》“亚哈”第1条第7段。会面是在一条没有名字的路旁；撒玛利亚是王后来回去的地方，不能定位任何人。日期：我们的推算，在亚弗之战之后。'
+  checked_on: '2026-11-25'
+  status: pending

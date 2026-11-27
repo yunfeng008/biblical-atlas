@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: finales del verano de 49 e.c.
+  zh:
+    text: '公元49年夏末'
   detail: &id001
     season: summer
 narrative_order:
@@ -41,6 +43,8 @@ stops:
     type: anchored
     chronology: tnm
     text: finales del verano de 49 e.c.
+    zh:
+      text: '公元49年夏末'
     detail: *id001
   note: null
   reason: Hch 15:35, 36 los deja en Antioquía cuando Pablo propone volver a visitar a los hermanos. Fecha del suceso pablo-y-bernabe-se-separan.
@@ -49,6 +53,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '徒15:35、36：保罗提议回去探望弟兄时，他们还在安提阿。日期见“保罗和巴拿巴分开”事件。'
 - order: 2
   place: chipre
   reference: Hch 15:39
@@ -60,6 +66,8 @@ stops:
     type: anchored
     chronology: tnm
     text: finales del verano de 49 e.c.
+    zh:
+      text: '公元49年夏末'
     detail: *id001
   note: Hechos no dice nada más de este viaje.
   reason: 'Hch 15:39: Bernabé se lleva a Marcos y se embarca hacia Chipre. Fecha del suceso pablo-y-bernabe-se-separan.'
@@ -69,3 +77,12 @@ stops:
   - it-chipre
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '使徒行传没有再讲这次旅程。'
+    reason: '徒15:39：巴拿巴带着马可坐船去塞浦路斯。日期见“保罗和巴拿巴分开”事件。'
+zh:
+  name: '巴拿巴和马可去塞浦路斯'
+  summary: '保罗不愿带马可同去，因为马可曾在旁非利亚离开他们，他和巴拿巴起了争论。两人分开：巴拿巴带着表弟马可坐船去塞浦路斯。'
+  reason: '徒15:39给出出发地和目的地。日期见“保罗和巴拿巴分开”事件，依据研究3。'
+  checked_on: '2026-11-25'
+  status: pending

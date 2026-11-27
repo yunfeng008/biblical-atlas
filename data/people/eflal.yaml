@@ -3,6 +3,8 @@ id: eflal
 name: Eflal
 names:
 - name: Eflal
+  zh:
+    name: 以弗拉
 perspicacia: '1200001388'
 summary: Hijo de Zabad y padre de Obed, de la familia de Jerahmeel en Judá. Jarhá, el siervo egipcio de Sesán, era su tatarabuelo.
 reason: Perspicacia «Eflal»; 1Cr 2:37.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Eflal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eflal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以弗拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%BC%97%E6%8B%89/
 relations:
 - type: kin
   person: zabad-hijo-de-natan
@@ -23,5 +28,14 @@ relations:
   reason: '1Cr 2:37: Zabad fue su padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:37：撒拔是他的父亲。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以弗拉
+  reason: 《洞悉圣经》“以弗拉”；代上2:37。
+  summary: 撒拔的儿子、俄备得的父亲，出自犹大的耶拉篾家族。示珊的埃及仆人耶哈是他的高祖父。
+  checked_on: '2026-11-27'
+  status: pending

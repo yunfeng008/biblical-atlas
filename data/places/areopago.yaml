@@ -3,10 +3,18 @@ id: areopago
 name: Areópago
 names:
 - name: Areópago
+  zh:
+    name: '亚略巴古'
 - name: Colina de Ares
   note: 'Lo que significa el nombre: para los griegos, Ares era el dios de la guerra (nota de estudio de Hch 17:19).'
+  zh:
+    name: '阿瑞斯山'
+    note: '名字的意思：对希腊人来说，阿瑞斯是战神（徒17:19的学习注释）。'
 - name: Colina de Marte
   note: Forma de algunas traducciones, porque Marte es el equivalente romano de Ares.
+  zh:
+    name: '马尔斯山'
+    note: '一些译本的说法，因为玛尔斯是阿瑞斯的罗马对应神。'
 type: mountain
 lat: 37.972222
 lon: 23.723611
@@ -28,5 +36,15 @@ links:
 - title: 'Perspicacia: «Areópago»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Are%C3%B3pago/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚略巴古”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%95%A5%E5%B7%B4%E5%8F%A4/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚略巴古'
+  summary: '雅典卫城西北偏西的石灰岩山丘。按传统，全城的最高法庭在那里聚会，法庭也以山为名。保罗被带到那里解释他的教导。'
+  reason: '《洞悉圣经》“亚略巴古”第1、2段和“雅典”关于保罗的部分；徒17:19的学习注释。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '这是那座山的点。保罗是在山上讲道，还是在别处向聚会的法庭讲道（可能在集市），不得而知。'
+  checked_on: '2026-11-25'
+  status: pending

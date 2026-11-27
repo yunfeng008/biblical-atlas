@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: del 16 de nisán al 25 de iyar de 33 e.c.
+  zh:
+    text: '公元33年尼散月16日到以珥月25日'
 narrative_order:
   series: pedro
   order: 1
@@ -54,6 +56,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre el 17 de nisán y el 25 de iyar de 33 e.c.
+    zh:
+      text: '公元33年尼散月17日到以珥月25日之间'
   note: Jesús se les aparece dos veces antes de que salgan.
   reason: Jn 20:19-29 los mantiene en Jerusalén ocho días, y Mt 28:10 les manda ir a Galilea. Fecha del suceso aparicion-a-tomas.
   sources:
@@ -62,6 +66,9 @@ stops:
   - tnm-a7-h
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们出发前，耶稣向他们显现了两次。'
+    reason: '约20:19-29：他们在耶路撒冷住了八天，太28:10吩咐他们去加利利。日期见“向多马显现”事件。'
 - order: 2
   place: mar-de-galilea
   reference: Jn 21:1-23
@@ -73,6 +80,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre el 17 de nisán y el 25 de iyar de 33 e.c.
+    zh:
+      text: '公元33年尼散月17日到以珥月25日之间'
   note: Pedro, Tomás, Natanael, los hijos de Zebedeo y otros dos salen a pescar.
   reason: 'Jn 21:1-3: Jesús se aparece junto al mar de Tiberíades después de que Pedro sale a pescar. Fecha del suceso aparicion-junto-al-mar-de-galilea.'
   sources:
@@ -81,6 +90,9 @@ stops:
   - jy-cap-136
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '彼得、多马、拿但业、西庇太的儿子们和另外两个人出去打鱼。'
+    reason: '约21:1-3：彼得出去打鱼后，耶稣在提比哩亚海边向他们显现。日期见“在加利利海边显现”事件。'
 - order: 3
   place: galilea
   reference: Mt 28:16-20
@@ -92,6 +104,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre el 17 de nisán y el 25 de iyar de 33 e.c.
+    zh:
+      text: '公元33年尼散月17日到以珥月25日之间'
   note: La montaña donde se reúnen no tiene nombre.
   reason: 'Mt 28:16: los once van a Galilea, a la montaña que Jesús les había indicado. Fecha del suceso mandato-de-hacer-discipulos.'
   sources:
@@ -99,6 +113,9 @@ stops:
   - tnm-a7-h
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们聚集的那座山没有名字。'
+    reason: '太28:16：十一个人去加利利，到耶稣指定的那座山上。日期见“吩咐去使人做门徒”事件。'
 - order: 4
   place: monte-de-los-olivos
   reference: Lu 24:50; Hch 1:9-12
@@ -110,6 +127,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 25 de iyar de 33 e.c.
+    zh:
+      text: '公元33年以珥月25日'
     detail: &id001
       month: iyar
       day: 25
@@ -122,6 +141,9 @@ stops:
   - jy-cap-137
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '路加说他领他们到伯大尼，在那座山上。'
+    reason: '徒1:12说他们看了他升天，从橄榄山回来。日期见“耶稣升天”事件。'
 - order: 5
   place: jerusalen
   reference: Hch 1:12-14
@@ -133,6 +155,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 25 de iyar de 33 e.c.
+    zh:
+      text: '公元33年以珥月25日'
     detail: *id001
   note: Suben al cuarto de arriba donde se alojaban.
   reason: 'Hch 1:12, 13: regresan a Jerusalén, a un camino de sábado del monte. Fecha del suceso ascension-de-jesus.'
@@ -141,3 +165,12 @@ stops:
   - tnm-a7-h
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们上了自己住的楼上房间。'
+    reason: '徒1:12、13：他们回到耶路撒冷，离那座山有一个安息日的路程。日期见“耶稣升天”事件。'
+zh:
+  name: '复活后使徒去加利利'
+  summary: '耶稣吩咐十一个人去加利利。他们七个人在湖边打了一夜鱼后看见他，又在一座山上接受使人做门徒的吩咐。回到耶路撒冷后，他们看见他升天。'
+  reason: '太28章、约21章、路24章和徒1章给出各站。彼得是本旅程的人物，因为约21:3以他为首。日期见“向多马显现”“在加利利海边显现”“吩咐去使人做门徒”“吩咐在耶路撒冷等候”和“耶稣升天”事件。'
+  checked_on: '2026-11-25'
+  status: pending

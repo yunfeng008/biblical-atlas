@@ -3,6 +3,8 @@ id: zifron
 name: Zifrón
 names:
 - name: Zifrón
+  zh:
+    name: '西斐仑'
 type: city
 lat: 34.266667
 lon: 37.066667
@@ -20,8 +22,21 @@ links:
 - title: 'Perspicacia: «Zifrón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zifr%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西斐仑”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%96%90%E4%BB%91/'
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: '民数记 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '西斐仑'
+  summary: '应许之地北界的一个地方，在西达和哈萨以难之间。不知道它的确切位置。'
+  reason: '《洞悉圣经》“西斐仑”；民34:9。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 在哈瓦林的点，是亚哈罗尼提议的地方，在哈马南东南约100公里。'
+  checked_on: '2026-11-25'
+  status: pending

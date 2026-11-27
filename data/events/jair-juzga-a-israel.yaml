@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1450 y 1173 a.e.c. (tiempo narrativo: después de Tolá y antes de la opresión ammonita que acabó Jefté)'
+  zh:
+    text: '公元前1450年至公元前1173年之间（叙事时间：陀拉之后、耶弗他结束的亚扪人压迫之前）'
 narrative_order:
   series: jueces
   order: 10003
@@ -35,5 +37,15 @@ links:
 - title: Jueces 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/10/
   type: bible
+  zh:
+    title: '士师记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/10/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '睚珥审判以色列22年'
+  summary: '陀拉之后，基列人睚珥审判以色列22年。他的三十个儿子骑着三十头驴，在基列有三十座城，就是哈倭特睚珥。他死后葬在迦们。'
+  reason: '士10:3把他放在陀拉之后，《洞悉圣经》“基列”第4条说他死在亚扪人十八年之前。耶弗他约从公元前1173年开始审判（《洞悉圣经》“耶弗他”）。'
+  checked_on: '2026-11-25'
+  status: pending

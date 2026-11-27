@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 34 e.c. (tiempo narrativo: después de Pentecostés y antes de la conversión de Saulo)'
+  zh:
+    text: '公元33至34年之间（叙事时间：五旬节之后、扫罗归信之前）'
 narrative_order:
   series: hechos
   order: 512
@@ -35,3 +37,12 @@ note: 'Las fuentes no dan año: el tramo sale del orden del relato entre dos suc
 search: apóstoles liberados de la cárcel
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '一位天使把使徒带出监狱'
+  summary: '使徒行了许多神迹，在所罗门廊聚会。大祭司把他们关进监狱，但夜间耶和华的天使打开监狱，天亮后他们又回到圣殿教导人。'
+  reason: '徒5:12-26和《为上帝的王国作彻底的见证》第5章（第4、5、7段），它点名该亚法；《洞悉圣经》“彼得”第18段。'
+  search: '使徒从监狱获释'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '资料没有给出年份：这个时间段是按叙事顺序推定的，夹在研究3定过年份的两件事之间（33年五旬节和34年扫罗归信）。'

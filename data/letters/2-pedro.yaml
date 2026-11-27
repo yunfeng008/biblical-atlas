@@ -16,16 +16,22 @@ date:
 recipients:
   text: 'Cristianos que comparten su fe (2Pe 1:1): los de la primera carta, porque 2Pe 3:1 la llama la segunda, y, según «Toda
     Escritura», otros a los que Pedro había predicado.'
+  zh:
+    text: '同得宝贵信心的基督徒（彼后1:1）：写第一封信的那些人，因为彼后3:1称那封信为第一封；按《圣经全部是受上帝感示的，都是有益的》，还包括彼得向其传过道的其他人。'
 context_origin:
   summary: Pedro la escribe poco después de la primera, quizá también en Babilonia, sabiendo que pronto moriría
     (2Pe 1:14).
   sources:
   - it-pedro-cartas
+  zh:
+    summary: '彼得在写第一封信后不久写了这封信，也许同样在巴比伦，当时知道自己快要死了（彼后1:14）。'
 context_destination:
   summary: Advierte contra falsos maestros dentro de la congregación y contra los burlones de los últimos días,
     y anima a atender la palabra profética.
   sources:
   - it-pedro-cartas
+  zh:
+    summary: '警告会众提防其中的假教师和末期的讥诮者，并鼓励人留意预言的话语。'
 reason: La Tabla da «Babilonia (?)» y c. 64; Perspicacia «Pedro, Cartas de» (párr. 3, 4 y 10) dice «posiblemente»
   Babilonia.
 note: 'El lugar no es seguro: la Tabla lo marca con interrogación.'
@@ -41,15 +47,29 @@ links:
 - title: 'Perspicacia: «Pedro, Cartas de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pedro-Cartas-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“彼得前书、后书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BD%BC%E5%BE%97%E5%89%8D%E4%B9%A6%E5%90%8E%E4%B9%A6/'
 - title: 2 Pedro 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-pedro/1/
   type: bible
+  zh:
+    title: '彼得后书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BD%BC%E5%BE%97%E5%90%8E%E4%B9%A6/1/'
 history:
 - date: '2026-10-14'
   change: 'Los destinatarios no eran solo los de la primera carta: «Toda Escritura», libro 61, párr. 3, dice que incluye también
     a otros a los que Pedro había predicado.'
   source: si-2-pedro
+  zh:
+    change: '收信人不只是第一封信的那些人：《圣经全部是受上帝感示的，都是有益的》第61卷第3段说，还包括彼得向其传过道的其他人。'
 checked_on: '2026-10-14'
 status: verified
 people:
 - pablo
+zh:
+  book: '彼得后书'
+  reason: '圣经卷目给出“巴比伦（？）”和约64年；《洞悉圣经》“彼得前书、后书”（第3、4、10段）说“可能”是巴比伦。'
+  note: '地点不确定：圣经卷目在后面加了问号。'
+  checked_on: '2026-11-25'
+  status: pending

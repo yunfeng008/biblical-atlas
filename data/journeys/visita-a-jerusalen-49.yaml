@@ -29,6 +29,8 @@ history:
   change: 'Se añaden como paradas Fenicia y la región de Samaria (Hch 15:3). Las paradas 1, 2, 3 y 5 pasan a c. 49 anclada:
     una fecha narrativa va en rango, y el estudio 3 da el año.'
   source: hch-15
+  zh:
+    change: '加上腓尼基和撒玛利亚地区作为站点（徒15:3）。第1、2、3、5站改为约公元49年锚定日期：叙事日期要写成范围，而研究3给出了年份。'
 checked_on: '2026-09-29'
 status: verified
 stops:
@@ -50,6 +52,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒15:1-3在行程中提到叙利亚的安提阿。研究3（第23段）把这次访问定在49年。'
 - order: 2
   place: fenicia
   reference: Hch 15:3
@@ -69,6 +73,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒15:3：去耶路撒冷途中，他们经过腓尼基，向弟兄们讲述外邦人归信的事。研究3（第23段）把这次访问定在49年。'
 - order: 3
   place: region-de-samaria
   reference: Hch 15:3
@@ -88,6 +94,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒15:3：经过腓尼基后，他们又经过撒玛利亚地区，也讲述外邦人归信的事。研究3（第23段）把这次访问定在49年。'
 - order: 4
   place: jerusalen
   reference: Hch 15:4-29
@@ -106,6 +114,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒15:4-29在行程中提到耶路撒冷。研究3给出日期：约公元49年。'
 - order: 5
   place: antioquia-de-siria
   reference: Hch 15:30-35
@@ -124,3 +134,11 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒15:30-35在行程中提到叙利亚的安提阿。研究3（第23段）把这次访问定在49年。'
+zh:
+  name: '为割礼问题访问耶路撒冷'
+  summary: '保罗和巴拿巴从安提阿上耶路撒冷，请教外邦信徒割礼的问题。这不是三次宣教旅程之一，但连接了第一次和第二次旅程。'
+  reason: '研究3（第22、23段）认定这次访问就是加拉太书2:1-10的那次，定在49年，在第一次和第二次巡回之间。'
+  checked_on: '2026-11-25'
+  status: pending

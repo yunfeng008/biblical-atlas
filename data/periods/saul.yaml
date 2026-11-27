@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1117-c. 1078 a.e.c.
+  zh:
+    text: '公元前1117年–约公元前1078年'
 places:
 - guibea-de-benjamin
 summary: Primer rey de Israel, con su centro en Guibeá. Reinó cuarenta años.
@@ -28,8 +30,19 @@ history:
   change: El reinado acababa en 1077, el año en que David empieza a reinar en Hebrón. Saúl murió antes, en la batalla en que
     cayó Jonatán en 1078 (Perspicacia «Jonatán», núm. 2), como ya dice su ficha de persona.
   source: it-jonatan
+  zh:
+    change: '统治原来到公元前1077年为止，即大卫开始在希伯仑作王的那一年。扫罗死得更早，在约拿单阵亡的公元前1078年那场战役中（《洞悉圣经》“约拿单”第2条），与他的人物卡片所说的一致。'
 - date: '2026-09-29'
   change: La razón dice ahora de dónde sale el final del reinado, la muerte de Saúl en 1078.
   source: it-jonatan
+  zh:
+    change: '理由现在说明统治结束时间的来源，即扫罗死于公元前1078年。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '扫罗统治全以色列'
+  summary: '以色列的第一位王，以基比亚为中心。作王四十年。'
+  reason: '研究3把他的受膏放在公元前1117年，把撒母耳记上结束在约公元前1078年；他与约拿单在公元前1078年去世（《洞悉圣经》“约拿单”第2条；撒上31:6）。徒13:21给他四十年的统治。'
+  search: '扫罗 王'
+  checked_on: '2026-11-27'
+  status: pending

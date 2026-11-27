@@ -3,9 +3,14 @@ id: bozra
 name: Bozrá
 names:
 - name: Bozrá
+  zh:
+    name: 波斯拉
 - name: Buseira
   modern: true
   note: Sitio actual con el que Perspicacia identifica la ciudad, unos 50 km al NNE de Petra.
+  zh:
+    name: 布赛拉
+    note: 今天的地点，《洞悉圣经》把它定为这座城，在佩特拉东北偏北约50公里。
 type: city
 lat: 30.745843
 lon: 35.603919
@@ -29,15 +34,32 @@ links:
 - title: 'Perspicacia: «Bozrá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bozr%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“波斯拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E6%96%AF%E6%8B%89/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 history:
 - date: '2026-09-30'
   change: La nota de estudio de Is 34:9 la llama capital de Edom; Perspicacia «Edom» la da como su ciudad más importante.
   source: isaias-34
+  zh:
+    change: 赛34:9的学习注释称它为以东的首都；《洞悉圣经》“以东”把它说成以东最重要的城市。
 - date: '2026-09-30'
   change: La razón cita la nota de Is 34:9, que llama a Bozrá capital de Edom.
   source: isaias-34
+  zh:
+    change: 理由引用了赛34:9的注释，它称波斯拉为以东的首都。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 波斯拉
+  summary: 以东的主要城市，赛34:9的注释称它为首都；今天是布赛拉，在佩特拉东北偏北约50公里，靠近王道。先知们把它当作整个以东的象征。
+  reason: 《洞悉圣经》“波斯拉”第1条第1、2段和“以东”；创36:33；赛34:9的注释。OpenBible：只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: peuletai
 name: Peuletái
 names:
 - name: Peuletái
+  zh:
+    name: '毗乌利太'
 perspicacia: '1200003456'
 summary: Octavo hijo de Obed-Edom, contado entre los porteros. Perspicacia escribe su nombre Peuletai.
 reason: Perspicacia «Peuletai»; 1Cr 26:5.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Peuletai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Peuletai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“毗勒太”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E4%B9%8C%E5%88%A9%E5%A4%AA/'
 relations:
 - type: kin
   person: obed-edom-coreita
@@ -24,5 +29,13 @@ relations:
   reason: '1Cr 26:5: el octavo de los hijos de Obed-Edom.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上26:5：俄别以东儿子中的第八个。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '毗乌利太'
+  summary: '俄别以东的第八个儿子，列在守门的人中。《洞悉圣经》把他的名字写作毗乌利太。'
+  reason: '《洞悉圣经》“毗乌利太”；代上26:5。'
+  checked_on: '2026-11-27'
+  status: pending

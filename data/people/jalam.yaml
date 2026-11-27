@@ -3,6 +3,8 @@ id: jalam
 name: Jalam
 names:
 - name: Jalam
+  zh:
+    name: 雅兰
 perspicacia: '1200002310'
 summary: Segundo de los tres hijos que Esaú tuvo con Oholibamá. Vino al mundo en Canaán y creció en Seír, adonde Esaú se llevó
   a su casa; allí fue jeque.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Jalam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jalam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅蓝”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E8%93%9D/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: esau
@@ -30,6 +38,8 @@ relations:
   reason: 'Gé 36:5, 14: hijo de Esaú.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:5、14：他是以扫的儿子。
 - type: kin
   person: oholibama-hija-de-ana
   word: mother
@@ -40,6 +50,8 @@ relations:
   reason: 'Gé 36:5, 14: hijo de Oholibamá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:5、14：他是阿何利巴玛的儿子。
 - type: born_in
   place: canaan
   inferred: false
@@ -49,6 +61,8 @@ relations:
   reason: 'Gé 36:5: nació en la tierra de Canaán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:5：他生在迦南地。
 - type: lived_in
   place: seir
   inferred: false
@@ -58,5 +72,14 @@ relations:
   reason: 'Gé 36:6-8: la familia de Esaú se fue a la región montañosa de Seír.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:6-8：以扫一家去了西珥山区。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅兰
+  reason: 《洞悉圣经》“雅兰”；创36:5-8、14、18。
+  summary: 以扫和阿何利巴玛所生的三个儿子中的第二个。他生在迦南，在西珥长大；以扫把全家带到那里，他在那里作了族长。
+  checked_on: '2026-11-27'
+  status: pending

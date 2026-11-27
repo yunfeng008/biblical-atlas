@@ -3,6 +3,8 @@ id: serebias-jefe-de-los-sacerdotes
 name: Serebías
 names:
 - name: Serebías
+  zh:
+    name: 示利比雅
 perspicacia: null
 summary: Uno de los doce jefes de los sacerdotes a los que Esdras, en 468 a.e.c., confió la plata, el oro y los objetos donados
   para el templo, que llevaron desde el Ahavá hasta Jerusalén.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Serebías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sereb%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示利比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%88%A9%E6%AF%94%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: Esd 8:24 lo nombra, con Hasabías, entre los doce jefes de los sacerdotes.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 拉8:24提到他和哈沙比雅，是十二位祭司长中的两位。
 - type: accompanies
   person: esdras
   date:
@@ -33,12 +40,16 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
   reason: 'Esd 8:24-30: recibió su parte de las ofrendas junto al Ahavá y la custodió en el viaje a Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 拉8:24-30：他在亚哈瓦领受了自己那份供物，在去耶路撒冷的路上看守。
 - type: same_as
   person: serebias-levita-que-explico-la-ley
   certainty: possible
@@ -50,9 +61,19 @@ relations:
     la unión queda posible.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“示利比雅”认为第3条（尼8:7）可能是第2条，而第2条很可能就是这位祭司长；合起来仍只是可能。
 disambiguation: El jefe de los sacerdotes al que Esdras confió los donativos (Esd 8:24); no el levita Serebías que volvió
   con Zorobabel.
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - serebias-levita-de-zorobabel
+
+zh:
+  disambiguation: 以斯拉把捐献托付给他的祭司长（拉8:24）；不是和所罗巴伯一起回来的利未人示利比雅。
+  name: 示利比雅
+  reason: 拉8:24-30。《洞悉圣经》没有给他单独的条目：在“示利比雅”第2条里，认为他很可能就是拉8:18的利未人。
+  summary: 十二位祭司长之一，公元前468年以斯拉把为圣殿捐献的银子、金子和器皿托付给他们，他们从亚哈瓦一路带到耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

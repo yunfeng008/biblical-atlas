@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 522-486 a.e.c.
+  zh:
+    text: '公元前522–486年'
 places:
 - persia
 - susa
@@ -24,3 +26,10 @@ sources:
 search: Darío
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '大利乌一世，波斯王'
+  summary: '公元前522年夺得王位。第二年圣殿工程恢复，第六年完工；他的军队在公元前490年于马拉松战败。'
+  reason: '《洞悉圣经》“大流士”第2条和“波斯、波斯人”条：公元前486年去世，由儿子薛西斯继位。'
+  search: '大利乌'
+  checked_on: '2026-11-27'
+  status: pending

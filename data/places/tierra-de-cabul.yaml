@@ -3,6 +3,8 @@ id: tierra-de-cabul
 name: Tierra de Cabul
 names:
 - name: Tierra de Cabul
+  zh:
+    name: '迦步勒地'
 type: region
 lat: 32.868333
 lon: 35.211389
@@ -23,8 +25,21 @@ links:
 - title: 'Perspicacia: «Cabul»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cabul/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦步勒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E6%AD%A5%E5%8B%92/'
 - title: 1 Reyes 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/9/
   type: bible
+  zh:
+    title: '列王纪上 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/9/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '迦步勒地'
+  summary: '加利利的一个地区，有二十座城，所罗门送给推罗王希兰。希兰不喜欢，就这样叫它；这个名字也许意思是“像无有”。'
+  reason: '《洞悉圣经》“迦步勒”第2条；王上9:10-13和第13节的注释。不是亚设的迦步勒城。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 给这个地区亚设的迦步勒城的点。《洞悉圣经》没有给它定位；收录了约瑟夫把这些城放在推罗附近的说法。'
+  checked_on: '2026-11-25'
+  status: pending

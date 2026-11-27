@@ -3,9 +3,14 @@ id: nebo
 name: Nebo
 names:
 - name: Nebo
+  zh:
+    name: 尼波
 - name: Khirbet Mekhayyet (Qaryat el Mukhaiyat)
   modern: true
   note: Ruinas con las que Perspicacia suele identificar la ciudad moabita, unos 8 km al suroeste de Hesbón.
+  zh:
+    name: 基尔贝特·梅哈耶特（卡里亚特·穆海亚特）
+    note: 《洞悉圣经》一般认为这座摩押城就是这些废墟，在希实本西南约8公里。
 type: city
 lat: 31.749127
 lon: 35.74386
@@ -27,8 +32,20 @@ links:
 - title: 'Perspicacia: «Nebo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nebo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼波”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E6%B3%A2/
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: 民数记 32（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: 尼波
+  reason: 《洞悉圣经》“尼波”第1条：认定为基尔贝特·梅哈耶特，在希实本西南约8公里；民32:3、38。OpenBible：只取这个点。
+  summary: 西宏夺取的摩押城，以色列打败他后，流便人重建了它。不是尼波山。摩押王米沙夸口说，他从以色列手里夺走了它。
+  checked_on: '2026-11-25'
+  status: pending

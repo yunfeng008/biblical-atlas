@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de que Jefté empezara a juzgar)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：基甸去世之后、耶弗他开始作士师之前）'
 narrative_order:
   series: jueces
   order: 9050
@@ -37,5 +39,15 @@ links:
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: '士师记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/'
 checked_on: '2026-10-03'
 status: verified
+
+zh:
+  title: '亚比米勒死在提备斯'
+  summary: '亚比米勒攻取提备斯，攻打百姓躲进去的楼。一个妇人用磨石打碎他的头骨，他叫拿兵器的仆人杀了他。以色列人各自回家。'
+  reason: '《洞悉圣经》“亚比米勒”第4条，和“提备斯”；约押在撒下11:21提起他。他统治了三年（士9:22）。日期与士9:1-4相同。'
+  checked_on: '2026-11-25'
+  status: pending

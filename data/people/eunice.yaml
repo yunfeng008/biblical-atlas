@@ -3,6 +3,8 @@ id: eunice
 name: Eunice
 names:
 - name: Eunice
+  zh:
+    name: '友妮基'
 date:
   from: 47
   to: 65
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 47-65 e.c. (de la primera visita de Pablo a Listra a 2 Timoteo)
+  zh:
+    text: '约公元47–65年（从保罗第一次访问路司得到提摩太后书）'
 summary: Judía creyente, casada con un griego, madre de Timoteo. Le enseñó los santos escritos desde niño. Probablemente se
   hizo cristiana, con su madre Loida, en la primera visita de Pablo a Listra.
 reason: Perspicacia «Eunice»; Hch 16:1; 2Ti 1:5 y 3:15. La nota de 2Ti 1:5 ve probable que creyera en la primera visita de
@@ -24,17 +28,27 @@ links:
 - title: 'Perspicacia: «Eunice»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eunice/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“友妮基”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%8B%E5%A6%AE%E5%9F%BA/'
 - title: Hechos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/16/
   type: bible
+  zh:
+    title: '使徒行传 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/16/'
 perspicacia: '1200001443'
 history:
 - date: '2026-10-13'
   change: '«Quizás se hizo cristiana» pasa a «probablemente»: así lo dicen la nota de 2Ti 1:5 y Perspicacia «Eunice».'
   source: 2-timoteo-1
+  zh:
+    change: '“可能成为基督徒”改成“很可能”：提后1:5的学习注释和《洞悉圣经》“友妮基”就是这么说的。'
 - date: '2026-10-13'
   change: La razón nombra la nota de 2Ti 1:5, que sostiene el cambio del resumen.
   source: 2-timoteo-1
+  zh:
+    change: '理由提到提后1:5的学习注释，支撑摘要的改动。'
 checked_on: '2026-10-13'
 status: verified
 relations:
@@ -50,6 +64,8 @@ relations:
     su hijo.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '《洞悉圣经》认为，保罗很可能在第一次旅行时在路司得认识了她；徒16:1说她的儿子提摩太就在那里。'
 - type: kin
   person: loida
   word: mother
@@ -62,3 +78,11 @@ relations:
     abuela por parte de madre.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“友妮基”称她为罗以的女儿；“罗以”一条根据提后1:5的叙利亚语译本，说罗以是她外祖母。'
+zh:
+  name: '友妮基'
+  summary: '相信的犹太女子，嫁给希腊人，是提摩太的母亲。她从小就教提摩太学习圣经。她很可能和母亲罗以一起，在保罗第一次访问路司得时成为基督徒。'
+  reason: '《洞悉圣经》“友妮基”；徒16:1；提后1:5和3:15。提后1:5的学习注释认为，她很可能在保罗第一次访问路司得时信了，按研究3，那是47–48年；提摩太后书写于约65年。'
+  checked_on: '2026-11-25'
+  status: pending

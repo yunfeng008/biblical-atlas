@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: '829-804 a.e.c. (tiempo narrativo: al empezar Oseas a profetizar, en días de Uzías y Jeroboán II)'
+  zh:
+    text: '公元前829–804年（叙事时间：在何西阿开始传道的时候，在乌西雅和耶罗波安二世的日子）'
 narrative_order:
   series: oseas
   order: 1002
@@ -32,5 +34,15 @@ links:
 - title: Oseas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/1/
   type: bible
+  zh:
+    title: '何西阿书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '何西阿娶歌篾'
+  summary: '在他开始作先知的时候，耶和华吩咐何西阿娶一个会行淫的女子，因为这地离弃了耶和华。何西阿就娶了歌篾。'
+  reason: '何1:2把这个命令放在何西阿开始传道的时候。《洞悉圣经》“何西阿书”第2段：他在乌西雅（从829年起，附录A6-A）和耶罗波安二世手下开始传道，在804年之前。经文没有提到地点。'
+  checked_on: '2026-11-25'
+  status: pending

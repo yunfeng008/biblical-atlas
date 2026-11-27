@@ -3,10 +3,18 @@ id: bet-lebaot
 name: Bet-Lebaot
 names:
 - name: Bet-Lebaot
+  zh:
+    name: '伯利巴勿'
 - name: Lebaot
   note: Así la llama Jos 15:32.
+  zh:
+    name: '利巴勿'
+    note: '书15:32如此称呼它。'
 - name: Bet-Birí
   note: La pone en su lugar 1Cr 4:31; quizá su nombre después del destierro.
+  zh:
+    name: '伯比利'
+    note: '代上4:31将其列在其位置；可能是被掳后的名称。'
 type: city
 lat: 31.00669
 lon: 34.49181
@@ -28,11 +36,27 @@ links:
 - title: 'Perspicacia: «Bet-lebaot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-lebaot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯利巴勿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%88%A9%E5%B7%B4%E5%A5%A5/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 - title: 'Perspicacia: «Lebaot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lebaot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利巴勿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E5%B7%B4%E5%A5%A5/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '伯利巴勿'
+  summary: '西缅在南地的飞地，看来在别是巴以西或西南。书15:32称它为利巴勿，历代志上则在其位置列伯比利，可能是其后来的名称。'
+  reason: '《洞悉圣经》“伯利巴勿”；书15:32；19:6；代上4:31。OpenBible：仅取这些点。'
+  coord_note: 'OpenBible视其为伯比利的另一名称；点在杰贝尔比里。《洞悉圣经》未给出地点。'
+  checked_on: '2026-11-25'
+  status: pending

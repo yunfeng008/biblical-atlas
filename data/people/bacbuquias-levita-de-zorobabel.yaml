@@ -3,8 +3,13 @@ id: bacbuquias-levita-de-zorobabel
 name: Bacbuquías
 names:
 - name: Bacbuquías
+  zh:
+    name: 巴布迦
 - name: Baqbuquías
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 巴布迦
+    note: 《洞悉圣经》标题的拼写。
 perspicacia: 1200000541#1
 summary: Levita que volvió a Jerusalén con Zorobabel y hacía guardia frente a sus hermanos. Perspicacia ve posible que sea
   el portero Bacbuquías de Ne 12:25.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Baqbuquías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baqbuqu%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴布迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%B8%83%E8%BF%A6/
 relations:
 - type: same_as
   person: bacbuquias-portero
@@ -27,9 +35,19 @@ relations:
   reason: 'Perspicacia «Baqbuquías», núm. 1: es posible que sea el núm. 2, el portero de Ne 12:25.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“巴布迦”第1条：他可能是第2条、尼12:25的守门人。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - bacbuquias-levita
 disambiguation: 'Bacbuquías núm. 1 de Perspicacia: el levita de guardia que volvió con Zorobabel (Ne 12:9); no los demás Bacbuquías
   que registra Perspicacia «Baqbuquías».'
+
+zh:
+  disambiguation: 《洞悉圣经》第1条巴布迦：和所罗巴伯一起归回的站岗利未人（尼12:9）；不是《洞悉圣经》“巴布迦”记载的其他巴布迦。
+  name: 巴布迦
+  reason: 《洞悉圣经》“巴布迦”第1条；尼12:1、9。
+  summary: 和所罗巴伯一起回到耶路撒冷的利未人，在弟兄们对面站岗。《洞悉圣经》认为他可能是尼12:25的守门人巴布迦。
+  checked_on: '2026-11-27'
+  status: pending

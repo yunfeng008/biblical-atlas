@@ -4,8 +4,14 @@ name: Sin
 names:
 - name: Sin
   note: 'Perspicacia «Sin», núm. 2: la ciudad de Egipto. El núm. 1 es el desierto del éxodo, que tiene su propia ficha (desierto-de-sin).'
+  zh:
+    name: '训'
+    note: '《洞悉圣经》“逊”第2条：埃及的这座城。第1条是出埃及的旷野，另有条目。'
 - name: Pelusio
   note: Nombre que da la Vulgata. Perspicacia cuenta que algunas autoridades identifican Sin con esa ciudad.
+  zh:
+    name: '毗罗顿'
+    note: '武加大译本给的名字。《洞悉圣经》说，有些权威把训认定为这座城。'
 type: city
 lat: 31.042512
 lon: 32.546139
@@ -27,8 +33,23 @@ links:
 - title: 'Perspicacia: «Sin»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sin/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“逊”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%80%8A/'
 - title: Ezequiel 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/30/
   type: bible
+  zh:
+    title: '以西结书 30（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/30/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '训'
+  summary: '埃及的坚固城，以西结称它为埃及的保障。巴比伦王的刀要临到它。也许就是毗罗顿，从亚洲进入埃及的沿海通道由它把守。'
+  reason: '《洞悉圣经》“逊”第2条；结30:15、16。OpenBible 的坐标：我们只取这个点。'
+  coord_note: '特尔法拉马，在塞得港东南：毗罗顿的遗址，OpenBible 唯一的认定。《洞悉圣经》把这个遗址当作毗罗顿；训是不是毗罗顿，只有一些权威这样认为。'
+  not_claimed:
+  - '训就是毗罗顿：《洞悉圣经》只说今天有些权威这样认为。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -2,6 +2,8 @@
 id: jehova-ofrece-su-pacto-a-israel
 title: Jehová ofrece a Israel ser su propiedad especial
 date:
+  zh:
+    text: '公元前1513年三月'
   from: -1512
   to: -1512
   precision: month
@@ -33,5 +35,15 @@ links:
 - title: Éxodo 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/19/
   type: bible
+  zh:
+    title: '出埃及记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华要以色列作他特殊的产业'
+  summary: '摩西上山。耶和华吩咐他告诉以色列人，如果他们顺从、遵守他的约，就要作他特殊的产业，作祭司的国度、圣洁的国民。百姓回答说，凡所说的都要遵行。'
+  reason: '《洞悉圣经》“西奈”第1条第5、6段：长老们代表全民接受了。这是在到达的同一个月，公元前1513年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

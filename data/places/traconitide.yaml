@@ -3,6 +3,8 @@ id: traconitide
 name: Traconítide
 names:
 - name: Traconítide
+  zh:
+    name: '特拉可尼'
 type: region
 lat: 32.9695
 lon: 36.455383
@@ -21,8 +23,21 @@ links:
 - title: 'Perspicacia: «Traconítide»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tracon%C3%ADtide/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“特拉可尼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E6%8B%89%E5%8F%AF%E5%B0%BC/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '特拉可尼'
+  summary: '巴珊东北熔岩遍布的崎岖地区，约900平方公里，北缘在 大马士革 东南约40公里。腓力统治它。'
+  reason: '《洞悉圣经》“特拉可尼”和路3:1的学习注释。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: 'OpenBible 给出的代表点，在利贾熔岩区，《洞悉圣经》说那就是这个地区如今的名字。'
+  checked_on: '2026-11-25'
+  status: pending

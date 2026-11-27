@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 e.c., tras la Pascua
+  zh:
+    text: '公元31年，逾越节之后'
 narrative_order:
   series: a7
   order: 41
@@ -33,3 +35,10 @@ sources:
 - jy-cap-42
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '他的母亲和弟弟们来找他'
+  summary: '耶稣正在教导人，有人告诉他母亲和弟弟们在外面等他。耶稣指着门徒说，遵行他父旨意的人就是他的家人。'
+  reason: '附录A7-C第22行：加利利。《洞悉圣经》“马利亚”（第1条，“耶稣爱她、尊敬她”一节）评述了这个场景。'
+  checked_on: '2026-11-25'
+  status: pending

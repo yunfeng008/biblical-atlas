@@ -3,6 +3,8 @@ id: simei-hijo-de-guera
 name: Simeí
 names:
 - name: Simeí
+  zh:
+    name: 示每
 perspicacia: 1200004047#12
 disambiguation: Simeí hijo de Guerá, el benjaminita que maldijo a David; no Simeí hijo de Guersón ni los demás Simeí que numera
   Perspicacia.
@@ -40,12 +42,21 @@ links:
 - title: 'Perspicacia: «Simeí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示每”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%AF%8F/
 - title: 2 Samuel 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/16/
   type: bible
+  zh:
+    title: 撒母耳记下 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/16/
 - title: 2 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/19/
   type: bible
+  zh:
+    title: 撒母耳记下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/19/
 relations:
 - type: kin
   person: guera-padre-de-simei
@@ -60,6 +71,8 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 撒下16:5称他为基拉的儿子示每。
 - type: kin
   person: saul
   word: relative
@@ -70,6 +83,8 @@ relations:
   inferred: false
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下16:5说他是扫罗的亲属，出自扫罗王室的一个家族。
 - type: lived_in
   place: bahurim
   inferred: false
@@ -82,6 +97,8 @@ relations:
   reason: 2Sa 19:16 lo llama el benjaminita de Bahurim, y en 16:5 sale de allí al paso de David.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 撒下19:16称他为巴户琳的便雅悯人，16:5说大卫经过时他从那里出来。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -91,5 +108,17 @@ relations:
   reason: '1Re 2:36-38: Salomón le manda hacerse una casa en Jerusalén y no salir, y Simeí se queda allí.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上2:36-38：所罗门命令他在耶路撒冷为自己造房子、不要出去，示每就住在那里。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 咒骂大卫的便雅悯人基拉的儿子示每，不是革顺的儿子示每，也不是《洞悉圣经》列出的其他示每。
+  name: 示每
+  not_claimed:
+  - 他是不是诗篇第7篇题注中的便雅悯人古实：《洞悉圣经》“古实”第3条只认为这是一种可能的影射。
+  reason: 《洞悉圣经》“示每”第12条；撒下16:5-13。
+  summary: 巴户琳的便雅悯人，出自扫罗王室的一个家族。大卫逃避押沙龙时，他咒骂大卫、向大卫扔石头，大卫不让亚比筛杀他。多年后所罗门下令处死了他。
+  checked_on: '2026-11-27'
+  status: pending

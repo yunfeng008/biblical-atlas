@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 940 y 921 a.e.c. (tiempo narrativo: después del Carmelo y antes de la viña de Nabot)'
+  zh:
+    text: '公元前940至921年间（叙事时间：迦密山之后、拿伯的葡萄园之前）'
 narrative_order:
   series: 1-reyes
   order: 19019
@@ -36,5 +38,15 @@ links:
 - title: 1 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/19/
   type: bible
+  zh:
+    title: '列王纪上 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/19/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '以利亚呼召以利沙，以利沙丢下犁跟随他'
+  summary: '以利亚遇见正在用十二对牛耕地的以利沙，把自己的外衣披在他身上。以利沙向父母告别，宰了一对牛，把肉分给众人，就去服侍他。'
+  reason: '《洞悉圣经》“以利亚”第1条“立以利沙为继承人”：在亚伯米何拉，以利沙在拿伯的葡萄园事件（约公元前924-921年）时已经陪在他身边见亚哈。“以利沙”第3段和第5段认为，他可能在公元前917年之前服侍了他六年。'
+  checked_on: '2026-11-25'
+  status: pending

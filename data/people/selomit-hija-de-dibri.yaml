@@ -3,6 +3,8 @@ id: selomit-hija-de-dibri
 name: Selomit
 names:
 - name: Selomit
+  zh:
+    name: 示罗密
 perspicacia: 1200003994#1
 disambiguation: La danita de Le 24, madre del que maldijo el nombre de Dios. Perspicacia «Selomit» trata a otros cinco con
   ese nombre, todos posteriores.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Selomit»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Selomit/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示罗密”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%BD%97%E5%AF%86/
 - title: Levítico 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Lev%C3%ADtico/24/
   type: bible
+  zh:
+    title: 利未记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%A9%E6%9C%AA%E8%AE%B0/24/
 relations:
 - type: kin
   person: dibri
@@ -31,6 +39,8 @@ relations:
   reason: Le 24:11 la llama hija de Dibrí.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 利24:11称她为底伯利的女儿。
 - type: kin
   person: dan-hijo-de-jacob
   word: ancestor
@@ -41,6 +51,8 @@ relations:
   reason: 'Le 24:11: era de la tribu de Dan.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 利24:11：她是但支派的人。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -49,3 +61,11 @@ distinct_from:
 - selomot-descendiente-de-eliezer
 - selomit-hijo-de-rehoboam
 - selomit-hijo-de-josifias
+
+zh:
+  disambiguation: 利24章提到的但支派女子，是那个咒骂上帝名的人的母亲。《洞悉圣经》“示罗密”还提到另外五位同名的人，都是后来的。
+  name: 示罗密
+  reason: 《洞悉圣经》“示罗密”第1条；利24:10-14、23。
+  summary: 但支派的以色列女子，底伯利的女儿，嫁给了一个埃及人。她儿子在营里争吵时咒骂了耶和华的名，被石头打死。
+  checked_on: '2026-11-27'
+  status: pending

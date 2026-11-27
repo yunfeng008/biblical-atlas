@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 762-759 a.e.c.
+  zh:
+    text: 约公元前762–759年
 narrative_order:
   series: isaias
   order: 7003
@@ -42,8 +44,21 @@ links:
 - title: Isaías 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/7/
   type: bible
+  zh:
+    title: 以赛亚书 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/7/
 - title: 'Perspicacia: «Tabeel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tabeel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“他别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E5%88%AB/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 以赛亚在漂布地田边迎见亚哈斯
+  summary: 亚兰和以色列与犹大交战的时候，以赛亚和他的儿子施亚雅述在城墙外面遇见亚哈斯。他叫王不要害怕；王拒绝求一个预兆，耶和华就给了以马内利的预兆。
+  reason: 《洞悉圣经》“他比勒”第1条把赛7:5、6的计谋定在公元前762–759年。《以赛亚的预言》（一）第9章第6和10段把亚哈斯放在城墙外面，一直讲到第25节。
+  checked_on: '2026-11-25'
+  status: pending

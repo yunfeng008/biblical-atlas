@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de que Jefté empezara a juzgar)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：基甸死后、耶弗他开始作士师之前）'
 narrative_order:
   series: jueces
   order: 9005
@@ -36,5 +38,15 @@ links:
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: '士师记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚比米勒在俄弗拉杀害兄弟'
+  summary: '在父亲家里，在俄弗拉，亚比米勒在同一块石头上杀了耶路巴力的儿子们。只有最小的约坦藏起来，逃过一劫。'
+  reason: '《洞悉圣经》“俄弗拉”第3条：不算约坦应该是69人，经文取整说七十人。日期与前一个事件相同（士9:1–4）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

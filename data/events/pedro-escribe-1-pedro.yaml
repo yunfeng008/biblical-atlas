@@ -50,14 +50,32 @@ links:
 - title: 1 Pedro 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-pedro/1/
   type: bible
+  zh:
+    title: '彼得前书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BD%BC%E5%BE%97%E5%89%8D%E4%B9%A6/1/'
 - title: 1 Pedro 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-pedro/5/
   type: bible
+  zh:
+    title: '彼得前书 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BD%BC%E5%BE%97%E5%89%8D%E4%B9%A6/5/'
 - title: 'Perspicacia: «Pedro, Cartas de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pedro-Cartas-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“彼得书信”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BD%BC%E5%BE%97%E4%B9%A6%E4%BF%A1/'
 search: primera carta de Pedro Babilonia
 note: 'Orden 2854 en hechos, elección nuestra: el estudio 3 la lista tras 1 Timoteo y Tito (2850, 2851) y antes de 2 Pedro
   y 2 Timoteo (2860). Silvano va en present: Pedro se valió de él para escribirla.'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '彼得从巴比伦写第一封信'
+  summary: '彼得从巴比伦写信，在马可陪伴下，通过西拉寄给小亚细亚五个地区的基督徒，他们正经历考验：要忍耐、品行端正，在上帝的恩典中站稳。'
+  reason: '圣经卷目和研究3：巴比伦，约62-64年。《洞悉圣经》“彼得书信”：幼发拉底河边的巴比伦，在尼禄迫害（64年）之前，马可在场，并通过西拉写信；“西拉”条目认为西拉可能是代笔人。'
+  search: '彼得第一封信 巴比伦'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '使徒行传系列第2854号，由我们选定：研究3把它列在提摩太前书和提多书（2850、2851）之后、彼得后书和提摩太后书（2860）之前。西拉列在在场者中：彼得通过他写了这封信。'

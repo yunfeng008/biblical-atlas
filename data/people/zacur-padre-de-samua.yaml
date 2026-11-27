@@ -3,6 +3,8 @@ id: zacur-padre-de-samua
 name: Zacur
 names:
 - name: Zacur
+  zh:
+    name: 撒刻
 perspicacia: 1200004651#1
 disambiguation: Zacur de Rubén, padre del espía Samúa; no los otros Zacures de Crónicas y Nehemías.
 summary: Rubenita, padre de Samúa, el jefe que representó a su tribu entre los doce espías enviados a Canaán.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Zacur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒刻”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E5%88%BB/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -23,3 +28,11 @@ distinct_from:
 - zacur-hijo-de-imri
 - zacur-levita-firmante
 - zacur-hijo-de-matanias
+
+zh:
+  disambiguation: 流便人撒刻，探子沙母亚的父亲，不是历代志和尼希米记中的其他撒刻。
+  name: 撒刻
+  reason: 《洞悉圣经》“撒刻”第1条；民13:4。
+  summary: 流便人，沙母亚的父亲，沙母亚是代表本支派的十二个探子之一。
+  checked_on: '2026-11-27'
+  status: pending

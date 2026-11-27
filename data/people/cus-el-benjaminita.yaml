@@ -3,6 +3,8 @@ id: cus-el-benjaminita
 name: Cus
 names:
 - name: Cus
+  zh:
+    name: 古实
 perspicacia: 1200001089#3
 disambiguation: El benjaminita del encabezamiento del Salmo 7; no Cus hijo de Cam ni la tierra de Cus.
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Cus»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cus/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“古实”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%A4%E5%AE%9E/
 relations:
 - type: kin
   person: benjamin-hijo-de-jacob
@@ -27,5 +32,15 @@ relations:
   reason: 'Sal 7, encabezamiento: lo llama benjaminita, de la tribu que desciende de Benjamín.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 诗7篇标题：称他为便雅悯人，出自便雅悯支派。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 诗篇第7篇标题中的便雅悯人；不是含的儿子古实，也不是古实地。
+  name: 古实
+  reason: 《洞悉圣经》“古实”第3条；诗7篇标题。
+  summary: 便雅悯人；大卫因他的话作了诗篇第7篇。其他一无所知：他可能是扫罗朝中大卫的仇敌，或者这个名字指向示每。
+  checked_on: '2026-11-27'
+  status: pending

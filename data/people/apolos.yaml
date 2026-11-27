@@ -3,6 +3,8 @@ id: apolos
 name: Apolos
 names:
 - name: Apolos
+  zh:
+    name: '亚波罗'
 date:
   from: 52
   to: 64
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 52-64 e.c.
+  zh:
+    text: '约公元52-64年'
 summary: Judío de Alejandría, elocuente y buen conocedor de las Escrituras. Áquila y Priscila le explicaron mejor el camino
   de Dios en Éfeso hacia 52; ayudó en Corinto y, hacia 61-64, Pablo pidió a Tito que lo proveyera para un viaje.
 reason: Perspicacia «Apolos» (párr. 1 y 2) y la nota de estudio de Hch 18:24; Hch 18:24-28; 1Co 3:6. Su última mención es
@@ -29,21 +33,33 @@ links:
 - title: 'Perspicacia: «Apolos»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Apolos/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚波罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%B3%A2%E7%BD%97/'
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/18/'
 perspicacia: '1200000307'
 history:
 - date: '2026-10-14'
   change: La fecha acababa en 55, pero Tit 3:13, de la carta de c. 61-64, aún lo nombra de viaje (Perspicacia «Apolos», último
     párrafo).
   source: tito-3
+  zh:
+    change: '日期原来只到55年，但多3:13（约61–64年的信）还提到他在旅行（《洞悉圣经》“亚波罗”最后一段）。'
 - date: '2026-10-14'
   change: El resumen acababa en Corinto; añade su última mención, el viaje de Tit 3:13.
   source: tito-3
+  zh:
+    change: '摘要原来只写到哥林多；加上他最后一次被提到，即多3:13的旅程。'
 - date: '2026-10-14'
   change: La razón cita Tit 3:13, que sostiene la nueva fecha y el resumen.
   source: tito-3
+  zh:
+    change: '理由加上多3:13，支撑新的日期和摘要。'
 checked_on: '2026-10-14'
 status: verified
 relations:
@@ -57,6 +73,8 @@ relations:
   reason: Llega a Éfeso hacia 52 y parece estar allí o cerca cuando Pablo escribe 1 Corintios (1Co 16:12).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约52年他来到以弗所，保罗写哥林多前书时（林前16:12），他似乎还在以弗所或附近。'
 - type: lived_in
   place: corinto
   inferred: true
@@ -67,6 +85,8 @@ relations:
   reason: Desde Éfeso pasa a Acaya y trabaja sobre todo en Corinto (Hch 18:27; 19:1).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他从以弗所去亚该亚，主要在哥林多工作（徒18:27；19:1）。'
 - type: accompanies
   person: aquila
   caption: instruido por él en Éfeso
@@ -79,6 +99,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 52 e.c.
+    zh:
+      text: '约公元52年'
   inferred: false
   sources:
   - it-apolos
@@ -87,6 +109,10 @@ relations:
   reason: Áquila y Priscila lo toman aparte y le explican el camino de Dios (Hch 18:26).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    caption: '在以弗所受他教导'
+    inverse_caption: '在以弗所教导他'
+    reason: '亚居拉和百基拉把他带到一边，向他讲解上帝的道（徒18:26）。'
 - type: accompanies
   person: priscila
   caption: instruido por ella en Éfeso
@@ -99,6 +125,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 52 e.c.
+    zh:
+      text: '约公元52年'
   inferred: false
   sources:
   - it-apolos
@@ -108,6 +136,10 @@ relations:
     a entender mejor la enseñanza cristiana.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    caption: '在以弗所受她教导'
+    inverse_caption: '在以弗所教导他'
+    reason: '百基拉和亚居拉把他带到一边，教他所缺少的（徒18:26）；《洞悉圣经》“亚波罗”说他们帮助他更好地理解基督教的教导。'
 - type: born_in
   place: alejandria
   inferred: false
@@ -118,6 +150,8 @@ relations:
   reason: Hch 18:24 lo llama natural de Alejandría; Perspicacia «Alejandría» la da como su ciudad natal.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒18:24说他原籍亚历山大港；《洞悉圣经》“亚历山大港”称那里是他的家乡。'
 - type: accompanies
   person: pablo
   word: fellow_worker
@@ -129,6 +163,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 55 e.c.
+    zh:
+      text: '约公元55年'
   inferred: false
   sources:
   - 1-corintios-3
@@ -139,3 +175,11 @@ relations:
     después. Hacia 55 están cerca, en Éfeso (1Co 16:12; Perspicacia «Apolos»).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '林前3:5-9：他们是在同一块田里、不同时期同工的上帝的同工：保罗在哥林多栽种，亚波罗后来浇灌。约55年，他们都在以弗所附近（林前16:12；《洞悉圣经》“亚波罗”）。'
+zh:
+  name: '亚波罗'
+  summary: '亚历山大港的犹太人，能言善辩，精通圣经。约52年，亚居拉和百基拉在以弗所向他更详细地讲解了上帝的道；他帮助过哥林多的工作，约61–64年，保罗请提多为他的旅程提供所需。'
+  reason: '《洞悉圣经》“亚波罗”（第1和2段）和徒18:24的学习注释；徒18:24-28；林前3:6。他最后一次被提到是在多3:13，那封信约写于61–64年。'
+  checked_on: '2026-11-25'
+  status: pending

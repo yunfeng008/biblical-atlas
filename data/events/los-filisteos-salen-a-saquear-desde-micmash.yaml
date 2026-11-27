@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+  zh:
+    text: '公元前1117年至公元前1078年之间（叙事时间：扫罗统治初期）'
 narrative_order:
   series: 1-samuel
   order: 13016
@@ -42,5 +44,15 @@ links:
 - title: 1 Samuel 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/13/
   type: bible
+  zh:
+    title: '撒母耳记上 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/13/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '非利士人从密抹出来抢掠'
+  summary: '扫罗数点约有600人，和约拿单留在便雅悯的迦巴。从密抹的营地出来三队非利士抢掠队：一队往俄弗拉和书亚，一队往伯和仑，一队往洗波音谷。'
+  reason: '撒上13:15-18；《洞悉圣经》“俄弗拉”、“书亚”和“洗波音”。伯和仑不在其中：不知道是哪一个。日期：扫罗受膏（1117年，研究3）之后、他去世（1078年，《洞悉圣经》“约拿单”第2条）之前。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 16
+  zh:
+    text: '公元33年尼散月16日'
 places: []
 people:
 - jesus
@@ -35,3 +37,11 @@ narrative_order:
   order: 127
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '向彼得显现'
+  summary: '就在那天，耶稣向彼得显现。从以马忤斯回来的两个人听使徒说，主已经向西门显现了。经文没有说在哪里。'
+  reason: '附录A7-H算出那天有五次显现；路24:34和林前15:5提到这次显现，但没有说地点。33年出自附录A7-G的表头（33年尼散月8日）。'
+  search: '耶稣显现 彼得'
+  checked_on: '2026-11-25'
+  status: pending

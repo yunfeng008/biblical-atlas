@@ -3,6 +3,8 @@ id: peleg
 name: Péleg
 names:
 - name: Péleg
+  zh:
+    name: 法勒
 perspicacia: '1200003421'
 date:
   from: -2268
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 2269-2030 a.e.c.
+  zh:
+    text: 公元前2269-2030年
 summary: Hijo de Éber y padre de Reú, antepasado de Abrahán y de Jesús. Su nombre significa «división», porque en sus días
   se dividió la población de la tierra. Vivió 239 años.
 reason: Perspicacia «Péleg»; Gé 10:25, con sus notas, y 11:16-19.
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Péleg»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/P%C3%A9leg/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“法勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%95%E5%8B%92/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: eber-hijo-de-sela
@@ -41,6 +51,8 @@ relations:
   reason: 'Gé 10:25: Péleg fue el primero de los dos hijos de Éber; Gé 11:16, a los 34 años.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:25：法勒是希伯两个儿子中的长子；创11:16说他三十四岁生了儿子。
 - type: kin
   person: joctan
   word: brother
@@ -51,5 +63,14 @@ relations:
   reason: 'Gé 10:25: su hermano se llamaba Joctán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:25：他兄弟名叫约坍。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 法勒
+  reason: 《洞悉圣经》“法勒”；创10:25及其注释，和11:16-19。
+  summary: 希伯的儿子、拉吴的父亲，是亚伯拉罕和耶稣的先祖。他的名字意思是“分开”，因为在他那个时代，地上的居民分开了。他活了239岁。
+  checked_on: '2026-11-27'
+  status: pending

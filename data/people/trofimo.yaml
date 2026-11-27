@@ -3,6 +3,8 @@ id: trofimo
 name: Trófimo
 names:
 - name: Trófimo
+  zh:
+    name: '特罗非摩'
 date:
   from: 56
   to: 65
@@ -24,18 +26,28 @@ links:
 - title: 'Perspicacia: «Trófimo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tr%C3%B3fimo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“特罗非摩”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E7%BD%97%E9%9D%9E%E6%91%A9/'
 - title: Hechos 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/21/
   type: bible
+  zh:
+    title: '使徒行传 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/21/'
 perspicacia: '1200004481'
 history:
 - date: '2026-10-13'
   change: 'trofimo/accompanies/pablo de 61 llega a 65. Ninguna fuente pone Mileto antes de 1 Timoteo y Tito: Perspicacia «Mileto»
     no da el momento y la nota de Hch 28:30 la cuenta entre las visitas de 61 a 65.'
+  zh:
+    change: '特罗非摩/陪伴/保罗从61年到65年。没有资料把米利都放在提摩太前书和提多书之前：《洞悉圣经》“米利都”没有给出时间，徒28:30的注释把它列在61–65年的访问当中。'
   source: 2-timoteo-4
 - date: '2026-10-13'
   change: La fecha llega a 65, como su viaje con Pablo tras el primer encierro, que acaba en Mileto antes del arresto de c.
     65 (2Ti 4:20).
+  zh:
+    change: '日期到65年，和他第一次被囚后和保罗的旅程一样，旅程在约65年被捕之前结束于米利都（提后4:20）。'
   source: 2-timoteo-4
 checked_on: '2026-10-13'
 status: verified
@@ -49,6 +61,8 @@ relations:
   reason: Hch 21:29 lo llama efesio.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒21:29称他为以弗所人。'
 - type: accompanies
   person: pablo
   date:
@@ -68,6 +82,8 @@ relations:
     3, párr. 26).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他和保罗一起从马其顿到耶路撒冷（徒20:4；21:29）。保罗在56年五旬节前后到达耶路撒冷（研究3，第26段）。'
 - type: accompanies
   person: pablo
   date:
@@ -88,6 +104,8 @@ relations:
     sin decir cuándo; entre la liberación de 61 y el arresto de 65 (estudio 3, párr. 27, 28).'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '他再次和保罗同行，在米利都病了（提后4:20）。《洞悉圣经》“特罗非摩”和“米利都”：第一次被囚之后，没有说何时；在61年获释到65年被捕之间（研究3，第27、28段）。'
 - type: born_in
   place: efeso
   inferred: true
@@ -97,3 +115,11 @@ relations:
   reason: Hch 21:29 lo llama efesio y Perspicacia «Trófimo» llama a Éfeso su ciudad natal.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒21:29称他为以弗所人，《洞悉圣经》“特罗非摩”称以弗所是他的家乡。'
+zh:
+  name: '特罗非摩'
+  summary: '以弗所的外邦基督徒。他和保罗一起回到耶路撒冷，犹太人以为保罗把他带进了圣殿。几年后，他在米利都病了。'
+  reason: '《洞悉圣经》“特罗非摩”，按使徒行传20、21章和提摩太后书4章编写。日期出自研究3（第26–28段和大事年表）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jahat-levita-de-josias
 name: Jáhat
 names:
 - name: Jáhat
+  zh:
+    name: 雅哈
 perspicacia: 1200002289#5
 disambiguation: El merarita que supervisó las obras del templo con Josías; no es ninguno de los otros cuatro Jáhat de Perspicacia.
 distinct_from:
@@ -20,6 +22,17 @@ links:
 - title: 'Perspicacia: «Jáhat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/J%C3%A1hat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%93%88/
 relations: []
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 在约西亚时代监督圣殿工程的米拉利人；不是《洞悉圣经》的其他四位雅哈。
+  name: 雅哈
+  reason: 《洞悉圣经》“雅哈”第5条；代下34:12。
+  summary: 米拉利的利未人。在约西亚第18年（公元前642年），他和俄巴底等另外两位利未人一起被派去管理修缮圣殿的工人。
+  checked_on: '2026-11-27'
+  status: pending

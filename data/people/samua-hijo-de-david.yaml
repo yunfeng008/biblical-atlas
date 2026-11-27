@@ -3,8 +3,13 @@ id: samua-hijo-de-david
 name: Samúa
 names:
 - name: Samúa
+  zh:
+    name: 沙母亚
 - name: Simeá
   note: Nombre que le da 1Cr 3:5, según Perspicacia «Samúa», núm. 2.
+  zh:
+    name: 示米亚
+    note: 按《洞悉圣经》“沙母亚”第2条，历代志上3:5这样称呼他。
 perspicacia: 1200003945#2
 disambiguation: Samúa hijo de David y Bat-Seba (núm. 2 de Perspicacia); no el espía de Rubén ni los levitas del tiempo de
   Nehemías.
@@ -27,6 +32,9 @@ links:
 - title: 'Perspicacia: «Samúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sam%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙慕亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E6%85%95%E4%BA%9A/
 relations:
 - type: kin
   person: david
@@ -39,6 +47,8 @@ relations:
   reason: '2Sa 5:13, 14: uno de los hijos que David tuvo en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下5:13、14：大卫在耶路撒冷生的儿子之一。
 - type: born_in
   place: jerusalen
   inferred: false
@@ -49,6 +59,8 @@ relations:
   reason: '2Sa 5:13-16: nació en Jerusalén, después de que David dejara Hebrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下5:13-16：他生在耶路撒冷，是大卫离开希伯仑之后生的。
 - type: kin
   person: bat-seba
   word: mother
@@ -60,9 +72,21 @@ relations:
     él.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:5说拔示巴是示米亚、朔罢、拿单和所罗门的母亲。《洞悉圣经》“沙母亚”第2条说示米亚就是他。
 history:
 - date: '2026-10-12'
   change: La madre Bat-Seba estaba como deducida y sin el capítulo; 1Cr 3:5 lo dice. Se añade 1 Crónicas 3 a sus tres relaciones.
   source: 1-cronicas-3
+  zh:
+    change: 母亲拔示巴原来是推断的，也没有注明章节；代上3:5说得很清楚。他的三条关系理由都加上了历代志上3章。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 大卫和拔示巴的儿子沙母亚（《洞悉圣经》第2条）；不是流便的探子，也不是尼希米时代的利未人。
+  name: 沙母亚
+  reason: 《洞悉圣经》“沙母亚”第2条；撒下5:13、14。历代志：代上3:5和14:4。
+  summary: 大卫和拔示巴的儿子，生在耶路撒冷，是所罗门的兄弟。他排在大卫在那里生的儿子的名单的第一位。
+  checked_on: '2026-11-27'
+  status: pending

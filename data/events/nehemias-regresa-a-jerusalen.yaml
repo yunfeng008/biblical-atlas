@@ -2,6 +2,8 @@
 id: nehemias-regresa-a-jerusalen
 title: Nehemías regresa a Jerusalén y echa a Tobías del templo
 date:
+  zh:
+    text: '公元前443年之后不久'
   from: -442
   to: -442
   precision: year
@@ -37,3 +39,10 @@ sources:
 - it-tobias
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '尼希米返回耶路撒冷，把多比雅赶出圣殿'
+  summary: '尼希米获王准许返回，发现大祭司以利亚实把圣殿院子的一个库房给了多比雅。他把多比雅的家具扔出去，吩咐洁净那些房间，又把器皿和祭物搬回那里。'
+  reason: '尼13:6、7。《圣经全部是受上帝感示的，都是有益的》第16卷第14段：他在巴比伦一段时间后返回；《洞悉圣经》“耶路撒冷”把他的措施定在公元前443年之后不久。顺序113007，即返回的那一条：第4、5节记述他不在期间发生的事。'
+  checked_on: '2026-11-25'
+  status: pending

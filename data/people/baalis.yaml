@@ -3,6 +3,8 @@ id: baalis
 name: Baalís
 names:
 - name: Baalís
+  zh:
+    name: 巴利斯
 perspicacia: '1200000516'
 date:
   from: -606
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c.
+  zh:
+    text: 公元前607年
 summary: Rey de los ammonitas en 607 a.e.c. Según avisaron a Guedalías los jefes militares, había enviado a Ismael para que
   lo matara.
 reason: Perspicacia «Baalís»; Jer 40:14. Perspicacia «Guedalías», núm. 4, e «Ismael», núm. 5, dicen que conspiró con Ismael
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Baalís»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal%C3%ADs/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴利斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%88%A9%E6%96%AF/
 - title: Jeremías 40 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/40/
   type: bible
+  zh:
+    title: 耶利米书 40（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/40/
 not_claimed:
 - 'Que sea el Baalyishá que nombra una impresión de sello hallada en 1984 en Tell el-Umeiri, en Jordania: Perspicacia solo
   lo da por posible.'
@@ -44,6 +54,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: 公元前607年
   inferred: false
   sources:
   - jeremias-40
@@ -51,6 +63,8 @@ relations:
   reason: Jer 40:14 lo llama rey de los ammonitas.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶40:14称他为亚扪人的王。
 - type: tie
   person: ismael-hijo-de-netanias
   word: ally
@@ -62,6 +76,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: 公元前607年
   inferred: true
   sources:
   - jeremias-40
@@ -71,5 +87,16 @@ relations:
     de Guedalías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶40:14：巴利斯派以实玛利去；《洞悉圣经》“以实玛利”第5条说两人密谋杀害基大利。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 巴利斯
+  not_claimed:
+  - 他就是1984年在约旦的乌梅里丘发现的一枚印章上提到的巴力耶沙：《洞悉圣经》只说有可能。
+  reason: 《洞悉圣经》“巴利斯”；耶40:14。《洞悉圣经》“基大利”第4条和“以实玛利”第5条说他和以实玛利合谋对付总督。
+  summary: 公元前607年亚扪人的王。据军长们告诉基大利，他派以实玛利去杀基大利。
+  checked_on: '2026-11-27'
+  status: pending

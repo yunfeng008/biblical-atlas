@@ -3,6 +3,8 @@ id: zacarias-hijo-de-jehosafat
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#11
 disambiguation: Hijo del rey Jehosafat, muerto a manos de su hermano Jehoram (2Cr 21:2-4); no es el hijo de Jehoiadá, ni el
   profeta, ni el rey de Israel, ni los demás Zacarías.
@@ -47,6 +49,9 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 relations:
 - type: kin
   person: jehosafat
@@ -58,6 +63,8 @@ relations:
   reason: '2Cr 21:2: uno de los hijos del rey Jehosafat.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：约沙法王的儿子之一。
 - type: kin
   person: azarias-quinto-hijo-de-jehosafat
   word: brother
@@ -67,6 +74,8 @@ relations:
   reason: '2Cr 21:2: los dos están entre los hijos de Jehosafat, hermanos de Jehoram.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：两人都是约沙法王的儿子，是约兰的兄弟。
 - type: kin
   person: miguel-hijo-de-jehosafat
   word: brother
@@ -76,6 +85,8 @@ relations:
   reason: '2Cr 21:2: los dos están entre los hijos de Jehosafat, hermanos de Jehoram.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：两人都是约沙法王的儿子，是约兰的兄弟。
 - type: kin
   person: sefatias-hijo-de-jehosafat
   word: brother
@@ -85,5 +96,15 @@ relations:
   reason: '2Cr 21:2: los dos están entre los hijos de Jehosafat, hermanos de Jehoram.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：两人都是约沙法王的儿子，是约兰的兄弟。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 约沙法王的儿子撒迦利亚，被兄弟约兰杀害（代下21:2-4），不是耶何耶大的儿子撒迦利亚、先知撒迦利亚、以色列王撒迦利亚，也不是其他撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第11条；代下21:1-4。
+  summary: 犹大王约沙法的儿子。父亲给了他许多银子、金子和坚固城；约兰登基后，和其他兄弟一起杀了他。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: manaen
 name: Manaén
 names:
 - name: Manaén
+  zh:
+    name: '马念'
 date:
   from: 47
   to: 47
@@ -21,9 +23,15 @@ links:
 - title: 'Perspicacia: «Manaén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mana%C3%A9n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“马念”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%A9%AC%E5%BF%B5/'
 - title: Hechos 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/13/
   type: bible
+  zh:
+    title: '使徒行传 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/13/'
 perspicacia: '1200002879'
 checked_on: '2026-09-29'
 status: verified
@@ -37,6 +45,8 @@ relations:
   reason: Hch 13:1 lo cuenta entre los profetas y maestros de Antioquía.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒13:1把他列在安提阿的先知和教师当中。'
 - type: accompanies
   person: herodes-antipas
   caption: compañero de crianza
@@ -49,3 +59,13 @@ relations:
     Antipas.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    caption: '一起长大的同伴'
+    inverse_caption: '一起长大的同伴'
+    reason: '徒13:1说他和分封王希律一起受教育；《洞悉圣经》“马念”认定那就是希律·安提帕。'
+zh:
+  name: '马念'
+  summary: '圣灵把巴拿巴和扫罗分别出来时，他是安提阿的先知和教师之一。他和希律·安提帕一起长大。'
+  reason: '《洞悉圣经》“马念”和徒13:1。'
+  checked_on: '2026-11-25'
+  status: pending

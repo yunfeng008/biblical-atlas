@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 332-63 a.e.c.
+  zh:
+    text: '公元前332–63年'
 places:
 - macedonia
 events:
@@ -32,3 +34,10 @@ sources:
 search: Grecia potencia mundial Alejandro
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '希腊，第五个世界强国'
+  summary: '亚历山大大帝在几年内征服了波斯帝国。他死后，将领们瓜分帝国，托勒密王朝与塞琉古王朝争夺犹地。'
+  reason: '《洞悉圣经》“希腊、希腊人”条：公元前332年攻取犹地时成为第五个强国。附录B9把征服波斯放在公元前331年：因此与玛代波斯重叠一年。'
+  search: '希腊 世界强国 亚历山大'
+  checked_on: '2026-11-27'
+  status: pending

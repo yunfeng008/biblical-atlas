@@ -32,13 +32,28 @@ links:
 - title: Éxodo 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/32/
   type: bible
+  zh:
+    title: '出埃及记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/32/'
 - title: 'Perspicacia: «Moisés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mois%C3%A9s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“摩西”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E8%A5%BF/'
 history:
 - date: '2026-09-29'
   change: 'Dt 9:20 pasa a moises-ruega-por-el-pueblo: Perspicacia «Aarón», párr. 16, une la oración por Aarón a Éx 32:11,
     la primera súplica en el monte, antes de Éx 32:26.'
+  zh:
+    change: '申9:20移到moises-ruega-por-el-pueblo：《洞悉圣经》“亚伦”第16段把为亚伦的祷告与出32:11连在一起，那是山上的第一次恳求，在出32:26之前。'
   source: deuteronomio-9
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西回到山上为百姓求赦免'
+  summary: '第二天，摩西再次上山，求耶和华赦免百姓，否则就把他从书上涂抹。耶和华说只涂抹犯罪的人；他吩咐继续前行，有他的天使同行，并惩罚百姓。'
+  reason: '《洞悉圣经》“摩西”第24段。公元前1513年：在立约后第三个月的两次四十天停留期间，或在这两次之间（《洞悉圣经》“摩西”和“十诫”；研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

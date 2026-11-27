@@ -3,6 +3,8 @@ id: doeg
 name: Doeg
 names:
 - name: Doeg
+  zh:
+    name: 多益
 perspicacia: '1200001208'
 summary: Edomita al mando de los pastores y siervos del rey Saúl. Vio en Nob que el sacerdote Ahimélec ayudaba a David, se
   lo contó a Saúl y, por orden suya, mató a los sacerdotes y a la gente de Nob.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Doeg»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Doeg/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“多益”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%9A%E7%9B%8A/
 - title: Salmo 52 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/52/
   type: bible
+  zh:
+    title: 诗篇 52（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/52/
 relations:
 - type: kin
   person: esau
@@ -33,6 +41,8 @@ relations:
   reason: 'Sl 52, encabezamiento: lo llama edomita, del pueblo que descendía de Esaú, a quien también se llamaba Edom.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 诗52篇标题：称他为以东人，出自以扫的后代，以扫也叫以东。
 - type: tie
   person: saul
   word: master
@@ -44,5 +54,14 @@ relations:
   reason: '1Sa 21:7: servía a Saúl como jefe de sus pastores; Perspicacia «Doeg».'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上21:7：他服侍扫罗，作他牧人的首领；《洞悉圣经》“多益”。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 多益
+  reason: 《洞悉圣经》“多益”；撒上21:7和22:9—19。诗52篇标题提到他，《洞悉圣经》把第2—4节应用在他身上。
+  summary: 以东人，统领扫罗王的牧人和仆人。他看见祭司亚希米勒在挪伯帮助大卫，告诉了扫罗，又奉王命杀了祭司和挪伯的人。
+  checked_on: '2026-11-27'
+  status: pending

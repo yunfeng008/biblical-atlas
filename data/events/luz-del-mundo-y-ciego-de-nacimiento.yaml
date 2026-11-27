@@ -11,6 +11,8 @@ date:
   text: Fiesta de los Tabernáculos de 32 e.c.
   detail:
     month: tisri
+  zh:
+    text: '公元32年住棚节'
 places:
 - monte-moria
 - jerusalen
@@ -36,20 +38,40 @@ history:
   change: 'El suceso se parte en dos escenas: aquí queda la enseñanza en el templo (Jn 8:12-59); la curación del ciego, otro
     día, pasa a sana-al-ciego-de-nacimiento.'
   source: juan-9
+  zh:
+    change: '这件事拆成两个场景：这里留下圣殿里的教导（约8:12-59）；医治瞎子是另一天，归入 sana-al-ciego-de-nacimiento。'
 - date: '2026-09-29'
   change: El pasaje se ciñe a Jn 8:12-59; Jn 9 pasa al suceso nuevo.
   source: juan-9
+  zh:
+    change: '经文段落只限于约8:12-59；约翰福音9章归入新立的事件。'
 - date: '2026-09-29'
   change: Siloam pasa al suceso nuevo. La escena queda entera en el templo (Jn 8:20, 59), así que monte-moria va primero.
   source: juan-9
+  zh:
+    change: '西罗亚归入新立的事件。场景全在圣殿里（约8:20、59），所以摩利亚山排第一。'
 - date: '2026-09-29'
   change: El resumen cuenta Jn 8:12-59, que antes no contaba, y deja la curación del ciego al suceso nuevo.
   source: juan-9
+  zh:
+    change: '概述讲约8:12-59，原来没有讲，医治瞎子的事留给新立的事件。'
 - date: '2026-09-29'
   change: La razón ya no habla de Siloam, que pasa al suceso nuevo.
   source: juan-9
+  zh:
+    change: '原因不再提西罗亚，西罗亚归入新立的事件。'
 - date: '2026-09-29'
   change: Juan 9 y jy, cap. 70 y 71, tratan la curación del ciego; pasan al suceso nuevo.
   source: juan-9
+  zh:
+    change: '约翰福音9章和《耶稣》第70、71章讲的是医治瞎子；归入新立的事件。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶稣在圣殿里说自己是世界的光'
+  summary: '在圣殿里，在节期的最后一天，耶稣说自己是世界的光，真理使人自由。他和犹太人辩论亚伯拉罕的事，他们想用石头打他，他就离开了。'
+  reason: '附录A7-E的表格给出了时间和地点。约8:20和8:59把教导定在圣殿；《耶稣》第68章把它放在节期的最后一天。医治瞎子的事另立一件事。'
+  search: '我是世界的光'
+  checked_on: '2026-11-25'
+  status: pending

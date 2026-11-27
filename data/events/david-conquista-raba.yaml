@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: con el Arca ya en Jerusalén y antes de terminarse 2 Samuel)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：约柜已在耶路撒冷，撒母耳记下写成之前）'
 narrative_order:
   series: 2-samuel
   order: 12026
@@ -38,10 +40,22 @@ links:
 - title: 2 Samuel 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/12/
   type: bible
+  zh:
+    title: '撒母耳记下 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/12/'
 history:
 - date: '2026-10-12'
   change: '1Cr 20:1 termina con Joab atacando y destruyendo Rabá, lo que corresponde a 2Sa 12:26-29: el pasaje pasa a 1Cr
     20:1-3.'
   source: 1-cronicas-20
+  zh:
+    change: '代上20:1以约押攻打并摧毁拉巴作结，对应撒下12:26–29：这段经文改归代上20:1–3。'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '大卫攻取拉巴'
+  summary: '约押攻取水城，叫大卫来，使征服归于大卫的名下。大卫攻取拉巴，戴上玛勒堪的冠冕，叫亚扪人做工。'
+  reason: '研究3把约柜到达耶路撒冷定在公元前1070年之后，把撒母耳记下结束定在约公元前1040年。《洞悉圣经》“拉巴”第1条：约押只攻取了一部分。“玛勒堪”第2条：亚扪人的神。'
+  checked_on: '2026-11-25'
+  status: 'pending'

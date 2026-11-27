@@ -3,6 +3,8 @@ id: aram-hijo-de-quemuel
 name: Aram
 names:
 - name: Aram
+  zh:
+    name: 亚兰
 disambiguation: El nieto de Nacor; no Aram hijo de Sem ni Aram de la tribu de Aser.
 perspicacia: 1200000331#2
 summary: Hijo de Quemuel y nieto de Nacor. Era primo de Rebeca, porque Betuel, el padre de ella, era su tío.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Aram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aram/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“阿拉米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E6%8B%89%E7%B1%B3/
 - title: Génesis 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/22/
   type: bible
+  zh:
+    title: 创世记 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/22/
 relations:
 - type: kin
   person: quemuel-hijo-de-nacor
@@ -28,8 +36,18 @@ relations:
   reason: 'Gé 22:21: Quemuel es el padre de Aram.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创22:21：基母利是亚兰的父亲。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - aram-hijo-de-sem
 - aram-hijo-de-somer
+
+zh:
+  disambiguation: 拿鹤的孙子；不是闪的儿子亚兰，也不是亚设支派的亚兰。
+  name: 亚兰
+  reason: 《洞悉圣经》“亚兰”第2条；创22:21。
+  summary: 基母利的儿子、拿鹤的孙子。他是利百加的表兄弟，因为利百加的父亲彼土利是他的叔叔。
+  checked_on: '2026-11-27'
+  status: pending

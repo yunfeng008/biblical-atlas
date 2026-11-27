@@ -3,6 +3,8 @@ id: uz-hijo-de-aram
 name: Uz
 names:
 - name: Uz
+  zh:
+    name: 乌斯
 perspicacia: 1200004527#1
 disambiguation: Uz hijo de Aram; no Uz hijo de Nacor ni el horeo hijo de Disán.
 summary: Hijo de Aram y, por la línea de Sem, bisnieto de Noé. Quizá pobló la tierra de Uz, la de Job, aunque pudo hacerlo
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Uz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E6%96%AF/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: aram-hijo-de-sem
@@ -30,8 +38,18 @@ relations:
   reason: Gé 10:23 lo nombra el primero de los hijos de Aram.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:23把他列为亚兰的儿子中排第一的。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - uz-hijo-de-disan
 - uz-hijo-de-nacor
+
+zh:
+  disambiguation: 亚兰的儿子乌斯，不是拿鹤的儿子乌斯，也不是底珊的儿子何利人乌斯。
+  name: 乌斯
+  reason: 《洞悉圣经》“乌斯”第1和第4条；创10:23。
+  summary: 亚兰的儿子，属闪一系，是挪亚的曾孙。他可能住在乌斯地（约伯的家乡），不过也可能是另一个乌斯（拿鹤的儿子）住在那里。
+  checked_on: '2026-11-27'
+  status: pending

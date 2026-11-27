@@ -3,6 +3,8 @@ id: nadab-hijo-de-jeiel
 name: Nadab
 names:
 - name: Nadab
+  zh:
+    name: 拿答
 perspicacia: 1200003159#3
 disambiguation: Nadab hijo de Jeiel; no Nadab hijo de Aarón, el rey Nadab de Israel ni el de la línea de Jerahmeel.
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Nadab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nadab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿答”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E7%AD%94/
 relations:
 - type: kin
   person: jeiel-de-gabaon
@@ -30,5 +35,15 @@ relations:
   reason: 1Cr 8:30, 31 lo cuenta entre los hijos de Jeiel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:30、31把他列在耶利的儿子中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 耶利的儿子拿答；不是亚伦的儿子拿答，也不是以色列王拿答，也不是耶拉篾一系的那位。
+  name: 拿答
+  reason: 《洞悉圣经》“拿答”第3条；代上8:29-31。
+  summary: 便雅悯人，是基遍人耶利的儿子。
+  checked_on: '2026-11-27'
+  status: pending

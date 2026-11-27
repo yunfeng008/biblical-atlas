@@ -3,8 +3,13 @@ id: uza-hijo-de-abinadab
 name: Uzá
 names:
 - name: Uzá
+  zh:
+    name: 乌撒
 - name: Uzah
   note: Otra forma que da la nota de 2Sa 6:3; es la del artículo de Perspicacia.
+  zh:
+    name: 乌撒
+    note: 撒下6:3的注释给出的另一种形式；也是《洞悉圣经》那篇文章的写法。
 perspicacia: 1200004531#2
 disambiguation: Uzá hijo de Abinadab (Perspicacia «Uzah», núm. 2); no el levita merarita ni los Uzá del artículo «Uzá».
 summary: Hijo de Abinadab, seguramente levita. Con su hermano Ahió llevaba la carreta del Arca; cuando los toros casi la vuelcan,
@@ -18,6 +23,9 @@ links:
 - title: 'Perspicacia: «Uzah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uzah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E6%92%92/
 relations:
 - type: kin
   person: abinadab-de-quiryat-jearim
@@ -29,6 +37,8 @@ relations:
   reason: '2Sa 6:3: el texto llama a los dos hijos de Abinadab; ellos conducen la carreta del Arca.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下6:3：经文称两人为亚比拿达的儿子；他们赶着约柜的车。
 - type: kin
   person: ahio-hijo-de-abinadab
   word: brother
@@ -39,6 +49,8 @@ relations:
   reason: 2Sa 6:3 los nombra juntos como hijos de Abinadab; Perspicacia «Uzah», núm. 2, llama a Ahió su hermano.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下6:3把两人并列为亚比拿达的儿子；《洞悉圣经》“乌撒”第2条称亚希约为他的兄弟。
 - type: lived_in
   place: quiryat-jearim
   inferred: true
@@ -49,6 +61,8 @@ relations:
   reason: '2Sa 6:2, 3: el Arca sale de la casa de su padre, en la colina de Baale-Judá, que es Quiryat-Jearim.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下6:2、3：约柜从他父亲在巴拉·犹大山上的家里出来，也就是基列·耶琳。
 - type: died_in
   place: perez-uza
   inferred: false
@@ -60,9 +74,19 @@ relations:
   reason: '2Sa 6:6-8: murió junto al Arca en la era de Nacón, que desde entonces se llamó Pérez-Uzá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下6:6-8：他在拿艮的禾场上死在约柜旁边，那地方从此叫毗列斯·乌撒。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - uza-hijo-de-simei
 - uza-de-benjamin
 - uza-netineo
+
+zh:
+  disambiguation: 亚比拿达的儿子乌撒（《洞悉圣经》“乌撒”第2条），不是米拉利族利未人乌撒，也不是“乌撒”一文中的其他乌撒。
+  name: 乌撒
+  reason: 《洞悉圣经》“乌撒”第2条；撒下6:3-8，平行经文代上13:7-11。
+  summary: 亚比拿达的儿子，很可能是利未人。他和兄弟亚希约一起赶着约柜的车；牛几乎把车掀翻时，他扶住约柜，耶和华因他不敬就在那里击杀了他。
+  checked_on: '2026-11-27'
+  status: pending

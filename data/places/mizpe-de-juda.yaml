@@ -3,6 +3,8 @@ id: mizpe-de-juda
 name: Mizpé
 names:
 - name: Mizpé
+  zh:
+    name: 米斯巴
 type: city
 lat: 31.622631
 lon: 34.925669
@@ -21,5 +23,15 @@ links:
 - title: 'Perspicacia: «Mizpá, Mizpé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mizp%C3%A1-Mizp%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米斯巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%96%AF%E5%B7%B4/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: 基尔贝特·萨菲耶，OpenBible 的第四个定点：《洞悉圣经》引用的提议。
+  name: 米斯巴
+  reason: 《洞悉圣经》“米斯巴”第2条；书15:38。OpenBible：只取这个点。
+  summary: 犹大示非拉的一座城。地点可疑；一个提议是基尔贝特·萨菲耶，在亚西加之南约9公里。不是便雅悯的米斯巴。
+  checked_on: '2026-11-25'
+  status: pending

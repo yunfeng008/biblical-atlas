@@ -3,6 +3,8 @@ id: abiud
 name: Abiud
 names:
 - name: Abiud
+  zh:
+    name: '亚比玉'
 perspicacia: '1200000056'
 summary: Descendiente de Zorobabel y antepasado de José, el esposo de María. Solo lo nombra Mateo, que lo pone como padre
   de Eliaquim.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Abiud»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abiud/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚比玉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E7%8E%89/'
 relations:
 - type: kin
   person: zorobabel
@@ -25,5 +30,13 @@ relations:
   reason: Mt 1:13 dice que Zorobabel fue padre de Abiud; Perspicacia «Abiud» advierte que ahí padre puede ser antepasado.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太1:13说所罗巴伯生亚比玉；《洞悉圣经》“亚比玉”提醒，这里的“父亲”可以指先祖。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚比玉'
+  summary: '所罗巴伯的后代，约瑟（马利亚的丈夫）的先祖。只有马太提到他，说他是以利亚敬的父亲。'
+  reason: '《洞悉圣经》“亚比玉”；太1:13。'
+  checked_on: '2026-11-25'
+  status: pending

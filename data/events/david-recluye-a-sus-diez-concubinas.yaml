@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：押沙龙叛乱之后，大卫已在耶路撒冷作王）'
 narrative_order:
   series: 2-samuel
   order: 20003
@@ -32,5 +34,15 @@ links:
 - title: 2 Samuel 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/20/
   type: bible
+  zh:
+    title: '撒母耳记下 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/20/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫把十个妃嫔幽禁起来'
+  summary: '回到耶路撒冷的家里，大卫把留在那里的十个妃嫔交给人看管。供养她们，却不再与她们亲近；她们像寡妇一样活到死。'
+  reason: '撒下20:3；经文的交叉引用提醒人们他为什么留下她们，押沙龙怎样待她们。日期：从公元前1070年（研究3）到约公元前1040年，撒母耳记下结束（书卷表）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

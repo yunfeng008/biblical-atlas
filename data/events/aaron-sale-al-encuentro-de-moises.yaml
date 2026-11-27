@@ -2,6 +2,8 @@
 id: aaron-sale-al-encuentro-de-moises
 title: Aarón sale al encuentro de Moisés en la montaña de Dios
 date:
+  zh:
+    text: '公元前1514年至1513年之间（叙事时间：荆棘丛之后、出埃及之前）'
   from: -1513
   to: -1512
   precision: range
@@ -31,5 +33,15 @@ links:
 - title: Éxodo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/4/
   type: bible
+  zh:
+    title: '出埃及记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/4/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚伦在神的山上迎接摩西'
+  summary: '奉耶和华的命令，亚伦往旷野去，在真神的山上遇见摩西。他亲吻摩西，摩西把耶和华的话和要行的神迹都告诉了他。'
+  reason: '《洞悉圣经》“亚伦”：他们在西奈山相遇，然后一起回埃及。时间在荆棘丛（约公元前1514年，研究3）与出埃及（公元前1513年）之间。'
+  checked_on: '2026-11-25'
+  status: pending

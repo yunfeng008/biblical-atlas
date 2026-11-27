@@ -12,6 +12,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+  zh:
+    text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
 companions: []
 summary: Un levita de Efraín va a Belén por su concubina. Al volver evita Jebús y se aloja en Guibeá, donde ella muere. En
   casa la parte en doce trozos y explica el crimen en Mizpá.
@@ -40,12 +42,17 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Salida. Vivía en un rincón apartado de la región; lleva un sirviente y dos burros.
   reason: 'Jue 19:1-3: vive en esa región y sale a buscarla. Suceso un-levita-va-a-belen-a-buscar-a-su-concubina.'
   sources:
   - jueces-19
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '出发地。他住在山区偏僻的一角；带着一个仆人和两头驴。'
+    reason: '士19:1-3：他住在那个山区，出发去接她。事件见“一个利未人到伯利恒去接他的妾”。'
 - order: 2
   place: belen
   reference: Jue 19:2-10
@@ -57,6 +64,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: El suegro lo retiene cinco días con comida y bebida; sale ya de tarde.
   reason: 'Jue 19:2-10: ella había vuelto con su padre, que vivía en Belén de Judá. Suceso un-levita-va-a-belen-a-buscar-a-su-concubina.'
   sources:
@@ -64,6 +73,9 @@ stops:
   - it-belen
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '岳父留他住了五天，吃吃喝喝；他傍晚才出发。'
+    reason: '士19:2-10：她回到父亲那里，父亲住在犹大的伯利恒。事件见“一个利未人到伯利恒去接他的妾”。'
 - order: 3
   place: jerusalen
   reference: Jue 19:10-13
@@ -75,6 +87,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: 'Llegan junto a Jebús, que es Jerusalén, casi de noche. No entra: era de jebuseos, no de israelitas.'
   reason: 'Jue 19:10-12: viaja hasta Jebús y decide seguir hacia Guibeá. Suceso el-levita-no-quiere-pasar-la-noche-en-jebus;
     Perspicacia «Jebús».'
@@ -83,6 +97,9 @@ stops:
   - it-jebus
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们来到耶布斯，也就是耶路撒冷附近，天快黑了。他没有进去：那里是耶布斯人的地方，不是以色列人的。'
+    reason: '士19:10-12：他走到耶布斯，决定继续前往基比亚。事件见“利未人不愿在耶布斯过夜”；《洞悉圣经》“耶布斯”条。'
 - order: 4
   place: guibea-de-benjamin
   reference: Jue 19:14-28
@@ -94,6 +111,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Los acoge un anciano de Efraín. De noche, hombres de la ciudad abusan de ella; al amanecer está muerta en la puerta.
   reason: Jue 19:14-28. Sucesos un-anciano-de-efrain-acoge-al-levita-en-guibea y los-hombres-de-guibea-abusan-de-la-concubina-del-levita;
     Perspicacia «Guibeah», núm. 2.
@@ -102,6 +121,9 @@ stops:
   - it-guibeah
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '一个以法莲的老人接待他们。夜里，城里的人凌辱了她；天亮时，她死在门口。'
+    reason: '士19:14-28。事件见“以法莲的老人接待利未人在基比亚过夜”和“基比亚人凌辱利未人的妾”；《洞悉圣经》“基比亚”第2条。'
 - order: 5
   place: region-montanosa-de-efrain
   reference: Jue 19:28-30
@@ -113,12 +135,17 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Vuelve a casa con el cuerpo sobre el burro; lo corta en doce trozos y manda uno a cada tribu.
   reason: 'Jue 19:28, 29: carga el cuerpo y sigue hasta su casa. Suceso el-levita-envia-a-israel-los-pedazos-de-su-concubina.'
   sources:
   - jueces-19
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他把尸体放在驴背上带回家，切成十二块，送一块给每个支派。'
+    reason: '士19:28、29：他装上尸体，一直回到家里。事件见“利未人把妾的尸块送到以色列各地”。'
 - order: 6
   place: mizpa-de-benjamin
   reference: Jue 20:1-7
@@ -130,6 +157,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚去世几年后，非尼哈任大祭司时）'
   note: Llegada. Ante las tribus reunidas cuenta lo ocurrido en Guibeá y les pide que decidan.
   reason: 'Jue 20:3-7: el levita habla ante la asamblea de Mizpá. Suceso israel-se-reune-en-mizpa-contra-guibea; Perspicacia
     «Mizpá, Mizpé», núm. 3.'
@@ -138,3 +167,13 @@ stops:
   - it-mizpa
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '到达。他在聚集的支派面前讲述基比亚发生的事，请他们作决定。'
+    reason: '士20:3-7：利未人在米斯巴会众面前说话。事件见“以色列人在米斯巴聚集，攻打基比亚”；《洞悉圣经》“米斯巴、米斯比”第3条。'
+zh:
+  name: '以法莲的利未人和他的妾'
+  group: '一个以法莲的利未人，带着他的妾和仆人'
+  summary: '一个以法莲的利未人到伯利恒去接他的妾。回来时，他绕过耶布斯，在基比亚过夜，他的妾在那里死去。他回到家里，把她的尸体切成十二块，在米斯巴说明这件罪行。'
+  reason: '士师记19:1至20:7按次序给出各站。《洞悉圣经》“士师记”条“本书的次序”一节把它放在约书亚去世几年后；日期见相关事件（研究3）。他和她都没有名字。'
+  checked_on: '2026-11-25'
+  status: pending

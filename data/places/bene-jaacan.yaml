@@ -4,10 +4,19 @@ name: Bene-Jaacán
 names:
 - name: Bene-Jaacán
   note: Significa «hijos de Jaacán» (Perspicacia).
+  zh:
+    name: '比尼雅干'
+    note: '意为“雅干之子”（《洞悉圣经》）。'
 - name: Bene-jaaqán
   note: Grafía de Perspicacia.
+  zh:
+    name: '比尼雅干'
+    note: '《洞悉圣经》的拼写。'
 - name: Beerot Bene-Jaacán
   note: «Pozos de los hijos de Jaacán», nombre que Perspicacia cree del mismo lugar.
+  zh:
+    name: '比尼雅干的比录'
+    note: '“雅干之子的井”，《洞悉圣经》认为同一地方的名称。'
 type: region
 lat: 30.791764
 lon: 34.472522
@@ -30,8 +39,21 @@ links:
 - title: 'Perspicacia: «Bene-jaaqán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bene-jaaq%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比尼雅干”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%AC%E5%9F%83%E9%9B%85%E5%BA%B7/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '比尼雅干'
+  summary: '以色列在摩西录与何珥哈吉甲之间的营地，通常被定位于加低斯巴尼亚以北几公里处。以色列可能两次经过该地区。'
+  reason: '《洞悉圣经》“比尼雅干”；民33:31、32。OpenBible：仅取这些点。'
+  coord_note: 'OpenBible的点在比雷因，位于加低斯以北，《洞悉圣经》说通常定于此处。图版B3将其标在那里。'
+  checked_on: '2026-11-25'
+  status: pending

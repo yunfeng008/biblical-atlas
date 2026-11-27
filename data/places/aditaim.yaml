@@ -3,6 +3,8 @@ id: aditaim
 name: Aditaim
 names:
 - name: Aditaim
+  zh:
+    name: '亚底他音'
 type: city
 lat: 31.963319
 lon: 34.951764
@@ -20,5 +22,15 @@ links:
 - title: 'Perspicacia: «Aditaim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aditaim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚底他音”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%BA%95%E4%BB%96%E9%9F%B3/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚底他音'
+  summary: '犹大示非拉的城。地点不明。'
+  reason: '《洞悉圣经》“亚底他音”；书15:36。OpenBible：仅取该点。'
+  coord_note: '哈迪萨，OpenBible的首个认定；《洞悉圣经》未定位。'
+  checked_on: '2026-11-25'
+  status: pending

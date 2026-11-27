@@ -4,6 +4,9 @@ name: Job
 names:
 - name: Job
   note: La nota de Job 1:1 da como posible significado «víctima de hostilidad».
+  zh:
+    name: 约伯
+    note: 约伯记1:1的注释给出可能的含义“受敌对的人”。
 perspicacia: '1200002475'
 summary: Hombre íntegro y rico de la tierra de Uz, el más destacado de los orientales. Pariente de Abrahán, adoraba a Jehová.
   Satanás le quitó bienes, hijos y salud; él siguió fiel y Jehová le devolvió el doble.
@@ -57,15 +60,27 @@ links:
 - title: 'Perspicacia: «Job»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Job/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约伯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E4%BC%AF/
 - title: Job 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/1/
   type: bible
+  zh:
+    title: 约伯记 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/1/
 - title: 'Perspicacia: «Job, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Job-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约伯记”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E4%BC%AF%E8%AE%B0/
 - title: Job 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/42/
   type: bible
+  zh:
+    title: 约伯记 42（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/42/
 relations:
 - type: lived_in
   place: uz
@@ -75,6 +90,8 @@ relations:
   reason: 'Job 1:1: vivía en la tierra de Uz.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 伯1:1：他住在乌斯地。
 - type: kin
   person: abrahan
   inferred: true
@@ -84,6 +101,8 @@ relations:
   checked_on: '2026-09-29'
   word: relative
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约伯”（第3段）认为他是亚伯拉罕的亲属，虽然他不是以色列人。
 - type: kin
   person: sem
   word: ancestor
@@ -93,6 +112,8 @@ relations:
   reason: 'Perspicacia «Job» (párr. 3): igual que Abrahán, descendía de Sem.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约伯”（第3段）：他和亚伯拉罕一样，是闪的后代。
 checked_on: '2026-10-14'
 status: verified
 date:
@@ -103,5 +124,16 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1613-1473 a.e.c.
+  zh:
+    text: 约公元前1613–1473年
 not_claimed:
 - 'Que los diez hijos del final nacieran de la misma esposa: Job 42 no lo dice y Perspicacia «Job» solo lo da como probable.'
+
+zh:
+  name: 约伯
+  summary: 乌斯地正直富有的人，东方人中最杰出的一位。他是亚伯拉罕的亲属，敬拜耶和华。撒但夺走了他的财产、儿女和健康；他仍然忠心，耶和华加倍还给他。
+  reason: 《洞悉圣经》“约伯”（第1、3、5段）；伯1:1-5、13-22。
+  not_claimed:
+  - 最后的十个儿女是同一个妻子生的：约伯记42章没有这样说，《洞悉圣经》“约伯”只认为很可能。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: primavera de 56 e.c.
+  zh:
+    text: '公元56年春天'
 narrative_order:
   series: hechos
   order: 2017
@@ -39,5 +41,15 @@ history:
 - date: '2026-09-29'
   change: 'Era narrativa, pero el estudio 3 (párr. 26), que ya citaba, da el año: es anclada.'
   source: si-3
+  zh:
+    change: '原来是叙事时间，但研究3（第26段）本来就引用了年份：这是锚定年份的事件。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在米利都告别以弗所的长老'
+  summary: '为了赶到耶路撒冷过五旬节，他在米利都召来以弗所的长老。他提醒他们，自己与他们在一起三年，又警告他们提防豺狼；告别时众人都哭了。'
+  reason: '《洞悉圣经》“保罗”（第18段）和“亚西亚”（第5段）；研究3（第26段）把他到达耶路撒冷的时间定在56年的五旬节。'
+  search: '以弗所的长老 米利都'
+  checked_on: '2026-11-25'
+  status: pending

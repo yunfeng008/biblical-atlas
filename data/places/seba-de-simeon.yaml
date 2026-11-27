@@ -4,6 +4,9 @@ name: Seba
 names:
 - name: Seba
   note: Seba de Simeón (Perspicacia, núm. 7).
+  zh:
+    name: '西巴'
+    note: '西缅的西巴（《洞悉圣经》第7条）。'
 type: city
 lat: 31.244722
 lon: 34.840833
@@ -22,8 +25,21 @@ links:
 - title: 'Perspicacia: «Seba»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seba/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“示巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%B7%B4/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '西巴'
+  summary: '西缅的一座城，书19:2与别示巴一同提到。也许它是别示巴最古老的部分，因为这样该名单共列了十三座城；否则，它可能就是书15:26的示玛。'
+  reason: '《洞悉圣经》“示巴”，第7条；书19:2。OpenBible：仅取该点。'
+  coord_note: 'OpenBible将其视为别是巴的另一个名称；该点即特尔贝埃尔谢瓦。'
+  checked_on: '2026-11-27'
+  status: pending

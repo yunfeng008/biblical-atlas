@@ -3,8 +3,13 @@ id: betsaida
 name: Betsaida
 names:
 - name: Betsaida
+  zh:
+    name: '伯赛大'
 - name: Julias
   note: Nombre que dio el tetrarca Filipo a la población que Josefo relaciona con Betsaida (Perspicacia).
+  zh:
+    name: '朱利亚'
+    note: '分封王腓力给这居民点起的名字，约瑟夫把朱利亚和伯赛大联系起来（《洞悉圣经》）。'
 type: city
 lat: null
 lon: null
@@ -26,6 +31,9 @@ candidates:
     de OpenBible para Al Araj.'
   coord_source: openbible:a91b732
   coord_url: https://www.openbible.info/geo/ancient/a91b732/bethsaida-1
+  zh:
+    name: '湖的北岸的埃尔阿拉吉'
+    reason: '《洞悉圣经》（第3段）：有天然港口的渔村遗址，与这个名字的含义相符。OpenBible 给出的埃尔阿拉吉的点。'
 - name: et-Tell, ruinas de Julias
   geometry:
     type: point
@@ -39,6 +47,9 @@ candidates:
   reason: 'Perspicacia (párr. 3): ruinas de la Julias de Josefo, a unos 3 km del lago. Punto de OpenBible para At Tell.'
   coord_source: openbible:a91b732
   coord_url: https://www.openbible.info/geo/ancient/a91b732/bethsaida-1
+  zh:
+    name: '约瑟夫笔下的朱利亚遗址埃特泰尔'
+    reason: '《洞悉圣经》（第3段）：约瑟夫笔下的朱利亚遗址，离湖约3公里。OpenBible 给出的埃特泰尔的点。'
 summary: Ciudad de la costa norte del mar de Galilea, patria de Felipe, Andrés y Pedro. Cerca de ella Jesús alimentó a unos
   5.000 hombres y curó a un ciego. Su emplazamiento exacto se discute.
 reason: Perspicacia «Betsaida» (párr. 2-6) presenta dos lugares, et-Tell y el-Araj, sin elegir entre ellos, y descarta que
@@ -56,8 +67,20 @@ links:
 - title: 'Perspicacia: «Betsaida»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Betsaida/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯赛大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E8%B5%9B%E5%A4%A7/'
 - title: Juan 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/1/
   type: bible
+  zh:
+    title: '约翰福音 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/1/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伯赛大'
+  summary: '加利利海北岸的城市，腓力、安得烈和彼得的家乡。在它附近，耶稣喂饱了约五千男人，又治好了一个瞎子。确切位置有争议。'
+  reason: '《洞悉圣经》“伯赛大”（第2–6段）给出两个地点，埃特泰尔和埃尔阿拉吉，没有在两者之间作选择，并排除有两个伯赛大的可能。'
+  checked_on: '2026-11-25'
+  status: pending

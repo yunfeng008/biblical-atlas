@@ -3,13 +3,24 @@ id: eden
 name: Edén
 names:
 - name: Edén
+  zh:
+    name: 伊甸
 parts:
 - name: Jardín de Edén
   note: El jardín ocupaba solo una parte de la región, hacia el este (Gé 2:8).
+  zh:
+    name: 伊甸园
+    note: 花园只占这个地区的一部分，往东边（创2:8）。
 - name: Jardín de Jehová
   note: Así llama Is 51:3 al jardín de Edén, según Perspicacia «Edén», núm. 1.
+  zh:
+    name: 耶和华的园
+    note: 赛51:3这样称呼伊甸园，见《洞悉圣经》“伊甸”第1条。
 - name: Jardín de Dios
   note: Eze 28:13 lo llama «Edén, el jardín de Dios», según Perspicacia «Edén», núm. 1.
+  zh:
+    name: 上帝的园
+    note: 结28:13称它为“伊甸，上帝的园”，见《洞悉圣经》“伊甸”第1条。
 type: region
 lat: null
 lon: null
@@ -33,6 +44,10 @@ candidates:
   note: 'Centro: el mismo punto calculado de la ubicación tradicional. El radio de 300 km es nuestro y abarca las cabeceras
     de los dos ríos.'
   coord_source: calculation
+  zh:
+    name: 底格里斯河和幼发拉底河今天发源的高地
+    reason: 《洞悉圣经》说，希伯来文本指向美索不达米亚平原以北的山区（第13段）。
+    note: 中心：和传统位置算出来的同一个点。300公里的半径是我们定的，涵盖两条河的源头。
 - name: Montañas al sur del lago Van (ubicación tradicional)
   geometry:
     type: zone
@@ -49,6 +64,10 @@ candidates:
   note: 'Centro calculado por nosotros: 225 km con rumbo 225° desde el punto del monte Ararat de OpenBible (39,7028 N; 44,3004
     E). El radio de 100 km es nuestro.'
   coord_source: calculation
+  zh:
+    name: 凡湖以南的群山（传统位置）
+    reason: 《洞悉圣经》收录的传统说法：一片山区，在亚拉腊西南225公里，凡湖以南不远（第14段）。
+    note: 我们算出来的中心：从 OpenBible 的亚拉腊山点（39.7028 N；44.3004 E）往225°方向225公里。100公里的半径是我们定的。
 - name: Baja Mesopotamia, cerca de la cabecera del golfo Pérsico
   geometry:
     type: zone
@@ -65,6 +84,10 @@ candidates:
   note: Zona de 200 km alrededor de Ur, tal como la da OpenBible.
   coord_source: openbible:af3daeb
   coord_url: https://www.openbible.info/geo/ancient/af3daeb/eden-1
+  zh:
+    name: 下美索不达米亚，靠近波斯湾顶端
+    reason: 加尔文和德里奇提议它。《洞悉圣经》反驳说，这样比逊和基训就成了支流，而不是同一条河的分流（第13段）。
+    note: 吾珥周围200公里的地区，按 OpenBible 的说法。
 summary: Región donde Dios plantó el jardín del primer hombre. Solo se conocen dos de sus cuatro ríos, el Éufrates y el Tigris,
   y el Diluvio borró el jardín, así que su sitio exacto es una conjetura.
 reason: 'Perspicacia «Edén»: ubicación conjetural (párr. 12), preferencia del texto hebreo (párr. 13), ubicación tradicional
@@ -80,12 +103,27 @@ links:
 - title: 'Perspicacia: «Edén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ed%C3%A9n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊甸”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E7%94%B8/
 - title: Génesis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/2/
   type: bible
+  zh:
+    title: 创世记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/2/
 history:
 - date: '2026-10-13'
   change: «Jardín de Dios» (Eze 28:13) entra como nombre propio con su nota, y la nota de «Jardín de Jehová» deja de repetirlo.
   source: ezequiel-28
+  zh:
+    change: “上帝的园”（结28:13）作为专名加上它的注释，“耶和华的园”的注释不再重复它。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 伊甸
+  summary: 上帝为第一个人栽种花园所在的地区。它的四条河只知道两条，幼发拉底河和底格里斯河，洪水冲掉了花园，所以它的确切地点只是推测。
+  reason: 《洞悉圣经》“伊甸”：位置是推测（第12段），希伯来文本的倾向（第13段），传统位置（第14段），在洪水中消失（第15段）。创2:8-14描述了这些河。
+  checked_on: '2026-11-25'
+  status: pending

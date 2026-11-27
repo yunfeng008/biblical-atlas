@@ -3,6 +3,8 @@ id: rehum-sacerdote-de-zorobabel
 name: Rehúm
 names:
 - name: Rehúm
+  zh:
+    name: '利宏'
 perspicacia: 1200003684#2
 summary: Sacerdote del regreso con Zorobabel en 537 a.e.c. Perspicacia observa que, cambiando de sitio dos letras hebreas,
   su nombre daría el Harim de Ne 12:15.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Rehúm»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Reh%C3%BAm/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利宏”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E5%AE%8F/'
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 12:1, 7: va entre los jefes de los sacerdotes que subieron con Zorobabel y Jesúa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '尼12:1、7：他列在随所罗巴伯和耶书亚上来的祭司首领之中。'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -32,3 +39,10 @@ distinct_from:
 - rehum-repatriado
 disambiguation: 'Rehúm núm. 2 de Perspicacia: el sacerdote del regreso con Zorobabel (Ne 12:3); no los demás Rehúm que registra
   Perspicacia «Rehúm».'
+zh:
+  name: '利宏'
+  disambiguation: '《洞悉圣经》利宏第2项：随所罗巴伯归回的祭司（尼12:3）；不是《洞悉圣经》“利宏”所载的其他利宏。'
+  summary: '公元前537年随所罗巴伯归回的祭司。《洞悉圣经》指出，调换两个希伯来字母的位置，他的名字就会变成尼12:15的哈琳。'
+  reason: '《洞悉圣经》“利宏”第2项；尼12:1、3。'
+  checked_on: '2026-11-27'
+  status: pending

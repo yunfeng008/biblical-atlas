@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: 'entre c. 1173 y c. 1080 a.e.c. (tiempo narrativo: desde la victoria de Mizpá hasta su muerte, antes de que David
     se refugie en Gat)'
+  zh:
+    text: 约公元前1173–约公元前1080年之间（叙事时间：从米斯巴得胜到他去世，大卫逃往迦特之前）
 narrative_order:
   series: 1-samuel
   order: 7015
@@ -37,10 +39,22 @@ links:
 - title: 1 Samuel 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/7/
   type: bible
+  zh:
+    title: 撒母耳记上 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/7/
 history:
 - date: '2026-09-29'
   change: 'Acababa en 1078, con la muerte de Saúl. Ahora acaba c. 1080, con la de Samuel, que muere antes de que David se refugie
     en Gat.'
   source: 1-samuel-7
+  zh:
+    change: 原来到1078年结束，随扫罗去世。现在约到1080年结束，随撒母耳去世，他死在大卫逃往迦特之前。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 撒母耳每年巡回审断以色列
+  summary: 他一生每年巡回伯特利、吉甲和米斯巴审断以色列，然后回到拉玛，那里是他的家，他也在那里审断，并为耶和华筑了一座祭坛。
+  reason: 《洞悉圣经》“撒母耳”第5段和“拉玛”第5条。吉甲不列入地点，因为《洞悉圣经》“吉甲”不知道是哪个吉甲。结束于撒母耳去世，在大卫逃往迦特（约1080年）之前。
+  checked_on: '2026-11-25'
+  status: pending

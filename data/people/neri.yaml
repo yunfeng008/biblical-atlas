@@ -3,6 +3,8 @@ id: neri
 name: Nerí
 names:
 - name: Nerí
+  zh:
+    name: '尼利'
 perspicacia: '1200003230'
 summary: Descendiente de David por Natán, en la línea de María. Lucas lo da como padre de Sealtiel; Perspicacia cree posible
   que Sealtiel fuera su yerno.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Nerí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ner%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%88%A9/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: melqui-hijo-de-adi
@@ -28,5 +36,13 @@ relations:
   reason: 'Lu 3:27, 28: Nerí, hijo de Melquí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:27、28：尼利是耳其的儿子。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '尼利'
+  summary: '大卫的后代，经拿单传下来，属马利亚一系。路加说他是撒拉铁的父亲；《洞悉圣经》认为撒拉铁可能是他的女婿。'
+  reason: '《洞悉圣经》“尼利”；路3:27。'
+  checked_on: '2026-11-25'
+  status: pending

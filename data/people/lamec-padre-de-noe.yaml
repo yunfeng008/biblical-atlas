@@ -3,6 +3,8 @@ id: lamec-padre-de-noe
 name: Lamec
 names:
 - name: Lamec
+  zh:
+    name: 拉麦
 disambiguation: Lamec hijo de Matusalén, de la línea de Set; no el Lamec descendiente de Caín que tuvo dos esposas.
 date:
   from: -3151
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 3152-c. 2375 a.e.c.
+  zh:
+    text: 公元前3152–约公元前2375年
 summary: De la línea de Set; su padre fue Matusalén y su hijo, Noé. Nació en 3152 a.e.c., tenía fe y esperaba que Noé trajera
   alivio. Vivió 777 años; su muerte llegó unos cinco años antes del Diluvio.
 reason: 'Perspicacia «Lamec», núm. 2 (párr. 5). El estudio 3 fecha su nacimiento en 3152 a.e.c. Gé 5:25-31. Perspicacia
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Lamec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lamec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉麦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E9%BA%A6/
 - title: Génesis 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/5/
   type: bible
+  zh:
+    title: 创世记 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/5/
 relations:
 - type: kin
   person: matusalen
@@ -42,8 +52,18 @@ relations:
   reason: 'Perspicacia «Lamec», párr. 5: hijo de Matusalén (Gé 5:25).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“拉麦”第5段：玛土撒拉的儿子（创5:25）。
 perspicacia: 1200002673#2
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - lamec-hijo-de-metusael
+
+zh:
+  name: 拉麦
+  disambiguation: 玛土撒拉的儿子拉麦，塞特一系；不是该隐后代、有两个妻子的拉麦。
+  summary: 塞特一系；父亲是玛土撒拉，儿子是挪亚。他生于公元前3152年，有信心，盼望挪亚带来安慰。活了七百七十七岁；死在洪水之前大约五年。
+  reason: 《洞悉圣经》“拉麦”第2条（第5段）。研究3把他的出生定在公元前3152年。创5:25-31。《洞悉圣经》“拉麦”第2条：他活了777岁，死在洪水（公元前2370年）之前大约五年。
+  checked_on: '2026-11-27'
+  status: pending

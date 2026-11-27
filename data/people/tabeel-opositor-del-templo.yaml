@@ -3,6 +3,8 @@ id: tabeel-opositor-del-templo
 name: Tabeel
 names:
 - name: Tabeel
+  zh:
+    name: 他别
 perspicacia: 1200004293#2
 disambiguation: Uno de los autores de la carta en arameo de Esd 4:7 (Perspicacia «Tabeel», núm. 2); no el padre del candidato
   al trono de Judá en días de Acaz.
@@ -16,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: 522 a.e.c.
+  zh:
+    text: 公元前522年
 summary: Uno de los que escribieron al rey persa Artajerjes, en arameo, contra la reconstrucción de Jerusalén. Aquella carta
   llevó a que se parara la obra del templo.
 reason: Perspicacia «Tabeel», núm. 2, y «Artajerjes», núm. 1; Esd 4:7, 24. Fecha del reinado de ese Artajerjes (estudio 3).
@@ -28,6 +32,9 @@ links:
 - title: 'Perspicacia: «Tabeel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tabeel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“他别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E5%88%AB/
 relations:
 - type: lived_in
   place: region-de-samaria
@@ -39,6 +46,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 522 a.e.c.
+    zh:
+      text: 公元前522年
   inferred: true
   sources:
   - it-artajerjes
@@ -48,5 +57,15 @@ relations:
     del estudio 3.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚达薛西”第1条说，拉4:7的信出自撒玛利亚各城的人。这是研究3的年份。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 拉4:7用亚兰文写的信的作者之一（《洞悉圣经》“他别”第2条），不是亚哈斯时代想立为犹大王的人选的父亲。
+  name: 他别
+  reason: 《洞悉圣经》“他别”第2条和“亚达薛西”第1条；拉4:7、24。那位亚达薛西在位的时间（研究3）。
+  summary: 写信给波斯王亚达薛西的人之一，用亚兰文写信反对重建耶路撒冷。那封信导致圣殿工程停工。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: rameses
 name: Ramesés
 names:
 - name: Ramesés
+  zh:
+    name: '兰塞'
 - name: Raamsés
   note: Ciudad almacén que construyeron los israelitas (Éx 1:11); quizá tomó el nombre del distrito.
+  zh:
+    name: '兰塞'
+    note: '以色列人建造的储货城（出1:11）；可能因所在的地区而得名。'
 type: city
 lat: null
 lon: null
@@ -30,6 +35,10 @@ candidates:
   note: 'Centro: punto de Menfis en OpenBible. Radio nuestro.'
   coord_source: openbible:a8ec269
   coord_url: https://www.openbible.info/geo/ancient/a8ec269/memphis
+  zh:
+    name: '孟斐斯附近，可能是首都'
+    reason: '《洞悉圣经》只得出结论说它在首都附近，也许是孟斐斯：摩西夜间离开王宫，当天就率领民众出发（《拉美西斯》第6段；《出埃及记》第61段）。'
+    note: '中心：OpenBible中孟斐斯点。半径是我们定的。'
 - name: Qantir
   geometry:
     type: point
@@ -44,6 +53,9 @@ candidates:
     siglos después de 1513 a.e.c. (Ramesés, párr. 5).'
   coord_source: openbible:a079b21
   coord_url: https://www.openbible.info/geo/ancient/a079b21/rameses
+  zh:
+    name: '坎提尔'
+    reason: '有人认为它是比拉米西斯，依据是出埃及的法老是拉美西斯二世。《洞悉圣经》否定这个依据：他在公元前1513年之后数百年才统治（“兰塞”，第5段）。'
 - name: San el-Hagar (Tanis)
   geometry:
     type: point
@@ -58,6 +70,9 @@ candidates:
     5).
   coord_source: openbible:a079b21
   coord_url: https://www.openbible.info/geo/ancient/a079b21/rameses
+  zh:
+    name: '桑哈加（琐安）'
+    reason: '与坎提尔相同的理论；此外，一份埃及文献将塔尼斯与比兰塞区分开来（《出埃及记》第57段；拉美西斯第5段）。'
 summary: Punto de partida del éxodo y ciudad almacén levantada por los israelitas. Puede referirse a una ciudad o a un distrito
   de Gosén, y su sitio no es seguro.
 reason: Perspicacia «Raamsés, Ramesés» (párr. 3-6) y «Éxodo» (párr. 53-61); Éx 1:11 y 12:37. El mapa B3 la marca con signo
@@ -74,8 +89,20 @@ links:
 - title: 'Perspicacia: «Raamsés, Ramesés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Raams%C3%A9s-Rames%C3%A9s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“兰塞”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%85%B0%E5%A1%9E/'
 - title: Éxodo 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/12/
   type: bible
+  zh:
+    title: '出埃及记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/12/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '兰塞'
+  summary: '出埃及的出发点和以色列人建造的储货城。可能指歌珊的一座城或一个地区，其位置不确定。'
+  reason: '《洞悉圣经》“兰塞、拉美西斯”（第3至6段）和“出埃及记”（第53至61段）；出1:11和12:37。地图B3以疑问标记将其标出。'
+  checked_on: '2026-11-27'
+  status: pending

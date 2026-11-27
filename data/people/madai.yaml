@@ -3,8 +3,13 @@ id: madai
 name: Madái
 names:
 - name: Madái
+  zh:
+    name: 玛代
 - name: Madai
   note: Grafía de Perspicacia.
+  zh:
+    name: 玛代
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200002823'
 summary: 'Tercer hijo de Jafet en la lista. Se le tiene por antepasado de los medos: en el resto de la Biblia su nombre hebreo
   se traduce «medos» o «Media».'
@@ -17,9 +22,15 @@ links:
 - title: 'Perspicacia: «Madai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Madai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛代”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E4%BB%A3/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: jafet
@@ -31,5 +42,14 @@ relations:
   reason: Gé 10:2 lo nombra entre los hijos de Jafet.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:2把他列在雅弗的儿子中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛代
+  reason: 《洞悉圣经》“玛代”；创10:2。
+  summary: 雅弗的第三个儿子。人们认为他是玛代人的祖先：在圣经其他地方，他的希伯来名字译作“玛代人”或“玛代”。
+  checked_on: '2026-11-27'
+  status: pending

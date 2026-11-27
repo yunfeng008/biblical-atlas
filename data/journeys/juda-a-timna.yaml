@@ -12,6 +12,8 @@ date:
   chronology: tnm
   text: 'entre 1750 y 1728 a.e.c. (tiempo narrativo: después de la venta de José y antes de que Pérez entre en Egipto con
     Jacob)'
+  zh:
+    text: '公元前1750年到1728年之间（叙事时间：约瑟被卖之后、法勒斯随雅各进埃及之前）'
 companions:
 - hira
 summary: Viudo, Judá sube con su amigo Hirá el adulamita a Timná, donde esquilan sus ovejas. A la entrada de Enaim, Tamar,
@@ -45,6 +47,8 @@ stops:
     chronology: tnm
     text: 'entre 1750 y 1728 a.e.c. (tiempo narrativo: después de la venta de José y antes de que Pérez entre en Egipto con
       Jacob)'
+    zh:
+      text: '公元前1750年到1728年之间（叙事时间：约瑟被卖之后、法勒斯随雅各进埃及之前）'
   note: Junto al camino. Sin punto en el mapa.
   reason: Gé 38:14 pone Enaim en el camino a Timná, y allí se encuentran Judá y Tamar. Fecha narrativa del suceso de Enaim.
   sources:
@@ -54,6 +58,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在路边。地图上没有这个点。'
+    reason: '创38:14说以拿印在去亭拿的路上，犹大和他玛在那里相见。以拿印事件的叙事日期。'
 - order: 2
   place: timna-de-la-region-montanosa
   reference: Gé 38:12, 13
@@ -66,6 +73,8 @@ stops:
     chronology: tnm
     text: 'entre 1750 y 1728 a.e.c. (tiempo narrativo: después de la venta de José y antes de que Pérez entre en Egipto con
       Jacob)'
+    zh:
+      text: '公元前1750年到1728年之间（叙事时间：约瑟被卖之后、法勒斯随雅各进埃及之前）'
   note: Allí trabajan los esquiladores de sus ovejas.
   reason: Gé 38:12, 13 dice que Judá subía a Timná para el esquileo. Misma fecha narrativa; el lugar es el que usa el suceso.
   sources:
@@ -73,3 +82,12 @@ stops:
   - it-timnah
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '剪羊毛的人在那里工作。'
+    reason: '创38:12、13说犹大上亭拿去剪羊毛。叙事日期相同；地点就是事件用的那个。'
+zh:
+  name: '犹大上亭拿'
+  summary: '犹大丧妻后，和朋友亚杜兰人希拉上亭拿去，那里正在剪羊毛。在以拿印路口，乔装的他玛在那里等他；后来希拉再去那里付钱，却找不到她。'
+  reason: '创38:12-23给出上亭拿的路和以拿印的场景。没有自己的年份：“他玛乔装在以拿印遇见犹大”事件的叙事日期。经文没有提到出发。'
+  checked_on: '2026-11-27'
+  status: pending

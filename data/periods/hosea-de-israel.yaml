@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 758-740 a.e.c.
+  zh:
+    text: '约公元前758–740年'
 places:
 - samaria
 summary: Rey desde c. 758; su reinado de nueve años cuenta desde c. 748, cuando se le reconoce del todo.
@@ -23,3 +25,10 @@ sources:
 search: Hosea rey
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '何细亚在以色列作王'
+  summary: '约从公元前758年起作王；他九年的统治从约公元前748年算起，那时他才完全被承认为王。'
+  reason: '附表A6-B：“何细亚：九年，自约公元前748年起”，并补充说约在公元前748年他才完全被承认为王。公元前740年亚述攻取撒玛利亚。'
+  search: '何细亚 王'
+  checked_on: '2026-11-27'
+  status: pending

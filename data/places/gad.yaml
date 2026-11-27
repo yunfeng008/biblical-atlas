@@ -4,6 +4,9 @@ name: Gad
 names:
 - name: Gad
   note: Territorio de la tribu que descendía de Gad, hijo de Jacob.
+  zh:
+    name: 迦得
+    note: 迦得支派的领土，他们是雅各的儿子迦得的后代。
 type: region
 lat: null
 lon: null
@@ -26,6 +29,10 @@ candidates:
   coord_source: calculation
   note: 'Centro nuestro: punto medio entre Bet-Nimrá (31,9091 N; 35,6387 E) y Mahanaim (32,1858 N; 35,6867 E), de OpenBible.
     El radio de 35 km también es nuestro.'
+  zh:
+    name: 基列和约旦河谷
+    reason: 《洞悉圣经》：它占据约旦河东岸和雅博河的高地，在玛拿西和流便之间。
+    note: 我们的中心：OpenBible 的伯宁拉（31.9091 N；35.6387 E）和玛哈念（32.1858 N；35.6867 E）之间的中点。35公里的半径也是我们定的。
 summary: 'Territorio de la tribu de Gad al este del Jordán: el valle desde cerca del mar Muerto hasta cerca del de Kinéret
   y gran parte de Galaad, con el Jaboc. Lindaba con Manasés al norte y Rubén al sur.'
 reason: Perspicacia «Gad», núm. 2, apartado «Territorio»; Jos 13:24-28. Zona calculada por nosotros.
@@ -41,8 +48,23 @@ links:
 - title: 'Perspicacia: «Gad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦得”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%BE%97/
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: 约书亚记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 迦得
+  summary: 迦得支派在约旦河东的领土：从死海附近到基尼烈海附近的山谷和基列的大部分地方，有雅博河。它北边和玛拿西接壤，南边和流便接壤。
+  reason: 《洞悉圣经》“迦得”第2条，“领土”一节；书13:24-28。我们算出来的地区。
+  not_claimed:
+  - 我们不画它的边界；地图上的地区只是参考。
+  checked_on: '2026-11-25'
+  status: pending

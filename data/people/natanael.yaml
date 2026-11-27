@@ -3,6 +3,8 @@ id: natanael
 name: Natanael
 names:
 - name: Natanael
+  zh:
+    name: '拿但业'
 summary: Discípulo de Caná al que Felipe llevó ante Jesús, que lo llamó israelita sin engaño. Tras la resurrección estuvo
   en la pesca del mar de Galilea. Probablemente es el apóstol Bartolomé.
 reason: Perspicacia «Natanael» (párr. 2-4) cuenta su historia (Jn 1:45-49; 21:2). Que sea Bartolomé lo da solo como probable,
@@ -23,6 +25,8 @@ relations:
   reason: Jn 21:2 lo llama Natanael de Caná; Perspicacia «Caná» dice que nació allí.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约21:2称他为迦拿的拿但业；《洞悉圣经》“迦拿”说他出生在那里。'
 - type: disciple_of
   person: jesus
   inferred: false
@@ -33,6 +37,8 @@ relations:
   reason: 'Jn 1:45-51: Felipe lo lleva a Jesús y desde entonces es su seguidor.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约1:45–51：腓利把他带到耶稣面前，从此他成为耶稣的跟随者。'
 - type: accompanies
   person: pedro
   word: companion
@@ -43,34 +49,58 @@ relations:
   reason: 'Jn 21:2, 3: sale a pescar con Pedro; Perspicacia «Natanael», párr. 3, dice que se quedó en la barca.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约21:2、3：他和彼得一起去打鱼；《洞悉圣经》“拿但业”第3段说他留在了船上。'
 links:
 - title: 'Perspicacia: «Natanael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Natanael/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拿但业”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E4%BD%86%E4%B8%9A/'
 - title: Juan 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/1/
   type: bible
+  zh:
+    title: '约翰福音 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/1/'
 perspicacia: '1200003185'
 history:
 - date: '2026-09-29'
   change: Sale el nombre Bartolomé, que ahora tiene ficha propia. Van en dos fichas con mismo_que pendiente, porque Perspicacia
     y la nota de Mt 10:3 solo lo dan como probable.
   source: mateo-10
+  zh:
+    change: '去掉巴多罗买这个名字，他现在有自己的卡片。因为《洞悉圣经》和太10:3的注释只说可能，所以分成两个卡片，是否同一人待定。'
 - date: '2026-09-29'
   change: El resumen daba por seguro que era Bartolomé. Van en dos fichas con mismo_que pendiente, porque Perspicacia y la
     nota de Mt 10:3 solo lo dan como probable.
   source: mateo-10
+  zh:
+    change: '摘要原来肯定他就是巴多罗买。因为《洞悉圣经》和太10:3的注释只说可能，所以分成两个卡片，是否同一人待定。'
 - date: '2026-09-29'
   change: La razón decía que Perspicacia los da por la misma persona. Van en dos fichas con mismo_que pendiente, porque Perspicacia
     y la nota de Mt 10:3 solo lo dan como probable.
   source: mateo-10
+  zh:
+    change: '理由原来写《洞悉圣经》认为他们是同一个人。因为《洞悉圣经》和太10:3的注释只说可能，所以分成两个卡片，是否同一人待定。'
 - date: '2026-09-29'
   change: La relación «apóstol de» (Mt 10:3) pasa a Bartolomé; aquí queda la de discípulo, con Jn 1:45-51. Van en dos fichas
     con mismo_que pendiente, porque Perspicacia y la nota de Mt 10:3 solo lo dan como probable.
   source: mateo-10
+  zh:
+    change: '“使徒”的关系（太10:3）移到巴多罗买；这里保留门徒的关系，依据是约1:45–51。因为《洞悉圣经》和太10:3的注释只说可能，所以分成两个卡片，是否同一人待定。'
 - date: '2026-09-29'
   change: 'La relación nacio_en con Caná pasa a deducido: Jn 21:2 solo dice que era de Caná; el nacimiento allí lo afirma
     Perspicacia «Caná».'
   source: juan-21
+  zh:
+    change: '和迦拿的“出生于”关系改成推断：约21:2只说他是迦拿人；在那里出生是《洞悉圣经》“迦拿”说的。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '拿但业'
+  summary: '迦拿的门徒，腓利把他带到耶稣面前，耶稣称他为心里没有诡诈的以色列人。耶稣复活后，他参加了加利利海边的捕鱼。他很可能就是使徒巴多罗买。'
+  reason: '《洞悉圣经》“拿但业”（第2–4段）讲述了他的经历（约1:45–49；21:2）。他是巴多罗买的说法只是可能，和“巴多罗买”条一样，所以分成两个卡片。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -4,6 +4,9 @@ name: Simón el fariseo
 names:
 - name: Simón
   note: Lu 7:40-44 lo llama así; el apelativo «el fariseo» es nuestro, para separarlo de los otros Simón.
+  zh:
+    name: '西门'
+    note: '路7:40–44这样称呼他；“法利赛人”这个称号是我们加的，为的是把他和其他西门区分开。'
 perspicacia: 1200004131#5
 disambiguation: El fariseo que invitó a Jesús a comer en Galilea (Lu 7:36-50). No es Simón el leproso, de Betania, en cuya
   casa ungió María a Jesús, ni Simón Pedro, ni los demás Simón.
@@ -26,9 +29,15 @@ links:
 - title: 'Perspicacia: «Simón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sim%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E9%97%A8/'
 - title: Lucas 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/7/
   type: bible
+  zh:
+    title: '路加福音 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/7/'
 relations:
 - type: lived_in
   place: galilea
@@ -40,6 +49,16 @@ relations:
   reason: Lu 7:37 habla solo de «la ciudad». El libro jy (cap. 40) sitúa su casa en Galilea, y la tabla A7-C, en Naín o cerca.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路7:37只说“那座城”。《耶稣——道路、真理、生命》第40章把他的家放在加利利，附录甲7-C表放在拿因或附近。'
 search: Simón el fariseo
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '法利赛人西门'
+  search: '法利赛人西门'
+  disambiguation: '在加利利请耶稣吃饭的法利赛人（路7:36–50）。不是伯大尼的长大麻风的西门（马利亚在西门家给耶稣抹膏），不是西门彼得，也不是其他西门。'
+  summary: '请耶稣吃饭的法利赛人。他没有给耶稣水洗脚，没有亲吻他，也没有给他抹油，还在心里论断那位给耶稣的脚抹膏的有罪的女人。耶稣用两个欠债人的比喻回答了他。'
+  reason: '《洞悉圣经》“西门”第5条；路7:36–50。《耶稣——道路、真理、生命》第40章把那所房子放在加利利。'
+  checked_on: '2026-11-25'
+  status: pending

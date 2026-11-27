@@ -3,6 +3,8 @@ id: tohu
 name: Tohu
 names:
 - name: Tohu
+  zh:
+    name: 陀户
 perspicacia: '1200004442'
 summary: Antepasado levita de Samuel, hijo de Zuf y padre de Elihú. Perspicacia cree que las Crónicas lo llaman Náhat y Tóah.
 reason: Perspicacia «Tohu»; 1Sa 1:1.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Tohu»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tohu/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“陀户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%99%80%E6%88%B7/
 not_claimed:
 - 'Que los Náhat y Tóah de 1Cr 6 sean con seguridad este Tohu: Perspicacia dice «al parecer».'
 relations:
@@ -26,5 +31,16 @@ relations:
   reason: '1Sa 1:1: Tohu era hijo de Zuf.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上1:1：陀户是苏弗的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 陀户
+  not_claimed:
+  - 代上6章的拿哈和陀亚肯定就是这个陀户：《洞悉圣经》说“似乎是”。
+  reason: 《洞悉圣经》“陀户”；撒上1:1。
+  summary: 撒母耳的利未人先祖，苏弗的儿子、以利户的父亲。《洞悉圣经》认为历代志称他为拿哈和陀亚。
+  checked_on: '2026-11-27'
+  status: pending

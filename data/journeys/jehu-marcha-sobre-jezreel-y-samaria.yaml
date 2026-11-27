@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 905 a.e.c.
+  zh:
+    text: '约公元前905年'
 companions: []
 summary: Ungido en Ramot-Galaad, Jehú corre a Jezreel y mata a Jehoram, a Jezabel y a la casa de Acab. Camino de Samaria mata
   a los hermanos de Ocozías y recoge a Jehonadab; allí extermina a los adoradores de Baal.
@@ -37,6 +39,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 905 a.e.c.
+    zh:
+      text: '约公元前905年'
   note: Un hijo de los profetas enviado por Eliseo lo unge en un cuarto apartado.
   reason: '2Re 9:1-14: lo ungen rey en Ramot-Galaad y los jefes lo aclaman. Suceso jehu-es-ungido-rey-en-ramot-galaad, c.
     905.'
@@ -46,6 +50,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '以利沙派来的一个先知门徒在内室里膏了他。'
+    reason: '王下9:1-14：他在拉末·基列受膏为王，众军长拥戴他。“耶户在拉末·基列受膏为王”事件，约905年。'
 - order: 2
   place: jezreel
   reference: 2Re 9:16-10:11
@@ -57,6 +64,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 905 a.e.c.
+    zh:
+      text: '约公元前905年'
   note: Su oficial Bidcar va con él en el carro (2Re 9:25). Allí le llevan en cestas las cabezas de setenta hijos de Acab (2Re 10:7).
   reason: '2Re 9:16-37 y 10:1-11: en Jezreel mata a Jehoram y a Jezabel y acaba con la casa de Acab. Sucesos jehu-mata-a-jehoram-en-el-terreno-de-nabot
     y muerte-de-jezabel.'
@@ -67,6 +76,9 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '他的军官辟甲和他同乘一辆车（王下9:25）。他们把亚哈七十个儿子的首级装在筐里送到他那里（王下10:7）。'
+    reason: '王下9:16-37和10:1-11：在耶斯列，他杀了约兰和耶洗别，除灭了亚哈家。“耶户在拿伯的田里杀了约兰”和“耶洗别之死”事件。'
 - order: 3
   place: casa-para-atar-de-los-pastores
   reference: 2Re 10:12-14
@@ -78,6 +90,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 905 a.e.c.
+    zh:
+      text: '约公元前905年'
   note: Mata junto a su cisterna a 42 hermanos de Ocozías.
   reason: '2Re 10:12-14: el lugar está en el camino a Samaria. Suceso jehu-mata-a-los-hermanos-de-ocozias.'
   sources:
@@ -86,6 +100,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在井边杀了42个亚哈谢的兄弟。'
+    reason: '王下10:12-14：这个地方在去撒玛利亚的路上。“耶户杀了亚哈谢的兄弟们”事件。'
 - order: 4
   place: samaria
   reference: 2Re 10:15-28
@@ -97,6 +114,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 905 a.e.c.
+    zh:
+      text: '约公元前905年'
   note: Jehonadab hijo de Recab sube a su carro al salir de la casa para atar (2Re 10:15, 16).
   reason: '2Re 10:17-28: llega a Samaria, acaba con lo que quedaba de Acab y con los adoradores de Baal. Sucesos jehonadab-se-une-a-jehu
     y jehu-acaba-con-los-adoradores-de-baal.'
@@ -107,3 +126,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '利甲的儿子约拿达在离开牧人剪羊毛之处时上了他的车（王下10:15、16）。'
+    reason: '王下10:17-28：他到了撒玛利亚，除灭了亚哈剩下的人和巴力的敬拜者。“约拿达加入耶户”和“耶户除灭巴力的敬拜者”事件。'
+zh:
+  name: '耶户进军耶斯列和撒玛利亚'
+  summary: '耶户在拉末·基列受膏，就赶往耶斯列，杀了约兰、耶洗别和亚哈家的人。在去撒玛利亚的路上，他杀了亚哈谢的兄弟们，又接上约拿达；到了那里，他灭绝了巴力的敬拜者。'
+  reason: '王下9章和10章按这个次序记述了这次进军。他所有的事件都定在约公元前905年（研究3；附表A6-A）。'
+  checked_on: '2026-11-27'
+  status: pending

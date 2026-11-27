@@ -3,9 +3,14 @@ id: tesalonica
 name: Tesalónica
 names:
 - name: Tesalónica
+  zh:
+    name: '帖撒罗尼迦'
 - name: Salónica (Thessaloníki)
   modern: true
   note: Nombre actual de la ciudad.
+  zh:
+    name: '塞萨洛尼基（Thessaloníki）'
+    note: '该城市如今的名字。'
 type: city
 lat: 40.63777
 lon: 22.94577
@@ -31,8 +36,20 @@ links:
 - title: 'Perspicacia: «Tesalónica»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tesal%C3%B3nica/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“帖撒罗尼迦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%96%E6%92%92%E7%BD%97%E5%B0%BC%E8%BF%A6/'
 - title: Hechos 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/17/
   type: bible
+  zh:
+    title: '使徒行传 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/17/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '帖撒罗尼迦'
+  summary: '马其顿的主要港口；保罗约在50年建立会众，后因暴徒被迫连夜离开。'
+  reason: '《洞悉圣经》“帖撒罗尼迦”描述此地；见徒17:1-9。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

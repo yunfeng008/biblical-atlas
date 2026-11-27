@@ -3,9 +3,14 @@ id: monte-tabor
 name: Monte Tabor
 names:
 - name: Tabor
+  zh:
+    name: 他泊
 - name: Jebel et-Tur (Har Tavor)
   modern: true
   note: Nombre actual del monte en árabe y en hebreo, según Perspicacia «Tabor».
+  zh:
+    name: 杰贝勒·图尔（哈·他泊）
+    note: 按《洞悉圣经》“他泊”，这座山今天在阿拉伯语和希伯来语里的名字。
 type: mountain
 lat: 32.68625
 lon: 35.392917
@@ -27,8 +32,20 @@ links:
 - title: 'Perspicacia: «Tabor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tabor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“他泊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E6%B3%8A/
 - title: Salmo 89 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/89/
   type: bible
+  zh:
+    title: 诗篇 89（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/89/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 他泊山
+  reason: 《洞悉圣经》“他泊”第1条第1至3段；士4:6-16；诗89:12。OpenBible：只取这个点。
+  summary: 以萨迦北界一座562米高的孤山，耸立在耶斯列谷上，在拿撒勒约8公里外。巴拉从那里下去攻打西西拉；诗篇89篇把它跟黑门山一起提到。
+  checked_on: '2026-11-25'
+  status: pending

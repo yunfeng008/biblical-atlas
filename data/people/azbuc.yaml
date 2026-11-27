@@ -3,8 +3,13 @@ id: azbuc
 name: Azbuc
 names:
 - name: Azbuc
+  zh:
+    name: 押卜
 - name: Azbuq
   note: Grafía de Perspicacia.
+  zh:
+    name: 押卜
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200000490'
 summary: Padre de Nehemías, el príncipe de medio distrito de Bet-Zur que reparó la muralla de Jerusalén cuando gobernaba el
   otro Nehemías.
@@ -16,5 +21,15 @@ links:
 - title: 'Perspicacia: «Azbuq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azbuq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“押卜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E5%8D%9C/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 押卜
+  reason: 《洞悉圣经》“押卜”；尼3:16。
+  summary: 尼希米的父亲；这位尼希米是伯夙半区的首领，在另一位尼希米执政时修补耶路撒冷的城墙。
+  checked_on: '2026-11-27'
+  status: pending

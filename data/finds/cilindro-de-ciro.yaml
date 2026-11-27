@@ -28,8 +28,22 @@ links:
 - title: 'Perspicacia: «Arqueología»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arqueolog%C3%ADa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“考古学”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%83%E5%8F%A4%E5%AD%A6/'
 - title: 'Perspicacia: «Ciro»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ciro/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“居鲁士”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B1%85%E9%B2%81%E5%A3%AB/'
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  name: '居鲁士圆柱'
+  summary: '1879年在巴比伦马尔杜克神庙的原址发现的一根泥圆柱。上面记载了居鲁士怎样夺取这座城，以及他把被掳的民族送回故土的惯例。'
+  reason: '《洞悉圣经》“考古学”（发现地点）和“居鲁士”；2008年《守望台》给出1879年这个年份；研究9（第14、15段）把它定在不列颠博物馆。'
+  note: '关于犹太人的诏令不在圆柱上，在拉1:1-4。圆柱把胜利归于马尔杜克。'
+  checked_on: '2026-11-27'
+  status: pending

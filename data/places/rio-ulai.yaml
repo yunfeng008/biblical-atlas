@@ -3,8 +3,13 @@ id: rio-ulai
 name: Río Ulái
 names:
 - name: Ulai
+  zh:
+    name: '乌莱'
 - name: Ulái
   note: Grafía de la TNM en Da 8:2, 16; Perspicacia escribe Ulai.
+  zh:
+    name: '乌莱'
+    note: '《新世界译本》在但以理书8:2,16的拼写；《洞悉圣经》写作乌莱。'
 type: river
 lat: null
 lon: null
@@ -25,6 +30,9 @@ candidates:
   reason: 'Perspicacia: una de las dos propuestas. Punto representativo del río en OpenBible.'
   coord_source: openbible:a7a7549
   coord_url: https://www.openbible.info/geo/ancient/a7a7549/ulai
+  zh:
+    name: '克尔哈河（卡尔黑河）'
+    reason: '《洞悉圣经》：两种说法之一。OpenBible中代表该河的点。'
 - name: Canal al norte o noreste de Susa
   geometry:
     type: point
@@ -38,6 +46,9 @@ candidates:
   reason: 'Perspicacia: la otra propuesta, un canal artificial entre el Kerja y otro río. Coordenada de OpenBible.'
   coord_source: openbible:a7a7549
   coord_url: https://www.openbible.info/geo/ancient/a7a7549/ulai
+  zh:
+    name: '书珊以北或东北的运河'
+    reason: '《洞悉圣经》：另一种说法，即克尔哈河与另一条河之间的人工运河。OpenBible坐标。'
 summary: Corriente de agua que pasaba por Susa o cerca de ella. Junto a ella vio Daniel el carnero y el macho cabrío, quizá
   solo en visión.
 reason: 'Perspicacia «Ulai» (Da 8:1-3, 16): las propuestas son el río Kerja o un canal al norte o noreste de Susa; los cursos
@@ -50,9 +61,20 @@ links:
 - title: 'Perspicacia: «Ulai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ulai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“乌莱”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%8E%B1/'
 history:
 - date: '2026-10-14'
   change: El nombre sigue la grafía de la TNM (Da 8:2, 16), con tilde; Ulai, la de Perspicacia, queda en names.
   source: daniel-8
+  zh:
+    change: '该名称沿用《新世界译本》（但8:2、16）的拼写，带重音符；《洞悉圣经》的“乌莱”拼法保留在名称中。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '乌莱河'
+  summary: '一条流经书珊或书珊附近的水道。但以理在河边看见公绵羊和公山羊，可能仅在异象中。'
+  reason: '《洞悉圣经》“乌莱”（但8:1-3、16）：各种说法认为是克尔哈河或书珊以北或东北的一条运河；河道已经改变，难以确定。'
+  checked_on: '2026-11-27'
+  status: pending

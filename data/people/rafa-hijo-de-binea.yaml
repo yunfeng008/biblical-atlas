@@ -3,10 +3,18 @@ id: rafa-hijo-de-binea
 name: Rafá
 names:
 - name: Rafá
+  zh:
+    name: '拉法'
 - name: Rafah
   note: Otra grafía, según la nota de 1Cr 8:37; es el título de su artículo en Perspicacia.
+  zh:
+    name: '拉法'
+    note: '另一种写法，见代上8:37的注释；这是《洞悉圣经》中他条目的标题。'
 - name: Refayá
   note: Así lo llama 1Cr 9:43; Perspicacia «Refayá», núm. 2, lo identifica con Rafá.
+  zh:
+    name: '利法雅'
+    note: '代上9:43这样称呼他；《洞悉圣经》“利法雅”第2条认为他就是拉法。'
 perspicacia: '1200003649'
 disambiguation: Rafá hijo de Bineá, de la casa de Saúl; no Rafá, el quinto hijo de Benjamín.
 distinct_from:
@@ -26,6 +34,9 @@ links:
 - title: 'Perspicacia: «Rafah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rafah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉法”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E6%B3%95%E9%9B%85/'
 relations:
 - type: kin
   person: binea
@@ -38,5 +49,14 @@ relations:
   reason: '1Cr 8:37: Rafá era hijo de Bineá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上8:37：拉法是比尼亚的儿子。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '拉法'
+  disambiguation: '扫罗家族的比尼亚的儿子拉法；不是便雅悯的第五个儿子拉法。'
+  summary: '扫罗世系的便雅悯人，比尼亚的儿子。代上9:43称他为利法雅。'
+  reason: '《洞悉圣经》“拉法”；代上8:33-37。'
+  checked_on: '2026-11-27'
+  status: pending

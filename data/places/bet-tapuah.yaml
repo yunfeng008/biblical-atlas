@@ -3,9 +3,14 @@ id: bet-tapuah
 name: Bet-Tapúah
 names:
 - name: Bet-Tapúah
+  zh:
+    name: '伯他普亚'
 - name: Taffuh
   modern: true
   note: Pueblo actual con el que Perspicacia identifica la ciudad, unos 6 km al oestenoroeste de Hebrón.
+  zh:
+    name: '塔富'
+    note: '《洞悉圣经》认定该城的现今村庄，在希伯仑西北西约6公里。'
 type: city
 lat: 31.53856
 lon: 35.04622
@@ -23,5 +28,14 @@ links:
 - title: 'Perspicacia: «Bet-tapúah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-tap%C3%BAah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯他普亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E4%BB%96%E6%99%AE%E4%BA%9A/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伯他普亚'
+  summary: '犹大山地的城市，在现今塔富，希伯仑西北西约6公里。名称可能来自该地区的苹果树或一位名叫他普亚的犹大人。'
+  reason: '《洞悉圣经》“伯他普亚”；书15:53；代上2:43。OpenBible：仅取这些点。'
+  checked_on: '2026-11-25'
+  status: pending

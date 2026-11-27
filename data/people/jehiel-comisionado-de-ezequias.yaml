@@ -3,6 +3,8 @@ id: jehiel-comisionado-de-ezequias
 name: Jehiel
 names:
 - name: Jehiel
+  zh:
+    name: 耶歇
 perspicacia: 1200002366#6
 disambiguation: Comisionado de Ezequías (2Cr 31:13). Perspicacia «Jehiel», núm. 6, ve posible que sea el descendiente de Hemán
   del núm. 5; no es ninguno de los demás Jehiel.
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Jehiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶希伊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%B8%8C%E4%BC%8A/
 relations:
 - inferred: false
   type: accompanies
@@ -36,6 +41,8 @@ relations:
   reason: '2Cr 31:13: uno de los diez levitas que ayudaban a Conanías con las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:13：他是奉王命帮助哥南雅管理捐献的十位利未人之一。
 - inferred: false
   type: accompanies
   person: simei-hermano-de-conanias
@@ -45,6 +52,8 @@ relations:
   reason: '2Cr 31:12, 13: ayudante de Simeí, el segundo encargado de las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:12、13：他是捐献事务第二位负责人示米的助手，奉王命任职。
 - inferred: true
   type: same_as
   person: jehiel-levita-de-ezequias
@@ -56,5 +65,15 @@ relations:
     (núm. 6); en el núm. 6 dice «quizás».
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶歇”在第5条认为，希幔的后裔很可能就是代下31:13的委任人员（第6条）；第6条说“也许”。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶歇
+  disambiguation: 希西家的委任人员（代下31:13）。《洞悉圣经》“耶歇”第6条认为，他可能是第5条那位希幔的后裔；他不是其他任何一位耶歇。
+  summary: 利未人，希西家王任命的十个人之一，他们帮助哥南雅和他的兄弟示米，管理百姓带到圣殿的东西。
+  reason: 《洞悉圣经》“耶歇”第6条；代下31:12、13。
+  checked_on: '2026-11-27'
+  status: pending

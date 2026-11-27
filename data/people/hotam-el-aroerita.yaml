@@ -3,6 +3,8 @@ id: hotam-el-aroerita
 name: Hotam
 names:
 - name: Hotam
+  zh:
+    name: 何坦
 perspicacia: 1200002092#2
 disambiguation: Hotam el aroerita, padre de Sama y Jeiel (1Cr 11:44); no el aserita hijo de Héber.
 distinct_from:
@@ -18,9 +20,23 @@ links:
 - title: 'Perspicacia: «Hotam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hotam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何坦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E5%9D%A6/
 - title: 'Perspicacia: «Aroerita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aroerita/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚罗珥人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%BD%97%E7%8F%A5%E4%BA%BA/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚罗珥人何坦，沙玛和耶利的父亲（代上11:44）；不是亚设人、希伯的儿子何坦。
+  name: 何坦
+  reason: 《洞悉圣经》“何坦”第2条和“亚罗珥人”；代上11:44。
+  summary: 亚罗珥人，是沙玛和耶利两位大卫勇士的父亲。《洞悉圣经》认为他的亚罗珥也许是犹大的亚罗珥。
+  checked_on: '2026-11-27'
+  status: pending

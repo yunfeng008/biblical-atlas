@@ -3,6 +3,8 @@ id: meraya
 name: Meraya
 names:
 - name: Meraya
+  zh:
+    name: 米拉雅
 perspicacia: '1200002988'
 summary: Sacerdote que, en días del sumo sacerdote Joiaquim, encabezaba la casa paterna de Seraya tras el regreso de Babilonia.
 reason: Perspicacia «Meraya»; Ne 12:12.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Meraya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meraya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米拉雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%8B%89%E9%9B%85/
 relations:
 - type: kin
   person: seraya-sacerdote-repatriado
@@ -24,6 +29,8 @@ relations:
     Seraya del regreso.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12：西莱雅家是米拉雅；《洞悉圣经》“西莱雅”第9条说，米拉雅代表归回时的西莱雅家族。
 - type: holds_office
   office: priest
   inferred: false
@@ -32,5 +39,14 @@ relations:
   reason: 'Ne 12:12: los jefes de las casas paternas de días de Joiaquim eran sacerdotes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12：约雅金时代各父家的首领都是祭司。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 米拉雅
+  reason: 《洞悉圣经》“米拉雅”；尼12:12。
+  summary: 祭司，在约雅金大祭司时代，在归回巴比伦之后主持西莱雅的父家。
+  checked_on: '2026-11-27'
+  status: pending

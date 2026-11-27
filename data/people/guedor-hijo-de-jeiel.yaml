@@ -3,6 +3,8 @@ id: guedor-hijo-de-jeiel
 name: Guedor
 names:
 - name: Guedor
+  zh:
+    name: 基多
 perspicacia: 1200001639#1
 disambiguation: Guedor hijo de Jeiel; no los Guedor de Judá ni las ciudades de ese nombre.
 summary: Benjamita de Gabaón, hijo de Jeiel y tío abuelo del rey Saúl.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Guedor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guedor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基突”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%AA%81/
 relations:
 - type: kin
   person: jeiel-de-gabaon
@@ -26,8 +31,18 @@ relations:
   reason: 1Cr 8:30, 31 lo cuenta entre los hijos de Jeiel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:30、31把他算在耶利的儿子当中。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - guedor-hijo-de-jered
 - guedor-hijo-de-penuel
+
+zh:
+  disambiguation: 耶利的儿子基多；不是犹大的基多，也不是同名的城市。
+  name: 基多
+  reason: 《洞悉圣经》“基突”第1条；代上8:29-31。
+  summary: 基遍的便雅悯人，耶利的儿子，是扫罗王的叔祖父。
+  checked_on: '2026-11-27'
+  status: pending

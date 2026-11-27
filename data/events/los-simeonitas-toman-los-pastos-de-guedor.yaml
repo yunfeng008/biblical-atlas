@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 746 y 716 a.e.c. (tiempo narrativo: en los días de Ezequías)'
+  zh:
+    text: '公元前746–716年之间（叙事时间：在希西家的日子）'
 narrative_order:
   series: 1-cronicas-genealogias
   order: 4034
@@ -58,5 +60,15 @@ links:
 - title: 1 Crónicas 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/4/
   type: bible
+  zh:
+    title: '历代志上 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/4/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '西缅人夺取基多的牧场'
+  summary: '在希西家的日子，西缅的十三个首领带着众多家族寻找牧场。在谷东边、基多附近，他们找到美好安静的土地，杀了含族人和米乌尼人，住在那里。'
+  reason: '代上4:41把它定在希西家的日子，希西家按附录A6-B表作王公元前746至716年。《洞悉圣经》“米所巴”和“米乌尼人”把它定在他的统治期间。'
+  checked_on: '2026-11-25'
+  status: pending

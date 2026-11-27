@@ -3,6 +3,8 @@ id: tahan-hijo-de-telah
 name: Tahán
 names:
 - name: Tahán
+  zh:
+    name: 他罕
 perspicacia: null
 summary: Efraimita, hijo de Télah y padre de Ladán, en la línea que lleva a Josué. Perspicacia no sabe si es el Tahán de los
   tahanitas.
@@ -21,5 +23,14 @@ relations:
   reason: '1Cr 7:25: Tahán era hijo de Télah.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:25：他罕是提拉的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 他罕
+  reason: 代上7:25、26。《洞悉圣经》没有给他单独的条目：“他罕、他罕人”怀疑他是不是他罕家族的创始人。
+  summary: 以法莲人，提拉的儿子、拉但的父亲，属通往约书亚的一系。《洞悉圣经》不知道他是不是他罕人所说的那个他罕。
+  checked_on: '2026-11-27'
+  status: pending

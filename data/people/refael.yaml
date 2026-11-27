@@ -3,6 +3,8 @@ id: refael
 name: Refael
 names:
 - name: Refael
+  zh:
+    name: '利法益'
 perspicacia: '1200003692'
 summary: Levita, nieto de Obed-Edom por su primogénito Semaya. Con sus hermanos guardaba los almacenes al sur del santuario.
 reason: Perspicacia «Refael»; 1Cr 26:7.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Refael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Refael/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利法益”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%B3%95%E7%9B%8A/'
 relations:
 - type: kin
   person: semaya-hijo-de-obed-edom
@@ -24,5 +29,13 @@ relations:
   reason: 1Cr 26:7 lo cuenta entre los hijos de Semaya.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上26:7把他列在示玛雅的儿子中。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '利法益'
+  summary: '利未人，俄别以东的长子示玛雅之孙。他与弟兄们看守圣所南边的库房。'
+  reason: '《洞悉圣经》“利法益”；代上26:7。'
+  checked_on: '2026-11-27'
+  status: pending

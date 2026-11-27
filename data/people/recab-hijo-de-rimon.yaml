@@ -3,6 +3,8 @@ id: recab-hijo-de-rimon
 name: Recab
 names:
 - name: Recab
+  zh:
+    name: '利甲'
 perspicacia: 1200003662#1
 disambiguation: El asesino de Is-Bóset; no Recab, el quenita antepasado de los recabitas.
 summary: Benjamita, hijo de Rimón de Beerot y jefe de una banda de saqueadores de Is-Bóset. Lo asesinó con su hermano Baaná,
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Recab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Recab/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利甲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E7%94%B2/'
 - title: 2 Samuel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/4/
   type: bible
+  zh:
+    title: '撒母耳记下 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/撒母耳记下/4/'
 relations:
 - type: kin
   person: rimon-de-beerot
@@ -29,6 +37,8 @@ relations:
   reason: '2Sa 4:2, 5: hijo de Rimón el beerotita.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '撒下4:2、5：比录人临门的儿子。'
 - type: tie
   person: is-boset
   word: master
@@ -39,6 +49,8 @@ relations:
   reason: '2Sa 4:2: mandaba una de las bandas de saqueadores del hijo de Saúl.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '撒下4:2：他统领扫罗儿子的一帮劫匪。'
 - type: died_in
   place: hebron
   inferred: false
@@ -48,8 +60,17 @@ relations:
   reason: '2Sa 4:12: los hombres de David lo matan y lo cuelgan junto al estanque de Hebrón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '撒下4:12：大卫的人杀了他，把他挂在希伯仑池旁。'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - recab-padre-de-jehonadab
 - recab-padre-de-malkiya
+zh:
+  name: '利甲'
+  disambiguation: '杀害伊施波设的人；不是基尼人利甲，即利甲人的祖先。'
+  summary: '便雅悯人，比录人临门的儿子，伊施波设手下的一帮劫匪的首领。他与兄弟巴拿一起杀了伊施波设，大卫因他们杀了义人而下令处死他们。'
+  reason: '《洞悉圣经》“利甲”第1号；撒下4:2-12。'
+  checked_on: '2026-11-27'
+  status: pending

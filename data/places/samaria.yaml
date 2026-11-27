@@ -3,19 +3,33 @@ id: samaria
 name: Samaria
 names:
 - name: Samaria
+  zh:
+    name: '撒马利亚'
 - name: Sebaste
   note: Nombre griego que le dio Herodes el Grande en honor de Augusto.
+  zh:
+    name: '西巴斯底'
+    note: '希律大帝为尊崇奥古斯都给它起的希腊语名字。'
 - name: Montaña de Samaria
   note: Así llama Amós al monte de la ciudad (Am 4:1; 6:1). Monte y ciudad llevaban el nombre de Sémer, su dueño antes de
     Omrí (Perspicacia «Samaria», núm. 1).
+  zh:
+    name: '撒马利亚山'
+    note: '阿摩司这样称呼这座城所在的山（摩4:1；6:1）。山和城都以示剑的名字命名，他是暗利之前这座山的主人（《洞悉圣经》“撒马利亚”第1条）。'
 - name: Someron
   modern: true
   note: Ruinas con las que Perspicacia identifica la ciudad, junto al pueblo árabe de Sabastiya.
+  zh:
+    name: '索默伦'
+    note: '《洞悉圣经》认为这座城就在这些废墟里，在阿拉伯村庄萨巴斯提亚旁边。'
 parts:
 - name: Ofel
   near: true
   note: Colina alta o lugar fortificado junto a Samaria, adonde Guehazí llevó lo que obtuvo de Naamán (2Re 5:24; Perspicacia
     «Ofel», párr. 4).
+  zh:
+    name: '俄斐勒'
+    note: '撒马利亚附近高耸的山丘或设防的地方，基哈西把从乃缦那里得来的东西带到那里（王下5:24；《洞悉圣经》“俄斐勒”第4段）。'
 type: city
 lat: 32.276111
 lon: 35.195
@@ -73,8 +87,20 @@ links:
 - title: 'Perspicacia: «Samaria»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samaria/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒马利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E9%A9%AC%E5%88%A9%E4%BA%9A/'
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: '列王纪上 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '撒马利亚'
+  summary: '暗利在从示剑买来的山上建立的城市。它是十个支派王国的首都二百多年，直到公元前740年被亚述攻取。'
+  reason: '《洞悉圣经》“撒马利亚”第1条第1、2、4段，认定它在萨巴斯提亚旁边、示剑西北11公里；王上16:24。OpenBible：只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

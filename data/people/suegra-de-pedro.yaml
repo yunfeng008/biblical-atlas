@@ -4,6 +4,9 @@ name: Suegra de Pedro
 names:
 - name: suegra de Pedro
   note: La Biblia no da su nombre.
+  zh:
+    name: '彼得的岳母'
+    note: '圣经没有提到她的名字。'
 disambiguation: 'Sin nombre en la Biblia: la suegra de Simón Pedro (Mr 1:30).'
 date:
   from: 30
@@ -14,6 +17,9 @@ date:
   chronology: tnm
   text: 30 e.c.
   note: El estudio 3 pone su curación en 30, al principio del ministerio en Galilea.
+  zh:
+    text: '公元30年'
+    note: '研究3把她得医治放在30年，加利利传道之初。'
 summary: Madre de la esposa de Pedro. Vivía en la casa que Pedro compartía con Andrés en Capernaúm; Jesús la curó
   de una fiebre alta y ella se puso a servirles.
 reason: Perspicacia «Pedro» (párr. 4) y el recuadro sobre Pedro del capítulo 4 de «Testimonio completo»; Mr 1:29-31.
@@ -35,13 +41,28 @@ relations:
   reason: 'Mr 1:21, 29: la casa de Simón y Andrés estaba en Capernaúm.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '可1:21、29：西门和安得烈的家在迦百农。'
 links:
 - title: 'Perspicacia: «Pedro»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pedro/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“彼得”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BD%BC%E5%BE%97/'
 - title: Marcos 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/marcos/1/
   type: bible
+  zh:
+    title: '马可福音 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%8F%AF%E7%A6%8F%E9%9F%B3/1/'
 perspicacia: null
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '彼得的岳母'
+  disambiguation: '没有在圣经里留下名字：西门彼得的岳母（可1:30）。'
+  summary: '彼得妻子的母亲。她住在彼得和安得烈在迦百农合住的房子里；耶稣治好了她的高烧，她就起来服侍他们。'
+  reason: '《洞悉圣经》“彼得”（第4段）和《作彻底的见证》第4章关于彼得的专框；可1:29–31。'
+  checked_on: '2026-11-25'
+  status: pending

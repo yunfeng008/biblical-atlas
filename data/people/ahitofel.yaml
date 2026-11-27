@@ -3,6 +3,8 @@ id: ahitofel
 name: Ahitofel
 names:
 - name: Ahitofel
+  zh:
+    name: 亚希多弗
 perspicacia: '1200000169'
 summary: Consejero de David, de Guiló, en las montañas de Judá; su consejo se tenía por palabra de Dios. Traicionó al rey
   y se unió a la rebelión de Absalón; al ver que fracasaba, se suicidó.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Ahitofel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahitofel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希多弗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E5%A4%9A%E5%BC%97/
 - title: Salmo 55 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/55/
   type: bible
+  zh:
+    title: 诗篇 55（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/55/
 relations:
 - type: lived_in
   place: guilo
@@ -36,6 +44,8 @@ relations:
   inferred: false
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下15:12：基罗人亚希多弗在基罗，就是他的城市。
 - type: died_in
   place: guilo
   inferred: false
@@ -45,5 +55,14 @@ relations:
   reason: '2Sa 17:23: se ahorca en su casa, en su ciudad, que 15:12 llama Guiló, y lo entierran en la tumba de sus antepasados.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下17:23：他在自己的城里、自己的家中上吊自杀，葬在祖先的坟墓里；15:12称那城为基罗。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚希多弗
+  reason: 《洞悉圣经》“亚希多弗”；撒下15:12、31和17:23。《洞悉圣经》认为诗55:12-14暗指他的背叛，虽然诗篇没有提到他的名字。
+  summary: 大卫的谋士，犹大山地的基罗人；他的谋略被看作上帝的话。他背叛王，加入押沙龙的反叛；见大事不成，就自杀了。
+  checked_on: '2026-11-27'
+  status: pending

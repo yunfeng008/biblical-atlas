@@ -3,6 +3,8 @@ id: jatniel
 name: Jatniel
 names:
 - name: Jatniel
+  zh:
+    name: 雅提聂
 perspicacia: '1200002342'
 summary: Cuarto hijo del coreíta Meselemías. Fue portero de la casa de Jehová.
 reason: Perspicacia «Jatniel»; 1Cr 26:2.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jatniel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jatniel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅提聂”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%8F%90%E8%81%82/
 relations:
 - type: kin
   person: meselemias
@@ -24,5 +29,14 @@ relations:
   reason: 1Cr 26:2, 3 lo nombra el cuarto de los hijos de Meselemías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:2、3说他是米施利米雅众子中的第四个。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅提聂
+  reason: 《洞悉圣经》“雅提聂”；代上26:2。
+  summary: 可拉人米施利米雅的第四个儿子。他是耶和华殿的守门人。
+  checked_on: '2026-11-27'
+  status: pending

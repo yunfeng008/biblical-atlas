@@ -52,7 +52,7 @@ function pasajes(lib, cap) {
     if (!aqui) continue;
     if (versoInicial(s.p.referencia, lib, cap) === 0 && BE.citas(s.p.referencia).some((c) => c.cap < cap && c.capFin >= cap + 1)) continue;   // un tramo que cruza el capítulo entero no es un pasaje de este
     if (s.lugar.area) { out.push(pasajeArea(s, aqui, lib, cap)); continue; }
-    out.push({ sel: `parada:${s.key}`, ref: aqui, verso: versoInicial(s.p.referencia, lib, cap), titulo: `${BE.nombreDueno(s.viaje, true)} en ${s.lugar.nombre}`, resumen: s.p.resumen || s.p.nota || '', lugares: [s.lugar.id], personas: [BE.duenoViaje(s.viaje), ...BE.acompanantes(s.viaje, s.p.orden)].filter((x) => x && BE.PERS[x]), fecha: s.p.fecha, narrativa: s.narrativa, orden: s.g + 0.5 });
+    out.push({ sel: `parada:${s.key}`, ref: aqui, verso: versoInicial(s.p.referencia, lib, cap), titulo: BE.t('{dueno} en {lugar}', { dueno: BE.nombreDueno(s.viaje, true), lugar: s.lugar.nombre }), resumen: s.p.resumen || s.p.nota || '', lugares: [s.lugar.id], personas: [BE.duenoViaje(s.viaje), ...BE.acompanantes(s.viaje, s.p.orden)].filter((x) => x && BE.PERS[x]), fecha: s.p.fecha, narrativa: s.narrativa, orden: s.g + 0.5 });
   }
   // Las demás paradas las cuentan sus sucesos; un área desconocida no tiene suceso, así que va como pasaje propio.
   for (const v of BE.D.viajes) {
@@ -69,10 +69,15 @@ function pasajes(lib, cap) {
     antes que lo demás de su versículo y el destino, después. */
 function pasajeArea(s, aqui, lib, cap) {
   const llega = s.vecina && s.i < s.vecina.i;
-  // «de el campamento» y «a el campamento» se contraen, como en el habla.
-  const prep = (llega ? 'de ' : 'a ') + s.lugar.nombre;
-  const titulo = prep.replace(/^de el /, 'del ').replace(/^a el /, 'al ');
-  return { sel: `parada:${s.key}`, ref: aqui, verso: versoInicial(s.p.referencia, lib, cap), titulo: `${BE.nombreDueno(s.viaje, true)}: ${titulo}, la fuente no dice dónde`,
+  let prep;
+  if (BE.idioma?.current === 'zh') prep = BE.t(llega ? 'de {lugar}' : 'a {lugar}', { lugar: s.lugar.nombre });
+  else {
+    // «de el campamento» y «a el campamento» se contraen, como en el habla.
+    prep = (llega ? 'de ' : 'a ') + s.lugar.nombre;
+    prep = prep.replace(/^de el /, 'del ').replace(/^a el /, 'al ');
+  }
+  const titulo = BE.t('{dueno}: {prep}, la fuente no dice dónde', { dueno: BE.nombreDueno(s.viaje, true), prep });
+  return { sel: `parada:${s.key}`, ref: aqui, verso: versoInicial(s.p.referencia, lib, cap), titulo,
     vecina: s.vecina?.lugar.id, resumen: s.p.nota || '', lugares: [], personas: [BE.duenoViaje(s.viaje)].filter((x) => BE.PERS[x]), fecha: s.p.fecha, narrativa: true, orden: llega ? -1e9 : 1e9 };
 }
 
@@ -88,7 +93,7 @@ function marcasMapa(ps) {
     el.type = 'button';
     el.className = `marca-num${is.includes(L.pas) ? ' marca-num--activa' : ''}${is.every((i) => i < L.pas) ? ' marca-num--vista' : ''}`;
     el.textContent = is.map((i) => i + 1).join('·');
-    el.setAttribute('aria-label', `Pasaje ${is.map((i) => i + 1).join(' y ')}: ${BE.L[l].nombre}`);
+    el.setAttribute('aria-label', BE.t('Pasaje {numeros}: {lugar}', { numeros: is.map((i) => i + 1).join(BE.idioma?.current === 'zh' ? '、' : ' y '), lugar: BE.L[l].nombre }));
     el.addEventListener('click', (ev) => { ev.stopPropagation(); abrirPasaje(is[0]); });
     L.marcas.push(new ML.Marker({ element: el, anchor: 'bottom', offset: [0, -14] }).setLngLat([BE.L[l].lon, BE.L[l].lat]).addTo(map));
   }
@@ -114,34 +119,34 @@ function pintar() {
   const conFoco = document.activeElement?.matches?.('#vista-lectura .lectura-titulo');
   v.hidden = false;
   v.innerHTML = `<header class="vista-cab lectura-cab">
-      <div><div class="be-card__eyebrow">Modo lectura</div>
-      <label class="lectura-libro"><span class="sr-only">Libro</span><select data-lectura-libro>${(BE.LIBROS || []).filter((l) => l.slug).map((l) => `<option value="${esc(l.slug)}"${l.num === lib.num ? ' selected' : ''}>${esc(l.nombre)}</option>`).join('')}</select></label>
+      <div><div class="be-card__eyebrow">${BE.t('Modo lectura')}</div>
+      <label class="lectura-libro"><span class="sr-only">${BE.t('Libro')}</span><select data-lectura-libro>${(BE.LIBROS || []).filter((l) => l.slug).map((l) => `<option value="${esc(l.slug)}"${l.num === lib.num ? ' selected' : ''}>${esc(l.nombre)}</option>`).join('')}</select></label>
       <h2 class="lectura-titulo" tabindex="-1">${esc(lib.nombre)} ${cap}</h2></div>
-      ${BE.historia?.pareja() || ''}<button type="button" class="be-btn be-btn--sm be-btn--ghost vista-cerrar" data-lectura-cerrar aria-label="Cerrar el modo lectura">Cerrar <span aria-hidden="true">×</span></button>
+      ${BE.historia?.pareja() || ''}<button type="button" class="be-btn be-btn--sm be-btn--ghost vista-cerrar" data-lectura-cerrar aria-label="${BE.t('Cerrar el modo lectura')}">${BE.t('Cerrar')} <span aria-hidden="true">×</span></button>
     </header>
     <div class="lectura-cuerpo">
-    <nav class="capitulos capitulos--lectura" aria-label="Capítulos de ${esc(lib.nombre)}">${Array.from({ length: lib.capitulos || cap }, (_, i) => i + 1).map((c) => `<button type="button" class="cap${conDatos[c] ? ' cap--datos' : ''}${lds.has(`${lib.num}-${c}`) ? ' cap--leido' : ''}${c === cap ? ' cap--actual' : ''}" data-lectura-cap="${c}"${c === cap ? ' aria-current="page"' : ''} aria-label="Capítulo ${c}${lds.has(`${lib.num}-${c}`) ? ', leído' : ''}">${c}</button>`).join('')}</nav>
-    <a class="be-btn be-btn--primary lectura-wol" href="${BE.urlCapitulo(lib, cap)}" ${EXTERNO} data-lectura-wol>Leer ${esc(lib.nombre)} ${cap} en jw.org <span aria-hidden="true">↗</span></a>
-    <p class="be-muted lectura-nota">El texto y las notas de estudio se leen en jw.org. Aquí van el mapa, la fecha y el orden.</p>
+    <nav class="capitulos capitulos--lectura" aria-label="${BE.t('Capítulos de {libro}', { libro: esc(lib.nombre) })}">${Array.from({ length: lib.capitulos || cap }, (_, i) => i + 1).map((c) => `<button type="button" class="cap${conDatos[c] ? ' cap--datos' : ''}${lds.has(`${lib.num}-${c}`) ? ' cap--leido' : ''}${c === cap ? ' cap--actual' : ''}" data-lectura-cap="${c}"${c === cap ? ' aria-current="page"' : ''} aria-label="${BE.t('Capítulo {c}{leido}', { c, leido: lds.has(`${lib.num}-${c}`) ? BE.t(', leído') : '' })}">${c}</button>`).join('')}</nav>
+    <a class="be-btn be-btn--primary lectura-wol" href="${BE.urlCapitulo(lib, cap)}" ${EXTERNO} data-lectura-wol>${BE.t('Leer {libro} {cap} en jw.org', { libro: esc(lib.nombre), cap })} <span aria-hidden="true">↗</span></a>
+    <p class="be-muted lectura-nota">${BE.t('El texto y las notas de estudio se leen en jw.org. Aquí van el mapa, la fecha y el orden.')}</p>
     <div class="lectura-controles">
-      <label class="interruptor"><input type="checkbox" data-lectura-sigue ${L.sigue ? 'checked' : ''}> El mapa sigue la lectura</label>
-      <label class="interruptor"><input type="checkbox" data-lectura-leido ${leido ? 'checked' : ''}> Leído</label>
+      <label class="interruptor"><input type="checkbox" data-lectura-sigue ${L.sigue ? 'checked' : ''}> ${BE.t('El mapa sigue la lectura')}</label>
+      <label class="interruptor"><input type="checkbox" data-lectura-leido ${leido ? 'checked' : ''}> ${BE.t('Leído')}</label>
       ${BE.notes?.pencilForChapter(lib, cap) || ''}
     </div>
-    <div class="lectura-foco"><label class="interruptor"><input type="checkbox" data-lectura-foco ${foco ? 'checked' : ''}> Solo lectura y mapa</label></div>
-    ${foco ? '<p class="be-muted lectura-nota">Los paneles de contexto están ocultos. El mapa conserva los demás lugares y rutas.</p>' : ''}
-    ${ps.length ? `<div class="lectura-fecha be-note${anclada ? '' : ' be-note--uncertain'}">${anclada && ps.some((x) => x.narrativa) ? 'Orden cierto; fechas aproximadas salvo donde la fuente las da.' : anclada ? 'Cada pasaje con su fecha según la fuente.' : 'Orden cierto; sin fecha exacta: tiempo narrativo.'}</div>
-    <div class="lectura-acciones"><button type="button" class="be-btn be-btn--sm" data-lectura-play>${L.play ? 'Pausar' : 'Seguir en el mapa ▶'}</button>
-      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-lectura-paso="-1" ${L.pas <= 0 ? 'disabled' : ''}>‹ Pasaje anterior</button>
-      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-lectura-paso="1" ${L.pas >= ps.length - 1 ? 'disabled' : ''}>Pasaje siguiente ›</button></div>
+    <div class="lectura-foco"><label class="interruptor"><input type="checkbox" data-lectura-foco ${foco ? 'checked' : ''}> ${BE.t('Solo lectura y mapa')}</label></div>
+    ${foco ? `<p class="be-muted lectura-nota">${BE.t('Los paneles de contexto están ocultos. El mapa conserva los demás lugares y rutas.')}</p>` : ''}
+    ${ps.length ? `<div class="lectura-fecha be-note${anclada ? '' : ' be-note--uncertain'}">${anclada && ps.some((x) => x.narrativa) ? BE.t('Orden cierto; fechas aproximadas salvo donde la fuente las da.') : anclada ? BE.t('Cada pasaje con su fecha según la fuente.') : BE.t('Orden cierto; sin fecha exacta: tiempo narrativo.')}</div>
+    <div class="lectura-acciones"><button type="button" class="be-btn be-btn--sm" data-lectura-play>${L.play ? BE.t('Pausar') : BE.t('Seguir en el mapa ▶')}</button>
+      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-lectura-paso="-1" ${L.pas <= 0 ? 'disabled' : ''}>${BE.t('‹ Pasaje anterior')}</button>
+      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-lectura-paso="1" ${L.pas >= ps.length - 1 ? 'disabled' : ''}>${BE.t('Pasaje siguiente ›')}</button></div>
     <ol class="indice-pasajes">${ps.map((x, i) => `<li class="pasaje-item${i === L.pas ? ' pasaje-item--abierto' : ''}${i < L.pas ? ' pasaje-item--visto' : ''}">
-      <button type="button" class="pasaje-boton" data-lectura-pasaje="${i}" aria-expanded="${i === L.pas}"><span class="pasaje-num">${i + 1}</span><span class="pasaje-texto"><span class="pasaje-ref">${esc(x.ref)}</span><span class="pasaje-tit">${esc(x.titulo)}</span></span>${x.narrativa ? '<span class="be-chrono be-chrono--approx">tiempo narrativo</span>' : `<span class="be-chrono be-chrono--tnm">${esc(x.fecha?.texto || fechaCorta(x.fecha))}</span>`}</button>
+      <button type="button" class="pasaje-boton" data-lectura-pasaje="${i}" aria-expanded="${i === L.pas}"><span class="pasaje-num">${i + 1}</span><span class="pasaje-texto"><span class="pasaje-ref">${esc(x.ref)}</span><span class="pasaje-tit">${esc(x.titulo)}</span></span>${x.narrativa ? `<span class="be-chrono be-chrono--approx">${BE.t('tiempo narrativo')}</span>` : `<span class="be-chrono be-chrono--tnm">${esc(x.fecha?.texto || fechaCorta(x.fecha))}</span>`}</button>
       ${i === L.pas ? `<div class="pasaje-detalle">${x.resumen ? `<p>${esc(x.resumen)}</p>` : ''}
-        ${x.lugares.length ? `<div class="fila-chips"><span class="be-muted">Lugares</span>${x.lugares.map((l) => `<button type="button" class="be-chip" data-sel="lugar:${esc(l)}">${esc(BE.L[l].nombre)}</button>`).join('')}</div>` : '<p class="be-muted">Lugar no indicado: el mapa se queda en el último lugar cierto.</p>'}
-        ${x.personas.length ? `<div class="fila-chips"><span class="be-muted">Personas</span>${x.personas.map((pp) => `<button type="button" class="be-chip" data-sel="persona:${esc(pp)}">${esc(BE.PERS[pp].nombre)}</button>`).join('')}</div>` : ''}
+        ${x.lugares.length ? `<div class="fila-chips"><span class="be-muted">${BE.t('Lugares')}</span>${x.lugares.map((l) => `<button type="button" class="be-chip" data-sel="lugar:${esc(l)}">${esc(BE.L[l].nombre)}</button>`).join('')}</div>` : `<p class="be-muted">${BE.t('Lugar no indicado: el mapa se queda en el último lugar cierto.')}</p>`}
+        ${x.personas.length ? `<div class="fila-chips"><span class="be-muted">${BE.t('Personas')}</span>${x.personas.map((pp) => `<button type="button" class="be-chip" data-sel="persona:${esc(pp)}">${esc(BE.PERS[pp].nombre)}</button>`).join('')}</div>` : ''}
         <div class="fila-chips">${BE.chipsCitas(x.ref)}</div></div>` : ''}</li>`).join('')}</ol>`
-    : `<div class="be-card"><div class="be-card__pad"><p><b>Este capítulo no tiene lugares en el mapa todavía.</b></p>${BE.hechosLibroHtml(lib)}</div></div>`}
-    ${sigCap ? `<button type="button" class="siguiente-cap" data-lectura-cap="${sigCap}" data-lectura-terminar><span class="be-caps">Siguiente capítulo</span><span class="siguiente-cap__tit">${esc(lib.nombre)} ${sigCap}</span>${sigLugares.length ? `<span class="siguiente-cap__lug">${esc(sigLugares.slice(0, 6).join(' · '))}</span>` : ''}</button>` : ''}
+    : `<div class="be-card"><div class="be-card__pad"><p><b>${BE.t('Este capítulo no tiene lugares en el mapa todavía.')}</b></p>${BE.hechosLibroHtml(lib)}</div></div>`}
+    ${sigCap ? `<button type="button" class="siguiente-cap" data-lectura-cap="${sigCap}" data-lectura-terminar><span class="be-caps">${BE.t('Siguiente capítulo')}</span><span class="siguiente-cap__tit">${esc(lib.nombre)} ${sigCap}</span>${sigLugares.length ? `<span class="siguiente-cap__lug">${esc(sigLugares.slice(0, 6).join(' · '))}</span>` : ''}</button>` : ''}
     <div class="lectura-extra">${BE.videosPasajeHtml(lib, cap)}</div>
     </div>`;
   marcasMapa(ps);

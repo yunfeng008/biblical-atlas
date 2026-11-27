@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 607 y 606 a.e.c. (año 11 del destierro)'
+  zh:
+    text: '公元前607至606年间（被掳第11年）'
 places:
 - tiro
 people:
@@ -31,12 +33,27 @@ links:
 - title: Ezequiel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/27/
   type: bible
+  zh:
+    title: '以西结书 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/27/'
 - title: 'Perspicacia: «Tiro»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tiro-2/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“泰尔”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%B0%E5%B0%94/'
 history:
 - date: '2026-10-29'
   change: 'Pasa de entre 609 y 607 a entre 607 y 606. Perspicacia y La adoración pura ponían estos mensajes durante el sitio; «Tu palabra es la verdad» (2026) los pone en el año 11 del destierro.'
   source: gwt-ezequiel
+  zh:
+    change: '从公元前609至607年改为公元前607至606年。《洞悉圣经》和《纯粹的崇拜》把这些信息放在围城期间；《你的话就是真理》（2026年）把它们放在被掳第11年。'
 checked_on: '2026-10-29'
 status: verified
+
+zh:
+  title: '以西结为推罗唱哀歌：沉没的船'
+  summary: '耶和华吩咐以西结为推罗唱哀歌：把它描绘成一艘华丽的大船，由许多民族建造、驾驶、装载，东风把它吹沉在大海中，水手们哭泣。'
+  reason: '结27:1没有给日期和地点：紧接第一条针对推罗的信息，那是被掳第11年。《你的话就是真理》（2026年）把那年，也把这条信息，放在公元前607至606年之间。'
+  checked_on: '2026-11-25'
+  status: pending

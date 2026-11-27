@@ -3,6 +3,8 @@ id: hosaya-principe-de-juda
 name: Hosaya
 names:
 - name: Hosaya
+  zh:
+    name: 何沙雅
 perspicacia: 1200002088#2
 summary: Al parecer, un príncipe de Judá. En la inauguración del muro iba, con la mitad de los príncipes, tras el coro que
   marchó por la derecha, rumbo a los Montones de Ceniza.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Hosaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hosaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何沙雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E6%B2%99%E9%9B%85/
 relations: []
 checked_on: '2026-10-14'
 status: verified
@@ -21,3 +26,11 @@ distinct_from:
 - hosaya-padre-de-jezanias
 disambiguation: 'Hosaya núm. 2 de Perspicacia: el príncipe de la procesión del muro (Ne 12:32); no los demás Hosaya que registra
   Perspicacia «Hosaya».'
+
+zh:
+  disambiguation: 《洞悉圣经》“何沙雅”第2条：城墙行进队伍里的首领（尼12:32）；不是它记载的其他何沙雅。
+  name: 何沙雅
+  reason: 《洞悉圣经》“何沙雅”第2条；尼12:31、32。
+  summary: 看来是犹大的一位首领。在城墙落成典礼上，他和一半的首领跟在往右行进的歌唱队伍后面，往灰堆方向去。
+  checked_on: '2026-11-27'
+  status: pending

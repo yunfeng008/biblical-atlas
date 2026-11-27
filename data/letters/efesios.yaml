@@ -17,6 +17,8 @@ recipients:
   text: Congregación de Éfeso (la llevó Tíquico)
   places:
   - efeso
+  zh:
+    text: '以弗所会众（由推基古带去）'
 carriers:
 - tiquico
 people:
@@ -25,11 +27,15 @@ context_origin:
   summary: Primer encarcelamiento en Roma (c. 59-61), en una casa alquilada y vigilado por un soldado.
   sources:
   - it-pablo
+  zh:
+    summary: '在罗马第一次被囚期间（约59–61年），住在租来的房子里，有士兵看守。'
 context_destination:
   summary: La ciudad principal de la provincia de Asia, junto al gran templo de Ártemis; la zona de asilo del templo
     atraía a delincuentes.
   sources:
   - it-efesios
+  zh:
+    summary: '亚细亚省的主要城市，旁边有亚底米的大神庙；神庙的庇护区吸引罪犯前来。'
 reason: La Tabla y el estudio 3 dan Roma y c. 60-61; en Ef 3:1 Pablo se llama prisionero y Ef 6:21, 22 dice que la
   lleva Tíquico.
 sources:
@@ -42,8 +48,19 @@ links:
 - title: 'Perspicacia: «Efesios, Carta a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Efesios-Carta-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以弗所书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%BC%97%E6%89%80%E4%B9%A6/'
 - title: Efesios 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/efesios/3/
   type: bible
+  zh:
+    title: '以弗所书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E5%BC%97%E6%89%80%E4%B9%A6/3/'
 checked_on: '2026-09-28'
 status: verified
+zh:
+  book: '以弗所书'
+  reason: '圣经卷目和研究3给出罗马和约60–61年；弗3:1保罗自称囚犯，弗6:21、22说信由推基古带去。'
+  checked_on: '2026-11-25'
+  status: pending

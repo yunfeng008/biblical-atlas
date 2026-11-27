@@ -3,8 +3,13 @@ id: luhit
 name: Luhit
 names:
 - name: Luhit
+  zh:
+    name: 鲁希
 - name: Cuesta de Luhit
   note: Así la nombra Is 15:5.
+  zh:
+    name: 鲁希坡
+    note: 赛15:5这样叫它。
 type: city
 lat: 31.051399
 lon: 35.586239
@@ -27,8 +32,23 @@ links:
 - title: 'Perspicacia: «Luhit»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Luhit/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“鲁希”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%B2%81%E5%B8%8C/
 - title: Isaías 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/15/
   type: bible
+  zh:
+    title: 以赛亚书 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/15/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  coord_note: OpenBible 的第二个定点鲁吉姆·马迪纳特·拉斯，在卡拉克西南约20公里，《洞悉圣经》按优西比乌和耶柔米收录了它；附近是基尔贝特·法斯。
+  name: 鲁希
+  not_claimed:
+  - 鲁希是一座城：《洞悉圣经》收录了它可能只是一个斜坡的名字。
+  reason: 《洞悉圣经》“鲁希”；赛15:5。OpenBible：只取这个点。
+  summary: 摩押的一个地方，有一条上坡，逃难的人哭着走上去（赛15:5；耶48:5）。有人认为它是坡尽头的一座城；也有人认为它只是山坡的名字。
+  checked_on: '2026-11-25'
+  status: pending

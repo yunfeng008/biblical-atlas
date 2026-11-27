@@ -3,6 +3,8 @@ id: azarias-hijo-de-hilquias
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#19
 disambiguation: Azarías hijo de Hilquías (1Cr 6:13, 14); no es ninguno de los otros Azarías que numera Perspicacia «Azarías».
 distinct_from:
@@ -44,6 +46,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: kin
   person: hilquias-hijo-de-salum
@@ -55,5 +60,15 @@ relations:
   reason: 1Cr 6:13 lo da como hijo de Hilquías.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代上6:13说他是希勒家的儿子。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 希勒家的儿子亚撒利雅（代上6:13、14）；不是《洞悉圣经》“亚撒利雅”编号的其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第19条；代上6:13、14。
+  summary: 祭司，约西亚时代大祭司希勒家的儿子，西莱雅的父亲；西莱雅是耶路撒冷陷落时的大祭司。也是抄写员以斯拉的祖先。
+  checked_on: '2026-11-27'
+  status: pending

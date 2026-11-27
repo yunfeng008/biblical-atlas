@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: después de Jefté y antes de Saúl)'
+  zh:
+    text: '约公元前1173年至公元前1117年之间（叙事时间：耶弗他之后、扫罗之前）'
 narrative_order:
   series: jueces
   order: 12013
@@ -33,5 +35,15 @@ links:
 - title: Jueces 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/12/
   type: bible
+  zh:
+    title: '士师记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/12/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '押顿作以色列的士师八年'
+  summary: '以伦之后，比拉顿人希勒的儿子押顿作以色列的士师八年。他的40个儿子和30个孙子骑着70头驴。他死后葬在以法莲的比拉顿。'
+  reason: '士12:13–15；《洞悉圣经》“押顿”第1条，那几年没有提到战争。日期：耶弗他之后，耶弗他约从公元前1173年开始作士师（“耶弗他”），扫罗之前，公元前1117年（研究3）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

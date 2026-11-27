@@ -3,6 +3,8 @@ id: amoz
 name: Amoz
 names:
 - name: Amoz
+  zh:
+    name: 亚摩斯
 perspicacia: '1200000248'
 disambiguation: 'Padre del profeta Isaías. No es el profeta Amós: «Toda Escritura», libro 23, párr. 3, advierte que son dos
   personas.'
@@ -25,11 +27,28 @@ links:
 - title: 'Perspicacia: «Amoz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amoz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚摩斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%91%A9%E6%96%AF/
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: 列王纪下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/
 - title: Isaías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/1/
   type: bible
+  zh:
+    title: 以赛亚书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/1/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 先知以赛亚的父亲。不是先知阿摩司：《全本圣经》第23册第3段提醒说这是两个人。
+  name: 亚摩斯
+  reason: 《洞悉圣经》“亚摩斯”；赛1:1、2:1、13:1、20:2、37:2、21和38:1称他为以赛亚的父亲。
+  summary: 先知以赛亚的父亲。他的名字意思是“强壮的”；除此之外圣经没有再提到他。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: ahiram
 name: Ahiram
 names:
 - name: Ahiram
+  zh:
+    name: 亚希兰
 perspicacia: '1200000164'
 summary: Hijo de Benjamín que fundó la familia de los ahiramitas. Perspicacia cree que es, al parecer, el Ehí de Génesis 46
   y el Ahará de 1 Crónicas 8.
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Ahiram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahiram/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E5%85%B0/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 relations:
 - type: kin
   person: benjamin-hijo-de-jacob
@@ -32,6 +40,8 @@ relations:
   reason: Nú 26:38 lo cuenta entre los hijos de Benjamín.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:38把他列在便雅悯的儿子当中。
 - type: same_as
   person: ehi
   certainty: probable
@@ -42,5 +52,14 @@ relations:
   reason: Perspicacia «Ahiram» lo identifica, solo al parecer, con Ehí, de la lista de Jacob en Génesis; por eso son dos fichas.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚希兰”把他和创世记中雅各名单里的以希等同起来，但只是“似乎”，所以是两张卡片。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚希兰
+  reason: 《洞悉圣经》“亚希兰”；民26:38。
+  summary: 便雅悯的儿子，亚希兰家族的创始人。《洞悉圣经》认为他似乎就是创世记46章的以希和代上8章的亚哈拉。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: acaya
 name: Acaya
 names:
 - name: Acaya
+  zh:
+    name: '亚该亚'
 type: province
 lat: 38.72
 lon: 22.54
@@ -24,8 +26,21 @@ links:
 - title: 'Perspicacia: «Acaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acaya/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚该亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%AF%A5%E4%BA%9A/'
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/18/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '亚该亚'
+  summary: '罗马在希腊南部的行省，包括哥林多；保罗在那里期间，迦流任总督。'
+  reason: '《洞悉圣经》“亚该亚”描述此地；见徒18:12。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '该地区的代表点，不是一座城市。'
+  checked_on: '2026-11-25'
+  status: pending

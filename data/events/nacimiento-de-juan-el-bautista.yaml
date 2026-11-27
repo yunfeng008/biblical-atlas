@@ -11,6 +11,8 @@ date:
   text: primavera de 2 a.e.c.
   detail:
     season: spring
+  zh:
+    text: '公元前2年春天'
 narrative_order:
   series: a7
   order: 3
@@ -37,3 +39,10 @@ sources:
 - jy-cap-3
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '施洗约翰出生'
+  summary: '以利沙伯在犹太山地生了孩子。到了第八天，撒迦利亚在一块写字板上写下孩子要叫约翰，他就又能说话了，并说出关于孩子的预言。'
+  reason: '附录A7-A第3行：公元前2年。《洞悉圣经》“耶稣基督”（“证据摘要”一节）把约翰的出生定在那年春天，比耶稣早六个月。'
+  checked_on: '2026-11-25'
+  status: pending

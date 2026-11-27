@@ -3,8 +3,13 @@ id: elizafan-hijo-de-uziel
 name: Elizafán
 names:
 - name: Elizafán
+  zh:
+    name: 以利沙番
 - name: Elzafán
   note: Forma que usan Éx 6:22 y Le 10:4; Perspicacia da las dos.
+  zh:
+    name: 以利撒番
+    note: 出6:22和利10:4用的写法；《洞悉圣经》两种都收。
 perspicacia: 1200001324#1
 disambiguation: Elizafán hijo de Uziel; no Elizafán hijo de Parnac, el principal de Zabulón.
 summary: Levita, hijo de Uziel y primo de Aarón. Con Misael retiró los cadáveres de Nadab y Abihú. En el desierto encabezó
@@ -19,9 +24,15 @@ links:
 - title: 'Perspicacia: «Elizafán, Elzafán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elizaf%C3%A1n-Elzaf%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利撒番”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%92%92%E7%95%AA/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: uziel-hijo-de-cohat
@@ -35,6 +46,8 @@ relations:
   reason: 'Éx 6:22: hijo de Uziel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:22：乌薛的儿子。
 - type: lived_in
   place: desierto-de-sinai
   inferred: false
@@ -45,18 +58,34 @@ relations:
     levitas en el desierto de Sinaí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民3:14、29、30：在西奈旷野登记利未人时，他率领的哥辖家族在会幕南边扎营。
 history:
 - date: '2026-09-29'
   change: El resumen cuenta que retiró los cuerpos de Nadab y Abihú y lo llama primo de Aarón, pero la ficha no citaba Le
     10, de donde sale.
   source: levitico-10
+  zh:
+    change: 摘要讲到他搬走拿答和亚比户的尸体，称他为亚伦的堂兄弟，但档案原来没有引用利10章，这处经文就是出处。
 - date: '2026-09-29'
   change: El resumen añade que estuvo al frente de la casa paterna de los cohatitas (Nú 3:30).
   source: numeros-3
+  zh:
+    change: 摘要加上他率领哥辖人的父家（民3:30）。
 - date: '2026-09-29'
   change: La razón cita Nú 3:30, de donde sale su cargo.
   source: numeros-3
+  zh:
+    change: 理由引用民3:30，他的职位就出自这里。
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
 - elizafan-hijo-de-parnac
+
+zh:
+  disambiguation: 乌薛的儿子以利沙番；不是巴拿的儿子、西布伦的首领以利沙番。
+  name: 以利沙番
+  reason: 《洞悉圣经》“以利沙番、以利撒番”第1条；出6:22；利10:4、5；民3:30。
+  summary: 利未人，乌薛的儿子、亚伦的堂兄弟。他和米沙利一起搬走拿答和亚比户的尸体。在旷野，他率领哥辖人的父家，这个家族也以他命名。
+  checked_on: '2026-11-27'
+  status: pending

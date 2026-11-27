@@ -693,7 +693,13 @@ def compile_relation(pid, i, r, datos, voc, leg, citas, cobertura, dups, nombres
 
 
 def _legacy_date(d, leg):
-    return leg.translate(d, "x.fecha", "x.date") if isinstance(d, dict) else d
+    # La salida heredada es solo español: los bloques de idioma (zh/en) de una
+    # fecha no están en el mapa de migración y harían fallar la compilación
+    # (x.date.zh no existe en 'keys'). La capa de cada idioma ya lleva su
+    # propio texto de fecha (languages.layer), así que aquí se quitan.
+    if not isinstance(d, dict):
+        return d
+    return leg.translate({k: v for k, v in d.items() if k not in ("zh", "en")}, "x.fecha", "x.date")
 
 
 def compile_offices(datos, voc, leg):
@@ -898,7 +904,8 @@ def capas_idioma(datos, leg=None):
     """{idioma: capa} con los textos de cada idioma de languages.LANGUAGES, para site/data.<idioma>.json.
 
     La capa tiene las claves y la forma de data.json: `lugares`, `personas` y `eventos` (y los demás tipos) por id, cada
-    ficha con solo sus textos en ese idioma; `fuentes` por id con `titulo`, `obra` y `url`; `libros` por slug. Una lista
+    ficha con solo sus textos en ese idioma; `fuentes` por id con `titulo`, `obra` y `url`; `libros` por slug;
+    `calendario` con `meses` y `explicacion` cuando el idioma tiene sus textos. Una lista
     de la ficha (nombres, enlaces, relaciones, historial) conserva su largo y su orden de data.json, con null donde no hay
     texto: el sitio funde la capa sobre data.json elemento a elemento. Los cargos de una persona van en `offices`, como
     en data.json, con los textos de sus relaciones holds_office y de sus periodos. Solo entran las fichas cuyo primer nivel lleva el
@@ -937,6 +944,11 @@ def capas_idioma(datos, leg=None):
                 capa["fuentes"][fid] = {"titulo": x["title"], "obra": x["work"], "url": x["url"]}
         capa["libros"] = {b["slug"]: leg.translate(languages.layer(b, lang), "libros.libros[]", "books.books[]")
                           for b in datos["books"] if isinstance(b.get(lang), dict)}
+        # El calendario no es una ficha por id: su capa es el mismo árbol de data.json (meses y explicacion) con
+        # solo los textos de este idioma. Sin textos (como en inglés, que no los tiene) no entra en la capa.
+        cal = languages.layer(datos["calendar"], lang)
+        if cal:
+            capa["calendario"] = leg.translate(cal, "calendario", "calendar")
         out[lang] = capa
     return out
 

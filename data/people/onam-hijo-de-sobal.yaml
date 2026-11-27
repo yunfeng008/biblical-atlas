@@ -3,6 +3,8 @@ id: onam-hijo-de-sobal
 name: Onam
 names:
 - name: Onam
+  zh:
+    name: 阿南
 perspicacia: 1200003326#1
 disambiguation: Onam hijo de Sobal; no Onam hijo de Jerahmeel, de Judá.
 summary: El quinto hijo que se nombra de Sobal, jeque horeo; era nieto de Seír.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Onam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Onam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄楠”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E6%A5%A0/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: sobal-hijo-de-seir
@@ -30,7 +38,17 @@ relations:
   reason: 'Gé 36:23: hijo de Sobal.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:23：朔巴的儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - onam-hijo-de-jerahmeel
+
+zh:
+  disambiguation: 朔巴的儿子阿南；不是耶拉篾的儿子、属犹大的阿南。
+  name: 阿南
+  reason: 《洞悉圣经》“阿南”第1条；创36:23。
+  summary: 朔巴的儿子、何利人族长的第五个儿子；是西珥的孙子。
+  checked_on: '2026-11-27'
+  status: pending

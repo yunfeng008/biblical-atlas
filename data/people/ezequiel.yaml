@@ -3,6 +3,8 @@ id: ezequiel
 name: Ezequiel
 names:
 - name: Ezequiel
+  zh:
+    name: 以西结
 date:
   from: -612
   to: -590
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 613-c. 591 a.e.c.
+  zh:
+    text: 公元前613年–约公元前591年
 summary: Hijo del sacerdote Buzí, nacido quizá hacia 643 y llevado a Babilonia con Joaquín en 617. Desde 613 profetizó a los desterrados junto al río
   Kebar, a la vez que Jeremías en Judá.
 reason: Perspicacia «Ezequiel», párr. 1 y 4; Eze 1:1-3. El estudio 3 fecha su comienzo en 613 y la Tabla cierra el libro hacia
@@ -79,9 +83,15 @@ links:
 - title: 'Perspicacia: «Ezequiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以西结”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93/
 - title: Ezequiel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/1/
   type: bible
+  zh:
+    title: 以西结书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/1/
 relations:
 - type: lived_in
   place: caldea
@@ -93,6 +103,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 617-c. 591 a.e.c.
+    zh:
+      text: 公元前617年–约公元前591年
   inferred: false
   sources:
   - ezequiel-1
@@ -106,6 +118,8 @@ relations:
     en 617; profetiza allí hasta c. 591.'
   status: verified
   checked_on: '2026-10-13'
+  zh:
+    reason: 结1:1-3：他和流亡者一起住在迦勒底的基巴河边。《洞悉圣经》“以西结”第1段说他公元前617年被掳去，在那里说预言直到约公元前591年。
 - type: kin
   person: buzi
   word: father
@@ -117,6 +131,8 @@ relations:
   reason: Eze 1:3 lo llama Ezequiel hijo de Buzí.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 结1:3称他为布西的儿子以西结。
 - type: holds_office
   office: priest
   inferred: true
@@ -128,6 +144,8 @@ relations:
     de profeta, y Perspicacia «Templo» lo llama profeta y sacerdote.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 结1:3提到他和他的父亲布西（祭司）。《圣经全部是受上帝感示的，都是有益的》第26册第2段说他除了做先知还做祭司，《洞悉圣经》“圣殿”称他为先知和祭司。
 - type: holds_office
   office: prophet
   place: caldea
@@ -139,6 +157,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 613-c. 591 a.e.c.
+    zh:
+      text: 公元前613年–约公元前591年
   inferred: false
   sources:
   - ezequiel-2
@@ -151,6 +171,8 @@ relations:
     profetizó a los desterrados de 613 a c. 591.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 结2:3-5：耶和华派他去以色列人那里，让他们知道他们当中有先知。《洞悉圣经》“以西结”：他从公元前613年到约公元前591年向流亡者说预言。
 - type: lived_in
   place: tel-abib
   inferred: false
@@ -163,11 +185,22 @@ relations:
     párr. 5, dice que se estableció entre ellos.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 结3:15：他留在流亡者居住的提勒亚毕，结3:24说他在那里有房子。《洞悉圣经》“以西结”第5段说他在他们中间定居下来。
 perspicacia: '1200001469'
 history:
 - date: '2026-10-13'
   change: 'La residencia pasa de la ciudad de Babilonia a la tierra de los caldeos: Eze 1:1-3 lo pone junto al río Kebar,
     lejos de la capital, y Perspicacia «Tel-abib» lo sitúa allí.'
   source: ezequiel-1
+  zh:
+    change: 住处由巴比伦城改为迦勒底地：结1:1-3说他在基巴河边，远离首都；《洞悉圣经》“提勒亚毕”把他定在那里。
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  name: 以西结
+  reason: 《洞悉圣经》“以西结”第1和4段；结1:1-3。研究3把他开始说预言定在公元前613年，表格把这卷书的结束定在约公元前591年。《你的话语就是真理》说他在公元前617年约26岁，公元前613年约30岁。
+  summary: 祭司布西的儿子，可能生于约公元前643年，公元前617年和约雅斤一起被掳到巴比伦。从公元前613年起，他在基巴河边向流亡者说预言，同时耶利米在犹大说预言。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,9 +3,14 @@ id: sansana
 name: Sansaná
 names:
 - name: Sansaná
+  zh:
+    name: '散撒拿'
 - name: Khirbet esh-Shamsaniyat (Horvat Sansanna)
   modern: true
   note: Sitio con el que Perspicacia identifica la población, unos 12 km al nornoreste de Beer-Seba.
+  zh:
+    name: '基尔贝特沙姆萨尼亚特（霍尔瓦特散撒拿）'
+    note: '《洞悉圣经》用来指认该居民点的地点，在别是巴北面偏东约12公里。'
 type: city
 lat: 31.3445
 lon: 34.9014
@@ -23,5 +28,14 @@ links:
 - title: 'Perspicacia: «Sansaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sansan%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“桑撒拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A1%91%E6%92%92%E6%8B%BF/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '散撒拿'
+  summary: '犹大南部的一座城镇，位于基尔贝特谢姆萨尼耶，在别示巴北东北约12公里处。平行的城镇列表显示，它可能就是书19:5在相应位置提到的城。'
+  reason: '《洞悉圣经》“桑撒拿”；书15:31。OpenBible：仅取该点。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: distrito-del-jordan
 name: Distrito del Jordán
 names:
 - name: Distrito del Jordán
+  zh:
+    name: 约旦河区
 - name: El Distrito
   note: Forma breve de Gé 13:12, «las ciudades del distrito».
+  zh:
+    name: 那地区
+    note: 创13:12的简称，“那地区的城市”。
 type: valley
 lat: 32.317222
 lon: 35.57
@@ -28,8 +33,22 @@ links:
 - title: 'Perspicacia: «Jordán, Distrito del»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jord%C3%A1n-Distrito-del/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约旦河区”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%97%A6%E6%B2%B3%E5%8C%BA/
 - title: Génesis 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/19/
   type: bible
+  zh:
+    title: 创世记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/19/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 约旦河区
+  summary: 约旦河下游的盆地，看来一直延伸到死海南边，就是所多玛和约旦河区其他城市所在的地方。罗得看它水源充足，就选了它。
+  reason: 《洞悉圣经》“约旦河区”第1、2段；创13:10-12。OpenBible 的坐标：我们只取这个点。
+  coord_note: OpenBible 给约旦河谷的代表点。约旦河区向南一直到琐珥，在死海尽头旁边。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,10 +3,15 @@ id: monte-de-los-olivos
 name: Monte de los Olivos
 names:
 - name: Monte de los Olivos
+  zh:
+    name: '橄榄山'
 parts:
 - name: Monte de Arruinamiento
   note: Su cumbre del sur, llamada también monte de la Ofensa. Al sur de ella estaban los lugares altos que Salomón levantó
     y Josías dejó inservibles (1Re 11:7; 2Re 23:13 y su nota).
+  zh:
+    name: '可憎之山'
+    note: '它南面的山峰，也叫冒犯山。所罗门在那里为外邦神设立邱坛，约西亚使之失效（王上11:7；王下23:13及其学习注释）。'
 type: mountain
 lat: 31.777946
 lon: 35.245686
@@ -39,9 +44,22 @@ links:
 - title: 'Perspicacia: «Olivos, Monte de los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Olivos-Monte-de-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“橄榄山”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A9%84%E6%A6%84%E5%B1%B1/'
 - title: Mateo 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/24/
   type: bible
+  zh:
+    title: '马太福音 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/24/'
 search: Monte de los Olivos
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '橄榄山'
+  summary: '耶路撒冷东面的一列山丘，中间隔着汲沦谷。耶稣在最后一周每天都经过那里，在那里讲了关于他临在的预言，又从那里升了天。'
+  reason: '《洞悉圣经》“橄榄山”（第1和第3段）和太24:3的学习注释。坐标来自 OpenBible：我们只取这个点。'
+  search: '橄榄山'
+  checked_on: '2026-11-25'
+  status: pending

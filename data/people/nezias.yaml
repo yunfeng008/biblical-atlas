@@ -3,6 +3,8 @@ id: nezias
 name: Nezías
 names:
 - name: Nezías
+  zh:
+    name: 尼细亚
 perspicacia: '1200003244'
 summary: Sus descendientes, siervos del templo o netineos, se cuentan entre los que volvieron de Babilonia en 537 a.e.c.
 reason: Perspicacia «Nezías»; Esd 2:54.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Nezías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nez%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼细亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E7%BB%86%E4%BA%9A/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 尼细亚
+  reason: 《洞悉圣经》“尼细亚”；拉2:54。
+  summary: 他的后代是圣殿仆役，就是尼提宁人，属于公元前537年从巴比伦回来的人。
+  checked_on: '2026-11-27'
+  status: pending

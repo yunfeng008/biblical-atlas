@@ -3,6 +3,8 @@ id: azarias-sacerdote-de-tiempos-de-uzias
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: null
 summary: Sacerdote principal que, con otros 80 sacerdotes, entró en el templo tras el rey Uzías y le exigió salir cuando quiso
   quemar incienso. El cuadro de Perspicacia «Sumo sacerdote» ve probable que sea Azarías hijo de Johanán.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92%E5%88%A9%E9%9B%85/
 - title: 'Perspicacia: «Uzías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%A5%BF%E9%9B%85/
 relations:
 - type: holds_office
   place: jerusalen
@@ -30,6 +38,8 @@ relations:
   reason: 2Cr 26:17, 20 lo llama el sacerdote Azarías; sirve en el templo de Jerusalén.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下26:17、20称他为祭司亚撒利雅；他在耶路撒冷的圣殿里供职。
 - type: holds_office
   office: high_priest
   inferred: false
@@ -41,6 +51,8 @@ relations:
     «Uzías», núm. 3, lo llama así.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下26:20称他为祭司长，按《洞悉圣经》“大祭司”所说，这是大祭司的称呼之一；“乌西雅”第3条也这样称呼他。
 disambiguation: El sacerdote principal que se enfrentó al rey Uzías (2Cr 26:17-20). El cuadro de Perspicacia «Sumo sacerdote»
   ve probable que sea el hijo de Johanán, y solo posible que sea el hijo de Merayot; lo separa de los demás Azarías.
 distinct_from:
@@ -74,9 +86,21 @@ history:
   change: 'Deja de excluir al Azarías hijo de Merayot: el cuadro de Perspicacia «Sumo sacerdote» ve posible que el Azarías
     de Esd 7:3 sea el hijo de Johanán, a quien tiene por probable autor de la reprensión.'
   source: it-sumo-sacerdote
+  zh:
+    change: 不再排除米拉约的儿子亚撒利雅：《洞悉圣经》“大祭司”一览表认为拉7:3的亚撒利雅可能是约哈难的儿子，而这位又很可能是那次责备的作者。
 - date: '2026-10-15'
   change: 'El resumen y la desambiguación dicen probable para el hijo de Johanán, como el cuadro de Perspicacia «Sumo
     sacerdote», y posible para el hijo de Merayot.'
   source: it-sumo-sacerdote
+  zh:
+    change: 摘要和辨析说约哈难的儿子是 probable、米拉约的儿子是 posible，和《洞悉圣经》“大祭司”一览表一致。
 checked_on: '2026-10-15'
 status: verified
+
+zh:
+  disambiguation: 责备乌西雅王的大祭司（代下26:17—20）。《洞悉圣经》“大祭司”一览表认为他很可能是约哈难的儿子，只认为他可能是米拉约的儿子；把他和其他亚撒利雅区分开来。
+  name: 亚撒利雅
+  reason: 代下26:17—20；《洞悉圣经》“乌西雅”第3条称他为大祭司，“亚撒利雅”第14条说也许，“大祭司”一览表说很可能。他没有自己的条目。
+  summary: 大祭司；他和另外八十个祭司一起进圣殿跟在乌西雅王后面，在王要烧香时要求他出去。《洞悉圣经》“大祭司”一览表认为他很可能就是约哈难的儿子亚撒利雅。
+  checked_on: '2026-11-27'
+  status: pending

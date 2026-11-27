@@ -3,6 +3,8 @@ id: isvi-hijo-de-saul
 name: Isví
 names:
 - name: Isví
+  zh:
+    name: 益施韦
 perspicacia: 1200002223#2
 disambiguation: Isví hijo del rey Saúl; no Isví hijo de Aser.
 distinct_from:
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Isví»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isv%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊施韦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%96%BD%E9%9F%A6/
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: 撒母耳记上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/
 relations:
 - type: kin
   person: saul
@@ -31,5 +39,15 @@ relations:
   reason: 1Sa 14:49 lo cuenta entre los hijos de Saúl.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上14:49把他算在扫罗的儿子之中。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 扫罗王的儿子益施韦；不是亚设的儿子益施韦。
+  name: 益施韦
+  reason: 《洞悉圣经》“益施韦”第2条；撒上14:49。
+  summary: 扫罗王的儿子，家族名单把他列在约拿单和麦基舒亚之间。圣经没有再讲他的事。
+  checked_on: '2026-11-27'
+  status: pending

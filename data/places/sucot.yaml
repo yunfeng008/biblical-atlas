@@ -4,14 +4,23 @@ name: Sucot
 names:
 - name: Sucot
   note: La nota de Gé 33:17 dice que significa «cabañas» o «refugios».
+  zh:
+    name: '疏割'
+    note: '创33:17的注释说，意思是“棚”或“庇护所”。'
 - name: Tell Deir ʽAlla (Sukkot)
   modern: true
   note: Sitio, o sus alrededores, con el que Perspicacia suele identificar la ciudad; hoy llamado Sukkot, al norte del Jaboq.
+  zh:
+    name: '特尔代尔阿拉（疏割）'
+    note: '《洞悉圣经》通常认定这座城的遗址或其周围；今天叫疏割，在雅博河北边。'
 parts:
 - name: Valle de Sucot
   near: true
   note: Sl 60:6 y 108:7 (la nota da «la llanura baja»). Según Perspicacia, podría ser la llanura fértil a los pies del tell
     de la ciudad.
+  zh:
+    name: '疏割谷'
+    note: '诗60:6和108:7（注释作“低洼平原”）。按《洞悉圣经》，可能是这座城的土丘脚下肥沃的平原。'
 type: city
 lat: 32.1966
 lon: 35.62118
@@ -35,14 +44,32 @@ links:
 - title: 'Perspicacia: «Sucot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sucot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“疏割”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%96%8F%E5%89%B2/'
 - title: Génesis 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/33/
   type: bible
+  zh:
+    title: '创世记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/33/'
 - title: Salmo 108 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/108/
   type: bible
+  zh:
+    title: '诗篇 108（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/108/'
 - title: Salmo 60 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/60/
   type: bible
+  zh:
+    title: '诗篇 60（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/60/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '疏割'
+  summary: '约旦河东、雅博河边的地方，雅各和以扫告别后，在那里为自己盖了房子，为牲畜搭了棚。后来它成了迦得的一座城。'
+  reason: '《洞悉圣经》“疏割”第1条，第1到第3段；创33:17。通常认定为特尔代尔阿拉。OpenBible：只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

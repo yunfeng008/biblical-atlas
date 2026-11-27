@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: De 26 a c. 36 e.c.
+  zh:
+    text: '公元26年到约公元36年'
 places:
 - judea
 summary: Gobierno de Pilato como representante del emperador en Judea. Residía en Cesarea y subía a Jerusalén en
@@ -23,3 +25,10 @@ sources:
 search: Pilato
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '本丢·彼拉多，犹太总督'
+  summary: '彼拉多作为皇帝的代表治理犹太。他住在该撒利亚，过节时上耶路撒冷。'
+  reason: '《洞悉圣经》“彼拉多”（第1和4段）和太27:2的注释：提比略在26年任命他，他统治了约十年。'
+  search: '彼拉多'
+  checked_on: '2026-11-25'
+  status: pending

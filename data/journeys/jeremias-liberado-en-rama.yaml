@@ -11,6 +11,8 @@ date: &id001
   type: anchored
   chronology: tnm
   text: 607 a.e.c.
+  zh:
+    text: '公元前607年'
 narrative_order:
   series: jeremias-profeta
   order: 2
@@ -44,6 +46,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '耶38:28和39:14：他一直留在护卫院里，直到城被攻取，巴比伦的王公把他从那里带出来。“耶路撒冷在607年被毁”事件。'
 - order: 2
   place: rama-de-benjamin
   reference: Jer 40:1-5
@@ -58,6 +62,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '尼布撒拉旦解开他的锁链，给他食物和礼物，放他走。'
+    reason: '耶40:1：他是被带到拉玛的被掳者之一，在那里获释。《洞悉圣经》“拉玛”条说，公元前607年的被掳者就是在那里集合的。'
 - order: 3
   place: mizpa-de-benjamin
   reference: Jer 40:6
@@ -70,3 +77,11 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '耶40:6：他去米斯巴，留在基大利那里。“尼布甲尼撒立基大利掌管”事件的年份。'
+zh:
+  name: '耶利米在拉玛获释，前往米斯巴'
+  summary: '耶利米一直被囚在护卫院里，直到城陷落。他戴着锁链和被掳的人一起出来。到了拉玛，尼布撒拉旦释放了他，他选择留在米斯巴的基大利那里。'
+  reason: '研究3把耶路撒冷被毁定在公元前607年（“耶路撒冷在607年被毁”事件）；同年，尼布甲尼撒立基大利在米斯巴掌管（“尼布甲尼撒立基大利掌管”事件）。'
+  checked_on: '2026-11-27'
+  status: pending

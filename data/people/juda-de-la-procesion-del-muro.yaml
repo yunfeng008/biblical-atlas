@@ -3,6 +3,8 @@ id: juda-de-la-procesion-del-muro
 name: Judá
 names:
 - name: Judá
+  zh:
+    name: 犹大
 perspicacia: 1200002538#8
 summary: Uno de los que fueron en la procesión que Nehemías preparó al terminar el muro de Jerusalén.
 reason: Perspicacia «Judá», núm. 8; Ne 12:31, 34.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Judá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jud%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“犹大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7/
 relations: []
 checked_on: '2026-10-14'
 status: verified
@@ -25,3 +30,11 @@ distinct_from:
 - juda-musico-de-la-procesion
 disambiguation: 'Judá núm. 8 de Perspicacia: el de la procesión del muro (Ne 12:34); no los demás Judá que registra Perspicacia
   «Judá».'
+
+zh:
+  name: 犹大
+  disambiguation: 《洞悉圣经》第8条犹大：城墙游行中的那位（尼12:34）；不是《洞悉圣经》“犹大”记载的其他犹大。
+  summary: 尼希米为耶路撒冷城墙完工准备的游行中的一人。
+  reason: 《洞悉圣经》“犹大”第8条；尼12:31、34。
+  checked_on: '2026-11-27'
+  status: pending

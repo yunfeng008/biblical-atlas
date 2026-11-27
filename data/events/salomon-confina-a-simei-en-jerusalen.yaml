@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1037-1035 a.e.c. (tiempo narrativo: al principio del reinado de Salomón)'
+  zh:
+    text: 约公元前1037–1035年（叙事时间：所罗门在位初期）
 narrative_order:
   series: 1-reyes
   order: 2036
@@ -36,5 +38,15 @@ links:
 - title: 1 Reyes 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/2/
   type: bible
+  zh:
+    title: 列王纪上 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/2/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 所罗门把示每软禁在耶路撒冷
+  summary: 所罗门命示每在耶路撒冷建房，永不得出城：他若越过汲沦溪，当天必死。示每答应了，就住在那里。
+  reason: 王上2:36-38；《洞悉圣经》“示每”第12条和“汲沦溪谷”。年代：所罗门在位初期，在位始于1037年（研究3），大约在示每出城的三年前。
+  checked_on: '2026-11-25'
+  status: pending

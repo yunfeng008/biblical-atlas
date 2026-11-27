@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 700 y 632 a.e.c. (tiempo narrativo: en el siglo VII a.e.c., antes de la caída de Nínive)'
+  zh:
+    text: '公元前700–632年之间（叙事时间：在公元前七世纪，尼尼微陷落之前）'
 narrative_order:
   series: nahum
   order: 1001
@@ -44,14 +46,33 @@ links:
 - title: Nahúm 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nah%C3%BAm/1/
   type: bible
+  zh:
+    title: '那鸿书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%82%A3%E9%B8%BF%E4%B9%A6/1/'
 - title: 'Perspicacia: «Nahúm, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nah%C3%BAm-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“那鸿书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%82%A3%E9%B8%BF%E4%B9%A6/'
 - title: Nahúm 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nah%C3%BAm/2/
   type: bible
+  zh:
+    title: '那鸿书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%82%A3%E9%B8%BF%E4%B9%A6/2/'
 - title: Nahúm 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nah%C3%BAm/3/
   type: bible
+  zh:
+    title: '那鸿书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%82%A3%E9%B8%BF%E4%B9%A6/3/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '那鸿宣告尼尼微的陷落'
+  summary: '那鸿宣告，耶和华虽然忍耐，却是公义的，他要毁灭亚述的首都尼尼微，消灭它的神明。对犹大来说这是好消息：亚述的轭要折断，他们可以平安地守节期。'
+  reason: '《洞悉圣经》“那鸿书”：写在挪亚们被掳掠之后，在七世纪，在632年之前，如书卷表和《圣经全部是受上帝感示的，都是有益的》所说；“尼尼微”：在西拿基立被杀多年之后。经文没有说他在哪里讲的。'
+  checked_on: '2026-11-25'
+  status: pending

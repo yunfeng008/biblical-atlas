@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: poco antes de morir Josué)'
+  zh:
+    text: '公元前1467年至公元前1450年之间（叙事时间：约书亚去世前不久）'
 narrative_order:
   series: josue
   order: 24001
@@ -34,12 +36,29 @@ links:
 - title: Josué 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/24/
   type: bible
+  zh:
+    title: '约书亚记 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/24/'
 - title: 'Perspicacia: «Siquem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Siquem/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“示剑”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%89%91/'
 - title: 'Perspicacia: «Josué»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Josu%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约书亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E4%B9%A6%E4%BA%9A/'
 search: Josué Siquem pacto servir a Jehová
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约书亚在示剑重申以色列与耶和华的约'
+  summary: '约书亚把各支派聚集在示剑，回顾耶和华从亚伯拉罕以来所做的事，叫他们选择侍奉谁。百姓应许侍奉耶和华；约书亚立约，把约写下来，立起一块大石头作见证。'
+  reason: '《洞悉圣经》“示剑”第4条：约书亚在去世前不久把所有支派聚集在那里；“约书亚”第1条：百姓重申了他们的约。界限：全面征服在1467年，约书亚去世在约公元前1450年（研究3）。'
+  search: '约书亚 示剑 立约 侍奉耶和华'
+  checked_on: '2026-11-25'
+  status: pending

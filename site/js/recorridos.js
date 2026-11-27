@@ -54,36 +54,36 @@ function fichaRecorrido(id) {
   const sig = rc.paradas[i + 1], ant = rc.paradas[i - 1];
   const nombreDe = (x) => { const y = BE.parseSel(x.sel); return y ? BE.nombreSel(y) : x.sel; };
   const libros = librosDe(rc);
-  return `${BE.migas('Recorridos', rc.titulo)}
-    <div class="card-tools">${BE.notes?.pencilForSel({ tipo: 'recorrido', id }) || ''}<button type="button" class="be-btn be-btn--sm cerrar-ficha" data-recorrido-salir>Salir y explorar <span aria-hidden="true">×</span></button></div>
+  return `${BE.migas(BE.t('Recorridos'), rc.titulo)}
+    <div class="card-tools">${BE.notes?.pencilForSel({ tipo: 'recorrido', id }) || ''}<button type="button" class="be-btn be-btn--sm cerrar-ficha" data-recorrido-salir>${BE.t('Salir y explorar')} <span aria-hidden="true">×</span></button></div>
     <section class="be-card recorrido"><div class="be-card__pad">
-      <div class="be-card__eyebrow">Recorrido guiado · parada ${i + 1} de ${n}${libros.length ? ` · ${esc(libros.slice(0, 3).join(', '))}` : ''}</div>
-      <div class="progreso" role="list" aria-label="Paradas del recorrido">${rc.paradas.map((x, k) => `<button type="button" role="listitem" class="progreso-tramo${k < i ? ' progreso-tramo--visto' : ''}${k === i ? ' progreso-tramo--actual' : ''}" data-recorrido-ir="${k}" aria-label="Parada ${k + 1}: ${esc(nombreDe(x))}"${k === i ? ' aria-current="step"' : ''}><span class="progreso-barra"></span><span class="progreso-anio">${esc(fmtAnio(Math.floor(x.t)))}</span></button>`).join('')}</div>
-      ${i === 0 ? `<div class="be-note recorrido-entrada"><span aria-hidden="true">◎</span><span>Vas a ver ${n} paradas${libros.length ? ` con ${esc(libros.join(', '))}` : ''}. Cada una mueve el cursor, el mapa y la ficha. El relato se lee en jw.org.</span></div>` : ''}
+      <div class="be-card__eyebrow">${BE.t('Recorrido guiado · parada {paso} de {n}{libros}', { paso: i + 1, n, libros: libros.length ? ` · ${esc(libros.slice(0, 3).join(', '))}` : '' })}</div>
+      <div class="progreso" role="list" aria-label="${BE.t('Paradas del recorrido')}">${rc.paradas.map((x, k) => `<button type="button" role="listitem" class="progreso-tramo${k < i ? ' progreso-tramo--visto' : ''}${k === i ? ' progreso-tramo--actual' : ''}" data-recorrido-ir="${k}" aria-label="${BE.t('Parada {k}: {nombre}', { k: k + 1, nombre: esc(nombreDe(x)) })}"${k === i ? ' aria-current="step"' : ''}><span class="progreso-barra"></span><span class="progreso-anio">${esc(fmtAnio(Math.floor(x.t)))}</span></button>`).join('')}</div>
+      ${i === 0 ? `<div class="be-note recorrido-entrada"><span aria-hidden="true">◎</span><span>${BE.t('Vas a ver {n} paradas{libros}. Cada una mueve el cursor, el mapa y la ficha. El relato se lee en jw.org.', { n, libros: libros.length ? BE.t(' con {libros}', { libros: esc(libros.join(', ')) }) : '' })}</span></div>` : ''}
       <div class="parada-cab"><span class="be-num parada-num">${i + 1}</span><span class="be-chrono be-chrono--tnm">${esc(fechaParada(p))}</span></div>
-      <h2 class="be-card__title">${s ? `<button type="button" class="enlace-titulo" data-sel="${esc(p.sel)}" title="Abrir su ficha">${esc(titulo)}</button>` : esc(titulo)}</h2>
+      <h2 class="be-card__title">${s ? `<button type="button" class="enlace-titulo" data-sel="${esc(p.sel)}" title="${BE.t('Abrir su ficha')}">${esc(titulo)}</button>` : esc(titulo)}</h2>
       <p class="recorrido-texto">${esc(p.texto)}</p>
-      ${(p.pasajes || []).length ? `<div class="fila-chips"><span class="be-muted">Lee el relato:</span>${BE.chipsCitas(p.pasajes.join('; '))}${cita0 ? `<a class="be-wol" href="${BE.urlCita(cita0)}" ${EXTERNO}>Leer ${esc(cita0.texto)} en jw.org</a>` : ''}</div>` : ''}
-      ${p.no_sabemos ? `<div class="be-note be-note--uncertain"><span aria-hidden="true">?</span><span><b>Qué no sabemos.</b> ${esc(p.no_sabemos)}</span></div>` : ''}
+      ${(p.pasajes || []).length ? `<div class="fila-chips"><span class="be-muted">${BE.t('Lee el relato:')}</span>${BE.chipsCitas(p.pasajes.join('; '))}${cita0 ? `<a class="be-wol" href="${BE.urlCita(cita0)}" ${EXTERNO}>${BE.t('Leer {cita} en jw.org', { cita: esc(cita0.texto) })}</a>` : ''}</div>` : ''}
+      ${p.no_sabemos ? `<div class="be-note be-note--uncertain"><span aria-hidden="true">?</span><span><b>${BE.t('Qué no sabemos.')}</b> ${esc(p.no_sabemos)}</span></div>` : ''}
     </div></section>
-    ${q ? `<section class="be-card ficha-sec pregunta"><div class="be-card__pad"><h3 class="be-card__eyebrow">Pregunta de repaso</h3>
+    ${q ? `<section class="be-card ficha-sec pregunta"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Pregunta de repaso')}</h3>
       <p class="pregunta-texto">${esc(q.texto)}</p>
-      <div class="opciones" role="group" aria-label="Opciones">${q.opciones.map((o) => `<button type="button" class="opcion${resp === o ? (o === q.respuesta ? ' opcion--bien' : ' opcion--elegida') : ''}${resp && o === q.respuesta ? ' opcion--correcta' : ''}" data-recorrido-respuesta="${esc(o)}" aria-pressed="${resp === o}">${esc(o)}</button>`).join('')}</div>
-      ${resp ? `<p class="explicacion" role="status"><b>${resp === q.respuesta ? 'Correcto.' : `La respuesta es ${esc(q.respuesta)}.`}</b> ${esc(q.explicacion)}</p>` : '<p class="be-muted">Nada se puntúa ni se envía: la respuesta sale al elegir.</p>'}
+      <div class="opciones" role="group" aria-label="${BE.t('Opciones')}">${q.opciones.map((o) => `<button type="button" class="opcion${resp === o ? (o === q.respuesta ? ' opcion--bien' : ' opcion--elegida') : ''}${resp && o === q.respuesta ? ' opcion--correcta' : ''}" data-recorrido-respuesta="${esc(o)}" aria-pressed="${resp === o}">${esc(o)}</button>`).join('')}</div>
+      ${resp ? `<p class="explicacion" role="status"><b>${resp === q.respuesta ? BE.t('Correcto.') : BE.t('La respuesta es {respuesta}.', { respuesta: esc(q.respuesta) })}</b> ${esc(q.explicacion)}</p>` : `<p class="be-muted">${BE.t('Nada se puntúa ni se envía: la respuesta sale al elegir.')}</p>`}
     </div></section>` : ''}
-    ${i === n - 1 ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Resumen del recorrido</h3>
+    ${i === n - 1 ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Resumen del recorrido')}</h3>
       <ol class="resumen-recorrido">${rc.paradas.map((x, k) => `<li><button type="button" class="enlace-texto" data-recorrido-ir="${k}"><span class="be-chrono be-chrono--tnm">${esc(fmtAnio(Math.floor(x.t)))}</span> ${esc(nombreDe(x))}</button></li>`).join('')}</ol>
-      ${rc.paradas.some((x) => x.pregunta) ? '<button type="button" class="be-btn be-btn--sm be-btn--ghost" data-recorrido-repasar>Repasar las preguntas</button>' : ''}
-      ${(BE.D.recorridos || []).filter((x) => x.id !== id).length ? `<h4 class="subgrupo">Otros recorridos</h4><div class="be-list">${BE.D.recorridos.filter((x) => x.id !== id).map((x) => BE.botonSel(`recorrido:${x.id}`, x.titulo, `${x.paradas.length} paradas`)).join('')}</div>` : ''}
+      ${rc.paradas.some((x) => x.pregunta) ? `<button type="button" class="be-btn be-btn--sm be-btn--ghost" data-recorrido-repasar>${BE.t('Repasar las preguntas')}</button>` : ''}
+      ${(BE.D.recorridos || []).filter((x) => x.id !== id).length ? `<h4 class="subgrupo">${BE.t('Otros recorridos')}</h4><div class="be-list">${BE.D.recorridos.filter((x) => x.id !== id).map((x) => BE.botonSel(`recorrido:${x.id}`, x.titulo, BE.t('{n} paradas', { n: x.paradas.length }))).join('')}</div>` : ''}
     </div></section>` : ''}
-    <nav class="recorrido-nav" aria-label="Paradas">
+    <nav class="recorrido-nav" aria-label="${BE.t('Paradas')}">
       ${ant ? `<button type="button" class="be-btn recorrido-ant" data-foco="ant" data-recorrido-ir="${i - 1}"><span aria-hidden="true">‹</span> ${i} · ${esc(nombreDe(ant))}</button>` : '<span></span>'}
-      ${sig ? `<button type="button" class="be-btn be-btn--primary recorrido-sig" data-foco="sig" data-recorrido-ir="${i + 1}"><span class="be-caps">Parada ${i + 2} · ${esc(fmtAnio(Math.floor(sig.t)))}</span><span>${esc(nombreDe(sig))}</span></button>` : ''}
+      ${sig ? `<button type="button" class="be-btn be-btn--primary recorrido-sig" data-foco="sig" data-recorrido-ir="${i + 1}"><span class="be-caps">${BE.t('Parada {n}', { n: i + 2 })} · ${esc(fmtAnio(Math.floor(sig.t)))}</span><span>${esc(nombreDe(sig))}</span></button>` : ''}
     </nav>
     <div class="fila-chips recorrido-herramientas">
-      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-recorrido-play>${R.play ? 'Pausar' : 'Avance automático ▶'}</button>
-      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-presentar>Presentar</button>
-      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-recorrido-imprimir>Hoja para imprimir</button>
+      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-recorrido-play>${R.play ? BE.t('Pausar') : BE.t('Avance automático ▶')}</button>
+      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-presentar>${BE.t('Presentar')}</button>
+      <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-recorrido-imprimir>${BE.t('Hoja para imprimir')}</button>
     </div>
     ${BE.porQueHtml(rc)}`;
 }
@@ -102,13 +102,13 @@ function vistaSobreMapa() {
   v.hidden = false;
   v.classList.toggle('abierta', R.abierta);
   v.innerHTML = `<div class="be-float recorrido-linea">
-      <button type="button" class="recorrido-flecha" data-foco="ant" ${ant ? `data-recorrido-ir="${R.paso - 1}" aria-label="Parada anterior, ${R.paso}: ${esc(nombreDe(ant))}"` : 'disabled aria-label="Es la primera parada"'}><span aria-hidden="true">‹</span></button>
-      <button type="button" class="recorrido-resumen" data-foco="abrir" data-recorrido-abrir aria-expanded="${R.abierta}" aria-controls="recorrido-flota" aria-label="Recorrido guiado: ${esc(rc.titulo)}, parada ${R.paso + 1} de ${n}. ${R.abierta ? 'Plegar' : 'Desplegar'} la tarjeta"><b>${esc(rc.titulo)}</b><span class="recorrido-paso">${R.paso + 1} de ${n}</span></button>
-      <button type="button" class="recorrido-flecha" data-foco="sig" ${sig ? `data-recorrido-ir="${R.paso + 1}" aria-label="Parada siguiente, ${R.paso + 2}: ${esc(nombreDe(sig))}"` : 'disabled aria-label="Es la última parada"'}><span aria-hidden="true">›</span></button>
+      <button type="button" class="recorrido-flecha" data-foco="ant" ${ant ? `data-recorrido-ir="${R.paso - 1}" aria-label="${BE.t('Parada anterior, {paso}: {nombre}', { paso: R.paso, nombre: esc(nombreDe(ant)) })}"` : `disabled aria-label="${BE.t('Es la primera parada')}"`}><span aria-hidden="true">‹</span></button>
+      <button type="button" class="recorrido-resumen" data-foco="abrir" data-recorrido-abrir aria-expanded="${R.abierta}" aria-controls="recorrido-flota" aria-label="${BE.t('Recorrido guiado: {titulo}, parada {paso} de {n}. {accion} la tarjeta', { titulo: esc(rc.titulo), paso: R.paso + 1, n, accion: BE.t(R.abierta ? 'Plegar' : 'Desplegar') })}"><b>${esc(rc.titulo)}</b><span class="recorrido-paso">${BE.t('{paso} de {n}', { paso: R.paso + 1, n })}</span></button>
+      <button type="button" class="recorrido-flecha" data-foco="sig" ${sig ? `data-recorrido-ir="${R.paso + 1}" aria-label="${BE.t('Parada siguiente, {paso}: {nombre}', { paso: R.paso + 2, nombre: esc(nombreDe(sig)) })}"` : `disabled aria-label="${BE.t('Es la última parada')}"`}><span aria-hidden="true">›</span></button>
     </div>
-    <div class="be-float recorrido-flota" id="recorrido-flota"><span class="be-caps">Recorrido guiado</span><b>${esc(rc.titulo)}</b><span class="be-muted">parada ${R.paso + 1} de ${n}</span>
-    <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-foco="salir" data-recorrido-salir>Salir y explorar</button></div>
-    ${p?.no_sabemos ? `<div class="be-float recorrido-nosabemos"><span class="be-caps">Qué no sabemos</span><p>${esc(p.no_sabemos)}</p></div>` : ''}`;
+    <div class="be-float recorrido-flota" id="recorrido-flota"><span class="be-caps">${BE.t('Recorrido guiado')}</span><b>${esc(rc.titulo)}</b><span class="be-muted">${BE.t('parada {paso} de {n}', { paso: R.paso + 1, n })}</span>
+    <button type="button" class="be-btn be-btn--sm be-btn--ghost" data-foco="salir" data-recorrido-salir>${BE.t('Salir y explorar')}</button></div>
+    ${p?.no_sabemos ? `<div class="be-float recorrido-nosabemos"><span class="be-caps">${BE.t('Qué no sabemos')}</span><p>${esc(p.no_sabemos)}</p></div>` : ''}`;
   if (foco) {
     const el = v.querySelector(`[data-foco="${foco}"]:not([disabled])`);
     (el?.checkVisibility() ? el : v.querySelector('[data-foco="abrir"]')).focus();
@@ -135,7 +135,7 @@ function marcas() {
     el.className = `marca-num${ks.includes(R.paso) ? ' marca-num--activa' : ''}${ks.every((k) => k < R.paso) ? ' marca-num--vista' : ''}`;
     el.textContent = ks.map((k) => k + 1).join('·');
     el.dataset.lugar = l;   // mapa.js reparte el número anclado en su lugar exacto
-    el.setAttribute('aria-label', `Parada ${ks.map((k) => k + 1).join(' y ')}: ${BE.L[l].nombre}`);
+    el.setAttribute('aria-label', BE.t('Parada {numeros}: {lugar}', { numeros: ks.map((k) => k + 1).join(BE.idioma?.current === 'zh' ? '、' : ' y '), lugar: BE.L[l].nombre }));
     el.addEventListener('click', (ev) => { ev.stopPropagation(); irA(ks.includes(R.paso) ? R.paso : ks[0]); });
     R.marcas.push(new ML.Marker({ element: el, anchor: 'bottom', offset: [0, -14] }).setLngLat([BE.L[l].lon, BE.L[l].lat]).addTo(map));
   }
@@ -220,12 +220,12 @@ function hojaImpresion(id) {
   let h = document.getElementById('hoja-recorrido');
   if (!h) { h = document.createElement('div'); h.id = 'hoja-recorrido'; h.className = 'hoja-impresion'; document.body.appendChild(h); }
   h.innerHTML = `<h1>${esc(rc.titulo)}</h1>${rc.resumen ? `<p>${esc(rc.resumen)}</p>` : ''}
-    <p class="hoja-meta">${rc.paradas.length} paradas · ${esc(fechaCorta({ desde: Math.floor(a), hasta: Math.floor(z) }))} · fechas según la Traducción del Nuevo Mundo · biblical-atlas</p>
+    <p class="hoja-meta">${BE.t('{n} paradas · {fecha} · fechas según la Traducción del Nuevo Mundo · biblical-atlas', { n: rc.paradas.length, fecha: esc(fechaCorta({ desde: Math.floor(a), hasta: Math.floor(z) })) })}</p>
     ${escala}
-    <ol class="hoja-paradas">${rc.paradas.map((p) => { const s = BE.parseSel(p.sel); return `<li><b>${esc(s ? BE.nombreSel(s) : p.sel)}</b> <span class="hoja-fecha">${esc(fechaParada(p))}</span><br>${esc(p.texto)}${(p.pasajes || []).length ? `<br><i>${esc(p.pasajes.join('; '))}</i>` : ''}${p.no_sabemos ? `<br>No sabemos: ${esc(p.no_sabemos)}` : ''}</li>`; }).join('')}</ol>
-    ${qs.length ? `<h2>Preguntas</h2><ol class="hoja-preguntas">${qs.map(({ p }) => `<li>${esc(p.pregunta.texto)} <span class="hoja-opciones">(${esc(p.pregunta.opciones.join(' · '))})</span></li>`).join('')}</ol>
-      <h2>Respuestas</h2><ol class="hoja-respuestas">${qs.map(({ p }) => `<li><b>${esc(p.pregunta.respuesta)}.</b> ${esc(p.pregunta.explicacion)}</li>`).join('')}</ol>` : ''}
-    <p class="hoja-meta">El relato se lee en jw.org. Vista en línea: ${esc(location.href)}</p>`;
+    <ol class="hoja-paradas">${rc.paradas.map((p) => { const s = BE.parseSel(p.sel); return `<li><b>${esc(s ? BE.nombreSel(s) : p.sel)}</b> <span class="hoja-fecha">${esc(fechaParada(p))}</span><br>${esc(p.texto)}${(p.pasajes || []).length ? `<br><i>${esc(p.pasajes.join('; '))}</i>` : ''}${p.no_sabemos ? `<br>${BE.t('No sabemos: {nota}', { nota: esc(p.no_sabemos) })}` : ''}</li>`; }).join('')}</ol>
+    ${qs.length ? `<h2>${BE.t('Preguntas')}</h2><ol class="hoja-preguntas">${qs.map(({ p }) => `<li>${esc(p.pregunta.texto)} <span class="hoja-opciones">(${esc(p.pregunta.opciones.join(' · '))})</span></li>`).join('')}</ol>
+      <h2>${BE.t('Respuestas')}</h2><ol class="hoja-respuestas">${qs.map(({ p }) => `<li><b>${esc(p.pregunta.respuesta)}.</b> ${esc(p.pregunta.explicacion)}</li>`).join('')}</ol>` : ''}
+    <p class="hoja-meta">${BE.t('El relato se lee en jw.org. Vista en línea: {url}', { url: esc(location.href) })}</p>`;
   window.print();
 }
 
@@ -249,7 +249,7 @@ function presentar(on) {
   raiz.classList.toggle('be-presentando', on);
   if (on) {
     raiz.requestFullscreen?.().catch(() => {});
-    BE.avisar('Presentación: ← y → (o el mando) avanzan; Esc sale.');
+    BE.avisar(BE.t('Presentación: ← y → (o el mando) avanzan; Esc sale.'));
   } else if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
   pintarMenu();
   BE.sucio.linea = BE.sucio.etiquetas = true; BE.programar();
@@ -270,15 +270,15 @@ function pintarMenu() {
   const m = document.getElementById('estudio-menu');
   if (!m) return;
   const on = (c) => raiz.classList.contains(`be-${c}`);
-  m.innerHTML = `<div class="be-caps menu-titulo">Estudiar</div>
-    <button type="button" role="menuitem" data-menu="portada">Portada</button>
-    <button type="button" role="menuitem" data-menu="lectura">Modo lectura</button>
-    <button type="button" role="menuitem" data-menu="grafo">Grafo de personas</button>
-    <button type="button" role="menuitem" data-menu="conexion">¿Cómo se relacionan dos?</button>
-    <button type="button" role="menuitem" data-menu="notas">Mis notas</button>
-    <div class="be-caps menu-titulo">Ver</div>
-    <button type="button" role="menuitemcheckbox" aria-checked="${on('letra-grande')}" data-menu="letra-grande">Letra grande</button>
-    <button type="button" role="menuitemcheckbox" aria-checked="${on('presentando')}" data-menu="presentar">Presentación a pantalla completa</button>
+  m.innerHTML = `<div class="be-caps menu-titulo">${BE.t('Estudiar')}</div>
+    <button type="button" role="menuitem" data-menu="portada">${BE.t('Portada')}</button>
+    <button type="button" role="menuitem" data-menu="lectura">${BE.t('Modo lectura')}</button>
+    <button type="button" role="menuitem" data-menu="grafo">${BE.t('Grafo de personas')}</button>
+    <button type="button" role="menuitem" data-menu="conexion">${BE.t('¿Cómo se relacionan dos?')}</button>
+    <button type="button" role="menuitem" data-menu="notas">${BE.t('Mis notas')}</button>
+    <div class="be-caps menu-titulo">${BE.t('Ver')}</div>
+    <button type="button" role="menuitemcheckbox" aria-checked="${on('letra-grande')}" data-menu="letra-grande">${BE.t('Letra grande')}</button>
+    <button type="button" role="menuitemcheckbox" aria-checked="${on('presentando')}" data-menu="presentar">${BE.t('Presentación a pantalla completa')}</button>
     ${BE.idioma?.menuItem() ?? ''}`;
 }
 function menu(abrir) {
@@ -309,7 +309,7 @@ function iniciar() {
   // El botón va en la barra superior, delante de «compartir» (index.html está congelado: lo pone este módulo).
   const cont = document.createElement('div');
   cont.className = 'estudio-ajustes';
-  cont.innerHTML = '<button type="button" class="be-btn be-btn--sm be-btn--ghost" id="estudio-boton" aria-haspopup="menu" aria-expanded="false" aria-controls="estudio-menu" title="Estudiar: lectura, grafo, recorridos, presentación"><svg class="be-i be-i--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5v13c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5Z M12 6v13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="estudio-texto">Estudio</span></button><div class="be-results estudio-menu" id="estudio-menu" role="menu" hidden></div>';
+  cont.innerHTML = `<button type="button" class="be-btn be-btn--sm be-btn--ghost" id="estudio-boton" aria-haspopup="menu" aria-expanded="false" aria-controls="estudio-menu" title="${BE.t('Estudiar: lectura, grafo, recorridos, presentación')}"><svg class="be-i be-i--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5v13c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5Z M12 6v13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="estudio-texto">${BE.t('Estudio')}</span></button><div class="be-results estudio-menu" id="estudio-menu" role="menu" hidden></div>`;
   const comp = document.getElementById('compartir');
   comp.parentNode.insertBefore(cont, comp);
   document.getElementById('estudio-boton').addEventListener('click', () => menu(document.getElementById('estudio-menu').hidden));

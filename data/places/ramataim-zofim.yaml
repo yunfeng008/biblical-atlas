@@ -4,12 +4,21 @@ name: Ramá
 names:
 - name: Ramá
   note: Forma corta que usa el relato desde 1Sa 1:19; Perspicacia la trata como Ramá, núm. 5.
+  zh:
+    name: '拉玛'
+    note: '撒母耳记上1:19起叙事所用的简称。《洞悉圣经》将其视为拉玛第5条。'
 - name: Ramataim-Zofim
   note: Nombre largo de 1Sa 1:1. La nota al pie permite leer «de Ramá, un zufita»; Perspicacia lo da por la misma ciudad.
+  zh:
+    name: '拉玛琐非'
+    note: '撒上1:1中的长名称。脚注允许读作“拉玛的苏弗人以利加拿”；《洞悉圣经》认为就是同一座城。'
 parts:
 - name: Nayot
   note: 'Nayot de Ramá (1Sa 19:18-24): sitio donde al parecer vivían profetas; Perspicacia «Nayot» cree que era un barrio
     o paraje de esta ciudad.'
+  zh:
+    name: '拿约'
+    note: '拉玛的拿约（撒上19:18-24）：看来是先知们居住的地方；《洞悉圣经》“拿约”认为它是该城的一个街区或区域。'
 type: city
 lat: 32.028056
 lon: 35.019444
@@ -39,19 +48,43 @@ links:
 - title: 'Perspicacia: «Ramá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ram%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E7%8E%9B/'
 - title: 'Perspicacia: «Ramataim-zofim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ramataim-zofim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉玛琐非”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E7%8E%9B%E7%90%90%E9%9D%9E/'
 - title: 1 Samuel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/1/
   type: bible
+  zh:
+    title: '撒母耳记上 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/1/'
 - title: 'Perspicacia: «Nayot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nayot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拿约”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E7%BA%A6/'
 - title: 1 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/19/
   type: bible
+  zh:
+    title: '撒母耳记上 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/19/'
 not_claimed:
 - 'Que fuera la Arimatea de José: Perspicacia solo dice que Rentis encajaría con las dos.'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '拉玛'
+  summary: '以法莲山区的一座城，也称为拉玛琐非。以利加拿和哈拿住在那里，撒母耳在那里出生，后来他从那里的家审判以色列。'
+  reason: '《洞悉圣经》“拉玛”第5条和“拉玛琐非”；撒上1:1，19；2:11。这不是便雅悯的拉玛。OpenBible：仅取该点。'
+  coord_note: '兰蒂斯，OpenBible的第六个认定。《洞悉圣经》提到兰提斯是优西比乌记载的一个古老传说中的地点，但并不确定。这与亚利马太是同一点。'
+  not_claimed:
+  - '是约瑟的亚利马太：《洞悉圣经》只说伦蒂斯与两者都吻合。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: cloe
 name: Cloe
 names:
 - name: Cloe
+  zh:
+    name: '革来氏'
 perspicacia: '1200000964'
 date:
   from: 55
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 55 e.c.
+  zh:
+    text: '约公元55年'
 summary: Mujer que la Biblia nombra una sola vez. Algunos de su casa, familiares o esclavos a los que conocían los corintios,
   avisaron a Pablo de las riñas de la congregación de Corinto.
 reason: Perspicacia «Cloe»; la nota de estudio de 1Co 1:11 dice que la Biblia solo la nombra aquí. La fecha es la de 1 Corintios
@@ -24,11 +28,26 @@ links:
 - title: 'Perspicacia: «Cloe»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cloe/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“革来氏”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%A9%E6%9D%A5%E6%B0%8F/'
 - title: 1 Corintios 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-corintios/1/
   type: bible
+  zh:
+    title: '哥林多前书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E4%B9%A6/1/'
 not_claimed:
 - 'Que Cloe viviera en Corinto o en Éfeso: la carta no lo dice.'
 - 'Que Cloe fuera cristiana: el texto solo habla de los de su casa.'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '革来氏'
+  summary: '圣经只提到一次的女子。她家里的人，不管是亲属还是奴仆，哥林多人认识他们，他们把哥林多会众的纷争告诉了保罗。'
+  reason: '《洞悉圣经》“革来氏”；林前1:11的学习注释说，圣经只在这里提到她。日期是圣经卷目里哥林多前书的日期。'
+  not_claimed:
+  - '革来氏住在哥林多还是以弗所：书信没有说。'
+  - '革来氏是基督徒：经文只提到她家里的人。'
+  checked_on: '2026-11-25'
+  status: pending

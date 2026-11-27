@@ -3,12 +3,16 @@ id: mica-hijo-de-mefiboset
 name: Micá
 names:
 - name: Micá
+  zh:
+    name: 米迦
 - name: Miqueas
   note: Otra forma del nombre, según Perspicacia «Micá», núm. 1.
+  zh:
+    name: 米迦
+    note: 《洞悉圣经》“米迦”第1条给出的另一种形式。
 perspicacia: 1200003031#1
 disambiguation: El hijo de Mefibóset (Perspicacia «Micá», núm. 1); no los levitas de ese nombre de días de Nehemías.
-summary: 'Hijo pequeño de Mefibóset cuando David acogió a su padre. Con él la familia de Saúl duró una generación más: sus
-  hijos fueron Pitón, Mélec, Tarea y Acaz.'
+summary: 'Hijo pequeño de Mefibóset cuando David acogió a su padre. Con él la familia de Saúl duró una generación más: sus hijos fueron Pitón, Mélec, Tarea y Acaz.'
 reason: Perspicacia «Micá», núm. 1, y «Mefibóset», núm. 2; 2Sa 9:12.
 sources:
 - it-mica
@@ -21,9 +25,15 @@ links:
 - title: 'Perspicacia: «Micá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mic%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%BF%A6/
 - title: 2 Samuel 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/9/
   type: bible
+  zh:
+    title: 撒母耳记下 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/9/
 relations:
 - type: kin
   person: mefiboset-hijo-de-jonatan
@@ -37,6 +47,8 @@ relations:
   reason: '2Sa 9:12: Mefibóset tenía un hijo pequeño llamado Micá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下9:12：米非波设有一个小儿子，名叫米迦。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -47,3 +59,10 @@ distinct_from:
 - mica-hijo-de-zicri
 - miqueas-uzielita
 - mica-levita-firmante
+zh:
+  disambiguation: 米非波设的儿子（《洞悉圣经》“米迦”第1条）；不是尼希米时代那些同名的利未人。
+  name: 米迦
+  reason: 《洞悉圣经》“米迦”第1条和“米非波设”第2条；撒下9:12。
+  summary: 米非波设的小儿子，当时大卫接纳了他的父亲。有了他，扫罗的家族又延续了一代：他的儿子是毗敦、米勒、塔利亚和亚哈斯。
+  checked_on: '2026-11-27'
+  status: pending

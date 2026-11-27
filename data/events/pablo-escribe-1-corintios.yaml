@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 55 e.c., antes de Pentecostés
+  zh:
+    text: '约公元55年，五旬节之前'
 narrative_order:
   series: 1-corintios
   order: 16021
@@ -59,20 +61,40 @@ links:
 - title: 1 Corintios 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-corintios/1/
   type: bible
+  zh:
+    title: '哥林多前书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E4%B9%A6/1/'
 - title: 1 Corintios 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-corintios/16/
   type: bible
+  zh:
+    title: '哥林多前书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E4%B9%A6/16/'
 - title: 'Perspicacia: «Corintios, Cartas a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Corintios-Cartas-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哥林多书信”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E6%9E%97%E5%A4%9A%E4%B9%A6%E4%BF%A1/'
 search: Pablo escribe 1 Corintios desde Éfeso
 history:
 - date: '2026-09-29'
   change: Sóstenes pasa a ser sostenes-companero-de-pablo, el hermano de 1Co 1:1; que sea el jefe de sinagoga de Hch 18 solo
     es posible.
   source: it-sostenes
+  zh:
+    change: '所提尼现为“保罗的同伴所提尼”，即林前1:1中的那位弟兄；他是徒18章中的会堂主管一说只是可能。'
 - date: '2026-09-29'
   change: Entre los presentes en Éfeso, Sóstenes es ahora sostenes-companero-de-pablo, no el jefe de sinagoga de Hch 18.
   source: it-sostenes
+  zh:
+    change: '在以弗所的在场者中，所提尼现为“保罗的同伴所提尼”，而不是徒18章中的会堂主管。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '保罗在以弗所写哥林多前书'
+  summary: '保罗在以弗所写信给哥林多会众，打算留到五旬节，并亲笔写了问候。当时与他在一起的有士提反、福徒拿都和亚该古，亚居拉和百基拉也问候他们。'
+  reason: '《洞悉圣经》“哥林多书信”和圣经卷目把这封信定在以弗所约55年；研究3根据林前15:32给它断代。所提尼与保罗一起寄出这封信（林前1:1）。'
+  search: '保罗 写 哥林多前书 从以弗所'
+  checked_on: '2026-11-25'
+  status: pending

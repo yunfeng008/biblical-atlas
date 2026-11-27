@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: 'entre 1750 y 1728 a.e.c. (tiempo narrativo: después de la venta de José y antes de que Pérez entre en Egipto con
     Jacob)'
+  zh:
+    text: '公元前1750至1728年（叙事时间：约瑟被卖之后、法勒斯随雅各进入埃及之前）'
 places:
 - adulam
 - aczib-de-juda
@@ -48,5 +50,15 @@ links:
 - title: Génesis 38 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/38/
   type: bible
+  zh:
+    title: '创世记 38（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/38/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '犹大娶书亚的女儿，生了三个儿子'
+  summary: '犹大离开哥哥们，在亚杜兰人希拉附近安营。他娶了迦南人书亚的女儿，她给他生了珥、俄南和示拉；示拉生在亚革悉。'
+  reason: '约瑟被卖之后（公元前1750年，研究3），法勒斯于公元前1728年下到埃及之前（《洞悉圣经》“法勒斯”）。没有叙事次序：与后面的事重叠。'
+  checked_on: '2026-11-25'
+  status: pending

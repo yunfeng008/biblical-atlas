@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: durante la conquista de Canaán, tras la campaña del sur)'
+  zh:
+    text: '公元前1473年到1467年之间（叙事时间：征服迦南期间，南方战役之后）'
 companions: []
 summary: Jabín de Hazor reúne a los reyes del norte junto a las aguas de Merom. Josué los sorprende, los persigue hasta Sidón,
   Misrefot-Maim y el valle de Mizpé, y a la vuelta toma y quema Hazor.
@@ -41,6 +43,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: durante la conquista de Canaán, tras la campaña del sur)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：征服迦南期间，南方战役之后）'
   note: El texto no dice desde dónde sale Josué.
   reason: 'Jos 11:7: Josué cae de improviso sobre los reyes en las aguas de Merom. Fecha del suceso «Josué vence a los reyes
     del norte en las aguas de Merom».'
@@ -50,6 +54,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文没有说约书亚从哪里出发。'
+    reason: '书11:7：约书亚突然袭击米伦水边的诸王。日期见“约书亚在米伦水边击败北方诸王”事件。'
 - order: 2
   place: sidon
   reference: Jos 11:8
@@ -61,6 +68,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: durante la conquista de Canaán, tras la campaña del sur)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：征服迦南期间，南方战役之后）'
   note: Límite de la persecución.
   reason: Jos 11:8 lleva la persecución hasta Sidón la Grande. El versículo da tres extremos, no un orden de marcha, ni dice
     que Josué llegara. Fecha del suceso «Josué vence a los reyes del norte en las aguas de Merom».
@@ -68,6 +77,9 @@ stops:
   - josue-11
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '追击的极限。'
+    reason: '书11:8说追击直到大西顿。那节经文给出三个终点，没有进军次序，也没有说约书亚到了那里。日期见“约书亚在米伦水边击败北方诸王”事件。'
 - order: 3
   place: misrefot-maim
   reference: Jos 11:8
@@ -79,6 +91,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: durante la conquista de Canaán, tras la campaña del sur)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：征服迦南期间，南方战役之后）'
   note: null
   reason: Jos 11:8 nombra Misrefot-Maim en la persecución. El versículo da tres extremos, no un orden de marcha. Fecha del
     suceso «Josué vence a los reyes del norte en las aguas de Merom».
@@ -86,6 +100,8 @@ stops:
   - josue-11
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    reason: '书11:8在追击中提到米斯利弗玛音。那节经文给出三个终点，没有进军次序。日期见“约书亚在米伦水边击败北方诸王”事件。'
 - order: 4
   place: tierra-de-mizpa
   reference: Jos 11:8
@@ -97,6 +113,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: durante la conquista de Canaán, tras la campaña del sur)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：征服迦南期间，南方战役之后）'
   note: El valle de Mizpé.
   reason: Jos 11:8 lleva también la persecución al valle de Mizpé, al este. El versículo no da un orden de marcha. Fecha del
     suceso «Josué vence a los reyes del norte en las aguas de Merom».
@@ -104,6 +122,9 @@ stops:
   - josue-11
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '米斯巴谷地。'
+    reason: '书11:8说追击也到了东边的米斯巴谷地。那节经文没有给出进军次序。日期见“约书亚在米伦水边击败北方诸王”事件。'
 - order: 5
   place: hazor
   reference: Jos 11:10-13
@@ -115,6 +136,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: durante la conquista de Canaán, tras la campaña del sur)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：征服迦南期间，南方战役之后）'
   note: La única ciudad del norte que quemó.
   reason: 'Jos 11:10: Josué vuelve y conquista Hazor, y 11:13 dice que fue la única que quemó. Fecha del suceso «Josué toma
     Hazor y la quema».'
@@ -123,3 +146,12 @@ stops:
   - it-hazor
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '北方唯一被烧的城。'
+    reason: '书11:10：约书亚回来攻取夏琐，书11:13说那是唯一被烧的城。日期见“约书亚攻取夏琐，放火烧城”事件。'
+zh:
+  name: '约书亚在北方的战役'
+  summary: '夏琐王耶宾召集北方诸王在米伦水边。约书亚突袭他们，追赶直到西顿、米斯利弗玛音和米斯巴谷地，回来攻取夏琐，放火烧城。'
+  reason: '书11:1-15给出各站。没有具体年份：在南方战役之后、全面征服结束之前，研究3把全面征服的结束定在公元前1467年。'
+  checked_on: '2026-11-25'
+  status: pending

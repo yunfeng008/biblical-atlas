@@ -3,6 +3,8 @@ id: zaqueo
 name: Zaqueo
 names:
 - name: Zaqueo
+  zh:
+    name: '撒该'
 relations:
 - type: lived_in
   place: jerico
@@ -13,6 +15,8 @@ relations:
   reason: Lu 19:1-5 lo sitúa en Jericó y Jesús se aloja en su casa; que viviera allí se deduce del relato.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路19:1–5把他放在耶利哥，耶稣住在他家；他住在那里是从叙述中推断的。'
 - type: disciple_of
   person: jesus
   inferred: true
@@ -23,6 +27,8 @@ relations:
     de conducta.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“撒该”（第1段）说他成了基督的门徒；路19:6–10讲他在家里接待耶稣、改变了行为。'
 - type: kin
   person: abrahan
   word: ancestor
@@ -34,6 +40,8 @@ relations:
     que Jesús buscaba.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路19:9：耶稣说他也是亚伯拉罕的子孙；《耶稣——道路、真理、生命》第99章把他算在耶稣寻找的迷失的后代当中。'
 summary: Rico jefe de cobradores de impuestos en Jericó, de baja estatura. Se subió a un árbol para ver a Jesús,
   lo hospedó en su casa y prometió devolver cuatro veces lo que había sacado con engaño.
 reason: Perspicacia «Zaqueo» (párr. 2-3), que sitúa la visita en la primavera de 33; Lu 19:1-10.
@@ -44,10 +52,23 @@ links:
 - title: 'Perspicacia: «Zaqueo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zaqueo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒该”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%AF%A5/'
 - title: Lucas 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/19/
   type: bible
+  zh:
+    title: '路加福音 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/19/'
 search: Zaqueo
 perspicacia: '1200004650'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '撒该'
+  search: '撒该'
+  summary: '耶利哥的有钱的税吏长，个子矮小。他爬上树去看耶稣，在家里接待了耶稣，并承诺把用欺骗手段得来的钱四倍还回去。'
+  reason: '《洞悉圣经》“撒该”（第2–3段），把那次访问定在33年春天；路19:1–10。'
+  checked_on: '2026-11-25'
+  status: pending

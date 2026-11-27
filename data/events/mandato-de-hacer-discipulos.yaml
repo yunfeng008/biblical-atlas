@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Entre el 17 de nisán y el 25 de iyar de 33 e.c.
+  zh:
+    text: '公元33年尼散月17日至以珥月25日之间'
 places:
 - galilea
 people:
@@ -47,17 +49,33 @@ history:
   change: Entre los once de Mt 28:16 va Bartolomé (Mt 10:3), que ahora tiene ficha; sale natanael. Van en dos fichas con mismo_que
     pendiente, porque Perspicacia y la nota de Mt 10:3 solo lo dan como probable.
   source: mateo-28
+  zh:
+    change: '在太28:16的十一位当中，巴多罗买（太10:3）现在有自己的档案；拿但业去掉。两人分列两个档案，同为一人的判定待定，因为《洞悉圣经》和太10:3的学习注释只说很可能。'
 - date: '2026-09-29'
   change: orden 125 pasa a 130 para dejar sitio a las cinco apariciones del 16 de nisán (125-129), que van tras la resurrección
     (124).
   source: tnm-a7-h
+  zh:
+    change: '次序125改为130，给尼散月16日的五次显现（125-129）留出位置，它们排在复活（124）之后。'
 - date: '2026-09-29'
   change: 'orden 130 pasa a 132: Jn 21:14 hace de la aparición junto al mar la tercera al grupo, tras las dos de Jn 20, y
     jy la pone antes del mandato (cap. 136 y 137).'
   source: juan-21
+  zh:
+    change: '次序130改为132：约21:14把海边的显现算作向群体显现的第三次，在约翰福音20章的两次之后；《耶稣》一书把它放在使命之前（第136、137章）。'
 - date: '2026-09-29'
   change: 'Hch 1:4-8 no pasa en Galilea: los v. 4 y 5 son una reunión en Jerusalén (jy, cap. 137) y los v. 6-8, la última
     conversación en el monte de los Olivos (bt, cap. 2, párr. 8). Queda Hch 1:3.'
   source: hechos-1
+  zh:
+    change: '徒1:4-8不是发生在加利利：第4、5节是在耶路撒冷的聚会（《耶稣》第137章），第6-8节是橄榄山上的最后一次谈话（《为上帝的王国作彻底的见证》第2章第8段）。只留徒1:3。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在加利利吩咐人去使人做门徒'
+  summary: '在加利利的一座山上，耶稣说他已经得了天上地下所有的权柄，吩咐门徒去使万国的人做门徒。'
+  reason: '附录A7-H的表格给出了日期和地点。太28:16的学习注释说到场的门徒似乎超过五百人（林前15:6）。太28:16说去的是十一位门徒：人物里列出十一位使徒。'
+  search: '在加利利吩咐人去使人做门徒'
+  checked_on: '2026-11-25'
+  status: pending

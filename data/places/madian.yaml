@@ -3,8 +3,13 @@ id: madian
 name: Madián
 names:
 - name: Madián
+  zh:
+    name: 米甸
 - name: Tierra de Madián
   note: Así la llaman 1Re 11:18 y Hab 3:7.
+  zh:
+    name: 米甸地
+    note: 王上11:18和哈3:7这样叫它。
 type: region
 lat: 28.4947
 lon: 35.0122
@@ -35,23 +40,44 @@ links:
 - title: 'Perspicacia: «Madián, madianitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Madi%C3%A1n-madianitas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米甸”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%94%B8/
 - title: Éxodo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/2/
   type: bible
+  zh:
+    title: 出埃及记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/2/
 history:
 - date: '2026-09-29'
   source: numeros-31
   change: Añade que en vida de Moisés muchos madianitas vivían junto a Moab y al reino de Sehón (Nú 31:8-12; Perspicacia «Madián,
     madianitas», núm. 3).
+  zh:
+    change: 补充说，摩西在世时，许多米甸人住在摩押和西宏王国附近（民31:8-12；《洞悉圣经》“米甸，米甸人”第3条）。
 - date: '2026-09-29'
   source: numeros-31
   change: Cita el párrafo de Perspicacia que sitúa a los madianitas de Números junto a Moab y Sehón.
+  zh:
+    change: 引用《洞悉圣经》把民数记的米甸人放在摩押和西宏附近的那一段。
 - date: '2026-09-29'
   source: numeros-31
   change: Aclara que el punto de Aqaba no representa a los madianitas de Números 22-31.
+  zh:
+    change: 说明亚喀巴的点不代表民数记22-31章的米甸人。
 - date: '2026-09-29'
   source: it-madian
   change: Devuelve al resumen las cautelas de Perspicacia, que da la zona de Aqaba como lo que se cree y a los madianitas de
     junto a Moab como lo que parece.
+  zh:
+    change: 把《洞悉圣经》的谨慎说法放回摘要：亚喀巴一带是认为的范围，摩押旁边的米甸人是看来的情况。
 checked_on: '2026-09-30'
 status: verified
+zh:
+  coord_note: OpenBible 的代表点，在亚喀巴湾以东；这个地区的范围不知道。它没有定位民22-31章的米甸人，他们住在摩押旁边。
+  name: 米甸
+  reason: 《洞悉圣经》“米甸，米甸人”第3条第13和第14段：它的范围不知道，摩西在世时，许多人住在摩押和西宏王国附近（民22:4；31:8-12）。出2:15-21。OpenBible：只取这个点。
+  summary: 米甸人的土地，米甸是亚伯拉罕的儿子；认为主要在亚喀巴湾以东。摩西在那里住了约四十年，娶了西坡拉。看来当时许多人住在摩押旁边。
+  checked_on: '2026-11-25'
+  status: pending

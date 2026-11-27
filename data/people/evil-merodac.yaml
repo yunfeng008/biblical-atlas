@@ -3,10 +3,18 @@ id: evil-merodac
 name: Evil-Merodac
 names:
 - name: Evil-Merodac
+  zh:
+    name: 以未米罗达
 - name: Evil-merodac
   note: Grafía de Perspicacia.
+  zh:
+    name: 以未米罗达
+    note: 《洞悉圣经》的拼法。
 - name: Awel-Marduk
   note: Nombre babilonio que recoge Perspicacia, también escrito Amil-Marduk.
+  zh:
+    name: 亚威马尔杜克
+    note: 《洞悉圣经》收录的巴比伦名字，也写作亚米马尔杜克。
 date:
   from: -580
   to: -580
@@ -15,6 +23,8 @@ date:
   type: anchored
   chronology: tnm
   text: 581 a.e.c.
+  zh:
+    text: 公元前581年
 perspicacia: '1200001453'
 summary: Rey de Babilonia que sucedió a Nabucodonosor en 581 a.e.c. Ese mismo año liberó a Joaquín, rey de Judá, lo trató
   con bondad y lo puso por encima de los demás reyes cautivos.
@@ -27,9 +37,15 @@ links:
 - title: 'Perspicacia: «Evil-merodac»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Evil-merodac/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以未米罗达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%9C%AA%E7%B1%B3%E7%BD%97%E8%BE%BE/
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: 列王纪下 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/
 relations:
 - type: succeeds
   person: nabucodonosor-ii
@@ -41,6 +57,8 @@ relations:
   reason: 'Perspicacia «Evil-merodac»: sucedió a Nabucodonosor en 581. 2Re 25:27 solo dice que acababa de hacerse rey.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以未米罗达”：他在公元前581年接续尼布甲尼撒。王下25:27只说他刚刚登基。
 - type: kin
   person: nabucodonosor-ii
   word: father
@@ -53,6 +71,8 @@ relations:
     un jarrón de cerca de Susa que dice lo mismo.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下25:27没有提他的父亲；《洞悉圣经》“尼布甲尼撒”第1段说他是尼布甲尼撒的儿子，“以未米罗达”引用书珊附近出土的一个花瓶，上面也是这样说的。
 - type: lived_in
   place: babilonia
   inferred: false
@@ -63,5 +83,14 @@ relations:
   reason: '2Re 25:27, 28: rey de Babilonia, donde tenía presos a Joaquín y a otros reyes.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下25:27、28：他是巴比伦王，约雅斤和其他被掳的王都囚在他那里。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以未米罗达
+  reason: 《洞悉圣经》“以未米罗达”；王下25:27-30（平行记载：耶52:31-34）。
+  summary: 巴比伦王，在公元前581年接续尼布甲尼撒。同年，他释放了犹大王约雅斤，善待他，让他的地位高过其他被掳的王。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: haran-hijo-de-caleb
 name: Harán
 names:
 - name: Harán
+  zh:
+    name: 哈兰
 perspicacia: 1200001872#3
 summary: Judaíta, hijo que Caleb tuvo con Efá, su concubina. Fue padre de Gazez.
 reason: Perspicacia «Harán», núm. 3; 1Cr 2:46.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Harán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Har%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%85%B0/
 relations:
 - type: kin
   person: caleb-hijo-de-hezron
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:46: Efá, la concubina de Caleb, lo dio a luz.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:46：迦勒的妾以法生了他。
 - type: kin
   person: efa-concubina-de-caleb
   word: mother
@@ -32,6 +39,8 @@ relations:
   reason: '1Cr 2:46: Efá lo dio a luz.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:46：以法生了他。
 - type: kin
   person: moza-hijo-de-caleb
   word: brother
@@ -41,9 +50,19 @@ relations:
   reason: '1Cr 2:46: Harán y Mozá, hijos de Efá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:46：哈兰和摩撒都是以法的儿子。
 disambiguation: Harán hijo de Caleb, de Judá; no Harán hijo de Taré, hermano de Abrahán y padre de Lot.
 distinct_from:
 - haran-hijo-de-tare
 - haran-hijo-de-simei
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 迦勒的儿子哈兰，属犹大支派；不是他拉的儿子哈兰，即亚伯拉罕的兄弟、罗得的父亲。
+  name: 哈兰
+  reason: 《洞悉圣经》“哈兰”第3条；代上2:46。
+  summary: 犹大人，是迦勒和他的妾以法所生的儿子。他是加薛的父亲。
+  checked_on: '2026-11-27'
+  status: pending

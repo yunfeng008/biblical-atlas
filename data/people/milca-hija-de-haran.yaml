@@ -3,6 +3,8 @@ id: milca-hija-de-haran
 name: Milcá
 names:
 - name: Milcá
+  zh:
+    name: 密迦
 perspicacia: 1200003052#1
 disambiguation: Milcá la esposa de Nacor; no Milcá hija de Zelofehad.
 summary: Hija de Harán y sobrina de Abrán, casada con su tío Nacor. Uno de sus ocho hijos, Betuel, fue el padre de Rebeca.
@@ -16,15 +18,27 @@ links:
 - title: 'Perspicacia: «Milcá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Milc%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“密迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AF%86%E8%BF%A6/
 - title: Génesis 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/11/
   type: bible
+  zh:
+    title: 创世记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/11/
 - title: Génesis 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/22/
   type: bible
+  zh:
+    title: 创世记 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/22/
 - title: Génesis 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/24/
   type: bible
+  zh:
+    title: 创世记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/24/
 relations:
 - type: kin
   person: haran-hijo-de-tare
@@ -35,6 +49,8 @@ relations:
   reason: 'Gé 11:29: Harán era el padre de Milcá y de Iscá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创11:29：哈兰是密迦和亦迦的父亲。
 - type: kin
   person: isca
   word: sister
@@ -44,6 +60,8 @@ relations:
   reason: Gé 11:29 las nombra juntas como hijas de Harán.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创11:29把她们一起列为哈兰的女儿。
 - type: kin
   person: nacor-hijo-de-tare
   word: uncle
@@ -54,7 +72,17 @@ relations:
   reason: 'Perspicacia «Milcá», núm. 1: su esposo Nacor era también su tío (Gé 11:27, 29).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“密迦”第1条：她的丈夫拿鹤也是她的叔叔（创11:27、29）。
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
 - milca-hija-de-zelofehad
+
+zh:
+  disambiguation: 拿鹤的妻子密迦；不是西罗非哈的女儿密迦。
+  name: 密迦
+  reason: 《洞悉圣经》“密迦”第1条；创11:29和22:20-23。
+  summary: 哈兰的女儿，亚伯兰的侄女，嫁给叔叔拿鹤。她的八个儿子之一是伯土利，伯土利是利百加的父亲。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,7 +3,11 @@ id: reelaya
 name: Reelaya
 names:
 - name: Reelaya
+  zh:
+    name: '利来雅'
 - name: Raamías
+  zh:
+    name: '拉米'
 perspicacia: '1200003671'
 summary: Nombre que aparece junto a Zorobabel y Jesúa al frente de la lista de los que volvieron en 537 a.e.c. Nehemías lo
   escribe Raamías.
@@ -16,6 +20,9 @@ links:
 - title: 'Perspicacia: «Reelaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Reelaya/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利来雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%9D%A5%E9%9B%85/'
 relations:
 - type: lived_in
   place: juda
@@ -26,5 +33,13 @@ relations:
   reason: 'Esd 2:1, 2: volvió con Zorobabel a Jerusalén y Judá, donde cada familia fue a su ciudad.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '拉2:1、2：他与所罗巴伯一同回到耶路撒冷和犹大，各家族回到自己的城。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '利来雅'
+  summary: '与所罗巴伯和耶书亚一同列在公元前537年回归者名单前列的名字。尼希米记写作拉米。'
+  reason: '《洞悉圣经》“利来雅”；拉2:2。'
+  checked_on: '2026-11-27'
+  status: pending

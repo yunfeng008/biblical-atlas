@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Entre el 17 de nisán y el 25 de iyar de 33 e.c.
+  zh:
+    text: '公元33年尼散月17日至以珥月25日之间'
 places:
 - jerusalen
 people:
@@ -44,16 +46,32 @@ history:
   change: Los once de este suceso siguen la lista de apóstoles, que nombra a Bartolomé (Mt 10:3); sale natanael, que tiene
     ficha aparte con mismo_que pendiente.
   source: mateo-10
+  zh:
+    change: '这次的十一位使徒按使徒名单，名单里有巴多罗买（太10:3）；拿但业去掉，他另有单独档案，同为一人的判定待定。'
 - date: '2026-09-29'
   change: La razón citaba Lu 24:33, 36, que cuenta la aparición del 16 de nisán sin Tomás y no esta; se quita Lucas 24 de
     razón y fuentes.
   source: lucas-24
+  zh:
+    change: '原因原来引用路24:33、36，那是讲尼散月16日没有多马的显现，不是这次；从原因和来源中去掉路加福音24章。'
 - date: '2026-09-29'
   change: 'Sale lucas-24: Lucas no narra esta aparición.'
   source: lucas-24
+  zh:
+    change: '去掉 lucas-24：路加没有讲述这次显现。'
 - date: '2026-09-29'
   change: orden 125 pasa a 130 para dejar sitio a las cinco apariciones del 16 de nisán (125-129), que van tras la resurrección
     (124).
   source: tnm-a7-h
+  zh:
+    change: '次序125改为130，给尼散月16日的五次显现（125-129）留出位置，它们排在复活（124）之后。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '向门徒显现，多马也在场'
+  summary: '八天后，耶稣再次向门徒显现，这次多马也在场。多马此前一直怀疑，这时认出耶稣是他的主、他的上帝。'
+  reason: '附录A7-H的表格给出了日期和地点，附录A7-G给出33年。约20:24-26说，多马是十二使徒之一，现在和其他人在一起；除去加略人犹大，剩下十一位，人物里列出这十一位。'
+  search: '耶稣显现 门徒 多马'
+  checked_on: '2026-11-25'
+  status: pending

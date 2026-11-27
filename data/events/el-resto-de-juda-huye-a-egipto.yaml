@@ -41,12 +41,27 @@ links:
 - title: 'Perspicacia: «Johanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Johan%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约哈南”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%93%88%E5%8D%97/'
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: '列王纪下 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/'
 history:
 - date: '2026-10-12'
   change: El resumen añade a Baruc, que también va a Egipto, y la llegada a Tahpanhés, que cuenta Jer 43:6, 7.
   source: jeremias-43
+  zh:
+    change: '概述加上巴录，他也去埃及，以及到达达比匿，耶43:6、7讲了这事。'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '犹大剩下的人逃往埃及'
+  summary: '基大利死后，因害怕迦勒底人，约哈难和其他首领不听耶利米的话，把剩下的人都带到埃及，直到达比匿，同去的有耶利米和巴录。'
+  reason: '研究3第6段：七月暗杀之后他们逃走了，到公元前607年10月1日左右，土地已经荒凉。《洞悉圣经》“约哈南”第5条。'
+  checked_on: '2026-11-25'
+  status: pending

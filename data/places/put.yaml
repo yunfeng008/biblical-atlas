@@ -4,6 +4,9 @@ name: Put
 names:
 - name: Put
   note: Pueblo que desciende de Put, hijo de Cam (Gé 10:6), y su tierra.
+  zh:
+    name: '普特'
+    note: '含的儿子普特的后代（创10:6）及其土地。'
 type: region
 lat: 32.820946
 lon: 21.851229
@@ -29,8 +32,23 @@ links:
 - title: 'Perspicacia: «Put»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Put/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“普特”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%99%AE%E7%89%B9/'
 - title: Nahúm 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nah%C3%BAm/3/
   type: bible
+  zh:
+    title: '那鸿书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%82%A3%E9%B8%BF%E4%B9%A6/3/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '普特'
+  summary: '含的儿子弗的后代之地，他们为埃及提供军队，为推罗提供雇佣兵。《洞悉圣经》把他们与北非的利比亚人联系起来，不过鸿3:9把他们分开提到。'
+  reason: '《洞悉圣经》“普特”第1至3段；鸿3:9。其中说，今天人们通常不接受普特就是埃及的蓬特。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible将普特等同于利比亚，并给出昔兰尼的坐标点，与利比亚条目相同。《洞悉圣经》只认为与利比亚人的这种联系有可能。'
+  not_claimed:
+  - '普特是利比亚：《洞悉圣经》只认为这种关系有可能，而拿3:9把普特人和利比亚人列为不同的民族。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 980 y 978 a.e.c. (tiempo narrativo: reinado de Abías)'
+  zh:
+    text: '公元前980至978年间（叙事时间：亚比雅在位期间）'
 narrative_order:
   series: 2-cronicas
   order: 13019
@@ -35,3 +37,10 @@ sources:
 - tnm-a6-a
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '亚比雅从耶罗波安手里夺取伯特利、耶沙拿和以弗伦'
+  summary: '亚比雅追赶耶罗波安，夺取了伯特利、耶沙拿和以弗伦连同所属的村庄。亚比雅在世的时候，耶罗波安再也没有恢复势力。'
+  reason: '代下13:19、20；《洞悉圣经》“亚比雅”第5条和“以弗伦”，认为以弗伦在以法莲。亚比雅在位期间，公元前980-978年（附录A6-A）。只有亚比雅定位在伯特利：耶罗波安当时在逃。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: elcana-hijo-de-mahat
 name: Elcaná
 names:
 - name: Elcaná
+  zh:
+    name: 以利加拿
 perspicacia: 1200001326#3
 disambiguation: Elcaná hijo de Máhat (1Cr 6:26, 35); no es ninguno de los otros Elcaná que numera Perspicacia «Elqaná».
 distinct_from:
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Elqaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elqan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利加拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E5%8A%A0%E6%8B%BF/
 relations:
 - type: kin
   person: mahat-hijo-de-amasai
@@ -33,5 +38,15 @@ relations:
   reason: '1Cr 6:35: Elcaná, «hijo de Máhat».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:35：以利加拿是“玛哈的儿子”。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 玛哈的儿子以利加拿（代上6:26、35）；不是《洞悉圣经》“以利加拿”条下编号的其他以利加拿。
+  name: 以利加拿
+  reason: 《洞悉圣经》“以利加拿”第3条；代上6:26、35。
+  summary: 哥辖家族的利未人，看来是玛哈的儿子、琐菲或苏弗的父亲，在撒母耳的家谱中。
+  checked_on: '2026-11-27'
+  status: pending

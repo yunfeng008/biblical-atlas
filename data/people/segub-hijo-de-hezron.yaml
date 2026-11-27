@@ -3,6 +3,8 @@ id: segub-hijo-de-hezron
 name: Segub
 names:
 - name: Segub
+  zh:
+    name: 西割
 perspicacia: 1200003883#1
 summary: Hijo de Hezrón, de Judá, y de la hija de Makir, con quien Hezrón se casó a los 60 años. Fue padre de Jaír, el de
   las aldeas de Galaad.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Segub»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Segub/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西割”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%89%B2/
 relations:
 - type: kin
   person: hezron-hijo-de-perez
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 2:21: Hezrón y la hija de Makir tuvieron a Segub.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:21：希斯伦和玛吉的女儿生了西割。
 - type: kin
   person: makir-hijo-de-manases
   word: grandfather
@@ -34,9 +41,19 @@ relations:
   reason: '1Cr 2:21: su madre era hija de Makir.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:21：他母亲是玛吉的女儿。
 disambiguation: Segub hijo de Hezrón, padre de Jaír; no Segub hijo de Hiel de Betel, que murió cuando su padre reconstruyó
   Jericó.
 distinct_from:
 - segub-hijo-de-hiel
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 希斯伦的儿子西割，睚珥的父亲；不是伯特利人希伊勒的儿子西割，西割在父亲重建耶利哥时死了。
+  name: 西割
+  reason: 《洞悉圣经》“西割”第1条和“希斯伦”第2条；代上2:21、22。
+  summary: 犹大人希斯伦的儿子，母亲是玛吉的女儿，希斯伦六十岁时娶了她。他是睚珥的父亲，睚珥就是基列村庄的那位睚珥。
+  checked_on: '2026-11-27'
+  status: pending

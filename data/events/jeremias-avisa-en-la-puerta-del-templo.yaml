@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 628 a.e.c. (al comienzo del reinado de Jehoiaquim)
+  zh:
+    text: 约公元前628年（约雅敬登基之初）
 narrative_order:
   series: jeremias
   order: 7001
@@ -41,8 +43,21 @@ links:
 - title: Jeremías 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/7/
   type: bible
+  zh:
+    title: 耶利米书 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/7/
 - title: Jeremías 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/8/
   type: bible
+  zh:
+    title: 耶利米书 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/8/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: 耶利米在圣殿门口警告说，圣殿救不了他们
+  summary: 在圣殿的一个门口，耶利米告诉犹大：圣殿保护不了他们：如果他们继续偷盗、流无辜人的血、拜偶像，这殿要像示罗一样，这地要成为废墟。
+  reason: 耶7:2把这个信息放在圣殿门口。《上帝通过耶利米对我们说话》第2章第12段把它放在约雅敬登基之初（公元前628年，附表A6-B）。《圣经全部是受上帝感示的，都是有益的》第24卷第10–12段把耶7:1–10:25连在一起。
+  checked_on: '2026-11-25'
+  status: pending

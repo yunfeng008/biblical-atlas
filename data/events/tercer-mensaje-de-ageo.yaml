@@ -2,6 +2,8 @@
 id: tercer-mensaje-de-ageo
 title: Ageo pregunta a los sacerdotes sobre lo impuro
 date:
+  zh:
+    text: '公元前520年基斯流月24日'
   from: -519
   to: -519
   precision: day
@@ -35,8 +37,21 @@ links:
 - title: 'Perspicacia: «Ageo, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ageo-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈该书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%AF%A5%E4%B9%A6/'
 - title: Ageo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ageo/2/
   type: bible
+  zh:
+    title: '哈该书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%88%E8%AF%A5%E4%B9%A6/2/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '哈该向祭司询问关于不洁的事'
+  summary: '哈该用两个问题问祭司，说明圣洁不能传染，而不洁却能传染：由于他们离弃圣殿，百姓和他们的祭物都成了不洁的。从那天起，耶和华要赐福给他们。'
+  reason: '哈该书2:10给出大利乌第二年九月基斯流月24日：按《洞悉圣经》「哈该书」为公元前520年。《圣经全部是受上帝感示的，都是有益的》第11段算出距前一个信息两个月零三天。'
+  checked_on: '2026-11-25'
+  status: pending

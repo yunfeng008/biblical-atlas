@@ -3,6 +3,8 @@ id: ezer-hijo-de-seir
 name: Ézer
 names:
 - name: Ézer
+  zh:
+    name: 以谢
 perspicacia: 1200001472#1
 disambiguation: Ézer hijo de Seír; no los Ézer de Efraín, Judá o Gad ni los del tiempo de Nehemías.
 summary: 'Hijo de Seír y jeque de los horeos en Seír. Tuvo tres hijos: Bilhán, Zaaván y Acán. Más tarde los edomitas echaron
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Ézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%B0%A2/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: seir
@@ -31,6 +39,8 @@ relations:
   reason: 'Gé 36:21: hijo de Seír el horeo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:21：他是何利人西珥的儿子。
 - type: lived_in
   place: seir
   inferred: false
@@ -40,6 +50,8 @@ relations:
   reason: 'Gé 36:21, 30: jeque horeo en la tierra de Seír.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:21、30：他在西珥地做何利族长。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -48,3 +60,11 @@ distinct_from:
 - ezer-el-gadita
 - ezer-hijo-de-jesua
 - ezer-sacerdote-de-la-inauguracion
+
+zh:
+  disambiguation: 西珥的儿子以谢；不是以法莲、犹大或迦得的以谢，也不是尼希米时代的以谢。
+  name: 以谢
+  reason: 《洞悉圣经》“以谢”第1条；创36:21、27、30。
+  summary: 西珥的儿子，在西珥做何利人的族长。他有三个儿子：辟罕、撒完和亚干。后来以东人赶走并灭绝了何利人。
+  checked_on: '2026-11-27'
+  status: pending

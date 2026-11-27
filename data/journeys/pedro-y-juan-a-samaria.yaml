@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+  zh:
+    text: '公元33–36年之间（叙事时间：司提反死后、探望哥尼流之前）'
 narrative_order:
   series: pedro
   order: 2
@@ -37,6 +39,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+    zh:
+      text: '公元33–36年之间（叙事时间：司提反死后、探望哥尼流之前）'
   note: null
   reason: 'Hch 8:14: los apóstoles que están en Jerusalén envían a Pedro y a Juan. Fecha del suceso pedro-y-juan-en-samaria.'
   sources:
@@ -44,6 +48,8 @@ stops:
   - bt-7
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '徒8:14：在耶路撒冷的使徒派彼得和约翰去。日期见“彼得和约翰在撒马利亚”事件。'
 - order: 2
   place: region-de-samaria
   reference: Hch 8:14-24
@@ -55,6 +61,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+    zh:
+      text: '公元33–36年之间（叙事时间：司提反死后、探望哥尼流之前）'
   note: El mismo lugar que el suceso.
   reason: 'Hch 8:14-17: llegan a Samaria e imponen las manos a los bautizados. Lugar y fecha del suceso pedro-y-juan-en-samaria.'
   sources:
@@ -62,6 +70,9 @@ stops:
   - bt-7
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '和事件同一个地点。'
+    reason: '徒8:14-17：他们到了撒马利亚，按手在受浸的人身上。地点和日期见“彼得和约翰在撒马利亚”事件。'
 - order: 3
   place: jerusalen
   reference: Hch 8:25
@@ -73,6 +84,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+    zh:
+      text: '公元33–36年之间（叙事时间：司提反死后、探望哥尼流之前）'
   note: Predican en muchas aldeas de samaritanos por el camino.
   reason: Hch 8:25 dice que regresan a Jerusalén. Fecha del suceso pedro-y-juan-en-samaria.
   sources:
@@ -80,3 +93,12 @@ stops:
   - bt-7
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们在路上向许多撒马利亚村庄传道。'
+    reason: '徒8:25说他们回耶路撒冷去。日期见“彼得和约翰在撒马利亚”事件。'
+zh:
+  name: '彼得和约翰在撒马利亚'
+  summary: '使徒派彼得和约翰去撒马利亚，让新信的人领受圣灵。他们拒绝了西门的钱，回去耶路撒冷的路上在许多撒马利亚村庄传道。'
+  reason: '徒8:14和25给出往返。日期见“彼得和约翰在撒马利亚”事件。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: rio-de-egipto
 name: Río de Egipto
 names:
 - name: Río de Egipto
+  zh:
+    name: '埃及河'
 type: river
 lat: null
 lon: null
@@ -24,6 +26,9 @@ candidates:
     a las tribus.
   coord_source: openbible:a7a59b4
   coord_url: https://www.openbible.info/geo/ancient/a7a59b4/brook-of-egypt
+  zh:
+    name: '阿里什干河（埃及的干河）'
+    reason: '评论者通常把它等同于埃及的急流谷；若应许指的是分给各支派的领土，则相符。'
 - name: Brazo más oriental del Nilo (Sihor)
   geometry:
     type: point
@@ -37,6 +42,9 @@ candidates:
   reason: Encaja si la promesa abarca todo lo que llegaría a dominar el reino de Israel, hasta la frontera de Egipto.
   coord_source: openbible:a305f43
   coord_url: https://www.openbible.info/geo/ancient/a305f43/shihor-1
+  zh:
+    name: '尼罗河最东支流（西曷）'
+    reason: '若应许涵盖以色列王国终将统治的全部地区，直到埃及边界，则吻合。'
 summary: Límite suroeste de la tierra que Jehová prometió a la descendencia de Abrán. No está claro si es el valle torrencial
   de Egipto o un brazo del Nilo.
 reason: Perspicacia «Río de Egipto» y «Sihor», último párrafo; Gé 15:18. Depende de si la promesa habla de la tierra de las
@@ -50,8 +58,20 @@ links:
 - title: 'Perspicacia: «Río de Egipto»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/R%C3%ADo-de-Egipto/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“埃及河”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%83%E5%8F%8A%E6%B2%B3/'
 - title: 'Perspicacia: «Sihor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sihor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西曷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%9B%B7/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '埃及河'
+  summary: '耶和华应许给亚伯兰后裔之地的西南边界。不清楚它是指埃及的溪谷，还是尼罗河的一条支流。'
+  reason: '《洞悉圣经》“埃及河”和“西曷”，最后一段；创15:18。取决于该应许指的是各支派的土地还是以色列将统治的全部地区。'
+  checked_on: '2026-11-27'
+  status: pending

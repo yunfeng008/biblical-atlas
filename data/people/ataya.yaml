@@ -3,6 +3,8 @@ id: ataya
 name: Ataya
 names:
 - name: Ataya
+  zh:
+    name: 亚他雅
 perspicacia: '1200000456'
 summary: Judaíta de la línea de Pérez que vivía en Jerusalén en tiempos de Nehemías, después de volver del destierro. Ne 11:4
   da su linaje hasta Mahalalel.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Ataya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ataya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚他雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BB%96%E9%9B%85/
 relations:
 - type: kin
   person: uzias-hijo-de-zacarias
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 11:4: Ataya, hijo de Uzías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:4：亚他雅是乌西雅的儿子。
 - type: kin
   person: perez
   word: ancestor
@@ -33,6 +40,8 @@ relations:
   reason: 'Ne 11:4: Ataya era de los hijos de Pérez.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:4：亚他雅是法勒斯的子孙。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -41,5 +50,14 @@ relations:
   reason: 'Ne 11:4: de la gente de Judá que vivía en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:4：住在耶路撒冷的犹大人。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 亚他雅
+  reason: 《洞悉圣经》“亚他雅”；尼11:4。
+  summary: 法勒斯世系的犹大人，尼希米时代流亡归回后住在耶路撒冷。尼11:4把他的世系追溯到玛哈拉列。
+  checked_on: '2026-11-27'
+  status: pending

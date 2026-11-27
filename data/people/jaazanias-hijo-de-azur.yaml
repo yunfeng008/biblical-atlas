@@ -3,6 +3,8 @@ id: jaazanias-hijo-de-azur
 name: Jaazanías
 names:
 - name: Jaazanías
+  zh:
+    name: 雅撒尼亚
 perspicacia: 1200002264#3
 disambiguation: Jaazanías hijo de Azur, uno de los 25 hombres de la puerta oriental en la visión de Eze 11 (núm. 3 de Perspicacia);
   no el recabita, ni el hijo de Safán, ni el jefe militar.
@@ -21,9 +23,15 @@ links:
 - title: 'Perspicacia: «Jaazanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jaazan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅撒尼亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%92%92%E5%B0%BC%E4%BA%9A/
 - title: Ezequiel 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/11/
   type: bible
+  zh:
+    title: 以西结书 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/11/
 relations:
 - type: kin
   person: azur-padre-de-jaazanias
@@ -35,6 +43,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 结11:1称他为亚述的儿子雅撒尼亚；《洞悉圣经》“亚述”第2条。
 - type: lived_in
   place: jerusalen
   sources:
@@ -44,5 +54,15 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 结11:1-3：他是在“这城”里出坏主意的民首领，据11:3的注释，“这城”就是耶路撒冷。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 亚述的儿子雅撒尼亚，是结11章东门异象里25人之一（《洞悉圣经》第3条）；不是利甲人，也不是沙番的儿子，也不是军长。
+  name: 雅撒尼亚
+  reason: 《洞悉圣经》“雅撒尼亚”第3条；结11:1-4。异象的年份是公元前612年，见《圣经是上帝所启示的，是有益的》第26册第12段。
+  summary: 耶路撒冷的民首领，是亚述的儿子。在公元前612年的异象里，以西结看见他和其他24人在城里图谋恶事、出坏主意，就向他们发预言。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,12 +3,20 @@ id: valle-de-refaim
 name: Valle de Refaím
 names:
 - name: Valle de Refaím
+  zh:
+    name: '利乏音谷'
 - name: Llanura baja de Refaím
   note: Otra traducción que da la nota de Jos 15:8; es el nombre del artículo de Perspicacia.
+  zh:
+    name: '利乏音平原'
+    note: '书15:8注释给的另一种翻译；也是《洞悉圣经》文章的名字。'
 - name: llanura de Baqaʽ
   modern: true
   note: Llanura que la tradición toma por el valle, según Perspicacia; queda al suroeste del monte del templo y sigue hacia
     el Nahal Refaʼim.
+  zh:
+    name: '巴卡平原'
+    note: '按《洞悉圣经》，传统认为这片平原就是这片山谷，在圣殿山西南，沿着利乏音溪继续延伸。'
 type: valley
 lat: 31.763203
 lon: 35.219122
@@ -34,8 +42,21 @@ links:
 - title: 'Perspicacia: «Refaím, Llanura baja de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Refa%C3%ADm-Llanura-baja-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利乏音平原”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E4%B9%8F%E9%9F%B3%E5%B9%B3%E5%8E%9F/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '利乏音谷'
+  summary: '耶路撒冷西南宽阔肥沃的平原，在犹大和便雅悯的边界。也许它因利乏音人得名。后来非利士人入侵那里，大卫在那里打败了他们。'
+  reason: '《洞悉圣经》“利乏音平原”；书15:8；18:16；撒下5:17-25。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 给这片山谷的代表点。按传统，它是巴卡平原，在圣殿山西南。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,10 +3,18 @@ id: harod
 name: Harod
 names:
 - name: Harod
+  zh:
+    name: '哈律'
 - name: Manantial de Harod
   note: Así lo llama Jue 7:1.
+  zh:
+    name: '哈律泉'
+    note: '士7:1这样叫它。'
 - name: Pozo de Harod
   note: Nombre que usa Perspicacia; la palabra hebrea suele querer decir manantial.
+  zh:
+    name: '哈律井'
+    note: '《洞悉圣经》用的名字；希伯来词一般指泉。'
 type: spring
 lat: 32.548611
 lon: 35.355833
@@ -26,8 +34,21 @@ links:
 - title: 'Perspicacia: «Harod»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Harod/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈律”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%BE%8B/'
 - title: Jueces 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/7/
   type: bible
+  zh:
+    title: '士师记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/7/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈律'
+  summary: '基甸在米甸人对面安营的泉，耶和华在那里把他的军队减到三百人。它的名字“震动”可能让人想起因害怕而回去的二万二千人。'
+  reason: '《洞悉圣经》“哈律”；士7:1-7。传统上把它等同于贾鲁德泉，它在基利波山的西北端涌出。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 的贾鲁德泉（哈律泉）点，按《洞悉圣经》的传统认定。这是一处泉。'
+  checked_on: '2026-11-25'
+  status: pending

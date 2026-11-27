@@ -3,9 +3,14 @@ id: cirene
 name: Cirene
 names:
 - name: Cirene
+  zh:
+    name: '古利奈'
 - name: Shahhat
   modern: true
   note: Pueblo libio junto al que quedan las ruinas deshabitadas de Cirene, según Perspicacia; antes se llamaba Cirene.
+  zh:
+    name: '沙哈特'
+    note: '废弃的古利奈遗址旁边的利比亚村庄，据《洞悉圣经》；以前叫古利奈。'
 type: city
 lat: 32.820946
 lon: 21.851229
@@ -26,8 +31,20 @@ links:
 - title: 'Perspicacia: «Cirene, cireneo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cirene-cireneo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“昔兰尼”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%98%94%E5%85%B0%E5%B0%BC/'
 - title: Mateo 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/27/
   type: bible
+  zh:
+    title: '马太福音 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/27/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '古利奈'
+  summary: '昔兰尼加的首府，在北非，克里特岛西南，离海岸约16公里。西门就生在那里，人们强迫他背耶稣的苦刑柱。'
+  reason: '《洞悉圣经》“昔兰尼”（第1和第3段）和太27:32的学习注释。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

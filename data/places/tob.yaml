@@ -3,7 +3,11 @@ id: tob
 name: Tob
 names:
 - name: Tob
+  zh:
+    name: '陀伯'
 - name: Tierra de Tob
+  zh:
+    name: '陀伯地'
 type: region
 lat: 32.563333
 lon: 36.243889
@@ -26,8 +30,23 @@ links:
 - title: 'Perspicacia: «Tob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tob/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“托巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%98%E5%B7%B4/'
 - title: Jueces 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/11/
   type: bible
+  zh:
+    title: '士师记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/11/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '陀伯'
+  summary: '基列东边的一片土地，看来在以色列之外，耶弗他被同父异母的兄弟赶出来后住在那里。没有工作的人到他那里聚集，基列的长老去那里找他。'
+  reason: '《洞悉圣经》“托巴”和“耶弗他”第4段；士11:3-11。OpenBible 的坐标：我们只取这个点。'
+  coord_note: '《洞悉圣经》说不能确定，常常把它放在加利利海东边的塔伊巴地区；OpenBible 的点，埃特塔伊贝，代表那个地区。'
+  not_claimed:
+  - '撒下10:6的以斯托就是陀伯：《洞悉圣经》只认为可能。'
+  checked_on: '2026-11-25'
+  status: pending

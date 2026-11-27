@@ -3,6 +3,8 @@ id: seres
 name: Seres
 names:
 - name: Seres
+  zh:
+    name: 西列
 perspicacia: '1200004021'
 summary: Manasita, hermano de Peres; sus padres fueron Makir y Maacá.
 reason: Perspicacia «Seres»; 1Cr 7:14, 16.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Seres»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seres/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示利施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%88%A9%E6%96%BD/
 relations:
 - type: kin
   person: makir-hijo-de-manases
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 7:16 lo da como hermano de Peres; Perspicacia «Seres» lo hace hijo de Makir y Maacá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:16说他是毗勒斯的兄弟；《洞悉圣经》“西列”说他是玛吉和玛迦的儿子。
 - type: kin
   person: maaca-esposa-de-makir
   word: mother
@@ -34,5 +41,14 @@ relations:
   reason: 'Perspicacia «Seres»: su madre fue Maacá, la esposa de Makir (1Cr 7:16).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西列”：他的母亲是玛迦，玛吉的妻子（代上7:16）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 西列
+  reason: 《洞悉圣经》“西列”；代上7:14、16。
+  summary: 玛拿西人，毗勒斯的兄弟；他的父母是玛吉和玛迦。
+  checked_on: '2026-11-27'
+  status: pending

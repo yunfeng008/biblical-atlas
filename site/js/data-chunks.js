@@ -9,6 +9,11 @@
 'use strict';
 (() => {
 const BE = window.BE ??= {};   // en calendario.html no hay base.js
+/** BE.t cuando existe (language.js); si no, la cadena en español con sus variables. */
+const t = (s, vars) => {
+  if (typeof BE.t !== 'function') { let out = s; for (const [k, v] of Object.entries(vars || {})) out = out.replace(`{${k}}`, v); return out; }
+  return BE.t(s, vars);
+};
 const FILE = location.protocol === 'file:';
 
 /** ?datos=_local/<carril>/data.json carga otro data.json para probar. Solo vale una ruta dentro de _local/
@@ -17,14 +22,14 @@ function dataPath() {
   const r = new URLSearchParams(location.search).get('datos');
   if (r == null) return 'data.json';
   if (/^_local\/[\w./-]+\.json$/.test(r) && !r.split('/').includes('..')) return r;
-  throw new Error(`?datos=${r} no vale: solo se aceptan rutas dentro de _local/ que acaben en .json.`);
+  throw new Error(t('?datos={r} no vale: solo se aceptan rutas dentro de _local/ que acaben en .json.', { r }));
 }
 /** data.json → data.core.json, data.detail.json: los trozos viven junto a su data.json. */
 const chunkPath = (name) => dataPath().replace(/\.json$/, `.${name}.json`);
 
 async function fetchJson(path) {
   const r = await fetch(path, { cache: 'no-cache' });
-  if (!r.ok) throw Object.assign(new Error(`${path} respondió ${r.status}`), { status: r.status });
+  if (!r.ok) throw Object.assign(new Error(t('{path} respondió {status}', { path, status: r.status })), { status: r.status });
   return r.json();
 }
 function loadScript(src) {
@@ -52,7 +57,7 @@ function loadCore() {
       if (FILE) {
         const js = path.replace(/\.json$/, '.js');
         if (!window.BIBLICAL_ATLAS_DATA) await loadScript(js);
-        if (!window.BIBLICAL_ATLAS_DATA) throw new Error(`No encuentro ${js} junto a ${location.pathname.split('/').pop() || 'index.html'}.`);
+        if (!window.BIBLICAL_ATLAS_DATA) throw new Error(t('No encuentro {js} junto a {pagina}.', { js, pagina: location.pathname.split('/').pop() || 'index.html' }));
         whole = true;
         return window.BIBLICAL_ATLAS_DATA;
       }
@@ -133,9 +138,10 @@ function whenReady(repaint, name = 'detail') {
 }
 /** El aviso mientras llega el detalle, o el error si no llegó. */
 function waitingHtml(what = 'la ficha') {
+  const w = BE.t(what);
   return failure
-    ? `<div class="be-card__pad"><p class="be-muted" role="status">No se pudo cargar ${what}: ${BE.esc(failure.message)}. Vuelve a intentarlo en unos segundos o recarga la página.</p></div>`
-    : `<div class="be-card__pad"><p class="be-muted" role="status" aria-busy="true">Cargando ${what}…</p></div>`;
+    ? `<div class="be-card__pad"><p class="be-muted" role="status">${BE.t('No se pudo cargar {what}: {mensaje}. Vuelve a intentarlo en unos segundos o recarga la página.', { what: w, mensaje: BE.esc(failure.message) })}</p></div>`
+    : `<div class="be-card__pad"><p class="be-muted" role="status" aria-busy="true">${BE.t('Cargando {what}…', { what: w })}</p></div>`;
 }
 
 // El detalle se pide antes de que haga falta. Si la dirección ya abre una ficha (también un enlace a un pasaje, #p=),

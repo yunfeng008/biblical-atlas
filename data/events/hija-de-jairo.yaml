@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 o 32 e.c.
+  zh:
+    text: '公元31或32年'
 narrative_order:
   series: a7
   order: 45
@@ -38,3 +40,10 @@ sources:
 - jy-cap-47
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '医治一个女人，使睚鲁的女儿复活'
+  summary: '去睚鲁家的路上，一个病了12年的女人摸了耶稣的衣裳就痊愈了。女孩在他们到达之前死了，耶稣在她父母和三位使徒面前使她复活。'
+  reason: '附录A7-D第4行：可能是迦百农。《洞悉圣经》“睚鲁”（第3段）把这件事定在31年底或32年初。'
+  checked_on: '2026-11-25'
+  status: pending

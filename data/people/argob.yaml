@@ -3,6 +3,8 @@ id: argob
 name: Argob
 names:
 - name: Argob
+  zh:
+    name: 亚珥歌
 perspicacia: 1200000357#1
 disambiguation: Hombre de la corte de Samaria en días de Pecahías; no es la región de Argob, en Basán, que trata el mismo
   artículo.
@@ -16,10 +18,26 @@ links:
 - title: 'Perspicacia: «Argob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Argob/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚珥歌伯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8F%A5%E6%AD%8C%E4%BC%AF/
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: 列王纪下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/
 not_claimed:
 - 'Que Argob muriera con Pecahías: el texto solo lo nombra con el rey y Perspicacia lo da como posible.'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 比加辖时代撒玛利亚朝廷的人；不是同一篇文章讲的巴珊的亚珥歌地区。
+  name: 亚珥歌
+  not_claimed:
+  - 亚珥歌和比加辖一起死了：经文只是把他和王一起提到，《洞悉圣经》认为可能。
+  reason: 《洞悉圣经》“亚珥歌”第1条；王下15:25。
+  summary: 比加在撒玛利亚王宫的塔楼里杀死比加辖王时（约公元前778年），他和亚利耶一起被提到。《洞悉圣经》认为两人可能和王一起死了。
+  checked_on: '2026-11-27'
+  status: pending

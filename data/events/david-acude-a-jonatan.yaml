@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+  zh:
+    text: '公元前1107年至1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
 narrative_order:
   series: 1-samuel
   order: 20001
@@ -33,5 +35,15 @@ links:
 - title: 1 Samuel 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/20/
   type: bible
+  zh:
+    title: '撒母耳记上 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/20/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫去见约拿单，两人重申盟约'
+  summary: '大卫从拉玛的拿约逃出来，问约拿单，扫罗为什么要杀他。他们约定，大卫在月朔的宴席上缺席，看看王的反应，并在耶和华面前重申盟约。'
+  reason: '没有提到地点。时间：大卫逃亡期间（《洞悉圣经》“大卫”、“逃亡者”），在他出生（公元前1107年，研究3）到扫罗和约拿单去世（公元前1078年，《洞悉圣经》“约拿单”第2条）之间。'
+  checked_on: '2026-11-25'
+  status: 'pending'

@@ -3,6 +3,8 @@ id: samai-hijo-de-mered
 name: Samái
 names:
 - name: Samái
+  zh:
+    name: 沙买
 perspicacia: 1200003943#3
 disambiguation: Samái de la línea de Méred (núm. 3 de Perspicacia); no los Samái de las ramas de Jerahmeel y de Caleb.
 summary: Personaje de la tribu de Judá, hermano de Míriam e Isbá.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Samai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙迈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E8%BF%88/
 relations:
 - type: kin
   person: bitias
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 4:17, 18: «ella» es la madre de Míriam, Samái e Isbá; la nota dice que quizá es Bitías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:17、18：“她”是米利暗、沙买和益示巴的母亲；注释说她也许是毕提雅。
 - type: kin
   person: mered
   word: father
@@ -36,8 +43,18 @@ relations:
   reason: '1Cr 4:17, 18: hijo de Bitías, esposa de Méred; Perspicacia «Méred» dice que él tuvo varios hijos con ella.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:17、18：米列的妻子毕提雅的儿子；《洞悉圣经》“米列”说他和毕提雅生了好几个儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - samai-hijo-de-onam
 - samai-hijo-de-requem
+
+zh:
+  disambiguation: 米列一脉的沙买（《洞悉圣经》第3条）；不是耶拉篾一脉和迦勒一脉的沙买。
+  name: 沙买
+  reason: 《洞悉圣经》“沙买”；代上4:17、18。
+  summary: 犹大人，米列的儿子，米利暗和益示巴的兄弟。
+  checked_on: '2026-11-27'
+  status: pending

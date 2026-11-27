@@ -3,6 +3,8 @@ id: buz
 name: Buz
 names:
 - name: Buz
+  zh:
+    name: 布斯
 type: region
 lat: 28.356612
 lon: 38.987969
@@ -23,5 +25,18 @@ links:
 - title: 'Perspicacia: «Buz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Buz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“布斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%83%E6%96%AF/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 布斯
+  summary: 阿拉伯的一个地方，耶利米把它和底但、提玛一起提到，说它们都要喝耶和华愤怒的杯。可能住着布斯的后代，布斯是拿鹤的儿子。
+  reason: 《洞悉圣经》“布斯”第3条；耶25:17、23。OpenBible：我们只取这个点。
+  coord_note: OpenBible 在底但和基达之间的点，是它的第一个定点。《洞悉圣经》只把它放在阿拉伯。
+  not_claimed:
+  - 肯定住着拿鹤的儿子布斯的后代：《洞悉圣经》“布斯”第3条只说可能。
+  checked_on: '2026-11-25'
+  status: pending

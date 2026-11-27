@@ -3,6 +3,8 @@ id: tiberiades
 name: Tiberíades
 names:
 - name: Tiberíades
+  zh:
+    name: '提比哩亚'
 type: city
 lat: 32.773611
 lon: 35.544167
@@ -23,16 +25,32 @@ links:
 - title: 'Perspicacia: «Tiberíades»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tiber%C3%ADades/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提比里亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E6%AF%94%E9%87%8C%E4%BA%9A/'
 - title: Mateo 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/14/
   type: bible
+  zh:
+    title: '马太福音 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/14/'
 history:
 - date: '2026-09-29'
   change: La fundación pasa de «hacia 18 e.c.», de Perspicacia «Tiberíades», a «entre 18 y 26 e.c.», como dice la nota de
     estudio de Jn 6:23, que es más reciente.
   source: juan-6
+  zh:
+    change: '建立的时间从《洞悉圣经》“提比里亚”说的“约在公元18年”改为“公元18至26年间”，这是约6:23的学习注释说的，它是更新的资料。'
 - date: '2026-09-29'
   change: La razón dice ahora que la fecha de la fundación sale de la nota de estudio de Jn 6:23.
   source: juan-6
+  zh:
+    change: '理由现在说，建立的日期出自约6:23的学习注释。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '提比哩亚'
+  summary: '希律安提帕在公元18至26年间在湖西岸建立的城市，以提比略命名，是他分封领地的首府。施洗约翰似乎是在那里被囚时死去的。'
+  reason: '《洞悉圣经》“提比里亚”（第1条）给出首府；约6:23的学习注释是更新的资料，给出建立的时间。太14:3的学习注释认为约翰更可能死在那里，而不是马基路斯。坐标来自 OpenBible。'
+  checked_on: '2026-11-25'
+  status: pending

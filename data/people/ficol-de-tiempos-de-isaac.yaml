@@ -3,6 +3,8 @@ id: ficol-de-tiempos-de-isaac
 name: Ficol
 names:
 - name: Ficol
+  zh:
+    name: 非各
 perspicacia: null
 disambiguation: El Ficol que fue con el Abimélec de tiempos de Isaac; no el del pacto con Abrahán, más de 75 años antes.
 distinct_from:
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Ficol»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ficol/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“非各”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%9E%E5%90%84/
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: 创世记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/
 relations:
 - type: tie
   person: abimelec-de-tiempos-de-isaac
@@ -32,5 +40,15 @@ relations:
   reason: 'Gé 26:26: jefe del ejército de Abimélec, fue con él a ver a Isaac.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创26:26：他是亚比米勒军队的首领，和亚比米勒一起去见以撒。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 以撒时代和亚比米勒同行的非各；不是和亚伯拉罕立约的那位非各，早了七十多年。
+  name: 非各
+  reason: 《洞悉圣经》“非各”：两次立约之间隔了七十多年，所以非各应该是官职的名称，不是一个人。他的条目是第一个非各的关键；创26:26。
+  summary: 以撒时代非利士王亚比米勒（基拉尔王）的军事首领。他和亚比米勒、亚户撒一起去别是巴讲和。
+  checked_on: '2026-11-27'
+  status: pending

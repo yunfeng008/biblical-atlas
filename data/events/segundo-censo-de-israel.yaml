@@ -11,6 +11,9 @@ date:
   text: 'c. 1473 a.e.c. (tiempo narrativo: en las llanuras de Moab, tras vencer a Sehón y a Og)'
   note: 'Límites: la victoria sobre Og, hacia 1473 a.e.c. (Perspicacia «Basán», párr. 5), y el final de Números en las llanuras
     de Moab, en 1473 (estudio 3), antes de los discursos de Dt 1:3.'
+  zh:
+    text: 约公元前1473年（叙事时间：在摩押平原，打败西宏和噩之后）
+    note: 起止：打败噩，约公元前1473年（《洞悉圣经》“巴珊”第5段），和民数记在摩押平原结束，1473年（研究3），在申1:3的演讲之前。
 narrative_order:
   series: numeros
   order: 26001
@@ -34,5 +37,15 @@ links:
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 摩西和以利亚撒数点以色列人（第二次）
+  summary: 毗珥的灾祸之后，摩西和祭司以利亚撒按家族数点二十岁以上的男丁：601,730人，另有利未人23,000人。在西奈数点的人中，只剩下迦勒和约书亚。
+  reason: 《洞悉圣经》“登记”：第二次登记，在第一次之后将近39年。年代：打败噩之后，约公元前1473年（《洞悉圣经》“巴珊”），民数记结束在1473年（研究3）之前。
+  checked_on: '2026-11-25'
+  status: pending

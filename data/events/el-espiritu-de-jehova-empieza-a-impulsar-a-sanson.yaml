@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: antes de que Sansón busque esposa en Timnah)'
+  zh:
+    text: '约公元前1173年至公元前1117年之间（叙事时间：参孙到亭拿找妻子之前）'
 narrative_order:
   series: jueces
   order: 13025
@@ -34,8 +36,21 @@ links:
 - title: Jueces 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/13/
   type: bible
+  zh:
+    title: '士师记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/13/'
 - title: 'Perspicacia: «Mahané-dan»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mahan%C3%A9-dan/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“玛哈尼但”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%93%88%E5%B0%BC%E4%BD%86/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华的灵开始在玛哈尼但激动参孙'
+  summary: '在琐拉和以实陶之间的玛哈尼但，耶和华的灵开始推动参孙采取行动。'
+  reason: '士13:25；《洞悉圣经》“玛哈尼但”和“以实陶”：这是第一次，在以实陶附近。玛哈尼但的位置不详。日期：耶弗他之后（约公元前1173年，“耶弗他”），因为这卷书大致是按顺序写的（《洞悉圣经》“士师记”）；扫罗之前（公元前1117年，研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

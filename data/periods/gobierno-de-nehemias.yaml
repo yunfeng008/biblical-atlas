@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 455-443 a.e.c.
+  zh:
+    text: '公元前455–443年'
 places:
 - jerusalen
 person: nehemias
@@ -26,3 +28,10 @@ sources:
 search: Nehemías
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '尼希米，犹大省长'
+  summary: '作省长十二年，从亚达薛西第20年到第32年，没有领取应得的粮食。后来他又回朝廷住了一段时间。'
+  reason: '尼5:14给出十二年；《洞悉圣经》“亚达薛西”第2条把第20年定在公元前455年、第32年定在公元前443年。'
+  search: '尼希米'
+  checked_on: '2026-11-27'
+  status: pending

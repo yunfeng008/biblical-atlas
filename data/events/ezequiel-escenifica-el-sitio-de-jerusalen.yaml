@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 613 y 612 a.e.c. (tiempo narrativo: los 430 días del asedio representado, tras la comisión de tamuz de 613)'
+  zh:
+    text: '公元前613至612年间（叙事时间：象征围城的430天，在公元前613年搭模斯月的差遣之后）'
 narrative_order:
   series: ezequiel
   order: 4001
@@ -36,5 +38,15 @@ links:
 - title: 'Perspicacia: «Ezequiel, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以西结书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '以西结演出围攻耶路撒冷'
+  summary: '以西结在砖上画耶路撒冷，用墙、土堆和攻城锤围住它。他一面躺390天，另一面躺40天，一天顶一年，吃定量的饼，喝定量的水。'
+  reason: '结4:5、6、9：430天，口粮有限；从公元前613年搭模斯月的差遣（研究3）算起，到公元前612年。《纯粹的崇拜》第6章：从约公元前613年开始，在被掳的人面前，在他在提勒亚毕的家里（结3:15、24）。'
+  checked_on: '2026-11-25'
+  status: pending

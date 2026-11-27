@@ -12,6 +12,8 @@ date:
   type: anchored
   chronology: tnm
   text: 740 a.e.c.
+  zh:
+    text: '公元前740年'
 companions: []
 summary: Tras tres años de sitio cae Samaria, y el rey de Asiria se lleva a los israelitas. Los reparte por Halá, por Habor,
   a orillas del Gozán, y por ciudades de los medos.
@@ -41,6 +43,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 740 a.e.c.
+    zh:
+      text: '公元前740年'
   note: Salida. Los sitiaba Salmanasar V; el texto no dice qué rey se los llevó.
   reason: 2Re 17:5, 6 y 18:9, 10. Sucesos caida-de-samaria y asiria-destierra-a-israel; Perspicacia «Samaria».
   sources:
@@ -49,6 +53,9 @@ stops:
   - it-samaria
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '出发地。围城的是撒缦以色五世；经文没有说哪位王把他们掳走。'
+    reason: '王下17:5、6和18:9、10。事件见“撒玛利亚陷落”和“亚述把以色列掳走”；《洞悉圣经》“撒玛利亚”条。'
 - order: 2
   place: hala
   branches_from: 1
@@ -61,6 +68,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 740 a.e.c.
+    zh:
+      text: '公元前740年'
   note: Uno de los destinos. Perspicacia no sabe dónde estaba.
   reason: 2Re 17:6 y 18:11. Suceso asiria-destierra-a-israel; Perspicacia «Halah». Se llega desde Samaria a la vez que a los otros destinos, porque el texto los enumera sin ruta.
   sources:
@@ -69,6 +78,9 @@ stops:
   - it-halah
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '目的地之一。《洞悉圣经》不知道它在哪里。'
+    reason: '王下17:6和18:11。事件见“亚述把以色列掳走”；《洞悉圣经》“哈腊”条。从撒玛利亚到各目的地是同时到达的，因为经文只列出地名，没有路线。'
 - order: 3
   place: habor
   branches_from: 1
@@ -81,6 +93,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 740 a.e.c.
+    zh:
+      text: '公元前740年'
   note: Junto al río Gozán. Perspicacia da dos propuestas y no elige.
   reason: 2Re 17:6 y 18:11. Suceso asiria-destierra-a-israel; Perspicacia «Habor». El río Gozán la sitúa; no es otro destino. Se llega desde Samaria a la vez que a los otros destinos, porque el texto los enumera sin ruta.
   sources:
@@ -89,6 +103,9 @@ stops:
   - it-habor
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '在歌珊河边。《洞悉圣经》给出两个说法，没有选定。'
+    reason: '王下17:6和18:11。事件见“亚述把以色列掳走”；《洞悉圣经》“哈博”条。歌珊河标出它的位置；它不是另一个目的地。从撒玛利亚到各目的地是同时到达的，因为经文只列出地名，没有路线。'
 - order: 4
   place: media
   branches_from: 1
@@ -101,6 +118,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 740 a.e.c.
+    zh:
+      text: '公元前740年'
   note: Otro de los destinos. Ciudades de los medos, algunas ya vasallas de Asiria.
   reason: 2Re 17:6 y 18:11. Suceso asiria-destierra-a-israel; Perspicacia «Medos, Media». Se llega desde Samaria a la vez que a los otros destinos, porque el texto los enumera sin ruta.
   sources:
@@ -109,3 +128,13 @@ stops:
   - it-medos
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '另一个目的地。米底亚各城，有些已经臣服于亚述。'
+    reason: '王下17:6和18:11。事件见“亚述把以色列掳走”；《洞悉圣经》“米底亚人、米底亚”条。从撒玛利亚到各目的地是同时到达的，因为经文只列出地名，没有路线。'
+zh:
+  name: '以色列被掳到亚述'
+  group: '北国以色列人'
+  summary: '撒玛利亚被围三年后陷落，亚述王把以色列人掳走，分散到哈腊、哈博、歌珊河边和米底亚各城。'
+  reason: '王下17:6和18:11列出目的地；《洞悉圣经》“米底亚人、米底亚”条和“撒玛利亚”条把它定在公元前740年（研究3）。这些是全民的目的地，不是行程中的各站。'
+  checked_on: '2026-11-25'
+  status: pending

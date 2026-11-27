@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 628 a.e.c.
+  zh:
+    text: '公元前628年'
 companions: []
 summary: A los tres meses de reinar en Jerusalén, Jehoacaz queda preso de Nekó en Riblá. El faraón se lo lleva a Egipto, y
   allí muere sin volver a ver su tierra, como dijo Jeremías.
@@ -38,6 +40,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 628 a.e.c.
+    zh:
+      text: '公元前628年'
   note: Reina tres meses.
   reason: '2Re 23:31: reina tres meses en Jerusalén. Suceso neko-destrona-a-jehoacaz.'
   sources:
@@ -45,6 +49,9 @@ stops:
   - 2-cronicas-36
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他作王三个月。'
+    reason: '王下23:31：他在耶路撒冷作王三个月。事件见“尼哥废黜约哈斯，立约雅敬”。'
 - order: 2
   place: ribla
   reference: 2Re 23:33
@@ -56,6 +63,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 628 a.e.c.
+    zh:
+      text: '公元前628年'
   note: En la tierra de Hamat.
   reason: '2Re 23:33: Nekó lo encarcela en Riblá. Suceso neko-destrona-a-jehoacaz.'
   sources:
@@ -64,6 +73,9 @@ stops:
   - it-jehoacaz
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在哈马地。'
+    reason: '王下23:33：尼哥把他囚禁在利比拉。事件见“尼哥废黜约哈斯，立约雅敬”。'
 - order: 3
   place: egipto
   reference: 2Re 23:34; 2Cr 36:4; Jer 22:11, 12
@@ -75,6 +87,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 628 a.e.c.
+    zh:
+      text: '公元前628年'
   note: Muere allí.
   reason: '2Re 23:34 y Jer 22:11, 12: se lo llevan a Egipto y muere en el destierro. Suceso neko-destrona-a-jehoacaz.'
   sources:
@@ -84,3 +98,12 @@ stops:
   - it-jehoacaz
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他死在那里。'
+    reason: '王下23:34和耶22:11、12：他们把他带到埃及，他死在流亡中。事件见“尼哥废黜约哈斯，立约雅敬”。'
+zh:
+  name: '约哈斯被带到埃及'
+  summary: '在耶路撒冷作王三个月后，约哈斯在利比拉被尼哥囚禁。法老把他带到埃及，他死在那里，再没有见到自己的土地，正如耶利米所说。'
+  reason: '王下23:31-34和代下36:1-4给出耶路撒冷、利比拉和埃及；耶22:10-12称他为沙龙。日期见“尼哥废黜约哈斯，立约雅敬”事件，公元前628年。'
+  checked_on: '2026-11-25'
+  status: pending

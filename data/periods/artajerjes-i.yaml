@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 475-424 a.e.c.
+  zh:
+    text: '公元前475–424年'
 places:
 - persia
 - susa
@@ -29,10 +31,21 @@ alternatives:
     type: anchored
     chronology: secular
     text: 465-424 a.e.c.
+    zh:
+      text: '公元前465–424年'
   sources:
   - it-persia
   - it-artajerjes
   note: La mayoría de las obras de consulta ponen su subida al trono en 465, diez años después.
+  zh:
+    note: '大多数参考书把他登基定在公元前465年，晚十年。'
 search: Artajerjes
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '亚达薛西一世·长手，波斯王'
+  summary: '公元前475年登基，第一年在公元前474年。第七年在公元前468年，第二十年在公元前455年，第五十一年在公元前424年。'
+  reason: '《洞悉圣经》“波斯、波斯人”条（注明他第50年和第51年的巴比伦泥板）和研究3第18、19段。'
+  search: '亚达薛西'
+  checked_on: '2026-11-27'
+  status: pending

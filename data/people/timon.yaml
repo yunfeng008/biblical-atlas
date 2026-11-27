@@ -3,6 +3,8 @@ id: timon
 name: Timón
 names:
 - name: Timón
+  zh:
+    name: '提门'
 perspicacia: '1200004415'
 date:
   from: 33
@@ -13,6 +15,9 @@ date:
   chronology: tnm
   text: entre 33 y 34 e.c.
   note: 'Orden del relato: después de Pentecostés de 33 y antes de la conversión de Saulo, que el estudio 3 pone en 34.'
+  zh:
+    text: '公元33–34年之间'
+    note: '叙事顺序：33年五旬节之后、扫罗归信之前，研究3把扫罗归信定在34年。'
 summary: Uno de los siete nombrados en Jerusalén para el reparto diario de alimento. Aunque llevaba nombre griego, Perspicacia
   cree que seguramente era judío de nacimiento.
 reason: Perspicacia «Timón, II»; Hch 6:1-6 y la nota de estudio de Hch 6:5, que comenta los siete nombres griegos.
@@ -31,6 +36,10 @@ relations:
   reason: Hch 6:5 los nombra juntos entre los siete.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒6:5把他们七人一起列出。'
+    caption: '七人中的同伴'
+    inverse_caption: '七人中的同伴'
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -40,12 +49,26 @@ relations:
   reason: 'Hch 6:5-7: lo eligen en la congregación de Jerusalén.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒6:5–7：在耶路撒冷的会众中选出了他。'
 links:
 - title: 'Perspicacia: «Timón, II»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tim%C3%B3n-II/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E9%97%A8/'
 - title: Hechos 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/6/
   type: bible
+  zh:
+    title: '使徒行传 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/6/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '提门'
+  summary: '耶路撒冷选出的七人之一，负责每天分发食物。虽然他有个希腊名字，《洞悉圣经》认为他很可能是生来就是犹太人。'
+  reason: '《洞悉圣经》“提门”；徒6:1–6和徒6:5的学习注释，注释了七个希腊名字。'
+  checked_on: '2026-11-25'
+  status: pending

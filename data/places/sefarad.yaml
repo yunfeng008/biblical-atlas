@@ -3,6 +3,8 @@ id: sefarad
 name: Sefarad
 names:
 - name: Sefarad
+  zh:
+    name: '撒法拉'
 type: region
 lat: null
 lon: null
@@ -27,6 +29,10 @@ candidates:
   note: 'Centro: punto de OpenBible para Media (el de Ecbátana), que ya usa la ficha media. El radio de 300 km es nuestro.'
   coord_source: openbible:ad2fadf
   coord_url: https://www.openbible.info/geo/ancient/ad2fadf/media
+  zh:
+    name: '玛代境内的撒法拉'
+    reason: '《洞悉圣经》“西法”认为可能是萨帕尔达，亚述年鉴将其定在玛代，亚述曾把部分以色列人迁到那里（王下17:6）。'
+    note: '中心：OpenBible中玛代点（以巴他拿那一点），玛代条目已使用该点。300公里的半径是我们定的。'
 summary: Tierra donde vivían desterrados de Jerusalén que, según Abdías, volverían a ocupar las ciudades del Négueb. No se
   sabe dónde estaba.
 reason: 'Perspicacia «Sefarad»; Abd 20. Su sitio exacto se desconoce: el mapa solo muestra la zona que Perspicacia ve probable.'
@@ -40,8 +46,22 @@ links:
 - title: 'Perspicacia: «Sefarad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sefarad/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西法拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%B3%95%E6%8B%89/'
 - title: Abdías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Abd%C3%ADas/1/
   type: bible
+  zh:
+    title: '俄巴底亚书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BF%84%E5%B7%B4%E5%BA%95%E4%BA%9A%E4%B9%A6/1/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '撒法拉'
+  summary: '住着从耶路撒冷被掳的人之地，据俄巴底亚书，他们要回来占领南地的城镇。不知道它在哪里。'
+  reason: '《洞悉圣经》“西法”；俄20。其确切位置不明：地图只显示《洞悉圣经》认为可能的区域。'
+  not_claimed:
+  - '西法拉肯定是萨帕达：《洞悉圣经》只把它列为多种提议之一，并认为这一项有可能。'
+  checked_on: '2026-11-27'
+  status: pending

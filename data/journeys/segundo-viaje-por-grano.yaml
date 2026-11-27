@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: entre 1729 y 1728 a.e.c. (tiempo narrativo; la estancia en Egipto y la vuelta, en 1728)
+  zh:
+    text: '公元前1729年到1728年之间（叙事时间；在埃及停留和返回都在1728年）'
 companions:
 - ruben-hijo-de-jacob
 - levi-hijo-de-jacob
@@ -52,6 +54,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1729 y 1728 a.e.c. (tiempo narrativo: unos diez años después de morir Isaac y antes del traslado a Egipto)'
+    zh:
+      text: '公元前1729年到1728年之间（叙事时间：以撒死后约十年、搬到埃及之前）'
   note: Casa de Jacob. Llevan el doble de dinero y productos del país como regalo.
   reason: 'Gé 43:1-15 pone la decisión en casa de Jacob, en Canaán, que Perspicacia «Jacob» y «José» sitúan en Hebrón. Fecha
     narrativa del suceso «Judá responde por Benjamín ante Jacob». Deducción: pendiente.'
@@ -63,6 +67,9 @@ stops:
   - it-jose
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '雅各的家。他们带着双倍的钱和本地的土产作礼物。'
+    reason: '创43:1-15说决定是在迦南雅各家里做的，《洞悉圣经》“雅各”条和“约瑟”条把家定在希伯仑。“犹大在雅各面前为便雅悯担保”事件的叙事日期。推断：待定。'
 - order: 2
   place: egipto
   reference: Gé 43:15–45:24
@@ -74,6 +81,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1728 a.e.c.
+    zh:
+      text: '公元前1728年'
   note: Comen en casa de José; los alcanzan por la copa y vuelven a la ciudad. Simeón queda libre y se une a ellos.
   reason: Gé 43:15 los hace bajar a Egipto con Benjamín. Fecha de los sucesos de la comida, la copa y el reconocimiento, en
     1728 a.e.c.
@@ -87,6 +96,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们在约瑟家里吃饭；有人为银杯追上他们，他们又回到城里。西缅得了自由，和他们会合。'
+    reason: '创43:15说他们带着便雅悯下到埃及。吃饭、银杯和相认诸事件的日期，都在公元前1728年。'
 - order: 3
   place: hebron
   reference: Gé 45:25-28
@@ -98,6 +110,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1728 a.e.c.
+    zh:
+      text: '公元前1728年'
   note: Casa de Jacob. Jacob no los cree hasta ver los carros que envía José.
   reason: 'Gé 45:25 dice que subieron de Egipto hasta Jacob, en Canaán; Perspicacia «Jacob» y «José» ponen su casa en Hebrón.
     Fecha del suceso «Jacob se entera de que José vive». Deducción: pendiente.'
@@ -108,8 +122,19 @@ stops:
   - it-jose
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '雅各的家。雅各不相信，直到看见约瑟派来的车。'
+    reason: '创45:25说他们从埃及上去，到了迦南的雅各那里；《洞悉圣经》“雅各”条和“约瑟”条把他的家放在希伯仑。“雅各听说约瑟还活着”事件的日期。推断：待定。'
 history:
 - date: '2026-10-02'
   change: 'La salida y la vuelta pasan de Canaán, una zona con el punto en Galilea, a Hebrón, por deducción: allí dejan a Jacob
     los artículos «Jacob» y «José» en 1750.'
   source: it-jacob
+  zh:
+    change: '出发和返回从迦南（地图上的点在加利利）改为希伯仑，是推断的：1750年时，“雅各”条和“约瑟”条都把雅各放在希伯仑。'
+zh:
+  name: '兄弟们带着便雅悯再去埃及'
+  summary: '犹大为便雅悯担保，兄弟们带着礼物回去。约瑟请他们吃饭，把银杯藏在便雅悯的袋子里，听了犹大的恳求就表明身份；他们带着车上去接雅各。'
+  reason: '创43章到45章给出出发、停留和返回；犹大在雅各和约瑟面前替大家说话（创43:3-10；44:18-34）。埃及的诸事件都在公元前1728年。西缅在那里和他们会合。'
+  checked_on: '2026-11-27'
+  status: pending

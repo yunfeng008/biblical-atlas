@@ -36,34 +36,62 @@ links:
 - title: 'Perspicacia: «Guedalías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guedal%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基大利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%A4%A7%E5%88%A9/'
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: '列王纪下 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/'
 search: Guedalías asesinado Mizpá
 history:
 - date: '2026-09-30'
   change: La huida a Egipto pasa a su propio suceso, el-resto-de-juda-huye-a-egipto (2Re 25:26; Jer 43:4-7).
   source: 2-reyes-25
+  zh:
+    change: '逃往埃及归入单独的事件 el-resto-de-juda-huye-a-egipto（王下25:26；耶43:4-7）。'
 - date: '2026-09-30'
   change: Egipto pasa al suceso de la huida.
   source: 2-reyes-25
+  zh:
+    change: '埃及归入逃亡那件事。'
 - date: '2026-09-30'
   change: Entra Ismael, que lo mató (2Re 25:25); Jeremías pasa a la huida a Egipto, donde lo nombra Jer 43:6.
   source: 2-reyes-25
+  zh:
+    change: '以实玛利进来，他就是杀害基大利的人（王下25:25）；耶利米归入逃往埃及，耶43:6在那里提到他。'
 - date: '2026-09-30'
   change: '2Re 25:22-24 es el nombramiento de Guedalías, y 2Re 25:26 con Jer 43:4-7 la huida: sucesos aparte.'
   source: 2-reyes-25
+  zh:
+    change: '王下25:22-24是基大利的任命，王下25:26和耶43:4-7是逃亡：都是单独的事件。'
 - date: '2026-09-30'
   change: El resumen cuenta solo el asesinato; la huida a Egipto es otro suceso.
   source: 2-reyes-25
+  zh:
+    change: '概述只讲暗杀；逃往埃及是另一件事。'
 - date: '2026-09-30'
   change: La razón deja la desolación de la tierra al suceso de la huida y cita a Perspicacia «Ismael».
   source: 2-reyes-25
+  zh:
+    change: '原因把土地荒凉的事留给逃亡那件事，并引用《洞悉圣经》“以实玛利”。'
 - date: '2026-09-30'
   change: Sale jeremias-43, que pasa a la huida a Egipto; entra it-ismael.
   source: 2-reyes-25
+  zh:
+    change: '耶利米书43章的资料来源去掉，归入逃往埃及；《洞悉圣经》“以实玛利”进来。'
 narrative_order:
   series: 2-reyes
   order: 25025
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '以实玛利在米斯巴暗杀基大利'
+  summary: '在七月，有王室血统的以实玛利带着十个人来到米斯巴。在吃饭的时候，他们杀了省长基大利，以及陪同他的犹大人和迦勒底士兵。'
+  reason: '研究3第6段：暗杀发生在公元前607年七月，提斯利月。《洞悉圣经》“基大利”第4条和“以实玛利”第5条。'
+  search: '基大利 被杀 米斯巴'
+  checked_on: '2026-11-25'
+  status: pending

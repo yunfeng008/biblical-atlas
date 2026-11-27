@@ -3,6 +3,8 @@ id: hebron-hijo-de-cohat
 name: Hebrón
 names:
 - name: Hebrón
+  zh:
+    name: 希伯仑
 perspicacia: 1200001956#1
 disambiguation: Hebrón hijo de Cohat; no el descendiente de Caleb, de Judá, ni la ciudad de Hebrón.
 summary: Levita, hijo de Cohat y nieto de Leví. Fue el antepasado de los hebronitas.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Hebrón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hebr%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希伯仑”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E4%BC%AF%E4%BB%91/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: cohat
@@ -34,7 +42,17 @@ relations:
   reason: 'Éx 6:18: tercero de los hijos de Cohat.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:18：他是哥辖众子中的第三个。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - hebron-hijo-de-maresa
+
+zh:
+  disambiguation: 哥辖的儿子希伯仑；不是迦勒后裔中属犹大的希伯仑，也不是希伯仑城。
+  name: 希伯仑
+  reason: 《洞悉圣经》“希伯仑”第1条；出6:18。
+  summary: 利未人，哥辖的儿子，利未的孙子。他是希伯仑人的先祖。
+  checked_on: '2026-11-27'
+  status: pending

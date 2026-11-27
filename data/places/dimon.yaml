@@ -3,6 +3,8 @@ id: dimon
 name: Dimón
 names:
 - name: Dimón
+  zh:
+    name: 底们
 type: city
 lat: null
 lon: null
@@ -25,6 +27,9 @@ candidates:
     Is 15:9.
   coord_source: openbible:ae8badb
   coord_url: https://www.openbible.info/geo/ancient/ae8badb/dibon-3
+  zh:
+    name: 底本（底班）
+    reason: 有人认为底们就是底本，写成这样是为了在希伯来文里听起来像血；死海古卷在赛15:9读作底本。
 - name: Dimná, la Madmén de Jer 48:2
   geometry:
     type: point
@@ -39,6 +44,9 @@ candidates:
     encaja mejor con el contexto.
   coord_source: openbible:ae8badb
   coord_url: https://www.openbible.info/geo/ancient/ae8badb/dibon-3
+  zh:
+    name: 底姆纳，就是耶48:2的玛得缅
+    reason: 别人把它当作玛得缅，定在底姆纳，靠近拉巴摩押，在水边。《洞悉圣经》说这样更符合上下文。
 summary: Lugar de Moab cuyas aguas, anuncia Isaías, se llenarán de la sangre de los moabitas muertos (Is 15:9). Unos lo tienen
   por Dibón y otros por Madmén; las dos son conjeturas.
 reason: 'Perspicacia «Dimón» y «Dibón», núm. 1; «Las profecías de Isaías I», cap. 15, párr. 10; Is 15:9. OpenBible: solo los
@@ -55,8 +63,23 @@ links:
 - title: 'Perspicacia: «Dimón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dim%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底们”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E4%BB%AC/
 - title: Isaías 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/15/
   type: bible
+  zh:
+    title: 以赛亚书 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/15/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 底们
+  summary: 摩押的一个地方，以赛亚预告，它的水要充满被杀的摩押人的血（赛15:9）。有人认为它是底本，有人认为是玛得缅；两种都是推测。
+  reason: 《洞悉圣经》“底们”和“底本”第1条；《以赛亚的预言》第一册第15章第10段；赛15:9。OpenBible：只有这些点。
+  not_claimed:
+  - 肯定底们就是底本或玛得缅：《洞悉圣经》把两种解释都称为推测。
+  checked_on: '2026-11-25'
+  status: pending

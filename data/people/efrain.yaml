@@ -3,6 +3,8 @@ id: efrain
 name: Efraín
 names:
 - name: Efraín
+  zh:
+    name: 以法莲
 perspicacia: '1200001401'
 disambiguation: Efraín hijo de José; no la tribu, el territorio ni la ciudad de ese nombre.
 summary: Hijo menor de José y Asenat, nacido en Egipto antes del hambre. Jacob lo adoptó como hijo suyo y, al bendecirlo,
@@ -20,12 +22,21 @@ links:
 - title: 'Perspicacia: «Efraín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Efra%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以法莲”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%B3%95%E8%8E%B2/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 - title: Génesis 48 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/48/
   type: bible
+  zh:
+    title: 创世记 48（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/48/
 relations:
 - type: kin
   person: jose-hijo-de-jacob
@@ -41,6 +52,8 @@ relations:
   reason: Gé 41:50, 52.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 创41:50、52。
 - type: kin
   person: asenat
   word: mother
@@ -52,6 +65,8 @@ relations:
   reason: Gé 41:50.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创41:50。
 - type: born_in
   place: egipto
   inferred: false
@@ -63,6 +78,8 @@ relations:
   reason: 'Gé 41:50, 52; Perspicacia «Efraín», núm. 1: nació en Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创41:50、52；《洞悉圣经》“以法莲”第1条：他出生在埃及。
 - type: kin
   person: jacob
   word: grandfather
@@ -73,5 +90,15 @@ relations:
   reason: 'Gé 48:5: Jacob, padre de José, lo declara hijo suyo, como a Rubén y Simeón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创48:5：约瑟的父亲雅各宣布他是自己的儿子，和流便、西缅一样。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 约瑟的儿子以法莲；不是支派、领土，也不是同名的城。
+  name: 以法莲
+  reason: 《洞悉圣经》“以法莲”第1条；创41:50、52。
+  summary: 约瑟和亚西纳的小儿子，在饥荒前出生在埃及。雅各收他作自己的儿子，祝福他时把他放在哥哥玛拿西前面。以法莲支派从他而来。
+  checked_on: '2026-11-27'
+  status: pending

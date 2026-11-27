@@ -16,15 +16,21 @@ date:
 recipients:
   text: '«La señora escogida y sus hijos»: una mujer, quizá llamada Kiria («señora» en griego), o una congregación así nombrada
     para despistar a los perseguidores. La Atalaya de 2008 y Perspicacia dejan abiertas las dos lecturas.'
+  zh:
+    text: '“蒙拣选的夫人同她的儿女”：一位女士，也许名叫基利亚（希腊语“夫人”的意思），或是指一个用这个名字作掩护以躲避迫害者的会众。2008年的《守望台》和《洞悉圣经》对两种看法都留有余地。'
 context_origin:
   summary: «El anciano» escribe desde Éfeso o cerca hacia 98; Perspicacia calcula que tendría entre noventa y cien
     años.
   sources:
   - it-juan-cartas
+  zh:
+    summary: '“作长老的”约在98年从以弗所或附近写信；《洞悉圣经》推算他当时九十到一百岁。'
 context_destination:
   summary: Pide seguir andando en la verdad y no recibir en casa a quien enseñe algo distinto de lo que enseñó Cristo.
   sources:
   - it-juan-cartas
+  zh:
+    summary: '请人继续行在真理中，不要接待传讲与基督的教导不符的人。'
 reason: La Tabla da «Éfeso o cerca» y c. 98; Perspicacia «Juan, Cartas de» (párr. 13 a 15).
 note: '«Éfeso o cerca»: la ubicamos en Éfeso.'
 sources:
@@ -39,13 +45,27 @@ links:
 - title: 'Perspicacia: «Juan, Cartas de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Juan-Cartas-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约翰一书、二书、三书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%BF%B0%E4%B8%80%E4%B9%A6%E4%BA%8C%E4%B9%A6%E4%B8%89%E4%B9%A6/'
 - title: 2 Juan 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-juan/1/
   type: bible
+  zh:
+    title: '约翰二书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E4%BA%8C%E4%B9%A6/1/'
 history:
 - date: '2026-10-14'
   change: 'Añade lo que dicen las fuentes sobre la destinataria: el nombre Kiria como posibilidad y el motivo de los perseguidores
     (La Atalaya de 2008; «Toda Escritura», libro 63, párr. 1). Ninguna decide entre mujer y congregación.'
   source: w08-cartas-de-juan-y-judas
+  zh:
+    change: '补充了资料关于收信人的说法：基利亚这个名字是一种可能，还有用这个名字躲避迫害者的缘由（2008年的《守望台》；《圣经全部是受上帝感示的，都是有益的》第63卷第1段）。两种看法都没有定论，无法在女士和会众之间选择。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  book: '约翰二书'
+  reason: '圣经卷目给出“以弗所或附近”和约98年；《洞悉圣经》“约翰一书、二书、三书”（第13至15段）。'
+  note: '“以弗所或附近”：我们定在以弗所。'
+  checked_on: '2026-11-25'
+  status: pending

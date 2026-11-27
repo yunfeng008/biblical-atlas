@@ -4,6 +4,9 @@ name: Sela
 names:
 - name: Sela
   note: Perspicacia la trata como Sela núm. 3, distinta en su artículo de la de Jue 1:36 y de la de Edom.
+  zh:
+    name: '西拉'
+    note: '《洞悉圣经》把它作为西拉第3条处理，在其条目中与士1:36的西拉和以东的西拉不同。'
 type: city
 lat: null
 lon: null
@@ -25,6 +28,9 @@ candidates:
     4 km al nor-noroeste de Bozrá.
   coord_source: openbible:a6343cc
   coord_url: https://www.openbible.info/geo/ancient/a6343cc/sela-3
+  zh:
+    name: '塞拉（若为以东的西拉）'
+    reason: '《洞悉圣经》不知道它是否就是亚玛谢攻取的以东西拉；对于那个地方，学者们如今更倾向于塞拉，位于波斯拉北偏西北约4公里处。'
 - name: Umm el-Biyara, si es la Sela de Edom
   geometry:
     type: point
@@ -38,6 +44,9 @@ candidates:
   reason: 'Otra identificación de la Sela edomita que recoge Perspicacia: una meseta rocosa que domina el llano de Petra.'
   coord_source: openbible:a6343cc
   coord_url: https://www.openbible.info/geo/ancient/a6343cc/sela-3
+  zh:
+    name: '乌姆比亚拉（若为以东的西拉）'
+    reason: '《洞悉圣经》收录的以东西拉的另一考证：一处俯瞰佩特拉平原的岩石高原。'
 summary: Lugar desde el que Moab debe mandar un carnero, por el desierto, al que gobierna en Sion (Is 16:1). Perspicacia no
   sabe si es la ciudad edomita del mismo nombre.
 reason: 'Perspicacia «Sela», núm. 3 y núm. 2; Is 16:1. OpenBible: solo los puntos.'
@@ -51,8 +60,22 @@ links:
 - title: 'Perspicacia: «Sela»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sela/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“昔拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%98%94%E6%8B%89/'
 - title: Isaías 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/16/
   type: bible
+  zh:
+    title: '以赛亚书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/16/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '西拉'
+  summary: '摩押人应当经旷野把羊羔送给锡安掌权者的出发地（赛16:1）。《洞悉圣经》不知道它是否就是同名的以东城。'
+  reason: '《洞悉圣经》“西拉”，第3条和第2条；赛16:1。OpenBible：仅取各点。'
+  not_claimed:
+  - '若是亚玛谢改名为约帖的以东的西拉（王下14:7），《洞悉圣经》不能确定。'
+  checked_on: '2026-11-27'
+  status: pending

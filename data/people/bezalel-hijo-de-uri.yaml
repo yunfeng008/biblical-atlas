@@ -3,6 +3,8 @@ id: bezalel-hijo-de-uri
 name: Bezalel
 names:
 - name: Bezalel
+  zh:
+    name: 比撒列
 perspicacia: 1200000721#1
 disambiguation: Bezalel hijo de Urí, el artesano del tabernáculo; no el descendiente de Pahat-moab que despidió a su esposa
   extranjera en días de Esdras.
@@ -23,9 +25,15 @@ links:
 - title: 'Perspicacia: «Bezalel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bezalel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比撒列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%92%92%E5%88%97/
 - title: Éxodo 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/35/
   type: bible
+  zh:
+    title: 出埃及记 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/35/
 relations:
 - type: kin
   person: uri-hijo-de-hur
@@ -41,6 +49,8 @@ relations:
   reason: Éx 31:2 lo llama hijo de Urí.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 出31:2称他为乌利的儿子。
 - type: kin
   person: hur-hijo-de-caleb
   word: grandfather
@@ -55,6 +65,8 @@ relations:
   reason: 'Éx 31:2: su padre Urí era hijo de Hur.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 出31:2：他的父亲乌利是户珥的儿子。
 - type: kin
   person: juda-hijo-de-jacob
   word: ancestor
@@ -67,7 +79,17 @@ relations:
   reason: 'Éx 31:2: era de la tribu de Judá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出31:2：他是犹大支派的人。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - bezalel-descendiente-de-pahat-moab
+
+zh:
+  disambiguation: 乌利的儿子比撒列，会幕的工匠；不是以斯拉时代休了外邦妻子的巴哈摩押后代。
+  name: 比撒列
+  reason: 《洞悉圣经》“比撒列”第1条；出31:1—11；35:30—35。
+  summary: 犹大支派的工匠，乌利的儿子、户珥的孙子。神用自己的灵充满他，让他主持建造会幕、会幕的器具和祭司的衣服，亚何利亚伯做他的助手。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   text: kislev de 624 a.e.c. (noviembre-diciembre)
   detail:
     month: kislev
+  zh:
+    text: 公元前624年基斯流月（十一月到十二月）
 narrative_order:
   series: jeremias
   order: 236020
@@ -53,13 +55,28 @@ links:
 - title: Jeremías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/36/
   type: bible
+  zh:
+    title: 耶利米书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/36/
 - title: 'Perspicacia: «Jehoiaquim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehoiaquim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约雅敬”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E9%9B%85%E6%95%AC/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 36020 a 236020: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从36020改成236020：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 约雅敬烧掉耶利米的书卷
+  summary: 在冬天的房子里，约雅敬听耶胡底读卷，边读边把书卷割碎，扔进火盆里，虽然有三个首领求他不要这样做。他派人捉拿耶利米和巴录，但耶和华把他们藏了起来。
+  reason: 基斯流月（耶36:22和它的脚注）是公元前624年，见《洞悉圣经》“巴录”第1条和“西莱雅”第4条。36:12的首领去见王（36:20、21）；派去的三个人和藏起来的两个人都没法定在具体地点。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

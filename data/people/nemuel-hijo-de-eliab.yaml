@@ -3,6 +3,8 @@ id: nemuel-hijo-de-eliab
 name: Nemuel
 names:
 - name: Nemuel
+  zh:
+    name: 尼母利
 perspicacia: 1200003220#2
 disambiguation: Nemuel hijo de Eliab, rubenita; no el hijo de Simeón que Génesis llama Jemuel.
 distinct_from:
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Nemuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nemuel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼穆理”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E7%A9%86%E7%90%86/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 relations:
 - type: kin
   person: eliab-hijo-de-palu
@@ -30,6 +38,8 @@ relations:
   reason: 'Nú 26:9: Nemuel es el primero de los hijos de Eliab.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:9：尼母利是以利押众子中的头一个。
 - type: kin
   person: datan
   word: brother
@@ -39,6 +49,8 @@ relations:
   reason: 'Nú 26:9: Datán es otro de los hijos de Eliab.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:9：大坍是以利押的另一个儿子。
 - type: kin
   person: abiram-hijo-de-eliab
   word: brother
@@ -48,5 +60,15 @@ relations:
   reason: 'Nú 26:9: Abiram es otro de los hijos de Eliab.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:9：亚比兰是以利押的另一个儿子。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 以利押的儿子尼母利，流便人；不是西缅的儿子、创世记所称的耶母利。
+  name: 尼母利
+  reason: 《洞悉圣经》“尼母利”第2条；民26:9。
+  summary: 流便人，是以利押的儿子。他的兄弟大坍和亚比兰与可拉一起反叛，地的裂口张开时死了。
+  checked_on: '2026-11-27'
+  status: pending

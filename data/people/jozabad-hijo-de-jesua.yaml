@@ -3,6 +3,8 @@ id: jozabad-hijo-de-jesua
 name: Jozabad
 names:
 - name: Jozabad
+  zh:
+    name: 约萨拔
 perspicacia: 1200002532#6
 disambiguation: El levita hijo de Jesúa de Esd 8:33, núm. 6 de Perspicacia; no los Jozabad de tiempos de David.
 distinct_from:
@@ -24,6 +26,9 @@ links:
 - title: 'Perspicacia: «Jozabad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jozabad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约撒拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%92%92%E6%8B%94/
 relations:
 - type: kin
   person: jesua-cabeza-de-casa-levita
@@ -35,6 +40,8 @@ relations:
   reason: Esd 8:33 lo llama hijo de Jesúa; Perspicacia «Jesúa», núm. 5, ve muy posible que perteneciera a esa casa levita.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:33称他为耶书亚的儿子；《洞悉圣经》“耶书亚”第5条认为他很可能属于那个利未父家。
 - type: same_as
   person: jozabad-levita-de-tiempos-de-esdras
   certainty: possible
@@ -45,6 +52,8 @@ relations:
   reason: Perspicacia «Jozabad», núm. 6 y 8, ve posible que el levita que recibió los donativos sea el levita de Esd 10:23.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约萨拔”第6和8条认为，接收捐献的利未人可能是拉10:23的利未人。
 - type: same_as
   person: jozabad-levita-que-explico-la-ley
   certainty: possible
@@ -55,6 +64,8 @@ relations:
   reason: Perspicacia «Jozabad», núm. 9, ve posible que el levita que explicaba la Ley (Ne 8:7) sea el núm. 6.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约萨拔”第9条认为，讲解律法的利未人（尼8:7）可能是第6条。
 - type: same_as
   person: jozabad-levita-de-tiempos-de-nehemias
   certainty: possible
@@ -65,5 +76,15 @@ relations:
   reason: 'Perspicacia «Jozabad», núm. 10: el levita de Ne 11:16 quizá es el núm. 6.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约萨拔”第10条：尼11:16的利未人也许是第6条。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约萨拔
+  disambiguation: 拉8:33耶书亚的儿子、利未人约萨拔，《洞悉圣经》第6条；不是大卫时代的约萨拔。
+  summary: 被掳归回后的利未人。在圣殿里，以斯拉从巴比伦带来的贵重物品称了重量交给他和其他人，时间是公元前468年。
+  reason: 《洞悉圣经》“约萨拔”第6条和“耶书亚”第5条；拉8:33、34。
+  checked_on: '2026-11-27'
+  status: pending

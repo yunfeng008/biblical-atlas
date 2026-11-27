@@ -4,6 +4,9 @@ name: Valle de Bacá
 names:
 - name: Valle de Bacá
   note: La nota de Sl 84:6 da «valle de los arbustos bacá (bekja)».
+  zh:
+    name: '巴卡谷'
+    note: '诗84:6的注释作“巴卡树（bekja）山谷”。'
 type: valley
 lat: null
 lon: null
@@ -24,6 +27,9 @@ candidates:
   reason: 'Perspicacia «Bekja»: el salmo puede aludir a la llanura donde David luchó contra los filisteos.'
   coord_source: openbible:a7559e6
   coord_url: https://www.openbible.info/geo/ancient/a7559e6/valley-of-rephaim
+  zh:
+    name: '利乏音平原，在耶路撒冷西南'
+    reason: '《洞悉圣经》“巴卡树”：这篇诗可能暗指大卫和非利士人作战的平原。'
 summary: Valle que cruzan los que suben a la casa de Dios en el Salmo 84. Su nombre remite a los arbustos bekja, que rezuman
   savia o resina; no se sabe dónde estaba.
 reason: Perspicacia «Bekja», párr. 1 y 2; Sl 84:6 y su nota.
@@ -37,8 +43,22 @@ links:
 - title: 'Perspicacia: «Bekja»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bekja/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴卡树”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8D%A1%E6%A0%91/'
 - title: Salmo 84 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/84/
   type: bible
+  zh:
+    title: '诗篇 84（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/84/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '巴卡谷'
+  summary: '诗84篇里上到上帝的殿的人要经过的山谷。它的名字指向流出汁液或树脂的巴卡树；不知道它在哪里。'
+  reason: '《洞悉圣经》“巴卡树”第1、2段；诗84:6及其注释。'
+  not_claimed:
+  - '它肯定就是利乏音平原：《洞悉圣经》只说这篇诗可能暗指那里。'
+  checked_on: '2026-11-25'
+  status: pending

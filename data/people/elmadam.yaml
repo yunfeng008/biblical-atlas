@@ -3,6 +3,8 @@ id: elmadam
 name: Elmadam
 names:
 - name: Elmadam
+  zh:
+    name: '以摩当'
 perspicacia: '1200001329'
 summary: Antepasado de María, madre de Jesús. Solo lo nombra la genealogía de Lucas, como hijo de Er.
 reason: Perspicacia «Elmadam»; Lu 3:28.
@@ -13,9 +15,15 @@ links:
 - title: 'Perspicacia: «Elmadam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elmadam/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以摩当”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%91%A9%E5%BD%93/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: er-hijo-de-jesus
@@ -26,5 +34,13 @@ relations:
   reason: 'Lu 3:28: Elmadam, hijo de Er.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:28：以摩当是珥的儿子。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '以摩当'
+  summary: '马利亚（耶稣的母亲）的先祖。只有路加的家谱提到他，说他是珥的儿子。'
+  reason: '《洞悉圣经》“以摩当”；路3:28。'
+  checked_on: '2026-11-25'
+  status: pending

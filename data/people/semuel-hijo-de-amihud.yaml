@@ -3,6 +3,8 @@ id: semuel-hijo-de-amihud
 name: Semuel
 names:
 - name: Semuel
+  zh:
+    name: 示母耳
 perspicacia: 1200004009#2
 disambiguation: Semuel hijo de Amihud, el simeonita del reparto de Canaán; no el Semuel cabeza de familia de la casa de Tolá,
   de Isacar.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Semuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semuel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“舍穆理”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%88%8D%E7%A9%86%E7%90%86/
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: 民数记 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/
 relations:
 - type: kin
   person: amihud-padre-de-semuel
@@ -30,6 +38,8 @@ relations:
   reason: Nú 34:20 lo llama hijo de Amihud.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民34:20称他为亚米忽的儿子。
 - type: kin
   person: simeon-hijo-de-jacob
   word: ancestor
@@ -39,7 +49,17 @@ relations:
   reason: 'Nú 34:20: era el jefe de la tribu de Simeón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民34:20：他是西缅支派的首领。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - semuel-de-isacar
+
+zh:
+  disambiguation: 亚米忽的儿子示母耳，分地时的西缅首领；不是陀拉家的以萨迦人示母耳，一家之长。
+  name: 示母耳
+  reason: 《洞悉圣经》“示母耳”第2条；民34:20。
+  summary: 西缅支派的首领，亚米忽的儿子。耶和华选了他和其他首领，协助以利亚撒和约书亚把迦南分给各支派作产业。
+  checked_on: '2026-11-27'
+  status: pending

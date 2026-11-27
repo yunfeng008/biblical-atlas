@@ -5,6 +5,9 @@ names:
 - name: Migdol
   note: 'Significa «torre». Perspicacia «Migdol», núm. 2: el de Jeremías y Ezequiel, que la mayoría tiene por otro sitio que
     el Migdol del éxodo, núm. 1.'
+  zh:
+    name: 密多
+    note: 意思是“塔”。《洞悉圣经》“密多”第2条：耶利米和以西结提到的密多，大多数人认为跟出埃及的密多是另一个地方，第1条。
 type: city
 lat: 30.96478
 lon: 32.49286
@@ -27,10 +30,25 @@ links:
 - title: 'Perspicacia: «Migdol»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Migdol/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“密多”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AF%86%E5%A4%9A/
 - title: Jeremías 44 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/44/
   type: bible
+  zh:
+    title: 耶利米书 44（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/44/
 checked_on: '2026-10-13'
 status: verified
 not_claimed:
 - 'Que sea el Migdol del éxodo (Éx 14:2): Perspicacia lo deja como posible, pero recoge que la mayoría lo cree otro lugar.'
+zh:
+  coord_note: 特尔·海尔，在佩鲁修西南偏南：OpenBible 的第一个定点，也是《洞悉圣经》收录的一些研究者的看法，没有肯定。
+  name: 密多
+  not_claimed:
+  - 它是出埃及的密多（出14:2）：《洞悉圣经》把它留作可能，但收录了大多数人认为它是另一个地方的看法。
+  reason: 《洞悉圣经》“密多”第2条第2和第3段；耶44:1。OpenBible 的坐标：我们只取这个点。
+  summary: 埃及东北边界的堡垒，可能在佩鲁修附近，守卫从非利士进来的入口。公元前607年之后，从犹大逃出来的犹太人住在那里。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: eleazar-hijo-de-mahli
 name: Eleazar
 names:
 - name: Eleazar
+  zh:
+    name: 以利亚撒
 perspicacia: 1200001287#4
 disambiguation: El merarita hijo de Mahlí (1Cr 23:21, 22); no Eleazar hijo de Aarón ni los demás Eleazar que numera Perspicacia.
 distinct_from:
@@ -24,6 +26,9 @@ links:
 - title: 'Perspicacia: «Eleazar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eleazar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利亚撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A%E6%92%92/
 relations:
 - type: kin
   person: mahli-hijo-de-merari
@@ -37,6 +42,8 @@ relations:
   reason: 1Cr 23:21 y 24:28 lo dan como hijo de Mahlí; Perspicacia «Mahlí», núm. 1, lo confirma.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:21和24:28说他是抹利的儿子；《洞悉圣经》“抹利”第1条证实了这一点。
 - type: kin
   person: quis-hijo-de-mahli
   word: brother
@@ -47,5 +54,15 @@ relations:
   reason: 1Cr 23:21 nombra a Eleazar y Quis como hijos de Mahlí; Perspicacia «Quis», núm. 1, llama a Quis hermano de Eleazar.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:21说抹利的儿子是以利亚撒和基士；《洞悉圣经》“基士”第1条说基士是以利亚撒的兄弟。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 米拉利人、抹利的儿子以利亚撒（代上23:21、22）；不是亚伦的儿子以利亚撒，也不是《洞悉圣经》编号的其他以利亚撒。
+  name: 以利亚撒
+  reason: 《洞悉圣经》“以利亚撒”第4条；代上23:21、22；24:28。
+  summary: 米拉利家族的利未人，抹利的儿子。他死时没有儿子，女儿们嫁给了他兄弟基士的儿子们。
+  checked_on: '2026-11-27'
+  status: pending

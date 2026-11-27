@@ -3,6 +3,8 @@ id: ahiya-de-benjamin
 name: Ahíya
 names:
 - name: Ahíya
+  zh:
+    name: 亚希雅
 perspicacia: 1200000153#2
 disambiguation: Ahíya de Benjamín, de los desterrados de Gueba; no el profeta de Siló, el sacerdote del tiempo de Saúl ni
   los demás Ahíya.
@@ -25,6 +27,9 @@ links:
 - title: 'Perspicacia: «Ahíya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ah%C3%ADya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E9%9B%85/
 relations:
 - type: lived_in
   place: gueba
@@ -34,6 +39,8 @@ relations:
   reason: '1Cr 8:6, 7: era uno de los jefes de las familias de Gueba.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:6、7：他是迦巴家族的首领之一。
 - type: lived_in
   place: manahat
   inferred: false
@@ -42,6 +49,8 @@ relations:
   reason: '1Cr 8:6, 7: fue de los que se llevaron al destierro a Manáhat.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:6、7：他是被掳到玛拿哈的人之一。
 - type: same_as
   person: ahoah
   certainty: possible
@@ -53,5 +62,15 @@ relations:
   reason: Perspicacia «Ahoah» dice que tal vez sea el Ahíya de 1Cr 8:7, y «Ahíya», núm. 2, recoge que hay quien lo cree.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚何亚”说他可能是代上8:7的亚希雅，“亚希雅”第2条也记载有人这样认为。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 便雅悯人亚希雅，属被掳离迦巴的人；不是示罗的先知、不是扫罗时代的祭司，也不是其他亚希雅。
+  name: 亚希雅
+  reason: 《洞悉圣经》“亚希雅”第2条；代上8:6、7。
+  summary: 便雅悯人，是迦巴家族的首领，被掳到玛拿哈。有人认为他就是第4节的亚何亚。
+  checked_on: '2026-11-27'
+  status: pending

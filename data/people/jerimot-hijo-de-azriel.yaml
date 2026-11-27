@@ -3,6 +3,8 @@ id: jerimot-hijo-de-azriel
 name: Jerimot
 names:
 - name: Jerimot
+  zh:
+    name: 耶利末
 perspicacia: 1200002429#5
 disambiguation: Jerimot hijo de Azriel, príncipe de Neftalí; no los benjaminitas ni los levitas de ese nombre.
 summary: Encabezaba a los de Neftalí como su príncipe en días del rey David. Perspicacia lo da por hijo o descendiente de
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jerimot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerimot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利末”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E6%9C%AB/
 relations:
 - type: kin
   person: azriel-padre-de-jerimot
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 27:19: Jerimot hijo de Azriel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:19：亚斯列的儿子耶利末。
 - type: holds_office
   office: leader
   inferred: false
@@ -33,6 +40,8 @@ relations:
   reason: '1Cr 27:19, 22: era el líder de Neftalí, uno de los príncipes de las tribus de Israel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:19、22：他是拿弗他利的首领，是以色列各支派首领之一。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -42,3 +51,11 @@ distinct_from:
 - jerimot-hijo-de-heman
 - jerimot-hijo-de-david
 - jerimot-comisionado-de-ezequias
+
+zh:
+  name: 耶利末
+  summary: 大卫王的日子作拿弗他利的首领，统领拿弗他利人。《洞悉圣经》认为他是亚斯列的儿子或后代。
+  reason: 《洞悉圣经》"耶利末"第5条；代上27:19。
+  disambiguation: 亚斯列的儿子耶利末，拿弗他利的首领；不是同名的便雅悯人或利未人。
+  checked_on: '2026-11-27'
+  status: pending

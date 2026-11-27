@@ -4,9 +4,15 @@ name: Kinéret
 names:
 - name: Kinéret
   note: La ciudad; el mar de Kinéret tiene su propia ficha, mar de Galilea.
+  zh:
+    name: 基尼烈
+    note: 这座城；基尼烈海有自己的条目，加利利海。
 - name: Khirbet el-ʽOreimeh (Tel Kinnerot)
   modern: true
   note: Montículo con el que Perspicacia identifica hoy la ciudad, sobre la orilla noroeste del mar de Galilea.
+  zh:
+    name: 基尔贝特·奥雷默（特尔·基尼烈）
+    note: 《洞悉圣经》认为今天这座城就是这个土丘，在加利利海西北岸。
 type: city
 lat: 32.869444
 lon: 35.538333
@@ -25,8 +31,21 @@ links:
 - title: 'Perspicacia: «Kinéret»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kin%C3%A9ret/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基尼烈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%B0%BC%E7%83%88/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 在基尔贝特·奥雷默（特尔·基尼烈）的点。
+  name: 基尼烈
+  reason: 《洞悉圣经》“基尼烈”第1和第3条；书19:35。OpenBible：只取这个点。
+  summary: 拿弗他利在加利利海西北岸的坚固城，在迦百农以北3公里多。图特摩斯三世的征服名单里有它。湖跟它同名。
+  checked_on: '2026-11-25'
+  status: pending

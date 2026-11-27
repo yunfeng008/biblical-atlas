@@ -41,16 +41,34 @@ links:
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: '列王纪下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/'
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: '以赛亚书 37（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/'
 - title: 'Perspicacia: «Libná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Libn%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“立拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%AB%8B%E6%8B%BF/'
 history:
 - date: '2026-09-30'
   change: 'Se funde con el suceso igual de 2 Reyes, dueño del relato: toma su título, su resumen y su orden en la serie de
     2 Reyes, y suma Jerusalén y 2Cr 32:21.'
   source: 2-reyes-19
+  zh:
+    change: '与列王纪下相同的事件合并，由列王纪下那件主导叙述：采用它的标题、概述和在列王纪下系列中的次序，并加上耶路撒冷和代下32:21。'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '耶和华的使者杀了十八万五千亚述人，西拿基立回尼尼微'
+  summary: '当天夜里，耶和华的使者杀了亚述营中十八万五千人。天亮时只见遍地尸首，西拿基立撤回尼尼微，住在那里。'
+  reason: '研究3：公元前732年；应验赛37:33-35。《洞悉圣经》“立拿”把军营定在立拿旁边（看来如此），“西拿基立”讲述了这次失败。经文没有说王在哪里，所以这件事不定位任何人。'
+  checked_on: '2026-11-25'
+  status: pending

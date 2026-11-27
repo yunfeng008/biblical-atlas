@@ -3,6 +3,8 @@ id: dodo-de-isacar
 name: Dodó
 names:
 - name: Dodó
+  zh:
+    name: 朵多
 perspicacia: 1200001207#1
 disambiguation: Dodó de Isacar, padre de Pua; no el benjaminita padre de Eleazar ni el de Belén padre de Elhanán.
 summary: Hombre de la tribu de Isacar, padre de Pua. Del juez Tolá era antepasado y, según Perspicacia, probablemente abuelo.
@@ -15,11 +17,25 @@ links:
 - title: 'Perspicacia: «Dodó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dod%C3%B3/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“杜多”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9D%9C%E5%A4%9A/
 - title: Jueces 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/10/
   type: bible
+  zh:
+    title: 士师记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/10/
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
 - dodo-hijo-de-ahohi
 - dodo-de-belen
+
+zh:
+  disambiguation: 以萨迦的朵多，普瓦的父亲；不是便雅悯人（以利亚撒的父亲），也不是伯利恒的朵多（以利哈难的父亲）。
+  name: 朵多
+  reason: 《洞悉圣经》“朵多”第1条和“普瓦”第3条；士10:1。
+  summary: 以萨迦支派的人，普瓦的父亲。士师陀拉是他的后代，据《洞悉圣经》，很可能是他的孙子。
+  checked_on: '2026-11-27'
+  status: pending

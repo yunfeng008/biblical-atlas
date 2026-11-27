@@ -3,6 +3,8 @@ id: manases-descendiente-de-pahat-moab
 name: Manasés
 names:
 - name: Manasés
+  zh:
+    name: 玛拿西
 perspicacia: 1200002882#5
 summary: Israelita de los hijos de Pahat-Moab. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Manasés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Manas%C3%A9s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛拿西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8B%BF%E8%A5%BF/
 relations:
 - type: kin
   person: pahat-moab
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:30把他列在法哈摩押的子孙中；《洞悉圣经》“玛拿西”第5条。
 checked_on: '2026-10-13'
 status: verified
 disambiguation: El de los hijos de Pahat-Moab de Esd 10:30; no los demás Manasés que registra Perspicacia.
@@ -32,3 +39,11 @@ distinct_from:
 - manases-de-juda
 - manases-descendiente-de-hasum
 - manases-hijo-de-jose
+
+zh:
+  disambiguation: 拉10:30法哈摩押子孙中的那位；不是《洞悉圣经》所记载的其他玛拿西。
+  name: 玛拿西
+  reason: 《洞悉圣经》“玛拿西”第5条；拉10:30、44。
+  summary: 法哈摩押子孙中的以色列人。他娶了外邦女子为妻，以斯拉纠正这些婚姻时（公元前468—467年），他把妻子和儿女都休了。
+  checked_on: '2026-11-27'
+  status: pending

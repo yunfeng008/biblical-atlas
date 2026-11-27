@@ -3,6 +3,8 @@ id: maoc
 name: Maoc
 names:
 - name: Maoc
+  zh:
+    name: 玛俄
 perspicacia: '1200002894'
 summary: Padre de Akís, el rey filisteo de Gat que acogió a David y a sus seiscientos hombres cuando huían de Saúl.
 reason: Perspicacia «Maoc»; 1Sa 27:2.
@@ -15,8 +17,23 @@ links:
 - title: 'Perspicacia: «Maoc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maoc/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛俄”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E4%BF%84/
 - title: 1 Samuel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/27/
   type: bible
+  zh:
+    title: 撒母耳记上 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/27/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 玛俄
+  not_claimed:
+  - 玛俄是否就是所罗门时代亚吉的父亲玛迦：《洞悉圣经》认为有可能，但不确定。
+  reason: 《洞悉圣经》“玛俄”；撒上27:2。
+  summary: 亚吉的父亲；亚吉是迦特的非利士王，大卫和他的六百人逃避扫罗时，亚吉收留了他们。
+  checked_on: '2026-11-27'
+  status: pending

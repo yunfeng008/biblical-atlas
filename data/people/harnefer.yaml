@@ -3,6 +3,8 @@ id: harnefer
 name: Harnéfer
 names:
 - name: Harnéfer
+  zh:
+    name: 哈尼弗
 perspicacia: '1200001886'
 summary: Aserita, hijo de Zofá.
 reason: Perspicacia «Harnéfer»; 1Cr 7:30, 36.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Harnéfer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Harn%C3%A9fer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈尼弗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%B0%BC%E5%BC%97/
 relations:
 - type: kin
   person: zofa
@@ -23,5 +28,14 @@ relations:
   reason: 1Cr 7:36 lo cuenta entre los hijos de Zofá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:36把他算在琐法的众子之中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈尼弗
+  reason: 《洞悉圣经》“哈尼弗”；代上7:30、36。
+  summary: 亚设人，琐法（佐法）的儿子。
+  checked_on: '2026-11-27'
+  status: pending

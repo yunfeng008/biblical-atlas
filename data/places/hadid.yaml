@@ -3,9 +3,14 @@ id: hadid
 name: Hadid
 names:
 - name: Hadid
+  zh:
+    name: '哈第'
 - name: el-Haditheh (Tel Hadid)
   modern: true
   note: Aldea árabe abandonada con la que Perspicacia suele relacionar la ciudad, unos 5 km al estenoreste de Lod.
+  zh:
+    name: '哈迪塞遗址（哈第遗址）'
+    note: '《洞悉圣经》一般认为这座城就是这个废弃的阿拉伯村子，在罗德东北偏东约5公里。'
 type: city
 lat: 31.963319
 lon: 34.951764
@@ -25,5 +30,15 @@ links:
 - title: 'Perspicacia: «Hadid»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hadid/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈第”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E7%AC%AC/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '哈第'
+  summary: '一些从巴比伦回来的便雅悯人的城市，在罗德东北偏东约5公里。'
+  reason: '《洞悉圣经》“哈第”；拉2:33。OpenBible：只有一个点。'
+  coord_note: '哈迪萨，OpenBible 的首选认定；《洞悉圣经》说一般认为就是哈迪塞遗址。'
+  checked_on: '2026-11-25'
+  status: pending

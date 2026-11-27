@@ -3,7 +3,11 @@ id: ara-antepasado-de-secanias
 name: Ará
 names:
 - name: Ará
+  zh:
+    name: 亚拉
 - name: Arah
+  zh:
+    name: 亚拉
 perspicacia: 1200000330#2
 summary: 'Cabeza de una familia que volvió de Babilonia con Zorobabel: 775 descendientes según Esd 2 y 652 según Ne 7. Perspicacia
   lo hace padre o antepasado de Secanías, suegro de Tobías el ammonita.'
@@ -18,14 +22,27 @@ links:
 - title: 'Perspicacia: «Arah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚拉赫”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%89%E8%B5%AB/
 history:
 - date: '2026-10-14'
   change: El resumen daba como hecho la cifra de Esd 2; Ne 7 da otra. Perspicacia «Nehemías, Libro de» ve posible que las
     dos listas salgan de registros distintos.
   source: nehemias-7
+  zh:
+    change: 摘要原来把拉2的数字当作事实；尼7给出另一个数字。《洞悉圣经》“尼希米记”认为两份名单可能出自不同的记录。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - ara-hijo-de-jeter
 - ara-hijo-de-ula
 disambiguation: 'Arah núm. 2 de Perspicacia, Ará en la TNM: cabeza de la familia de Esd 2:5, no los aseritas de ese nombre.'
+
+zh:
+  disambiguation: 《洞悉圣经》第2条的亚拉，新世界译本作亚拉：拉2:5家族的首领，不是同名的亚设人。
+  name: 亚拉
+  reason: 《洞悉圣经》“亚拉”第2条；拉2:5。
+  summary: 随所罗巴伯从巴比伦回来的一个家族的首领：按拉2有775名后代、按尼7有652名。《洞悉圣经》认为他是示迦尼的父亲或先祖，示迦尼是亚扪人多比雅的岳父。
+  checked_on: '2026-11-27'
+  status: pending

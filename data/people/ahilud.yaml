@@ -3,6 +3,8 @@ id: ahilud
 name: Ahilud
 names:
 - name: Ahilud
+  zh:
+    name: 亚希律
 perspicacia: '1200000155'
 summary: Padre de Jehosafat, el registrador de David. Perspicacia cree probable que fuera también el padre de Baaná, uno de
   los comisarios que abastecían a Salomón.
@@ -16,11 +18,27 @@ links:
 - title: 'Perspicacia: «Ahilud»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahilud/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希律”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E5%BE%8B/
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: 撒母耳记下 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/
 - title: 2 Samuel 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/20/
   type: bible
+  zh:
+    title: 撒母耳记下 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/20/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚希律
+  reason: 《洞悉圣经》“亚希律”；撒下8:16；代上18:15。
+  summary: 约沙法的父亲，约沙法是大卫的史官。《洞悉圣经》认为他很可能也是巴拿的父亲，巴拿是供给所罗门的一位官员。
+  checked_on: '2026-11-27'
+  status: pending

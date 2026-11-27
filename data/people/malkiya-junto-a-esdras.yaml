@@ -3,6 +3,8 @@ id: malkiya-junto-a-esdras
 name: Malkiya
 names:
 - name: Malkiya
+  zh:
+    name: 玛基雅
 perspicacia: 1200002866#11
 disambiguation: El Malkiya que acompañó a Esdras en la lectura de la Ley (Ne 8:4); no el padre de Pasjur, el hijo del rey
   ni los demás Malkiya.
@@ -28,6 +30,9 @@ links:
 - title: 'Perspicacia: «Malkiya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Malkiya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%9F%BA%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -38,6 +43,8 @@ relations:
   reason: Perspicacia «Malkiya», núm. 11, lo llama sacerdote; Ne 8:4 solo da su nombre.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“玛基雅”第11条称他为祭司；尼8:4只提到他的名字。
 - type: same_as
   person: malkiya-sacerdote-de-la-inauguracion
   certainty: possible
@@ -49,5 +56,15 @@ relations:
     Ne 8:4.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“玛基雅”第13条：尼12:42的祭司可能就是第11条那位、在尼8:4站在以斯拉身边的祭司。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 陪同以斯拉宣读律法的玛基雅（尼8:4）；不是巴施户珥的父亲、“王的儿子”，也不是其他的玛基雅。
+  name: 玛基雅
+  reason: 《洞悉圣经》“玛基雅”第11条；尼8:4。
+  summary: 祭司，在律法向已筑好城墙的耶路撒冷的以色列人宣读时，站在木台上以斯拉的左边。
+  checked_on: '2026-11-27'
+  status: pending

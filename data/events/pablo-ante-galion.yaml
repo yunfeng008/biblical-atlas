@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 51 e.c. (Galión fue procónsul del verano de 51 al de 52)
+  zh:
+    text: '约公元51年（迦流在51年夏天到52年夏天任总督）'
 narrative_order:
   series: hechos
   order: 1812
@@ -32,3 +34,10 @@ sources:
 search: Galión
 checked_on: '2026-09-28'
 status: verified
+zh:
+  title: '保罗在哥林多总督迦流面前'
+  summary: '哥林多的犹太人在迦流面前控告保罗，迦流驳回了案件，因为他看不出这违反罗马法律。'
+  reason: '研究3第25段和《洞悉圣经》“迦流”根据德尔斐铭文，把总督任期定在51年夏天到52年夏天；审讯就发生在这段时间里。'
+  search: '迦流'
+  checked_on: '2026-11-25'
+  status: pending

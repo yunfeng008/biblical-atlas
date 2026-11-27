@@ -3,6 +3,8 @@ id: uriya-hijo-de-semaya
 name: Uriya
 names:
 - name: Uriya
+  zh:
+    name: 乌利亚
 perspicacia: 1200004523#2
 disambiguation: El profeta de Quiryat-Jearim, hijo de Semaya; no el sacerdote de Acaz ni el padre de Meremot.
 distinct_from:
@@ -16,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 628 a.e.c. (al principio del reinado de Jehoiaquim)
+  zh:
+    text: 约公元前628年（约雅敬统治初期）
 summary: Profeta de Quiryat-Jearim que anunció contra Judá lo mismo que Jeremías. Huyó a Egipto cuando Jehoiaquim quiso matarlo,
   pero lo trajeron de vuelta y el rey lo ejecutó.
 reason: Perspicacia «Uriya», núm. 2; Jer 26:20-23. Años del reinado de Jehoiaquim según la tabla A6-B.
@@ -28,9 +32,15 @@ links:
 - title: 'Perspicacia: «Uriya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uriya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E5%88%A9%E9%9B%85/
 - title: Jeremías 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/26/
   type: bible
+  zh:
+    title: 耶利米书 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/26/
 relations:
 - type: holds_office
   office: prophet
@@ -42,6 +52,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 628 a.e.c. (al principio del reinado de Jehoiaquim)
+    zh:
+      text: 约公元前628年（约雅敬统治初期）
   inferred: false
   sources:
   - jeremias-26
@@ -51,6 +63,8 @@ relations:
     antes del juicio de Jeremías, al principio del reinado.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶26:20：他奉耶和华的名说预言反对耶路撒冷。《洞悉圣经》“约雅敬”第3段把他的死放在耶利米受审之前，就是约雅敬统治初期。
 - type: lived_in
   place: quiryat-jearim
   inferred: false
@@ -60,6 +74,8 @@ relations:
   reason: Jer 26:20 dice que era de Quiryat-Jearim.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 耶26:20说他是基列·耶琳人。
 - type: kin
   person: semaya-padre-de-uriya
   word: father
@@ -70,6 +86,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶26:20：示玛雅的儿子乌利亚。《洞悉圣经》“示玛雅”第11条。
 - type: tie
   person: jehoiaquim
   word: enemy
@@ -80,6 +98,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶26:21-23：王决定杀他，派人把他从埃及带回来，用刀杀了他。
 - type: died_in
   place: jerusalen
   inferred: true
@@ -90,14 +110,28 @@ relations:
   reason: 'Jer 26:23: lo llevan ante Jehoiaquim, que lo mata. El texto no nombra la ciudad; el rey reinaba en Jerusalén (tabla
     A6-B, periodo jehoiaquim).'
   checked_on: '2026-10-12'
+  zh:
+    reason: 耶26:23：他们把他带到约雅敬面前，王杀了他。经文没有提到城市；王在耶路撒冷统治（A6-B表，约雅敬时期）。
 history:
 - date: '2026-10-12'
   change: La fecha abarcaba todo el reinado de Jehoiaquim; Perspicacia «Jehoiaquim», párr. 3, y Jer 26:20-24 ponen su muerte
     antes del juicio de Jeremías, al principio del reinado.
   source: jeremias-26
+  zh:
+    change: 日期原来涵盖约雅敬的整个统治期；《洞悉圣经》“约雅敬”第3段和耶26:20-24把他的死放在耶利米受审之前，就是统治初期。
 - date: '2026-10-12'
   change: La fecha de su cargo de profeta abarcaba todo el reinado de Jehoiaquim; murió antes del juicio de Jeremías (Perspicacia
     «Jehoiaquim», párr. 3).
   source: jeremias-26
+  zh:
+    change: 他作先知的日期原来涵盖约雅敬的整个统治期；他在耶利米受审之前就死了（《洞悉圣经》“约雅敬”第3段）。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 基列·耶琳的先知乌利亚，示玛雅的儿子，不是亚哈斯的祭司，也不是米利末的父亲。
+  name: 乌利亚
+  reason: 《洞悉圣经》“乌利亚”第2条；耶26:20-23。约雅敬在位年份依据A6-B表。
+  summary: 基列·耶琳的先知，和耶利米一样宣告反对犹大。约雅敬想杀他时，他逃往埃及，但被带回来，王处死了他。
+  checked_on: '2026-11-27'
+  status: pending

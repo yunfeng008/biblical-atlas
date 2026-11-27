@@ -3,6 +3,8 @@ id: carsena
 name: Carsená
 names:
 - name: Carsená
+  zh:
+    name: 迦西拿
 perspicacia: '1200000899'
 summary: Príncipe de Persia y Media, el primero de los siete consejeros más cercanos a Asuero, consultados cuando Vasti desobedeció
   al rey.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Carsená»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Carsen%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦设拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E8%AE%BE%E6%8B%BF/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 迦西拿
+  reason: 《洞悉圣经》“迦西拿”和“米母干”；斯1:13—15。
+  summary: 波斯和米底亚的王侯，亚哈随鲁最亲近的七个谋士中的第一位；瓦实提违抗王命时，王征询了他们。
+  checked_on: '2026-11-27'
+  status: pending

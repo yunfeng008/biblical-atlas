@@ -2,6 +2,8 @@
 id: israel-llega-al-sinai
 title: Israel llega al desierto de Sinaí
 date:
+  zh:
+    text: '公元前1513年三月'
   from: -1512
   to: -1512
   precision: month
@@ -36,5 +38,15 @@ links:
 - title: Éxodo 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/19/
   type: bible
+  zh:
+    title: '出埃及记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人到达西奈旷野'
+  summary: '离开埃及后的第三个月，以色列人离开利非订，进入西奈旷野，在山前安营，在那里住了将近一年。'
+  reason: '出19:1给出月份；研究3把出埃及定在公元前1513年。《洞悉圣经》“西奈”第1条第1段说他们在那里安营将近一年。'
+  checked_on: '2026-11-25'
+  status: pending

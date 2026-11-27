@@ -3,9 +3,14 @@ id: corazin
 name: Corazín
 names:
 - name: Corazín
+  zh:
+    name: '哥拉汛'
 - name: Khirbet Kerazeh (Korazim)
   modern: true
   note: Sitio con el que los eruditos suelen identificar la ciudad, según Perspicacia, unos 3 km al nornoroeste de Capernaúm.
+  zh:
+    name: '基尔贝特凯拉泽（哥拉逊）'
+    note: '学者们通常认为这座城就在这个遗址，据《洞悉圣经》，在迦百农西北偏北约3公里。'
 type: city
 lat: 32.911389
 lon: 35.563889
@@ -25,8 +30,20 @@ links:
 - title: 'Perspicacia: «Corazín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Coraz%C3%ADn/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哥拉逊”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E6%8B%89%E9%80%8A/'
 - title: Mateo 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/11/
   type: bible
+  zh:
+    title: '马太福音 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/11/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哥拉汛'
+  summary: '加利利海最北端的城市，在迦百农西北偏北约3公里。耶稣责备它，虽然看见了大能的作为却没有悔改。'
+  reason: '《洞悉圣经》“哥拉逊”（第2段）：学者们通常认为它就是基尔贝特凯拉泽。责备的话在太11:21。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

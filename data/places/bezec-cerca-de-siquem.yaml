@@ -4,8 +4,14 @@ name: Bézec
 names:
 - name: Bézec
   note: La de 1Sa 11:8 (Perspicacia «Bézeq», núm. 2); no la ciudad de Adoni-Bézec, que es la núm. 1 y tiene ficha propia.
+  zh:
+    name: 比色
+    note: 撒上11:8的那个（《洞悉圣经》“比色”第2条）；不是亚多尼比色的城，那是第1条，有自己的条目。
 - name: Bézeq
   note: Grafía de Perspicacia.
+  zh:
+    name: 比色
+    note: 《洞悉圣经》的拼法。
 type: city
 lat: 32.36884
 lon: 35.39736
@@ -25,8 +31,22 @@ links:
 - title: 'Perspicacia: «Bézeq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/B%C3%A9zeq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比色”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E8%89%B2/
 - title: 1 Samuel 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/11/
   type: bible
+  zh:
+    title: 撒母耳记上 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/11/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 比色
+  summary: 扫罗在去拯救基列雅比之前，在这里集合并数点以色列人和犹大人。有人提议把它定在伊卜齐格废墟，在示剑东北约21公里，有一座山在西边。
+  reason: 《洞悉圣经》“比色”第2条；撒上11:8-11。不是亚多尼比色的比色（第1条）。OpenBible：只取这个点。
+  coord_note: 伊卜齐格废墟，OpenBible 的第一个定点。《洞悉圣经》倾向于这个地点，因为它离雅比有一夜的行程，但没有定下来。
+  checked_on: '2026-11-25'
+  status: pending

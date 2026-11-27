@@ -2,6 +2,9 @@
 id: dario-manda-apoyar-la-obra-del-templo
 title: Darío manda apoyar la obra del templo
 date:
+  zh:
+    text: '约公元前520-519年（我们推算）'
+    note: '继发现居鲁士诏书之后；《洞悉圣经》「波斯，波斯人」将该诏书定于颁布后约18年（公元前538年末或537年初）：约公元前520-519年。拉6未给出年份。'
   from: -519
   to: -518
   precision: range
@@ -37,5 +40,15 @@ links:
 - title: 'Perspicacia: «Darío»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dar%C3%ADo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“大流士”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E6%B5%81%E5%A3%AB/'
 checked_on: '2026-10-13'
 status: pending
+
+zh:
+  title: '大利乌下令支持圣殿工程'
+  summary: '大利乌吩咐达乃及其同僚不可阻挠工程，要用该地区的税款支付，并给祭司献祭所需之物。他们立刻遵行。'
+  reason: '《洞悉圣经》「大流士」第2条及「示他波斯乃」：答复确认了居鲁士的诏书，并下令用王室经费资助。未定位任何人：经文未说他们在哪里。年份为推算，故待定。'
+  checked_on: '2026-11-25'
+  status: pending

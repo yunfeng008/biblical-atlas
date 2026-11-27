@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 906 y 905 a.e.c. (tiempo narrativo: en el único año de Ocozías de Judá)'
+  zh:
+    text: '公元前906年到905年之间（叙事时间：犹大王亚哈谢在位的唯一一年）'
 companions: []
 summary: Jehoram, rey de Israel, defiende Ramot-Galaad de Hazael de Siria junto a Ocozías de Judá. Los sirios lo hieren y
   se retira a Jezreel a curarse; allí lo visita Ocozías y allí lo encontrará Jehú.
@@ -39,6 +41,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 906 y 905 a.e.c. (tiempo narrativo: en el único año de Ocozías de Judá)'
+    zh:
+      text: '公元前906年到905年之间（叙事时间：犹大王亚哈谢在位的唯一一年）'
   note: Lo hieren los arqueros sirios; 2Re 8:29 y 2Cr 22:6 llaman al lugar Ramá.
   reason: 2Re 8:28 y 9:14 lo ponen en Ramot-Galaad defendiéndose de Hazael. Fecha del suceso jehoram-y-ocozias-luchan-contra-hazael-en-ramot-galaad.
   sources:
@@ -47,6 +51,9 @@ stops:
   - 2-cronicas-22
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '叙利亚的弓箭手射伤他；王下8:29和代下22:6称那地方为拉玛。'
+    reason: '王下8:28和9:14说他在拉末·基列抵御哈薛。日期见“约兰和亚哈谢在拉末·基列与哈薛作战”事件。'
 - order: 2
   place: jezreel
   reference: 2Re 8:29; 9:15, 16; 2Cr 22:6
@@ -58,6 +65,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 906 y 905 a.e.c. (tiempo narrativo: en el único año de Ocozías de Judá)'
+    zh:
+      text: '公元前906年到905年之间（叙事时间：犹大王亚哈谢在位的唯一一年）'
   note: Muere allí, en el terreno de Nabot, por una flecha de Jehú (2Re 9:24).
   reason: 2Re 8:29 y 9:15 dicen que volvió a Jezreel a recuperarse; Perspicacia «Jehoram», núm. 2, lo sitúa allí. Mismo suceso
     ancla.
@@ -68,3 +77,12 @@ stops:
   - it-jehoram
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他死在那里，在拿伯的田里，被耶户的箭射中（王下9:24）。'
+    reason: '王下8:29和9:15说他回到耶斯列养伤；《洞悉圣经》“约兰”第2条把他定在那里。同一锚点事件。'
+zh:
+  name: '约兰受伤，回到耶斯列'
+  summary: '以色列王约兰和犹大王亚哈谢一起，在拉末·基列抵御叙利亚的哈薛。叙利亚人射伤他，他退到耶斯列养伤；亚哈谢在那里探望他，耶户也在那里找到他。'
+  reason: '王下8:28、29、9:14、15和代下22:5、6按次序给出两个站点。日期见“约兰和亚哈谢在拉末·基列与哈薛作战”事件：亚哈谢在位的唯一一年。'
+  checked_on: '2026-11-25'
+  status: pending

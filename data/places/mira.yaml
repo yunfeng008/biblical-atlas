@@ -3,9 +3,14 @@ id: mira
 name: Mira
 names:
 - name: Mira
+  zh:
+    name: '每拉'
 - name: Demre
   modern: true
   note: Nombre actual del lugar.
+  zh:
+    name: '代姆雷'
+    note: '该地现在的名字。'
 type: city
 lat: 36.25917
 lon: 29.98528
@@ -23,8 +28,20 @@ links:
 - title: 'Perspicacia: «Mira»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mira/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“每拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%8F%E6%8B%89/'
 - title: Hechos 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/27/
   type: bible
+  zh:
+    title: '使徒行传 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/27/'
 checked_on: '2026-09-27'
 status: verified
+zh:
+  name: '每拉'
+  summary: '吕基亚靠近海岸的城市；保罗在那里换乘了一艘开往亚历山大的运粮船。'
+  reason: '《洞悉圣经》“每拉”描述此地；见徒27:5、6。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

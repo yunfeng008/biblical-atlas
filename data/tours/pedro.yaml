@@ -10,6 +10,9 @@ stops:
   - Jn 1:35-42
   unknown: 'El sitio exacto: el estudio 3 habla del valle del alto Jordán y Jn 1:28 nombra una Betania al otro lado del
     Jordán de ubicación incierta.'
+  zh:
+    text: '公元29年秋天，施洗约翰的门徒安得烈把他的兄弟西门带到耶稣面前，耶稣给他起名叫矶法，就是彼得。'
+    unknown: '确切地点：研究3讲到约旦河上游的山谷，约1:28提到一个在约旦河对岸的伯大尼，位置不确定。'
 - sel: place:mar-de-galilea
   t: 30.3
   text: En 30, junto al mar de Galilea, Pedro, Andrés, Santiago y Juan dejan su negocio de pesca para ser pescadores de hombres.
@@ -24,16 +27,30 @@ stops:
     - Con Mateo
     answer: Con Andrés y los hijos de Zebedeo
     explanation: Lu 5:10 llama a Santiago y Juan socios de Simón; Perspicacia lo describe como un negocio grande.
+    zh:
+      text: '彼得的捕鱼生意是跟谁合伙的？'
+      options:
+      - '只跟安得烈'
+      - '跟安得烈和西庇太的儿子们'
+      - '跟马太'
+      answer: '跟安得烈和西庇太的儿子们'
+      explanation: '路5:10称雅各和约翰是西门的伙伴；《洞悉圣经》说这是一桩大生意。'
+  zh:
+    text: '公元30年，在加利利海边，彼得、安得烈、雅各和约翰放下捕鱼的生意，成为得人的渔夫。'
 - sel: place:capernaum
   t: 30.4
   text: En Capernaúm, en la casa que Pedro compartía con Andrés, Jesús cura a la suegra de Pedro. Pedro estaba casado.
   passages:
   - Mr 1:29-31
+  zh:
+    text: '在迦百农，彼得与安得烈合住的家里，耶稣治好了彼得的岳母。彼得结了婚。'
 - sel: passage:mt-16
   t: 32.4
   text: En 32, cerca de Cesarea de Filipo, Pedro declara que Jesús es el Cristo, el Hijo del Dios vivo.
   passages:
   - Mt 16:13-19
+  zh:
+    text: '公元32年，在该撒利亚·腓立比附近，彼得宣告耶稣是基督，是永生神的儿子。'
 - sel: passage:mt-26
   t: 33.2449
   text: Ya de noche, el 14 de nisán de 33, en el patio del sumo sacerdote, Pedro niega tres veces conocer a Jesús y después
@@ -41,6 +58,8 @@ stops:
   passages:
   - Mt 26:69-75
   - Lu 22:54-62
+  zh:
+    text: '到了夜里，公元33年尼散月14日，在大祭司的院子里，彼得三次否认认识耶稣，然后痛哭起来。'
 - sel: event:pentecostes-33
   t: 33.385
   text: 'El 6 de siván de 33 Pedro habla a la multitud en Jerusalén. Es la primera de las llaves del Reino: se abre el camino
@@ -55,6 +74,16 @@ stops:
     - Unas 5.000
     answer: Unas 3.000
     explanation: Hch 2:41. Los 120 eran los discípulos reunidos antes; los 5.000 hombres se cuentan más tarde, en Hch 4:4.
+    zh:
+      text: '那天有多少人受了洗？'
+      options:
+      - '约120人'
+      - '约3000人'
+      - '约5000人'
+      answer: '约3000人'
+      explanation: '徒2:41。那120人是先前聚集的门徒；5000个男人是后来数的，见徒4:4。'
+  zh:
+    text: '公元33年西弯月6日，彼得在耶路撒冷向群众讲话。这是王国的第一把钥匙：犹太人和归信者的道路打开了。'
 - sel: event:curacion-del-cojo-en-la-puerta-hermosa
   t: 33.6
   text: Con Juan, cura a un cojo de nacimiento a la puerta del templo. Luego los dos declaran ante el Sanedrín que no pueden
@@ -63,6 +92,9 @@ stops:
   - Hch 3:1-10
   - Hch 4:18-20
   unknown: 'El día: Perspicacia «Herodes», núm. 2, lo pone en 33, poco después de Pentecostés, y no da fecha más precisa.'
+  zh:
+    text: '彼得与约翰一起，在圣殿门口治好了一个生来瘸腿的人。后来两人在议会面前宣告，他们不能不说所看见的。'
+    unknown: '日期：《洞悉圣经》“希律”第2条把它定在公元33年，五旬节后不久，没有给出更确切的日期。'
 - sel: event:pedro-y-juan-en-samaria
   t: 34.5
   text: 'Pedro y Juan van a Samaria. Los bautizados por Felipe reciben espíritu santo: la segunda llave. Pedro reprende a
@@ -70,12 +102,17 @@ stops:
   passages:
   - Hch 8:14-25
   unknown: 'El año: poco después de la muerte de Esteban, sin fecha en las fuentes.'
+  zh:
+    text: '彼得和约翰去撒马利亚。腓利给人施了洗，那些人领受了圣灵：第二把钥匙。彼得斥责了行邪术的西门。'
+    unknown: '年份：司提反死后不久，资料没有给出日期。'
 - sel: event:pedro-resucita-a-dorcas
   t: 36.4
   text: En 36 cura a Eneas en Lida y resucita a Dorcas en Jope, la primera resurrección hecha por un apóstol. Se aloja con
     Simón el curtidor.
   passages:
   - Hch 9:32-43
+  zh:
+    text: '公元36年，彼得在吕大治好以尼雅，在约帕使多加复活，这是使徒行的第一个复活神迹。他住在硝皮匠西门家里。'
 - sel: event:pedro-predica-a-cornelio
   t: 36.8
   text: 'Otoño de 36. Tras una visión en Jope, Pedro va a Cesarea y predica a Cornelio. El espíritu cae sobre gentiles incircuncisos:
@@ -90,11 +127,23 @@ stops:
     - Era el primer bautismo en Cesarea
     answer: Eran los primeros gentiles incircuncisos
     explanation: 'Perspicacia «Cornelio»: no era prosélito; por eso los seis hermanos de Jope se asombraron.'
+    zh:
+      text: '哥尼流家里的事有什么新意？'
+      options:
+      - '他们是最早的撒马利亚人'
+      - '他们是最早的未受割礼的外邦人'
+      - '这是该撒利亚的第一次洗礼'
+      answer: '他们是最早的未受割礼的外邦人'
+      explanation: '《洞悉圣经》“哥尼流”：他不是归信者；所以从约帕来的六位弟兄都很惊讶。'
+  zh:
+    text: '公元36年秋天。彼得在约帕见了异象后，去该撒利亚向哥尼流传道。圣灵降在未受割礼的外邦人身上：第三把钥匙。'
 - sel: event:pablo-visita-a-cefas
   t: 36.9
   text: Quizás en 36, Pablo sube a Jerusalén para visitar a Cefas y pasa quince días con él.
   passages:
   - Gál 1:18, 19
+  zh:
+    text: '也许在公元36年，保罗上耶路撒冷去看望矶法，跟他住了十五天。'
 - sel: event:pedro-liberado-de-la-carcel
   t: 44.25
   text: Pascua de 44. Herodes Agripa I ha matado a Santiago y encierra a Pedro. Un ángel lo saca; Pedro avisa en casa de
@@ -102,12 +151,17 @@ stops:
   passages:
   - Hch 12:1-17
   unknown: 'Adónde fue después: Hch 12:17 no lo dice.'
+  zh:
+    text: '公元44年逾越节。希律·亚基帕一世杀了雅各，把彼得关起来。一位天使把他救出来；彼得去马利亚家报了信，就去了别的地方。'
+    unknown: '他后来去了哪里：徒12:17没有说。'
 - sel: event:concilio-de-jerusalen-49
   t: 49.5
   text: Hacia 49, en la reunión de apóstoles y ancianos, Pedro cuenta cómo Dios aceptó a los gentiles. Habla como testigo,
     no como juez.
   passages:
   - Hch 15:6-11
+  zh:
+    text: '约公元49年，在使徒和长老的聚会上，彼得讲述了上帝怎样接纳外邦人。他是以见证人的身份说话，不是审判官。'
 - sel: event:pablo-corrige-a-pedro-en-antioquia
   t: 50
   text: En Antioquía, Pedro deja de comer con los cristianos gentiles por miedo a los que venían de Jerusalén, y Pablo lo
@@ -115,6 +169,9 @@ stops:
   passages:
   - Gál 2:11-14
   unknown: 'El año: después de la reunión de c. 49, sin fecha exacta.'
+  zh:
+    text: '在安提阿，彼得因为害怕从耶路撒冷来的人，不再跟外邦基督徒一起吃饭，保罗当众纠正了他。'
+    unknown: '年份：在约公元49年的聚会之后，没有确切日期。'
 - sel: letter:1-pedro
   t: 63
   text: Hacia 62-64 Pedro está en Babilonia, donde vivían muchos judíos. Con Silvano como amanuense y Marcos a su lado, escribe
@@ -122,6 +179,8 @@ stops:
   passages:
   - 1Pe 1:1
   - 1Pe 5:12, 13
+  zh:
+    text: '约公元62年到64年，彼得在巴比伦，那里住了许多犹太人。西拉做他的代笔人，马可在他身边，他写信给小亚细亚的基督徒。'
 - sel: letter:2-pedro
   t: 64
   text: Hacia 64 escribe su segunda carta, sabiendo que pronto moriría, como Jesús le había anunciado.
@@ -129,6 +188,9 @@ stops:
   - 2Pe 1:14
   - Jn 21:18, 19
   unknown: Dónde y cuándo murió. Tampoco hay base para decir que estuvo en Roma.
+  zh:
+    text: '约公元64年，彼得写了第二封信，知道自己快要死了，正如耶稣告诉过他的那样。'
+    unknown: '他死在哪里、死于何时，无从得知。也没有根据说他在罗马待过。'
 sources:
 - it-pedro
 - it-pedro-cartas
@@ -143,5 +205,13 @@ history:
 - date: '2026-09-29'
   change: La parada de la curación del cojo decía que no se sabía el año; Perspicacia «Herodes», núm. 2, lo pone en 33.
   source: it-herodes
+  zh:
+    change: '瘸腿的人得医治那站原来写着不知道年份；《洞悉圣经》“希律”第2条把它定在公元33年。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '彼得：从加利利的渔网到巴比伦'
+  reason: '我们按彼得的事迹排出的路线。日期出自研究3和《洞悉圣经》“彼得”；钥匙出自《为上帝的王国作彻底的见证》第7章的附框；书信出自书卷表。'
+  checked_on: '2026-11-27'
+  status: pending

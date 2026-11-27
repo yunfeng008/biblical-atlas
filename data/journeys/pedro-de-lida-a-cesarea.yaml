@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 36 e.c.
+  zh:
+    text: '公元36年'
 narrative_order:
   series: pedro
   order: 3
@@ -44,6 +46,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 36 e.c.
+    zh:
+      text: '公元36年'
   note: El texto no dice de dónde sale.
   reason: 'Hch 9:32: viajando por toda la región, baja a ver a los santos de Lida. Fecha del suceso pedro-sana-a-eneas.'
   sources:
@@ -51,6 +55,9 @@ stops:
   - it-lida
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文没有说他从哪里出发。'
+    reason: '徒9:32：他走遍那一带，下去看吕大的圣徒。日期见“彼得治好以尼雅”事件。'
 - order: 2
   place: jope
   reference: Hch 9:36–10:23
@@ -62,6 +69,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 36 e.c.
+    zh:
+      text: '公元36年'
   note: Resucita a Dorcas y se aloja con Simón el curtidor, donde tiene la visión.
   reason: 'Hch 9:38, 39: lo llaman de Jope, cerca de Lida, y va. Fecha del suceso pedro-resucita-a-dorcas; la visión del otoño
     llega después de bastantes días en Jope (Hch 9:43).'
@@ -73,6 +82,9 @@ stops:
   - bt-9
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '他使多加复活，住在硝皮匠西门家里，在那里见了异象。'
+    reason: '徒9:38、39：他们从靠近吕大的约帕叫他去，他就去了。日期见“彼得使多加复活”事件；秋天的异象是在约帕住了许多天之后（徒9:43）。'
 - order: 3
   place: cesarea
   reference: Hch 10:24-48
@@ -84,6 +96,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 36 e.c.
+    zh:
+      text: '公元36年秋天'
     detail:
       season: autumn
   note: Lo acompañan unos hermanos de Jope.
@@ -94,6 +108,9 @@ stops:
   - it-cornelio
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '约帕的几位弟兄陪他同去。'
+    reason: '徒10:23、24：第二天他出发，次日到达该撒利亚。日期见“彼得向哥尼流传道”事件。'
 - order: 4
   place: jerusalen
   reference: Hch 11:2-18
@@ -105,6 +122,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 36 e.c. (poco después de la visita a Cornelio)
+    zh:
+      text: '公元36年（探望哥尼流后不久）'
   note: Los partidarios de la circuncisión lo critican.
   reason: Hch 11:2 dice que Pedro sube a Jerusalén. Fecha del suceso pedro-da-cuentas-en-jerusalen.
   sources:
@@ -112,3 +131,12 @@ stops:
   - it-pedro
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '奉割礼的人批评他。'
+    reason: '徒11:2说彼得上耶路撒冷去。日期见“彼得在耶路撒冷解释”事件。'
+zh:
+  name: '彼得在吕大、约帕和该撒利亚'
+  summary: '他走遍那一带，在吕大治好以尼雅，在约帕使多加复活。见了异象后，他去该撒利亚向哥尼流和他家里的人传道，在耶路撒冷解释自己为什么进了外邦人的家。'
+  reason: '徒9到11章按顺序给出各站。日期见“彼得治好以尼雅”“彼得使多加复活”“彼得在约帕见异象”“彼得向哥尼流传道”和“彼得在耶路撒冷解释”事件。'
+  checked_on: '2026-11-25'
+  status: pending

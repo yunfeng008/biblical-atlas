@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 11
+  zh:
+    text: '公元33年尼散月11日'
 places:
 - monte-moria
 - jerusalen
@@ -35,3 +37,11 @@ narrative_order:
 search: El donativo de la viuda
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '寡妇的捐献'
+  summary: '在圣殿里，耶稣看见一个穷寡妇投了两个小钱，说她比所有富人捐的都多。'
+  reason: '附录A7-G的表格给出了日期和地点。可12:41-44；附录B12-A。'
+  search: '寡妇的捐献'
+  checked_on: '2026-11-25'
+  status: pending

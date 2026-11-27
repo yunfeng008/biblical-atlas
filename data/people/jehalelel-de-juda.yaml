@@ -3,6 +3,8 @@ id: jehalelel-de-juda
 name: Jehalelel
 names:
 - name: Jehalelel
+  zh:
+    name: 耶哈利勒
 perspicacia: 1200002362#1
 disambiguation: Jehalelel de Judá (núm. 1 de Perspicacia); no el levita merarita de los días de Ezequías.
 summary: Judaíta, padre de cuatro hijos que nombra la genealogía de la tribu.
@@ -14,8 +16,19 @@ links:
 - title: 'Perspicacia: «Jehalelel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehalelel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶哈利勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%93%88%E5%88%A9%E5%8B%92/
 relations: []
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - jehalelel-padre-de-azarias
+
+zh:
+  name: 耶哈利勒
+  disambiguation: 犹大的耶哈利勒（《洞悉圣经》第1条）；不是希西家时代的利未人米拉利后裔。
+  summary: 犹大人，族谱上提到的四个儿子的父亲。
+  reason: 《洞悉圣经》“耶哈利勒”；代上4:16。
+  checked_on: '2026-11-27'
+  status: pending

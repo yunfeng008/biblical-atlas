@@ -3,11 +3,19 @@ id: astarot
 name: Astarot
 names:
 - name: Astarot
+  zh:
+    name: '亚斯她录'
 - name: Beesterá
   note: Nombre que le da Jos 21:27, según Perspicacia.
+  zh:
+    name: '比施他拉'
+    note: '根据《洞悉圣经》，书21:27给它的名称。'
 - name: Tell ʽAshtarah
   modern: true
   note: Montículo de Basán con el que se suele identificar la ciudad, según Perspicacia «Astarot».
+  zh:
+    name: '特尔亚斯他录'
+    note: '根据《洞悉圣经》“亚斯她录”，通常用来认定该城的巴珊土丘。'
 type: city
 lat: 32.804167
 lon: 36.015833
@@ -32,8 +40,21 @@ links:
 - title: 'Perspicacia: «Astarot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Astarot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚斯她录”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E4%BB%96%E7%BD%97/'
 - title: Deuteronomio 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/1/
   type: bible
+  zh:
+    title: '申命记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/1/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '亚斯她录'
+  summary: '巴珊的一座城，与以得来同为国王噩的两座主要城之一。其名可能源于对亚斯她录的崇拜。属玛拿西，后为革顺人的利未城。'
+  reason: '《洞悉圣经》“亚斯她录”和“噩”第1段；申1:4。通常认定为特尔亚斯他录。OpenBible：仅取这些点。'
+  coord_note: '特尔亚斯他录，《洞悉圣经》给出的遗址。OpenBible将同一点标为亚斯他录加宁。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: azmavet-hijo-de-jehoada
 name: Azmávet
 names:
 - name: Azmávet
+  zh:
+    name: 亚斯玛弗
 perspicacia: 1200000496#4
 disambiguation: Azmávet hijo de Jehoadá; no Azmávet el bar-humita, guerrero de David, ni los demás Azmávet.
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Azmávet»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azm%C3%A1vet/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚斯玛弗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E7%8E%9B%E5%BC%97/
 relations:
 - type: kin
   person: jehoada
@@ -30,5 +35,15 @@ relations:
   reason: 1Cr 8:36 lo da como hijo de Jehoadá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:36说他是耶何耶大的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 耶何耶大的儿子亚斯玛弗；不是巴户琳人、大卫的勇士亚斯玛弗，也不是其他亚斯玛弗。
+  name: 亚斯玛弗
+  reason: 《洞悉圣经》“亚斯玛弗”第4条；代上8:33—36。
+  summary: 便雅悯人，耶何耶大的儿子；经约拿单一系，与扫罗相隔六代。
+  checked_on: '2026-11-27'
+  status: pending

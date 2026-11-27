@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1729 y 1728 a.e.c. (tiempo narrativo: unos diez años después de morir Isaac y antes del traslado a Egipto)'
+  zh:
+    text: '公元前1729至1728年（叙事时间：以撒死后约十年、迁往埃及之前）'
 narrative_order:
   series: genesis
   order: 43001
@@ -34,10 +36,22 @@ links:
 - title: Génesis 43 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/43/
   type: bible
+  zh:
+    title: '创世记 43（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/43/'
 checked_on: '2026-10-02'
 status: verified
 history:
 - date: '2026-10-02'
   change: Hebrón pasa a ser el primer lugar; Canaán, una zona con el punto en Galilea, situaba a la familia a 140 km de la
     casa de Jacob.
+  zh:
+    change: '希伯仑改为第一个地点；迦南是个地区，点落在加利利，会把一家人定在离雅各家140公里的地方。'
   source: it-jacob
+
+zh:
+  title: '犹大在雅各面前为便雅悯作保'
+  summary: '粮食吃完了，犹大提醒雅各，没有便雅悯就不能再去，并为这个孩子作保。雅各让步，派他们带着礼物和双倍的钱去。'
+  reason: '《洞悉圣经》“雅各”第38段：埃及买来的粮食吃完后他才让步，是在公元前1728年迁往埃及之前（研究3）。经文只说迦南。希伯仑排在前面是推断出来的：“雅各”和“约瑟”在公元前1750年把他们留在那里。'
+  checked_on: '2026-11-25'
+  status: pending

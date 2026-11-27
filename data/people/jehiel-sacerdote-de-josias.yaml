@@ -3,6 +3,8 @@ id: jehiel-sacerdote-de-josias
 name: Jehiel
 names:
 - name: Jehiel
+  zh:
+    name: 耶歇
 perspicacia: 1200002366#7
 summary: Uno de los tres jefes de la casa de Dios en el reinado de Josías. Junto a Hilquías y Zacarías, entregó a los sacerdotes
   animales que se sacrificaron en la gran Pascua.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jehiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶希伊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%B8%8C%E4%BC%8A/
 disambiguation: El jefe del templo que dio animales para la Pascua de Josías (2Cr 35:8; Perspicacia «Jehiel», núm. 7); no
   el músico de David ni los demás Jehiel.
 relations:
@@ -25,6 +30,8 @@ relations:
   reason: 2Cr 35:8 lo pone entre quienes dirigían la casa de Dios; Perspicacia «Jehiel», núm. 7, lo llama caudillo.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下35:8把他列在管理神殿的人当中；《洞悉圣经》“耶歇”第7条称他为首领。
 - type: holds_office
   office: priest
   inferred: true
@@ -35,6 +42,8 @@ relations:
   reason: Perspicacia «Zacarías», núm. 19, llama sacerdotes principales a los tres jefes de 2Cr 35:8, Jehiel entre ellos.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒迦利亚”第19条称代下35:8的三位首领为祭司长，耶歇是其中之一。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -48,3 +57,11 @@ distinct_from:
 - jehiel-descendiente-de-elam
 - jehiel-descendiente-de-harim
 - jehiel-padre-de-secanias
+
+zh:
+  name: 耶歇
+  disambiguation: 为约西亚的逾越节提供牲畜的圣殿首领（代下35:8；《洞悉圣经》“耶歇”第7条）；不是大卫的乐师，也不是其他耶歇。
+  summary: 约西亚在位期间神殿的三位首领之一。他和希勒家、撒迦利亚一起，把献祭用的牲畜交给祭司，在盛大的逾越节上献祭。
+  reason: 《洞悉圣经》“耶歇”第7条和“撒迦利亚”第19条；代下35:8。
+  checked_on: '2026-11-27'
+  status: pending

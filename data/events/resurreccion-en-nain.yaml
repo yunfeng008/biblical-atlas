@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 e.c., tras la Pascua
+  zh:
+    text: '公元31年，逾越节之后'
 narrative_order:
   series: a7
   order: 35
@@ -28,3 +30,10 @@ sources:
 - jy-cap-37
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '在拿因使寡妇的儿子复活'
+  summary: '来到拿因，耶稣遇见一位寡妇独生子的出殡队伍。他动了怜悯，摸了棺材，使年轻人活了过来。'
+  reason: '附录A7-C第16行：拿因。《洞悉圣经》“拿因”（第3段）和路7:11的学习注释说他从迦百农来，约35公里。'
+  checked_on: '2026-11-25'
+  status: pending

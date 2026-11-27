@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 917-905 a.e.c.
+  zh:
+    text: '约公元前917–905年'
 places:
 - samaria
 - jezreel
@@ -24,3 +26,10 @@ sources:
 search: Jehoram rey
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '约兰在以色列作王'
+  summary: '在撒玛利亚作王十二年；以利沙在以色列传道。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。在位年数见王下3章。'
+  search: '约兰 王'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,7 +3,11 @@ id: atai-hijo-de-rehoboam
 name: Atái
 names:
 - name: Atái
+  zh:
+    name: 亚他
 - name: Atai
+  zh:
+    name: 亚他
 perspicacia: 1200000465#3
 disambiguation: Atái hijo de Rehoboam y Maacá (2Cr 11:20); no el nieto de Sesán hijo de Jarhá ni el guerrero gadita de David.
 distinct_from:
@@ -19,6 +23,9 @@ links:
 - title: 'Perspicacia: «Atai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚泰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%B3%B0/
 relations:
 - type: kin
   person: rehoboam
@@ -30,6 +37,8 @@ relations:
   reason: '2Cr 11:20: hijo de Rehoboam.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:20：罗波安的儿子。
 - type: kin
   person: maaca-hija-de-uriel
   word: mother
@@ -40,6 +49,8 @@ relations:
   reason: '2Cr 11:20: Maacá tuvo con Rehoboam a Abías, Atái, Zizá y Selomit.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:20：玛迦给罗波安生了亚比雅、亚他、西撒和示罗密。
 - type: kin
   person: ziza-hijo-de-rehoboam
   word: brother
@@ -49,6 +60,8 @@ relations:
   reason: '2Cr 11:20: los dos están entre los hijos que Maacá dio a Rehoboam.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:20：他和西撒都是玛迦给罗波安生的儿子。
 - type: kin
   person: selomit-hijo-de-rehoboam
   word: brother
@@ -58,5 +71,15 @@ relations:
   reason: '2Cr 11:20: los dos están entre los hijos que Maacá dio a Rehoboam.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:20：他和示罗密都是玛迦给罗波安生的儿子。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 罗波安和玛迦的儿子亚他（代下11:20）；不是耶哈的儿子、示珊的孙子，也不是大卫的迦得勇士。
+  name: 亚他
+  reason: 《洞悉圣经》“亚他”第3条；代下11:20、21。
+  summary: 玛迦所生的四个儿子中的第二个，玛迦是罗波安最宠爱的妻子。他是亚比雅王的兄弟，按父系算是所罗门的孙子。
+  checked_on: '2026-11-27'
+  status: pending

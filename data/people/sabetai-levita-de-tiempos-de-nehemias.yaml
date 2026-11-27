@@ -3,8 +3,13 @@ id: sabetai-levita-de-tiempos-de-nehemias
 name: Sabetái
 names:
 - name: Sabetái
+  zh:
+    name: '沙比太'
 - name: Sabetai
   note: Grafía del título de Perspicacia.
+  zh:
+    name: '沙比太'
+    note: '《洞悉圣经》标题的拼写。'
 perspicacia: null
 disambiguation: El Sabetái de la lectura de la Ley (Ne 8:7); quizá el mismo que el levita que, en días de Esdras, apoyó a
   Jonatán y a Jahzeya.
@@ -19,6 +24,9 @@ links:
 - title: 'Perspicacia: «Sabetai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sabetai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙比太”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E6%AF%94%E5%A4%AA/'
 relations:
 - type: accompanies
   person: esdras
@@ -30,6 +38,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: '公元前455年'
   sources:
   - nehemias-8
   - it-sabetai
@@ -37,6 +47,8 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '尼8:7-9：在公元前455年七月向百姓讲解以斯拉所读的律法。'
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -45,5 +57,14 @@ relations:
   reason: 'Ne 11:15, 16: de los jefes levitas que vivían en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '尼11:15、16：住在耶路撒冷的利未人首领之一。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '沙比太'
+  disambiguation: '宣读律法时的沙比太（尼8:7）；可能就是以斯拉日子支持约拿单和雅谢雅的利未人。'
+  summary: '以斯拉宣读律法时讲解律法的利未人，也是圣殿外院事务的首领之一。《洞悉圣经》认为他可能是以斯拉日子的沙比太。'
+  reason: '尼8:7；11:16。《洞悉圣经》“沙比太”只把他列为该条目中利未人的可能身份，没有为他单独立条。'
+  checked_on: '2026-11-27'
+  status: pending

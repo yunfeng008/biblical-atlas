@@ -3,6 +3,8 @@ id: azarel-hijo-de-jeroham
 name: Azarel
 names:
 - name: Azarel
+  zh:
+    name: 亚撒勒
 perspicacia: 1200000485#3
 disambiguation: Azarel hijo de Jeroham, príncipe de Dan; no el guerrero coreíta ni el músico levita de ese nombre.
 summary: Hijo de Jeroham. En días del rey David encabezaba a los danitas como su príncipe.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Azarel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azarel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒列”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒列/
 relations:
 - type: kin
   person: jeroham-padre-de-azarel
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 27:22: Azarel hijo de Jeroham.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:22：亚撒勒是耶罗罕的儿子。
 - type: holds_office
   office: leader
   inferred: false
@@ -32,6 +39,8 @@ relations:
   reason: '1Cr 27:22: era el líder de Dan, uno de los príncipes de las tribus de Israel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:22：他是以色列各支派首领之一，但的首领。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -40,3 +49,11 @@ distinct_from:
 - azarel-descendiente-de-binui
 - azarel-hijo-de-ahzai
 - azarel-musico-de-la-procesion
+
+zh:
+  disambiguation: 耶罗罕的儿子亚撒勒，但的首领；不是可拉后裔的战士，也不是同名的利未歌唱者。
+  name: 亚撒勒
+  reason: 《洞悉圣经》“亚撒勒”第3条；代上27:22。
+  summary: 耶罗罕的儿子。在大卫王时代，他作为但支派的首领领导但人。
+  checked_on: '2026-11-27'
+  status: pending

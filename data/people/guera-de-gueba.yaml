@@ -3,6 +3,8 @@ id: guera-de-gueba
 name: Guerá
 names:
 - name: Guerá
+  zh:
+    name: 基拉
 perspicacia: null
 disambiguation: Guerá de 1Cr 8:7, jefe de Gueba; no Guerá hijo de Bela, el padre de Ehúd ni el padre de Simeí.
 distinct_from:
@@ -25,6 +27,8 @@ relations:
   reason: '1Cr 8:6, 7: era uno de los jefes de las familias de Gueba.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:6、7：他是迦巴各家族的首领之一。
 - type: lived_in
   place: manahat
   inferred: false
@@ -33,6 +37,8 @@ relations:
   reason: '1Cr 8:6, 7: fue de los que se llevaron al destierro a Manáhat.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:6、7：他是被掳到玛拿哈的人之一。
 - type: same_as
   person: guera-descendiente-de-bela
   certainty: possible
@@ -43,5 +49,15 @@ relations:
   reason: 'Perspicacia «Guerá, I», núm. 2: puede que el Guerá de 1Cr 8:5 sea el del versículo 7.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“基拉（一）”第2条：5节的基拉可能就是7节的基拉。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 代上8:7迦巴的基拉；不是比拉的儿子基拉（以笏的父亲），也不是示每的父亲。
+  name: 基拉
+  reason: 代上8:6、7。《洞悉圣经》没有给他单独的条目；“基拉（一）”第2条在讲第5节的基拉时提到他。
+  summary: 便雅悯人，是被掳到玛拿哈的迦巴首领之一。《洞悉圣经》认为他可能就是第5节的基拉。
+  checked_on: '2026-11-27'
+  status: pending

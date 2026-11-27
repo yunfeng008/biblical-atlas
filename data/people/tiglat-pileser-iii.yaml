@@ -3,10 +3,18 @@ id: tiglat-pileser-iii
 name: Tiglat-Piléser III
 names:
 - name: Tiglat-Piléser III
+  zh:
+    name: 提革拉·毗列色三世
 - name: Pul
   note: Otro nombre del mismo rey (2Re 15:19).
+  zh:
+    name: 普勒
+    note: 同一位王的另一个名字（王下15:19）。
 - name: Tilgat-Pilnéser
   note: Grafía de 1 Crónicas 5:26.
+  zh:
+    name: 提革拉·毗列色
+    note: 代上5:26的写法。
 date:
   from: -789
   to: -757
@@ -15,6 +23,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 790-758 a.e.c.
+  zh:
+    text: 约公元前790–758年
 summary: Rey de Asiria que cobró tributo a Menahem, acudió cuando Acaz le pagó, tomó Damasco y desterró a parte de Israel.
   Sus anales dicen que puso a Hosea en el trono.
 reason: 'Perspicacia «Tiglat-piléser III», párr. 1-3, y «Péqah», párr. 3-4; 2Re 15:19, 29 y 16:7-9. Años: de su entrada
@@ -29,9 +39,15 @@ links:
 - title: 'Perspicacia: «Tiglat-piléser III»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tiglat-pil%C3%A9ser-III/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“提革拉比列色三世”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E9%9D%A9%E6%8B%89%E6%AF%94%E5%88%97%E8%89%B2%E4%B8%89%E4%B8%96/
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: 列王纪下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/
 perspicacia: '1200004402'
 checked_on: '2026-10-13'
 status: verified
@@ -48,3 +64,12 @@ relations:
   reason: 2Re 15:19, 29 lo llaman rey de Asiria, primero con el nombre de Pul.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下15:19、29称他为亚述王，起初用的名字是普勒。
+
+zh:
+  name: 提革拉·毗列色三世
+  reason: 《洞悉圣经》“提革拉·毗列色三世”第1到3段和“比加”第3-4段；王下15:19、29和16:7-9。年份：从米拿现时代他登场（约790年）到何细亚（约公元前758年）。
+  summary: 亚述王，向米拿现征收贡银，亚哈斯付钱给他，他就来援，攻取大马士革，把一部分以色列人掳走。他的编年史说，他立何细亚作王。
+  checked_on: '2026-11-27'
+  status: pending

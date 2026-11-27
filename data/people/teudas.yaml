@@ -3,6 +3,8 @@ id: teudas
 name: Teudas
 names:
 - name: Teudas
+  zh:
+    name: '丢大'
 perspicacia: '1200004380'
 summary: Cabecilla de una revuelta de unos 400 hombres, poco antes del año 6, que decía ser alguien importante. Al morir él,
   sus seguidores se dispersaron. Gamaliel lo citó ante el Sanedrín como aviso.
@@ -14,8 +16,20 @@ links:
 - title: 'Perspicacia: «Teudas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Teudas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“丢大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B8%A2%E5%A4%A7/'
 - title: Hechos 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/5/
   type: bible
+  zh:
+    title: '使徒行传 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/5/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '丢大'
+  summary: '约400人的叛乱头目，在公元6年之前不久，自称是个大人物。他死后，追随者散了。迦玛列在公会面前引用他作警告。'
+  reason: '《洞悉圣经》“丢大”；徒5:36。'
+  checked_on: '2026-11-25'
+  status: pending

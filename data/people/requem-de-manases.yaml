@@ -3,6 +3,8 @@ id: requem-de-manases
 name: Réquem
 names:
 - name: Réquem
+  zh:
+    name: '利金'
 perspicacia: 1200003686#2
 disambiguation: Réquem de Manasés; no el rey de Madián muerto en la guerra contra Israel ni el Réquem de la línea de Caleb.
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Réquem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/R%C3%A9quem/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利金”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E9%87%91/'
 relations:
 - type: kin
   person: makir-hijo-de-manases
@@ -27,5 +32,14 @@ relations:
   reason: '1Cr 7:16: hijo de Peres o de Seres, que eran hijos de Makir.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上7:16：比列或示利斯的儿子，二人都是玛吉的儿子。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '利金'
+  disambiguation: '玛拿西的利金；不是在以色列与米甸战争中阵亡的米甸王，也不是迦勒世系的利金。'
+  summary: '玛拿西人，出自玛吉的后代，是乌兰的兄弟。'
+  reason: '《洞悉圣经》“利金”第2项；代上7:14、16。'
+  checked_on: '2026-11-27'
+  status: pending

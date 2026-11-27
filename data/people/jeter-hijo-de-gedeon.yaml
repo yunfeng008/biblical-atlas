@@ -3,6 +3,8 @@ id: jeter-hijo-de-gedeon
 name: Jéter
 names:
 - name: Jéter
+  zh:
+    name: 耶帖
 perspicacia: 1200002452#5
 disambiguation: Primogénito de Gedeón; no Jetró, suegro de Moisés, al que el texto masorético llama una vez Jéter, ni el padre
   de Amasá.
@@ -23,12 +25,21 @@ links:
 - title: 'Perspicacia: «Jéter»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/J%C3%A9ter/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“益帖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%8A%E5%B8%96/
 - title: Jueces 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/8/
   type: bible
+  zh:
+    title: 士师记 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/8/
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: 士师记 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/
 relations:
 - type: kin
   person: gedeon
@@ -40,6 +51,8 @@ relations:
   reason: Jue 8:20 lo llama hijo mayor de Gedeón.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士8:20称他为基甸的长子。
 - type: kin
   person: abimelec-hijo-de-gedeon
   word: half_brother
@@ -50,6 +63,8 @@ relations:
   reason: 'Perspicacia «Jéter», núm. 5: lo mató su medio hermano Abimélec, hijo de Gedeón y de su concubina de Siquem.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶帖”第5条：杀他的是同父异母的兄弟亚比米勒，基甸和他在示剑的妾所生的儿子。
 - type: died_in
   place: ofra-de-gedeon
   inferred: true
@@ -60,5 +75,15 @@ relations:
     ellos (Jue 9:5, 18).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士9:5：亚比米勒在俄弗拉杀了耶路巴力的儿子们，只有约坦逃脱。《洞悉圣经》“耶帖”第5条把耶帖算在其中（士9:5、18）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶帖
+  disambiguation: 基甸的长子；不是叶忒罗（摩西的岳父，马所拉文本有一次称他为耶帖），也不是亚玛撒的父亲。
+  summary: 基甸的长子。他看来跟父亲去追米甸王，但年纪太小，不敢杀他们。基甸死后，亚比米勒在俄弗拉把他和兄弟们都杀了。
+  reason: 《洞悉圣经》“耶帖”第5条；士8:20；9:5、18。
+  checked_on: '2026-11-27'
+  status: pending

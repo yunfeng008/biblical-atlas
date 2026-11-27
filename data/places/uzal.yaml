@@ -3,6 +3,8 @@ id: uzal
 name: Uzal
 names:
 - name: Uzal
+  zh:
+    name: '乌萨珥'
 type: region
 lat: 37.333333
 lon: 41.166667
@@ -26,8 +28,23 @@ links:
 - title: 'Perspicacia: «Uzal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uzal/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“乌萨珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%90%A8%E7%8F%A5/'
 - title: Ezequiel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/27/
   type: bible
+  zh:
+    title: '以西结书 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/27/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '乌萨珥'
+  summary: '推罗从那里得到锻铁、桂皮和菖蒲。有人提议它在伊萨拉地区，靠近底格里斯河上游。'
+  reason: '《洞悉圣经》“乌萨珥”第2条；结27:19。不是约坍的儿子乌萨珥的支派（第1条）。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 首先列出萨那；我们取它和伊萨拉的认定，在叙利亚东北，是《洞悉圣经》“乌萨珥”第2条提到的可能位置。'
+  not_claimed:
+  - '“乌萨珥的雅完”是什么：《洞悉圣经》“雅完”收录了几种说法：抄写错误、阿拉伯的一个希腊殖民地，或一个阿拉伯支派或城市。'
+  checked_on: '2026-11-25'
+  status: pending

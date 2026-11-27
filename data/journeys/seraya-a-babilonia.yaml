@@ -11,6 +11,8 @@ date: &id001
   type: anchored
   chronology: tnm
   text: 614 a.e.c.
+  zh:
+    text: '公元前614年'
 companions:
 - sedequias
 summary: En el cuarto año de Sedequías, Seraya, hermano de Baruc, va con el rey a Babilonia. Lleva un libro de Jeremías contra
@@ -25,6 +27,8 @@ history:
 - date: '2026-10-12'
   change: 'La razón ya no dice que falte el suceso: la lectura de Jeremías 51 creó el que ancla el viaje.'
   source: jeremias-51
+  zh:
+    change: '理由不再说缺少事件：耶利米书51章的读经产生了这次行程所依据的事件。'
 checked_on: '2026-10-12'
 status: verified
 stops:
@@ -39,6 +43,8 @@ stops:
   - it-seraya
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    reason: '经文没有提到出发：他和王同去，王在耶路撒冷作王。《洞悉圣经》“西莱雅”条第5条的日期。'
 - order: 2
   place: babilonia
   reference: Jer 51:60-64
@@ -51,3 +57,12 @@ stops:
   - it-seraya
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '读完书卷，他要把书卷扔进幼发拉底河里，河穿过那城，表明巴比伦会沉下去。'
+    reason: '耶51:59-64吩咐在巴比伦读这书卷；《洞悉圣经》“西莱雅”条第5条说他陪西底家到了那里，是在公元前614年。'
+zh:
+  name: '西莱雅把攻击巴比伦的书卷带到巴比伦'
+  summary: '西底家第四年，巴录的兄弟西莱雅和王一起去巴比伦。他带着耶利米写的一卷攻击那城的书，要在那里大声读出来，绑上石头沉到幼发拉底河里。'
+  reason: '《洞悉圣经》“西莱雅”条第5条把这次行程定在公元前614年，西底家第四年（耶51:59）。“耶利米把攻击巴比伦的书卷交给西莱雅”事件是依据。'
+  checked_on: '2026-11-27'
+  status: pending

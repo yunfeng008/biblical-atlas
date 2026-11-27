@@ -4,6 +4,9 @@ name: Rubén
 names:
 - name: Rubén
   note: Territorio de la tribu que descendía de Rubén, hijo de Jacob.
+  zh:
+    name: '流便'
+    note: '雅各的儿子流便的后代所属支派的领地。'
 type: region
 lat: null
 lon: null
@@ -26,6 +29,10 @@ candidates:
   coord_source: calculation
   note: 'Centro nuestro: punto medio entre Aroer, en el Arnón (31,4708 N; 35,8194 E), y Bet-Jesimot (31,7826 N; 35,6213 E),
     de OpenBible. El radio de 25 km también es nuestro.'
+  zh:
+    name: '在亚嫩河和死海北部之间'
+    reason: '《洞悉圣经》：摩西把西宏王国的南部，从亚嫩河到死海稍北的地方，给了他们。'
+    note: '我们定的圆心：OpenBible亚嫩河畔亚罗珥（北纬31.4708；东经35.8194）与伯耶西末（北纬31.7826；东经35.6213）之间的中点。25公里半径也是我们定的。'
 summary: 'Territorio de la tribu de Rubén al este del mar Muerto: del Arnón, frontera con Moab, hasta algo al norte del mar,
   donde lindaba con Gad. Al este tenía a Ammón; al oeste, el Jordán y el mar Muerto.'
 reason: Perspicacia «Rubén», núm. 2, apartado «Asignaciones de territorio»; Jos 13:15-23. Zona calculada por nosotros.
@@ -39,8 +46,22 @@ links:
 - title: 'Perspicacia: «Rubén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rub%C3%A9n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“吕便”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%95%E4%BE%BF/'
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: '约书亚记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '流便'
+  summary: '流便支派在死海以东的领地：从摩押边界亚嫩河起，到海以北略远处，与迦得接壤。东边是亚扪，西边是约旦河和死海。'
+  reason: '《洞悉圣经》“吕便”第2条“领土分配”部分；书13:15-23。区域是我们计算的。'
+  not_claimed:
+  - '我们不画它的边界；地图上的地区只是参考。'
+  checked_on: '2026-11-27'
+  status: pending

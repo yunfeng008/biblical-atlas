@@ -3,8 +3,14 @@ id: dario-i
 name: Darío I
 names:
 - name: Darío I
+  zh:
+    name: 大利乌一世
 - name: Darío Histaspes
+  zh:
+    name: 大利乌·希斯塔斯普
 - name: Darío el Grande
+  zh:
+    name: 大利乌大帝
 disambiguation: El persa hijo de Histaspes; no Darío el medo ni Darío II.
 date:
   from: -521
@@ -14,6 +20,8 @@ date:
   type: anchored
   chronology: tnm
   text: 522-486 a.e.c.
+  zh:
+    text: 公元前522-486年
 summary: Rey persa desde 522 a.e.c. En su segundo año se reanudó el templo; halló en Ecbátana el decreto de Ciro y mandó
   apoyar la obra, terminada en su sexto año. Perdió en Maratón.
 reason: 'Perspicacia «Darío», núm. 2, y «Persia, persas»: sube al trono tras Cambises y el usurpador, templo en 520-515,
@@ -27,9 +35,15 @@ links:
 - title: 'Perspicacia: «Darío»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dar%C3%ADo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“大流士”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E6%B5%81%E5%A3%AB/
 - title: Esdras 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/6/
   type: bible
+  zh:
+    title: 以斯拉记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/6/
 perspicacia: 1200001124#2
 checked_on: '2026-10-13'
 status: verified
@@ -45,6 +59,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 522 a.e.c.
+    zh:
+      text: 公元前522年
   inferred: true
   sources:
   - it-dario
@@ -54,3 +70,13 @@ relations:
     Esd 4:24 sigue con su reinado.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“大流士”第2条：他和其他六位贵族杀了冈比西斯之后占位的人，夺了王位。拉4:24接续他的统治。
+
+zh:
+  disambiguation: 波斯人，希斯塔斯普的儿子；不是米底亚人大利乌，也不是大利乌二世。
+  name: 大利乌一世
+  reason: 《洞悉圣经》“大流士”第2条和“波斯、波斯人”：在冈比西斯和篡位者之后登基，圣殿在520—515年，马拉松在490年，死于486年。
+  summary: 波斯王，从公元前522年起在位。第二年重建圣殿的工作恢复；在埃克巴坦那找到居鲁士的谕令，下令支持工程，第六年完工。他在马拉松战败。
+  checked_on: '2026-11-27'
+  status: pending

@@ -2,6 +2,8 @@
 id: el-faraon-deja-sin-paja-a-los-israelitas
 title: El faraón deja a los israelitas sin paja para los ladrillos
 date:
+  zh:
+    text: '公元前1514年至1513年之间（叙事时间：摩西回到埃及之后、逾越节之前）'
   from: -1513
   to: -1512
   precision: range
@@ -31,5 +33,15 @@ links:
 - title: Éxodo 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/5/
   type: bible
+  zh:
+    title: '出埃及记 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/5/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '法老不再给以色列人草料做砖'
+  summary: '法老吩咐奴隶自己去找草料，砖的数目却不减少。他们鞭打以色列的监工，监工向法老申诉，之后又责怪摩西和亚伦。'
+  reason: '研究3把荆棘丛定在约公元前1514年，把出埃及连同逾越节定在公元前1513年。《洞悉圣经》“摩西”第14段：更重的劳役使以色列人抱怨摩西。'
+  checked_on: '2026-11-25'
+  status: pending

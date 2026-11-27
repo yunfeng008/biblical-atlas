@@ -3,6 +3,8 @@ id: hanan-levita-firmante
 name: Hanán
 names:
 - name: Hanán
+  zh:
+    name: 哈难
 perspicacia: 1200001850#7
 summary: Levita cuyo descendiente, o él mismo, selló la promesa de los días de Nehemías (455 a.e.c.).
 reason: Perspicacia «Hanán», núm. 7; Ne 10:10.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Hanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Han%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%8D%97/
 relations:
 - type: same_as
   person: hanan-levita-que-explico-la-ley
@@ -24,6 +29,8 @@ relations:
   reason: 'Perspicacia «Hanán», núm. 6 y 7: el levita de Ne 10:10, si firmó él mismo, quizá es el núm. 6.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哈难”第6、7条：尼10:10的利未人，如果是他本人签了约，可能就是第6条。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -35,3 +42,11 @@ distinct_from:
 - hanan-netineo
 - hanan-segundo-cabeza-del-pueblo
 disambiguation: Hanán, levita que, él o un descendiente, selló la promesa de Ne 10 (Perspicacia «Hanán», núm. 7).
+
+zh:
+  disambiguation: 哈难，利未人，他本人或一位后代签了尼10章的约定（《洞悉圣经》“哈难”第7条）。
+  name: 哈难
+  reason: 《洞悉圣经》“哈难”第7条；尼10:10。
+  summary: 利未人，他的后代或他本人签了尼希米时代（公元前455年）的约定。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+  zh:
+    text: '约公元47–48年之间（叙事时间：次序确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 1408
@@ -29,3 +31,11 @@ sources:
 search: Listra Zeus Hermes
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '在路司得被人当作神明'
+  summary: '保罗治好一个生来瘸腿的人，路司得人称巴拿巴为宙斯，称保罗为希耳米。保罗他们好不容易才拦住众人向他们献祭。'
+  reason: '《洞悉圣经》“巴拿巴”（第5段）和徒14:12的学习注释（关于希耳米）。'
+  search: '路司得 宙斯 希耳米'
+  checked_on: '2026-11-25'
+  status: pending

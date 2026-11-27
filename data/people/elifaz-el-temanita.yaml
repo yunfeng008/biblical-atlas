@@ -3,6 +3,8 @@ id: elifaz-el-temanita
 name: Elifaz
 names:
 - name: Elifaz
+  zh:
+    name: 以利法
 perspicacia: 1200001313#2
 disambiguation: El compañero de Job, llamado el temanita. No es Elifaz, el primogénito de Esaú, aunque Perspicacia cree posible
   que descendiera de él.
@@ -24,12 +26,21 @@ links:
 - title: 'Perspicacia: «Elifaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elifaz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利法”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%B3%95/
 - title: Job 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/2/
   type: bible
+  zh:
+    title: 约伯记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/2/
 - title: Job 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/42/
   type: bible
+  zh:
+    title: 约伯记 42（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/42/
 relations:
 - type: lived_in
   place: teman
@@ -46,6 +57,8 @@ relations:
     proponen Temá, en Arabia.
   checked_on: '2026-09-29'
   status: pending
+  zh:
+    reason: 伯2:11称他为提幔人。《洞悉圣经》“提幔人”认为他来自以东的提幔并非不可能；有学者提出阿拉伯的提玛。
 - type: tie
   person: job
   word: friend
@@ -62,7 +75,17 @@ relations:
   reason: 'Job 2:11: uno de los tres amigos que fueron a consolarlo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 伯2:11：他是去安慰约伯的三位朋友之一。
 distinct_from:
 - elifaz-hijo-de-esau
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 约伯的朋友、被称为提幔人的以利法。不是以扫的长子以利法，不过《洞悉圣经》认为他可能就是以扫长子的后代。
+  name: 以利法
+  reason: 《洞悉圣经》“以利法”第2条；伯2:11。
+  summary: 提幔人，是去安慰约伯的三位朋友之一。看来他是三人中最年长、最有影响力的：每轮辩论都由他先发言。
+  checked_on: '2026-11-27'
+  status: pending

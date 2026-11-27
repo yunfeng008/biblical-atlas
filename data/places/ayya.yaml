@@ -3,8 +3,13 @@ id: ayya
 name: Ayyá
 names:
 - name: Ayyá
+  zh:
+    name: '亚雅'
 - name: Gaza
   note: Lectura de otros manuscritos hebreos y de los targumes, según la nota de 1Cr 7:28; no es la Gaza de Filistea.
+  zh:
+    name: '迦萨'
+    note: '据代上7:28的注释，其他希伯来文抄本和塔古姆的读法；不是非利士的迦萨。'
 type: city
 lat: null
 lon: null
@@ -28,6 +33,10 @@ candidates:
   coord_source: openbible:aba3717
   coord_url: https://www.openbible.info/geo/ancient/aba3717/ayyah
   checked_on: '2026-10-12'
+  zh:
+    name: '伯特利以东的艾城或其附近'
+    reason: '《洞悉圣经》“迦萨”第2条：以法莲的一座位置不详的城市，可能是古艾城或附近地点。'
+    note: '中心：OpenBible为亚雅给出的点，与艾城（特尔）相同。半径由我们设定，以涵盖周边。'
 summary: Ciudad de Efraín con sus pueblos, el último lugar de la lista de 1Cr 7:28. No se sabe dónde estaba; quizá fuera Hai
   o un sitio cercano.
 reason: Perspicacia «Gaza», núm. 2; 1Cr 7:28 y su nota.
@@ -39,5 +48,14 @@ links:
 - title: 'Perspicacia: «Gaza»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gaza/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦萨”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E6%B2%99/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '亚雅'
+  summary: '以法莲的城市及其村庄，历代志上7:28列表的最后一项。位置不详；可能是艾城或附近地点。'
+  reason: '《洞悉圣经》“迦萨”，第2条；代上7:28及其注释。'
+  checked_on: '2026-11-25'
+  status: pending

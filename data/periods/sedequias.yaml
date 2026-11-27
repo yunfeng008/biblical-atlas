@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 617-607 a.e.c.
+  zh:
+    text: '公元前617–607年'
 places:
 - jerusalen
 summary: Once años en Jerusalén, hasta su destrucción.
@@ -24,3 +26,10 @@ sources:
 search: Sedequías rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '西底家在犹大作王'
+  summary: '在耶路撒冷作王十一年，直到耶路撒冷被毁。'
+  reason: '日期出自附表A6-B；本王在位到继任者登基为止。在位年数见王下24章。'
+  search: '西底家 王'
+  checked_on: '2026-11-27'
+  status: pending

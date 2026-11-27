@@ -3,8 +3,13 @@ id: betah
 name: Bétah
 names:
 - name: Bétah
+  zh:
+    name: 比他
 - name: Tibhat
   note: Así la llama el relato paralelo de 1Cr 18:8; Perspicacia «Tibhat» la da, al parecer, por la misma ciudad.
+  zh:
+    name: 提巴
+    note: 代上18:8的平行记载这样称呼它；《洞悉圣经》“提哈”似乎认为它是同一座城。
 type: city
 lat: 34.008889
 lon: 36.145278
@@ -28,11 +33,28 @@ links:
 - title: 'Perspicacia: «Bétah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/B%C3%A9tah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比特”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E7%89%B9/
 - title: 'Perspicacia: «Tibhat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tibhat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“提哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%93%88/
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: 撒母耳记下 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 比他
+  summary: 哈大底谢的琐巴王国的一座亚兰城，大卫从那里夺了很多铜。不知道它在哪里；可能在黎巴嫩和安提黎巴嫩之间的山谷里。
+  reason: 《洞悉圣经》“比特”“提哈”和“哈大底谢”第4段；撒下8:8；代上18:8。OpenBible 的坐标：我们只取这个点。
+  coord_note: OpenBible 把它定在贝卡谷地，在黎巴嫩和安提黎巴嫩之间，《洞悉圣经》“提巴”认为它可能就在那里。确切地点不知道。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: zacarias-consejero-de-uzias
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#13
 summary: Consejero del rey Uzías que lo instruyó en el temor de Dios. Mientras Uzías buscó a Jehová en sus días, le fue bien.
   No es el profeta Zacarías, que vivió mucho después.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 disambiguation: El que instruyó al rey Uzías (2Cr 26:5); Perspicacia «Uzías» lo separa del profeta, que vivió más tarde, y
   no lo identifica con ningún otro Zacarías.
 distinct_from:
@@ -50,3 +55,11 @@ distinct_from:
 - zacarias-trompetista-de-la-inauguracion
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 教导乌西雅王的撒迦利亚（代下26:5）；《洞悉圣经》“乌西雅”把他和晚得多的先知撒迦利亚区分开，也不把他认定为任何其他撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第13条和“乌西雅”第3条，第3段；代下26:5。
+  summary: 乌西雅王的谋士，教导他敬畏上帝。乌西雅在世时寻求耶和华，就事事顺利。他不是先知撒迦利亚，先知生活在晚得多的时代。
+  checked_on: '2026-11-27'
+  status: pending

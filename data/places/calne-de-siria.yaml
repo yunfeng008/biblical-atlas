@@ -5,6 +5,9 @@ names:
 - name: Calné
   note: Perspicacia «Calné», núm. 2. Para la mayoría no es la Calné de Sinar que fundó Nemrod (Gé 10:10), que tiene ficha
     aparte.
+  zh:
+    name: 迦勒尼
+    note: 《洞悉圣经》“迦尼”第2条。对大多数人来说，它不是宁录建立的示拿的迦勒尼（创10:10），那个有单独的条目。
 type: city
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
   note: Punto de Kullan Köy, la segunda resolución de OpenBible para esta Calné; solo tomamos el punto.
   coord_source: openbible:a7be664
   coord_url: https://www.openbible.info/geo/ancient/a7be664/calneh-2
+  zh:
+    name: 库拉尼，在叙利亚北部（可能是库兰柯伊）
+    reason: 《洞悉圣经》收录了大多数人的看法：把它定为提革拉毘列色三世说自己征服的库拉尼，可能是库兰柯伊，在阿尔帕德东南约16公里。
+    note: 库兰村的点，是 OpenBible 给这个迦勒尼的第二个解析；我们只取这个点。
 summary: Ciudad que Amós nombra junto a Hamat y Gat para que Israel y Judá se comparen con ellas. Por esa compañía, la mayoría
   la busca en el norte de Siria, cerca del Mediterráneo, y no en Mesopotamia.
 reason: Perspicacia «Calné», núm. 2; Am 6:2. Algunos comentaristas la creen la misma que la núm. 1. Perspicacia no elige sitio.
@@ -40,8 +47,23 @@ links:
 - title: 'Perspicacia: «Calné»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Caln%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%B0%BC/
 - title: Amós 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/6/
   type: bible
+  zh:
+    title: 阿摩司书 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/6/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 迦勒尼
+  summary: 阿摩司把它和哈马、迦特一起提到，让以色列和犹大拿自己和它们比较。因为有这样的同伴，大多数人把它找在叙利亚北部，靠近地中海，而不是美索不达米亚。
+  reason: 《洞悉圣经》“迦尼”第2条；摩6:2。有些注释家认为它和第1条是同一个。《洞悉圣经》没有选地点。
+  not_claimed:
+  - 肯定是赛10:9的迦勒挪：《洞悉圣经》只认为可能，前提是证实它就是库拉尼。
+  checked_on: '2026-11-25'
+  status: pending

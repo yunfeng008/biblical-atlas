@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: entre c. 61 y 64 e.c.
+  zh:
+    text: '约公元61–64年之间'
 places:
 - creta
 people:
@@ -32,3 +34,12 @@ note: 'Orden 2842 de la serie hechos: tras el primer encierro (hasta 2840) y ant
   las paradas 2 y 3 de ultimos-anos-de-pablo. Ninguna fuente fija ese orden.'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '保罗把提多留在革哩底'
+  summary: '获释之后，保罗和提多一起在革哩底，保罗把他留在那里，补足还缺的事，在各城设立长老。'
+  reason: '《洞悉圣经》“提多书”（第2段）：没有记载保罗以前在革哩底传过道；这事一定发生在他获释和最后一次被囚之间。'
+  search: '提多 革哩底'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '使徒行传系列第2842号：在第一次坐监（到2840）之后、把提摩太留在以弗所（2845）之前，相当于《保罗晚年》旅程的第2和第3站。没有资料确定这个次序。'

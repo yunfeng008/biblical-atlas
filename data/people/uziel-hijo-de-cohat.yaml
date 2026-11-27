@@ -3,6 +3,8 @@ id: uziel-hijo-de-cohat
 name: Uziel
 names:
 - name: Uziel
+  zh:
+    name: 乌薛
 perspicacia: 1200004536#1
 disambiguation: Uziel hijo de Cohat; no el benjaminita, los levitas de tiempos de David y Ezequías, el simeonita ni el orfebre
   de Nehemías.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Uziel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uziel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%96%9B/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: cohat
@@ -37,10 +45,14 @@ relations:
   reason: 'Éx 6:18: cuarto de los hijos de Cohat.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:18：哥辖的儿子中排第四。
 history:
 - date: '2026-09-29'
   change: El resumen lo llama tío de Aarón; Le 10:4 lo dice así y la ficha no lo citaba.
   source: levitico-10
+  zh:
+    change: 摘要称他为亚伦的叔叔；利10:4就是这么说的，卡片原来没有引用这处经文。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -49,3 +61,11 @@ distinct_from:
 - uziel-hijo-de-heman
 - uziel-levita-de-ezequias
 - uziel-hijo-de-harhaya
+
+zh:
+  disambiguation: 哥辖的儿子乌薛，不是便雅悯人，也不是大卫和希西家时代的利未人、西缅人或尼希米时代的金匠。
+  name: 乌薛
+  reason: 《洞悉圣经》“乌薛”第1条；出6:18、22；利10:4。
+  summary: 利未人，哥辖的儿子中排最后的一个，是摩西和亚伦的叔叔。他的儿子米沙利、以利撒反和西提利都是利未家族的首领。
+  checked_on: '2026-11-27'
+  status: pending

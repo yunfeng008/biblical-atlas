@@ -2,6 +2,8 @@
 id: visiones-nocturnas-de-zacarias
 title: Zacarías recibe ocho visiones
 date:
+  zh:
+    text: '公元前519年细罢特月二十四日（第一个异象）'
   from: -518
   to: -518
   precision: day
@@ -52,8 +54,21 @@ links:
 - title: 'Perspicacia: «Zacarías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒迦利亚书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/'
 - title: Zacarías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Zacar%C3%ADas/1/
   type: bible
+  zh:
+    title: '撒迦利亚书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '撒迦利亚得到八个异象'
+  summary: '一位天使向撒迦利亚显示并解释八个异象，从番石榴树间的骑马者到四辆车。约书亚在撒但面前得到洁净的衣服，所罗巴伯必完成圣殿：耶和华支持这工程。'
+  reason: '亚1:7把第一个异象定在大利乌第二年细罢特月二十四日，按《洞悉圣经》「撒迦利亚书」为公元前519年，此后直到7:1没有再给日期；八个异象到6:8结束。耶路撒冷是从拉5:1推知的。'
+  checked_on: '2026-11-25'
+  status: pending

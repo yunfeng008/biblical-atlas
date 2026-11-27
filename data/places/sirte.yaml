@@ -4,12 +4,21 @@ name: Sirte
 names:
 - name: Sirte
   note: Nombre griego que viene de una raíz que significa «arrastrar» (Perspicacia).
+  zh:
+    name: '赛耳底'
+    note: '希腊语名字，来自一个意思是“拖拽”的词根（《洞悉圣经》）。'
 parts:
 - name: Gran Sirte
   note: El golfo oriental, hoy golfo de Sidra. Los marinos temían los dos golfos; Perspicacia cree que la tripulación de Pablo
     pensaba en este.
+  zh:
+    name: '大赛耳底'
+    note: '东边的海湾，今天的锡德拉湾。水手害怕这两个海湾；《洞悉圣经》认为保罗船上的人想到的是这个。'
 - name: Pequeña Sirte
   note: El golfo occidental, entre Túnez y Trípoli, hoy golfo de Gabés.
+  zh:
+    name: '小赛耳底'
+    note: '西边的海湾，在突尼斯和的黎波里之间，今天的加贝斯湾。'
 type: sea
 lat: 31.5
 lon: 18.0
@@ -29,13 +38,28 @@ links:
 - title: 'Perspicacia: «Sirte»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sirte/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“赛耳底”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B5%9B%E8%80%B3%E5%BA%95/'
 - title: Hechos 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/27/
   type: bible
+  zh:
+    title: '使徒行传 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/27/'
 history:
 - date: '2026-09-29'
   change: 'La nota de la Gran Sirte daba a entender que solo se temía ese golfo; Perspicacia dice que se temían los
     dos.'
   source: it-sirte
+  zh:
+    change: '大赛耳底的注释原来让人以为只害怕那个海湾；《洞悉圣经》说两个海湾都让人害怕。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '赛耳底'
+  summary: '北非海岸的两个海湾，潮汐移动的沙洲让古代水手害怕。风暴中，保罗船上的人害怕在那里搁浅。'
+  reason: '《洞悉圣经》“赛耳底”和徒27:17的学习注释。OpenBible 的坐标：我们只取这个点。'
+  coord_note: 'OpenBible 给锡德拉湾（大赛耳底）的点；它代表这片区域，不是一个确切地点。'
+  checked_on: '2026-11-25'
+  status: pending

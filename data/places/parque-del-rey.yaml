@@ -3,8 +3,13 @@ id: parque-del-rey
 name: Parque del Rey
 names:
 - name: Parque del Rey
+  zh:
+    name: '王的树林'
 - name: Bosque del rey
   note: Otra lectura que da la nota de Ne 2:8.
+  zh:
+    name: '王的树林'
+    note: '尼2:8脚注给出的另一种读法。'
 type: region
 lat: null
 lon: null
@@ -26,6 +31,10 @@ candidates:
   reason: 'Perspicacia «Asaf», núm. 4: era una región boscosa, quizá en el Líbano, bajo el control del gobierno persa.'
   coord_source: calculation
   note: Centro en el punto de la ficha libano (OpenBible a730058). Radio nuestro, para abarcar la cordillera.
+  zh:
+    name: '黎巴嫩山脉'
+    reason: '《洞悉圣经》“亚萨”第4条：是一片树林地区，也许在黎巴嫩，受波斯政府控制。'
+    note: '以黎巴嫩条目（OpenBible a730058）之点为圆心。半径是我们定的，以涵盖该山脉。'
 summary: Bosque del rey persa a cargo de Asaf. Artajerjes le mandó dar a Nehemías madera para las puertas de la fortaleza
   del templo, la muralla de Jerusalén y su casa.
 reason: 'Perspicacia «Asaf», núm. 4, y «Parque»; Ne 2:8. Perspicacia no lo sitúa con seguridad: quizá en el Líbano. Zona candidata
@@ -41,8 +50,22 @@ links:
 - title: 'Perspicacia: «Parque»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Parque/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“园林”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9B%AD%E6%9E%97/'
 - title: 'Perspicacia: «Asaf»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asaf/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚萨”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%90%A8/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '王的树林'
+  summary: '波斯王园林，由亚萨管理。亚达薛西吩咐给他木料，用来做圣殿堡垒的门、耶路撒冷的城墙和他自己的房屋。'
+  reason: '《洞悉圣经》“亚萨”第4条和“园林”；尼2:8。《洞悉圣经》未能确定其位置：也许在黎巴嫩。计算的候选区域。'
+  not_claimed:
+  - '园林肯定在黎巴嫩：《洞悉圣经》只认为有可能。'
+  checked_on: '2026-11-27'
+  status: pending

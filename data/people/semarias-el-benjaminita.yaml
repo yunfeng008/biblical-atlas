@@ -3,6 +3,8 @@ id: semarias-el-benjaminita
 name: Semarías
 names:
 - name: Semarías
+  zh:
+    name: 示玛利雅
 perspicacia: 1200004001#1
 summary: Guerrero benjaminita ambidextro que se unió a David en Ziclag cuando huía de Saúl.
 reason: Perspicacia «Semarías», núm. 1; 1Cr 12:5.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Semarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E5%88%A9%E9%9B%85/
 disambiguation: Semarías el benjaminita, con David en Ziclag (1Cr 12:5); no el hijo de Rehoboam ni los de tiempos de Esdras.
 relations:
 - type: tie
@@ -24,9 +29,19 @@ relations:
   reason: '1Cr 12:5: se unió a David y lo apoyó en la guerra.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:5：他投奔大卫，在战争中支持他。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - semarias-hijo-de-rehoboam
 - semarias-descendiente-de-binui
 - semarias-descendiente-de-harim
+
+zh:
+  disambiguation: 便雅悯勇士示玛利雅，和大卫一起在洗革拉（代上12:5）；不是罗波安的儿子，也不是以斯拉时代的示玛利雅。
+  name: 示玛利雅
+  reason: 《洞悉圣经》“示玛利雅”第1条；代上12:5。
+  summary: 左右手都能用的便雅悯勇士，大卫逃避扫罗时，他在洗革拉投奔大卫。
+  checked_on: '2026-11-27'
+  status: pending

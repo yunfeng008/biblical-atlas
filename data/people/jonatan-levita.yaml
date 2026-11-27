@@ -3,6 +3,8 @@ id: jonatan-levita
 name: Jonatán
 names:
 - name: Jonatán
+  zh:
+    name: 约拿单
 perspicacia: 1200002506#1
 disambiguation: El levita de Jue 17 y 18, sacerdote de Miqueas y luego de los danitas; no Jonatán hijo de Saúl ni los otros
   doce Jonatán de Perspicacia.
@@ -19,12 +21,21 @@ links:
 - title: 'Perspicacia: «Jonatán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jonat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8B%BF%E5%8D%95/
 - title: Jueces 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/17/
   type: bible
+  zh:
+    title: 士师记 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/17/
 - title: Jueces 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/18/
   type: bible
+  zh:
+    title: 士师记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/18/
 not_claimed:
 - 'Que fuera de la tribu de Judá: la nota de Jue 17:7 y Perspicacia leen «de la familia de Judá» como que residía en Belén.'
 - 'Que fuera hijo directo de Guersom: la nota de Jue 18:30 admite «descendiente», y Perspicacia «Guersom» lo llama así.'
@@ -38,6 +49,8 @@ relations:
   reason: 'Jue 17:7-9: llevaba un tiempo viviendo en Belén de Judá y salió de allí a buscar dónde asentarse.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士17:7-9：他在犹大的伯利恒住了一段时间，然后离开去找安身之处。
 - type: lived_in
   place: region-montanosa-de-efrain
   inferred: false
@@ -48,6 +61,8 @@ relations:
   reason: 'Jue 17:11, 12 y 18:15: se quedó a vivir en una casa junto a la de Miqueas, en la región montañosa de Efraín.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士17:11、12和18:15：他留在米迦家旁边的房子里，住在以法莲山区。
 - type: tie
   person: miqueas-de-efrain
   word: master
@@ -59,6 +74,8 @@ relations:
   reason: 'Jue 17:10-12 y 18:4: Miqueas lo contrató por diez piezas de plata al año y lo nombró su sacerdote.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 士17:10-12和18:4：米迦用每年十舍客勒银子雇他，立他为祭司。
 - type: kin
   person: guersom-hijo-de-moises
   word: ancestor
@@ -76,6 +93,10 @@ relations:
     change: 'Pasa a deducido: el texto dice «hijo»; que Guersom sea un antepasado es la lectura de la nota de Jue 18:30 y de
       Perspicacia «Guersom», núm. 2.'
     source: it-guersom
+    zh:
+      change: 改为推断：经文说“儿子”；革舜是先祖的说法来自士18:30的注释和《洞悉圣经》“革舜”第2条。
+  zh:
+    reason: 士18:30称他为革舜的儿子；注释说可能是“后代”，《洞悉圣经》“革舜”第2条也这样介绍他。
 - type: kin
   person: moises
   word: ancestor
@@ -86,6 +107,8 @@ relations:
   reason: 'Jue 18:30: descendía de Moisés por medio de Guersom.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士18:30：他经革舜传下来，是摩西的后代。
 - type: lived_in
   place: dan
   inferred: false
@@ -96,6 +119,8 @@ relations:
     de la tribu.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士18:27-30：但人把他带到拉亿（改名叫但），他和后代在那里作那支派的祭司。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -112,3 +137,14 @@ distinct_from:
 - johanan-hijo-de-joiada
 - jonatan-de-la-casa-de-maluki
 - jonatan-hijo-de-semaya
+
+zh:
+  name: 约拿单
+  disambiguation: 士17章和18章的利未人，米迦的祭司、后来但人的祭司；不是扫罗的儿子约拿单，也不是《洞悉圣经》另外十二个约拿单。
+  summary: 年轻的利未人，住在犹大的伯利恒，后来作了米迦（以法莲人）偶像神龛的祭司，虽然他不是亚伦的后代。但人把他带走，他和儿子们在但作祭司。
+  reason: 《洞悉圣经》“约拿单”第1条和“米迦”第1条；士17:7-13；18:3-6、18-20、30。士18:30给出他的名字。
+  not_claimed:
+  - 他是犹大支派的人：士17:7的注释和《洞悉圣经》把“犹大家”理解为他住在伯利恒。
+  - 他是革舜的直系儿子：士18:30的注释承认可能是“后代”，《洞悉圣经》“革舜”也这样称呼他。
+  checked_on: '2026-11-27'
+  status: pending

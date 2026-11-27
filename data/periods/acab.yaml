@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 940-920 a.e.c.
+  zh:
+    text: '约公元前940–920年'
 places:
 - samaria
 - jezreel
@@ -23,3 +25,10 @@ sources:
 search: Acab rey
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '亚哈在以色列作王'
+  summary: '在撒玛利亚作王二十二年，也住在耶斯列。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。在位年数见王上16章。'
+  search: '亚哈 王'
+  checked_on: '2026-11-27'
+  status: pending

@@ -36,8 +36,20 @@ history:
   change: 'El suceso se parte en tres escenas, como Perspicacia «Pablo» (apartado «Detención»): el arresto, el discurso desde
     las escaleras (Hch 21:40–22:21) y los azotes evitados (Hch 22:22-29).'
   source: hch-22
+  zh:
+    change: '这件事分成三个场景，依照《洞悉圣经》“保罗”（“被捕”一节）：被捕、在台阶上讲道（徒21:40–22:21）和免于受鞭打（徒22:22-29）。'
 - date: '2026-09-29'
   change: Los azotes evitados salen del resumen porque pasan a pablo-invoca-su-ciudadania-romana.
   source: hch-22
+  zh:
+    change: '免于受鞭打的事从摘要中删去，改归 pablo-invoca-su-ciudadania-romana 事件。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗在圣殿被捕'
+  summary: '几个从亚西亚来的犹太人以为保罗把特罗非摩带进了圣殿，就煽动全城骚乱。革老丢·吕西亚手下的士兵把保罗救出来，给他上了锁链；千夫长以为他是一个造反的埃及人。'
+  reason: '《洞悉圣经》“特罗非摩”、“克劳狄·吕西亚”（第2至4段）和“保罗”（“被捕”一节）。'
+  search: '保罗 圣殿 被捕'
+  checked_on: '2026-11-25'
+  status: pending

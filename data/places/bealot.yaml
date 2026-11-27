@@ -3,6 +3,8 @@ id: bealot
 name: Bealot
 names:
 - name: Bealot
+  zh:
+    name: '比亚绿'
 type: city
 lat: 30.991038
 lon: 34.911322
@@ -21,10 +23,22 @@ links:
 - title: 'Perspicacia: «Bealot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bealot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比亚绿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E4%BA%9A%E5%BD%95/'
 history:
 - date: '2026-09-30'
   change: 'La razón deja de citar 1Re 4:16: ese versículo es la Bealot núm. 2, un distrito junto a Aser, que ahora tiene ficha
     propia (bealot-junto-a-aser).'
   source: 1-reyes-4
+  zh:
+    change: '理由不再引用王上4:16：那节经文是比亚绿第2条，亚设附近的一个地区，现在有单独条目（亚设附近的比亚绿）。'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '比亚绿'
+  summary: '犹大南端的一座城。地点不明。不是所罗门时期巴拿管理的比亚绿地区。'
+  reason: '《洞悉圣经》“比亚绿”，第1、2条；书15:24。OpenBible：仅取该点。'
+  coord_note: '比珥耶罗罕：OpenBible首先将其等同于巴拉比珥。《洞悉圣经》没有定位。'
+  checked_on: '2026-11-25'
+  status: pending

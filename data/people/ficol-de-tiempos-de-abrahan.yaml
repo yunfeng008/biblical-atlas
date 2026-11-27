@@ -3,6 +3,8 @@ id: ficol-de-tiempos-de-abrahan
 name: Ficol
 names:
 - name: Ficol
+  zh:
+    name: 非各
 perspicacia: '1200003461'
 disambiguation: El Ficol del pacto con Abrahán en Beer-Seba; no el que acompañó al Abimélec de tiempos de Isaac.
 distinct_from:
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Ficol»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ficol/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“非各”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%9E%E5%90%84/
 - title: Génesis 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/21/
   type: bible
+  zh:
+    title: 创世记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/21/
 relations:
 - type: lived_in
   place: filistea
@@ -29,6 +37,8 @@ relations:
   reason: 'Gé 21:32: volvió con Abimélec a la tierra de los filisteos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创21:32：他和亚比米勒一起回非利士人的地。
 - type: tie
   person: abimelec-de-tiempos-de-abrahan
   word: master
@@ -39,5 +49,15 @@ relations:
   reason: 'Gé 21:22, 32: jefe del ejército de Abimélec, fue con él a ver a Abrahán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创21:22、32：他是亚比米勒军队的首领，和亚比米勒一起去见亚伯拉罕。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 在别是巴和亚伯拉罕立约的非各；不是以撒时代陪伴亚比米勒的那位非各。
+  name: 非各
+  reason: 《洞悉圣经》“非各”；创21:22、32。
+  summary: 基拉尔王亚比米勒军队的首领，亚比米勒去别是巴和亚伯拉罕立约时，他也在场。《洞悉圣经》认为非各可能是官职的名称，不是一个人的名字。
+  checked_on: '2026-11-27'
+  status: pending

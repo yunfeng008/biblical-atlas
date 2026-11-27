@@ -3,8 +3,13 @@ id: desierto-de-juda
 name: Desierto de Judá
 names:
 - name: Desierto de Judá
+  zh:
+    name: '犹大旷野'
 - name: Desierto de Judea
   note: Así lo llama Mateo en el siglo I (Mt 3:1).
+  zh:
+    name: '犹太旷野'
+    note: '马太在公元1世纪这样称呼它（太3:1）。'
 type: desert
 lat: null
 lon: null
@@ -40,6 +45,13 @@ candidates:
     reason: 'Perspicacia «Judá, Desierto de», párr. 1: arranca al este del monte de los Olivos, sigue la orilla oeste del mar Muerto unos 80 km y mide de 16 a 24 km de ancho.'
     checked_on: '2026-10-02'
     status: verified
+    zh:
+      note: '我们定的椭圆形：从橄榄山东面往南长80公里，与盐海西岸平行，宽20公里，是《洞悉圣经》给出宽度的平均值。'
+      reason: '《洞悉圣经》“犹大旷野”第1段：从橄榄山东面开始，沿死海西岸延伸约80公里，宽16至24公里。'
+  zh:
+    name: '犹大山地东坡，面对死海'
+    reason: '《洞悉圣经》说它从橄榄山东面开始，沿死海西岸延伸约80公里，宽16至24公里。'
+    note: '计算得出的中心：OpenBible 死海点的纬度（北纬31.5度），经度取橄榄山（东经35.2457度）和该点（东经35.5度）的中间值。半径40公里是我们定的。'
 summary: Vertiente oriental de las montañas de Judea, seca y casi sin gente, que baja unos 1.200 m hacia el mar Muerto. Allí
   empezó Juan el Bautista a predicar y, según parece, allí tentó el Diablo a Jesús.
 reason: 'Perspicacia «Judá, Desierto de», párr. 1 y 3; nota de estudio de Mt 3:1. Ni jw.org ni OpenBible le dan un punto: va
@@ -59,11 +71,26 @@ links:
 - title: 'Perspicacia: «Judá, Desierto de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jud%C3%A1-Desierto-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹大旷野”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7%E6%97%B7%E9%87%8E/'
 - title: Mateo 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/3/
   type: bible
+  zh:
+    title: '马太福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/3/'
 - title: Salmo 63 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/63/
   type: bible
+  zh:
+    title: '诗篇 63（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/63/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '犹大旷野'
+  summary: '犹大山地东面的山坡，干燥，几乎没有人居住，向死海下降约1200米。施洗约翰在那里开始传道，魔鬼似乎也在那里试探耶稣。'
+  reason: '《洞悉圣经》“犹大旷野”第1和第3段；太3:1的学习注释。jw.org和 OpenBible 都没有给它一个点：这里用的是计算得出的区域。'
+  checked_on: '2026-11-25'
+  status: pending

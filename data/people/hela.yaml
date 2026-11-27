@@ -3,6 +3,8 @@ id: hela
 name: Helá
 names:
 - name: Helá
+  zh:
+    name: 希拉
 perspicacia: '1200001963'
 summary: Una de las dos esposas de Asjur; las genealogías de Judá nombran a tres de sus hijos.
 reason: Perspicacia «Helá»; 1Cr 4:5, 7.
@@ -13,6 +15,16 @@ links:
 - title: 'Perspicacia: «Helá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hel%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E6%8B%89/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 希拉
+  reason: 《洞悉圣经》“希拉”；代上4:5、7。
+  summary: 亚施户两个妻子之一；犹大家谱提到她的三个儿子。
+  checked_on: '2026-11-27'
+  status: pending

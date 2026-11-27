@@ -4,6 +4,9 @@ name: Cusán-Risataim
 names:
 - name: Cusán-Risataim
   note: Grafía de la TNM; Perspicacia escribe Cusán-risataim.
+  zh:
+    name: 古珊利萨田
+    note: 新世界译本的拼写；《洞悉圣经》写作古珊利萨田。
 perspicacia: '1200001091'
 summary: 'Rey de Mesopotamia, o Aram-Naharaim, que tuvo sometido a Israel ocho años: el primer gran opresor del tiempo de
   los jueces. Otniel lo venció con el espíritu de Jehová.'
@@ -15,9 +18,15 @@ links:
 - title: 'Perspicacia: «Cusán-risataim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cus%C3%A1n-risataim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“古珊利萨廷”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%A4%E7%8F%8A%E5%88%A9%E8%90%A8%E5%BB%B7/
 - title: Jueces 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/3/
   type: bible
+  zh:
+    title: 士师记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/3/
 relations:
 - type: lived_in
   place: mesopotamia
@@ -28,5 +37,14 @@ relations:
   reason: Jue 3:8, 10 lo llama rey de Mesopotamia, y la nota da el nombre hebreo, Aram-Naharaim.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士3:8、10称他为美索不达米亚王，注释给出希伯来名字亚兰拿哈连。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 古珊利萨田
+  reason: 《洞悉圣经》“古珊利萨田”；士3:8—10。
+  summary: 美索不达米亚（即亚兰拿哈连）的王，使以色列受他辖制八年：士师时代的第一个大压迫者。俄陀聂靠耶和华的灵胜了他。
+  checked_on: '2026-11-27'
+  status: pending

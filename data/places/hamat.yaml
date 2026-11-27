@@ -3,13 +3,24 @@ id: hamat
 name: Hamat
 names:
 - name: Hamat
+  zh:
+    name: '哈马'
 - name: Hamat la Grande
   note: Así la llama Am 6:2. Perspicacia la relaciona con los años en que Jeroboán II la había sometido (2Re 14:28).
+  zh:
+    name: '大哈马'
+    note: '摩6:2这样称呼它。《洞悉圣经》把它和耶罗波安二世征服它的那些年联系起来（王下14:28）。'
 - name: Epifanía
   note: Nombre que tuvo en época griega y romana, en honor de Antíoco IV Epífanes (Perspicacia). Hoy es Hama.
+  zh:
+    name: '以彼芬尼'
+    note: '希腊罗马时代的名字，为纪念安条克四世以彼芬尼（《洞悉圣经》）。今天叫哈马。'
 - name: Hama
   modern: true
   note: Nombre actual de la ciudad, una forma abreviada de Hamat, según Perspicacia «Hamat, hamateo».
+  zh:
+    name: '哈马'
+    note: '这座城现在的名字，是哈马的缩写形式，见《洞悉圣经》“哈马，哈马人”。'
 type: city
 lat: 35.1365
 lon: 36.75
@@ -43,16 +54,34 @@ links:
 - title: 'Perspicacia: «Hamat, hamateo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hamat-hamateo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈马”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E9%A9%AC/'
 - title: Amós 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/6/
   type: bible
+  zh:
+    title: '阿摩司书 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/6/'
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: '撒母耳记下 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/'
 history:
 - date: '2026-09-29'
   change: 'La razón y las fuentes añaden 2Sa 8:9, 10: Toi, rey de Hamat, envía a su hijo a felicitar a David por vencer a
     Hadadézer.'
   source: 2-samuel-8
+  zh:
+    change: '理由和来源中加上撒下8:9、10：哈马王陀以派儿子去祝贺大卫打败哈大底谢。'
 checked_on: '2026-10-15'
 status: verified
+zh:
+  name: '哈马'
+  summary: '奥龙特斯河边叙利亚一个小王国的都城，在大马士革以北约190公里。耶罗波安二世一度征服它，阿摩司拿它来警告以色列；后来它落在亚述手里。'
+  reason: '《洞悉圣经》“哈马，哈马人”第1、2段和“与以色列的关系”一节；撒下8:9、10；摩6:2；王下14:28。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '哈马，在奥龙特斯河边，就是《洞悉圣经》认为的哈马的那座现代城市。'
+  checked_on: '2026-11-25'
+  status: pending

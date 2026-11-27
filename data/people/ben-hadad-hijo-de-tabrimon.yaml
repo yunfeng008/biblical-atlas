@@ -3,8 +3,13 @@ id: ben-hadad-hijo-de-tabrimon
 name: Ben-Hadad
 names:
 - name: Ben-Hadad
+  zh:
+    name: 便哈达
 - name: Ben-Hadad I
   note: Número que le da Perspicacia para distinguirlo de los otros dos reyes sirios con ese nombre.
+  zh:
+    name: 便哈达一世
+    note: 《洞悉圣经》给他的编号，用来和另外两位同名的叙利亚王区分。
 perspicacia: 1200000636#1
 disambiguation: El primer Ben-Hadad de la Biblia, de los días de Asá y Baasá; no el rey sirio de tiempos de Acab ni el hijo
   de Hazael.
@@ -23,9 +28,15 @@ links:
 - title: 'Perspicacia: «Ben-hadad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ben-hadad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“便哈达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BE%BF%E5%93%88%E8%BE%BE/
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: 列王纪上 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/
 relations:
 - type: kin
   person: tabrimon
@@ -37,6 +48,8 @@ relations:
   reason: '1Re 15:18: Ben-Hadad, hijo de Tabrimón.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上15:18：他伯利们的儿子便哈达。
 - type: lived_in
   place: damasco
   inferred: false
@@ -47,6 +60,8 @@ relations:
   reason: '1Re 15:18: el rey de Siria residía en Damasco.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:18：叙利亚王住在大马士革。
 - type: holds_office
   place: siria
   office: king
@@ -58,5 +73,15 @@ relations:
   reason: 1Re 15:18 lo llama rey de Siria.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:18称他为叙利亚王。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 圣经中的第一位便哈达，亚撒和巴沙时代的人；不是亚哈时代的叙利亚王，也不是哈薛的儿子。
+  name: 便哈达
+  reason: 《洞悉圣经》“便哈达”第1条；王上15:18—20。
+  summary: 住在大马士革的叙利亚王，他伯利们的儿子。约公元前962年，他接受亚撒的财宝，毁掉和巴沙的约，派军队攻打以色列北部的城。
+  checked_on: '2026-11-27'
+  status: pending

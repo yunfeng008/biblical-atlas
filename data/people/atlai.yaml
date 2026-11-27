@@ -3,8 +3,13 @@ id: atlai
 name: Atlái
 names:
 - name: Atlái
+  zh:
+    name: 亚提莱
 - name: Atlai
   note: Grafía de Perspicacia.
+  zh:
+    name: 亚提莱
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200000460'
 summary: Israelita de los hijos de Bebái. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Atlai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atlai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%8B%92/
 relations:
 - type: kin
   person: bebai-cabeza-de-familia
@@ -27,5 +35,14 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:28把他列在比拜的子孙当中；《洞悉圣经》“亚提莱”。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 亚提莱
+  reason: 《洞悉圣经》“亚提莱”；拉10:28、44。
+  summary: 比拜子孙中的以色列人。他娶了外邦女子；以斯拉纠正这些婚姻时（公元前468-467年），他把妻子和儿子都打发走了。
+  checked_on: '2026-11-27'
+  status: pending

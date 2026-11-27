@@ -3,6 +3,8 @@ id: disan
 name: Disán
 names:
 - name: Disán
+  zh:
+    name: 底珊
 perspicacia: '1200001194'
 summary: Jeque horeo en Edom, del linaje de Seír, con dos hijos, Uz y Arán. En 1 Crónicas 1:42 el texto hebreo dice Disón,
   al parecer por error de copista; la TNM escribe Disán en los dos pasajes.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Disán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dis%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底珊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E7%8F%8A/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: seir
@@ -30,6 +38,8 @@ relations:
   reason: 'Gé 36:21: hijo de Seír el horeo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:21：西珥（何利人）的儿子。
 - type: lived_in
   place: seir
   inferred: false
@@ -39,10 +49,21 @@ relations:
   reason: 'Gé 36:21, 30: jeque horeo en la tierra de Seír.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:21、30：西珥地的何利人族长。
 history:
 - date: '2026-10-12'
   change: El resumen decía que una lista posterior atribuye sus hijos a Disón; la TNM escribe Disán en 1Cr 1:42, y Perspicacia
     «Disán» explica que Disón es la lectura del texto hebreo.
   source: 1-cronicas-1
+  zh:
+    change: 摘要原来还说后来的一份名单把他的儿子归到底顺名下；新世界译本在代上1:42写作底珊，《洞悉圣经》“底珊”解释说底顺是希伯来文的读法。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 底珊
+  reason: 《洞悉圣经》“底珊”；创36:21、28、30。
+  summary: 以东的何利人族长，出自西珥一系，有两个儿子乌斯和亚兰。代上1:42的希伯来文写作底顺，看来是抄写错误；新世界译本在两处都写作底珊。
+  checked_on: '2026-11-27'
+  status: pending

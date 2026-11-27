@@ -3,6 +3,8 @@ id: asir-hijo-de-core
 name: Asir
 names:
 - name: Asir
+  zh:
+    name: 亚惜
 perspicacia: 1200000444#1
 disambiguation: Asir hijo de Coré; no el otro Asir que Crónicas da como hijo o descendiente de Ebiasaf.
 summary: Levita nacido en Egipto, uno de los tres hijos de Coré. Él y sus hermanos no murieron en la rebelión de su padre.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Asir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asir/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚惜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%83%9C/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: core-hijo-de-izhar
@@ -31,6 +39,8 @@ relations:
   reason: 'Éx 6:24: primer hijo de Coré.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:24：可拉的第一个儿子。
 - type: kin
   person: elcana-hijo-de-core
   word: brother
@@ -40,6 +50,8 @@ relations:
   reason: 'Éx 6:24: Elcaná es otro hijo de Coré.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:24：以利加拿是可拉的另一个儿子。
 - type: kin
   person: abiasaf
   word: brother
@@ -49,6 +61,8 @@ relations:
   reason: 'Éx 6:24: Abiasaf es otro hijo de Coré.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:24：亚比雅撒是可拉的另一个儿子。
 - type: born_in
   place: egipto
   inferred: true
@@ -58,7 +72,17 @@ relations:
   reason: 'Perspicacia «Asir», núm. 1: levita nacido en Egipto; Éx 6:24 lo nombra primero entre los hijos de Coré.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚惜”第1条：生在埃及的利未人；出6:24把他列在可拉儿子中的第一位。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - asir-hijo-de-ebiasaf
+
+zh:
+  disambiguation: 可拉的儿子亚惜；不是代上说成亚比雅撒的儿子或后代的另一位亚惜。
+  name: 亚惜
+  reason: 《洞悉圣经》“亚惜”第1条和“以利加拿”第1条；出6:24。
+  summary: 生在埃及的利未人，是可拉三个儿子之一。他和兄弟们没有在父亲的叛乱中死去。
+  checked_on: '2026-11-27'
+  status: pending

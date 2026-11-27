@@ -3,11 +3,19 @@ id: hai
 name: Hai
 names:
 - name: Hai
+  zh:
+    name: '艾城'
 - name: Ayat
   note: Forma femenina del nombre en Is 10:28. Según Perspicacia «Hai», en días de Isaías vivía gente allí o en un lugar
     cercano, y la profecía la pone como la primera en caer ante el ejército asirio camino de Jerusalén.
+  zh:
+    name: '亚雅'
+    note: '赛10:28用的阴性形式。《洞悉圣经》“艾城”说，在以赛亚的日子，那里或附近住着人，预言说它是亚述军队去耶路撒冷的路上第一个陷落的。'
 - name: Aya
   note: Forma femenina del nombre en Ne 11:31 (Perspicacia «Hai»).
+  zh:
+    name: '亚雅'
+    note: '尼11:31用的阴性形式（《洞悉圣经》“艾城”）。'
 type: city
 lat: null
 lon: null
@@ -31,6 +39,10 @@ candidates:
   note: 'Centro: punto de OpenBible en et-Tell. Radio nuestro, para cubrir la duda sobre ese sitio.'
   coord_source: openbible:a7e13e1
   coord_url: https://www.openbible.info/geo/ancient/a7e13e1/ai-1
+  zh:
+    name: '在伯特利以东，凯尔贝特·特尔一带'
+    reason: '创12:8把它放在伯特利以东，《洞悉圣经》说一般把它放在凯尔贝特·特尔，在伯特利东南偏东2公里多。'
+    note: '中心：OpenBible 的特尔点。我们划的半径，涵盖对这个遗址的疑问。'
 - name: Khirbet et-Tell
   geometry:
     type: point
@@ -44,6 +56,9 @@ candidates:
     son correctas, Hai estaría en otro lugar.
   coord_source: openbible:a7e13e1
   coord_url: https://www.openbible.info/geo/ancient/a7e13e1/ai-1
+  zh:
+    name: '凯尔贝特·特尔'
+    reason: '这是常见的认定，但《洞悉圣经》提到，J. 西蒙斯反对它，而且如果考古年代正确，艾城会在别的地方。'
 summary: Ciudad cananea al este de Betel. Abrán acampó entre las dos al llegar a Canaán y volvió al mismo sitio desde Egipto.
   Siglos después, Josué la tomó y la quemó.
 reason: Perspicacia «Hai», núm. 1; Gé 12:8; 13:3. Suele identificarse con Khirbet et-Tell, pero las excavaciones de ese sitio
@@ -64,5 +79,14 @@ links:
 - title: 'Perspicacia: «Hai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“艾城”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%89%BE%E5%9F%8E/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '艾城'
+  summary: '伯特利以东的迦南城市。亚伯兰到迦南时在两城之间安营，从埃及回来又到了同一个地方。几个世纪后，约书亚攻取了它，烧了它。'
+  reason: '《洞悉圣经》“艾城”第1条；创12:8；13:3。一般认为就是凯尔贝特·特尔，但那处遗址的发掘结果和圣经的年代对不上。'
+  checked_on: '2026-11-25'
+  status: pending

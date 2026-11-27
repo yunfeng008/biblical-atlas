@@ -2,6 +2,8 @@
 id: se-echan-suertes-para-poblar-jerusalen
 title: Se echan suertes para que una familia de cada diez viva en Jerusalén
 date:
+  zh:
+    text: '公元前455年（叙事时间：提斯利月的约与城墙落成礼之间）'
   from: -454
   to: -454
   precision: year
@@ -29,3 +31,10 @@ sources:
 - it-guilalai
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '抽签使每十家有一家住在耶路撒冷'
+  summary: '首领们已经住在耶路撒冷。其余的人抽签，使每十家有一家迁往圣城，民众为自愿献身的人祝福。'
+  reason: '《洞悉圣经》“尼希米”，第3条，把抽签放在公元前455年提斯利月的约之后、城墙落成礼之前，而“基拉莱”把落成礼定在公元前455年。'
+  checked_on: '2026-11-25'
+  status: pending

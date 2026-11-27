@@ -3,6 +3,8 @@ id: hamat-zoba
 name: Hamat-Zobá
 names:
 - name: Hamat-Zobá
+  zh:
+    name: '哈马琐巴'
 type: region
 lat: null
 lon: null
@@ -27,6 +29,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: punto medio entre el punto de hamat (Hama) y el de zoba, ambos de OpenBible. Radio nuestro, para abarcar
     los dos.'
+  zh:
+    name: '在哈马和琐巴两个王国之间'
+    reason: '《洞悉圣经》不知道它在哪里，建议这个名字把两个相邻的王国，哈马和琐巴，连在一起。'
+    note: '中心：哈马条目的点（哈马）和琐巴条目的点，都是 OpenBible 的点，两点的中点。我们划的半径，覆盖这两处。'
 summary: Lugar de Siria que Salomón conquistó, en la única campaña militar suya que recoge la Biblia. No se sabe dónde estaba;
   su nombre quizá une los de dos reinos fronterizos, Hamat y Zobá.
 reason: 'Perspicacia «Hamat-zobá»; 2Cr 8:3. Sin sitio identificado: una zona candidata calculada por nosotros.'
@@ -40,5 +46,14 @@ links:
 - title: 'Perspicacia: «Hamat-zobá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hamat-zob%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈马琐巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E9%A9%AC%E7%90%90%E5%B7%B4/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '哈马琐巴'
+  summary: '叙利亚的一处地方，所罗门征服了它，这是圣经记载的他唯一一次军事行动。不知道它在哪里；它的名字可能结合了两个相邻王国的名字，哈马和琐巴。'
+  reason: '《洞悉圣经》“哈马琐巴”；代下8:3。没有确认的地点：我们算出来的一个候选区域。'
+  checked_on: '2026-11-25'
+  status: pending

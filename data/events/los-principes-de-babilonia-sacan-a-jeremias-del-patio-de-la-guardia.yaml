@@ -43,13 +43,28 @@ links:
 - title: Jeremías 39 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/39/
   type: bible
+  zh:
+    title: '耶利米书 39（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/39/'
 - title: 'Perspicacia: «Nebuzaradán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nebuzarad%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼布撒拉旦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%83%E6%92%92%E6%8B%89%E6%97%A6/'
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 39011 a 939011: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: '叙事顺序从39011改为939011：系列按事件日期排序，因为这卷书是按主题编排的，不是按发生顺序。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '巴比伦的首领把耶利米从护卫院带出来'
+  summary: '奉尼布甲尼撒的命令，尼布撒拉旦、尼布沙斯班、尼甲沙利薛和其余的首领吩咐把耶利米从护卫院带出来，交托给基大利，让他带耶利米回家。'
+  reason: '耶39:11-14。尼布撒拉旦在公元前607年阿布月7日到达（《洞悉圣经》“尼布撒拉旦”）。经文没有说众首领、基大利和王在哪里：只有耶利米能定位在城里。按日期排序。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,12 +3,23 @@ id: golgota
 name: Gólgota
 names:
 - name: Gólgota
+  zh:
+    name: '各各他'
 - name: Lugar de la Calavera
   note: Significado del nombre (Jn 19:17).
+  zh:
+    name: '髑髅地'
+    note: '这个名字的含义（约19:17）。'
 - name: Calvario
   note: Del latín calvaria; lo usan algunas traducciones en Lu 23:33.
+  zh:
+    name: '加尔瓦略'
+    note: '来自拉丁语 calvaria；有些译本在路23:33用这个词。'
 - name: Calavera
   note: Así lo llama Lu 23:33; es la palabra griega que traduce Gólgota.
+  zh:
+    name: '髑髅'
+    note: '路23:33这样称呼它；这是翻译各各他的希腊语词。'
 type: region
 lat: null
 lon: null
@@ -30,6 +41,9 @@ candidates:
     entonces, y algunos lo ven razonable (Perspicacia, párr. 4 y 6; nota de Jn 19:17).
   coord_source: openbible:a631d35
   coord_url: https://www.openbible.info/geo/ancient/a631d35/golgotha
+  zh:
+    name: '圣墓教堂'
+    reason: '从公元4世纪起的传统地点。它与当时城墙外一处那个时代墓地的遗迹相符，有些人认为合理（《洞悉圣经》第4和第6段；约19:17的学习注释）。'
 - name: Calvario de Gordon
   geometry:
     type: point
@@ -43,6 +57,9 @@ candidates:
     y la tumba del Jardín cercana es siglos anterior a Jesús (párr. 5-6).
   coord_source: openbible:a631d35
   coord_url: https://www.openbible.info/geo/ancient/a631d35/golgotha
+  zh:
+    name: '戈登的各各他'
+    reason: '19世纪提出的地点，在大马士革门附近一处岩石，朝东北。《洞悉圣经》认为没有证据，附近的花园墓穴比耶稣早几个世纪（第5、6段）。'
 summary: Lugar a las afueras de Jerusalén donde ejecutaron a Jesús; cerca pasaba un camino y había un jardín con una tumba
   nueva. La Biblia no dice que fuera una colina, y hoy nadie sabe con exactitud dónde estaba.
 reason: Perspicacia «Gólgotha» (párr. 3-6), nota de estudio de Jn 19:17 y «¿Por qué tuvo que morir Jesús?» (párr. 22). El mapa
@@ -61,13 +78,27 @@ links:
 - title: 'Perspicacia: «Gólgotha»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/G%C3%B3lgotha/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“各各他”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%84%E5%90%84%E4%BB%96/'
 - title: Juan 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/19/
   type: bible
+  zh:
+    title: '约翰福音 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/19/'
 history:
 - date: '2026-09-29'
   change: 'tipo pasa de monte a region: la nota de Mt 27:33 dice que la Biblia no lo pone en una colina, y la lista no tiene
     tipo para un sitio.'
   source: mateo-27
+  zh:
+    change: '类型从“山”改为“地区”：太27:33的学习注释说，圣经没有把它放在山上，列表里没有适合一个地点的类型。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '各各他'
+  summary: '耶路撒冷城外的处决地点；附近有一条路和一座有新坟墓的园子。圣经没有说它是一座山，今天没有人确切知道它在哪里。'
+  reason: '《洞悉圣经》“各各他”（第3–6段）、约19:17的学习注释和《耶稣为什么必须死去？》（第22段）。图版B12-A用问号标出它。'
+  checked_on: '2026-11-25'
+  status: pending

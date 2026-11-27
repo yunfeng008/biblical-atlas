@@ -3,8 +3,13 @@ id: salai-benjaminita
 name: Salái
 names:
 - name: Salái
+  zh:
+    name: '撒莱'
 - name: Salai
   note: Grafía del título de Perspicacia.
+  zh:
+    name: '撒来'
+    note: '《洞悉圣经》标题的拼写。'
 perspicacia: 1200003802#1
 summary: Benjamita de la lista de los que vivían en Jerusalén después del destierro; Ne 11:8 lo nombra tras Salú y Gabái.
 reason: Perspicacia «Salai», núm. 1; Ne 11:8.
@@ -15,6 +20,9 @@ links:
 - title: 'Perspicacia: «Salai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙莱”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E6%9D%A5/'
 relations:
 - type: lived_in
   place: jerusalen
@@ -24,8 +32,17 @@ relations:
   reason: 'Ne 11:7, 8: en la lista de los benjamitas que vivían en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '尼11:7、8：在住在耶路撒冷的便雅悯人名单中。'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - salai-familia-sacerdotal
 disambiguation: Salái, benjamita que vivía en Jerusalén (Ne 11:8) (Perspicacia «Salai», núm. 1).
+zh:
+  name: '撒莱'
+  disambiguation: '撒莱，住在耶路撒冷的便雅悯人（尼11:8）（《洞悉圣经》“撒莱”第1项）。'
+  summary: '被掳后住在耶路撒冷的人名单中的便雅悯人；尼11:8把他列在撒路和迦拜之后。'
+  reason: '《洞悉圣经》“撒莱”第1项；尼11:8。'
+  checked_on: '2026-11-27'
+  status: pending

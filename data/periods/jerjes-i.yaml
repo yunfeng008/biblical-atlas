@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: corregente desde 496; solo desde 486 hasta 475 a.e.c.
+  zh:
+    text: '自公元前496年起为共治者；自公元前486年起独自执政，至公元前475年'
 places:
 - persia
 - susa
@@ -29,9 +31,20 @@ alternatives:
     type: anchored
     chronology: secular
     text: 486-465 a.e.c.
+    zh:
+      text: '公元前486–465年'
   sources:
   - it-persia
   note: La cuenta habitual empieza a la muerte de Darío y le da 21 años hasta 465.
+  zh:
+    note: '通常的算法从大利乌去世开始算，给他二十一年，直到公元前465年。'
 search: Jerjes
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '薛西斯一世（亚哈随鲁），波斯王'
+  summary: '与大利乌共治十年，独自作王十一年。《洞悉圣经》认定他就是以斯帖记中的亚哈随鲁。'
+  reason: '《洞悉圣经》“波斯、波斯人”条“薛西斯与亚达薛西的统治”一节，证据来自希腊、波斯和巴比伦；“亚哈随鲁”第3条。'
+  search: '薛西斯'
+  checked_on: '2026-11-27'
+  status: pending

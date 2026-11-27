@@ -35,8 +35,21 @@ links:
 - title: 2 Reyes 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/10/
   type: bible
+  zh:
+    title: 列王纪下 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/10/
 - title: 'Perspicacia: «Jehú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeh%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%88%B7/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 耶户除灭撒玛利亚的巴力崇拜者
+  summary: 耶户假装要向巴力献大祭，把所有巴力崇拜者都召集到撒玛利亚的庙里。他的卫兵杀了他们，烧了神柱，把庙改成厕所。
+  reason: 到达撒玛利亚之后，约公元前905年（研究3）。《洞悉圣经》“耶户”第3条第11段和“约拿达”第2条：约拿达在屠杀的时候在他身边。
+  checked_on: '2026-11-25'
+  status: pending

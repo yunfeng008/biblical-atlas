@@ -3,6 +3,8 @@ id: obed-edom-coreita
 name: Obed-Edom
 names:
 - name: Obed-Edom
+  zh:
+    name: 俄别以东
 perspicacia: 1200003291#4
 disambiguation: El portero coreíta de la puerta del sur, padre de ocho hijos (1Cr 26:4-8, 15); no el guitita en cuya casa
   estuvo el Arca ni el músico del traslado (Perspicacia «Obed-edom»).
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Obed-edom»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Obed-edom/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄别以东”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E5%88%AB%E4%BB%A5%E4%B8%9C/
 relations:
 - type: same_as
   person: obed-edom-portero
@@ -27,6 +32,8 @@ relations:
   reason: 'Perspicacia «Obed-edom», núm. 3 y 4: puede que el portero de la procesión del Arca sea este coreíta de 1Cr 26:4.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“俄别以东”第3、4条：抬约柜游行队伍中的守门人可能是这位代上26:4提到的可拉人。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -34,3 +41,11 @@ distinct_from:
 - obed-edom-hijo-de-jedutun
 - obed-edom-musico
 - obed-edom-de-tiempos-de-amasias
+
+zh:
+  disambiguation: 守南门的可拉族守门人，八个儿子的父亲（代上26:4-8、15）；不是约柜在他家停放的迦特人，也不是抬约柜的乐师（《洞悉圣经》“俄别以东”）。
+  name: 俄别以东
+  reason: 《洞悉圣经》“俄别以东”第4条；代上26:4-8、15。
+  summary: 可拉族利未人，一个守门家族的首领。上帝赐福给他八个儿子，他和家族中62人把守南门和库房。
+  checked_on: '2026-11-27'
+  status: pending

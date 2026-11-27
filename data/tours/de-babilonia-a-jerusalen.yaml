@@ -11,12 +11,16 @@ stops:
   passages:
   - 2Re 25:8-10
   - Jer 25:11, 12
+  zh:
+    text: '尼布甲尼撒毁灭耶路撒冷和圣殿。犹大地荒凉七十年的时期开始了，正如耶利米预言的那样。'
 - sel: event:caida-de-babilonia
   t: -537.2642
   text: Una noche de octubre de 539 a.e.c., el ejército de Ciro entra en Babilonia sin combatir. Esa misma noche, después
     de que Daniel leyera la escritura en la pared del salón del banquete, matan a Belsasar.
   passages:
   - Da 5:1-31
+  zh:
+    text: '公元前539年十月的一个夜晚，居鲁士的军队兵不血刃进入巴比伦。同一夜，但以理读出宴会厅墙上的文字后，伯沙撒被杀。'
 - sel: event:decreto-de-ciro
   t: -536.9
   text: En su primer año sobre Babilonia, Ciro permite a los judíos volver y reconstruir el templo. Les devuelve los utensilios
@@ -26,6 +30,9 @@ stops:
   - 2Cr 36:22, 23
   unknown: No sabemos dónde proclamó Ciro el decreto. Años después apareció en Ecbátana otro documento suyo, un memorándum
     sobre el templo.
+  zh:
+    text: '居鲁士统治巴比伦的第一年，他允许犹太人回去重建圣殿，把尼布甲尼撒掳去的器皿还给他们。'
+    unknown: '不知道居鲁士在哪里颁布诏令。多年后，在埃克巴塔那发现了他的另一份文件，是关于圣殿的备忘录。'
 - sel: event:regreso-de-537
   t: -535.3
   text: 'Un largo camino de vuelta: 42.360 personas, sin contar 7.337 esclavos y 200 cantores, salen de Babilonia con 5.400
@@ -44,24 +51,41 @@ stops:
     answer: Zorobabel
     explanation: Lo guio Zorobabel con el sumo sacerdote Josué. Esdras llegó 69 años después, en 468 a.e.c., y Nehemías
       en 455.
+    zh:
+      text: '谁带领第一批人回到耶路撒冷？'
+      options:
+      - '以斯拉'
+      - '所罗巴伯'
+      - '尼希米'
+      answer: '所罗巴伯'
+      explanation: '所罗巴伯与大祭司约书亚一起带领他们。以斯拉在69年后，即公元前468年才到，尼希米在公元前455年到。'
+  zh:
+    text: '漫长的归回之路：42360人，不算7337名奴仆和200名歌唱者，带着5400件金银器皿离开巴比伦。按路线不同，路程在800到1600公里之间。'
+    unknown: '圣经没有给出路线和出发日期。《洞悉圣经》拿以斯拉的行程（拉7:9）作比较，估计走了约四个月。'
 - sel: event:altar-reconstruido-537
   t: -535.27
   text: En el séptimo mes, tisri de 537, los repatriados levantan el altar en su sitio y celebran la fiesta de las Cabañas.
     Termina la desolación de setenta años.
   passages:
   - Esd 3:1-6
+  zh:
+    text: '公元前537年七月提斯利月，回归的人在原址上筑起祭坛，庆祝住棚节。七十年的荒凉结束了。'
 - sel: event:fundamento-del-templo-536
   t: -534.67
   text: En el segundo mes de 536 se ponen los cimientos del templo. Unos gritan de alegría y otros, los que recordaban
     el templo de Salomón, lloran.
   passages:
   - Esd 3:8-13
+  zh:
+    text: '公元前536年二月，圣殿的根基立好了。有人欢呼，也有人，就是那些记得所罗门圣殿的人，哭了。'
 - sel: event:obra-del-templo-prohibida-522
   t: -520.5
   text: Los vecinos hostiles acusan a los judíos ante el rey persa, y en 522 la obra queda prohibida. El templo sigue a
     medio construir.
   passages:
   - Esd 4:4-24
+  zh:
+    text: '怀有敌意的邻居向波斯王告犹太人的状，公元前522年，工程被禁止。圣殿仍建到一半。'
 - sel: event:templo-terminado-515
   t: -513.8955
   text: En 520, Ageo y Zacarías animan a reanudar la obra, y Darío I la respalda al hallarse el decreto de Ciro. El templo
@@ -70,6 +94,8 @@ stops:
   - Ag 1:1-15
   - Esd 5:1, 2
   - Esd 6:14, 15
+  zh:
+    text: '公元前520年，哈该和撒迦利亚鼓励大家恢复工程，大利乌一世找到居鲁士的诏令后支持他们。圣殿在公元前515年亚达月3日建成。'
 sources:
 - si-3
 - it-ciro
@@ -91,5 +117,14 @@ history:
   change: 'La parada de la caída de Babilonia ya no dice que Belsasar murió en pleno banquete: Da 5:30 solo dice que lo mataron
     esa misma noche.'
   source: daniel-5
+  zh:
+    change: '巴比伦陷落那站不再说伯沙撒在宴会正酣时被杀：但5:30只说他在同一夜被杀。'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '从巴比伦到耶路撒冷'
+  summary: '八站，从公元前607年耶路撒冷陷落，到公元前515年圣殿建成：巴比伦陷落、居鲁士的诏令、归回之旅和重建。'
+  reason: '日期出自研究3（第5、6段和表格）；数字出自拉1:11和2:64、65；距离出自《看看“美地”》；行程长短出自《洞悉圣经》“居鲁士”；以斯拉的到达时间出自《洞悉圣经》“以斯拉”。'
+  checked_on: '2026-11-27'
+  status: pending

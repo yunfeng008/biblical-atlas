@@ -4,6 +4,9 @@ name: Haradá
 names:
 - name: Haradá
   note: Quizá «temblor» (Perspicacia).
+  zh:
+    name: '哈拉大'
+    note: '可能是“震动”（《洞悉圣经》）。'
 type: region
 lat: null
 lon: null
@@ -26,6 +29,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: punto medio de las tres flechas con que el mapa B3 señala ese tramo, calculado ajustando la imagen a dieciséis
     lugares con punto de OpenBible. Radio nuestro.'
+  zh:
+    name: '在利萨到加低斯的路上，按地图B3'
+    reason: '地图B3把九个营地，从基希拉他到摩西录，标在利萨到加低斯的路上，都带问号。'
+    note: '中心：地图B3标这段路的三个箭头的中点，是对照十六个有 OpenBible 点的地方校准图像算出来的。我们划的半径。'
 summary: Campamento de Israel camino de Canaán, entre el monte Séfer y Maquelot. Hoy no se sabe dónde estaba.
 reason: Perspicacia «Haradá»; Nú 33:24, 25.
 sources:
@@ -36,8 +43,20 @@ links:
 - title: 'Perspicacia: «Haradá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Harad%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈拉大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%89%E5%A4%A7/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈拉大'
+  summary: '以色列人去迦南途中的营地，在西弗山和玛基业之间。今天不知道它在哪里。'
+  reason: '《洞悉圣经》“哈拉大”；民33:24、25。'
+  checked_on: '2026-11-25'
+  status: pending

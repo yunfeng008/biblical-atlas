@@ -3,6 +3,8 @@ id: fenicia
 name: Fenicia
 names:
 - name: Fenicia
+  zh:
+    name: '腓尼基'
 type: region
 lat: 33.270833
 lon: 35.196111
@@ -25,8 +27,21 @@ links:
 - title: 'Perspicacia: «Fenicia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Fenicia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“腓尼基”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%85%93%E5%B0%BC%E5%9F%BA/'
 - title: Marcos 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/marcos/7/
   type: bible
+  zh:
+    title: '马可福音 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%8F%AF%E7%A6%8F%E9%9F%B3/7/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '腓尼基'
+  summary: '地中海与黎巴嫩山脉之间的沿海地带，推罗和西顿是主要城市。约在公元32年，耶稣访问了它的海岸，治好了叙利腓尼基妇人的女儿。'
+  reason: '《洞悉圣经》“腓尼基”（第2和第10段）给出范围、城市和耶稣的访问（可7:24-31）。'
+  coord_note: 'OpenBible 给出的代表点，与推罗相同；该地区是沿海地带。'
+  checked_on: '2026-11-25'
+  status: pending

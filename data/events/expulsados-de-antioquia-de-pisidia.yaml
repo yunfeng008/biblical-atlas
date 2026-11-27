@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+  zh:
+    text: '约公元47–48年之间（叙事时间：次序确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 1344
@@ -37,6 +39,17 @@ links:
 - title: Hechos 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/13/
   type: bible
+  zh:
+    title: '使徒行传 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/13/'
 search: Antioquía de Pisidia expulsados Pablo Bernabé
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '保罗和巴拿巴被赶出彼西底的安提阿'
+  summary: '下一个安息日，几乎全城的人都来了。嫉妒的犹太人反驳他们，他们就转向外邦人，外邦人听了很欢喜。遭受逼迫后，他们跺掉脚上的尘土，前往以哥念。'
+  reason: '徒13:44-52及13:47、48、51节的学习注释。这件事没有自己的年份：它属于47-48年的旅程（研究3，第21段）。'
+  search: '彼西底的安提阿 被赶出去 保罗 巴拿巴'
+  checked_on: '2026-11-25'
+  status: pending

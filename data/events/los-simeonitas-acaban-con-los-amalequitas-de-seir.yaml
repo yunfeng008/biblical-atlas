@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 746 y 716 a.e.c. (tiempo narrativo: probablemente en el reinado de Ezequías)'
+  zh:
+    text: '公元前746–716年之间（叙事时间：大概在希西家在位期间）'
 narrative_order:
   series: 1-cronicas-genealogias
   order: 4042
@@ -40,5 +42,15 @@ links:
 - title: 1 Crónicas 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/4/
   type: bible
+  zh:
+    title: '历代志上 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/4/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '西缅人消灭西珥山的亚玛力人'
+  summary: '以示的四个儿子毗拉提、尼利雅、利法雅和乌薛，带着五百个西缅人上西珥山。杀光了逃到那里的亚玛力人，住在那里。'
+  reason: '《洞悉圣经》“毗拉提”第1条和“利法雅”第3条大概把它定在希西家在位期间（公元前746–716年，附录A6-B表）；“西珥”第2条也是这么说的。代上4:42、43。'
+  checked_on: '2026-11-25'
+  status: pending

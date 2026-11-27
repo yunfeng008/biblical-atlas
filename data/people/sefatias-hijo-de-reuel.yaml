@@ -3,6 +3,8 @@ id: sefatias-hijo-de-reuel
 name: Sefatías
 names:
 - name: Sefatías
+  zh:
+    name: 示法提雅
 perspicacia: 1200004013#8
 summary: Benjamita, hijo de Reuel. Un descendiente suyo, Mesulam, vivió en Jerusalén después del destierro.
 reason: Perspicacia «Sefatías», núm. 8; 1Cr 9:8.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Sefatías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sefat%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示法提雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%B3%95%E6%8F%90%E9%9B%85/
 relations:
 - type: kin
   person: reuel-hijo-de-ibniya
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 9:8: Sefatías, hijo de Reuel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:8：流珥的儿子示法提雅。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -35,3 +42,11 @@ distinct_from:
 - sefatias-siervo-de-salomon
 - sefatias-hijo-de-mahalalel
 disambiguation: 'Sefatías núm. 8 de Perspicacia: benjamita, hijo de Reuel. No el hijo de David.'
+
+zh:
+  disambiguation: 《洞悉圣经》“示法提雅”第8条：便雅悯人，流珥的儿子。不是大卫的儿子。
+  name: 示法提雅
+  reason: 《洞悉圣经》“示法提雅”第8条；代上9:8。
+  summary: 便雅悯人，流珥的儿子。他的一个后代米书兰在被掳归回后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

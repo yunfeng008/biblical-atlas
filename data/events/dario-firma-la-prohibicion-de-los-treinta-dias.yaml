@@ -2,6 +2,8 @@
 id: dario-firma-la-prohibicion-de-los-treinta-dias
 title: Darío firma una prohibición de 30 días tramada contra Daniel
 date:
+  zh:
+    text: '约公元前539-538年（叙事时间：玛代人大利乌统治期间，巴比伦陷落之后）'
   from: -538
   to: -537
   precision: range
@@ -34,5 +36,15 @@ links:
 - title: 'Perspicacia: «Darío»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dar%C3%ADo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“大流士”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E6%B5%81%E5%A3%AB/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '大利乌签署针对但以理的三十日禁令'
+  summary: '其他高官和省长在但以理身上找不到过失，便使大利乌签署一条不可更改的法律：三十日内，除向王以外，不可向神或人求什么，违者被扔进狮子坑。'
+  reason: '但6:4-10及《洞悉圣经》「大流士」第1条：但以理当时不在场，事后才得知。该诏书旨在巩固一位新到任的外族君王；将其定于538年尼散月、居鲁士元年（《洞悉圣经》「居鲁士」），是我们的推断。'
+  checked_on: '2026-11-25'
+  status: pending

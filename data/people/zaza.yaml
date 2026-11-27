@@ -3,6 +3,8 @@ id: zaza
 name: Zazá
 names:
 - name: Zazá
+  zh:
+    name: 撒撒
 perspicacia: '1200004667'
 summary: Judaíta de la rama de Jerahmeel; su padre fue Jonatán, hijo de Jadá, y su hermano, Pélez.
 reason: Perspicacia «Zazá»; 1Cr 2:33.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Zazá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zaz%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%90%A8/
 relations:
 - type: kin
   person: jonatan-hijo-de-jada
@@ -23,5 +28,14 @@ relations:
   reason: '1Cr 2:33: hijo de Jonatán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:33：约拿单的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 撒撒
+  reason: 《洞悉圣经》“撒撒”；代上2:33。
+  summary: 耶拉篾支派的犹大人；他的父亲是约拿单（雅大的儿子），兄弟是培勒。
+  checked_on: '2026-11-27'
+  status: pending

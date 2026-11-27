@@ -3,11 +3,19 @@ id: bet-haran
 name: Bet-Harán
 names:
 - name: Bet-Harán
+  zh:
+    name: '伯哈兰'
 - name: Bet-Haram
   note: Así la llama Jos 13:27.
+  zh:
+    name: '伯哈兰'
+    note: '书13:27如此称呼。'
 - name: Tell Iktanu
   modern: true
   note: Sitio original de la ciudad según Perspicacia; el nombre perdura en el cercano Tell er-Rameh.
+  zh:
+    name: '特尔伊克塔努'
+    note: '据《洞悉圣经》，该城原址；名称留存于附近的特尔拉梅。'
 type: city
 lat: 31.819256
 lon: 35.671878
@@ -26,8 +34,20 @@ links:
 - title: 'Perspicacia: «Bet-harán, Bet-haram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-har%C3%A1n-Bet-haram/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯哈兰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%93%88%E5%85%B0/'
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: '民数记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伯哈兰'
+  summary: '迦得人在约旦河以东的低平原重建的一座设防城，靠近一些温泉。'
+  reason: '《洞悉圣经》“伯哈兰、伯哈拉姆”：原址应为特尔伊克塔努，位于约旦河河口东北偏东约13公里；民32:36。OpenBible：仅取该点。'
+  checked_on: '2026-11-25'
+  status: pending

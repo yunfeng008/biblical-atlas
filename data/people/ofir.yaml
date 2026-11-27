@@ -3,6 +3,8 @@ id: ofir
 name: Ofir
 names:
 - name: Ofir
+  zh:
+    name: 俄斐
 perspicacia: '1200003336'
 disambiguation: El hijo de Joctán; no la tierra de Ofir, famosa por su oro.
 summary: Undécimo hijo de Joctán, nacido quizá unos 200 años antes que Abrahán. Parece que encabezó una tribu semita que con
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Ofir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ofir/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄斐”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E6%96%90/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: joctan
@@ -30,5 +38,15 @@ relations:
   reason: Gé 10:29 lo cuenta entre los trece hijos de Joctán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:29把他算在约坍的十三个儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 约坍的儿子俄斐；不是以出产金子闻名的俄斐地。
+  name: 俄斐
+  reason: 《洞悉圣经》“俄斐”第1条；创10:29。
+  summary: 约坍的第十一个儿子，生在亚伯拉罕之前约二百年。他似乎是一个闪米特支派的首领，这个支派后来定居在俄斐地。
+  checked_on: '2026-11-27'
+  status: pending

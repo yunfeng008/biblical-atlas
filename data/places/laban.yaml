@@ -3,6 +3,8 @@ id: laban
 name: Labán
 names:
 - name: Labán
+  zh:
+    name: 拉班
 type: region
 lat: null
 lon: null
@@ -24,6 +26,10 @@ candidates:
   coord_source: openbible:ad763b1
   coord_url: https://www.openbible.info/geo/ancient/ad763b1/laban
   note: Primera resolución de la ficha «Laban» de OpenBible, lejos de las llanuras de Moab donde habló Moisés.
+  zh:
+    name: 瓦迪·贝达，在西奈
+    note: OpenBible 的“拉班”条目给出的第一个解析，远离摩西讲话的摩押平原。
+    reason: OpenBible 把它当作立拿营地的另一个名字；《洞悉圣经》没有这样说，拉班和立拿都没有定位。
 summary: Lugar que Dt 1:1 nombra junto a las llanuras desérticas frente a Suf, para situar el discurso de Moisés. Hoy no se
   sabe dónde estaba.
 reason: 'Perspicacia «Labán», núm. 2; Dt 1:1. La entrada núm. 1 es el suegro de Jacob. Perspicacia no lo sitúa: el punto
@@ -36,8 +42,20 @@ links:
 - title: 'Perspicacia: «Labán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lab%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉班”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E7%8F%AD/
 - title: Deuteronomio 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/1/
   type: bible
+  zh:
+    title: 申命记 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/1/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 拉班
+  reason: 《洞悉圣经》“拉班”第2条；申1:1。第1条是雅各的岳父拉班。《洞悉圣经》没有给它定位：OpenBible 的点只作候选地点。
+  summary: 申1:1提到这个地方，和苏弗对面的旷野平原在一起，用来标明摩西讲话的地点。今天不知道在哪里。
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 917 a.e.c.
+  zh:
+    text: '约公元前917年'
 narrative_order:
   series: elias-profeta
   order: 4
@@ -41,6 +43,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 917 a.e.c.
+    zh:
+      text: '约公元前917年'
   note: Salen juntos.
   reason: '2Re 2:1: Elías y Eliseo salen de Guilgal. Fecha del suceso elias-y-eliseo-bajan-de-guilgal-a-betel.'
   sources:
@@ -49,6 +53,9 @@ stops:
   - it-eliseo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '两人一起出发。'
+    reason: '王下2:1：以利亚和以利沙从吉甲出发。“以利亚和以利沙从吉甲下到伯特利”事件的日期。'
 - order: 2
   place: betel
   reference: 2Re 2:2, 3
@@ -60,6 +67,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 917 a.e.c.
+    zh:
+      text: '约公元前917年'
   note: Los hijos de los profetas avisan a Eliseo.
   reason: '2Re 2:2: bajan a Betel. Fecha del suceso elias-y-eliseo-bajan-de-guilgal-a-betel.'
   sources:
@@ -68,6 +77,9 @@ stops:
   - it-eliseo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '先知的门徒告诉以利沙。'
+    reason: '王下2:2：他们下到伯特利。“以利亚和以利沙从吉甲下到伯特利”事件的日期。'
 - order: 3
   place: jerico
   reference: 2Re 2:4, 5
@@ -79,6 +91,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 917 a.e.c.
+    zh:
+      text: '约公元前917年'
   note: null
   reason: '2Re 2:4: llegan a Jericó. Fecha del suceso elias-y-eliseo-van-de-betel-a-jerico.'
   sources:
@@ -87,6 +101,8 @@ stops:
   - it-eliseo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王下2:4：他们到了耶利哥。“以利亚和以利沙从伯特利到耶利哥”事件的日期。'
 - order: 4
   place: rio-jordan
   reference: 2Re 2:6-11
@@ -98,6 +114,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 917 a.e.c.
+    zh:
+      text: '约公元前917年'
   note: Elías golpea el agua con su prenda oficial y la cruzan por suelo seco.
   reason: 2Re 2:6-8 los lleva al Jordán y al otro lado. Fecha del suceso elias-llevado-en-la-tempestad.
   sources:
@@ -106,3 +124,12 @@ stops:
   - it-eliseo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '以利亚用他的外衣打水，他们走干地过去。'
+    reason: '王下2:6-8说他们到了约旦河，过了河。“以利亚被旋风接走”事件的日期。'
+zh:
+  name: '以利亚最后一次出行'
+  summary: '以利亚从吉甲去伯特利、耶利哥和约旦河，以利沙不肯离开他。他们走干地过了河；一辆火车把他们分开，以利亚乘旋风升天。'
+  reason: '王下2:1-11按顺序给出各站。“以利亚和以利沙从吉甲下到伯特利”、“以利亚和以利沙从伯特利到耶利哥”和“以利亚被旋风接走”事件的日期。'
+  checked_on: '2026-11-27'
+  status: pending

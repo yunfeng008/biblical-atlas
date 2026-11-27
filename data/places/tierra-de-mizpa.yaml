@@ -3,8 +3,13 @@ id: tierra-de-mizpa
 name: Tierra de Mizpá
 names:
 - name: Tierra de Mizpá
+  zh:
+    name: '米斯巴地'
 - name: Valle de Mizpé
   note: Jos 11:8. Según Perspicacia, parte de esta región o toda ella.
+  zh:
+    name: '米斯巴谷'
+    note: '书11:8。按《洞悉圣经》，是这个地区的一部分或全部。'
 type: region
 lat: null
 lon: null
@@ -27,6 +32,10 @@ candidates:
   note: 'Centro: punto de Banias en la ficha de Baal-Gad de OpenBible. Radio nuestro.'
   coord_source: openbible:ae12e43
   coord_url: https://www.openbible.info/geo/ancient/ae12e43/baal-gad
+  zh:
+    name: '巴尼亚斯一带，在黑门山南边'
+    reason: '《洞悉圣经》第1条认为可能在巴尼亚斯地区（腓立比的该撒利亚）。'
+    note: '中心：OpenBible 的巴力迦得条目中巴尼亚斯的点。半径是我们定的。'
 - name: Llano de Wadi et-Teim, junto al Hermón
   geometry:
     type: zone
@@ -44,6 +53,10 @@ candidates:
     Radio nuestro.'
   coord_source: openbible:ae12e43
   coord_url: https://www.openbible.info/geo/ancient/ae12e43/baal-gad
+  zh:
+    name: '泰姆干河谷的平原，在黑门山边'
+    reason: '《洞悉圣经》第1条给的另一种可能：泰姆干河谷的平原。'
+    note: '中心：OpenBible 的巴力迦得条目中哈斯巴亚的点；《洞悉圣经》“巴力迦得”把哈斯巴亚放在泰姆干河谷。半径是我们定的。'
 summary: Región al pie del monte Hermón donde vivían los heveos. Hasta su valle persiguió Israel a los reyes del norte vencidos
   en Merom.
 reason: Perspicacia «Mizpá, Mizpé», núm. 1; Jos 11:3, 8. Duda entre dos zonas, así que van como candidatos.
@@ -55,8 +68,20 @@ links:
 - title: 'Perspicacia: «Mizpá, Mizpé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mizp%C3%A1-Mizp%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“米斯巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%96%AF%E5%B7%B4/'
 - title: Josué 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/11/
   type: bible
+  zh:
+    title: '约书亚记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/11/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '米斯巴地'
+  summary: '黑门山脚下的地区，住着希未人。以色列人在米伦打败北方诸王，一直追到它的谷地。'
+  reason: '《洞悉圣经》“米斯巴”第1条；书11:3、8。在两个地区之间拿不准，所以都列为可能地点。'
+  checked_on: '2026-11-25'
+  status: pending

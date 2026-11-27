@@ -3,6 +3,8 @@ id: medad
 name: Medad
 names:
 - name: Medad
+  zh:
+    name: 米达
 perspicacia: '1200002953'
 summary: Uno de los 70 ancianos escogidos para ayudar a Moisés. Se quedó en el campamento con Eldad en vez de ir a la tienda
   de reunión, y allí recibió el espíritu y se portó como profeta.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Medad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Medad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%BE%BE/
 relations:
 - type: accompanies
   person: moises
@@ -25,5 +30,15 @@ relations:
   reason: 'Nú 11:16, 17, 26: figuraba entre los 70 ancianos que recibieron parte del espíritu de Moisés para compartir su carga.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民11:16、17、26：他是七十位长老之一，他们领受了摩西身上的部分圣灵，分担摩西的重担。
+    caption: 的助手
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 米达
+  reason: 《洞悉圣经》“米达”；民11:16、17、24-29。
+  summary: 被选来帮助摩西的七十位长老之一。他和以利达留在营里，没有去会幕，在那里领受了圣灵，像先知一样说话。
+  checked_on: '2026-11-27'
+  status: pending

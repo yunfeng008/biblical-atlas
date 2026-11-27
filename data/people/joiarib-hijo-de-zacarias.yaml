@@ -3,6 +3,8 @@ id: joiarib-hijo-de-zacarias
 name: Joiarib
 names:
 - name: Joiarib
+  zh:
+    name: 约雅立
 perspicacia: 1200002494#3
 summary: Judaíta, antepasado del Maaseya que vivía en Jerusalén en tiempos de Nehemías.
 reason: Perspicacia «Joiarib», núm. 3; Ne 11:5.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Joiarib»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joiarib/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约雅立”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E9%9B%85%E7%AB%8B/
 relations:
 - type: kin
   person: zacarias-hijo-del-selanita
@@ -23,9 +28,19 @@ relations:
   reason: 'Ne 11:5: Joiarib, hijo de Zacarías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:5：撒迦利亚的儿子约雅立。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - jehoiarib
 - joiarib-maestro
 disambiguation: Joiarib, judaíta, antepasado de Maaseya (Perspicacia «Joiarib», núm. 3).
+
+zh:
+  name: 约雅立
+  disambiguation: 犹大人约雅立，玛西雅的先祖（《洞悉圣经》“约雅立”第3条）。
+  summary: 犹大人，尼希米时代住在耶路撒冷的玛西雅的先祖。
+  reason: 《洞悉圣经》“约雅立”第3条；尼11:5。
+  checked_on: '2026-11-27'
+  status: pending

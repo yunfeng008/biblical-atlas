@@ -3,6 +3,8 @@ id: abisag
 name: Abisag
 names:
 - name: Abisag
+  zh:
+    name: 亚比煞
 perspicacia: '1200000049'
 summary: Joven muy hermosa de Sunem que atendió al rey David en su vejez y le daba calor, sin que él tuviera relaciones con
   ella. Cuando Adonías la pidió por esposa, Salomón vio en ello una reclamación del trono.
@@ -17,12 +19,21 @@ links:
 - title: 'Perspicacia: «Abisag»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abisag/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比莎”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E8%8E%8E/
 - title: 1 Reyes 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/1/
   type: bible
+  zh:
+    title: 列王纪上 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/1/
 - title: 1 Reyes 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/2/
   type: bible
+  zh:
+    title: 列王纪上 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/2/
 relations:
 - type: lived_in
   place: sunem
@@ -34,6 +45,8 @@ relations:
   reason: 1Re 1:3 la llama «la sunamita»; Perspicacia «Abisag» y «Sunem» dicen que venía de Sunem.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上1:3称她为“书念女子”；《洞悉圣经》“亚比煞”和“书念”说她来自书念。
 - type: tie
   person: david
   word: master
@@ -44,5 +57,16 @@ relations:
   reason: '1Re 1:2-4: la buscan para que sea la enfermera del rey y lo atienda, y así lo hace.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上1:2-4：找她来作王的看护、服侍王，她也这样做了。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 亚比煞
+  not_claimed:
+  - 她就是《雅歌》中的书拉密女：《洞悉圣经》“书拉密女”只是比较了这两段经文。
+  reason: 《洞悉圣经》“亚比煞”；王上1:1-4、15；2:17-25。
+  summary: 书念的美貌年轻女子，在大卫王晚年服侍他、给他取暖，大卫却没有与她亲近。亚多尼雅求娶她为妻时，所罗门看出这是对王位的觊觎。
+  checked_on: '2026-11-27'
+  status: pending

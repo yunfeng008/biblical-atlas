@@ -3,8 +3,13 @@ id: miclot-padre-de-simea
 name: Miclot
 names:
 - name: Miclot
+  zh:
+    name: 米基罗
 - name: Miqlot
   note: Grafía de Perspicacia.
+  zh:
+    name: 米基罗
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200003048#1
 disambiguation: Miclot, padre de Simeá, de la familia de Jeiel; no Miclot, el jefe de la división de Dodái en días de David.
 summary: Benjamita, descendiente de Jeiel de Gabaón y padre de Simeá. Vivía con su familia en Jerusalén, cerca de sus parientes.
@@ -17,6 +22,9 @@ links:
 - title: 'Perspicacia: «Miqlot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Miqlot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米基罗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%9F%BA%E7%BD%97/
 relations:
 - type: kin
   person: jeiel-de-gabaon
@@ -29,6 +37,8 @@ relations:
   reason: Perspicacia «Miqlot», núm. 1, lo pone en la descendencia de Jeiel, el de Gabaón (1Cr 8:29-32).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米基罗”第1条把他列在基遍人耶利的后代中（代上8:29-32）。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -38,7 +48,17 @@ relations:
   reason: '1Cr 8:32: la familia de Miclot vivía en Jerusalén, cerca de sus hermanos.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:32：米基罗一家住在耶路撒冷，靠近他们的兄弟。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - miclot-de-la-division-de-dodai
+
+zh:
+  disambiguation: 西米亚的父亲米基罗，属耶利家族；不是大卫时代朵代班次的首领米基罗。
+  name: 米基罗
+  reason: 《洞悉圣经》“米基罗”第1条；代上8:29-32。
+  summary: 便雅悯人，是基遍人耶利的后代、西米亚的父亲。他和家人住在耶路撒冷，靠近亲戚。
+  checked_on: '2026-11-27'
+  status: pending

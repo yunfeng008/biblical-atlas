@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: con el Arca ya en Jerusalén y antes de terminarse 2 Samuel)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：约柜已经到了耶路撒冷，撒母耳记下结束之前）'
 narrative_order:
   series: 2-samuel
   order: 11001
@@ -34,5 +36,15 @@ links:
 - title: 2 Samuel 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/11/
   type: bible
+  zh:
+    title: '撒母耳记下 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/11/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约押围攻拉巴，大卫留在耶路撒冷'
+  summary: '春天，大卫派约押率领军队攻打亚扪人。他们围攻拉巴，王留在耶路撒冷。'
+  reason: '研究3说，约柜在公元前1070年之后到达耶路撒冷，撒母耳记下在约公元前1040年结束。那是春天（撒下11:1的学习注释），在与亚扪人和叙利亚人的战争之后的下一个春天，按《洞悉圣经》“拉巴”。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -2,6 +2,8 @@
 id: cuarta-plaga-los-tabanos
 title: 'Cuarta plaga: los tábanos'
 date:
+  zh:
+    text: '公元前1514年至1513年之间（叙事时间：摩西回到埃及之后、逾越节之前）'
   from: -1513
   to: -1512
   precision: range
@@ -34,5 +36,15 @@ links:
 - title: Éxodo 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/8/
   type: bible
+  zh:
+    title: '出埃及记 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/8/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '第四灾：牛虻'
+  summary: '成群的牛虻进入法老和埃及人的房屋，却不进歌珊，就是以色列人住的地方。法老允许他们到旷野去献祭，但不要走远；摩西祈求，牛虻离去，法老又反悔。'
+  reason: '研究3把荆棘丛定在约公元前1514年，把出埃及连同逾越节定在公元前1513年。《洞悉圣经》“歌珊”第1条：从这灾起，耶和华使歌珊免受惩罚。'
+  checked_on: '2026-11-25'
+  status: pending

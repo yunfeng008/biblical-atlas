@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1037 y 1020 a.e.c. (tiempo narrativo: al principio del reinado de Salomón, antes de escribirse El Cantar)'
+  zh:
+    text: '公元前1037年至公元前1020年之间（叙事时间：所罗门统治初期，雅歌写成之前）'
 narrative_order:
   series: cantar-de-los-cantares
   order: 7010
@@ -33,11 +35,27 @@ links:
 - title: El Cantar de los Cantares 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/el-cantar-de-los-cantares/7/
   type: bible
+  zh:
+    title: '雅歌 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%9B%85%E6%AD%8C/7/'
 - title: 'Perspicacia: «Cantar de los Cantares, El»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cantar-de-los-Cantares-El/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅歌”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%AD%8C/'
 - title: El Cantar de los Cantares 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/el-cantar-de-los-cantares/8/
   type: bible
+  zh:
+    title: '雅歌 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%9B%85%E6%AD%8C/8/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '书拉密女对她的牧人忠贞不渝'
+  summary: '王称赞她之后，书拉密女说她属于她的爱人，叫他到田野去，又求宫里的女子不要唤醒她不想要的爱。'
+  reason: '《洞悉圣经》“雅歌”，“梗概”，和《圣经全部是受上帝感示的，都是有益的》第14段：她仍在耶路撒冷，在所罗门面前。日期：《洞悉圣经》把这首诗放在统治初期（公元前1037-998年）；诸书年表定在约公元前1020年。'
+  checked_on: '2026-11-25'
+  status: pending

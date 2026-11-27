@@ -2,6 +2,9 @@
 id: ester-se-presenta-ante-el-rey
 title: Ester se presenta ante el rey y lo invita a un banquete con Hamán
 date:
+  zh:
+    text: '公元前484年春天（我们推算）'
+    note: '第十二年尼散月13日之后的几天（以斯帖记3:12；4:16；5:1），《洞悉圣经》“普珥节”似乎将此事定在公元前484年春天。没有任何资料为这一场景定日期：这是我们的推算。'
   from: -483
   to: -483
   precision: season
@@ -42,5 +45,15 @@ links:
 - title: 'Perspicacia: «Ester, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ester-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以斯帖记”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/'
 checked_on: '2026-10-14'
 status: pending
+
+zh:
+  title: '以斯帖来到王前，邀请王和哈曼赴宴'
+  summary: '禁食三天后，以斯帖未经召唤进入内院，王向她伸出金杖。她邀请王和哈曼赴宴，并在宴席上请他们第二天再来。'
+  reason: '以斯帖记5:1-8；《洞悉圣经》“普珥节”和“哈曼”：禁食三天后，以斯帖邀请王赴两次宴席。“以斯帖记”描述了书珊的院子和王座厅。'
+  checked_on: '2026-11-25'
+  status: pending

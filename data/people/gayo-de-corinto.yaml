@@ -3,6 +3,8 @@ id: gayo-de-corinto
 name: Gayo de Corinto
 names:
 - name: Gayo
+  zh:
+    name: '该犹'
 date:
   from: 50
   to: 56
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 50-56 e.c.
+  zh:
+    text: '约公元50–56年'
 disambiguation: El de Corinto (1Co 1:14; Ro 16:23). No es el macedonio del motín de Éfeso ni el de Derbe, y nada muestra que
   sea el de 3 Juan.
 distinct_from:
@@ -33,24 +37,38 @@ links:
 - title: 'Perspicacia: «Gayo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gayo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“该犹”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%AF%A5%E7%8A%B9/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/16/'
 history:
 - date: '2026-09-29'
   change: Se añade el Gayo de Derbe (Hch 20:4), núm. 2 de Perspicacia «Gayo», que ahora tiene ficha propia.
   source: hch-20
+  zh:
+    change: '加上底庇的该犹（徒20:4），《洞悉圣经》“该犹”第2条，他现在有自己的档案。'
 - date: '2026-09-29'
   change: La fecha solo tenía Romanos (c. 56). 1Co 1:14 dice que Pablo lo bautizó, lo que pasó en su estancia en Corinto de
     50 a 52 (estudio 3, párr. 24 y 25).
   source: 1-corintios-1
+  zh:
+    change: '日期原来只有罗马书（约56年）。林前1:14说保罗给他施浸，那发生在保罗50到52年在哥林多的停留期间（研究3，第24、25段）。'
 - date: '2026-09-29'
   change: La razón explica la fecha nueva, que empieza en su bautismo.
   source: 1-corintios-1
+  zh:
+    change: 'reason 解释了新的日期，从他受浸算起。'
 - date: '2026-10-14'
   change: Decía que no es el Gayo de 3 Juan. Perspicacia «Juan, Cartas de» y «Toda Escritura», libro 64, párr. 1, solo dicen
     que no se sabe quién era y que nada lo muestra.
   source: si-3-juan
+  zh:
+    change: '原来写着他不是约翰三书的该犹。《洞悉圣经》“约翰的书信”和《圣经全部是受上帝感示的，都是有益的》第64卷第1段只说不知道他是谁，也没有证据表明是他。'
 perspicacia: 1200001592#3
 checked_on: '2026-10-14'
 status: verified
@@ -65,3 +83,12 @@ relations:
   reason: Perspicacia cree que la congregación de Corinto se reunía en su casa (Ro 16:23).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》认为哥林多会众在他家里聚会（罗16:23）。'
+zh:
+  name: '该犹'
+  disambiguation: '哥林多的那位（林前1:14；罗16:23）。他不是以弗所暴动中的马其顿人，也不是底庇的那位，没有证据表明他就是约翰三书中的那位。'
+  summary: '哥林多的基督徒，保罗亲自给他施浸。保罗写罗马书时，他接待保罗，也接待整个会众。'
+  reason: '《洞悉圣经》“该犹”第3条；林前1:14和罗16:23。日期从他受浸算起，保罗在哥林多的停留是50到52年（研究3），到写于那里的罗马书约56年（圣经卷目）。'
+  checked_on: '2026-11-25'
+  status: pending

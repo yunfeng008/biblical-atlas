@@ -3,6 +3,8 @@ id: helam
 name: Helam
 names:
 - name: Helam
+  zh:
+    name: '赫兰'
 type: city
 lat: 32.75
 lon: 36.240833
@@ -21,8 +23,21 @@ links:
 - title: 'Perspicacia: «Helam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Helam/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“赫兰”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B5%AB%E5%85%B0/'
 - title: 2 Samuel 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/10/
   type: bible
+  zh:
+    title: '撒母耳记下 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/10/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '赫兰'
+  summary: '约旦河东的地方，大卫在那里打败了哈大底谢的叙利亚军队。它的首领朔法死在那里。'
+  reason: '《洞悉圣经》“赫兰”；撒下10:16-18。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 的首选认定，阿尔玛，就是《洞悉圣经》认为可能的地方，在加利利海以东约55公里。'
+  checked_on: '2026-11-25'
+  status: pending

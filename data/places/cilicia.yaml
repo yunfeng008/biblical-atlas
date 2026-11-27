@@ -3,6 +3,8 @@ id: cilicia
 name: Cilicia
 names:
 - name: Cilicia
+  zh:
+    name: '基利家'
 type: region
 lat: 36.91303
 lon: 34.89206
@@ -24,8 +26,21 @@ links:
 - title: 'Perspicacia: «Cilicia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cilicia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西利西亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%88%A9%E8%A5%BF%E4%BA%9A/'
 - title: Hechos 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/15/
   type: bible
+  zh:
+    title: '使徒行传 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/15/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '基利家'
+  summary: '小亚细亚东南部陶鲁斯山与海之间的狭长地区；保罗在第二次旅程开始时走过这里。'
+  reason: '《洞悉圣经》“西利西亚”描述此地；见徒15:41。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: 'OpenBible 给出的代表点，与大数（该地区最重要的城市）相同；该地区要大得多。'
+  checked_on: '2026-11-25'
+  status: pending

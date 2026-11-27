@@ -3,6 +3,8 @@ id: cuza
 name: Cuza
 names:
 - name: Cuza
+  zh:
+    name: '苦撒'
 perspicacia: '1200000974'
 summary: Mayordomo de Herodes Antipas; la nota de estudio cree que quizá llevaba sus asuntos domésticos. Su esposa Juana sostenía
   con sus bienes a Jesús y a los Doce.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Cuza»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cuza/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“苦撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8B%A6%E6%92%92/'
 relations:
 - type: kin
   person: juana
@@ -25,6 +30,8 @@ relations:
   reason: Lu 8:3 presenta a Juana como su esposa.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路8:3说约亚拿是他的妻子。'
 - type: tie
   person: herodes-antipas
   word: master
@@ -36,5 +43,13 @@ relations:
     dicen que ese Herodes era Antipas.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路8:3：他是希律家的管家，为希律工作。《洞悉圣经》“苦撒”和学习注释说这位希律就是安提帕。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '苦撒'
+  summary: '希律·安提帕的管家；学习注释认为他可能负责希律的家务。他的妻子约亚拿用自己的财物供给耶稣和十二使徒。'
+  reason: '《洞悉圣经》“苦撒”；路8:3及学习注释。'
+  checked_on: '2026-11-25'
+  status: pending

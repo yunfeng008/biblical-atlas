@@ -3,6 +3,8 @@ id: seraya-hijo-de-tanhumet
 name: Seraya
 names:
 - name: Seraya
+  zh:
+    name: 西莱雅
 disambiguation: El jefe militar hijo de Tanhúmet; no es el sacerdote principal Seraya ni Seraya hijo de Nerías, el hermano
   de Baruc.
 date:
@@ -13,6 +15,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c.
+  zh:
+    text: 公元前607年
 perspicacia: 1200003904#7
 summary: Jefe militar que quedó en Judá tras la deportación de 607 a.e.c. Apoyó a Guedalías y le avisó del peligro; muerto
   el gobernador, fue de los que llevaron a Egipto a los judíos que quedaban.
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Seraya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seraya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西莱雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E8%8E%B1%E9%9B%85/
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: 列王纪下 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/
 relations:
 - type: kin
   person: tanhumet
@@ -40,6 +50,8 @@ relations:
   reason: '2Re 25:23: Seraya hijo de Tanhúmet.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下25:23：坦户蔑的儿子西莱雅。
 - type: lived_in
   place: egipto
   inferred: true
@@ -50,6 +62,8 @@ relations:
     allí al pueblo.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下25:26：众军长去了埃及；《洞悉圣经》“西莱雅”第7条把他算在把百姓带到那里的人当中。
 distinct_from:
 - seraya-hijo-de-azarias
 - seraya-secretario-de-david
@@ -62,3 +76,11 @@ distinct_from:
 - azarias-sacerdote-repatriado
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 坦户蔑的儿子、军官西莱雅；不是大祭司西莱雅，也不是尼利亚的儿子、巴录的兄弟西莱雅。
+  name: 西莱雅
+  reason: 《洞悉圣经》“西莱雅”第7条；王下25:23、26；另见耶40:8、13-16和43:4-7。
+  summary: 军官，公元前607年被掳之后留在犹大。他支持基大利，并警告他有危险；总督死后，他是把剩下的犹大人带到埃及的人之一。
+  checked_on: '2026-11-27'
+  status: pending

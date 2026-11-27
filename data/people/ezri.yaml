@@ -3,6 +3,8 @@ id: ezri
 name: Ezrí
 names:
 - name: Ezrí
+  zh:
+    name: 以斯利
 perspicacia: '1200001479'
 summary: Hijo de Kelub. Dirigía a los que labraban los campos del rey David.
 reason: Perspicacia «Ezrí»; 1Cr 27:26.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Ezrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊斯利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%96%AF%E5%88%A9/
 relations:
 - type: kin
   person: kelub-padre-de-ezri
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 27:26: Ezrí hijo de Kelub.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:26：以斯利是基绿的儿子。
 - type: tie
   person: david
   word: master
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 27:26, 31: mandaba a los que cultivaban el campo; era uno de los que administraban la hacienda del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:26、31：他管理种田的人，是管理王产业的人之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以斯利
+  reason: 《洞悉圣经》“以斯利”；代上27:26。
+  summary: 基绿的儿子。他管理为大卫王种田的人。
+  checked_on: '2026-11-27'
+  status: pending

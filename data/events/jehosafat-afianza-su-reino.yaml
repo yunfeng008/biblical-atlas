@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 937 y 920 a.e.c. (tiempo narrativo: desde su subida al trono hasta su visita a Acab)'
+  zh:
+    text: 公元前937–920年（叙事时间：从他登基到他去见亚哈）
 narrative_order:
   series: 2-cronicas
   order: 17001
@@ -43,3 +45,10 @@ sources:
 - it-jehosafat
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 约沙法巩固他在犹大的王国
+  summary: 继承亚撒之后，约沙法在犹大的坚固城和以法莲的城邑派驻军队，除掉邱坛和神柱，接受非利士人和阿拉伯人的贡物，聚集了一支大军。
+  reason: 从他登基开始，公元前937年（附表A6-A），记载把这件事放在他去见亚哈之前，约公元前920年（亚哈和约沙法向先知求问那件事）。《洞悉圣经》“约沙法” “成就”一节。
+  checked_on: '2026-11-25'
+  status: pending

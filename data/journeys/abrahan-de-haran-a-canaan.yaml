@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1943 a.e.c. y los años siguientes (antes de 1933 a.e.c.)
+  zh:
+    text: '公元前1943年及以后几年（公元前1933年之前）'
 companions:
 - sara
 - lot
@@ -57,6 +59,9 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '出发时渡过幼发拉底河；《洞悉圣经》“约”条把渡河定在尼散月14日。'
+    reason: '创12:4：亚伯兰离开哈兰时75岁。“与亚伯拉罕所立的约生效”事件的年份，没有具体日子：尼散月14日是渡过幼发拉底河的日子，出发在那之前，没有自己的日期。'
 - order: 2
   place: siquem
   reference: Gé 12:6, 7
@@ -78,6 +83,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在摩利的大树旁筑了一座坛。'
+    reason: '创12:6、7说亚伯兰到了示剑一带，耶和华在那里向他显现。日期见“耶和华在示剑向亚伯兰显现”事件。'
 - order: 3
   place: betel
   reference: Gé 12:8
@@ -89,6 +97,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Planta su tienda en las montañas entre Betel, al oeste, y Hai, al este. Hai no tiene punto en el mapa.
   reason: 'Gé 12:8 lo pone al este de Betel. Sin año propio: fecha del suceso «Abrán acampa entre Betel y Hai», dentro de
     los diez años de Gé 16:3.'
@@ -99,6 +109,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在伯特利西边、艾城东边的山地支搭帐篷。艾城在地图上没有标出。'
+    reason: '创12:8说他在伯特利东边。没有具体年份：日期见“亚伯兰在伯特利和艾城之间安营”事件，在创16:3所说的十年之内。'
 - order: 4
   place: negueb
   reference: Gé 12:9
@@ -110,6 +123,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Avanza por etapas, levantando el campamento una y otra vez.
   reason: Gé 12:9 dice que siguió hacia el Négueb acampando de un sitio a otro. Misma fecha narrativa que la parada anterior.
   sources:
@@ -118,3 +133,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他一站一站往前走，不断迁移营地。'
+    reason: '创12:9说他一路往南地去，不断安营。叙事日期与上一站相同。'
+zh:
+  name: '从哈兰到迦南地'
+  summary: '75岁时，他拉已经去世，亚伯兰带着撒莱、罗得和仆人离开哈兰。在示剑，耶和华把那地应许给他；之后他在伯特利和艾城之间安营，又一路往南地去。'
+  reason: '创12:4-9按顺序给出各站。《洞悉圣经》“约”条把渡过幼发拉底河定在公元前1943年，研究3从那一年算起；伯特利和南地没有具体年份。'
+  checked_on: '2026-11-25'
+  status: pending

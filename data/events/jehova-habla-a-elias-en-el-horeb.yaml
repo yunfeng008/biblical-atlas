@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 940 y 921 a.e.c. (tiempo narrativo: después del Carmelo y antes de la viña de Nabot)'
+  zh:
+    text: 公元前940–921年（叙事时间：迦密山之后，拿伯的葡萄园之前）
 narrative_order:
   series: 1-reyes
   order: 19009
@@ -35,5 +37,15 @@ links:
 - title: 1 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/19/
   type: bible
+  zh:
+    title: 列王纪上 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/19/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 耶和华在何烈山向以利亚说话
+  summary: 在何烈山的一个洞里，以利亚说只剩下他一个人了。大风、地震、烈火过后，耶和华用平静的声音对他说话：他要膏哈薛、耶户和以利沙，还有七千个忠心的人留下来。
+  reason: 《洞悉圣经》“以利亚”第1条 “逃避耶洗别”一节；“耶户”第3条第1段；“哈薛”第2段。罗11:2-4提到他的抱怨和那七千人。日期：在迦密山之后，在呼召以利沙和拿伯的葡萄园之前（附表A6-A）。
+  checked_on: '2026-11-25'
+  status: pending

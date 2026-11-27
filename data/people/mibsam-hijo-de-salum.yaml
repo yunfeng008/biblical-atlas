@@ -3,6 +3,8 @@ id: mibsam-hijo-de-salum
 name: Mibsam
 names:
 - name: Mibsam
+  zh:
+    name: 米比衫
 perspicacia: 1200003029#2
 disambiguation: Mibsam simeonita (núm. 2 de Perspicacia); no el hijo de Ismael.
 summary: Descendiente de Simeón, hijo de Salum y padre de Mismá.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mibsam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mibsam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米比桑”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%AF%94%E6%A1%91/
 relations:
 - type: kin
   person: salum-hijo-de-shaul
@@ -25,7 +30,17 @@ relations:
   reason: '1Cr 4:25: Salum fue padre de Mibsam.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:25：沙龙是米比衫的父亲。
 distinct_from:
 - mibsam-hijo-de-ismael
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 西缅人米比衫（《洞悉圣经》第2条）；不是以实玛利的儿子。
+  name: 米比衫
+  reason: 《洞悉圣经》“米比衫”；代上4:25。
+  summary: 西缅的后代，是沙龙的儿子、密斯玛的父亲。
+  checked_on: '2026-11-27'
+  status: pending

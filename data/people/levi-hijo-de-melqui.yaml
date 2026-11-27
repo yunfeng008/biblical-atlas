@@ -3,6 +3,8 @@ id: levi-hijo-de-melqui
 name: Leví
 names:
 - name: Leví
+  zh:
+    name: '利未'
 perspicacia: 1200002727#3
 disambiguation: Leví hijo de Melquí (Lu 3:24); no Leví hijo de Jacob, ni Leví hijo de Simeón, ni el apóstol Mateo.
 distinct_from:
@@ -19,9 +21,15 @@ links:
 - title: 'Perspicacia: «Leví»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lev%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利未”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%9C%AA/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: melqui-hijo-de-janai
@@ -32,5 +40,14 @@ relations:
   reason: 'Lu 3:24: Leví, hijo de Melquí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:24：利未是麦基的儿子。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '利未'
+  disambiguation: '麦基的儿子利未（路3:24）；不是雅各的儿子利未，不是西缅的儿子利未，也不是使徒马太。'
+  summary: '路加家谱里马利亚的祖先，在希里上面两代。路加称他为麦基的儿子、玛特的父亲。'
+  reason: '《洞悉圣经》“利未”第3条；路3:24。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jesaya-hijo-de-jedutun
 name: Jesayá
 names:
 - name: Jesayá
+  zh:
+    name: 耶筛亚
 perspicacia: 1200002438#2
 disambiguation: El hijo de Jedutún del octavo grupo de músicos (1Cr 25:3, 15); no Jesayá, descendiente de Moisés por Eliezer
   (Perspicacia «Jesayá», núm. 1 y 2).
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jesayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jesay%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶筛亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%AD%9B%E4%BA%9A/
 relations:
 - type: kin
   person: jedutun-musico
@@ -26,6 +31,8 @@ relations:
   reason: 1Cr 25:3, 15 lo cuenta entre los hijos de Jedutún.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:3、15把他算在耶杜顿的儿子当中。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -34,3 +41,11 @@ distinct_from:
 - jesaya-hijo-de-atalia
 - jesaya-merarita
 - jesaya-benjaminita
+
+zh:
+  name: 耶筛亚
+  disambiguation: 第八班乐师的首领、耶杜顿的儿子耶筛亚（代上25:3、15）；不是经以利以谢传下来的摩西后代耶筛亚（《洞悉圣经》“耶筛亚”第1条和第2条）。
+  summary: 耶杜顿的儿子当中的利未人乐师。抽签得了大卫设立的二十四个班次中的第八班的首领。
+  reason: 《洞悉圣经》“耶筛亚”第2条；代上25:3、15。
+  checked_on: '2026-11-27'
+  status: pending

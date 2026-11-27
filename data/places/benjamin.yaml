@@ -4,6 +4,9 @@ name: Benjamín
 names:
 - name: Benjamín
   note: Territorio de la tribu que descendía de Benjamín, hijo de Jacob.
+  zh:
+    name: '便雅悯'
+    note: '雅各之子便雅悯后裔支派的领土。'
 type: region
 lat: null
 lon: null
@@ -42,6 +45,13 @@ candidates:
     reason: 'Perspicacia «Benjamín», núm. 2, y Jos 18:11-20: al norte, del Jordán junto a Jericó por Betel a la montaña al sur de Bet-horón Baja; al oeste, a Quiryat-jearim; al sur, por Jerusalén al extremo norte del mar Muerto.'
     checked_on: '2026-10-02'
     status: verified
+    zh:
+      note: '我们按边界所提的地名画的轮廓：耶利哥对面的约旦河、伯特利、下伯和仑以南约2公里的山、基列耶琳、耶路撒冷和约旦河注入盐海的河口。'
+      reason: '《洞悉圣经》“便雅悯”第2条和书18:11-20：北面从耶利哥旁的约旦河经伯特利到下伯和仑以南的山；西面到基列耶琳；南面经耶路撒冷到死海北端。'
+  zh:
+    name: '耶路撒冷以北，耶利哥与基遍之间'
+    reason: '《洞悉圣经》将其置于以法莲与犹大之间，从耶利哥旁的约旦河到伯和仑和基列耶琳附近。'
+    note: '我们计算的中心：OpenBible耶利哥（特尔苏丹）与基遍（吉比）之间的中点。半径也是我们的。'
 summary: 'Territorio de la tribu de Benjamín, entre Judá y los hijos de José: del Jordán, junto a Jericó, hasta cerca de Bet-Horón
   y Quiryat-Jearim. Medía unos 45 km de este a oeste y 19 de norte a sur.'
 reason: Perspicacia «Benjamín», núm. 2, apartado del territorio; Jos 18:11-28. Zona calculada por nosotros.
@@ -63,8 +73,20 @@ links:
 - title: 'Perspicacia: «Benjamín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Benjam%C3%ADn/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“便雅悯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BE%BF%E9%9B%85%E6%82%AF/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '便雅悯'
+  summary: '便雅悯支派的领土，位于犹大与约瑟子孙之间：从耶利哥旁的约旦河到伯和仑和基列耶琳附近。东西约45公里，南北19公里。'
+  reason: '《洞悉圣经》“便雅悯”第2条，领土部分；书18:11-28。区域由我们计算。'
+  checked_on: '2026-11-25'
+  status: pending

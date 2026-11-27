@@ -3,6 +3,8 @@ id: buqui-hijo-de-jogli
 name: Buquí
 names:
 - name: Buquí
+  zh:
+    name: 布基
 perspicacia: 1200000834#1
 disambiguation: Buquí hijo de Joglí, el jefe danita; no Buquí el descendiente de Aarón y antepasado de Esdras.
 summary: Jefe de la tribu de Dan, hijo de Joglí. Jehová lo eligió, con otros jefes, para ayudar a Eleazar y a Josué a dividir
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Buquí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Buqu%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“布基”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%83%E5%9F%BA/
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: 民数记 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/
 relations:
 - type: kin
   person: jogli
@@ -29,6 +37,8 @@ relations:
   reason: Nú 34:22 lo llama hijo de Joglí.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民34:22称他为约利的儿子。
 - type: kin
   person: dan-hijo-de-jacob
   word: ancestor
@@ -38,7 +48,17 @@ relations:
   reason: 'Nú 34:22: era el jefe de la tribu de Dan.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民34:22：他是但支派的首领。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - buqui-hijo-de-abisua
+
+zh:
+  disambiguation: 约利的儿子布基，但的首领；不是亚伦的后代、以斯拉的祖先布基。
+  name: 布基
+  reason: 《洞悉圣经》“布基”第1条；民34:22。
+  summary: 但支派的首领，约利的儿子。耶和华拣选他和其他首领一起，帮助以利亚撒和约书亚把迦南分给各支派作产业。
+  checked_on: '2026-11-27'
+  status: pending

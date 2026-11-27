@@ -3,6 +3,8 @@ id: jesohaya
 name: Jesohaya
 names:
 - name: Jesohaya
+  zh:
+    name: 耶朔海
 perspicacia: '1200002445'
 summary: Jefe simeonita; con otros, en días de Ezequías, ensanchó el territorio de Simeón quitándoselo a los camitas.
 reason: Perspicacia «Jesohaya»; 1Cr 4:34-41.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jesohaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jesohaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约朔海”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%9C%94%E6%B5%B7/
 relations:
 - type: lived_in
   place: guedor-de-simeon
@@ -22,5 +27,14 @@ relations:
   reason: '1Cr 4:41: los jefes de la lista se establecieron en los pastos de Guedor.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:41：名单里的首领在基多的草场上定居。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶朔海
+  summary: 西缅的首领；他和其他人一起，在希西家时代从含族人手里夺地，扩大了西缅的领土。
+  reason: 《洞悉圣经》“耶朔海”；代上4:34-41。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: petahias-levita-de-tiempos-de-esdras
 name: Petahías
 names:
 - name: Petahías
+  zh:
+    name: '毗他希雅'
 perspicacia: 1200003453#2
 summary: Levita de los días de Esdras. Estaba casado con extranjeras y, cuando se corrigieron esos matrimonios (468-467 a.e.c.),
   las despidió junto con sus hijos. Perspicacia ve posible que sea el levita Petahías de los días de Nehemías.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Petahías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Petah%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“毗他希雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E4%BB%96%E5%B8%8C%E9%9B%85/'
 relations: []
 checked_on: '2026-10-14'
 status: verified
@@ -21,3 +26,10 @@ disambiguation: El levita de Esd 10:23, de los días de Esdras; no los demás Pe
 distinct_from:
 - petahias-de-tiempos-de-david
 - petahias-hijo-de-mesezabel
+zh:
+  name: '毗他希雅'
+  disambiguation: '拉10:23中以斯拉日子里的利未人；不是《洞悉圣经》所记的其他毗他希雅。'
+  summary: '以斯拉日子里的利未人。他娶了外族女子，当这些婚姻被纠正时（公元前468-467年），他把她们连同儿女都遣走了。《洞悉圣经》认为他可能是尼希米日子里的利未人毗他希雅。'
+  reason: '《洞悉圣经》“毗他希雅”第2条；拉10:23、44。'
+  checked_on: '2026-11-27'
+  status: pending

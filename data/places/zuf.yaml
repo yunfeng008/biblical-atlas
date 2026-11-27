@@ -4,6 +4,9 @@ name: Zuf
 names:
 - name: Zuf
   note: La tierra de 1Sa 9:5 (Perspicacia «Zuf», núm. 2); no el levita antepasado de Samuel, que es la núm. 1.
+  zh:
+    name: '苏弗'
+    note: '撒上9:5的苏弗地（《洞悉圣经》“苏弗”第2条）；不是撒母耳的祖先利未人苏弗，那是第1条。'
 type: region
 lat: null
 lon: null
@@ -28,6 +31,10 @@ candidates:
   coord_source: calculation
   note: Centro en el punto de la ficha ramataim-zofim (OpenBible a90f6e1, Rantis), fuera de Benjamín. OpenBible pone Zuf a
     unos 10 km de Ramataim-Zofim; tomamos ese radio.
+  zh:
+    name: '拉玛一带（拉玛琐非）'
+    reason: '《洞悉圣经》“拉玛”第5条认为可以这样读撒上1:1：以利加拿是拉玛人，属苏弗地区，并指向撒上9:5。'
+    note: '中心在拉玛琐非条目的点（OpenBible a90f6e1，兰提斯），在便雅悯以外。OpenBible 把苏弗放在离拉玛琐非约10公里的地方；我们取这个半径。'
 summary: Comarca situada fuera de Benjamín a la que llegó Saúl buscando los burros de su padre. En una de sus ciudades, sin
   nombre en el texto, conoció a Samuel, que lo ungió al día siguiente.
 reason: 'Perspicacia «Zuf», núm. 2, y «Ramá», núm. 5; 1Sa 9:5-27. No damos punto: el primero de OpenBible cae dentro de
@@ -43,11 +50,28 @@ links:
 - title: 'Perspicacia: «Zuf»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zuf/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“苏弗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8B%8F%E5%BC%97/'
 - title: 'Perspicacia: «Ramá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ram%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E7%8E%9B/'
 - title: 1 Samuel 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/9/
   type: bible
+  zh:
+    title: '撒母耳记上 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/9/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '苏弗'
+  summary: '便雅悯以外的一个地区，扫罗找父亲的驴找到了那里。在它的一座城里，名字没有写在经文里，他遇见了撒母耳，第二天撒母耳膏了他。'
+  reason: '《洞悉圣经》“苏弗”第2条和“拉玛”第5条；撒上9:5-27。我们不给点：OpenBible 的第一个点落在便雅悯境内，和《洞悉圣经》冲突。可能区域是围绕拉玛计算的。'
+  not_claimed:
+  - '扫罗遇见撒母耳的那座城就是拉玛：经文没有提到它的名字。'
+  checked_on: '2026-11-25'
+  status: pending

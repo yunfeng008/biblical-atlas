@@ -11,6 +11,9 @@ date:
   text: 'c. 1473 a.e.c. (tiempo narrativo: en las llanuras de Moab, tras vencer a Sehón y a Og)'
   note: 'Límites: la victoria sobre Og, hacia 1473 a.e.c. (Perspicacia «Basán», párr. 5), y el final de Números en las llanuras
     de Moab, en 1473 (estudio 3), antes de los discursos de Dt 1:3.'
+  zh:
+    text: '约公元前1473年（叙事时间：在摩押平原，战胜西宏和噩之后）'
+    note: '界限：战胜噩，约公元前1473年（《洞悉圣经》“巴珊”第5段）；民数记在摩押平原结束，公元前1473年（研究3），在申1:3的讲话之前。'
 narrative_order:
   series: numeros
   order: 34001
@@ -35,5 +38,15 @@ links:
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: '民数记 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华定下迦南地的边界'
+  summary: '耶和华向摩西说明以色列人要继承的土地的边界：南边从寻的旷野到北边的利波哈末，西边是大海，东边是约旦河。摩西把土地分给九个半支派。'
+  reason: '这些命令在上一章的命令之后，是在摩押平原给的，摩西在公元前1473年在那里写完了民数记（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

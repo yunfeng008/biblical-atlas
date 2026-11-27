@@ -3,6 +3,8 @@ id: simei-antepasado-de-mardoqueo
 name: Simeí
 names:
 - name: Simeí
+  zh:
+    name: 示每
 perspicacia: 1200004047#15
 disambiguation: Simeí, antepasado de Mardoqueo (Perspicacia «Simeí», núm. 15); no el benjaminita hijo de Guerá que maldijo
   a David, ni los demás Simeí.
@@ -35,6 +37,9 @@ links:
 - title: 'Perspicacia: «Simeí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示每”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%AF%8F/
 relations:
 - type: kin
   person: benjamin-hijo-de-jacob
@@ -46,5 +51,15 @@ relations:
   reason: Perspicacia «Simeí», núm. 15, lo hace benjaminita (Est 2:5).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“示每”第15条说他是便雅悯人（斯2:5）。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 末底改的先祖示每（《洞悉圣经》“示每”第15条）；不是基拉的儿子、咒骂大卫的便雅悯人，也不是其他示每。
+  name: 示每
+  reason: 《洞悉圣经》“示每”第15条；斯2:5。
+  summary: 末底改世系里被点名的便雅悯先祖，列在睚珥和基士之间。
+  checked_on: '2026-11-27'
+  status: pending

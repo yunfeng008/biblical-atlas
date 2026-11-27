@@ -3,6 +3,8 @@ id: saharaim
 name: Saharaim
 names:
 - name: Saharaim
+  zh:
+    name: '沙哈连'
 perspicacia: '1200003929'
 summary: Benjamita que vivió un tiempo en Moab. Sus tres esposas conocidas le dieron muchos hijos, y algunos fueron cabezas
   de familia.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Saharaim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Saharaim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙哈连”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E5%93%88%E8%BF%9E/'
 relations:
 - type: lived_in
   place: moab
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 8:8: tuvo hijos en el territorio de Moab; Perspicacia «Saharaim» dice que residió allí un tiempo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上8:8：他在摩押地生了儿子；《洞悉圣经》“沙哈连”说他在那里住过一段时间。'
 - type: kin
   person: husim-esposa-de-saharaim
   word: wife
@@ -33,6 +40,8 @@ relations:
   reason: '1Cr 8:8: Husim era una de sus esposas.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上8:8：户伸是他的妻子之一。'
 - type: kin
   person: baara
   word: wife
@@ -42,6 +51,8 @@ relations:
   reason: '1Cr 8:8: Baará era una de sus esposas.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上8:8：巴拉的妻子之一。'
 - type: kin
   person: hodes
   word: wife
@@ -51,5 +62,13 @@ relations:
   reason: '1Cr 8:9: con su esposa Hodes tuvo siete hijos.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上8:9：他与妻子贺得生了七个儿子。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '沙哈连'
+  summary: '便雅悯人，曾在摩押住过一段时间。他所知的三个妻子给他生了许多儿子，其中一些是族长。'
+  reason: '《洞悉圣经》“沙哈连”；代上8:8-11。'
+  checked_on: '2026-11-27'
+  status: pending

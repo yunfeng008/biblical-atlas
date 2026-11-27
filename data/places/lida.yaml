@@ -3,11 +3,19 @@ id: lida
 name: Lida
 names:
 - name: Lida
+  zh:
+    name: '吕大'
 - name: Lod
   note: Perspicacia cree que Lida y la Lod de 1Cr 8:12 son el mismo lugar.
+  zh:
+    name: '罗德'
+    note: '《洞悉圣经》认为吕大和代上8:12的罗德是同一个地方。'
 - name: el-Ludd
   modern: true
   note: Nombre árabe del sitio, hoy la ciudad de Lod.
+  zh:
+    name: '卢德'
+    note: '这个地点的阿拉伯语名字，如今是罗德城。'
 type: city
 lat: 31.95
 lon: 34.9
@@ -31,8 +39,20 @@ links:
 - title: 'Perspicacia: «Lida»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lida/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“吕达”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%95%E8%BE%BE/'
 - title: Hechos 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/9/
   type: bible
+  zh:
+    title: '使徒行传 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/9/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '吕大'
+  summary: '城市，在约帕东南约18公里，沙仑平原。彼得在那里治好了瘫子以尼雅，那一带许多人成了信徒。'
+  reason: '《洞悉圣经》“吕达”（第2段）认为它就是如今的罗德；徒9:32-35。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

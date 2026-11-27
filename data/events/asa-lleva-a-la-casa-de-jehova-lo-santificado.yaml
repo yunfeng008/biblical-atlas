@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 978 y 963 a.e.c. (tiempo narrativo: hasta la asamblea del año 15 de Asá)'
+  zh:
+    text: '公元前978至963年间（叙事时间：到亚撒第15年的会众聚集为止）'
 narrative_order:
   series: 1-reyes
   order: 15015
@@ -30,8 +32,21 @@ links:
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: '列王纪上 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/'
 - title: 'Perspicacia: «Asá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/As%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '亚撒把分别为圣之物送到圣殿'
+  summary: '亚撒把他和他父亲亚比央分别为圣的金银和器皿送到耶和华的殿里。'
+  reason: '王上15:15。代下15:18把它放在亚撒第15年的会众聚集旁边，《洞悉圣经》“亚撒”第1条把那次聚会定在公元前963年。他从公元前978年开始作王（附录A6-A）。'
+  checked_on: '2026-11-25'
+  status: pending

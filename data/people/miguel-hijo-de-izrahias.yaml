@@ -3,6 +3,8 @@ id: miguel-hijo-de-izrahias
 name: Miguel
 names:
 - name: Miguel
+  zh:
+    name: 米迦勒
 perspicacia: 1200003035#4
 disambiguation: Miguel hijo de Izrahías, de Isacar; no los otros Miguel que numera Perspicacia, como el padre del espía aserita
   Setur.
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Miguel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Miguel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米迦勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%BF%A6%E5%8B%92/
 relations:
 - type: kin
   person: izrahias-de-isacar
@@ -36,5 +41,15 @@ relations:
   reason: 1Cr 7:3 lo cuenta entre los hijos de Izrahías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:3把他列在以斯拉希雅的儿子中。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以斯拉希雅的儿子米迦勒，属以萨迦；不是《洞悉圣经》所列的其他米迦勒，例如亚设探子西帖的父亲。
+  name: 米迦勒
+  reason: 《洞悉圣经》“米迦勒”第4条；代上7:1、3、4。
+  summary: 以萨迦的首领之一，属陀拉家族，是以斯拉希雅的儿子。
+  checked_on: '2026-11-27'
+  status: pending

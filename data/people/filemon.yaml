@@ -3,6 +3,8 @@ id: filemon
 name: Filemón
 names:
 - name: Filemón
+  zh:
+    name: '腓利门'
 date:
   from: 60
   to: 61
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 60-61 e.c.
+  zh:
+    text: '约公元60-61年'
 disambiguation: La persona, no la carta a Filemón.
 summary: Cristiano de Colosas, dueño de esclavos, en cuya casa se reunía la congregación. Pablo lo llama colaborador
   amado; al parecer se hizo cristiano por medio de él.
@@ -24,14 +28,22 @@ links:
 - title: 'Perspicacia: «Filemón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Filem%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“腓利门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%85%93%E5%88%A9%E9%97%A8/'
 - title: Filemón 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Filem%C3%B3n/1/
   type: bible
+  zh:
+    title: '腓利门书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%85%93%E5%88%A9%E9%97%A8%E4%B9%A6/1/'
 perspicacia: '1200003463'
 history:
 - date: '2026-10-14'
   change: La desambiguación usaba el prefijo antiguo carta:filemon; pasa a palabras llanas.
   source: filemon-1
+  zh:
+    change: '辨析原来用了旧前缀 carta:filemon，改成普通文字。'
 checked_on: '2026-10-14'
 status: verified
 relations:
@@ -45,6 +57,8 @@ relations:
   reason: Perspicacia sitúa su casa en Colosas (compara Col 4:9 con Flm 10-12).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '《洞悉圣经》把他的家放在歌罗西（比较西4:9和门10-12）。'
 - type: accompanies
   person: pablo
   word: fellow_worker
@@ -57,6 +71,8 @@ relations:
     las buenas noticias. No dice desde cuándo.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '门1：保罗称他为亲爱的同工。学习注释说明，保罗没有和他一起旅行，但他帮助传播好消息。没有说从什么时候开始。'
 - type: kin
   person: apfia
   word: wife
@@ -68,4 +84,13 @@ relations:
   reason: Perspicacia «Apfia» y «Filemón», párr. 2, ven posible que fuera su esposa (Flm 2); el texto solo la llama hermana.
     Queda deducido y pendiente.
   checked_on: '2026-10-14'
+  status: pending
+  zh:
+    reason: '《洞悉圣经》“亚腓亚”和“腓利门”第2段认为，她有可能是他的妻子（门2）；经文只称她为姊妹。仍是推断，待核实。'
+zh:
+  name: '腓利门'
+  disambiguation: '这个人，不是腓利门书。'
+  summary: '歌罗西的基督徒，奴隶主，会众在他家里聚会。保罗称他为亲爱的同工；他似乎是通过保罗成为基督徒的。'
+  reason: '《洞悉圣经》“腓利门”（第1和3段）；门1、2、19。日期是这封信的写作日期，按书卷表约在60–61年。'
+  checked_on: '2026-11-25'
   status: pending

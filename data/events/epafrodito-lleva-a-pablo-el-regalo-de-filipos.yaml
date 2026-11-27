@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 59-61 e.c. (primer encierro en Roma)
+  zh:
+    text: '约公元59–61年（第一次在罗马坐监）'
 narrative_order:
   series: hechos
   order: 2835
@@ -37,12 +39,29 @@ links:
 - title: Filipenses 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/filipenses/2/
   type: bible
+  zh:
+    title: '腓立比书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%85%93%E7%AB%8B%E6%AF%94%E4%B9%A6/2/'
 - title: 'Perspicacia: «Epafrodito»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Epafrodito/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以巴弗提”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%B7%B4%E5%BC%97%E6%8F%90/'
 - title: Filipenses 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/filipenses/4/
   type: bible
+  zh:
+    title: '腓立比书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%85%93%E7%AB%8B%E6%AF%94%E4%B9%A6/4/'
 search: Epafrodito regalo Pablo Roma enfermo
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以巴弗提把腓立比的礼物带给保罗，在罗马病重'
+  summary: '腓立比的会众派以巴弗提带着礼物去看在罗马坐牢的保罗。他在那里服侍保罗，冒着生命危险，病得几乎要死，但上帝怜悯他，医治了他。'
+  reason: '《洞悉圣经》“以巴弗提”：他是在第一次罗马坐牢期间（约59-61年）被派去的，在那里生了病；《洞悉圣经》“腓立比书”说腓立比离那里约1000公里。腓2:30的学习注释认为，可能是旅途让他生了病。'
+  search: '以巴弗提 礼物 保罗 罗马 生病'
+  checked_on: '2026-11-25'
+  status: pending

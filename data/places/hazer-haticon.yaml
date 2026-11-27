@@ -3,6 +3,8 @@ id: hazer-haticon
 name: Hazer-Haticón
 names:
 - name: Hazer-Haticón
+  zh:
+    name: '哈撒哈提干'
 type: city
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
   coord_source: openbible:aae18d7
   coord_url: https://www.openbible.info/geo/ancient/aae18d7/hazer-hatticon
   note: Primera identificación de OpenBible, que lo iguala a Hazar-Enán; solo tomamos el punto.
+  zh:
+    name: '卡亚泰因，如果它是哈萨伊南'
+    reason: '不知道有哪处地方叫这个名字。有人认为它是抄错的哈萨以难，卡亚泰因是有所保留地给哈萨以难定的位置。'
+    note: 'OpenBible 的首选认定，它把它等同于哈萨伊南；我们只取这个点。'
 summary: Lugar de la frontera de Israel en la visión de Ezequiel, junto al límite de Haurán. No se conoce ningún sitio con
   ese nombre.
 reason: 'Perspicacia «Hazer-haticón»; Eze 47:16. OpenBible: solo el punto.'
@@ -40,8 +46,22 @@ links:
 - title: 'Perspicacia: «Hazer-haticón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hazer-hatic%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈撒哈提干”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%92%92%E5%93%88%E6%8F%90%E5%B9%B2/'
 - title: Ezequiel 47 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/47/
   type: bible
+  zh:
+    title: '以西结书 47（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/47/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '哈撒哈提干'
+  summary: '以西结异象里以色列边界上的地方，在浩兰的边界边。不知道有哪处地方叫这个名字。'
+  reason: '《洞悉圣经》“哈撒哈提干”；结47:16。OpenBible：只有一个点。'
+  not_claimed:
+  - '哈撒哈提干和哈萨伊南是同一个地方：按《洞悉圣经》，只是一些人这样认为。'
+  checked_on: '2026-11-25'
+  status: pending

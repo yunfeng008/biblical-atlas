@@ -14,6 +14,9 @@ date:
     month: adar
     day: 1
   note: 'Eze 32:1: año 12, mes 12, día 1. «Tu palabra es la verdad» (2026) pone el año 12 en 605. Si Eze 33:21 se lee «año 11», como en algunos manuscritos (su nota b), las fechas ya no chocan.'
+  zh:
+    text: '公元前605年亚达月1日'
+    note: '结32:1：第12年，第12个月，第1天。《你的话就是真理》（2026年）把第12年定在公元前605年。如果结33:21读作“第11年”，像一些抄本那样（它的注释b），日期就不再冲突了。'
 places:
 - tel-abib
 - caldea
@@ -41,12 +44,27 @@ links:
 - title: Ezequiel 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/32/
   type: bible
+  zh:
+    title: '以西结书 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/32/'
 - title: 'Perspicacia: «Ezequiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以西结”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93/'
 history:
 - date: '2026-10-29'
   change: 'Pasa de 1 de adar de 606 a 1 de adar de 605. «Toda Escritura» (1990) daba 606 contando desde el año 9 en 609; «Tu palabra es la verdad» (2026) pone el año 12 en 605.'
   source: gwt-ezequiel
+  zh:
+    change: '从公元前606年亚达月1日改为公元前605年亚达月1日。《全部圣经都是受上帝感示而有益的》（1990年）从公元前609年第9年算起，给出606年；《你的话就是真理》（2026年）把第12年放在公元前605年。'
 checked_on: '2026-10-29'
 status: pending
+
+zh:
+  title: '以西结为埃及法老唱哀歌'
+  summary: '耶路撒冷陷落之后，耶和华吩咐以西结为法老唱哀歌：埃及要在巴比伦王的刀下倾倒，它的土地要荒凉。'
+  reason: '结32:1-16；《全部圣经都是受上帝感示而有益的》第26册第23段点名尼布甲尼撒。没有叙事次序：在第十个月耶路撒冷陷落的消息传来（第24段）之后，那消息在后面的章节里才讲。地点是根据《洞悉圣经》“以西结”推断的。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: mesopotamia
 name: Mesopotamia
 names:
 - name: Mesopotamia
+  zh:
+    name: 美索不达米亚
 - name: Aram-Naharaim
   note: Nombre hebreo de sentido parecido, que la Septuaginta traduce «Mesopotamia».
+  zh:
+    name: 亚兰拿哈连
+    note: 希伯来名字，意思相近，七十士译本译作“美索不达米亚”。
 type: region
 lat: 36.864444
 lon: 39.032778
@@ -28,26 +33,50 @@ links:
 - title: 'Perspicacia: «Mesopotamia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesopotamia/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“美索不达米亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BE%8E%E7%B4%A2%E4%B8%8D%E8%BE%BE%E7%B1%B3%E4%BA%9A/
 - title: Génesis 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/24/
   type: bible
+  zh:
+    title: 创世记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/24/
 - title: Salmo 60 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/60/
   type: bible
+  zh:
+    title: 诗篇 60（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/60/
 history:
 - date: '2026-09-29'
   change: «Aram-naharaim» pasa a «Aram-Naharaim», como lo escribe la TNM en el encabezamiento de Sl 60 y en las notas de Jue
     3:8.
   source: salmos-60
+  zh:
+    change: “亚兰拿哈连”改为新世界译本的拼法（诗60标题和士3:8注释中的写法）。
 - date: '2026-09-29'
   change: En la nota de la coordenada, «Aram-naharaim» pasa a «Aram-Naharaim», la grafía de la TNM (Sl 60, encabezamiento).
   source: salmos-60
+  zh:
+    change: 在坐标注释里，“亚兰拿哈连”改为“亚兰拿哈连”，新世界译本的拼法（诗60标题）。
 - date: '2026-09-29'
   change: El resumen hablaba solo de Génesis; se añade la zona de Petor, que Dt 23:4 pone en Mesopotamia (Perspicacia «Mesopotamia»,
     párr. 3).
   source: deuteronomio-23
+  zh:
+    change: 摘要原来只讲创世记；加上毗夺一带，申23:4把它放在美索不达米亚（《洞悉圣经》“美索不达米亚”第3段）。
 - date: '2026-09-29'
   change: La razón cita también Dt 23:4, en que se apoya la mención de Petor.
   source: deuteronomio-23
+  zh:
+    change: 理由也引用申23:4，毗夺的说法以它为依据。
 checked_on: '2026-10-12'
 status: verified
+zh:
+  coord_note: OpenBible 在哈兰的点，代表亚兰拿哈连；这个地区在底格里斯河和幼发拉底河之间伸展。
+  name: 美索不达米亚
+  reason: 《洞悉圣经》“美索不达米亚”第1至3段；创24:10；申23:4。OpenBible 的坐标：我们只取这个点。
+  summary: 底格里斯河和幼发拉底河之间的土地。作为亚兰拿哈连，在希伯来圣经里一般指北方：哈兰高原，亚伯拉罕的亲属住在那里，还有巴兰的城毗夺上面的山区。
+  checked_on: '2026-11-25'
+  status: pending

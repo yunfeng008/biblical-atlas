@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en vida de Sansón, después de Jefté)'
+  zh:
+    text: '约公元前1173年到1117年之间（叙事时间：参孙在世时，耶弗他之后）'
 companions: []
 summary: Sansón ve en Timná a una filistea y pide a sus padres que se la consigan. En el camino mata un león; en la boda plantea
   una adivinanza y paga la apuesta con ropa de 30 hombres de Asquelón.
@@ -42,6 +44,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en vida de Sansón, después de Jefté)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：参孙在世时，耶弗他之后）'
   note: Salida. Ve allí a una mujer filistea.
   reason: 'Jue 14:1: Sansón baja a Timná y se fija en una filistea. Suceso ancla: sanson-quiere-casarse-con-una-filistea (tras
     Jefté, c. 1173, y antes de Saúl, 1117).'
@@ -52,6 +56,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发。他在那里看见一个非利士女子。'
+    reason: '士14:1：参孙下到亭拿，看上一个非利士女子。锚定事件：“参孙想娶一个非利士女子”（耶弗他之后，约1173年，到扫罗之前，1117年）。'
 - order: 2
   place: zora
   reference: Jue 14:2-4
@@ -63,6 +70,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en vida de Sansón, después de Jefté)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：参孙在世时，耶弗他之后）'
   note: Pide a sus padres que le consigan a la filistea. El texto dice solo que sube adonde están ellos.
   reason: 'Jue 14:2 no nombra el lugar; Jue 13:2 y Perspicacia «Sansón» hacen a su padre, Manóah, danita de Zorá. Es deducción.
     Suceso ancla: sanson-quiere-casarse-con-una-filistea (tras Jefté, c. 1173, y antes de Saúl, 1117).'
@@ -73,6 +82,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他请父母为他娶那个非利士女子。经文只说他上去找他们。'
+    reason: '士14:2没有提到地点；士13:2和《洞悉圣经》“参孙”条说他的父亲玛挪亚是琐拉的但人。这是推断。锚定事件：“参孙想娶一个非利士女子”（耶弗他之后，约1173年，到扫罗之前，1117年）。'
 - order: 3
   place: timna-de-dan
   reference: Jue 14:5-18
@@ -84,6 +96,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en vida de Sansón, después de Jefté)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：参孙在世时，耶弗他之后）'
   note: Mata un león en las viñas, más tarde halla miel en el cadáver y plantea su adivinanza en el banquete.
   reason: 'Jue 14:5-18: baja con sus padres a Timná, donde pasan el león, la miel y los siete días de fiesta. Suceso ancla:
     la-adivinanza-de-sanson (tras Jefté, c. 1173, y antes de Saúl, 1117).'
@@ -94,6 +108,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在葡萄园里杀了一头狮子，后来在尸体里发现蜂蜜，又在婚宴上出谜语。'
+    reason: '士14:5-18：他和父母下到亭拿，经历了狮子、蜂蜜和七天的婚宴。锚定事件：“参孙的谜语”（耶弗他之后，约1173年，到扫罗之前，1117年）。'
 - order: 4
   place: asquelon
   reference: Jue 14:19
@@ -105,6 +122,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en vida de Sansón, después de Jefté)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：参孙在世时，耶弗他之后）'
   note: Mata a 30 hombres y paga con su ropa la apuesta.
   reason: 'Jue 14:19 dice que baja a Asquelón con el espíritu de Jehová. Suceso ancla: sanson-mata-a-treinta-hombres-de-asquelon
     (tras Jefté, c. 1173, y antes de Saúl, 1117).'
@@ -115,6 +134,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他杀了30个人，用他们的衣服付赌注。'
+    reason: '士14:19说他靠着耶和华的灵下到亚实基伦。锚定事件：“参孙杀了亚实基伦的三十个人”（耶弗他之后，约1173年，到扫罗之前，1117年）。'
 - order: 5
   place: zora
   reference: Jue 14:19
@@ -126,6 +148,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en vida de Sansón, después de Jefté)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：参孙在世时，耶弗他之后）'
   note: Llegada. Vuelve furioso a la casa de su padre.
   reason: 'Jue 14:19 dice que sube a la casa paterna sin nombrarla; Zorá sale de Jue 13:2 y de Perspicacia «Sansón». Es deducción.
     Suceso ancla: sanson-mata-a-treinta-hombres-de-asquelon (tras Jefté, c. 1173, y antes de Saúl, 1117).'
@@ -135,4 +159,13 @@ stops:
   - it-sanson
   - it-jefte
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '到达。他满怀怒气回到父亲家里。'
+    reason: '士14:19说他上到父亲家里，没有提到名字；琐拉出自士13:2和《洞悉圣经》“参孙”条。这是推断。锚定事件：“参孙杀了亚实基伦的三十个人”（耶弗他之后，约1173年，到扫罗之前，1117年）。'
+zh:
+  name: '参孙在亭拿找妻子'
+  summary: '参孙在亭拿看见一个非利士女子，请父母为他娶她。他在路上杀了一头狮子；在婚宴上他出谜语，又用亚实基伦30个人的衣服付赌注。'
+  reason: '士师记14章给出各站；按士13:2和《洞悉圣经》“参孙”条，他父母的家在琐拉。jw.org 上没有年份：耶弗他之后（约1173年）、扫罗之前（1117年，研究3）。'
+  checked_on: '2026-11-27'
   status: pending

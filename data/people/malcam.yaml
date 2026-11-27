@@ -3,6 +3,8 @@ id: malcam
 name: Malcam
 names:
 - name: Malcam
+  zh:
+    name: 玛勒坎
 perspicacia: '1200002862#1'
 summary: Benjamita; sus padres fueron Saharaim y Hodes.
 reason: Perspicacia «Malcam», núm. 1; 1Cr 8:1, 8-10.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Malcam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Malcam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛勒堪”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%8B%92%E5%A0%AA/
 relations:
 - type: kin
   person: saharaim
@@ -23,6 +28,8 @@ relations:
   reason: 1Cr 8:9, 10 lo cuenta entre los hijos de Saharaim.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:9、10把他列在沙哈连的儿子中。
 - type: kin
   person: hodes
   word: mother
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 8:9: su madre fue Hodes.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:9：他的母亲是何得。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛勒坎
+  reason: 《洞悉圣经》“玛勒坎”第1条；代上8:1、8-10。
+  summary: 便雅悯人；他的父母是沙哈连和何得。
+  checked_on: '2026-11-27'
+  status: pending

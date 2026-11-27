@@ -3,6 +3,8 @@ id: hiel
 name: Hiel
 names:
 - name: Hiel
+  zh:
+    name: 希伊勒
 perspicacia: '1200002019'
 summary: Hombre de Betel que en tiempos de Acab volvió a levantar Jericó. Le costó la vida de sus hijos Abiram y Segub, como
   había jurado Josué unos cinco siglos antes.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Hiel, II»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hiel-II/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希伊勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E4%BC%8A%E5%8B%92/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 relations:
 - type: lived_in
   place: betel
@@ -27,5 +35,14 @@ relations:
   reason: 1Re 16:34 lo llama Hiel el betelita.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:34称他为伯特利人希伊勒。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 希伊勒
+  reason: 《洞悉圣经》“希伊勒二”；王上16:34。
+  summary: 伯特利人，在亚哈时代重建了耶利哥。正如约书亚约五个世纪前所起的誓，这使他失去了儿子亚比兰和西割的性命。
+  checked_on: '2026-11-27'
+  status: pending

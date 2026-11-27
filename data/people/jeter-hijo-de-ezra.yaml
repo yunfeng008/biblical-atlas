@@ -3,6 +3,8 @@ id: jeter-hijo-de-ezra
 name: Jéter
 names:
 - name: Jéter
+  zh:
+    name: 耶帖
 perspicacia: 1200002452#3
 disambiguation: Jéter hijo de Ezrá (núm. 3 de Perspicacia); no Jetró, ni el hijo de Gedeón, ni el padre de Amasá.
 summary: Judaíta, el primero de los hijos de Ezrá que se nombran.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jéter»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/J%C3%A9ter/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“益帖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%8A%E5%B8%96/
 relations:
 - type: kin
   person: ezra
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 4:17: uno de los hijos de Ezrá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:17：以斯拉的儿子之一。
 distinct_from:
 - jetro
 - jeter-hijo-de-gedeon
@@ -33,3 +40,11 @@ distinct_from:
 - jeter-hijo-de-jada
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶帖
+  disambiguation: 以斯拉的儿子耶帖（《洞悉圣经》第3条）；不是叶忒罗，也不是基甸的儿子和亚玛撒的父亲。
+  summary: 犹大人，以斯拉的儿子中第一个提到的。
+  reason: 《洞悉圣经》“耶帖”；代上4:17。
+  checked_on: '2026-11-27'
+  status: pending

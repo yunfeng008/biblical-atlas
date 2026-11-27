@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1473 y 1301 a.e.c. (tiempo narrativo: en tiempos de los jueces y en vida de Boaz)'
+  zh:
+    text: '公元前1473年至公元前1301年之间（叙事时间：士师时代，波阿斯还在世的时候）'
 narrative_order:
   series: rut
   order: 1001
@@ -42,5 +44,15 @@ links:
 - title: Rut 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/rut/1/
   type: bible
+  zh:
+    title: '路得记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%BE%97%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以利米勒带着全家去摩押'
+  summary: '因为饥荒，以利米勒带着拿俄米和儿子们离开伯利恒。在摩押，他死了；儿子们娶了俄珥巴和路得两个摩押女子，约十年后也死了。'
+  reason: '得1:1说这事发生在士师审判以色列的时候，在进入迦南之后（公元前1473年，研究3）。第4章还活着的波阿斯，按《洞悉圣经》“波阿斯一”，是公元前14世纪的人。'
+  checked_on: '2026-11-25'
+  status: pending

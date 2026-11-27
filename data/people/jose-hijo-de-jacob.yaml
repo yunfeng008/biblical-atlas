@@ -3,8 +3,13 @@ id: jose-hijo-de-jacob
 name: José
 names:
 - name: José
+  zh:
+    name: 约瑟
 - name: Zafenat-Panéah
   note: Nombre egipcio que le puso el faraón (Gé 41:45).
+  zh:
+    name: 撒发那忒·巴内亚
+    note: 法老给他起的埃及名字（创41:45）。
 date:
   from: -1766
   to: -1656
@@ -13,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1767-1657 a.e.c.
+  zh:
+    text: 公元前1767–1657年
 disambiguation: José hijo de Jacob, gobernante en Egipto; no José el esposo de María, ni José de Arimatea, ni Bernabé, ni
   los demás José que numera Perspicacia.
 distinct_from:
@@ -63,9 +70,15 @@ links:
 - title: 'Perspicacia: «José»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jos%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约瑟”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%91%9F/
 - title: Génesis 41 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/41/
   type: bible
+  zh:
+    title: 创世记 41（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/41/
 relations:
 - type: kin
   person: jacob
@@ -87,6 +100,8 @@ relations:
   reason: 'Perspicacia «José», párr. 2: el mayor de los dos hijos de Jacob y Raquel (Gé 30:22-24).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约瑟”第2段：雅各和拉结的两个儿子中年长的（创30:22-24）。
 - type: kin
   person: raquel
   word: mother
@@ -100,6 +115,8 @@ relations:
   reason: 'Perspicacia «José», párr. 2: el mayor de los dos hijos de Jacob y Raquel (Gé 30:22-24).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约瑟”第2段：雅各和拉结的两个儿子中年长的（创30:22-24）。
 - type: born_in
   place: haran
   date:
@@ -110,6 +127,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1767 a.e.c.
+    zh:
+      text: 公元前1767年
   inferred: true
   sources:
   - si-3
@@ -120,6 +139,8 @@ relations:
     de Padán-aram, junto a Harán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 研究3把他的出生定在公元前1767年；《洞悉圣经》“约瑟”第3段：大约六年后，雅各离开了哈兰附近的巴旦·亚兰。
 - type: lived_in
   place: egipto
   date:
@@ -130,6 +151,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1750-1657 a.e.c.
+    zh:
+      text: 公元前1750–1657年
   inferred: false
   sources:
   - si-3
@@ -144,6 +167,8 @@ relations:
     hasta su muerte.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 研究3：公元前1750年被卖为奴隶，公元前1657年去世；《洞悉圣经》“约瑟”第9和40段：他在埃及住到死。
 - type: died_in
   place: egipto
   date:
@@ -154,6 +179,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1657 a.e.c.
+    zh:
+      text: 公元前1657年
   inferred: false
   sources:
   - genesis-50
@@ -163,6 +190,8 @@ relations:
   reason: Gé 50:26 sitúa su muerte y su embalsamamiento en Egipto. El estudio 3 da el año 1657 a.e.c.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创50:26说他在埃及去世并受了防腐处理。研究3给出公元前1657年。
 - type: kin
   person: ruben-hijo-de-jacob
   word: brother
@@ -173,6 +202,8 @@ relations:
   reason: 'Gé 37:21, 22: Rubén, su medio hermano, intenta librarlo de los demás.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创37:21、22：流便（他的同父异母兄弟）想把他从其他人手里救出来。
 - type: kin
   person: juda-hijo-de-jacob
   word: brother
@@ -182,6 +213,8 @@ relations:
   reason: 'Gé 37:26, 27: Judá lo llama nuestro hermano y propone venderlo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创37:26、27：犹大称他为“我们的兄弟”，提议把他卖掉。
 - type: lived_in
   place: hebron
   inferred: false
@@ -190,6 +223,8 @@ relations:
   reason: 'Gé 37:14: su padre lo envía desde el valle de Hebrón, donde vivía la familia.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创37:14：父亲从希伯仑谷派他去，那里是全家住的地方。
 - type: kin
   person: asenat
   word: wife
@@ -201,6 +236,8 @@ relations:
   reason: 'Gé 41:45, 50: el faraón le da por esposa a Asenat.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创41:45、50：法老把亚西纳赐给他为妻。
 - type: kin
   person: potifera
   word: father_in_law
@@ -211,10 +248,22 @@ relations:
   reason: 'Gé 41:45: se casa con la hija de Potifera; Perspicacia lo llama su suegro.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创41:45：他娶了波提非拉的女儿；《洞悉圣经》称波提非拉为他的岳父。
 perspicacia: 1200002515#1
 history:
 - date: '2026-09-29'
   change: El nombre egipcio pasa a escribirse Zafenat-Panéah, como en el texto de la TNM de Gé 41:45.
   source: genesis-41
+  zh:
+    change: 埃及名字现在写作撒发那忒·巴内亚，和新世界译本创41:45的写法一样。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约瑟
+  disambiguation: 雅各的儿子约瑟，埃及的统治者；不是马利亚的丈夫约瑟，也不是亚利马太的约瑟、巴拿巴，和《洞悉圣经》编号的其他约瑟。
+  summary: 雅各和拉结的第一个儿子。十七岁的时候，同父异母的兄弟把他卖为奴隶。在埃及，他抵挡诱惑，坐过牢，法老立他为第二统治者。这样他救了全家免于饥荒。
+  reason: 《洞悉圣经》“约瑟”第1条，第2、5、8、11、17和40段。研究3：他生于公元前1767年，公元前1750年被卖，死于公元前1657年。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: gayo-de-derbe
 name: Gayo de Derbe
 names:
 - name: Gayo
+  zh:
+    name: '该犹'
 perspicacia: 1200001592#2
 date:
   from: 56
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: primavera de 56 e.c.
+  zh:
+    text: '公元56年春天'
 disambiguation: El Gayo de Derbe de Hch 20:4. Perspicacia ve posible que sea el macedonio del motín de Éfeso; no es el de
   Corinto, y nada muestra que sea el de 3 Juan.
 distinct_from:
@@ -30,9 +34,15 @@ links:
 - title: 'Perspicacia: «Gayo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gayo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“该犹”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%AF%A5%E7%8A%B9/'
 - title: Hechos 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/20/
   type: bible
+  zh:
+    title: '使徒行传 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/20/'
 relations:
 - type: lived_in
   place: derbe
@@ -43,6 +53,8 @@ relations:
   reason: Hch 20:4 lo llama Gayo de Derbe; Perspicacia cree que allí vivía, aunque quizá fuera macedonio de origen.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒20:4称他为特庇人该犹；《洞悉圣经》认为他住在那里，不过他可能是马其顿人。'
 - type: accompanies
   person: pablo
   date:
@@ -53,6 +65,8 @@ relations:
     type: anchored
     chronology: tnm
     text: primavera de 56 e.c.
+    zh:
+      text: '公元56年春天'
   inferred: false
   sources:
   - hch-20
@@ -62,6 +76,8 @@ relations:
     26).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他从希腊和保罗同行，在特罗亚等他（徒20:4、5）。这是56年春天的旅程（研究3，第26段）。'
 - type: same_as
   person: gayo-de-macedonia
   certainty: possible
@@ -73,10 +89,21 @@ relations:
     que vivía en Derbe.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“该犹”第2条认为可能，因为记载也提到亚里达古；如果真是同一个人，他就是住在特庇的马其顿人。'
 history:
 - date: '2026-10-14'
   change: Decía que no es el Gayo de 3 Juan. Perspicacia «Juan, Cartas de» y «Toda Escritura», libro 64, párr. 1, solo dicen
     que no se sabe quién era y que nada lo muestra.
+  zh:
+    change: '原来写他不是约翰三书的该犹。《洞悉圣经》“约翰书信”和《圣经全部是受上帝感示的，都是有益的》第64卷第1段只说不知道他是谁，也没有任何证据表明他就是那个人。'
   source: si-3-juan
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '特庇人该犹'
+  disambiguation: '徒20:4的特庇人该犹。《洞悉圣经》认为他可能是以弗所骚乱中的马其顿人该犹；他不是哥林多的该犹，也没有证据表明他是约翰三书的该犹。'
+  summary: '特庇的基督徒，七人之一，他们从希腊经马其顿和保罗一起回来，先到特罗亚等他。'
+  reason: '《洞悉圣经》“该犹”第2条；徒20:4、5。保罗在56年逾越节后离开腓立比（研究3，第26段）。'
+  checked_on: '2026-11-25'
+  status: pending

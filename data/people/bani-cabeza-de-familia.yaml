@@ -3,7 +3,11 @@ id: bani-cabeza-de-familia
 name: Baní
 names:
 - name: Baní
+  zh:
+    name: 巴尼
 - name: Binuí
+  zh:
+    name: 宾内
 perspicacia: 1200000553#4
 summary: Cabeza de una familia de la que más de 600 personas volvieron con Zorobabel; otros 160 varones de su casa subieron
   con Esdras guiados por Selomit. La lista de Nehemías lo llama Binuí.
@@ -18,6 +22,9 @@ links:
 - title: 'Perspicacia: «Baní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ban%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%B0%BC/
 relations:
 - type: same_as
   person: bani-descendiente-de-perez
@@ -29,11 +36,15 @@ relations:
   reason: Perspicacia «Baní», núm. 3, ve posible que aquel cabeza de familia sea este de Esd 2:10.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“巴尼”第3条认为那位家族首领可能是拉2:10的这位。
 history:
 - date: '2026-10-15'
   change: El resumen añade a los 160 varones de su casa que subieron con Esdras; la nota de Esd 8:10 en la TNM de 1987
     remite a Esd 2:10.
   source: tnm-1987-esdras-8
+  zh:
+    change: 摘要补充了跟以斯拉上去的他家160个男丁；1987年版新世界译本拉8:10的注释指向拉2:10。
 checked_on: '2026-10-15'
 status: verified
 distinct_from:
@@ -52,3 +63,11 @@ distinct_from:
 - bani-hijo-de-hasabias
 disambiguation: 'Baní núm. 4 de Perspicacia, Binuí en Nehemías: cabeza de la familia de Esd 2:10 y 8:10. Perspicacia ve
   posible que sea el Baní descendiente de Pérez.'
+
+zh:
+  disambiguation: 《洞悉圣经》第4条巴尼，尼希米书中叫宾内：拉2:10和8:10的家族首领。《洞悉圣经》认为他可能是法勒斯的后代巴尼。
+  name: 巴尼
+  reason: 《洞悉圣经》“巴尼”第4条；拉2:10；拉8:10及1987年版新世界译本的注释。
+  summary: 一个家族的首领，600多人跟所罗巴伯归回；他家另外160个男丁在示罗密带领下跟以斯拉上去。尼希米的名单称他为宾内。
+  checked_on: '2026-11-27'
+  status: pending

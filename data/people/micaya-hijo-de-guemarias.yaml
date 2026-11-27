@@ -3,6 +3,8 @@ id: micaya-hijo-de-guemarias
 name: Micaya
 names:
 - name: Micaya
+  zh:
+    name: 米迦雅
 perspicacia: 1200003034#5
 disambiguation: El nieto de Safán que oyó leer el rollo de Baruc; no Micaya hijo de Imlá, el profeta de los días de Acab,
   ni el padre de Acbor, ni la reina madre Maacá.
@@ -23,9 +25,15 @@ links:
 - title: 'Perspicacia: «Micaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Micaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米该雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%AF%A5%E9%9B%85/
 - title: Jeremías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/36/
   type: bible
+  zh:
+    title: 耶利米书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/36/
 relations:
 - type: kin
   person: guemarias-hijo-de-safan
@@ -37,5 +45,15 @@ relations:
   reason: Jer 36:11 lo llama Micaya, hijo de Guemarías, hijo de Safán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶36:11称他为米迦雅，是基玛利雅的儿子、沙番的儿子。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 听见人宣读巴录书卷的沙番的孙子；不是亚哈时代先知、音拉的儿子米迦雅，不是押博的父亲，也不是太后玛迦。
+  name: 米迦雅
+  reason: 《洞悉圣经》“米迦雅”第5条；耶36:11-13。
+  summary: 基玛利雅的儿子、沙番的孙子。他在父亲的屋里听见人宣读耶利米的书卷，就下去告诉聚集在约雅敬王宫里的王公们。
+  checked_on: '2026-11-27'
+  status: pending

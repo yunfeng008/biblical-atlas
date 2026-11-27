@@ -16,17 +16,18 @@ Lo usan validate.py (las parejas y las direcciones), build.py (site/data.en.json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import bible_coverage  # noqa: E402
 
 # Los idiomas que se añaden al español. El código es la clave del bloque.
-LANGUAGES = ("en",)
+LANGUAGES = ("en", "zh")
 
 # Claves cuyo valor es texto para quien lee o revisa: necesitan pareja en cada idioma.
 TEXT_KEYS = {"name", "title", "summary", "reason", "note", "text", "change", "disambiguation", "coord_note",
              "not_claimed", "unknown", "caption", "inverse_caption", "group", "words", "kept_at", "explanation",
-             "weather", "harvest", "equivalent", "options", "answer", "search", "work"}
+             "weather", "harvest", "equivalent", "options", "answer", "search", "work", "book"}
 # En un libro, además: su nombre, su abreviatura y su slug en ese idioma, y quién y dónde lo escribió.
 BOOK_KEYS = {"name", "abbr", "slug", "writer", "place"}
 # Lo que solo lleva el `en` del primer nivel de una ficha, de un libro o de una fuente.
@@ -36,11 +37,36 @@ DATE_KEYS = {"date", "object_date", "covers"}
 # Una fecha escrita que es solo años, «c.» y guiones con su era se escribe sola en el otro idioma.
 SIMPLE_DATE = re.compile(r"^[\dc.\s\-–]*\d[\dc.\s\-–]*\s(a\.e\.c\.|e\.c\.)$")
 ERAS = {"en": {"a.e.c.": "B.C.E.", "e.c.": "C.E."}}
+# En chino la era va delante del año y «c.» es «约»: «c. 50 e.c.» → «约公元50年».
+_FECHA_ZH = re.compile(r"^(?:(c\.)\s*)?(\d+)(?:\s*([-–])\s*(?:(c\.)\s*)?(\d+))?\s*(a\.e\.c\.|e\.c\.)$")
+
+
+def fecha_zh(t):
+    """«c. 50 e.c.» → «约公元50年»; «50 a.e.c.» → «公元前50年»; «33-c. 61 e.c.» → «公元33年–约公元61年»."""
+    m = _FECHA_ZH.match(t)
+    if not m:
+        return None
+    c1, y1, raya, c2, y2, era = m.groups()
+    era_zh = "公元前" if era == "a.e.c." else "公元"
+
+    def parte(c, y):
+        return f"{'约' if c else ''}{era_zh}{y}年"
+
+    if y2:
+        if c2 is None:
+            return f"{'约' if c1 else ''}{era_zh}{y1}{raya}{y2}年"
+        return f"{parte(c1, y1)}–{parte(c2, y2)}"
+    return parte(c1, y1)
+
 
 # Un capítulo de la Biblia de estudio en jw.org en el otro idioma: `slug` es el del bloque `en` del libro.
-CHAPTER_URL = {"en": "https://www.jw.org/en/library/bible/study-bible/books/{slug}/{cap}/"}
-NWT_WORK = {"en": "New World Translation of the Holy Scriptures (Study Edition)"}
-LANGUAGE_URL = {"en": ("https://www.jw.org/en/", "https://wol.jw.org/en/")}
+# En chino el capítulo va por el nombre del libro: «使徒行传» es el `name` del bloque `zh`.
+CHAPTER_URL = {"en": "https://www.jw.org/en/library/bible/study-bible/books/{slug}/{cap}/",
+               "zh": "https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/{name}/{cap}/"}
+NWT_WORK = {"en": "New World Translation of the Holy Scriptures (Study Edition)",
+            "zh": "《圣经·新世界译本》（学习版）"}
+LANGUAGE_URL = {"en": ("https://www.jw.org/en/", "https://wol.jw.org/en/"),
+                "zh": ("https://www.jw.org/cmn-hans/", "https://wol.jw.org/cmn-Hans/")}
 
 
 def is_text(v):
@@ -52,6 +78,8 @@ def written_date(text, lang):
     if not isinstance(text, str) or not SIMPLE_DATE.match(text.strip()):
         return None
     t = text.strip()
+    if lang == "zh":
+        return fecha_zh(t)
     for es, other in ERAS[lang].items():
         if t.endswith(" " + es):
             return t[: -len(es)] + other
@@ -179,7 +207,8 @@ def chapter_source(slug, cap, books, lang):
     if not other.get("slug") or not other.get("name"):
         return None
     return {"title": f"{other['name']} {cap}", "work": NWT_WORK[lang],
-            "url": CHAPTER_URL[lang].format(slug=other["slug"], cap=cap)}
+            "url": CHAPTER_URL[lang].format(slug=other["slug"], cap=cap,
+                                            name=quote(str(other["name"]), safe=""))}
 
 
 def source_in(src, books, lang):

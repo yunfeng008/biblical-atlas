@@ -3,8 +3,13 @@ id: benjamin-hijo-de-jacob
 name: Benjamín
 names:
 - name: Benjamín
+  zh:
+    name: 便雅悯
 - name: Ben-oní
   note: Nombre que le dio Raquel antes de morir; Jacob lo cambió (Gé 35:18).
+  zh:
+    name: 便俄尼
+    note: 拉结临死前给他起的名字；雅各给他改了名字（创35:18）。
 disambiguation: Benjamín hijo de Jacob; no la tribu ni los otros benjamitas del mismo nombre.
 summary: Duodécimo hijo de Jacob y hermano de padre y madre de José; al parecer, el único nacido en Canaán. Raquel murió
   en el parto. Jacob lo quería mucho y le costó dejarlo ir a Egipto.
@@ -26,9 +31,15 @@ links:
 - title: 'Perspicacia: «Benjamín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Benjam%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“便雅悯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BE%BF%E9%9B%85%E6%82%AF/
 - title: Génesis 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/35/
   type: bible
+  zh:
+    title: 创世记 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/35/
 relations:
 - type: kin
   person: jacob
@@ -44,6 +55,8 @@ relations:
   reason: 'Perspicacia «Benjamín», párr. 2: Raquel lo dio a luz camino de Belén y murió en el parto (Gé 35:16-19).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“便雅悯”第2段：拉结在去伯利恒的路上生下他，死于生产（创35:16—19）。
 - type: kin
   person: raquel
   word: mother
@@ -56,6 +69,8 @@ relations:
   reason: 'Perspicacia «Benjamín», párr. 2: Raquel lo dio a luz camino de Belén y murió en el parto (Gé 35:16-19).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“便雅悯”第2段：拉结在去伯利恒的路上生下他，死于生产（创35:16—19）。
 - type: kin
   person: jose-hijo-de-jacob
   word: brother
@@ -67,6 +82,8 @@ relations:
   reason: Gé 42:4 lo llama hermano de José, y Gé 43:29, hijo de la misma madre.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创42:4称他为约瑟的兄弟，创43:29说他是同一个母亲的儿子。
 - type: lived_in
   place: egipto
   inferred: false
@@ -75,6 +92,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: entra en Egipto con la casa de Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他和雅各家一起进入埃及。
 - type: lived_in
   place: gosen
   inferred: false
@@ -85,6 +104,8 @@ relations:
     con su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创47:4—6、11：法老让约瑟的兄弟们住在歌珊，就是兰塞地，约瑟把他们和父亲一起安置在那里。
 - type: born_in
   place: canaan
   inferred: false
@@ -95,6 +116,8 @@ relations:
     hijos de Jacob nacido en Canaán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创35:6、16—19：他在从伯特利出发的路上出生，那时已经在迦南，往以法他去。《洞悉圣经》“便雅悯”第1条：他是雅各的儿子中唯一生在迦南的。
 - type: died_in
   place: egipto
   inferred: false
@@ -103,6 +126,8 @@ relations:
   reason: 'Éx 1:1, 6: llegó a Egipto con Jacob y allí murió, como sus hermanos y toda aquella generación.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出1:1、6：他和雅各一起来到埃及，在那里去世，和他的兄弟们和那一代人一样。
 perspicacia: 1200000640#1
 checked_on: '2026-10-14'
 status: verified
@@ -110,3 +135,11 @@ distinct_from:
 - benjamin-hijo-de-bilhan
 - benjamin-descendiente-de-harim
 - benjamin-companero-de-hasub
+
+zh:
+  disambiguation: 雅各的儿子便雅悯；不是便雅悯支派，也不是其他同名的便雅悯人。
+  name: 便雅悯
+  reason: 《洞悉圣经》“便雅悯”第1条第2、3段；创35:16—19和43:1—15。
+  summary: 雅各的第十二个儿子，约瑟同父同母的兄弟；看来是唯一生在迦南的。拉结死于生产。雅各非常疼爱他，舍不得让他去埃及。
+  checked_on: '2026-11-27'
+  status: pending

@@ -16,16 +16,22 @@ date:
 recipients:
   text: 'Sin saludo ni despedida, más tratado que carta: va a todo el conjunto de los cristianos, según La Atalaya de 2008
     y «Toda Escritura». Perspicacia ve muy probable una o más congregaciones, quizá en circular.'
+  zh:
+    text: '没有问候也没有结语，更像论述而不像书信：按2008年的《守望台》和《圣经全部是受上帝感示的，都是有益的》，写给全体基督徒。《洞悉圣经》认为很可能写给一个或多个会众，也许是传阅的信。'
 context_origin:
   summary: Juan, ya muy anciano, escribe hacia 98 desde Éfeso o cerca, más de treinta años después de las demás
     cartas inspiradas.
   sources:
   - it-juan-cartas
+  zh:
+    summary: '约翰年纪已经很大，约在98年从以弗所或附近写信，这时距其他受感示的书信写成已三十多年。'
 context_destination:
   summary: Habían salido anticristos que negaban que Jesús vino en la carne. Juan fortalece la fe y habla del pecado
     y del amor.
   sources:
   - it-juan-cartas
+  zh:
+    summary: '出现了否认耶稣以肉身降临的敌基督者。约翰坚固人的信心，谈到罪和爱。'
 reason: La Tabla da «Éfeso o cerca» y c. 98; Perspicacia «Juan, Cartas de» (párr. 3 a 7 y 9) describe el contexto.
 note: '«Éfeso o cerca»: la ubicamos en Éfeso.'
 sources:
@@ -45,13 +51,27 @@ links:
 - title: 'Perspicacia: «Juan, Cartas de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Juan-Cartas-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约翰一书、二书、三书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%BF%B0%E4%B8%80%E4%B9%A6%E4%BA%8C%E4%B9%A6%E4%B8%89%E4%B9%A6/'
 - title: 1 Juan 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-juan/2/
   type: bible
+  zh:
+    title: '约翰一书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E4%B8%80%E4%B9%A6/2/'
 history:
 - date: '2026-10-14'
   change: Decía «al parecer» una circular. La Atalaya de 2008, la publicación más reciente, y «Toda Escritura», libro 62,
     párr. 5, la dirigen a todos los cristianos; Perspicacia «Juan, Cartas de» queda como matiz.
   source: w08-cartas-de-juan-y-judas
+  zh:
+    change: '先前说“看来”是传阅的信。2008年的《守望台》是最新的出版物，《圣经全部是受上帝感示的，都是有益的》第62卷第5段把这封信寄给全体基督徒；《洞悉圣经》“约翰一书、二书、三书”作为补充看法保留。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  book: '约翰一书'
+  reason: '圣经卷目给出“以弗所或附近”和约98年；《洞悉圣经》“约翰一书、二书、三书”（第3至7段和第9段）描述了背景。'
+  note: '“以弗所或附近”：我们定在以弗所。'
+  checked_on: '2026-11-25'
+  status: pending

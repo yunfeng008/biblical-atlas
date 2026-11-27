@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 58-59 e.c. (sale c. 58; invierno en Malta; llega c. 59)
+  zh:
+    text: '约公元58–59年（约58年出发；在米利大过冬；约59年到达）'
 companions:
 - lucas
 - aristarco
@@ -30,6 +32,8 @@ history:
   change: 'Las paradas que heredaban c. 58-59 se acotan: 58 camino de Creta, otoño de 58 tras el ayuno, y primavera de 59
     en Italia (estudio 3, párr. 27; Perspicacia «Italia»).'
   source: si-3
+  zh:
+    change: '继承约公元58–59年的各站收紧为：58年在去革哩底途中，58年秋天在禁食之后，59年春天在意大利（研究3，第27段；《洞悉圣经》“意大利”）。'
 checked_on: '2026-09-29'
 status: verified
 stops:
@@ -44,6 +48,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 58
+    zh:
+      text: '约公元58年'
   note: Embarcan en un barco de Adramitio.
   reason: Hechos 27:1, 2 no nombra el puerto de salida, pero Pablo estaba preso en Cesarea (Hch 25:1-12) y el estudio 3 (párr.
     27) sitúa allí la partida hacia Roma en 58.
@@ -53,6 +59,9 @@ stops:
   - hch-25
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '他们登上一艘亚大米田的船。'
+    reason: '使徒行传27:1、2没有写明出发的港口，但保罗当时囚在该撒利亚（徒25:1-12），研究3（第27段）把去罗马的出发定在那里，58年。'
 - order: 2
   place: sidon
   reference: Hch 27:3
@@ -71,6 +80,8 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒27:3：去意大利途中的停靠。他们58年从该撒利亚起航，在米利大过冬（研究3，第27段）。'
 - order: 3
   place: mira
   reference: Hch 27:5, 6
@@ -89,6 +100,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '吕家的每拉；换乘一艘亚历山大的船。'
+    reason: '徒27:5、6：去意大利途中的停靠。他们58年从该撒利亚起航，在米利大过冬（研究3，第27段）。'
 - order: 4
   place: cnido
   reference: Hch 27:7
@@ -107,6 +121,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '他们艰难地从革尼土前经过。'
+    reason: '徒27:7：去意大利途中的停靠。他们58年从该撒利亚起航，在米利大过冬（研究3，第27段）。'
 - order: 5
   place: salmone
   reference: Hch 27:7
@@ -125,6 +142,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '革哩底的海角。'
+    reason: '徒27:7：去意大利途中的停靠。他们58年从该撒利亚起航，在米利大过冬（研究3，第27段）。'
 - order: 6
   place: bellos-puertos
   reference: Hch 27:8-12
@@ -136,6 +156,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 58
+    zh:
+      text: '58年秋天'
   note: Cerca de Lasea.
   reason: 'Hch 27:8-12: pasado el ayuno de Expiación, a fines de septiembre o en octubre (nota de Hch 27:9). Zarpan de Cesarea
     en 58 y pasan el invierno en Malta (estudio 3, párr. 27).'
@@ -145,6 +167,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '靠近拉西亚。'
+    reason: '徒27:8-12：赎罪日的禁食已过，在九月底或十月（徒27:9的注释）。他们58年从该撒利亚起航，在米利大过冬（研究3，第27段）。'
 - order: 7
   place: cauda
   reference: Hch 27:16
@@ -156,6 +181,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 58
+    zh:
+      text: '58年秋天'
   note: Pasan al abrigo de la isla durante la tormenta.
   reason: 'Hch 27:16: pasado el ayuno de Expiación, a fines de septiembre o en octubre (nota de Hch 27:9). Zarpan de Cesarea
     en 58 y pasan el invierno en Malta (estudio 3, párr. 27).'
@@ -165,6 +192,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '暴风雨期间，他们躲到岛的背风处。'
+    reason: '徒27:16：赎罪日的禁食已过，在九月底或十月（徒27:9的注释）。他们58年从该撒利亚起航，在米利大过冬（研究3，第27段）。'
 - order: 8
   place: malta
   reference: Hch 28:1-11
@@ -176,6 +206,8 @@ stops:
     type: anchored
     chronology: tnm
     text: invierno de 58-59
+    zh:
+      text: '58–59年冬天'
   note: Naufragio; tres meses.
   reason: 'Hch 28:1-11 nombra Malta en el recorrido. El estudio 3 da la fecha: invierno de 58-59.'
   sources:
@@ -183,6 +215,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '海难；三个月。'
+    reason: '徒28:1-11在行程中提到米利大。研究3给出日期：58–59年冬天。'
 - order: 9
   place: siracusa
   reference: Hch 28:12
@@ -194,6 +229,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 59
+    zh:
+      text: '59年春天'
   note: null
   reason: 'Hch 28:12: tras el invierno en Malta. Perspicacia «Italia» pone la llegada a Regio probablemente en la primavera
     de 59.'
@@ -202,6 +239,8 @@ stops:
   - it-italia
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒28:12：在米利大过冬之后。《洞悉圣经》“意大利”把到达利基翁大概定在59年春天。'
 - order: 10
   place: regio
   reference: Hch 28:13
@@ -213,6 +252,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 59
+    zh:
+      text: '59年春天'
   note: null
   reason: 'Hch 28:13: tras el invierno en Malta. Perspicacia «Italia» pone la llegada a Regio probablemente en la primavera
     de 59.'
@@ -221,6 +262,8 @@ stops:
   - it-italia
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒28:13：在米利大过冬之后。《洞悉圣经》“意大利”把到达利基翁大概定在59年春天。'
 - order: 11
   place: puteoli
   reference: Hch 28:13, 14
@@ -232,6 +275,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 59
+    zh:
+      text: '59年春天'
   note: null
   reason: 'Hch 28:13, 14: tras el invierno en Malta. Perspicacia «Italia» pone la llegada a Regio probablemente en la primavera
     de 59.'
@@ -240,6 +285,8 @@ stops:
   - it-italia
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒28:13、14：在米利大过冬之后。《洞悉圣经》“意大利”把到达利基翁大概定在59年春天。'
 - order: 12
   place: plaza-del-mercado-de-apio
   reference: Hch 28:15
@@ -251,6 +298,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 59
+    zh:
+      text: '59年春天'
   note: null
   reason: 'Hch 28:15: tras el invierno en Malta. Perspicacia «Italia» pone la llegada a Regio probablemente en la primavera
     de 59.'
@@ -259,6 +308,8 @@ stops:
   - it-italia
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒28:15：在米利大过冬之后。《洞悉圣经》“意大利”把到达利基翁大概定在59年春天。'
 - order: 13
   place: tres-tabernas
   reference: Hch 28:15
@@ -270,6 +321,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 59
+    zh:
+      text: '59年春天'
   note: null
   reason: 'Hch 28:15: tras el invierno en Malta. Perspicacia «Italia» pone la llegada a Regio probablemente en la primavera
     de 59.'
@@ -278,6 +331,8 @@ stops:
   - it-italia
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒28:15：在米利大过冬之后。《洞悉圣经》“意大利”把到达利基翁大概定在59年春天。'
 - order: 14
   place: roma
   reference: Hch 28:16-31
@@ -289,6 +344,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 'c. 59-61: dos años en una casa alquilada'
+    zh:
+      text: '约公元59–61年：在租来的房子里住了两年'
   note: null
   reason: 'Hch 28:16-31 nombra Roma en el recorrido. El estudio 3 da la fecha: c. 59-61: dos años en una casa alquilada.'
   sources:
@@ -296,3 +353,11 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒28:16-31在行程中提到罗马。研究3给出日期：约公元59–61年，在租来的房子里住了两年。'
+zh:
+  name: '去罗马的旅程'
+  summary: '向凯撒上诉后，保罗被押往罗马。他在米利大遭遇海难，在那里过冬，然后到达罗马，在租来的房子里住了两年。'
+  reason: '研究3（第27段）把出发定在58年，到达约59年；《洞悉圣经》“路加”把使徒行传27:1–28:16算在“我们”段落里。'
+  checked_on: '2026-11-25'
+  status: pending

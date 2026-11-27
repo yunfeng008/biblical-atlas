@@ -3,6 +3,8 @@ id: senazar
 name: Senazar
 names:
 - name: Senazar
+  zh:
+    name: 示拿萨
 perspicacia: '1200004010'
 summary: Cuarto hijo de Jeconías que se nombra, nacido en el destierro. Perspicacia ve poco fundada la idea de que fuera Sesbazar.
 reason: Perspicacia «Senazar»; 1Cr 3:17, 18.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Senazar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Senazar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示拿萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%8B%BF%E8%90%A8/
 relations:
 - type: kin
   person: joaquin
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 3:17, 18: uno de los hijos de Jeconías el prisionero.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:17、18：耶哥尼雅囚王的儿子之一。
 - type: born_in
   place: babilonia
   inferred: true
@@ -34,5 +41,14 @@ relations:
   reason: 1Cr 3:17, 18 lo cuenta entre los hijos de Jeconías el prisionero; Perspicacia «Senazar» dice que nació en el destierro.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:17、18把他算在耶哥尼雅囚王的儿子当中；《洞悉圣经》“示拿萨”说他生在被掳之地。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 示拿萨
+  reason: 《洞悉圣经》“示拿萨”；代上3:17、18。
+  summary: 耶哥尼雅被点名的第四个儿子，生在被掳之地。《洞悉圣经》认为他就是设巴萨的说法没有多少根据。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: reino-de-saba
 name: Saba
 names:
 - name: Saba
+  zh:
+    name: '示巴'
 - name: Seba
   note: Otra lectura que da la nota de Sl 72:10; Perspicacia titula así el artículo del reino.
+  zh:
+    name: '西巴'
+    note: '诗72:10脚注给出的另一种读法；《洞悉圣经》以此作为该王国条目的标题。'
 type: kingdom
 lat: null
 lon: null
@@ -29,6 +34,10 @@ candidates:
     de Saná. Radio nuestro.'
   coord_source: openbible:a81ab85
   coord_url: https://www.openbible.info/geo/ancient/a81ab85/sheba-1
+  zh:
+    name: '阿拉伯西南部的示巴王国'
+    reason: '《洞悉圣经》“示巴”，第6条：诗72:10、15中盛产黄金和乳香的王国几乎可以肯定位于阿拉伯西南部。'
+    note: '中心：OpenBible给示巴的点，在今也门；《洞悉圣经》将其首都马里卜置于萨那以东约100公里处。半径是我们定的。'
 summary: Reino próspero del suroeste de Arabia, conocido por su oro, sus perfumes y su incienso. Su reina visitó a Salomón
   en Jerusalén, y Sl 72:10, 15 pone a sus reyes entre los que llevarán regalos al rey.
 reason: Perspicacia «Seba», núm. 6, que cita Sl 72:10, 15. No es la Saba de los viajeros del libro de Job, que Perspicacia
@@ -48,12 +57,26 @@ links:
 - title: 'Perspicacia: «Seba»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seba/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“示巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%B7%B4/'
 - title: Salmo 72 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/72/
   type: bible
+  zh:
+    title: '诗篇 72（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/72/'
 history:
 - date: '2026-09-30'
   change: Se añade la visita de su reina a Salomón, que Perspicacia «Seba», núm. 6, pone en este reino del suroeste de Arabia.
   source: 1-reyes-10
+  zh:
+    change: '补上女王拜访所罗门的事，《洞悉圣经》“西巴”第6条把这次拜访归于阿拉伯西南部的这个王国。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '示巴'
+  summary: '阿拉伯西南部繁荣的王国，以黄金、香料和乳香闻名。女王曾到耶路撒冷拜访所罗门，诗72:10、15把它的君王列在要向君王进贡的人当中。'
+  reason: '《洞悉圣经》“示巴”，第6条，引用诗72:10、15。这不是《约伯记》中旅行者所到的示巴，《洞悉圣经》“示巴人”第1条不知道他们来自哪个示巴。'
+  checked_on: '2026-11-27'
+  status: pending

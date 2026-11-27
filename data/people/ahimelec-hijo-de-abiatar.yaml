@@ -3,6 +3,8 @@ id: ahimelec-hijo-de-abiatar
 name: Ahimélec
 names:
 - name: Ahimélec
+  zh:
+    name: 亚希米勒
 perspicacia: 1200000158#2
 disambiguation: El sacerdote hijo de Abiatar y nieto del Ahimélec de Nob; no su abuelo, el sumo sacerdote al que mató Doeg,
   ni Ahimélec el hitita.
@@ -22,9 +24,15 @@ links:
 - title: 'Perspicacia: «Ahimélec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahim%C3%A9lec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希米勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E7%B1%B3%E5%8B%92/
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: 撒母耳记下 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/
 relations:
 - type: kin
   person: abiatar
@@ -38,6 +46,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下8:17：亚希米勒是亚比亚他的儿子。
 - type: kin
   person: ahimelec-hijo-de-ahitub
   word: grandfather
@@ -47,6 +57,8 @@ relations:
   reason: 'Perspicacia «Ahimélec», núm. 2: nieto del sumo sacerdote que mató Doeg. 2Sa 8:17 solo da el padre, Abiatar.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚希米勒”第2条：他是多益所杀的大祭司的孙子。撒下8:17只给出父亲亚比亚他。
 - type: holds_office
   office: priest
   sources:
@@ -58,6 +70,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下8:17：撒督和亚希米勒是大卫的祭司。
 - type: kin
   person: itamar
   word: ancestor
@@ -68,5 +82,15 @@ relations:
   reason: 1Cr 24:3 dice que Ahimélec era de los hijos de Itamar.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:3说亚希米勒属以他玛的子孙。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 祭司亚希米勒，亚比亚他的儿子、多益所杀的大祭司的孙子；不是他的祖父、挪伯的大祭司，也不是和大卫在一起的赫人亚希米勒。
+  name: 亚希米勒
+  reason: 《洞悉圣经》“亚希米勒”第2条和“撒督”第1条；撒下8:17；代上18:16；24:3、6。
+  summary: 大卫时代的祭司，亚比亚他的儿子，沿用了祖父的名字。他和撒督一起服侍大卫，大卫在位末期和他们一起安排了祭司的班次。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: janai-hijo-de-jose
 name: Janaí
 names:
 - name: Janaí
+  zh:
+    name: '雅拿'
 perspicacia: '1200002320'
 disambiguation: Janaí hijo de José, antepasado de Jesús (Lu 3:24); no el gadita Janai que vivió en Basán.
 summary: Antepasado de María, madre de Jesús, cinco generaciones antes que ella según Perspicacia. Lucas lo pone entre José
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Janaí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jana%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%8B%BF/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: jose-hijo-de-matatias
@@ -28,7 +36,16 @@ relations:
   reason: 'Lu 3:24: Janaí, hijo de José.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:24：雅拿是约瑟的儿子。'
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - janai
+zh:
+  name: '雅拿'
+  disambiguation: '约瑟的儿子雅拿，耶稣的先祖（路3:24）；不是住在巴珊的迦得人雅乃。'
+  summary: '马利亚（耶稣的母亲）的先祖，按《洞悉圣经》比马利亚早五代。路加把他放在约瑟和麦基之间。'
+  reason: '《洞悉圣经》“雅拿”；路3:24。'
+  checked_on: '2026-11-25'
+  status: pending

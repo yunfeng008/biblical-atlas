@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1037-998 a.e.c., en el reinado de Salomón
+  zh:
+    text: '公元前1037–998年，所罗门在位期间'
 narrative_order:
   series: salomon
   order: 2
@@ -42,6 +44,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1037-998 a.e.c., en el reinado de Salomón
+    zh:
+      text: '公元前1037–998年，所罗门在位期间'
   note: Salida, deducida. El texto no nombra de dónde sale, pero lo deja antes en Jerusalén, en el templo terminado.
   reason: 2Cr 8:12-16 lo pone ofreciendo sacrificios y ordenando el servicio del templo, y 8:17 dice que entonces fue a los
     puertos. Fecha del suceso flota-de-salomon-a-ofir.
@@ -51,6 +55,9 @@ stops:
   - tnm-b7
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '推断的出发点。经文没有说他从哪里出发，但之前说他在耶路撒冷，在建好的圣殿里。'
+    reason: '代下8:12-16说他在圣殿里献祭、安排圣殿的事奉，8:17说他随后去了港口。“所罗门的船队去俄斐”事件的日期。'
 - order: 2
   place: ezion-gueber
   reference: 1Re 9:26; 2Cr 8:17
@@ -62,6 +69,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1037-998 a.e.c., en el reinado de Salomón
+    zh:
+      text: '公元前1037–998年，所罗门在位期间'
   note: 'Allí construye la flota. Salomón no navega: sus siervos y los marineros de Hiram van a Ofir.'
   reason: 1Re 9:26 y 2Cr 8:17 nombran Ezión-Guéber, junto a Elot. Fecha del suceso flota-de-salomon-a-ofir.
   sources:
@@ -71,6 +80,9 @@ stops:
   - tnm-b7
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在那里造船。所罗门自己没有出海：他的仆人和希兰的水手去俄斐。'
+    reason: '王上9:26和代下8:17提到以旬·迦别，靠近以禄。“所罗门的船队去俄斐”事件的日期。'
 - order: 3
   place: elat
   reference: 2Cr 8:17
@@ -82,6 +94,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1037-998 a.e.c., en el reinado de Salomón
+    zh:
+      text: '公元前1037–998年，所罗门在位期间'
   note: Elot, otro nombre que ya recoge la ficha de Elat.
   reason: 2Cr 8:17 nombra Elot tras Ezión-Guéber. Fecha del suceso flota-de-salomon-a-ofir.
   sources:
@@ -89,3 +103,12 @@ stops:
   - tnm-b7
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '以禄，以拉他档案里已经收录的另一个名字。'
+    reason: '代下8:17在以旬·迦别之后提到以禄。“所罗门的船队去俄斐”事件的日期。'
+zh:
+  name: '所罗门去以旬·迦别和以禄'
+  summary: '所罗门下到红海边的以旬·迦别和以禄，那里有他的船队。他的仆人和希兰派来的水手航行到俄斐，给他带回金子。'
+  reason: '代下8:17说所罗门亲自去了这两个港口，8:12-16说他之前在耶路撒冷；王上9:26-28说他在那里造船。“所罗门的船队去俄斐”事件的日期，涵盖他整个在位时期。'
+  checked_on: '2026-11-27'
+  status: pending

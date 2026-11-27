@@ -3,6 +3,8 @@ id: elcana-descendiente-de-core
 name: Elcaná
 names:
 - name: Elcaná
+  zh:
+    name: 以利加拿
 perspicacia: null
 disambiguation: Elcaná de la línea de Coré (1Cr 6:23), quizá el hijo de Coré; no es ninguno de los otros Elcaná que numera
   Perspicacia «Elqaná».
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Elqaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elqan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利加拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E5%8A%A0%E6%8B%BF/
 relations:
 - type: same_as
   person: elcana-hijo-de-core
@@ -34,6 +39,8 @@ relations:
   reason: 'Perspicacia «Elqaná», núm. 1: es posible que el Elcaná de 1Cr 6:23 sea el hijo de Coré.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以利加拿”第1条：代上6:23的以利加拿可能是可拉的儿子。
 - type: kin
   person: core-hijo-de-izhar
   word: ancestor
@@ -43,5 +50,15 @@ relations:
   reason: 1Cr 6:22, 23 lo pone en la línea de Coré; la nota dice que «hijos» puede ser «descendientes».
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:22、23把他列在可拉的后裔中；注释说“儿子”也可以指“后代”。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 可拉后裔的以利加拿（代上6:23），可能就是可拉的儿子；不是《洞悉圣经》“以利加拿”条下编号的其他以利加拿。
+  name: 以利加拿
+  reason: 《洞悉圣经》“以利加拿”第1条；代上6:22、23。
+  summary: 可拉后裔的利未人，历代志上6:23提到他。《洞悉圣经》认为他可能就是可拉的儿子以利加拿。
+  checked_on: '2026-11-27'
+  status: pending

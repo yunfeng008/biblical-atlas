@@ -3,13 +3,24 @@ id: bet-sean
 name: Bet-Seán
 names:
 - name: Bet-Seán
+  zh:
+    name: '伯善'
 - name: Bet-San
   note: Otra forma del nombre; Perspicacia titula su artículo con las dos.
+  zh:
+    name: '伯善'
+    note: '名称的另一种形式；《洞悉圣经》以两个名称作为条目标题。'
 - name: Escitópolis
   note: Nombre que recibió en tiempos de los macabeos, según Perspicacia.
+  zh:
+    name: '西提波利'
+    note: '据《洞悉圣经》，马加比时代获得的名称。'
 - name: Tell el-Husn (Tel Bet Sheʼan)
   modern: true
   note: Sitio de la ciudad según Perspicacia, junto a la actual Beisan (Bet Sheʼan), que hereda su nombre.
+  zh:
+    name: '特尔侯赛因（特尔伯善）'
+    note: '据《洞悉圣经》，该城的地点，靠近继承其名的现今贝桑（贝特谢安）。'
 type: city
 lat: 32.503611
 lon: 35.503056
@@ -32,13 +43,28 @@ links:
 - title: 'Perspicacia: «Bet-seán, Bet-san»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-se%C3%A1n-Bet-san/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯善”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%96%84/'
 - title: Josué 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/17/
   type: bible
+  zh:
+    title: '约书亚记 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/17/'
 history:
 - date: '2026-09-29'
   change: 'Se añade lo que cuenta 1Sa 31:10-12 y Perspicacia «Bet-seán, Bet-san», párr. 6: en tiempos de Saúl la dominaban
     los filisteos, que colgaron allí su cuerpo y el de sus hijos. La primera frase se acorta.'
   source: 1-samuel-31
+  zh:
+    change: '补充撒上31:10-12和《洞悉圣经》“伯善”第6段所记：扫罗时代非利士人统治该城，将他和众子的尸体挂在那里。第一句缩短。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '伯善'
+  summary: '耶斯列谷入口处的设防城。它在以萨迦境内，却归玛拿西，玛拿西因惧怕迦南人的战车而没有赶走他们。到了非利士时期，他们把扫罗和他众子的尸体挂在其城墙上。'
+  reason: '《洞悉圣经》“伯善”第1、5、6段；书17:11、12、16；撒上31:10-12。OpenBible：仅取这些点。'
+  coord_note: '特尔伯善（特尔侯赛因）的点，即《洞悉圣经》给出的地点。'
+  checked_on: '2026-11-25'
+  status: pending

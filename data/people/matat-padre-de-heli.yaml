@@ -3,6 +3,8 @@ id: matat-padre-de-heli
 name: Matat
 names:
 - name: Matat
+  zh:
+    name: '玛特'
 perspicacia: 1200002937#2
 disambiguation: El Matat padre de Helí (Lu 3:24); no el Matat padre de Jorim (Lu 3:29).
 distinct_from:
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Matat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Matat/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“玛答”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E7%AD%94/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: levi-hijo-de-melqui
@@ -30,5 +38,14 @@ relations:
   reason: 'Lu 3:24: Matat, hijo de Leví.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:24：玛特是利未的儿子。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '玛特'
+  disambiguation: '希里的父亲玛特（路3:24）；不是约琳的父亲玛特（路3:29）。'
+  summary: '耶稣的近亲祖先，属马利亚一系。他是希里的父亲，《洞悉圣经》认为他很可能是马利亚的祖父。'
+  reason: '《洞悉圣经》“玛答”第2条；路3:24。'
+  checked_on: '2026-11-25'
+  status: pending

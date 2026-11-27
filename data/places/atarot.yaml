@@ -3,9 +3,14 @@ id: atarot
 name: Atarot
 names:
 - name: Atarot
+  zh:
+    name: '亚他绿'
 - name: Khirbet ʽAttarus
   modern: true
   note: Ruinas donde, según la opinión general que recoge Perspicacia, estuvo la ciudad, unos 13 km al noroeste de Dibón.
+  zh:
+    name: '基尔贝特阿塔鲁斯'
+    note: '根据《洞悉圣经》所载通说，该城所在的遗址，底本西北约13公里。'
 type: city
 lat: 31.5753
 lon: 35.665938
@@ -24,8 +29,20 @@ links:
 - title: 'Perspicacia: «Atarot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atarot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚他绿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A1%94%E7%BD%97/'
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: '民数记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚他绿'
+  summary: '死海以东的一座城，迦得和流便所求，迦得人重建。米沙石碑记载米沙王征服了它。'
+  reason: '《洞悉圣经》“亚他绿”第1条：通常定位于基尔贝特阿塔鲁斯，底本西北约13公里；民32:3、34。OpenBible：仅取这些点。'
+  checked_on: '2026-11-25'
+  status: pending

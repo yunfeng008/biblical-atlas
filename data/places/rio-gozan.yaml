@@ -3,6 +3,8 @@ id: rio-gozan
 name: Río Gozán
 names:
 - name: Río Gozán
+  zh:
+    name: '歌珊河'
 type: river
 lat: null
 lon: null
@@ -27,6 +29,10 @@ candidates:
   coord_source: calculation
   note: 'Extremos aproximados nuestros: un punto al sureste del lago Urmia (36,6 N; 46,6 E) y la desembocadura del Sefid Rud
     en el Caspio (37,43 N; 49,95 E). Franja orientativa.'
+  zh:
+    name: '伊朗西北部的克孜勒乌赞河'
+    reason: '《洞悉圣经》指出，这条河可能是克孜勒乌赞河，发源于乌尔米耶湖东南，注入里海。'
+    note: '我们定的近似两端：乌尔米耶湖东南一点（北纬36.6；东经46.6）和塞菲德鲁德河注入里海处（北纬37.43；东经49.95）。指示性范围。'
 summary: Río junto al que el rey de Asiria asentó a israelitas desterrados del reino del norte, en Habor y en otros lugares.
   Perspicacia apunta al Qezel Ouzan, en el noroeste de Irán; según otra opinión, era un río de Mesopotamia.
 reason: 'Perspicacia «Gozán», párr. 2: el hebreo permite leer «río Gozán» en 2Re 17:6, 18:11 y 1Cr 5:26, y 1Cr 5:26 no deja
@@ -40,15 +46,31 @@ links:
 - title: 'Perspicacia: «Gozán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Goz%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“歌散”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E6%95%A3/'
 - title: 2 Reyes 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/17/
   type: bible
+  zh:
+    title: '列王纪下 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/17/'
 history:
 - date: '2026-10-15'
   change: 'Se separa de la tierra de Gozán: Perspicacia «Gozán» dice que el nombre designaba un lugar y un río, y los destierros
     de 2Re 17:6, 18:11 y 1Cr 5:26 van al río.'
   source: it-gozan
+  zh:
+    change: '与歌珊地分开：《洞悉圣经》“歌珊”说，这个名字既指一个地方，也指一条河，王下17:6、18:11和代上5:26的流放是指向那条河。'
 checked_on: '2026-10-15'
 status: verified
 not_claimed:
 - 'Dónde corría el río Gozán: Perspicacia menciona el Qezel Ouzan, en el noroeste de Irán, y otra opinión que lo pone en Mesopotamia.'
+zh:
+  name: '歌珊河'
+  summary: '亚述王把北国被掳的以色列人安置在哈博和其他地方附近的河。《洞悉圣经》认为是指伊朗西北部的克孜勒乌赞河；另一种看法认为它是美索不达米亚的一条河。'
+  reason: '《洞悉圣经》“歌珊”，第2段：希伯来语允许在王下17:6、18:11和代上5:26读作“歌珊河”，而代上5:26不允许读作“哈博，歌珊的河”。这与歌珊地是不同的地方。'
+  not_claimed:
+  - '歌珊河在哪里：《洞悉圣经》提到伊朗西北部的克孜勒乌赞河，另有一种观点认为它在美索不达米亚。'
+  checked_on: '2026-11-27'
+  status: pending

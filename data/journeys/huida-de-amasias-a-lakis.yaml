@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 829 a.e.c.
+  zh:
+    text: '公元前829年'
 companions: []
 summary: Cuando en Jerusalén traman una conspiración contra él, Amasías escapa a Lakís. Van tras él y lo matan allí; traen
   su cuerpo a caballo y lo entierran en la Ciudad de David.
@@ -39,6 +41,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 829 a.e.c.
+    zh:
+      text: '公元前829年'
   note: 'Salida: la conspiración se trama en la ciudad.'
   reason: '2Re 14:19: conspiran contra él en Jerusalén. Suceso conspiradores-matan-a-amasias-en-lakis.'
   sources:
@@ -46,6 +50,9 @@ stops:
   - 2-cronicas-25
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发地：阴谋在城里策划。'
+    reason: '王下14:19：他们在耶路撒冷密谋反对他。事件见“密谋者在拉吉杀死亚玛谢”。'
 - order: 2
   place: lakis
   reference: 2Re 14:19; 2Cr 25:27
@@ -57,6 +64,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 829 a.e.c.
+    zh:
+      text: '公元前829年'
   note: Lo matan allí los hombres enviados tras él.
   reason: '2Re 14:19: huye a Lakís y allí lo matan. Mismo suceso ancla.'
   sources:
@@ -65,6 +74,9 @@ stops:
   - it-amasias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '派去追他的人在那里杀了他。'
+    reason: '王下14:19：他逃往拉吉，在那里被杀。同一锚点事件。'
 - order: 3
   place: jerusalen
   reference: 2Re 14:20; 2Cr 25:28
@@ -76,6 +88,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 829 a.e.c.
+    zh:
+      text: '公元前829年'
   note: Vuelve muerto, llevado a caballo.
   reason: '2Re 14:20: lo traen a caballo y lo entierran en Jerusalén. Mismo suceso ancla.'
   sources:
@@ -83,3 +97,12 @@ stops:
   - 2-cronicas-25
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他死了，被马驮回来。'
+    reason: '王下14:20：他们把他用马驮回来，葬在耶路撒冷。同一锚点事件。'
+zh:
+  name: '亚玛谢逃往拉吉'
+  summary: '有人在耶路撒冷密谋反对他，亚玛谢逃往拉吉。有人追到那里杀了他；他们把他的尸体用马驮回来，葬在大卫城。'
+  reason: '王下14:19、20和代下25:27、28给出出发地、拉吉和返回。日期见“密谋者在拉吉杀死亚玛谢”事件。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: on-hijo-de-pelez
 name: 'On'
 names:
 - name: 'On'
+  zh:
+    name: 安
 perspicacia: '1200003325'
 disambiguation: El rubenita de Nú 16:1; no la ciudad egipcia de On, Heliópolis, que Perspicacia «On» trata en la entrada núm.
   2.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «On»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/On/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“安”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%89/
 - title: Números 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/16/
   type: bible
+  zh:
+    title: 民数记 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/16/
 relations:
 - type: kin
   person: pelez-padre-de-on
@@ -31,6 +39,8 @@ relations:
   reason: 'Nú 16:1: On hijo de Pélez.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民16:1：比勒的儿子安。
 - type: kin
   person: ruben-hijo-de-jacob
   word: ancestor
@@ -41,5 +51,15 @@ relations:
   reason: Nú 16:1 lo cuenta entre los hijos de Rubén; Perspicacia «On» lo llama hombre principal de esa tribu.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民16:1把他算在流便的子孙当中；《洞悉圣经》“安”称他为那个支派的领袖人物。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 民16:1提到的流便人安；不是埃及的安城（太阳城），《洞悉圣经》“安”第2条讲的是那座城。
+  name: 安
+  reason: 《洞悉圣经》“安”第1条；民16:1、2。
+  summary: 流便人中的领袖人物，比勒的儿子。起初他加入可拉反抗摩西和亚伦的叛乱，但记载后来再也没有提到他；也许他无足轻重，或者退出了。
+  checked_on: '2026-11-27'
+  status: pending

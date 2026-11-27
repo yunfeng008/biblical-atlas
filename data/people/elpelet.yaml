@@ -4,8 +4,14 @@ name: Elpélet
 names:
 - name: Elpélet
   note: Así lo llama 1Cr 14:5.
+  zh:
+    name: 以利法勒
+    note: 代上14:5这样称呼他。
 - name: Elifélet
   note: Nombre que le da 1Cr 3:6, según Perspicacia «Elifélet», núm. 2.
+  zh:
+    name: 以利法列
+    note: 按《洞悉圣经》“以利法列”第2条，代上3:6给他的名字。
 perspicacia: 1200001315#2
 disambiguation: Elifélet núm. 2 de Perspicacia, llamado Elpélet en 1Cr 14:5; no su hermano Elifélet, el último de la lista,
   ni el guerrero hijo de Ahasbái.
@@ -20,6 +26,9 @@ links:
 - title: 'Perspicacia: «Elifélet»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elif%C3%A9let/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利法列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%B3%95%E5%88%97/
 relations:
 - type: kin
   person: david
@@ -32,6 +41,8 @@ relations:
   reason: '1Cr 3:5-8: uno de los hijos que David tuvo en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:5-8：他是大卫在耶路撒冷生的儿子之一。
 - type: born_in
   place: jerusalen
   inferred: false
@@ -42,6 +53,8 @@ relations:
   reason: '1Cr 3:5-8: nació en Jerusalén, entre los hijos que David tuvo allí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:5-8：他生在耶路撒冷，是大卫在那里生的儿子之一。
 distinct_from:
 - elifelet-hijo-de-david
 - elifelet-hijo-de-ahasbai
@@ -50,3 +63,11 @@ distinct_from:
 - elifelet-descendiente-de-hasum
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 《洞悉圣经》“以利法列”第2条，在代上14:5被称为以利法勒；不是他的兄弟以利法列（名单最后一位），也不是亚哈斯拜的儿子那位勇士。
+  name: 以利法勒
+  reason: 《洞悉圣经》“以利法列”第2和3条；代上3:6；14:3-5。
+  summary: 大卫生在耶路撒冷的儿子。历代志把他放在以利书亚和挪迦之间；下面又提到另一位兄弟以利法列，看来出生在他之后。
+  checked_on: '2026-11-27'
+  status: pending

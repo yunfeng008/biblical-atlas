@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 12
+  zh:
+    text: '公元33年尼散月12日'
 places:
 - jerusalen
 people:
@@ -44,3 +46,11 @@ narrative_order:
 search: Judas acuerda la traición
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '犹大商定出卖耶稣'
+  summary: '犹大去见祭司长，答应以三十块银子把耶稣交给他们。从那时起，他寻找机会，要在没有众人的时候下手。'
+  reason: '附录A7-G的表格给出了日期和地点。《洞悉圣经》“犹大”（第11-13段）把交易定在尼散月12日，并解释了价钱。'
+  search: '犹大商定出卖'
+  checked_on: '2026-11-25'
+  status: pending

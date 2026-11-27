@@ -3,6 +3,8 @@ id: baal-hamon
 name: Baal-Hamón
 names:
 - name: Baal-Hamón
+  zh:
+    name: '巴力哈们'
 type: region
 lat: null
 lon: null
@@ -21,8 +23,20 @@ links:
 - title: 'Perspicacia: «Baal-hamón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal-ham%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴力哈们”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8A%9B%E5%93%88%E8%92%99/'
 - title: El Cantar de los Cantares 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/el-cantar-de-los-cantares/8/
   type: bible
+  zh:
+    title: '雅歌 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%9B%85%E6%AD%8C/8/'
 checked_on: '2026-09-29'
 status: pending
+zh:
+  name: '巴力哈们'
+  summary: '所罗门王有一片极丰产的葡萄园的地方，交给看守的人，每人向他交一千块银子。可能象征给他带来财富的领土。'
+  reason: '《洞悉圣经》“巴力哈们”；歌8:11、12。无点：据《洞悉圣经》，原文未定位，有人将其读作所罗门领土的象征。'
+  checked_on: '2026-11-25'
+  status: pending

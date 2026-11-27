@@ -3,6 +3,8 @@ id: jehu-de-israel
 name: Jehú
 names:
 - name: Jehú
+  zh:
+    name: 耶户
 disambiguation: Rey de Israel, hijo de Jehosafat y nieto de Nimsí; no es el profeta Jehú hijo de Hananí.
 date:
   from: -904
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 905-876 a.e.c.
+  zh:
+    text: 约公元前905–876年
 summary: Jefe militar ungido en Ramot-Galaad por orden de Eliseo. Mató a Jehoram, a Ocozías de Judá, a Jezabel y a la casa
   de Acab, y acabó con el culto a Baal, aunque no con los becerros.
 reason: Perspicacia «Jehú», núm. 3, párr. 3, 7-11 y 15; 2Re 9-10.
@@ -28,9 +32,15 @@ links:
 - title: 'Perspicacia: «Jehú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeh%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%88%B7/
 - title: 2 Reyes 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/9/
   type: bible
+  zh:
+    title: 列王纪下 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/9/
 relations:
 - type: succeeds
   person: jehoram-de-israel
@@ -42,6 +52,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 杀死约兰后，他登上王位（王下9:24）。
 - type: kin
   person: nimsi
   word: grandfather
@@ -55,6 +67,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上19:16称他为宁示的孙子；王下9:2、14也这样说。
 - type: kin
   person: jehosafat-hijo-de-nimsi
   word: father
@@ -65,6 +79,8 @@ relations:
   reason: '2Re 9:2, 14: Jehú hijo de Jehosafat, hijo de Nimsí; Perspicacia «Jehosafat», núm. 4.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下9:2、14：耶户是约沙法的儿子、宁示的孙子；《洞悉圣经》“约沙法”第4条。
 - type: tie
   person: acab
   word: master
@@ -75,6 +91,8 @@ relations:
   reason: '2Re 9:7: el mensajero le habla de la casa de su señor Acab; en 9:25 Jehú recuerda que iba detrás de él.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下9:7：使者提到他主人亚哈的家；9:25耶户回想自己曾跟在亚哈后面。
 - type: tie
   person: jehoram-de-israel
   word: master
@@ -86,6 +104,8 @@ relations:
     señor y lo mató.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下9:11、14：他回到主人的臣仆当中，密谋反对约兰；10:9他说自己密谋反对主人，把主人杀了。
 - type: died_in
   place: samaria
   inferred: true
@@ -94,6 +114,8 @@ relations:
   reason: '2Re 10:35: fue sepultado en Samaria. El texto da el entierro, no el lugar de la muerte.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下10:35：他葬在撒玛利亚。经文记载的是葬地，不是死地。
 - type: lived_in
   place: samaria
   inferred: false
@@ -103,13 +125,19 @@ relations:
   reason: '2Re 10:36: reinó 28 años sobre Israel desde Samaria.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下10:36：他从撒玛利亚统治以色列二十八年。
 history:
 - date: '2026-09-28'
   change: Perspicacia «Jehú» daba c. 904-877 a.e.c.; A6-A, más reciente, da c. 905-876.
   source: tnm-a6-a
+  zh:
+    change: 《洞悉圣经》“耶户”原来给出约公元前904–877年；较新的附录A6-A给出约公元前905–876年。
 - date: '2026-09-30'
   change: Ramot-Galaad, como la escribe la TNM (1Re 22:3).
   source: 1-reyes-19
+  zh:
+    change: 拉末·基列按《新世界译本》的写法（王上22:3）。
 perspicacia: 1200002401#3
 checked_on: '2026-10-13'
 status: verified
@@ -118,3 +146,11 @@ distinct_from:
 - jehu-hijo-de-obed
 - jehu-hijo-de-josibias
 - jehu-el-anatotita
+
+zh:
+  name: 耶户
+  disambiguation: 以色列王耶户，约沙法的儿子、宁示的孙子；不是先知耶户（哈拿尼的儿子）。
+  summary: 在拉末·基列受膏的军长，是以利沙奉命膏立的。他杀了约兰、犹大的亚哈谢、耶洗别和亚哈全家，铲除了巴力崇拜，但没有除掉牛犊。
+  reason: 《洞悉圣经》“耶户”第3条，第3、7至11、15段；王下9-10章。
+  checked_on: '2026-11-27'
+  status: pending

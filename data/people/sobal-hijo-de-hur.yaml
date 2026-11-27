@@ -3,6 +3,8 @@ id: sobal-hijo-de-hur
 name: Sobal
 names:
 - name: Sobal
+  zh:
+    name: 朔巴
 perspicacia: 1200004077#2
 summary: 'Hijo de Hur, de la línea de Caleb en Judá. Fue «padre» de Quiryat-Jearim: de él venían sus habitantes y otras familias,
   como Haroé.'
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Sobal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sobal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“朔巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%94%E5%B7%B4/
 relations:
 - type: kin
   person: hur-hijo-de-caleb
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 2:50, 51: hijo de Hur, el primer hijo de Efrata.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:50、51：户珥的儿子，以法他的长子。
 - type: kin
   person: salma-hijo-de-hur
   word: brother
@@ -35,6 +42,8 @@ relations:
   reason: '1Cr 2:50, 51: Sobal, Salmá y Haref, hijos de Hur.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:50、51：朔巴、撒门和哈列是户珥的儿子。
 - type: kin
   person: haref
   word: brother
@@ -44,6 +53,8 @@ relations:
   reason: '1Cr 2:50, 51: Sobal, Salmá y Haref, hijos de Hur.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:50、51：朔巴、撒门和哈列是户珥的儿子。
 - type: kin
   person: juda-hijo-de-jacob
   word: ancestor
@@ -55,8 +66,18 @@ relations:
     lejanos.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:1把他列在“犹大的儿子们”当中；《洞悉圣经》“迦米”第2条解释说，这份名单包括远代后裔。
 disambiguation: Sobal hijo de Hur, de Judá; no Sobal hijo de Seír, el jeque horeo.
 distinct_from:
 - sobal-hijo-de-seir
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 户珥的儿子朔巴，属犹大，不是西珥的儿子何利人族长朔巴。
+  name: 朔巴
+  reason: 《洞悉圣经》“朔巴”第2条和“基列·耶琳”；代上2:50、52、53。
+  summary: 户珥的儿子，属犹大迦勒一系。他是基列·耶琳的“父亲”：那里的居民和其他家族（如哈罗以）都出自他。
+  checked_on: '2026-11-27'
+  status: pending

@@ -12,6 +12,8 @@ date:
   chronology: tnm
   text: 'entre c. 924 y c. 921 a.e.c. (tiempo narrativo: en los tres años de paz tras Afec, unos tres años antes de morir
     Acab)'
+  zh:
+    text: '约公元前924年到约公元前921年之间（叙事时间：亚弗之战后三年和平时期，亚哈去世前约三年）'
 narrative_order:
   series: acab
   order: 1
@@ -39,6 +41,8 @@ stops:
     chronology: tnm
     text: 'entre c. 924 y c. 921 a.e.c. (tiempo narrativo: en los tres años de paz tras Afec, unos tres años antes de morir
       Acab)'
+    zh:
+      text: '约公元前924年到约公元前921年之间（叙事时间：亚弗之战后三年和平时期，亚哈去世前约三年）'
   note: Su capital; el texto dice que el rey está en Samaria.
   reason: 1Re 21:18 llama a Acab rey que está en Samaria, con referencia a 1Re 16:29. Que saliera de allí es deducción nuestra.
     Fecha del suceso elias-condena-a-acab-por-la-vina-de-nabot.
@@ -48,6 +52,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他的京城；经文说王在撒马利亚。'
+    reason: '王上21:18称亚哈为住在撒马利亚的王，参王上16:29。他从那里出发是我们推断的。日期见“以利亚因拿伯的葡萄园谴责亚哈”事件。'
 - order: 2
   place: jezreel
   reference: 1Re 21:16-24
@@ -60,6 +67,8 @@ stops:
     chronology: tnm
     text: 'entre c. 924 y c. 921 a.e.c. (tiempo narrativo: en los tres años de paz tras Afec, unos tres años antes de morir
       Acab)'
+    zh:
+      text: '约公元前924年到约公元前921年之间（叙事时间：亚弗之战后三年和平时期，亚哈去世前约三年）'
   note: Elías lo encuentra en la viña.
   reason: '1Re 21:1, 16: la viña estaba en Jezreel y Acab bajó a ella. Fecha del suceso elias-condena-a-acab-por-la-vina-de-nabot.'
   sources:
@@ -68,3 +77,12 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '以利亚在葡萄园里遇见他。'
+    reason: '王上21:1、16：葡萄园在耶斯列，亚哈下到那里去。日期见“以利亚因拿伯的葡萄园谴责亚哈”事件。'
+zh:
+  name: '亚哈下到拿伯的葡萄园'
+  summary: '耶洗别告诉他拿伯被人用石头打死了，亚哈就下到耶斯列，要占有他的葡萄园。以利亚在那里遇见他，宣告他全家的结局，亚哈便谦卑下来。'
+  reason: '王上21:16-20记述下到葡萄园和那次相见。日期见“以利亚因拿伯的葡萄园谴责亚哈”事件。'
+  checked_on: '2026-11-25'
+  status: pending

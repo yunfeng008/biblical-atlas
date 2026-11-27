@@ -3,10 +3,18 @@ id: ramot-galaad
 name: Ramot-Galaad
 names:
 - name: Ramot-Galaad
+  zh:
+    name: '基列的拉末'
 - name: Ramot
   note: 'Así la llama Dt 4:43: Ramot, en Galaad.'
+  zh:
+    name: '拉末'
+    note: '申4:43这样称呼它：基列的拉末。'
 - name: Ramá
   note: Forma breve que usan 2Re 8:28, 29 y 2Cr 22:5, 6.
+  zh:
+    name: '拉玛'
+    note: '列王纪下8:28,29和历代志下22:5,6所用的简写形式。'
 type: city
 lat: 32.499852
 lon: 36.014988
@@ -35,8 +43,21 @@ links:
 - title: 'Perspicacia: «Ramot-galaad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ramot-galaad/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基列的拉末”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%88%97%E7%9A%84%E6%8B%89%E6%9C%AB/'
 - title: Deuteronomio 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/4/
   type: bible
+  zh:
+    title: '申命记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/4/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '基列的拉末'
+  summary: '迦得的一座城，在基列，是利未人的城，也是避难城，是摩西在约旦河东所分出的三座城之一。因其位置，在以色列与叙利亚的战争中十分关键。'
+  reason: '《洞悉圣经》“拉末基列”；申4:43。OpenBible：仅取该点。'
+  coord_note: 'OpenBible将其定位于特尔鲁迈特。《洞悉圣经》不知道确切地点，并提出特尔拉米特（加利利海东南约45公里处）作为候选之一。'
+  checked_on: '2026-11-27'
+  status: pending

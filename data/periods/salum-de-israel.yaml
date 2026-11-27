@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 791 a.e.c.
+  zh:
+    text: '约公元前791年'
 places:
 - samaria
 summary: Un mes en Samaria.
@@ -22,3 +24,10 @@ sources:
 search: Salum rey
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '沙龙在以色列作王'
+  summary: '在撒玛利亚作王一个月。'
+  reason: '日期出自附表A6-B；本王在位到继任者登基为止。在位年数见王下15章。'
+  search: '沙龙 王'
+  checked_on: '2026-11-27'
+  status: pending

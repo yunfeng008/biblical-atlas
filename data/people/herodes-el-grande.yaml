@@ -3,7 +3,11 @@ id: herodes-el-grande
 name: Herodes el Grande
 names:
 - name: Herodes el Grande
+  zh:
+    name: '大希律'
 - name: Herodes
+  zh:
+    name: '希律'
 disambiguation: Rey de Judea cuando nació Jesús, padre de Arquelao y de Herodes Antipas; no es el Herodes que mató a Juan
   el Bautista.
 distinct_from:
@@ -18,6 +22,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 39-1 a.e.c.
+  zh:
+    text: '约公元前39-1年'
 alternatives:
 - date:
     from: -4
@@ -27,10 +33,14 @@ alternatives:
     type: anchored
     chronology: secular
     text: muerte en 5 o 4 a.e.c.
+    zh:
+      text: '死于公元前5或4年'
   sources:
   - it-herodes
   note: Fecha de muerte que dan algunos cronólogos siguiendo a Josefo y un eclipse parcial de 4 a.e.c.; Perspicacia prefiere
     1 a.e.c.
+  zh:
+    note: '一些年代学家根据约瑟夫和公元前4年的一次月偏食给出的死亡日期；《洞悉圣经》倾向于公元前1年。'
 summary: Rey de Judea de familia idumea, nombrado por Roma hacia 39 a.e.c. y constructor del templo que conoció Jesús. Desconfiado
   y cruel, mandó matar a los niños de Belén poco antes de morir, probablemente en 1 a.e.c.
 reason: 'Perspicacia «Herodes» (núm. 1: «Rey de Judea», «El templo», «Matanza de niños» y «Fecha de su muerte») da el nombramiento,
@@ -48,13 +58,28 @@ relations:
   reason: 'Mt 2:1-7: recibe a los astrólogos en Jerusalén y convoca allí a los jefes de los sacerdotes y a los escribas.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太2:1-7：他在耶路撒冷接见占星者，并在那里召集祭司长和文士。'
 links:
 - title: 'Perspicacia: «Herodes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Herodes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希律”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%BE%8B/'
 - title: Mateo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/2/
   type: bible
+  zh:
+    title: '马太福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/2/'
 perspicacia: 1200002000#1
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '大希律'
+  disambiguation: '耶稣出生时犹太的王，亚基老和希律·安提帕的父亲；不是杀害施洗者约翰的希律。'
+  summary: '以土买家族出身的犹太王，约公元前39年由罗马任命，建造了耶稣时代的那座圣殿。他多疑残暴，在去世前不久下令杀害伯利恒的婴孩，很可能死于公元前1年。'
+  reason: '《洞悉圣经》“希律”（第1条：“犹太王”“圣殿”“杀婴”和“死亡日期”）给出他的任命、建筑工程和很可能的死亡日期。'
+  checked_on: '2026-11-25'
+  status: pending

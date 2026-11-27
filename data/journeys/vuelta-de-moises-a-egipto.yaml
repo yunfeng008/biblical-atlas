@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1514-1513 a.e.c. (de la zarza a la vuelta, antes del éxodo)
+  zh:
+    text: '约公元前1514–1513年（从荆棘到返回，在出埃及之前）'
 companions: []
 summary: Pastoreando el rebaño de Jetró junto a Horeb, Moisés oye a Jehová en la zarza. Vuelve a despedirse de Jetró, sale
   hacia Egipto con su familia y, en la montaña de Dios, Aarón le sale al encuentro.
@@ -43,6 +45,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1514 a.e.c.
+    zh:
+      text: '约公元前1514年'
   note: El texto lo llama Horeb, la montaña del Dios verdadero. Su punto no es seguro y el mapa no lo dibuja.
   reason: Éx 3:1 lleva a Moisés con el rebaño hasta Horeb, donde oye a Jehová. Fecha del suceso «Jehová llama a Moisés desde
     la zarza ardiente».
@@ -52,6 +56,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文称它为何烈，就是真神的山。它的位置不确定，地图上没有画。'
+    reason: '出3:1说摩西赶着羊群到了何烈，在那里听见耶和华。“耶和华在燃烧的荆棘中呼召摩西”事件的日期。'
 - order: 2
   place: madian
   reference: Éx 4:18-23
@@ -63,6 +70,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: después de la zarza y antes del éxodo)'
+    zh:
+      text: '公元前1514年到1513年之间（叙事时间：荆棘之后、出埃及之前）'
   note: Jetró lo deja ir en paz; sube a su esposa y a sus hijos a un burro.
   reason: Éx 4:18-20 lo hace volver a Jetró y salir de Madián hacia Egipto. Fecha narrativa del suceso «Moisés deja Madián
     y vuelve a Egipto».
@@ -73,6 +82,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '叶忒罗让他平安地去；他把妻子儿女扶上驴。'
+    reason: '出4:18-20说他回到叶忒罗那里，离开米甸往埃及去。“摩西离开米甸回埃及”事件的叙事日期。'
 - order: 3
   place: monte-sinai
   reference: Éx 4:24-28
@@ -84,6 +96,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: después de la zarza y antes del éxodo)'
+    zh:
+      text: '公元前1514年到1513年之间（叙事时间：荆棘之后、出埃及之前）'
   note: En un alto del camino, sin nombre, Ziporá circuncida a su hijo. Luego Aarón lo encuentra en la montaña de Dios.
   reason: Éx 4:27 pone el encuentro con Aarón en la montaña del Dios verdadero, que Éx 3:1 llama Horeb. Fecha narrativa del
     suceso «Aarón sale al encuentro de Moisés en la montaña de Dios».
@@ -94,6 +108,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在路上一个没有名字的住宿处，西坡拉给儿子行了割礼。后来亚伦在上帝的山上遇见他。'
+    reason: '出4:27说在真神的山上和亚伦相遇，出3:1称那山为何烈。“亚伦在上帝的山上出来迎接摩西”事件的叙事日期。'
 - order: 4
   place: egipto
   reference: Éx 4:29-31
@@ -105,6 +122,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: después de la zarza y antes del éxodo)'
+    zh:
+      text: '公元前1514年到1513年之间（叙事时间：荆棘之后、出埃及之前）'
   note: Reúnen a los ancianos, y el pueblo cree al ver las señales.
   reason: Éx 4:29-31 los muestra ya con los ancianos de Israel en Egipto. Fecha narrativa del suceso «Moisés y Aarón muestran
     las señales a los ancianos de Israel».
@@ -114,3 +133,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们招聚长老，百姓看见神迹就信了。'
+    reason: '出4:29-31说他们已经和以色列的长老在埃及。“摩西和亚伦向以色列的长老显神迹”事件的叙事日期。'
+zh:
+  name: '摩西从米甸回埃及'
+  summary: '在何烈山边放叶忒罗的羊时，摩西在荆棘中听见耶和华。他回去向叶忒罗告别，带着全家往埃及去，在上帝的山上，亚伦出来迎接他。'
+  reason: '出3:1到4:31按顺序给出各站。研究3把荆棘定在约公元前1514年；其余的事都在之后、出埃及（1513年）之前，没有自己的年份。'
+  checked_on: '2026-11-27'
+  status: pending

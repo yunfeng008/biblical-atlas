@@ -3,6 +3,8 @@ id: ben-hanan
 name: Ben-Hanán
 names:
 - name: Ben-Hanán
+  zh:
+    name: 本哈难
 perspicacia: '1200000638'
 summary: Descendiente de Judá, uno de los cuatro hijos de Shimón.
 reason: Perspicacia «Ben-hanán»; 1Cr 4:20.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Ben-hanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ben-han%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“本哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%AC%E5%93%88%E5%8D%97/
 relations:
 - type: kin
   person: shimon
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 4:20: uno de los hijos de Shimón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:20：示门的儿子之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 本哈难
+  reason: 《洞悉圣经》“本哈难”；代上4:20。
+  summary: 犹大的后代，示门的四个儿子之一。
+  checked_on: '2026-11-27'
+  status: pending

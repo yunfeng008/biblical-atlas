@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 920 a.e.c.
+  zh:
+    text: '约公元前920年'
 narrative_order:
   series: jehosafat
   order: 1
@@ -41,6 +43,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 920 a.e.c.
+    zh:
+      text: '约公元前920年'
   note: Consultan a los profetas; Micaya anuncia la derrota.
   reason: 2Cr 18:2 lo hace bajar a Samaria y 1Re 22:10 lo sienta a la puerta de la ciudad. Fecha del suceso acab-y-jehosafat-consultan-a-los-profetas.
   sources:
@@ -50,6 +54,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们求问先知；米该雅预言失败。'
+    reason: '代下18:2说他下撒玛利亚去，王上22:10说他坐在城门口。日期见“亚哈和约沙法就拉末·基列的事求问众先知”事件。'
 - order: 2
   place: ramot-galaad
   reference: 1Re 22:29-36; 2Cr 18:28-34
@@ -61,6 +68,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 920 a.e.c.
+    zh:
+      text: '约公元前920年'
   note: Va con sus ropas de rey y los sirios lo atacan por error.
   reason: '1Re 22:29 y 2Cr 18:28: suben los dos reyes a Ramot-Galaad. Fecha del suceso muerte-de-acab.'
   sources:
@@ -70,6 +79,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他穿着王的衣服，叙利亚人误攻他。'
+    reason: '王上22:29和代下18:28：两个王一起上拉末·基列去。日期见“亚哈死在拉末基列”事件。'
 - order: 3
   place: jerusalen
   reference: 2Cr 19:1
@@ -81,6 +93,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 920 a.e.c. (tiempo narrativo: justo después de la batalla)'
+    zh:
+      text: '约公元前920年（叙事时间：战后不久）'
   note: Allí le sale al paso el vidente Jehú.
   reason: '2Cr 19:1 lo devuelve a su casa en Jerusalén. Fecha: la de muerte-de-acab, porque vuelve tras la batalla.'
   sources:
@@ -88,3 +102,12 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '先知耶户在那里迎接他。'
+    reason: '代下19:1说他回到耶路撒冷的家里。日期见“亚哈死在拉末基列”事件，因为他在战后回来。'
+zh:
+  name: '约沙法和亚哈一起去拉末·基列'
+  summary: '约沙法下撒玛利亚去看亚哈，答应和他一起去攻打叙利亚人。在拉末·基列，战车上的人把他误认为以色列王，但他平安脱身。亚哈死了，约沙法平安回到耶路撒冷。'
+  reason: '王上22章和代下18:1-19:1记载访问、战斗和返回。日期见“亚哈和约沙法就拉末·基列的事求问众先知”和“亚哈死在拉末基列”事件。'
+  checked_on: '2026-11-25'
+  status: pending

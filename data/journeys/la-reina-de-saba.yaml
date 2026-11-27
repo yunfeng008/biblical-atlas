@@ -12,6 +12,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: después de muchas obras de Salomón y antes de su muerte)'
+  zh:
+    text: '公元前1014年到998年之间（叙事时间：所罗门做了许多工程之后、他去世之前）'
 companions: []
 summary: La reina de Saba oye de la sabiduría de Salomón y viene a Jerusalén con camellos cargados de aceite balsámico, oro
   y piedras preciosas. Le hace preguntas difíciles, le da regalos y vuelve a su país.
@@ -36,6 +38,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: después de muchas obras de Salomón y antes de su muerte)'
+    zh:
+      text: '公元前1014年到998年之间（叙事时间：所罗门做了许多工程之后、他去世之前）'
   note: Salida. Perspicacia cuenta unos 1.900 km de su capital, Marib, a Ezión-Guéber.
   reason: 1Re 10:1 la llama reina de Saba y 10:13 la hace volver a su país; Perspicacia «Seba», núm. 6, pone ese reino en
     el suroeste de Arabia. Suceso la-reina-de-saba-visita-a-salomon.
@@ -44,6 +48,9 @@ stops:
   - it-seba
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '出发。《洞悉圣经》算出从她的京城马里布到以旬·迦别约1900公里。'
+    reason: '王上10:1称她为示巴女王，10:13说她回到自己的国家；《洞悉圣经》“示巴”条第6条把那个王国放在阿拉伯西南部。“示巴女王拜访所罗门”事件。'
 - order: 2
   place: jerusalen
   reference: 1Re 10:2-13
@@ -55,6 +62,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: después de muchas obras de Salomón y antes de su muerte)'
+    zh:
+      text: '公元前1014年到998年之间（叙事时间：所罗门做了许多工程之后、他去世之前）'
   note: Ve la sabiduría y la casa de Salomón, alaba a Jehová y le regala 120 talentos de oro.
   reason: 1Re 10:2-13. Suceso la-reina-de-saba-visita-a-salomon.
   sources:
@@ -62,6 +71,9 @@ stops:
   - it-seba
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '她看见所罗门的智慧和王宫，赞美耶和华，送他120他连得金子。'
+    reason: '王上10:2-13。“示巴女王拜访所罗门”事件。'
 - order: 3
   place: reino-de-saba
   reference: 1Re 10:13
@@ -73,6 +85,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: después de muchas obras de Salomón y antes de su muerte)'
+    zh:
+      text: '公元前1014年到998年之间（叙事时间：所罗门做了许多工程之后、他去世之前）'
   note: Llegada. Vuelve con sus siervos y con lo que Salomón le dio.
   reason: 1Re 10:13 y 2Cr 9:12. Suceso la-reina-de-saba-visita-a-salomon.
   sources:
@@ -81,3 +95,13 @@ stops:
   - it-seba
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '到达。她带着仆人和所罗门给她的东西回去。'
+    reason: '王上10:13和代下9:12。“示巴女王拜访所罗门”事件。'
+zh:
+  name: '示巴女王拜访所罗门'
+  group: '示巴女王和她的随从'
+  summary: '示巴女王听见所罗门的智慧，就带着满载香膏、黄金和宝石的骆驼来到耶路撒冷。她向他提出难题，送他礼物，又回到自己的国家。'
+  reason: '王上10章和代下9章。《洞悉圣经》“示巴”条第6条说没有提到她的名字，她来自阿拉伯西南部的王国。“示巴女王拜访所罗门”事件的日期。'
+  checked_on: '2026-11-27'
+  status: pending

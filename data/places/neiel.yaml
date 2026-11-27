@@ -3,9 +3,14 @@ id: neiel
 name: Neiel
 names:
 - name: Neiel
+  zh:
+    name: 尼业
 - name: Khirbet Yaʽnin (Horvat Yaʽanin)
   modern: true
   note: Sitio con el que Perspicacia identifica la ciudad de Aser, al estesureste de Akkó.
+  zh:
+    name: 基尔贝特·雅宁（霍尔瓦特·雅阿宁）
+    note: 《洞悉圣经》认为亚设的城就是这个地方，在亚柯东南偏东。
 type: city
 lat: 32.8926
 lon: 35.2219
@@ -23,8 +28,21 @@ links:
 - title: 'Perspicacia: «Neiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Neiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E4%B8%9A/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 在基尔贝特·雅宁（霍尔瓦特·雅阿宁）的点。
+  name: 尼业
+  reason: 《洞悉圣经》“尼业”；书19:27。OpenBible：只取这个点。
+  summary: 亚设的一座城，认定为基尔贝特·雅宁，在亚柯东南偏东约15公里。
+  checked_on: '2026-11-25'
+  status: pending

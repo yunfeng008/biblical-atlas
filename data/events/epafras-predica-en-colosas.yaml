@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 61 e.c. (tiempo narrativo: después de Pentecostés de 33 y antes de que Epafras informara a Pablo en Roma, c. 59-61)'
+  zh:
+    text: '公元33至61年之间（叙事时间：33年五旬节之后、以巴弗在罗马向保罗汇报之前，约59-61年）'
 places:
 - colosas
 people:
@@ -31,12 +33,29 @@ links:
 - title: Colosenses 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/colosenses/1/
   type: bible
+  zh:
+    title: '歌罗西书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%AD%8C%E7%BD%97%E8%A5%BF%E4%B9%A6/1/'
 - title: 'Perspicacia: «Epafras»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Epafras/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以巴弗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%B7%B4%E5%BC%97/'
 - title: 'Perspicacia: «Colosas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Colosas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“歌罗西”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E7%BD%97%E8%A5%BF/'
 search: Epafras congregación de Colosas
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以巴弗在歌罗西传讲好消息'
+  summary: '以巴弗是代表保罗和同工的忠心仆人，向歌罗西人传讲上帝的非配得仁慈。按jw.org的说法，那城的会众很可能是从他的工作发展出来的。'
+  reason: '西1:6、7；《洞悉圣经》“以巴弗”、“歌罗西”（第3段）和西1:7的学习注释。jw.org没有给出年份：夹在33年五旬节（研究3）和他去罗马向保罗汇报（约59-61年，保罗第一次被囚）之间。'
+  search: '以巴弗 歌罗西会众'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: ahinoam-hija-de-ahimaaz
 name: Ahinoam
 names:
 - name: Ahinoam
+  zh:
+    name: 亚希暖
 perspicacia: 1200000161#1
 disambiguation: Ahinoam esposa de Saúl; no Ahinoam de Jezreel, esposa de David.
 summary: Hija de Ahimáaz y mujer del rey Saúl. Perspicacia cree que era la madre de Jonatán.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Ahinoam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahinoam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希暖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E6%9A%96/
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: 撒母耳记上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/
 relations:
 - type: kin
   person: ahimaaz-padre-de-ahinoam
@@ -28,7 +36,17 @@ relations:
   reason: '1Sa 14:50: Ahinoam, hija de Ahimáaz.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上14:50：亚希暖是亚希玛斯的女儿。
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
 - ahinoam-esposa-de-david
+
+zh:
+  disambiguation: 扫罗的妻子亚希暖；不是耶斯列人、大卫的妻子亚希暖。
+  name: 亚希暖
+  reason: 《洞悉圣经》“亚希暖”第1条；撒上14:50。
+  summary: 亚希玛斯的女儿，扫罗王的妻子。《洞悉圣经》认为她是约拿单的母亲。
+  checked_on: '2026-11-27'
+  status: pending

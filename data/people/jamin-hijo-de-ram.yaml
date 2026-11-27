@@ -3,6 +3,8 @@ id: jamin-hijo-de-ram
 name: Jamín
 names:
 - name: Jamín
+  zh:
+    name: 雅悯
 perspicacia: 1200002315#2
 summary: Judaíta, segundo hijo de Ram; por su padre era nieto de Jerahmeel.
 reason: Perspicacia «Jamín», núm. 2; 1Cr 2:27.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jamín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jam%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅悯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%82%AF/
 relations:
 - type: kin
   person: ram-hijo-de-jerahmeel
@@ -23,9 +28,19 @@ relations:
   reason: '1Cr 2:27: hijo de Ram, el primogénito de Jerahmeel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:27：他是兰的儿子，兰是耶拉篾的长子。
 disambiguation: Jamín hijo de Ram, de Judá; no Jamín hijo de Simeón, que bajó a Egipto con Jacob.
 distinct_from:
 - jamin-hijo-de-simeon
 - jamin-levita-que-explico-la-ley
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 兰的儿子雅悯，属犹大；不是西缅的儿子雅悯（他随雅各下到埃及）。
+  name: 雅悯
+  reason: 《洞悉圣经》“雅悯”第2条；代上2:27。
+  summary: 犹大人，是兰的第二个儿子；按父系他是耶拉篾的孙子。
+  checked_on: '2026-11-27'
+  status: pending

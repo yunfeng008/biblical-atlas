@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 917 y 905 a.e.c. (tiempo narrativo: en el reinado de Jehoram de Israel)'
+  zh:
+    text: '公元前917–905年之间（叙事时间：在以色列王约兰在位期间）'
 narrative_order:
   series: 2-reyes
   order: 4045
@@ -32,8 +34,21 @@ links:
 - title: 2 Reyes 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/8/
   type: bible
+  zh:
+    title: '列王纪下 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/8/'
 - title: 'Perspicacia: «Sunamita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sunamita/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“书念人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%A6%E5%BF%B5%E4%BA%BA/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '书念妇人因饥荒去非利士地'
+  summary: '以利沙告诉那位孩子曾复活的妇人，将有七年饥荒。她带着家人去非利士人的地方，在饥荒期间一直住在那里。'
+  reason: '王下8:1、2；《洞悉圣经》“书念人”：那妇人没有留下名字；没有人物卡片，就无法定位任何人。约兰在位期间（附录A6-A）。这件事排在基哈西长大麻风之前：按《洞悉圣经》“以利沙”的说法，书中记载他长大麻风是在他与王谈话之前。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -4,6 +4,9 @@ name: Sual
 names:
 - name: Sual
   note: La tierra de Sual (1Sa 13:17); no Sual, el cabeza aserita.
+  zh:
+    name: '书亚'
+    note: '书亚地（撒上13:17）；不是亚设人首领书亚。'
 type: region
 lat: 31.954444
 lon: 35.300278
@@ -23,8 +26,21 @@ links:
 - title: 'Perspicacia: «Sual»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sual/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“舒亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%88%92%E4%BA%9A/'
 - title: 1 Samuel 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/13/
   type: bible
+  zh:
+    title: '撒母耳记上 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/13/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '书亚'
+  summary: '和俄弗拉有关的地区，可能在密抹以北。扫罗时代，三队非利士掠夺者中有一队向那里进发。确切位置不明。'
+  reason: '《洞悉圣经》“舒亚”第2条；撒上13:17。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 把它放在泰贝以东不到10公里，俄弗拉也是同一个点。jw.org不知道它的确切位置；只把它和密抹以北的俄弗拉联系起来。'
+  checked_on: '2026-11-25'
+  status: pending

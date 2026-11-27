@@ -15,6 +15,8 @@ object_date:
   type: anchored
   chronology: tnm
   text: quizá copia del periodo seléucida (312-65 a.e.c.)
+  zh:
+    text: '可能是塞琉古时期（公元前312–65年）的抄本'
 summary: Fragmento de tablilla de unos 14 cm, procedente de Babilonia y guardado en el Museo Británico. Da el día 16 de
   tisri para la entrada del ejército de Ciro en la ciudad.
 reason: Perspicacia «Nabonido», apartado «¿Qué información recoge la Crónica de Nabonido?», y «Arqueología» (excavaciones
@@ -28,5 +30,16 @@ links:
 - title: 'Perspicacia: «Nabonido»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nabonido/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拿波尼度”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E6%B3%A2%E5%B0%BC%E5%BA%A6/'
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  name: '拿波尼度编年史'
+  summary: '一块约14厘米长的泥板残片，来自巴比伦，现藏于不列颠博物馆。上面给出了居鲁士军队进城的日子：提斯利月16日。'
+  reason: '《洞悉圣经》“拿波尼度”，“拿波尼度编年史提供了什么资料？”一节，和“考古学”（19世纪在巴格达附近的发掘）。'
+  note: '《洞悉圣经》提到，这块泥板可能是晚期的抄本，对居鲁士有利，不过上面的资料被认为可靠。'
+  checked_on: '2026-11-27'
+  status: pending

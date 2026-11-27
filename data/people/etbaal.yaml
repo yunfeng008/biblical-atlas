@@ -3,6 +3,8 @@ id: etbaal
 name: Etbaal
 names:
 - name: Etbaal
+  zh:
+    name: 谒巴力
 perspicacia: '1200001436'
 summary: Padre de Jezabel y rey de los sidonios. Al casarla con Acab se alió con Israel. Perspicacia lo iguala con el Itobal
   que, según Menandro, era sacerdote de Astarté.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Etbaal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Etbaal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊巴力”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%B7%B4%E5%8A%9B/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 relations:
 - type: holds_office
   place: sidon
@@ -29,5 +37,14 @@ relations:
   reason: 1Re 16:31 lo llama rey de los sidonios; Perspicacia «Acab», núm. 1, y «Jezabel», núm. 1, lo hacen rey de Sidón.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:31称他为西顿人的王；《洞悉圣经》“亚哈”第1条和“耶洗别”第1条说他是西顿王。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 谒巴力
+  reason: 《洞悉圣经》“谒巴力”；王上16:31。
+  summary: 耶洗别的父亲，西顿人的王。他把女儿嫁给亚哈，和以色列结盟。《洞悉圣经》认为他就是米南德所说的以托巴力，曾做亚斯他录的祭司。
+  checked_on: '2026-11-27'
+  status: pending

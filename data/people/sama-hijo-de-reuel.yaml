@@ -3,8 +3,13 @@ id: sama-hijo-de-reuel
 name: Samá
 names:
 - name: Samá
+  zh:
+    name: 沙玛
 - name: Samah
   note: Otra grafía que da la nota de Gé 36:13.
+  zh:
+    name: 沙玛
+    note: 创36:13脚注给出的另一个拼法。
 perspicacia: 1200003942#1
 disambiguation: Samá hijo de Reuel; no Samah, hermano de David, ni los guerreros de David con ese nombre.
 summary: Jeque edomita, hijo de Reuel y nieto de Esaú.
@@ -17,9 +22,15 @@ links:
 - title: 'Perspicacia: «Samah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E7%8E%9B/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: reuel-hijo-de-esau
@@ -32,6 +43,8 @@ relations:
   reason: 'Gé 36:13: hijo de Reuel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:13：流珥的儿子。
 - type: kin
   person: basemat-hija-de-ismael
   word: grandmother
@@ -41,6 +54,8 @@ relations:
   reason: 'Gé 36:13: se cuenta entre los hijos de Basemat, esposa de Esaú.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:13：他被算在以扫的妻子巴实抹的儿子当中。
 - type: lived_in
   place: edom
   inferred: false
@@ -50,6 +65,8 @@ relations:
   reason: 'Gé 36:17: fue jeque en la tierra de Edom.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:17：他在以东地作了族长。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -57,3 +74,11 @@ distinct_from:
 - sama-hijo-de-ague
 - sama-el-harodita
 - sama-de-aser
+
+zh:
+  disambiguation: 流珥的儿子沙玛；不是大卫的兄弟沙玛，也不是大卫手下叫沙玛的勇士。
+  name: 沙玛
+  reason: 《洞悉圣经》“沙玛”第1条；创36:13、17。
+  summary: 以东的族长，流珥的儿子、以扫的孙子。
+  checked_on: '2026-11-27'
+  status: pending

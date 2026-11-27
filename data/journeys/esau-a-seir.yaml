@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1738 y 1728 a.e.c. (tiempo narrativo: tras morir Isaac y antes de que Jacob bajara a Egipto)'
+  zh:
+    text: '公元前1738年到1728年之间（叙事时间：以撒去世后、雅各下埃及之前）'
 companions:
 - ada-hija-de-elon
 - oholibama-hija-de-ana
@@ -47,6 +49,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1738 y 1728 a.e.c. (tiempo narrativo: tras morir Isaac y antes de que Jacob bajara a Egipto)'
+    zh:
+      text: '公元前1738年到1728年之间（叙事时间：以撒去世后、雅各下埃及之前）'
   note: Gé 36:6 solo dice la tierra de Canaán. Allí había reunido su ganado y sus riquezas.
   reason: 'Perspicacia «Edom», apartado «Seír y Edom», dice que hasta morir Isaac mantuvo su casa o su campamento en la región
     de Hebrón, donde los dos hermanos lo entierran (Gé 35:29). Deducción: pendiente.'
@@ -58,6 +62,9 @@ stops:
   - si-3
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '创36:6只说迦南地。他在那里聚集了牲畜和财物。'
+    reason: '《洞悉圣经》“以东”条“西珥和以东”一节说，直到以撒去世，他一直把家或营地安在希伯仑地区，两兄弟在那里安葬以撒（创35:29）。推断，待定。'
 - order: 2
   place: seir
   reference: Gé 36:8; Jos 24:4
@@ -69,6 +76,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1738 y 1728 a.e.c. (tiempo narrativo: tras morir Isaac y antes de que Jacob bajara a Egipto)'
+    zh:
+      text: '公元前1738年到1728年之间（叙事时间：以撒去世后、雅各下埃及之前）'
   note: 'Esaú es Edom: de él sale el pueblo que vivirá allí. Ya se había instalado en Seír mientras Jacob estaba en Harán
     (Gé 32:3); este es el traslado definitivo.'
   reason: Gé 36:8 y Jos 24:4 lo instalan en la región montañosa de Seír. Perspicacia «Esaú» y «Seír», núm. 2, distinguen el
@@ -82,8 +91,19 @@ stops:
   - it-esau
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '以扫就是以东：他的后代将住在那里。雅各在哈兰时，他已经在西珥住下（创32:3）；这次是最后的迁移。'
+    reason: '创36:8和书24:4说他住在西珥山区。《洞悉圣经》“以扫”条和“西珥”第2条把创32:3第一次定居和这次迁移区分开来。同一叙事日期。'
 history:
 - date: '2026-10-02'
   change: 'La salida pasa de Canaán, una zona con el punto en Galilea, a Hebrón: Perspicacia «Edom» pone allí la casa de Esaú
     hasta la muerte de Isaac.'
+  zh:
+    change: '出发地从迦南（地图上的点在加利利的一个地区）改为希伯仑：《洞悉圣经》“以东”条说，直到以撒去世，以扫的家一直在那里。'
   source: it-edom
+zh:
+  name: '以扫迁往西珥'
+  summary: '两兄弟的牲畜在同一地方已经容不下了。以扫带着妻子、儿女和他所有的一切，从迦南前往西珥山区。'
+  reason: '创36:6-8记载这次迁移，书24:4提到它。叙事日期见“以扫迁往西珥山区”事件，在以撒去世之后。'
+  checked_on: '2026-11-25'
+  status: pending

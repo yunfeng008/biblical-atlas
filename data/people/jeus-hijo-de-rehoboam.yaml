@@ -3,6 +3,8 @@ id: jeus-hijo-de-rehoboam
 name: Jeús
 names:
 - name: Jeús
+  zh:
+    name: 耶乌斯
 perspicacia: 1200002457#4
 disambiguation: Jeús hijo de Rehoboam y Mahalat (2Cr 11:19); no el hijo de Esaú, el benjaminita, el levita hijo de Simeí ni
   el descendiente de Saúl.
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Jeús»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Je%C3%BAs/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶乌施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%8C%E6%96%BD/
 relations:
 - type: kin
   person: rehoboam
@@ -32,6 +37,8 @@ relations:
   reason: '2Cr 11:19: hijo de Rehoboam.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:19：罗波安的儿子。
 - type: kin
   person: mahalat-hija-de-jerimot
   word: mother
@@ -42,6 +49,8 @@ relations:
   reason: '2Cr 11:19: Mahalat tuvo con Rehoboam a Jeús, Semarías y Zaham.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:19：玛哈拉给罗波安生了耶乌斯、示玛利雅和撒罕。
 - type: kin
   person: semarias-hijo-de-rehoboam
   word: brother
@@ -51,6 +60,8 @@ relations:
   reason: 2Cr 11:19 nombra a los dos entre los hijos que Mahalat dio a Rehoboam.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:19把他们两个列在玛哈拉给罗波安生的儿子当中。
 - type: kin
   person: zaham
   word: brother
@@ -60,5 +71,15 @@ relations:
   reason: 2Cr 11:19 nombra a los dos entre los hijos que Mahalat dio a Rehoboam.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:19把他们两个列在玛哈拉给罗波安生的儿子当中。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶乌斯
+  disambiguation: 罗波安和玛哈拉的儿子耶乌斯（代下11:19）；不是以扫的儿子、便雅悯人、示米的儿子利未人和扫罗的后代。
+  summary: 经文提到的罗波安儿子中的长子，是玛哈拉生的。他父亲没有立他为继承人，因为更喜欢玛迦和她的儿子亚比雅。
+  reason: 《洞悉圣经》“耶乌斯”第4条；代下11:18-23。
+  checked_on: '2026-11-27'
+  status: pending

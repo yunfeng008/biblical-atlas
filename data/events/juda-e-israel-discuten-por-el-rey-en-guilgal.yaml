@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：押沙龙叛乱之后，大卫已经在耶路撒冷作王）'
 narrative_order:
   series: 2-samuel
   order: 19040
@@ -34,5 +36,15 @@ links:
 - title: 2 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/19/
   type: bible
+  zh:
+    title: '撒母耳记下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/19/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '犹大和以色列在吉甲为王争论'
+  summary: '王带着全体犹大人和一半以色列人过河，来到吉甲。以色列人责备犹大人撇下他们把王接走，说他们在王国里有十份；犹大人的话更加强硬。'
+  reason: '撒下19:40-43。日期：从1070年（研究3）到约公元前1040年，即撒母耳记下结束的时候（诸书年表）。'
+  checked_on: '2026-11-25'
+  status: pending

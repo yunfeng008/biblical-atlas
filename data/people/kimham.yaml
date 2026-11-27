@@ -3,6 +3,8 @@ id: kimham
 name: Kimham
 names:
 - name: Kimham
+  zh:
+    name: 金罕
 perspicacia: '1200000957'
 summary: Hombre que Barzilái, ya anciano, envió con David en su lugar. Cruzó el Jordán con el rey y, al parecer, se quedó
   en la corte. Perspicacia lo cree probablemente hijo de Barzilái.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Kimham»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kimham/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“金罕”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%87%91%E7%BD%95/
 - title: 2 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/19/
   type: bible
+  zh:
+    title: 撒母耳记下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/19/
 relations:
 - type: kin
   person: barzilai-el-galaadita
@@ -29,6 +37,8 @@ relations:
   reason: Perspicacia «Kimham» solo lo ve probable; 2Sa 19:37 lo presenta como siervo de Barzilái, sin decir que fuera su
     hijo.
   checked_on: '2026-09-29'
+  zh:
+    reason: 《洞悉圣经》“金罕”只认为可能；撒下19:37说他是巴西莱的仆人，没有说他是他的儿子。
 - type: accompanies
   person: david
   date:
@@ -39,6 +49,8 @@ relations:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+    zh:
+      text: 公元前1070–1040年之间（叙事时间：押沙龙反叛之后，大卫已经在耶路撒冷作王）
   sources:
   - 2-samuel-19
   - it-kimham
@@ -46,9 +58,20 @@ relations:
   inferred: false
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下19:37、38、40：按巴西莱的请求，他和王一起过约旦河，往吉甲去。
 history:
 - date: '2026-09-30'
   change: '1Re 2:7 habla de los hijos de Barzilái sin nombrarlo: que Kimham siguiera en la corte es lectura de Perspicacia.'
   source: 1-reyes-2
+  zh:
+    change: 王上2:7提到巴西莱的儿子们，没有点他的名：金罕留在王宫里是《洞悉圣经》的解读。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 金罕
+  summary: 巴西莱年老的时候派去代替他跟随大卫的人。他和王一起过了约旦河，看来留在了王宫里。《洞悉圣经》认为他很可能是巴西莱的儿子。
+  reason: 《洞悉圣经》“金罕”，按大卫给所罗门的嘱咐认为他在王宫里；撒下19:37-40。
+  checked_on: '2026-11-27'
+  status: pending

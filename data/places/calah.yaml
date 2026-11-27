@@ -3,11 +3,19 @@ id: calah
 name: Cálah
 names:
 - name: Cálah
+  zh:
+    name: 迦拉
 - name: Kalhu
   note: Nombre en los textos cuneiformes asirios.
+  zh:
+    name: 卡尔胡
+    note: 亚述楔形文字文献中的名字。
 - name: Nimrud
   modern: true
   note: Nombre actual del sitio, que recuerda a su fundador.
+  zh:
+    name: 尼姆鲁德
+    note: 今天这个遗址的名字，让人想起它的建立者。
 type: city
 lat: 36.098056
 lon: 43.328889
@@ -25,8 +33,21 @@ links:
 - title: 'Perspicacia: «Cálah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/C%C3%A1lah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“加拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E6%8B%89/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 迦拉
+  summary: 宁录建立的亚述城市，在大扎卜河汇入底格里斯河的地方，在尼尼微以南约35公里。亚述纳西帕二世把它定为首都；今天叫尼姆鲁德。
+  reason: 《洞悉圣经》“加拉”第1、2段；创10:11、12。OpenBible 的坐标：我们只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

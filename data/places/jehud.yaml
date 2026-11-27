@@ -3,9 +3,14 @@ id: jehud
 name: Jehúd
 names:
 - name: Jehúd
+  zh:
+    name: '耶户德'
 - name: el-Yehudiyeh (Yehud)
   modern: true
   note: Sitio con el que Perspicacia suele identificar el lugar, al este de Tel Aviv-Yafo; algunos lo buscan junto a Yazur.
+  zh:
+    name: '耶胡迪耶（耶胡）'
+    note: '《洞悉圣经》通常用来指认该地的地点，在特拉维夫-雅法以东；有人在亚祖尔附近寻找。'
 type: city
 lat: 32.030833
 lon: 34.890278
@@ -24,8 +29,21 @@ links:
 - title: 'Perspicacia: «Jehúd»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeh%C3%BAd/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶户得”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%88%B7%E5%BE%97/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '耶户德'
+  summary: '但的地方，通常等同于耶胡迪耶，在特拉维夫-雅法以东约13公里。七十士译本读作亚琐，有人则在雅祖尔附近寻找它。'
+  reason: '《洞悉圣经》“耶户德”；书19:45。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在耶胡迪耶（耶胡德）的点。'
+  checked_on: '2026-11-27'
+  status: pending

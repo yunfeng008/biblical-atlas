@@ -3,8 +3,13 @@ id: zaretan
 name: Zaretán
 names:
 - name: Zaretán
+  zh:
+    name: '撒拉但'
 - name: Zeredá
   note: Nombre que da 2Cr 4:17 en el pasaje paralelo a 1Re 7:46; Perspicacia «Zaretán» cree que quizá es otra grafía.
+  zh:
+    name: '洗利达'
+    note: '代下4:17在王上7:46的平行经文里给的名字；《洞悉圣经》“撒拉但”认为也许是另一种写法。'
 type: city
 lat: null
 lon: null
@@ -27,6 +32,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: unos 4 km al noroeste de Tell ed-Damiyeh, el punto de OpenBible para Adán, ya del lado oeste del río. Radio
     nuestro.'
+  zh:
+    name: '约旦河西岸，在亚当附近'
+    reason: '《洞悉圣经》从书3:16和王上7:46推断它在河西，离亚当和疏割不远。'
+    note: '中心：在特尔达米耶西北约4公里，OpenBible 给亚当的点，已经在河西。半径是我们定的。'
 - name: Qarn Sartaba, frente a Adán
   geometry:
     type: point
@@ -42,6 +51,10 @@ candidates:
   coord_source: openbible:afa84ca
   coord_url: https://www.openbible.info/geo/ancient/afa84ca/zarethan
   note: Identificación de OpenBible en Qarn Sartaba, su primera resolución.
+  zh:
+    name: '萨尔塔巴角，在亚当对面'
+    reason: '《洞悉圣经》收录了这个提议：从亚当望过去河对岸的一座山。它和王上4:12不太合，不过《洞悉圣经》指出了可以怎样调和。'
+    note: 'OpenBible 在萨尔塔巴角的认定，是它的第一个解析。'
 - name: Tell es-Saʽidiyeh, al este del Jordán
   geometry:
     type: point
@@ -57,6 +70,10 @@ candidates:
   coord_source: openbible:afa84ca
   coord_url: https://www.openbible.info/geo/ancient/afa84ca/zarethan
   note: Primera identificación de OpenBible, primera resolución.
+  zh:
+    name: '特尔赛义迪耶，在约旦河东'
+    reason: 'OpenBible 的第一个认定。《洞悉圣经》说河东的地点和上下文不合，不过在那里发现了许多铜器。'
+    note: 'OpenBible 的第一个认定，第一个解析。'
 summary: Lugar del valle del Jordán que sirve para situar Adán, donde se represó el río, y el sitio donde se fundió el cobre
   del templo. Perspicacia lo cree en la orilla oeste, sin sitio seguro.
 reason: 'Perspicacia «Zaretán»; Jos 3:16 y 1Re 7:46. Tres candidatos, porque Perspicacia no se decide por ningún sitio. OpenBible:
@@ -73,8 +90,20 @@ links:
 - title: 'Perspicacia: «Zaretán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zaret%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒拉但”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E6%8B%89%E4%BD%86/'
 - title: Josué 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/3/
   type: bible
+  zh:
+    title: '约书亚记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/3/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '撒拉但'
+  summary: '约旦河谷的地方，用来定位亚当，就是河水停住的地方，也是铸造圣殿铜器的地方。《洞悉圣经》认为它在西岸，没有确定的地点。'
+  reason: '《洞悉圣经》“撒拉但”；书3:16和王上7:46。有三个可能地点，因为《洞悉圣经》没有选定任何一个。OpenBible：只取这些点。'
+  checked_on: '2026-11-25'
+  status: pending

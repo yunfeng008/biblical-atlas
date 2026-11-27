@@ -3,6 +3,8 @@ id: jeiel-levita-de-josias
 name: Jeiel
 names:
 - name: Jeiel
+  zh:
+    name: 耶利
 perspicacia: 1200002406#8
 summary: Jefe de los levitas en tiempos de Josías. Con Conanías, Hasabías, Jozabad y otros jefes, aportó muchos animales que
   se ofrecieron en la gran Pascua.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jeiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9/
 disambiguation: Jefe levita de la Pascua de Josías (2Cr 35:9; Perspicacia «Jeiel», núm. 8); no el portero de David ni los
   demás Jeiel.
 relations:
@@ -25,6 +30,8 @@ relations:
   reason: 2Cr 35:9 lo cuenta entre los jefes de los levitas.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下35:9把他列在利未人的首领中。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -37,3 +44,11 @@ distinct_from:
 - jeiel-secretario
 - jeiel-descendiente-de-adonicam
 - jeiel-descendiente-de-nebo
+
+zh:
+  name: 耶利
+  disambiguation: 约西亚逾越节的利未人首领（代下35:9；《洞悉圣经》“耶利”第8条）；不是大卫的守门人，也不是其他耶利。
+  summary: 约西亚年间的利未人首领。他和歌楠雅、哈沙比雅、约撒拔等首领一起，献出许多牲畜，用于那盛大的逾越节。
+  reason: 《洞悉圣经》“耶利”第8条；代下35:9。
+  checked_on: '2026-11-27'
+  status: pending

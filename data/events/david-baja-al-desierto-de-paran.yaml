@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: 'entre c. 1090 y c. 1080 a.e.c. (tiempo narrativo: después de la muerte de Samuel y antes de que David se refugie
     en Gat)'
+  zh:
+    text: '约公元前1090年至约公元前1080年之间（叙事时间：撒母耳死后、大卫逃到迦特之前）'
 narrative_order:
   series: 1-samuel
   order: 25001
@@ -34,10 +36,22 @@ links:
 - title: 1 Samuel 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/25/
   type: bible
+  zh:
+    title: '撒母耳记上 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/25/'
 history:
 - date: '2026-09-29'
   change: 'Acababa en 1078, con la muerte de Saúl. Ahora acaba c. 1080: Samuel muere antes de que David se refugie en Gat,
     donde pasa dieciséis meses hasta esa muerte.'
   source: 1-samuel-25
+  zh:
+    change: '原来到1078年为止，以扫罗的死为终点。现在到约1080年为止：撒母耳死在大卫逃到迦特之前，大卫在迦特住了十六个月，直到扫罗去世。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫下到巴兰旷野'
+  summary: '撒母耳死后，仍在逃亡的大卫下到巴兰旷野。《洞悉圣经》认为那个地区可能一直延伸到别是巴附近，靠近犹大的山区。'
+  reason: '撒上25:1；《洞悉圣经》“巴兰”。它在西奈的地点不能定位大卫，大卫仍在迦密附近。日期：约公元前1090年（路得记由撒母耳写成，书卷表）到约公元前1080年，大卫去迦特的时候。'
+  checked_on: '2026-11-25'
+  status: 'pending'

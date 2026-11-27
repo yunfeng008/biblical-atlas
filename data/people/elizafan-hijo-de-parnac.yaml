@@ -3,6 +3,8 @@ id: elizafan-hijo-de-parnac
 name: Elizafán
 names:
 - name: Elizafán
+  zh:
+    name: 以利沙番
 perspicacia: 1200001324#2
 disambiguation: Elizafán hijo de Parnac, el jefe de Zabulón; no Elizafán hijo de Uziel, el levita.
 distinct_from:
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Elizafán, Elzafán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elizaf%C3%A1n-Elzaf%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利撒番”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%92%92%E7%95%AA/
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: 民数记 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/
 relations:
 - type: kin
   person: parnac
@@ -31,6 +39,8 @@ relations:
   reason: Nú 34:25 lo llama hijo de Parnac.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民34:25说他是巴拿的儿子。
 - type: kin
   person: zabulon-hijo-de-jacob
   word: ancestor
@@ -40,5 +50,15 @@ relations:
   reason: 'Nú 34:25: era el jefe de la tribu de Zabulón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民34:25：他是西布伦支派的首领。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 巴拿的儿子以利沙番，西布伦的首领；不是乌薛的儿子、利未人以利沙番。
+  name: 以利沙番
+  reason: 《洞悉圣经》“以利沙番、以利撒番”第2条；民34:25。
+  summary: 西布伦支派的首领，巴拿的儿子。耶和华选了他和其他首领，协助以利亚撒和约书亚把迦南分给各支派做产业。
+  checked_on: '2026-11-27'
+  status: pending

@@ -2,6 +2,8 @@
 id: isaac-reabre-los-pozos-de-abrahan
 title: Isaac reabre los pozos de Abrahán
 date:
+  zh:
+    text: '公元前1843年至1781年之间（叙事时间：亚伯拉罕去世之后、雅各逃往哈兰之前）'
   from: -1842
   to: -1780
   precision: range
@@ -41,5 +43,15 @@ links:
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: '创世记 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以撒重新挖开亚伯拉罕的井'
+  summary: '以撒兴旺，非利士人嫉妒他；亚比米勒请他离开。他在基拉耳谷重新挖开父亲的井，又挖了别的井：为埃色和西提拿争吵，到利河伯就不再争吵。'
+  reason: '《洞悉圣经》“亚比米勒”第2条和“以撒”第13段，把这事放在亚伯拉罕去世（公元前1843年）之后；雅各逃往哈兰是在公元前1781年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

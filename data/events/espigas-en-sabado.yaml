@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 e.c., tras la Pascua
+  zh:
+    text: '公元31年，逾越节之后'
 narrative_order:
   series: a7
   order: 30
@@ -31,3 +33,10 @@ sources:
 - jy-cap-31
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '门徒在安息日掐麦穗'
+  summary: '往加利利去的路上，门徒在安息日掐麦穗，法利赛人表示反对。耶稣提起大卫所做的事，称自己是安息日的主。'
+  reason: '附录A7-C第11行。表格给出的地点是“从耶路撒冷回来（？）”，所以不写地点；《耶稣》一书（第31章）说那是春天。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: pasjur-hijo-de-malkias
 name: Pasjur
 names:
 - name: Pasjur
+  zh:
+    name: 巴施户珥
 perspicacia: 1200003396#2
 disambiguation: El príncipe hijo de Malkías que Sedequías envió a Jeremías (Jer 21:1). No es el sacerdote hijo de Imer que
   lo puso en el cepo, ni el padre de Guedalías.
@@ -25,6 +27,9 @@ links:
 - title: 'Perspicacia: «Pasjur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pasjur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴施户珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%96%BD%E6%88%B7%E7%8F%A5/
 relations:
 - type: kin
   person: malkias-padre-de-pasjur
@@ -41,6 +46,8 @@ relations:
     3, lo recogen.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 耶21:1称他为玛基雅的儿子，代上9:12重复了这个环节；《洞悉圣经》“巴施户珥”第2条和“玛基雅”第3条都这样记载。
 - type: tie
   person: jeremias-profeta
   word: enemy
@@ -51,5 +58,15 @@ relations:
   reason: 'Jer 38:1-6: con otros tres príncipes pide al rey que mate a Jeremías; Perspicacia «Pasjur», núm. 2, lo recoge.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶38:1-6：他和其他三位首领一起求王杀死耶利米；《洞悉圣经》“巴施户珥”第2条也这样记载。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 玛基雅的儿子、首领巴施户珥，是西底家派去见耶利米的人（耶21:1）。不是把耶利米关进枷锁的祭司音麦的儿子巴施户珥，也不是基大利的父亲巴施户珥。
+  name: 巴施户珥
+  reason: 《洞悉圣经》“巴施户珥”第2条；耶21:1、2和38:1、4；代上9:12，按《洞悉圣经》“玛基雅”第3条，代上9:12的玛基雅之子巴施户珥就是同一个人。
+  summary: 西底家时代的犹大首领。耶路撒冷被围期间，他和祭司西番雅一起去求耶利米向耶和华求问；后来他求王把耶利米处死。
+  checked_on: '2026-11-27'
+  status: pending

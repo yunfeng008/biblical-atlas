@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 9
+  zh:
+    text: '公元33年尼散月9日'
 places:
 - jerusalen
 - betania
@@ -50,5 +52,15 @@ history:
 - date: '2026-09-29'
   change: 'Jerusalén pasa a primer lugar: es donde ocurre lo principal (Mt 21:10), y el mapa situaba a Jesús en Betania.'
   source: mateo-21
+  zh:
+    change: '耶路撒冷排第一：主要的事发生在那里（太21:10），地图却把耶稣定位在伯大尼。'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '骑驴进入耶路撒冷'
+  summary: '从伯法其出发，耶稣骑着驴下橄榄山，为耶路撒冷哀哭。众人欢呼他为王；随后他在圣殿里教导人、治病。'
+  reason: '附录A7-G的表格给出了日期和地点。可11:1的学习注释把进城定在尼散月9日的白天；《看看“美地”》“耶路撒冷和耶稣所认识的圣殿”（第4段）。'
+  search: '骑驴进耶路撒冷'
+  checked_on: '2026-11-25'
+  status: pending

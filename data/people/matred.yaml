@@ -3,6 +3,8 @@ id: matred
 name: Matred
 names:
 - name: Matred
+  zh:
+    name: 玛特列
 perspicacia: '1200002927'
 summary: Progenitora de Mehetabel y suegra de Hadar, el rey edomita. En Gé 36:39 el texto masorético la hace hija de Mezahab;
   la Peshitta y la Septuaginta, hijo.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Matred»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Matred/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛特列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E7%89%B9%E5%88%97/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: mezahab
@@ -30,5 +38,14 @@ relations:
   checked_on: '2026-10-12'
   word: parent
   status: verified
+  zh:
+    reason: 创36:39：米撒合的女儿；《洞悉圣经》“米撒合”不知道米撒合是她的父亲还是母亲。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛特列
+  reason: 《洞悉圣经》“玛特列”；创36:39。
+  summary: 米希大别的先祖，哈达（以东王）的岳母。创36:39的马索拉文本说她是米撒合的女儿；别西大译本和七十士译本作儿子。
+  checked_on: '2026-11-27'
+  status: pending

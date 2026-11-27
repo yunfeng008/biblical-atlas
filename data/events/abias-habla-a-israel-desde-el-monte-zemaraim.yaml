@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 980 y 978 a.e.c. (tiempo narrativo: reinado de Abías)'
+  zh:
+    text: '公元前980至978年间（叙事时间：亚比雅在位期间）'
 narrative_order:
   series: 2-cronicas
   order: 13003
@@ -36,3 +38,10 @@ sources:
 - tnm-a6-a
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '亚比雅在洗玛脸山上向耶罗波安和以色列人讲话'
+  summary: '面对一支人数比自己多一倍的军队，亚比雅提醒以色列人，耶和华把王国赐给了大卫家，又责备他们造金牛犊、设立祭司，求他们不要与耶和华争战。'
+  reason: '代下13:1-4把它放在亚比雅在位期间，按附录A6-A的表格是公元前980至978年；《洞悉圣经》“亚比雅”第5条和“洗玛脸”第2条。'
+  checked_on: '2026-11-25'
+  status: pending

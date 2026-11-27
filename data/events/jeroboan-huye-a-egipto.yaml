@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: después de la profecía de Ahíya y antes de morir Salomón)'
+  zh:
+    text: '公元前1014年至公元前998年之间（叙事时间：亚希雅的预言之后、所罗门去世之前）'
 narrative_order:
   series: 1-reyes
   order: 11040
@@ -38,5 +40,15 @@ links:
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: '列王纪上 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/11/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '耶罗波安逃往埃及，投奔示撒'
+  summary: '所罗门想杀耶罗波安，也许是因为知道了亚希雅的应许。耶罗波安逃到埃及，那里是示撒作王，留在那里直到所罗门去世。'
+  reason: '王上11:40和12:2；《洞悉圣经》“耶罗波安”第1条第3段和“示撒”。在亚希雅的预言之后，预言在二十年的工程结束之后，工程在公元前1014年完成（《洞悉圣经》“所罗门”），一直到所罗门去世，约公元前998年。'
+  checked_on: '2026-11-25'
+  status: pending

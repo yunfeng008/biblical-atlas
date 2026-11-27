@@ -3,6 +3,8 @@ id: galion
 name: Galión
 names:
 - name: Galión
+  zh:
+    name: '迦流'
 date:
   from: 51
   to: 52
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: verano de 51 a verano de 52 e.c.
+  zh:
+    text: '公元51年夏天到52年夏天'
 summary: Procónsul de Acaya del verano de 51 al de 52. Rechazó la acusación de los judíos contra Pablo porque no
   veía delito según la ley romana.
 reason: Perspicacia «Galión» (párr. 1 y 3) y el estudio 3 (párr. 25), con la inscripción de Delfos; Hch 18:12-17.
@@ -22,9 +26,15 @@ links:
 - title: 'Perspicacia: «Galión»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gali%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦流”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E6%B5%81/'
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/18/'
 perspicacia: '1200001603'
 checked_on: '2026-09-29'
 status: verified
@@ -39,6 +49,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 51-52 e.c.
+    zh:
+      text: '约公元51–52年'
   inferred: true
   sources:
   - it-acaya
@@ -48,3 +60,11 @@ relations:
     tribunal de Galión.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“亚该亚”：方伯从哥林多治理全省，徒18:12-17说保罗在迦流的审判台前。'
+zh:
+  name: '迦流'
+  summary: '亚该亚的方伯，从51年夏天任职到52年夏天。犹太人控告保罗，他拒绝受理，因为按罗马法律看不出有罪。'
+  reason: '《洞悉圣经》“迦流”（第1、3段）和研究3（第25段），依据德尔斐铭文；徒18:12-17。'
+  checked_on: '2026-11-25'
+  status: pending

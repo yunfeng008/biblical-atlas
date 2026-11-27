@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 608 y 607 a.e.c. (tiempo narrativo: entre el mensaje del año décimo y el del año undécimo, Eze 30:20)'
+  zh:
+    text: '公元前608至607年间（叙事时间：在第十年的信息和第十一年的信息之间，结30:20）'
 narrative_order:
   series: ezequiel
   order: 30001
@@ -52,11 +54,26 @@ links:
 - title: Ezequiel 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/30/
   type: bible
+  zh:
+    title: '以西结书 30（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/30/'
 - title: 'Perspicacia: «Tahpanés, Tahpanhés, Tehafnehés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tahpan%C3%A9s-Tahpanh%C3%A9s-Tehafneh%C3%A9s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“答比匿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%AD%94%E6%AF%94%E5%8C%BF/'
 not_claimed:
 - 'Que el mensaje sea de 591, como dicen Perspicacia «Tahpanés, Tahpanhés, Tehafnehés» y «Zoan»: manda La Atalaya de 2007,
   más reciente, que solo saca de su orden el mensaje del año 27 del destierro.'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '以西结宣布耶和华的日子临到埃及'
+  summary: '以西结宣布耶和华的日子到了：尼布甲尼撒和他的军队要使埃及遍地死人，它的盟友要倒下，它的城市要被烧毁，从挪弗和琐安到挪、欣、安、比伯实和答比匿。'
+  reason: '经文没有日期。2007年《守望台》和《以西结书》说，只有上一章的四节经文打破了次序：这条信息在公元前608年的信息和公元前607年的信息之间（结30:20）。不定位任何人。'
+  not_claimed:
+  - '这条信息是公元前591年的，像《洞悉圣经》“答比匿”和“琐安”所说：以2007年《守望台》为准，它更新，只把被掳第27年的信息移出次序。'
+  checked_on: '2026-11-25'
+  status: pending

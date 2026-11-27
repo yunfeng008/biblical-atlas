@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 777 y 762 a.e.c. (tiempo narrativo: a finales del reinado de Jotán)'
+  zh:
+    text: '公元前777–762年之间（叙事时间：在约坦作王末期）'
 narrative_order:
   series: 2-reyes
   order: 15037
@@ -35,8 +37,21 @@ links:
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: '列王纪下 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/'
 - title: 'Perspicacia: «Rezín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rez%C3%ADn/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利迅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E8%BF%85/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '利迅和比加开始攻打犹大'
+  summary: '约坦在位末年，耶和华开始差叙利亚王利迅和以色列王比加来攻打犹大。战争延续到亚哈斯作王的时候。'
+  reason: '王下15:37；《洞悉圣经》“利迅”第1条、“比加”和“约坦”第3条：骚扰从约坦作王末期（公元前777–762年，附录A6-B）开始，在亚哈斯手下继续。'
+  checked_on: '2026-11-25'
+  status: pending

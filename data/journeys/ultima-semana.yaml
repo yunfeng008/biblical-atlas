@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: del 9 al 14 de nisán de 33 e.c.
+  zh:
+    text: '公元33年尼散月9日到14日'
   detail:
     month: nisan
 narrative_order:
@@ -87,6 +89,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 9 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月9日'
     detail:
       month: nisan
       day: 9
@@ -98,6 +102,9 @@ stops:
   - tnm-b12-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在麻风病人西门家里吃饭；马利亚把贵重的香膏倒在他身上。他8日就到了（上一次旅程）。'
+    reason: '约12:2和太26:6把这次晚饭定在伯大尼。表B12-A把它定在尼散月9日开始时。日期见“马利亚膏耶稣”事件。'
 - order: 2
   place: betfague
   reference: Mt 21:1-7; Lu 19:29
@@ -109,6 +116,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 9 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月9日'
     detail:
       month: nisan
       day: 9
@@ -120,6 +129,9 @@ stops:
   - tnm-b12-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他派两个门徒去牵一头驴来。'
+    reason: '太21:1和路19:29带他到橄榄山坡上的伯法其。日期见“荣耀进耶路撒冷”事件。'
 - order: 3
   place: monte-de-los-olivos
   reference: Lu 19:37-44
@@ -131,6 +143,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 9 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月9日'
     detail:
       month: nisan
       day: 9
@@ -141,6 +155,9 @@ stops:
   - tnm-b12-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '群众在下坡时欢呼他；他为这座城哭了。'
+    reason: '路19:37把他定在橄榄山下坡，已经靠近那座城。日期见“荣耀进耶路撒冷”事件。'
 - order: 4
   place: jerusalen
   reference: Mt 21:10-17; Mr 11:11
@@ -152,6 +169,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 9 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月9日'
     detail:
       month: nisan
       day: 9
@@ -163,6 +182,9 @@ stops:
   - tnm-b12-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '全城都骚动了；他察看圣殿里的一切。'
+    reason: '太21:10和可11:11让他进了耶路撒冷和圣殿。日期见“荣耀进耶路撒冷”事件。'
 - order: 5
   place: betania
   reference: Mr 11:11; Mt 21:17
@@ -174,6 +196,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 10 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月10日'
     detail:
       month: nisan
       day: 10
@@ -186,6 +210,9 @@ stops:
   - tnm-b12-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在那里和十二个人过夜。'
+    reason: '可11:11和太21:17：天色已晚，他出去到伯大尼住下。犹太人的一天从日落开始。日期见“尼散月10日在伯大尼过夜”事件。'
 - order: 6
   place: jerusalen
   reference: Mr 11:12-19
@@ -197,6 +224,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 10 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月10日'
     detail:
       month: nisan
       day: 10
@@ -207,6 +236,9 @@ stops:
   - tnm-b12-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在路上咒诅一棵无花果树，洁净圣殿。'
+    reason: '可11:12、15：第二天他离开伯大尼，进耶路撒冷去。日期见“无花果树被咒诅与洁净圣殿”事件。'
 - order: 7
   place: betania
   reference: Mr 11:19
@@ -218,6 +250,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 11 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月11日'
     detail:
       month: nisan
       day: 11
@@ -230,6 +264,9 @@ stops:
   - tnm-b12-a
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '路21:37说那些日子他晚上住在橄榄山上，伯大尼就在那里。'
+    reason: '可11:19说他们傍晚出城，几处学习注释和路21:37的注释把他们带到伯大尼。尼散月11日从日落开始。日期见“枯干无花果树的教训”事件。'
 - order: 8
   place: jerusalen
   reference: Mr 11:20–12:44
@@ -241,6 +278,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 11 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月11日'
     detail:
       month: nisan
       day: 11
@@ -252,6 +291,9 @@ stops:
   - tnm-b12-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在圣殿里教导的最后一天；寡妇的捐献。'
+    reason: '可11:20、27：早上他们经过那棵无花果树，又回耶路撒冷去。日期见“枯干无花果树的教训”事件。'
 - order: 9
   place: monte-de-los-olivos
   reference: Mt 24:3–25:46; Mr 13:3
@@ -263,6 +305,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 11 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月11日'
     detail:
       month: nisan
       day: 11
@@ -274,6 +318,9 @@ stops:
   - tnm-b12-a
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '他讲了自己临在的预兆。'
+    reason: '太24:3和可13:3让他坐在橄榄山上，对着圣殿。日期见“他临在的预兆”事件。'
 - order: 10
   place: betania
   reference: Mt 26:1, 2; Mr 14:1
@@ -285,6 +332,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 12 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月12日'
     detail:
       month: nisan
       day: 12
@@ -299,6 +348,9 @@ stops:
   - jy-cap-115
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '他又回去那里住下，白天和使徒们单独在一起，没有公开露面。'
+    reason: '路21:37的学习注释：他最后的日子里，晚上出去到伯大尼。尼散月12日从讲完临在预兆后的日落开始；表B12-B和《耶稣——道路、真理、生命》第115章给出这一天。'
 - order: 11
   place: betania
   reference: Mr 14:12, 13; Lu 22:7, 8
@@ -310,6 +362,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 13 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月13日'
     detail:
       month: nisan
       day: 13
@@ -323,6 +377,9 @@ stops:
   - jy-cap-115
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '在那里的最后一夜。下午他派彼得和约翰进城预备逾越节；他傍晚到达。'
+    reason: '《耶稣——道路、真理、生命》第115章：在伯大尼的第六个、也是最后一个夜晚开启尼散月13日，耶稣派两个人去的时候还在那里。可14:12和路22:7的注释把预备工作定在13日。'
 - order: 12
   place: jerusalen
   reference: Mt 26:17-29; Mr 14:15; Lu 22:12; Jn 13:1–17:26
@@ -334,6 +391,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 14 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月14日'
     detail:
       month: nisan
       day: 14
@@ -348,6 +407,9 @@ stops:
   - tnm-b12-b
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '预备工作是13日的；逾越节的晚餐在楼上的房间里，尼散月14日开始时吃。'
+    reason: '太26:18吩咐在城里预备逾越节，太26:20说他在傍晚吃晚餐；可14:15和路22:12讲了楼上的房间。日期见“最后的逾越节”事件。'
 - order: 13
   place: getsemani
   reference: Mt 26:30, 36-56; Jn 18:1-12
@@ -359,6 +421,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 14 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月14日'
     detail:
       month: nisan
       day: 14
@@ -372,6 +436,9 @@ stops:
   - tnm-b12-b
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他祷告，被人逮捕。'
+    reason: '太26:30、36带他们到橄榄山和客西马尼，约18:1说他们过了汲沦溪。日期见“在客西马尼被捕”事件。'
 - order: 14
   place: jerusalen
   reference: Mt 26:57–27:31; Lu 23:7-12; Jn 18:13–19:16
@@ -383,6 +450,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 14 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月14日'
     detail:
       month: nisan
       day: 14
@@ -397,6 +466,9 @@ stops:
   - tnm-a7-h
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '在亚那、该亚法和公会面前，在彼拉多和希律面前。'
+    reason: '太26:57和约18:13、28带他到亚那和该亚法家里，后来到总督府。日期见“在公会受审”和“在彼拉多和希律面前”事件。'
 - order: 15
   place: golgota
   reference: Mt 27:33-56; Jn 19:17-30
@@ -408,6 +480,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 14 de nisán de 33 e.c., hacia las 3 de la tarde
+    zh:
+      text: '公元33年尼散月14日，下午约3点'
     detail:
       month: nisan
       day: 14
@@ -419,3 +493,12 @@ stops:
   - tnm-a7-h
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '约在第九个小时，就是下午3点左右，他死了。'
+    reason: '太27:33和约19:17带他到叫各各他的地方。地点和日期见“耶稣之死”事件。'
+zh:
+  name: '最后一周，从伯大尼到各各他'
+  summary: '他从伯大尼骑着驴进耶路撒冷，三天在圣殿里教导，夜里回伯大尼。他吃了逾越节晚餐，在客西马尼被捕，受审，死在各各他。'
+  reason: '四本福音书给出各站；日子见表A7-G、A7-H、B12-A和B12-B，各站都依据有确定日期的事件。'
+  checked_on: '2026-11-25'
+  status: pending

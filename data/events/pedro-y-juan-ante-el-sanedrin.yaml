@@ -45,21 +45,42 @@ history:
 - date: '2026-09-29'
   change: 'El año pasa de 33-34 a 33: Perspicacia «Herodes», núm. 2, pone esta liberación en 33, poco después de Pentecostés.'
   source: it-herodes
+  zh:
+    change: '年份从33-34年改为33年：《洞悉圣经》“希律”第2条把这次释放定在33年，五旬节后不久。'
 - date: '2026-09-29'
   change: El arresto de Hch 4:1-4 pasa a ser un suceso propio, así que este empieza en 4:5.
   source: hechos-4
+  zh:
+    change: '徒4:1-4的逮捕另立一件事，所以这件事从4:5开始。'
 - date: '2026-09-29'
   change: 'El arresto (4:1-4) y la oración de los discípulos (4:23-31) son escenas aparte: cambian el sitio, el día o los
     protagonistas.'
   source: hechos-4
+  zh:
+    change: '逮捕（4:1-4）和门徒的祷告（4:23-31）是另外的场景：地点、日期或主要人物都不同。'
 - date: '2026-09-29'
   change: 'El resumen se ciñe al juicio: el arresto y la cifra de 5.000 pasan al suceso de Hch 4:1-4.'
   source: hechos-4
+  zh:
+    change: '概述只讲审判：逮捕和五千人的数目归入徒4:1-4那件事。'
 - date: '2026-09-29'
   change: Se añaden Juan y Alejandro, los otros dos que Hch 4:6 nombra, y la fuente del año.
   source: it-juan
+  zh:
+    change: '加上约翰和亚历山大，徒4:6还点名了他们两人，以及年份的来源。'
 - date: '2026-09-29'
   change: La nota decía que ninguna fuente daba el año; Perspicacia «Herodes» sí lo da.
   source: it-herodes
+  zh:
+    change: '注释原来认为没有任何来源给出年份；《洞悉圣经》“希律”确实给了。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '彼得和约翰在犹太领袖面前'
+  summary: '第二天，在亚那、该亚法、约翰、亚历山大和其他犹太领袖面前，彼得说瘸子是靠耶稣的名得医治的。他们禁止门徒传讲，门徒回答说不能闭口不言；他们受到威胁后获释。'
+  reason: '《洞悉圣经》“彼得”（第18段）、“约翰”（第3条第29段，和第5条）和“亚历山大”（第3条）；徒4:6的学习注释确认亚那和该亚法是谁。年份出自《洞悉圣经》“希律”第2条。'
+  search: '彼得和约翰在公会面前'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '《洞悉圣经》“希律”第2条把释放两位使徒的那天定在33年，五旬节后不久；《为上帝的王国作彻底的见证》第4章说，那是耶稣被定罪后的几个星期。'

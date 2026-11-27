@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 905-898 a.e.c.
+  zh:
+    text: '约公元前905–898年'
 places:
 - jerusalen
 summary: Seis años de usurpación en Jerusalén.
@@ -25,3 +27,10 @@ sources:
 search: Atalía rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '亚他利雅在犹大作王'
+  summary: '在耶路撒冷篡位六年。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。在位年数见王下11章。'
+  search: '亚他利雅 王'
+  checked_on: '2026-11-27'
+  status: pending

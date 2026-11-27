@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1037 y 1027 a.e.c. (tiempo narrativo: la dote de la boda de Salomón con la hija del faraón)'
+  zh:
+    text: '公元前1037年至公元前1027年之间（叙事时间：所罗门迎娶法老女儿的嫁妆）'
 narrative_order:
   series: 1-reyes
   order: 3001
@@ -32,8 +34,21 @@ links:
 - title: 'Perspicacia: «Guézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gu%C3%A9zer/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基瑟”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%91%9F/'
 - title: 1 Reyes 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/9/
   type: bible
+  zh:
+    title: '列王纪上 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/9/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '法老攻取基色，把城送给女儿'
+  summary: '一位埃及法老攻打基色，放火烧城，杀了住在那里的迦南人。然后在他女儿离开埃及时，把城送给她作嫁妆，她已经嫁给了所罗门。'
+  reason: '王上9:16和该节的学习注释：这是法老女儿的嫁妆，正如《洞悉圣经》“基瑟”第2段所说。按婚礼的日期：所罗门已经作王（公元前1037年），圣殿还没有建好（公元前1027年，研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

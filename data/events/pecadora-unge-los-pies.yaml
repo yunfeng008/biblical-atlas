@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 e.c., tras la Pascua
+  zh:
+    text: '公元31年，逾越节之后'
 narrative_order:
   series: a7
   order: 37
@@ -30,3 +32,10 @@ sources:
 - jy-cap-40
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '一个罪妇膏耶稣的脚'
+  summary: '在法利赛人西门的家里，一个被称为罪人的女人用眼泪打湿耶稣的脚，又用香膏膏他的脚。耶稣用两个欠债人的比喻教导说，蒙赦越多，爱得越多。'
+  reason: '附录A7-C第18行：加利利，拿因或附近。《洞悉圣经》“西门”（第5条）确认那位法利赛人主人是谁。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: beno
 name: Beno
 names:
 - name: Beno
+  zh:
+    name: 比挪
 perspicacia: '1200000642'
 summary: Levita merarita de la línea de Jaazías que vivió en tiempos de David.
 reason: Perspicacia «Beno»; 1Cr 24:26, 27.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Beno»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Beno/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比挪”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8C%AA/
 relations:
 - type: kin
   person: jaazias
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 24:26, 27 lo nombra el primero de los hijos de Jaazías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:26、27说他是雅西雅的儿子中排第一的。
 - type: kin
   person: soham
   word: brother
@@ -33,6 +40,8 @@ relations:
   reason: 1Cr 24:27 da a Beno, Soham, Zacur e Ibrí como hijos de Jaazías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:27说比挪、朔含、撒刻和以比利是雅西雅的儿子。
 - type: kin
   person: zacur-hijo-de-jaazias
   word: brother
@@ -42,6 +51,8 @@ relations:
   reason: 1Cr 24:27 da a Beno, Soham, Zacur e Ibrí como hijos de Jaazías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:27说比挪、朔含、撒刻和以比利是雅西雅的儿子。
 - type: kin
   person: ibri
   word: brother
@@ -51,5 +62,14 @@ relations:
   reason: 1Cr 24:27 da a Beno, Soham, Zacur e Ibrí como hijos de Jaazías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:27说比挪、朔含、撒刻和以比利是雅西雅的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 比挪
+  reason: 《洞悉圣经》“比挪”；代上24:26、27。
+  summary: 米拉利的利未人，雅西雅一系的人，生活在大卫时代。
+  checked_on: '2026-11-27'
+  status: pending

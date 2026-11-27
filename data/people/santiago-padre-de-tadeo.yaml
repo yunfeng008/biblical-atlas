@@ -4,6 +4,9 @@ name: Santiago
 names:
 - name: Santiago
   note: El texto solo lo nombra como padre del apóstol Judas (Lu 6:16; Hch 1:13).
+  zh:
+    name: '雅各'
+    note: '经文只提到他是使徒犹大的父亲（路6:16；徒1:13）。'
 perspicacia: 1200002313#1
 disambiguation: El padre del apóstol Judas, al que también llaman Tadeo (Lu 6:16). No es ninguno de los dos apóstoles llamados
   Santiago ni el medio hermano de Jesús.
@@ -22,9 +25,23 @@ links:
 - title: 'Perspicacia: «Santiago»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Santiago/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅各”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%90%84/'
 - title: Lucas 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/6/
   type: bible
+  zh:
+    title: '路加福音 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/6/'
 search: Santiago padre de Judas
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '雅各'
+  search: '雅各，犹大的父亲'
+  disambiguation: '使徒犹大的父亲，也叫达太（路6:16）。不是两位名叫雅各的使徒，也不是耶稣同母异父的兄弟雅各。'
+  summary: '使徒犹大的父亲，也叫达太。圣经提到他，只是为了指明他的儿子。'
+  reason: '《洞悉圣经》“雅各”第1条；路6:16。《洞悉圣经》“犹大”第3条提醒，希腊文没有标明亲等，新世界译本读作“儿子”。'
+  checked_on: '2026-11-25'
+  status: pending

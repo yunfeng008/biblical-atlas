@@ -3,9 +3,14 @@ id: adami-nequeb
 name: Adamí-Néqueb
 names:
 - name: Adamí-Néqueb
+  zh:
+    name: '亚大米尼吉'
 - name: Khirbet et-Tell (Tel Adami)
   modern: true
   note: Sitio con el que Perspicacia suele identificar el lugar, entre Tiberíades y el monte Tabor.
+  zh:
+    name: '基尔贝特特尔（特尔亚大米）'
+    note: '《洞悉圣经》通常认定该地的地点，在提比哩亚与他泊山之间。'
 type: city
 lat: 32.749167
 lon: 35.459167
@@ -24,8 +29,21 @@ links:
 - title: 'Perspicacia: «Adamí-néqueb»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adam%C3%AD-n%C3%A9queb/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚大米尼吉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A4%A7%E7%B1%B3%E5%B0%BC%E5%90%89/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚大米尼吉'
+  summary: '拿弗他利南部的地方，在提比哩亚与他泊之间的半路上。从这里可控制连接基列与亚柯平原的道路关口。'
+  reason: '《洞悉圣经》“亚大米尼吉”；书19:33。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在基尔贝特特尔（特尔亚大米）的点。'
+  checked_on: '2026-11-25'
+  status: pending

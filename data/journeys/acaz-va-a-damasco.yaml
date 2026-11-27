@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y 746 a.e.c. (tiempo narrativo: tras la toma de Damasco, en el reinado de Acaz)'
+  zh:
+    text: '公元前762年到746年之间（叙事时间：攻取大马士革之后，亚哈斯在位期间）'
 companions: []
 summary: Tomada Damasco por los asirios, Acaz va allí a ver a Tiglat-Piléser. Envía al sacerdote Uriya el dibujo de un altar
   que ve en la ciudad y, al volver a Jerusalén, presenta ofrendas en la copia.
@@ -36,6 +38,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y 746 a.e.c. (tiempo narrativo: tras la toma de Damasco, en el reinado de Acaz)'
+    zh:
+      text: '公元前762年到746年之间（叙事时间：攻取大马士革之后，亚哈斯在位期间）'
   note: Salida. Desde Damasco manda el dibujo del altar a Uriya, que lo construye aquí antes de que vuelva.
   reason: 2Re 16:2 lo hace reinar en Jerusalén, y 16:10, 11 manda el modelo al sacerdote Uriya, que lo levanta allí mientras
     el rey está fuera. Suceso acaz-va-a-damasco-a-ver-a-tiglat-pileser.
@@ -45,6 +49,9 @@ stops:
   - it-uriya
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发站。他从大马士革把祭坛的图样寄给乌利亚，乌利亚在他回来之前就把祭坛造在这里。'
+    reason: '王下16:2说他在耶路撒冷作王，王下16:10、11说他把图样寄给祭司乌利亚，乌利亚在王外出期间把祭坛立在那里。“亚哈斯去大马士革见提革拉·毗列色”事件。'
 - order: 2
   place: damasco
   reference: 2Re 16:10, 11
@@ -56,6 +63,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y 746 a.e.c. (tiempo narrativo: tras la toma de Damasco, en el reinado de Acaz)'
+    zh:
+      text: '公元前762年到746年之间（叙事时间：攻取大马士革之后，亚哈斯在位期间）'
   note: null
   reason: '2Re 16:10: va a Damasco a ver al rey de Asiria. Suceso acaz-va-a-damasco-a-ver-a-tiglat-pileser.'
   sources:
@@ -64,6 +73,8 @@ stops:
   - it-damasco
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王下16:10：他去大马士革见亚述王。“亚哈斯去大马士革见提革拉·毗列色”事件。'
 - order: 3
   place: jerusalen
   reference: 2Re 16:12-16
@@ -75,6 +86,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y 746 a.e.c. (tiempo narrativo: tras el viaje de Acaz a Damasco)'
+    zh:
+      text: '公元前762年到746年之间（叙事时间：亚哈斯去大马士革之后）'
   note: Aparta el altar de cobre y ordena usar el nuevo.
   reason: '2Re 16:12: vuelve de Damasco y ve el altar ya hecho. Suceso uriya-construye-un-altar-como-el-de-damasco.'
   sources:
@@ -82,3 +95,12 @@ stops:
   - it-uriya
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他把铜坛挪开，下令使用新坛。'
+    reason: '王下16:12：他从大马士革回来，看见祭坛已经造好了。“乌利亚照大马士革的样式造祭坛”事件。'
+zh:
+  name: '亚哈斯去大马士革'
+  summary: '亚述人攻取大马士革后，亚哈斯去那里见提革拉·毗列色。他把在城里看见的一座祭坛的图样寄给祭司乌利亚，回到耶路撒冷后，在仿造的祭坛上献祭。'
+  reason: '王下16:10-12给出从耶路撒冷出发和返回。日期见“亚哈斯去大马士革见提革拉·毗列色”和“乌利亚照大马士革的样式造祭坛”事件。'
+  checked_on: '2026-11-25'
+  status: pending

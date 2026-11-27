@@ -3,6 +3,8 @@ id: sual
 name: Sual
 names:
 - name: Sual
+  zh:
+    name: 书亚
 perspicacia: '1200004089#1'
 summary: Aserita, hijo de Zofá y cabeza de su tribu.
 reason: Perspicacia «Sual», núm. 1; 1Cr 7:36, 40.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Sual»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sual/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“舒亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%88%92%E4%BA%9A/
 relations:
 - type: kin
   person: zofa
@@ -23,5 +28,14 @@ relations:
   reason: 1Cr 7:36 lo cuenta entre los hijos de Zofá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:36把他列在琐法的儿子们当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 书亚
+  reason: 《洞悉圣经》“书亚”第1条；代上7:36、40。
+  summary: 亚设人，琐法的儿子，是本支派的一个首领。
+  checked_on: '2026-11-27'
+  status: pending

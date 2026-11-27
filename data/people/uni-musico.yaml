@@ -3,6 +3,8 @@ id: uni-musico
 name: Uní
 names:
 - name: Uní
+  zh:
+    name: 乌尼
 perspicacia: 1200004514#1
 disambiguation: El músico de David; no el levita de guardia de los días de Jesúa (Perspicacia «Uní», núm. 2).
 summary: Músico levita que tocó instrumento de cuerda en la procesión que subió el Arca a Jerusalén.
@@ -14,7 +16,18 @@ links:
 - title: 'Perspicacia: «Uní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Un%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E5%B0%BC/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - uni-levita-de-guardia
+
+zh:
+  disambiguation: 大卫的乐师乌尼，不是大祭司耶书亚时代值班的利未人（《洞悉圣经》“乌尼”第2条）。
+  name: 乌尼
+  reason: 《洞悉圣经》“乌尼”第1条；代上15:18、20。
+  summary: 利未乐师，在约柜被抬上耶路撒冷的队伍中弹奏弦乐器。
+  checked_on: '2026-11-27'
+  status: pending

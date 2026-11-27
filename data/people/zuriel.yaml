@@ -3,6 +3,8 @@ id: zuriel
 name: Zuriel
 names:
 - name: Zuriel
+  zh:
+    name: 苏列
 perspicacia: '1200004772'
 date:
   from: -1511
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1512 a.e.c.
+  zh:
+    text: 公元前1512年
 summary: Levita, hijo de Abihail, al frente de la casa paterna de los meraritas en el desierto. Sus familias acampaban al
   norte del tabernáculo y se ocupaban de armazones, barras, columnas y bases.
 reason: Perspicacia «Zuriel» y «Meraritas»; Nú 3:33-37. Su fecha es la del registro de los levitas, un año después del éxodo
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Zuriel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zuriel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“苏列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8B%8F%E5%88%97/
 - title: Números 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/3/
   type: bible
+  zh:
+    title: 民数记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/3/
 relations:
 - type: kin
   person: abihail-padre-de-zuriel
@@ -40,6 +50,8 @@ relations:
   reason: Nú 3:35 lo llama hijo de Abihail.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民3:35称他为亚比孩的儿子。
 - type: kin
   person: merari
   word: ancestor
@@ -51,6 +63,8 @@ relations:
   reason: 'Perspicacia «Zuriel»: principal de los levitas meraritas, que descendían de Merarí (Nú 3:33, 35).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“苏列”：他是米拉利族利未人的首领，米拉利人出自米拉利（民3:33、35）。
 - type: lived_in
   place: desierto-de-sinai
   inferred: false
@@ -62,5 +76,14 @@ relations:
     el desierto de Sinaí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民3:14、35：他带领的家族在利未人登记时安营在会幕北边，当时在西奈旷野。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 苏列
+  reason: 《洞悉圣经》“苏列”和“米拉利人”；民3:33-37。他的日期是利未人登记的日期，出埃及一年后（公元前1512年，《洞悉圣经》“民数记”）。
+  summary: 利未人，亚比孩的儿子，是旷野中米拉利族长的首领。他的家族安营在会幕北边，负责搬运框架、横木、柱子和底座。
+  checked_on: '2026-11-27'
+  status: pending

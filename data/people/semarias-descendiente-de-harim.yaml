@@ -3,6 +3,8 @@ id: semarias-descendiente-de-harim
 name: Semarías
 names:
 - name: Semarías
+  zh:
+    name: 示玛利雅
 perspicacia: 1200004001#3
 summary: Israelita de los hijos de Harim. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Semarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E5%88%A9%E9%9B%85/
 relations:
 - type: kin
   person: harim-cabeza-de-familia
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:32把他列在哈林的子孙当中；《洞悉圣经》“示玛利雅”第3条。
 checked_on: '2026-10-13'
 status: verified
 disambiguation: El de los hijos de Harim de Esd 10:32; no los demás Semarías que registra Perspicacia.
@@ -32,3 +39,11 @@ distinct_from:
 - semarias-descendiente-de-binui
 - semarias-el-benjaminita
 - semarias-hijo-de-rehoboam
+
+zh:
+  disambiguation: 拉10:32提到的哈林子孙中的示玛利雅；不是《洞悉圣经》记载的其他示玛利雅。
+  name: 示玛利雅
+  reason: 《洞悉圣经》“示玛利雅”第3条；拉10:32、44。
+  summary: 哈林子孙中的以色列人。他娶了外邦女子，以斯拉纠正这些婚姻时（公元前468—467年），他把妻子儿女都打发走了。
+  checked_on: '2026-11-27'
+  status: pending

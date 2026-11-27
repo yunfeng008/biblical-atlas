@@ -3,9 +3,14 @@ id: refidim
 name: Refidim
 names:
 - name: Refidim
+  zh:
+    name: '利非订'
 parts:
 - name: Jehová-Nisí
   note: Nombre del altar que Moisés levantó allí tras vencer a los amalequitas; quiere decir que Jehová es su poste de señal.
+  zh:
+    name: '耶和华尼西'
+    note: '摩西在那里击败亚玛力人后所筑坛的名称；意为耶和华是他的旌旗。'
 type: region
 lat: 28.623056
 lon: 33.880278
@@ -29,8 +34,21 @@ links:
 - title: 'Perspicacia: «Refidim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Refidim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利非订”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E9%9D%9E%E8%AE%A2/'
 - title: Éxodo 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/17/
   type: bible
+  zh:
+    title: '出埃及记 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/17/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '利非订'
+  summary: '以色列人到西奈之前最后一处营地。在那里缺水，百姓与摩西争闹；在那里约书亚率领以色列人打败了亚玛力人。'
+  reason: '《洞悉圣经》“利非订”和“耶和华尼西”；出17:1，8-16；19:2。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在瓦迪雷法伊耶德的点，位于传统西奈山西北。《洞悉圣经》说许多地理学家这样认定，但并不确定。'
+  checked_on: '2026-11-27'
+  status: pending

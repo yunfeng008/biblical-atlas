@@ -3,13 +3,24 @@ id: hammat
 name: Hammat
 names:
 - name: Hammat
+  zh:
+    name: '哈末'
 - name: Hamot-Dor
   note: Nombre de la ciudad levita en Jos 21:32; Perspicacia «Hamot-dor» dice que al parecer es Hammat.
+  zh:
+    name: '哈莫多珥'
+    note: '书21:32给利未城市起的名字；《洞悉圣经》“哈莫多珥”说，它看来就是哈末。'
 - name: Hamón
   note: Al parecer, la misma ciudad (1Cr 6:76).
+  zh:
+    name: '哈们'
+    note: '看来是同一座城（代上6:76）。'
 - name: Hammam Tabariyeh (Hame Teveriya)
   modern: true
   note: Fuentes termales al sur de Tiberíades con las que Perspicacia suele relacionar la ciudad de Neftalí.
+  zh:
+    name: '塔巴里耶温泉（太巴列温泉）'
+    note: '提比哩亚以南的温泉，《洞悉圣经》一般认为拿弗他利的城市就是它。'
 type: city
 lat: 32.766368
 lon: 35.550553
@@ -32,14 +43,33 @@ links:
 - title: 'Perspicacia: «Hammat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hammat/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈末”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%9C%AB/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 - title: 'Perspicacia: «Hamot-dor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hamot-dor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈莫多珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%8E%AB%E5%A4%9A%E7%8F%A5/'
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: '约书亚记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '哈末'
+  summary: '拿弗他利在加利利海边、提比哩亚以南的设防城市，有温泉。它看来就是分给革顺人的哈莫多珥，也是代上6:76的哈们。'
+  reason: '《洞悉圣经》“哈末”第2条、“哈莫多珥”和“哈们”第2条；书19:35；21:32；代上6:76。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 在塔巴里耶温泉（太巴列温泉）的点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: otoño de 58 e.c.
+  zh:
+    text: '公元58年秋天'
   detail:
     season: autumn
 narrative_order:
@@ -36,5 +38,15 @@ links:
 - title: Hechos 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/27/
   type: bible
+  zh:
+    title: '使徒行传 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/27/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '天使在暴风雨中鼓励保罗'
+  summary: '经过多日暴风雨，保罗站在船上的人面前说：上帝的天使夜间告诉他，他必定要在该撒面前受审，所有人都将活下来。只有船会沉没，靠近一个岛。'
+  reason: '徒27:21-26；《洞悉圣经》“凯撒”把这信息和向尼禄的上诉联系起来。他们在亚得里亚海漂流（徒27:27），预告的岛是马耳他（27:26的互见经文），还很远：这件事没有把任何人定位在某地。'
+  checked_on: '2026-11-25'
+  status: pending

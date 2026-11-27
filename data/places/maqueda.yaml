@@ -3,10 +3,15 @@ id: maqueda
 name: Maquedá
 names:
 - name: Maquedá
+  zh:
+    name: 玛基大
 parts:
 - name: Cueva de Maquedá
   near: true
   note: Cueva cercana a la ciudad donde se escondieron los cinco reyes y donde quedaron enterrados (Jos 10:16-27).
+  zh:
+    name: 玛基大洞
+    note: 城附近的洞，五个王藏在那里，也葬在那里（书10:16-27）。
 type: city
 lat: 31.728465
 lon: 34.953544
@@ -26,12 +31,28 @@ links:
 - title: 'Perspicacia: «Maquedá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maqued%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛基大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%9F%BA%E5%A4%A7/
 - title: Josué 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/10/
   type: bible
+  zh:
+    title: 约书亚记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/10/
 - title: Josué 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/12/
   type: bible
+  zh:
+    title: 约书亚记 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/12/
 checked_on: '2026-09-29'
 status: verified
 coord_note: Punto de Khirbet el-Kheishum, la identificación tentativa de Perspicacia. OpenBible pone primero otra.
+zh:
+  coord_note: 基尔贝特·海舒姆的点，《洞悉圣经》暂定的认定。OpenBible 先列出的是另一个。
+  name: 玛基大
+  reason: 《洞悉圣经》“玛基大”：地点不知道，可能是基尔贝特·海舒姆；书10:16-28；15:41。OpenBible：只取这个点。
+  summary: 示非拉的迦南王城。五个亚摩利王藏在附近的一个洞里，后来就葬在洞里；同一天，约书亚攻取这座城，把它毁了。它归了犹大。
+  checked_on: '2026-11-25'
+  status: pending

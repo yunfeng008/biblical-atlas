@@ -9,12 +9,16 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+  zh:
+    text: 约公元前1450–约公元前1400年之间（叙事时间：约书亚死后几年，非尼哈仍任大祭司）
 narrative_order:
   series: jueces-apendice
   order: 19015
   elapsed:
     days: 0
     reason: 'Jue 19:14-16: llegan a Guibeá cuando se pone el sol de ese mismo día, y esa noche el anciano los acoge.'
+    zh:
+      reason: 士19:14-16：他们在当天日落时到达基比亚，当晚老人接待他们。
 places:
 - guibea-de-benjamin
 people: []
@@ -35,10 +39,22 @@ links:
 - title: Jueces 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/19/
   type: bible
+  zh:
+    title: 士师记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/19/
 history:
 - date: '2026-09-29'
   change: 'Pasa de la serie jueces a jueces-apendice. Perspicacia «Jueces, Libro de», «Orden del libro», pone los capítulos
     19 a 21 poco después de morir Josué, aparte de los jueces; en su serie adelantaban Jue 1:8-11:3.'
   source: it-jueces
+  zh:
+    change: 从士师系列改到士师记附录系列。《洞悉圣经》“士师记”中“本书的次序”一节把第19至21章放在约书亚死后不久，与士师分开；在它的系列中，这些章节排在士1:8–11:3之前。
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: 以法莲的老人接待利未人在基比亚过夜
+  summary: 基比亚没有人招待他们过夜，他们在广场上等候。天黑时，一个住在那里的以法莲山区外乡老人把他们带回家，给驴喂食。
+  reason: 《洞悉圣经》“士师记”中“本书的次序”一节：第19至21章的事很可能发生在约书亚死后几年，约公元前1450年（研究3）。最后的界限是一代人的时间：非尼哈仍任大祭司（《洞悉圣经》“非尼哈”）。
+  checked_on: '2026-11-25'
+  status: pending

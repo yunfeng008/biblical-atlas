@@ -2,6 +2,8 @@
 id: decima-plaga-mueren-los-primogenitos
 title: 'Décima plaga: mueren los primogénitos de Egipto'
 date:
+  zh:
+    text: '公元前1513年尼散月14日'
   from: -1512
   to: -1512
   precision: day
@@ -38,5 +40,15 @@ links:
 - title: Éxodo 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/12/
   type: bible
+  zh:
+    title: '出埃及记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/12/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '第十灾：埃及的长子死了'
+  summary: '半夜，耶和华杀了埃及所有的长子，从法老的儿子到囚犯的儿子，还有头生的牲畜。没有一家埃及人没有死人，哭声遍布全国。'
+  reason: '出11:4-6预告了这事。《洞悉圣经》“逾越节”中“关于如何守节的法律”一节：这事发生在头一次逾越节之夜，公元前1513年亚笔月14日，是对埃及众神的审判。'
+  checked_on: '2026-11-25'
+  status: pending

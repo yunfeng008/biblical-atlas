@@ -3,6 +3,8 @@ id: jonas-profeta
 name: Jonás
 names:
 - name: Jonás
+  zh:
+    name: 约拿
 disambiguation: El profeta hijo de Amitái; no es Jonás, el padre del apóstol Pedro.
 date:
   from: -843
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 844 a.e.c.
+  zh:
+    text: 约公元前844年
 summary: Hijo de Amitái, de Gat-Héfer. Predijo que Jeroboán II recuperaría territorio de Israel. Huyó hacia Tarsis en vez
   de ir a Nínive; un gran pez lo tragó. Luego predicó allí; la ciudad se arrepintió y el perdón divino lo enfureció.
 reason: Perspicacia «Jonás», núm. 1, párr. 1-9; 2Re 14:25 y Jon 1-4. La Tabla de los libros y el estudio 3 fechan el libro
@@ -31,9 +35,15 @@ links:
 - title: 'Perspicacia: «Jonás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jon%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8B%BF/
 - title: Jonás 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jon%C3%A1s/1/
   type: bible
+  zh:
+    title: 约拿书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E6%8B%BF%E4%B9%A6/1/
 relations:
 - type: lived_in
   place: gat-hefer
@@ -44,6 +54,8 @@ relations:
   reason: 2Re 14:25 lo llama profeta de Gat-Héfer.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 王下14:25称他为迦特·希弗的先知。
 - type: kin
   person: amitai
   word: father
@@ -55,6 +67,8 @@ relations:
   reason: Jon 1:1 lo llama hijo de Amitái.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 拿1:1称他为亚米太的儿子。
 - type: holds_office
   office: prophet
   inferred: false
@@ -64,20 +78,36 @@ relations:
   reason: 2Re 14:25 lo llama siervo de Jehová y profeta; por él anunció Jehová que Israel recobraría su frontera.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下14:25称他为耶和华的仆人和先知；耶和华借他宣告以色列要收复边界。
 perspicacia: 1200002503#1
 history:
 - date: '2026-09-29'
   change: Amitái con la grafía de la TNM (Jon 1:1) y el pez que se lo tragó (Jon 1:17), que el resumen no contaba.
   source: jonas-1
+  zh:
+    change: 亚米太按《新世界译本》的拼法（拿1:1），还有吞他的鱼（拿1:17），摘要原来没有提到。
 - date: '2026-09-29'
   change: El resumen acababa en el arrepentimiento de Nínive; ahora recoge también el enojo de Jonás cuando Jehová perdonó
     a la ciudad, que cuenta el capítulo 4.
   source: jonas-4
+  zh:
+    change: 摘要原来只写到尼尼微悔改；现在也收录了约拿因耶和华宽恕那城而发怒，第4章记载了这事。
 - date: '2026-09-29'
   change: La razón citaba los párrafos 1-3 y Jon 1-3; la predicación en Nínive y el capítulo 4 están en los párrafos 5-9 del
     artículo.
   source: jonas-4
+  zh:
+    change: 理由原来引用第1至3段和拿1-3章；在尼尼微传道和第4章的内容在条目第5至9段。
 checked_on: '2026-09-30'
 status: verified
 distinct_from:
 - jonas-padre-de-pedro
+
+zh:
+  name: 约拿
+  disambiguation: 先知亚米太的儿子约拿；不是使徒彼得的父亲约拿。
+  summary: 亚米太的儿子，迦特·希弗人。他预言耶罗波安二世要收复以色列的领土。他逃往他施，不去尼尼微；一条大鱼把他吞了。后来他在那里传道，全城悔改，神的宽恕让他大怒。
+  reason: 《洞悉圣经》“约拿”第1条，第1至9段；王下14:25和拿1-4章。书卷表和研究3把这卷书定在约公元前844年。
+  checked_on: '2026-11-27'
+  status: pending

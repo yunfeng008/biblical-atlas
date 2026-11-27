@@ -3,6 +3,8 @@ id: joel-hijo-de-azarias
 name: Joel
 names:
 - name: Joel
+  zh:
+    name: 约珥
 perspicacia: 1200002481#2
 disambiguation: Joel hijo de Azarías (1Cr 6:36); no es ninguno de los otros Joel que numera Perspicacia «Joel».
 distinct_from:
@@ -27,6 +29,9 @@ links:
 - title: 'Perspicacia: «Joel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%8F%A5/
 relations:
 - type: kin
   person: azarias-hijo-de-sofonias
@@ -37,5 +42,15 @@ relations:
   reason: '1Cr 6:36: Joel, «hijo de Azarías».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:36：约珥，“亚撒利雅的儿子”。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约珥
+  disambiguation: 亚撒利雅的儿子约珥（代上6:36）；不是《洞悉圣经》“约珥”编号的其他约珥。
+  summary: 哥辖的利未人，亚撒利雅的儿子，以利加拿的父亲，撒母耳的儿子约珥的先祖。
+  reason: 《洞悉圣经》“约珥”第2条；代上6:36。
+  checked_on: '2026-11-27'
+  status: pending

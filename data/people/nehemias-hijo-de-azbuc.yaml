@@ -3,6 +3,8 @@ id: nehemias-hijo-de-azbuc
 name: Nehemías
 names:
 - name: Nehemías
+  zh:
+    name: 尼希米
 perspicacia: 1200003212#2
 disambiguation: El hijo de Azbuc, príncipe de medio distrito de Bet-Zur (Ne 3:16), núm. 2 de Perspicacia «Nehemías»; no el
   gobernador ni el que volvió con Zorobabel.
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Nehemías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nehem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼希米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%8C%E7%B1%B3/
 relations:
 - type: kin
   person: azbuc
@@ -30,5 +35,15 @@ relations:
   reason: 'Ne 3:16: Nehemías hijo de Azbuc.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:16：押卜的儿子尼希米。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 押卜的儿子尼希米，伯夙半区的首领（尼3:16），《洞悉圣经》“尼希米”第2条；不是总督，也不是和所罗巴伯一起回来的人。
+  name: 尼希米
+  reason: 《洞悉圣经》“尼希米”第2条；尼3:16。
+  summary: 押卜的儿子。管辖伯夙半区，伯夙是犹大山区的一座城，所以他大概是犹大人。他修的那段城墙，从大卫墓地对面一直到勇士之家。
+  checked_on: '2026-11-27'
+  status: pending

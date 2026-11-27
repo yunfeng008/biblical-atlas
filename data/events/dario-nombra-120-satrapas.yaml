@@ -2,6 +2,8 @@
 id: dario-nombra-120-satrapas
 title: Darío nombra 120 sátrapas y pone a Daniel entre sus tres altos funcionarios
 date:
+  zh:
+    text: '约公元前539-538年（叙事时间：玛代人大利乌统治期间，巴比伦陷落之后）'
   from: -538
   to: -537
   precision: range
@@ -36,5 +38,15 @@ links:
 - title: 'Perspicacia: «Darío»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dar%C3%ADo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“大流士”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E6%B5%81%E5%A3%AB/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '大利乌任命120名省长，并将但以理列为三位高官之一'
+  summary: '为治理新征服的王国，玛代人大利乌将治理权分给120名省长，他们向三位高官负责。其中一位是但以理，他表现突出，以致王想让他治理全国。'
+  reason: '但6:1-3。《要留意但以理的预言！》第8章第2段将其列为攻取巴比伦后的首批措施之一。将其定于538年尼散月——据《洞悉圣经》「居鲁士」，此时居鲁士元年开始——是我们的推断。'
+  checked_on: '2026-11-25'
+  status: pending

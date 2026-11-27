@@ -3,6 +3,8 @@ id: nun
 name: Nun
 names:
 - name: Nun
+  zh:
+    name: 嫩
 perspicacia: '1200003280'
 summary: Efraimita, hijo de Elisamá y padre de Josué, el ayudante que sucedió a Moisés.
 reason: Perspicacia «Nun, I»; Éx 33:11 llama a Josué hijo de Nun.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Nun, I»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nun-I/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“嫩”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AB%A9/
 - title: Éxodo 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/33/
   type: bible
+  zh:
+    title: 出埃及记 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/33/
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -30,6 +38,8 @@ relations:
   reason: '1Cr 7:26, 27: Nun era hijo de Elisamá; Perspicacia «Nun, I» lo confirma.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:26、27：嫩是以利沙玛的儿子；《洞悉圣经》“嫩（一）”也这样说。
 - type: kin
   person: efrain
   word: ancestor
@@ -39,3 +49,12 @@ relations:
   reason: 1Cr 7:20-27 pone a Nun en la línea de los hijos de Efraín.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:20-27把嫩列在以法莲子孙的谱系里。
+
+zh:
+  name: 嫩
+  reason: 《洞悉圣经》“嫩（一）”；出33:11称约书亚为嫩的儿子。
+  summary: 以法莲人，以利沙玛的儿子、约书亚的父亲，约书亚是接续摩西的助手。
+  checked_on: '2026-11-27'
+  status: pending

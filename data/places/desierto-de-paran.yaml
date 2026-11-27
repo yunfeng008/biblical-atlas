@@ -3,13 +3,23 @@ id: desierto-de-paran
 name: Desierto de Parán
 names:
 - name: Desierto de Parán
+  zh:
+    name: 巴兰旷野
 - name: Parán
+  zh:
+    name: 巴兰
 parts:
 - name: Región montañosa de Parán
   note: Así lo llama Dt 33:2. Perspicacia dice que su parte central es montañosa, de 600 a 750 m de altura.
+  zh:
+    name: 巴兰山区
+    note: 申33:2这样称呼它。《洞悉圣经》说它的中部是山区，海拔600到750米。
 - name: Monte Parán
   note: Así lo llama Hab 3:3. Perspicacia lo compara con la región montañosa de Dt 33:2, la sección central del desierto,
     de 600 a 750 m.
+  zh:
+    name: 巴兰山
+    note: 哈3:3这样称呼它。《洞悉圣经》把它和申33:2的山区比较，就是旷野中部的部分，海拔600到750米。
 type: desert
 lat: 30.303218
 lon: 34.776667
@@ -37,8 +47,22 @@ links:
 - title: 'Perspicacia: «Parán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Par%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“帕兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%95%E5%85%B0/
 - title: Génesis 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/21/
   type: bible
+  zh:
+    title: 创世记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/21/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 巴兰旷野
+  summary: 西奈半岛中部和东北部的一大片旷野，没有固定的边界。以实玛利在那里定居，以色列在旷野的岁月几乎都在那里走过。
+  reason: 《洞悉圣经》“帕兰”第1和第3段；创21:20、21。OpenBible 的坐标：我们只取这个点。
+  coord_note: OpenBible 的代表点。这个地区占据西奈半岛的中部和东北部，没有固定的边界。
+  checked_on: '2026-11-25'
+  status: pending

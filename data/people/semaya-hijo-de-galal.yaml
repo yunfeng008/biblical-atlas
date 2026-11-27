@@ -3,8 +3,13 @@ id: semaya-hijo-de-galal
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 - name: Samúa
   note: Así lo llama Ne 11:17 (Perspicacia «Samúa», núm. 3).
+  zh:
+    name: 沙母亚
+    note: 尼11:17这样称呼他（《洞悉圣经》“沙母亚”第3条）。
 perspicacia: 1200004000#15
 summary: Levita descendiente de Jedutún, hijo de Galal. Abdías, hijo suyo o descendiente, residió en Jerusalén tras el destierro.
 reason: Perspicacia «Semaya», núm. 15; 1Cr 9:16.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 relations:
 - type: kin
   person: galal-hijo-de-jedutun
@@ -27,6 +35,8 @@ relations:
   reason: '1Cr 9:16: Semaya, hijo de Galal.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:16：迦拉的儿子示玛雅。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -61,3 +71,11 @@ distinct_from:
 - samua-de-la-casa-de-bilga
 disambiguation: 'Semaya núm. 15 de Perspicacia: levita de la línea de Jedutún, hijo de Galal. No el merarita hijo de Hasub
   ni el profeta.'
+
+zh:
+  disambiguation: 《洞悉圣经》“示玛雅”第15条：耶杜顿一脉的利未人，迦拉的儿子。不是米拉利人哈述的儿子，也不是先知。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第15条；代上9:16。
+  summary: 耶杜顿后代的利未人，迦拉的儿子。他的儿子或后代俄巴底亚在被掳归回后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

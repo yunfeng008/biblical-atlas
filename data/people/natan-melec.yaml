@@ -3,6 +3,8 @@ id: natan-melec
 name: Natán-Mélec
 names:
 - name: Natán-Mélec
+  zh:
+    name: 拿单米勒
 perspicacia: '1200003186'
 summary: Funcionario de la corte de Judá con un cuarto en los pórticos del templo. Por allí entraban los caballos dedicados
   al sol hasta que Josías lo impidió.
@@ -14,8 +16,21 @@ links:
 - title: 'Perspicacia: «Natán-mélec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nat%C3%A1n-m%C3%A9lec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿单米勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%8D%95%E7%B1%B3%E5%8B%92/
 - title: 2 Reyes 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/23/
   type: bible
+  zh:
+    title: 列王纪下 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/23/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 拿单米勒
+  reason: 《洞悉圣经》“拿单米勒”；王下23:11。新世界译本的注释把“房”读作“食堂”，作为另一种读法。
+  summary: 犹大王宫的官员，在圣殿门廊有一间房。献给太阳的马由此进入，直到约西亚制止。
+  checked_on: '2026-11-27'
+  status: pending

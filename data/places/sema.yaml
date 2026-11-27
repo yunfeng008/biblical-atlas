@@ -3,6 +3,8 @@ id: sema
 name: Sema
 names:
 - name: Sema
+  zh:
+    name: '示玛'
 type: city
 lat: 31.276389
 lon: 34.990278
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Sema»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sema/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“示玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '示玛'
+  summary: '犹大南部的一座城。也许就是分给西缅的示巴；有人把它等同于耶书亚，定位于特尔耶舒阿，在别示巴东北偏东约15公里处。'
+  reason: '《洞悉圣经》“西玛”，第5条；书15:26。OpenBible：仅取该点。'
+  coord_note: '特尔耶舒亚，OpenBible的第四个认定，是《洞悉圣经》提到的地点。第一个认定把它等同于西巴，位于别是巴的点。'
+  checked_on: '2026-11-27'
+  status: pending

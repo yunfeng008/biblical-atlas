@@ -3,6 +3,8 @@ id: matusalen
 name: Matusalén
 names:
 - name: Matusalén
+  zh:
+    name: 玛土撒拉
 date:
   from: -3338
   to: -2369
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 3339-2370 a.e.c.
+  zh:
+    text: 公元前3339-2370年
 summary: Hijo de Enoc; su hijo Lamec fue el padre de Noé. Vivió 969 años, la vida más larga de la Biblia. Murió el año del
   Diluvio, 2370 a.e.c., pero el texto no dice que muriera en él.
 reason: Perspicacia «Matusalén», párr. 2. El estudio 3 da su nacimiento en 3339 y su muerte en 2370 a.e.c. Gé 5:21-27.
@@ -24,9 +28,15 @@ links:
 - title: 'Perspicacia: «Matusalén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Matusal%C3%A9n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛土撒拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%9C%9F%E6%92%92%E6%8B%89/
 - title: Génesis 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/5/
   type: bible
+  zh:
+    title: 创世记 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/5/
 relations:
 - type: kin
   person: enoc-hijo-de-jared
@@ -40,6 +50,15 @@ relations:
   reason: 'Perspicacia «Matusalén», párr. 2: hijo del profeta Enoc (Gé 5:21).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“玛土撒拉”第2段：先知以诺的儿子（创5:21）。
 perspicacia: '1200003022'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛土撒拉
+  reason: 《洞悉圣经》“玛土撒拉”第2段。研究3说他生于公元前3339年、死于公元前2370年。创5:21-27。
+  summary: 以诺的儿子；他的儿子拉麦是挪亚的父亲。他活了九百六十九岁，是圣经中最长寿的人。他死于洪水那年、公元前2370年，但经文没有说他死在洪水中。
+  checked_on: '2026-11-27'
+  status: pending

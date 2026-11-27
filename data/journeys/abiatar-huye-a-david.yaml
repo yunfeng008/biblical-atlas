@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+  zh:
+    text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于1078年）'
 companions: []
 summary: Cuando Doeg mata a los sacerdotes de Nob, Abiatar, hijo de Ahimélec, es el único que escapa. Huye con el efod hasta
   Queilá y se queda con David.
@@ -38,6 +40,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于1078年）'
   note: Doeg mata a los sacerdotes y a la gente de la ciudad.
   reason: '1Sa 22:19, 20: de la matanza de Nob solo escapa Abiatar. Fecha: la del suceso doeg-arrasa-nob.'
   sources:
@@ -48,6 +52,9 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '多益杀了祭司和城里的人。'
+    reason: '撒上22:19、20：挪伯遭屠杀，只有亚比亚他逃了出来。日期见“多益在挪伯大开杀戒”事件。'
 - order: 2
   place: queila
   reference: 1Sa 22:20-23; 23:6
@@ -59,6 +66,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+    zh:
+      text: '公元前1107年到1078年之间（叙事时间：大卫逃避扫罗，扫罗死于1078年）'
   note: Lleva consigo un efod.
   reason: '1Sa 23:6: huye a Queilá para unirse a David; Perspicacia «Abiatar», párr. 2, sitúa allí a David en ese momento.
     Fecha: la del suceso abiatar-escapa-y-se-une-a-david.'
@@ -71,3 +80,12 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他随身带了一个以弗得。'
+    reason: '撒上23:6：他逃到基伊拉投奔大卫；《洞悉圣经》“亚比亚他”条第2段说那时大卫就在那里。日期见“亚比亚他逃脱，投奔大卫”事件。'
+zh:
+  name: '亚比亚他逃到大卫那里'
+  summary: '多益杀害挪伯的祭司时，亚希米勒的儿子亚比亚他是唯一逃出来的人。他带着以弗得逃到基伊拉，留在大卫身边。'
+  reason: '撒上22:20和23:6记述他从挪伯逃到基伊拉；《洞悉圣经》“亚比亚他”条第2、3段。日期见“多益在挪伯大开杀戒”和“亚比亚他逃脱，投奔大卫”事件。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: seba-hijo-de-jocsan
 name: Seba
 names:
 - name: Seba
+  zh:
+    name: 示巴
 perspicacia: 1200003970#3
 disambiguation: Seba hijo de Jocsán; no Seba hijo de Raamá, ni el hijo de Joqtán, ni Seba hijo de Bicrí, ni Sebá hijo de Cus.
 summary: Hijo de Jocsán y nieto de Abrahán y Queturá. Parece que se estableció en Arabia.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Seba»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seba/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%B7%B4/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: jocsan
@@ -31,6 +39,8 @@ relations:
   reason: Gé 25:3.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:3。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -39,3 +49,11 @@ distinct_from:
 - seba-hijo-de-joctan
 - seba-hijo-de-raama
 - seba-hijo-de-abihail
+
+zh:
+  disambiguation: 约珊的儿子示巴；不是拉玛的儿子示巴，也不是约坍的儿子示巴，也不是比基利的儿子示巴，也不是古实的儿子西巴。
+  name: 示巴
+  reason: 《洞悉圣经》“示巴”第3条；创25:3。
+  summary: 约珊的儿子，亚伯拉罕和基土拉的孙子。他似乎定居在阿拉伯。
+  checked_on: '2026-11-27'
+  status: pending

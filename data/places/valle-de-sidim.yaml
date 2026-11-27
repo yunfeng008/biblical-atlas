@@ -3,8 +3,13 @@ id: valle-de-sidim
 name: Valle de Sidim
 names:
 - name: Valle de Sidim
+  zh:
+    name: '西订谷'
 - name: Llanura baja de Sidim
   note: Otra traducción que da la nota de Gé 14:3; es el título de Perspicacia.
+  zh:
+    name: '西订平原'
+    note: '创14:3注释给的另一种翻译；也是《洞悉圣经》的标题。'
 type: valley
 lat: null
 lon: null
@@ -29,6 +34,10 @@ candidates:
   note: 'Centro: punto de OpenBible al sur de El-Lisan. Radio nuestro.'
   coord_source: openbible:a4a5cce
   coord_url: https://www.openbible.info/geo/ancient/a4a5cce/valley-of-siddim
+  zh:
+    name: '在盐海南部以下'
+    reason: '创14:3把它等同于盐海，《洞悉圣经》认为这片山谷最后沉到海水之下；有人把它放在利桑以南的海湾。'
+    note: '中心：OpenBible 在利桑以南的点。半径是我们定的。'
 summary: Valle lleno de pozos de alquitrán donde Kedorlaomer y sus aliados vencieron a los cinco reyes rebeldes. Más tarde
   quedó cubierto por el mar Salado.
 reason: Perspicacia «Sidim, Llanura baja de» y «Mar Salado», apartado «Sodoma y Gomorra»; Gé 14:3, 8-10.
@@ -41,5 +50,14 @@ links:
 - title: 'Perspicacia: «Sidim, Llanura baja de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sidim-Llanura-baja-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西订平原”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E8%AE%A2%E5%B9%B3%E5%8E%9F/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '西订谷'
+  summary: '满是沥青坑的山谷，基大老玛和他的盟友在那里打败了五个反叛的王。后来它被盐海淹没。'
+  reason: '《洞悉圣经》“西订平原”和“盐海”中“所多玛和蛾摩拉”一节；创14:3、8-10。'
+  checked_on: '2026-11-25'
+  status: pending

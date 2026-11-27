@@ -3,6 +3,8 @@ id: zalmuna
 name: Zalmuná
 names:
 - name: Zalmuná
+  zh:
+    name: 撒慕拿
 perspicacia: '1200004658'
 summary: Rey de Madián que, junto a Zébah, tuvo oprimido a Israel siete años, hasta que Gedeón fue juez. Gedeón puso en fuga
   a sus tropas y los dos reyes acabaron capturados y muertos.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Zalmuná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zalmun%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒慕拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E6%85%95%E6%8B%BF/
 - title: Salmo 83 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/83/
   type: bible
+  zh:
+    title: 诗篇 83（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/83/
 checked_on: '2026-09-29'
 status: verified
 relations:
@@ -33,6 +41,8 @@ relations:
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Josué y antes de que Jefté
       empezara a juzgar)'
+    zh:
+      text: 约公元前1450年至约公元前1173年间（叙事时间：约书亚死后、耶弗他开始作士师之前）
   inferred: false
   sources:
   - jueces-8
@@ -42,3 +52,12 @@ relations:
     (estudio 3), y antes de Jefté, c. 1173 (Perspicacia «Jefté»).'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 士8:5、12：两人都是米甸王，总是联手行动。故事的日期：约书亚死后，约1450年（研究3），耶弗他之前，约1173年（《洞悉圣经》“耶弗他”）。
+
+zh:
+  name: 撒慕拿
+  reason: 《洞悉圣经》“撒慕拿”和“西巴”；士6:1、33和8:4-21；诗83:11、12。
+  summary: 米甸王，和西巴一起压迫以色列七年，直到基甸作士师。基甸打散了他们的军队，两个王最后都被俘、被杀。
+  checked_on: '2026-11-27'
+  status: pending

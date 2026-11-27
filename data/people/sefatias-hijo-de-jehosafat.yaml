@@ -3,6 +3,8 @@ id: sefatias-hijo-de-jehosafat
 name: Sefatías
 names:
 - name: Sefatías
+  zh:
+    name: 示法提雅
 perspicacia: 1200004013#4
 disambiguation: Hijo del rey Jehosafat, muerto a manos de su hermano Jehoram (2Cr 21:2-4); no es el hijo de David ni el príncipe
   que echó a Jeremías a la cisterna.
@@ -25,6 +27,9 @@ links:
 - title: 'Perspicacia: «Sefatías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sefat%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示法提雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%B3%95%E6%8F%90%E9%9B%85/
 relations:
 - type: kin
   person: jehosafat
@@ -36,5 +41,15 @@ relations:
   reason: '2Cr 21:2: uno de los hijos del rey Jehosafat.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：约沙法王的儿子之一。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 约沙法王的儿子，被兄弟约兰杀死（代下21:2-4）；不是大卫的儿子，也不是把耶利米丢进蓄水池的首领。
+  name: 示法提雅
+  reason: 《洞悉圣经》“示法提雅”第4条；代下21:2-4。
+  summary: 犹大王约沙法的儿子，是兄弟名单里提到的最后一个。父亲给了他财物和坚固的城；长子约兰把他杀了。
+  checked_on: '2026-11-27'
+  status: pending

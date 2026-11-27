@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+  zh:
+    text: 约公元前1450–约公元前1173年之间（叙事时间：约书亚死后，耶弗他开始作士师之前）
 narrative_order:
   series: jueces
   order: 3031
@@ -31,5 +33,15 @@ links:
 - title: Jueces 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/3/
   type: bible
+  zh:
+    title: 士师记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/3/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 珊迦用赶牛棍杀死600个非利士人
+  summary: 以笏之后，亚拿的儿子珊迦用赶牛棍杀死600个非利士人，他也拯救了以色列。经文没有说地点。
+  reason: 《洞悉圣经》“珊迦”把他放在以笏和巴拉之间。起止：约书亚去世，约公元前1450年（研究3），和耶弗他，约公元前1173年（《洞悉圣经》“耶弗他”）。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,12 +3,20 @@ id: salomon
 name: Salomón
 names:
 - name: Salomón
+  zh:
+    name: 所罗门
 - name: Congregador
   note: Título con que se presenta en Eclesiastés (Ec 1:1, 12; 7:27; 12:8-10), del hebreo Qohéleth. Perspicacia «Eclesiastés,
     Libro de» dice que es Salomón.
+  zh:
+    name: 传道者
+    note: 他在传道书中自称的头衔（传1:1、12；7:27；12:8-10），源自希伯来语Qohéleth。《洞悉圣经》“传道书”说那就是所罗门。
 - name: Jedidías
   note: Nombre que Jehová le hizo poner por medio de Natán (2Sa 12:25); quiere decir «amado de Jah». Perspicacia dice que
     se le conoció mucho menos por él.
+  zh:
+    name: 耶底底亚
+    note: 耶和华借拿单给他起的名字（撒下12:25），意思是“耶和华所爱的”。《洞悉圣经》说人们很少用这个名字称呼他。
 date:
   from: -1036
   to: -997
@@ -17,6 +25,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1037-998 a.e.c.
+  zh:
+    text: 公元前1037-998年
 summary: Hijo de David y Bat-Seba. Pidió sabiduría en Gabaón, construyó el templo de Jerusalén y escribió El Cantar de los
   Cantares, Eclesiastés y casi todo Proverbios. Ya anciano, sus esposas extranjeras lo volvieron idólatra; muerto él, el reino
   se dividió.
@@ -79,12 +89,21 @@ links:
 - title: 'Perspicacia: «Salomón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salom%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“所罗门”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%80%E7%BD%97%E9%97%A8/
 - title: 1 Reyes 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/6/
   type: bible
+  zh:
+    title: 列王纪上 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/6/
 - title: 'Perspicacia: «Eclesiastés, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eclesiast%C3%A9s-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“传道书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%A0%E9%81%93%E4%B9%A6/
 relations:
 - type: kin
   person: david
@@ -125,6 +144,8 @@ relations:
   reason: '2Sa 12:24: David y Bat-Seba tienen a Salomón.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 撒下12:24：大卫和拔示巴生了所罗门。
 - type: succeeds
   person: david
   inferred: false
@@ -143,6 +164,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 大卫死前，他就受膏登上王位（王上1:39）。
 - type: kin
   person: bat-seba
   word: mother
@@ -157,6 +180,8 @@ relations:
   reason: '2Sa 12:24: Bat-Seba, ya esposa de David, da a luz a Salomón. Mt 1:6 la llama la esposa de Urías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下12:24：拔示巴（那时已是大卫的妻子）生了所罗门。太1:6称她为乌利亚的妻子。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -177,6 +202,8 @@ relations:
     «Eclesiastés, Libro de» dice que es Salomón.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 传1:1、12和王上11:42：传道者在耶路撒冷作以色列王，所罗门在那里作王四十年；《洞悉圣经》“传道书”说传道者就是所罗门。
 - type: born_in
   place: jerusalen
   inferred: false
@@ -188,6 +215,8 @@ relations:
   reason: 2Sa 5:13, 14 lo pone en la lista de hijos que David tuvo en Jerusalén.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下5:13、14把他列在大卫在耶路撒冷生的儿子当中。
 - type: holds_office
   place: jerusalen
   office: coregent
@@ -199,6 +228,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1037 a.e.c.
+    zh:
+      text: 公元前1037年
   inferred: true
   sources:
   - 1-reyes-1
@@ -208,6 +239,8 @@ relations:
     lo ungió como corregente. Estudio 3: 1037.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上1:34、35：大卫在世时就让人膏立他、坐在自己的王位上；《洞悉圣经》“亚多尼雅”第1条说大卫膏他为摄政王。研究3：公元前1037年。
 - type: tie
   person: hadad-el-edomita
   word: enemy
@@ -218,6 +251,8 @@ relations:
   reason: '1Re 11:14: Jehová le levanta un enemigo, Hadad el edomita.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上11:14：耶和华为他兴起了一个敌人，就是以东人哈达。
 - type: tie
   person: rezon
   word: enemy
@@ -228,6 +263,8 @@ relations:
   reason: '1Re 11:23, 25: Rezón es otro enemigo de Salomón mientras este vive.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上11:23、25：利逊是所罗门在世时的另一个敌人。
 - type: died_in
   place: jerusalen
   inferred: true
@@ -238,6 +275,8 @@ relations:
     reinaba.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上11:43只说他葬在大卫的城，没有说他死在哪里；我们采用安葬地，也就是他作王的那座城。
 - type: kin
   person: naama-esposa-de-salomon
   word: wife
@@ -249,40 +288,67 @@ relations:
     su esposa.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上14:21说亚扪女子拿玛是所罗门之子罗波安的母亲；《洞悉圣经》“拿玛”第2条称她为他的妻子。
 perspicacia: '1200004178'
 history:
 - date: '2026-09-29'
   change: Grafía «Bat-seba» cambiada a «Bat-Seba», la de la TNM revisada en el encabezamiento de Sal 51 y la del nombre de
     su ficha.
   source: salmos-51
+  zh:
+    change: 拼法由Bat-seba改为Bat-Seba，即新世界译本修订版在诗51篇标题和她的人物卡片上用的拼法。
 - date: '2026-09-29'
   change: En la razón de su relación con David, «Bat-seba» pasa a «Bat-Seba», la grafía de la TNM (Sl 51, encabezamiento;
     2Sa 12:24).
   source: salmos-51
+  zh:
+    change: 在他和大卫的关系理由中，Bat-seba改为Bat-Seba，即新世界译本的拼法（诗51篇标题；撒下12:24）。
 - date: '2026-09-29'
   change: El resumen añade que compuso la mayor parte de Proverbios (Pr 1:1; 10:1; 25:1), como dice Perspicacia «Proverbios,
     Libro de».
   source: proverbios-1
+  zh:
+    change: 摘要补充说他写了箴言的大部分（箴1:1；10:1；25:1），如《洞悉圣经》“箴言”所说。
 - date: '2026-09-29'
   change: La razón cita Pr 1:1 y los artículos de Perspicacia que le atribuyen los proverbios.
   source: it-proverbios-libro
+  zh:
+    change: 理由引用了箴1:1和把箴言归于他的《洞悉圣经》条目。
 - date: '2026-09-29'
   change: El resumen añade que escribió Eclesiastés (Perspicacia «Eclesiastés, Libro de» y «Salomón», apartado «Se aparta
     de la justicia»). «En su vejez» pasa a «Ya anciano» para no pasar de 40 palabras.
   source: eclesiastes-1
+  zh:
+    change: 摘要补充说他写了传道书（《洞悉圣经》“传道书”和“所罗门”中“偏离正义”一节）。“在他年老的时候”改为“年老后”，以免超过四十个词。
 - date: '2026-09-29'
   change: La razón cita Ec 1:1 y el artículo de Perspicacia que le atribuye el libro de Eclesiastés.
   source: it-eclesiastes-libro
+  zh:
+    change: 理由引用了传1:1和把传道书归于他的《洞悉圣经》条目。
 - date: '2026-09-29'
   change: El resumen añade que escribió El Cantar de los Cantares (Can 1:1; Perspicacia «Salomón», apartado «Se aparta de
     la justicia»). Para no pasar de 40 palabras se abrevian Proverbios, la idolatría y la división.
   source: cantar-de-los-cantares-1
+  zh:
+    change: 摘要补充说他写了雅歌（歌1:1；《洞悉圣经》“所罗门”中“偏离正义”一节）。为了不超过四十个词，箴言、拜偶像和王国分裂的部分都缩短了。
 - date: '2026-09-29'
   change: La razón cita Can 1:1 y el artículo de Perspicacia que le atribuye El Cantar de los Cantares.
   source: it-cantar-de-los-cantares
+  zh:
+    change: 理由引用了歌1:1和把雅歌归于他的《洞悉圣经》条目。
 - date: '2026-09-29'
   change: 'Las razones de su madre y de su padre citan 2Sa 12:24, donde Bat-Seba da a luz a Salomón; la del padre, con palabras
     nuestras.'
   source: 2-samuel-12
+  zh:
+    change: 他母亲和父亲的关系理由都引用撒下12:24，那里说拔示巴生了所罗门；父亲的理由用我们自己的话写出。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 所罗门
+  reason: 《洞悉圣经》“所罗门”第1、10、12、31段和“偏离正义”一节；《洞悉圣经》“箴言”、“传道书”和“雅歌”；王上6:1和11:4-13、42；箴1:1；传1:1；歌1:1。
+  summary: 大卫和拔示巴的儿子。他在基遍求智慧，建造了耶路撒冷的圣殿，写了雅歌、传道书和几乎全部箴言。年老后，他的外邦妻子使他拜起了偶像；他死后，王国分裂了。
+  checked_on: '2026-11-27'
+  status: pending

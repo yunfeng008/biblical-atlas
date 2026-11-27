@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：接近大卫统治的末期）'
 narrative_order:
   series: 2-samuel
   order: 24001
@@ -52,13 +54,27 @@ links:
 - title: 2 Samuel 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/24/
   type: bible
+  zh:
+    title: '撒母耳记下 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/24/'
 history:
 - date: '2026-10-12'
   change: El resumen solo seguía a 2 Samuel. 1Cr 21:1 nombra a Satanás (Perspicacia «David»), 21:5 da otras cifras (1.100.000
     y 470.000) y 21:6 deja fuera a Leví y Benjamín.
   source: 1-cronicas-21
+  zh:
+    change: '摘要原来只按撒母耳记下。代上21:1点名是撒但（《洞悉圣经》“大卫”），21:5给出不同的数字（110万和47万），21:6把利未和便雅悯排除在外。'
 - date: '2026-10-12'
   change: La razón cita también el relato de 1 Crónicas y la fuente de quién incitó a David.
   source: 1-cronicas-21
+  zh:
+    change: '原因也引用了历代志上的记载，并说明是谁唆使大卫的出处。'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '大卫下令统计以色列和犹大的人口'
+  summary: '撒但唆使大卫数点百姓。约押反对，但还是走遍各支派，九个月零二十天后回到耶路撒冷，带回数字，两处记载各不相同。利未和便雅悯没有数点。'
+  reason: '撒下24:1–9；代上21:1–6提到撒但（《洞悉圣经》“大卫”）。统治末期（“铭文”；“迦得”第3条）：在公元前1070年到约公元前1040年之间（研究3）。从亚罗珥开始（“亚罗珥”第1条）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

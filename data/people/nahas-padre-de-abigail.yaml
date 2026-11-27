@@ -3,6 +3,8 @@ id: nahas-padre-de-abigail
 name: Nahás
 names:
 - name: Nahás
+  zh:
+    name: 拿哈施
 perspicacia: 1200003167#2
 disambiguation: El padre de Abigaíl, hermana de David; no Nahás, rey de los ammonitas, ni el Nahás de Rabá, padre de Sobí.
 distinct_from:
@@ -21,9 +23,25 @@ links:
 - title: 'Perspicacia: «Nahás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nah%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿辖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E8%BE%96/
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记下 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/17/
 relations: []
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 亚比该的父亲，亚比该是大卫的姐妹；不是亚扪王拿哈施，也不是拉巴的拿哈施、朔比的父亲。
+  name: 拿哈施
+  not_claimed:
+  - 拿哈施是耶西的另一个名字：这是犹太传统所说，《洞悉圣经》收录了但没有认同。
+  reason: 《洞悉圣经》“拿哈施”第2条和“亚比该”第2条；撒下17:25。
+  summary: 亚比该的父亲，亚比该是大卫的姐妹，也可能是洗鲁雅的父亲。《洞悉圣经》认为，他更可能是耶西儿子的母亲的第一任丈夫。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en el siglo XII a.e.c., antes de que Saúl fuera ungido rey)'
+  zh:
+    text: '约公元前1173年至公元前1117年之间（叙事时间：公元前12世纪，扫罗受膏为王之前）'
 narrative_order:
   series: 1-samuel
   order: 6010
@@ -16,6 +18,8 @@ narrative_order:
     since: los-filisteos-capturan-el-arca
     months: 7
     reason: '1Sa 6:1: el Arca pasa siete meses en tierra filistea, desde que la capturan hasta que las vacas la sacan hacia Bet-Semes.'
+    zh:
+      reason: '撒上6:1：约柜在非利士地住了七个月，从被掳走的时候起，到母牛把它拉向伯示麦的时候为止。'
 places:
 - bet-semes
 - ecron
@@ -39,17 +43,36 @@ links:
 - title: 1 Samuel 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/6/
   type: bible
+  zh:
+    title: '撒母耳记上 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/6/'
 - title: 'Perspicacia: «Bet-semes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-semes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯示麦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E7%A4%BA%E9%BA%A6/'
 - title: 'Perspicacia: «Josué»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Josu%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约书亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E4%B9%A6%E4%BA%9A/'
 search: Arca Bet-Semes vacas carreta
 history:
 - date: '2026-09-29'
   change: 'Empezaba c. 1180 y se ordenaba antes de Jefté. Ahora empieza c. 1173: Jefté juzga en los primeros años de Samuel,
     y aquí Samuel ya es un profeta conocido.'
   source: it-jefte
+  zh:
+    change: '以前从约公元前1180年开始，排在耶弗他之前。现在从约公元前1173年开始：耶弗他在撒母耳幼年时作士师，而在这里撒母耳已经是众所周知的先知。'
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: '母牛把约柜带到伯示麦'
+  summary: '母牛一路哞叫，直奔伯示麦，后面跟着首领们。车停在约书亚的田里，旁边有一块大石头；利未人在那里放下约柜，献上祭物。'
+  reason: '撒上6:10-18；《洞悉圣经》“伯示麦”第1条第3段，和“约书亚”第2条。日期：耶弗他大约从1173年开始作士师，那时撒母耳还是孩子（“耶弗他”）；扫罗在1117年受膏（研究3）。《洞悉圣经》“基列耶琳”：公元前12世纪。'
+  search: '约柜 伯示麦 母牛 车'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: abisua-hijo-de-finehas
 name: Abisúa
 names:
 - name: Abisúa
+  zh:
+    name: 亚比书亚
 perspicacia: 1200000052#2
 disambiguation: Abisúa hijo de Finehás (1Cr 6:4, 5, 50, 51); no es ninguno de los otros Abisúa que numera Perspicacia «Abisúa».
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Abisúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abis%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E4%B9%A6/
 relations:
 - type: kin
   person: finehas-hijo-de-eleazar
@@ -28,5 +33,15 @@ relations:
   reason: 1Cr 6:4 lo da como hijo de Finehás.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代上6:4说他是非尼哈的儿子。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 非尼哈的儿子亚比书亚（代上6:4、5、50、51）；不是《洞悉圣经》“亚比书亚”编号的其他亚比书亚。
+  name: 亚比书亚
+  reason: 《洞悉圣经》“亚比书亚”第2条；代上6:4、5、50、51。
+  summary: 祭司，非尼哈的儿子、亚伦的曾孙，布基的父亲。他是抄写员以斯拉的先祖。
+  checked_on: '2026-11-27'
+  status: pending

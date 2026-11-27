@@ -4,10 +4,16 @@ name: Bet-Aven
 names:
 - name: Bet-Aven
   note: Esta es la ciudad de Benjamín. El Bet-Aven de Oseas (Os 4:15) es un apodo de desprecio para Betel y está en su ficha.
+  zh:
+    name: '伯亚文'
+    note: '这是便雅悯的城。何西阿的伯亚文（何4:15）是对伯特利的贬称，见其条目。'
 parts:
 - name: Desierto de Bet-Aven
   near: true
   note: Jos 18:12 lo nombra como tramo de la frontera norte de Benjamín.
+  zh:
+    name: '伯亚文旷野'
+    note: '书18:12将其列为便雅悯北界的一段。'
 type: city
 lat: null
 lon: null
@@ -31,6 +37,10 @@ candidates:
     ningún sitio.'
   note: Centro nuestro a medio camino entre los puntos de betel y micmash. Radio nuestro.
   coord_source: calculation
+  zh:
+    name: '伯特利与密抹之间，艾城附近'
+    reason: '《洞悉圣经》“伯亚文”第1条：靠近艾城，在旷野，伯特利以东、密抹以西。未命名任何遗址。'
+    note: '我们的中心：伯特利与密抹点之间的中点。半径是我们的。'
 coord_note: 'Sin punto: jw.org no nombra ningún sitio; solo la pone cerca de Hai, entre Betel y Micmash.'
 summary: Ciudad de Benjamín próxima a Hai, en una zona desértica al este de Betel y al oeste de Micmash. Josué 7:2 la usa
   para situar Hai.
@@ -46,12 +56,21 @@ links:
 - title: 'Perspicacia: «Bet-aven»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-aven/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯亚文”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E4%BA%9A%E9%97%BB/'
 - title: Josué 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/7/
   type: bible
+  zh:
+    title: '约书亚记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/7/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-10-02'
 status: verified
 history:
@@ -59,3 +78,12 @@ history:
   change: 'Pierde el punto de OpenBible (31.86921, 35.26807): jw.org no nombra ese sitio. Queda como candidato lo que sí dicen
     el texto y jw.org.'
   source: it-bet-aven
+  zh:
+    change: '去掉OpenBible的点（31.86921, 35.26807）：jw.org未命名该遗址。保留文本和jw.org所述作为候选。'
+zh:
+  name: '伯亚文'
+  summary: '便雅悯靠近艾城的一座城，位于伯特利以东、密抹以西的旷野地带。约书亚记7:2用它来定位艾城。'
+  reason: '《洞悉圣经》“伯亚文”第1条；书7:2。OpenBible坐标：仅取该点。'
+  coord_note: '无点：jw.org未命名任何遗址；仅将其置于艾城附近，伯特利与密抹之间。'
+  checked_on: '2026-11-25'
+  status: pending

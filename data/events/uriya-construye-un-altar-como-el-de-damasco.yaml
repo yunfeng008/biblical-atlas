@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y 746 a.e.c. (tiempo narrativo: tras el viaje de Acaz a Damasco)'
+  zh:
+    text: '公元前762–746年之间（叙事时间：在亚哈斯去大马士革之后）'
 narrative_order:
   series: 2-reyes
   order: 16013
@@ -37,8 +39,21 @@ links:
 - title: 2 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/16/
   type: bible
+  zh:
+    title: '列王纪下 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/16/'
 - title: 'Perspicacia: «Uriya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uriya/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“乌利雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E5%88%A9%E9%9B%85/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '乌利雅照大马士革的样子造祭坛'
+  summary: '乌利雅在亚哈斯回来之前造好了祭坛，王在上面献祭。王把铜坛移到北边，吩咐在新坛上献所有的祭。'
+  reason: '王下16:11-16；《洞悉圣经》“乌利雅”第1条和“亚哈斯”第1条。没有年份：在去大马士革之后，在亚哈斯作王期间（公元前762–746年，附录A6-B）。'
+  checked_on: '2026-11-25'
+  status: pending

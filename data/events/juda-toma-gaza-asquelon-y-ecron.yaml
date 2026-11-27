@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1117 a.e.c. (tiempo narrativo: tras el reparto de la tierra y antes del primer rey)'
+  zh:
+    text: '公元前1467年至公元前1117年之间（叙事时间：分地之后、第一位王之前）'
 narrative_order:
   series: jueces
   order: 1018
@@ -34,5 +36,15 @@ links:
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: '士师记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '犹大攻取加沙、亚实基伦和以革伦'
+  summary: '犹大征服了加沙、亚实基伦和以革伦及其领土。有耶和华同在，他占领了山地，却不能赶走平原上的人，因为他们有铁战车。'
+  reason: '《洞悉圣经》“加沙”、“亚实基伦”和“以革伦”：约书亚没有攻取这些城，犹大后来攻取了，也没有保有多久；士1:18、19。界限：公元前1467年和公元前1117年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

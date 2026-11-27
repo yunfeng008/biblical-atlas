@@ -3,6 +3,8 @@ id: zebul
 name: Zebul
 names:
 - name: Zebul
+  zh:
+    name: 西布勒
 perspicacia: '1200004678'
 summary: Gobernador de Siquem a las órdenes de Abimélec. Le avisó en secreto de la revuelta de Gaal y le dijo cómo atacar;
   luego retó a Gaal a salir a pelear y lo echó de la ciudad.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Zebul»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zebul/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西布勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%B8%83%E5%8B%92/
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: 士师记 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/
 relations:
 - type: lived_in
   place: siquem
@@ -27,6 +35,8 @@ relations:
   reason: Jue 9:30 lo llama príncipe de la ciudad, y en Jue 9:36-41 está en Siquem junto a Gaal.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士9:30称他为城里的首领，9:36-41说他在示剑，和迦勒在一起。
 - type: tie
   person: abimelec-hijo-de-gedeon
   word: master
@@ -38,5 +48,14 @@ relations:
   reason: 'Jue 9:28: Gaal lo llama representante de Abimélec. Perspicacia «Gaal» cree que Abimélec lo puso al frente de Siquem.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 士9:28：迦勒称他为亚比米勒的代表。《洞悉圣经》“迦勒”认为亚比米勒派他管理示剑。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 西布勒
+  reason: 《洞悉圣经》“西布勒”；士9:28-41。
+  summary: 亚比米勒手下示剑的统治者。他秘密通知亚比米勒迦勒的反叛，告诉他怎样进攻；后来他激迦勒出来作战，把迦勒赶出了城。
+  checked_on: '2026-11-27'
+  status: pending

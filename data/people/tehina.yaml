@@ -3,6 +3,8 @@ id: tehina
 name: Tehiná
 names:
 - name: Tehiná
+  zh:
+    name: 提希拿
 perspicacia: '1200004341'
 summary: Judaíta de la línea de Kelub, padre de Ir-Nahás, lo que probablemente quiere decir que fundó esa población.
 reason: Perspicacia «Tehiná»; 1Cr 4:12.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Tehiná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tehin%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“提欣拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E6%AC%A3%E6%8B%BF/
 relations:
 - type: kin
   person: eston
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 4:12: Estón fue padre de Tehiná.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:12：以实顿是提希拿的父亲。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 提希拿
+  reason: 《洞悉圣经》“提希拿”；代上4:12。
+  summary: 基绿一系的犹大人，益拿辖的父亲，这大概是说他建立了这个城镇。
+  checked_on: '2026-11-27'
+  status: pending

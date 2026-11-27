@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 732 y 716 a.e.c. (tiempo narrativo: después de su curación y antes de su muerte)'
+  zh:
+    text: '公元前732至716年间（叙事时间：他痊愈之后、去世之前）'
 narrative_order:
   series: 2-cronicas
   order: 32025
@@ -30,3 +32,10 @@ sources:
 - tnm-a6-b
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '希西家骄傲，后来谦卑下来'
+  summary: '希西家没有报答所受的恩惠：他心里骄傲，上帝向他、犹大和耶路撒冷发怒。后来他和耶路撒冷的人谦卑下来，耶和华的怒气在他有生之年没有临到。'
+  reason: '代下32:24-26：痊愈之后，约公元前732年（《洞悉圣经》“希西家”），在他公元前716年去世之前（附录A6-B）。《洞悉圣经》不知道骄傲是否与巴比伦的使者有关。这不是一个场景：不定位任何人。'
+  checked_on: '2026-11-25'
+  status: pending

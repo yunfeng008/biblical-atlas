@@ -3,6 +3,8 @@ id: guerar
 name: Guerar
 names:
 - name: Guerar
+  zh:
+    name: '基拉尔'
 type: city
 lat: null
 lon: null
@@ -23,6 +25,9 @@ candidates:
     (párr. 1).
   coord_source: openbible:a3f5814
   coord_url: https://www.openbible.info/geo/ancient/a3f5814/gerar
+  zh:
+    name: '哈拉尔遗址（阿布·胡赖拉废丘）'
+    reason: '《洞悉圣经》说，今天许多地理学家把它放在犹大丘陵边上的这个遗址，在迦萨东南（第1段）。'
 - name: Tell Jemmeh (Tel Gamma)
   geometry:
     type: point
@@ -35,6 +40,9 @@ candidates:
   reason: Identificación antigua, unos 12 km al sur de Gaza, que Perspicacia menciona como la de antes (párr. 1).
   coord_source: openbible:a3f5814
   coord_url: https://www.openbible.info/geo/ancient/a3f5814/gerar
+  zh:
+    name: '耶米遗址（甘马遗址）'
+    reason: '古老的认定，在迦萨以南约12公里，《洞悉圣经》提到这是以前的看法（第1段）。'
 summary: Lugar cercano a Gaza que marcaba el límite sur del primer territorio cananeo. Abrahán y después Isaac vivieron allí
   como forasteros y trataron con su rey, Abimélec.
 reason: 'Perspicacia «Guerar», párr. 1; Gé 10:19. Puntos de OpenBible: solo tomamos los puntos.'
@@ -50,14 +58,32 @@ links:
 - title: 'Perspicacia: «Guerar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guerar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基拉尔”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E6%8B%89%E5%B0%94/'
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: '创世记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/'
 - title: Génesis 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/20/
   type: bible
+  zh:
+    title: '创世记 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/20/'
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: '创世记 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '基拉尔'
+  summary: '靠近迦萨的地方，标志着最初迦南领土的南界。亚伯拉罕，后来以撒，都在那里寄居，和那里的王亚比米勒打交道。'
+  reason: '《洞悉圣经》“基拉尔”第1段；创10:19。OpenBible 的点：我们只取这些点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 11
+  zh:
+    text: '公元33年尼散月11日'
 places:
 - monte-moria
 - jerusalen
@@ -36,3 +38,11 @@ narrative_order:
 search: ¿Cómo es el Cristo hijo de David?
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '基督怎么是大卫的子孙？'
+  summary: '耶稣问法利赛人：基督既然是大卫的子孙，大卫怎么称他为主呢？没有人能回答他。'
+  reason: '附录A7-G的表格给出了日期和地点。太22:41-46。'
+  search: '基督 大卫的子孙'
+  checked_on: '2026-11-25'
+  status: pending

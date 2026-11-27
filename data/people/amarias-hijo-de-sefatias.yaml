@@ -3,6 +3,8 @@ id: amarias-hijo-de-sefatias
 name: Amarías
 names:
 - name: Amarías
+  zh:
+    name: 亚玛利雅
 perspicacia: 1200000219#10
 summary: Judaíta, antepasado de algunos de los que vivían en Jerusalén en días de Nehemías; Ne 11:4 lo pone en el linaje de
   Ataya.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Amarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E5%88%A9%E9%9B%85/
 relations:
 - type: kin
   person: sefatias-hijo-de-mahalalel
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 11:4: Amarías, hijo de Sefatías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:4：亚玛利雅是示法提雅的儿子。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -37,3 +44,11 @@ distinct_from:
 - amarias-sacerdote-firmante
 - amarias-sacerdote-principal
 disambiguation: Amarías, judaíta, antepasado de Ataya (Perspicacia «Amarías», núm. 10).
+
+zh:
+  disambiguation: 犹大人亚玛利雅，亚他雅的先祖（《洞悉圣经》“亚玛利雅”第10条）。
+  name: 亚玛利雅
+  reason: 《洞悉圣经》“亚玛利雅”第10条；尼11:4。
+  summary: 犹大人，是尼希米时代住在耶路撒冷的一些人的先祖；尼11:4把他放在亚他雅的世系中。
+  checked_on: '2026-11-27'
+  status: pending

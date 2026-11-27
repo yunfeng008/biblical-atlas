@@ -3,6 +3,8 @@ id: asaya-siervo-del-rey
 name: Asaya
 names:
 - name: Asaya
+  zh:
+    name: 亚帅雅
 perspicacia: 1200000399#3
 disambiguation: El siervo de Josías; Perspicacia registra otros tres hombres llamados Asaya.
 summary: Siervo del rey Josías. Fue con Hilquías, Ahicam, Acbor y Safán a consultar a la profetisa Huldá sobre el libro de
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Asaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92%E9%9B%85/
 - title: 2 Reyes 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/22/
   type: bible
+  zh:
+    title: 列王纪下 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/22/
 relations:
 - type: tie
   person: josias
@@ -31,9 +39,19 @@ relations:
   reason: 2Re 22:12 lo llama el siervo del rey.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下22:12称他为王的仆人。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - asaya-simeonita
 - asaya-hijo-de-haguias
 - asaya-silonita
+
+zh:
+  disambiguation: 约西亚的仆人；《洞悉圣经》还记载了另外三位名叫亚帅雅的人。
+  name: 亚帅雅
+  reason: 《洞悉圣经》“亚帅雅”第3条；王下22:12-14。
+  summary: 约西亚王的仆人。他和希勒家、亚希甘、押博、沙番一起去求问女先知户勒大，关于公元前642年发现的律法书。
+  checked_on: '2026-11-27'
+  status: pending

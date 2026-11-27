@@ -3,6 +3,8 @@ id: imra
 name: Imrá
 names:
 - name: Imrá
+  zh:
+    name: 音拉
 perspicacia: '1200002161'
 summary: Aserita, hijo de Zofá; guerrero valiente, cabeza de una casa paterna y uno de los principales.
 reason: Perspicacia «Imrá»; 1Cr 7:36, 40.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Imrá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Imr%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尹拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%B9%E6%8B%89/
 relations:
 - type: kin
   person: zofa
@@ -23,5 +28,14 @@ relations:
   reason: 1Cr 7:36 lo cuenta entre los hijos de Zofá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:36把他算在琐法的儿子之中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 音拉
+  reason: 《洞悉圣经》“音拉”；代上7:36、40。
+  summary: 亚设人，是琐法的儿子；英勇的战士，是一个父家的首领，也是首领之一。
+  checked_on: '2026-11-27'
+  status: pending

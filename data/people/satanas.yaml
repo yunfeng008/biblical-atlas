@@ -4,33 +4,69 @@ name: Satanás
 names:
 - name: Satanás
   note: 'Significa «resistidor»: el nombre le vino de oponerse a Dios.'
+  zh:
+    name: '撒但'
+    note: '意思是“抗拒者”：这个名字来自他反对上帝。'
 - name: Diablo
   note: Título que significa «calumniador».
+  zh:
+    name: '魔鬼'
+    note: '称号，意思是“诽谤者”。'
 - name: el Tentador
   note: Así lo llaman Mt 4:3 y 1Te 3:5. Según la nota de 1Te 3:5, en las Escrituras Griegas solo esos dos pasajes lo usan.
+  zh:
+    name: '试探人的'
+    note: '太4:3和帖前3:5这样称呼他。按帖前3:5的注释，在希腊文圣经里只有这两处这样用。'
 - name: Belcebú
   note: Así lo llaman los escribas en Mr 3:22. Perspicacia «Beelzebub» lo toma por un apelativo de Satanás, quizá sacado de
     Baal-zebub, el dios de Eqrón.
+  zh:
+    name: '别西卜'
+    note: '可3:22的文士这样称呼他。《洞悉圣经》“别西卜”认为这是撒但的一个别称，也许来自以革伦的神巴力西卜。'
 - name: el gobernante de este mundo
   note: Así lo llama Jesús en Jn 12:31, 14:30 y 16:11; la nota de estudio de Jn 16:8 y Perspicacia «Satanás» dicen que es
     él.
+  zh:
+    name: '这世界的王'
+    note: '耶稣在约12:31、14:30和16:11这样称呼他；约16:8的学习注释和《洞悉圣经》“撒但”说就是他。'
 - name: el dios de este sistema
   note: 'Así lo llama 2Co 4:4. La nota de estudio lo identifica por lo que hace allí: ciega la mente de los no creyentes.'
+  zh:
+    name: '这世界的神'
+    note: '林后4:4这样称呼他。学习注释按他在那里的作为认定他：他蒙蔽不信之人的心。'
 - name: Belial
   note: Así lo llama Pablo en 2Co 6:15. La palabra hebrea quiere decir «inútil»; Perspicacia «Belial» y la nota de estudio
     dicen que en el siglo I ya era un apelativo de Satanás.
+  zh:
+    name: '彼列'
+    note: '保罗在林后6:15这样称呼他。希伯来词的意思是“无用”；《洞悉圣经》“彼列”和学习注释说，到一世纪这已是撒但的别称。'
 - name: el gobernante que tiene autoridad sobre el aire
   note: 'Así lo llama Pablo en Ef 2:2. La nota de estudio y Perspicacia «Satanás» dicen que es él: su influencia no se ve
     y llega a todas partes, igual que el aire.'
+  zh:
+    name: '空中掌权者的首领'
+    note: '保罗在弗2:2这样称呼他。学习注释和《洞悉圣经》“撒但”说就是他：他的影响看不见，无处不在，就像空气一样。'
 - name: el Maligno
   note: Así lo llama Ef 6:16. La nota de estudio dice que sus flechas encendidas son los ataques de Satanás.
+  zh:
+    name: '那恶者'
+    note: '弗6:16这样称呼他。学习注释说他点着的箭就是撒但的攻击。'
 - name: la serpiente original
   note: Así lo llama Ap 12:9. Perspicacia «Satanás» dice que el título le viene de la serpiente por la que habló a Eva, y
     que equivale a engañador.
+  zh:
+    name: '古蛇'
+    note: '启12:9这样称呼他。《洞悉圣经》“撒但”说这个称号来自他藉以对夏娃说话的蛇，意思就是骗子。'
 - name: el gran dragón
   note: Así lo llama Ap 12:9. Perspicacia «Satanás» explica el nombre por su empeño en devorar a la descendencia de la mujer.
+  zh:
+    name: '大龙'
+    note: '启12:9这样称呼他。《洞悉圣经》“撒但”按他竭力吞吃妇人的后裔来解释这个名字。'
 - name: el acusador de nuestros hermanos
   note: Así lo llama la voz de Ap 12:10. El libro Apocalipsis, cap. 27, recuerda sus acusaciones contra Job.
+  zh:
+    name: '控告我们弟兄的'
+    note: '启12:10的声音这样称呼他。《启示录》第27章记着他对约伯的控告。'
 perspicacia: '1200003845'
 disambiguation: El gran adversario de Dios. En hebreo, satán sin artículo nombra también a cualquiera que se opone a otro,
   como el ángel que cortó el paso a Balaam.
@@ -76,26 +112,53 @@ links:
 - title: 'Perspicacia: «Satanás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Satan%C3%A1s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒但”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E4%BD%86/'
 - title: Job 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/1/
   type: bible
+  zh:
+    title: '约伯记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/约伯记/1/'
 - title: Mateo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/4/
   type: bible
+  zh:
+    title: '马太福音 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/马太福音/4/'
 - title: Génesis 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/3/
   type: bible
+  zh:
+    title: '创世记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/3/'
 history:
 - date: '2026-09-29'
   change: 'El resumen junta lo que aportan Génesis, Job y Mateo: Edén, la prueba de Job y las tentaciones de Jesús.'
+  zh:
+    change: '摘要把创世记、约伯记和马太福音的内容合在一起：伊甸园、约伯的考验和耶稣受的试探。'
   source: genesis-3
 - date: '2026-09-29'
   change: La razón cita también Génesis 3.
+  zh:
+    change: 'reason 也引用创世记3章。'
   source: genesis-3
 - date: '2026-10-12'
   change: «el Tentador» sale también en 1Te 3:5; la nota de estudio de ese versículo dice que solo lo usan allí y en Mt 4:3.
+  zh:
+    change: '“试探人的”也出现在帖前3:5；那节经文的学习注释说只有那里和太4:3这样用。'
   source: 1-tesalonicenses-3
 checked_on: '2026-10-14'
 status: verified
 not_claimed:
 - 'Que la serpiente de Edén fuera Satanás con otra forma: era un animal real que él usó como portavoz.'
+zh:
+  name: '撒但'
+  disambiguation: '上帝的大敌。希伯来语里，不带定冠词的撒但也指任何反对别人的人，比如拦住巴兰去路的天使。'
+  summary: '反叛上帝的灵体。他在伊甸园藉蛇欺骗夏娃，在耶和华面前控告约伯，夺走约伯的财产、儿女和健康；耶稣受浸之后，他三次试探耶稣。'
+  reason: '《洞悉圣经》“撒但”第1–4段、关于约伯的段落和“他使耶稣绊倒的努力”一节；创3章；伯1:6-12；太4:1-11。'
+  not_claimed:
+  - '伊甸园的蛇就是换了样子的撒但：那是一条真实的动物，他用它作代言人。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: ahiman-hijo-de-anac
 name: Ahimán
 names:
 - name: Ahimán
+  zh:
+    name: 亚希幔
 perspicacia: 1200000157#1
 date:
   from: -1511
@@ -12,6 +14,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1512 y c. 1450 a.e.c. (tiempo narrativo: de la visita de los espías a la toma de Hebrón por Caleb)'
+  zh:
+    text: 约公元前1512至约1450年间（叙事时间：从探子探访到迦勒夺取希伯仑）
 disambiguation: Ahimán el anaquita de Hebrón; no el portero levita de después del exilio.
 summary: Uno de los tres anaquim de Hebrón que vieron los espías de Israel. Quizá su nombre, como el de sus hermanos, designa
   una familia anaquita; años después Caleb y Judá los echaron de la ciudad.
@@ -30,9 +34,15 @@ links:
 - title: 'Perspicacia: «Ahimán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahim%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希幔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E5%B9%94/
 - title: Números 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/13/
   type: bible
+  zh:
+    title: 民数记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/13/
 relations:
 - type: lived_in
   place: hebron
@@ -44,6 +54,8 @@ relations:
   reason: 'Nú 13:22: Ahimán vivía en Hebrón cuando llegaron los espías.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民13:22：探子到达时，亚希幔住在希伯仑。
 - type: kin
   person: sesai
   word: brother
@@ -56,6 +68,8 @@ relations:
     de Anac.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民13:22在希伯仑一起提到他们；《洞悉圣经》“亚希幔”第1条说他们是兄弟，书15:14说他们是亚衲的儿子。
 - type: kin
   person: talmai-hijo-de-anac
   word: brother
@@ -67,6 +81,8 @@ relations:
   reason: Nú 13:22 los nombra juntos; Perspicacia «Talmai», núm. 1, los llama hermanos e hijos de Anaq.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民13:22一起提到他们；《洞悉圣经》“达买”第1条称他们为兄弟、亚衲的儿子。
 - type: kin
   person: anac
   word: ancestor
@@ -78,15 +94,29 @@ relations:
   reason: Jos 15:14 lo cuenta entre los tres hijos de Anac; Perspicacia «Anaq» lee el nombre como el de su progenie.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书15:14把他列在亚衲的三个儿子当中；《洞悉圣经》“亚衲”把这个名字理解为他后代的名字。
 history:
 - date: '2026-09-29'
   change: 'Jos 15:14 lo muestra expulsado de Hebrón por Caleb, después de 1467 a.e.c.: la fecha pasa de 1512 a un rango hasta
     c. 1450, con Perspicacia «Ahimán», núm. 1.'
   source: josue-15
+  zh:
+    change: 书15:14表明迦勒在公元前1467年之后把他赶出希伯仑：年代从1512年改为到约1450年为止的范围，见《洞悉圣经》“亚希幔”第1条。
 - date: '2026-09-29'
   change: 'La razón explica el nuevo rango de fechas: de los espías, en 1512 a.e.c., a la toma de Hebrón por Caleb.'
   source: josue-15
+  zh:
+    change: 原因解释了新的年代范围：从公元前1512年探子探访，到迦勒夺取希伯仑。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - ahiman-portero
+
+zh:
+  disambiguation: 希伯仑的亚衲人亚希幔；不是流亡后的利未守门人。
+  name: 亚希幔
+  reason: 《洞悉圣经》“亚希幔”第1条和“亚衲族人”；民13:22；书15:14。年代：探子于公元前1512年见到他，迦勒在1467年之后（研究3）、约1450年之前（书卷表）把他赶出希伯仑。
+  summary: 以色列探子在希伯仑见到的三位亚衲人之一。也许他的名字和他兄弟们的名字一样，指一个亚衲家族；多年后迦勒和犹大把他们赶出了那座城。
+  checked_on: '2026-11-27'
+  status: pending

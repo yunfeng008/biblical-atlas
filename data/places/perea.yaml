@@ -4,6 +4,9 @@ name: Perea
 names:
 - name: Perea
   note: Nombre que usan las publicaciones; el texto bíblico dice «al otro lado del Jordán».
+  zh:
+    name: '比利亚'
+    note: '出版物用的名字；圣经经文说“约旦河外”。'
 type: region
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
   note: 'Centro calculado por nosotros: 25 km al este del punto de Jericó de OpenBible (31,8717 N; 35,4446 E), a la misma
     latitud. El radio de 30 km también es nuestro.'
   coord_source: calculation
+  zh:
+    name: '约旦河东的地区，与犹太相对'
+    reason: '太19:1的学习注释把它放在约旦河东、靠近犹太。计算得出的中心：耶利哥以东25公里；半径30公里。'
+    note: '我们计算的中心：OpenBible 中耶利哥的点（北纬31.8717度；东经35.4446度）以东25公里，同一纬度。半径30公里也是我们定的。'
 summary: Región al este del río Jordán, junto a Judea, gobernada por Herodes Antipas. Jesús enseñó allí de ciudad
   en ciudad en los meses anteriores a su muerte.
 reason: 'Pendiente: Perspicacia no tiene artículo «Perea» y la zona es un cálculo nuestro. Base: nota de Mt 19:1,
@@ -49,6 +56,16 @@ links:
 - title: Mateo 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/19/
   type: bible
+  zh:
+    title: '马太福音 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/19/'
 search: Perea
 checked_on: '2026-09-29'
 status: pending
+zh:
+  name: '比利亚'
+  summary: '约旦河东的地区，靠近犹太，由希律安提帕统治。耶稣在去世前几个月在那里逐城教导。'
+  reason: '待定：《洞悉圣经》没有“比利亚”这个条目，区域是我们计算的。依据：太19:1的学习注释、《洞悉圣经》“希律”（第2部分）和《耶稣》第82章。'
+  search: '比利亚'
+  checked_on: '2026-11-25'
+  status: pending

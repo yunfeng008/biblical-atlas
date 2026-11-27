@@ -3,8 +3,13 @@ id: joa-hijo-de-joacaz
 name: Joá
 names:
 - name: Joá
+  zh:
+    name: 约亚
 - name: Joah
   note: Grafía de Perspicacia.
+  zh:
+    name: 约亚
+    note: 《洞悉圣经》的拼法。
 perspicacia: 1200002470#4
 disambiguation: El registrador de Josías, hijo de Joacaz; no Joá hijo de Asaf, el de Ezequías, ni los levitas Joá hijos de
   Obed-Edom y de Zimá.
@@ -23,6 +28,9 @@ links:
 - title: 'Perspicacia: «Joah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E4%BA%9A/
 relations:
 - type: kin
   person: joacaz-padre-de-joa
@@ -34,6 +42,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下34:8称他为约哈斯的儿子约亚。
 - type: tie
   person: josias
   word: master
@@ -44,5 +54,15 @@ relations:
   reason: '2Cr 34:8: el rey lo envía al templo; Perspicacia «Joacaz», núm. 2, lo llama el registrador del rey Josías.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下34:8：王派他去圣殿；《洞悉圣经》“约哈斯”第2条称他为约西亚王的史官。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 约亚
+  disambiguation: 约西亚的史官，约哈斯的儿子约亚；不是亚萨的儿子、希西家的约亚，也不是俄别·以东和示米的儿子那两个利未人约亚。
+  summary: 约西亚王的史官，约哈斯的儿子。公元前642年，他和沙番、玛西雅一起负责修造圣殿，王通过他把钱交给工人。
+  reason: 《洞悉圣经》“约亚”第4条；代下34:8-11。
+  checked_on: '2026-11-27'
+  status: pending

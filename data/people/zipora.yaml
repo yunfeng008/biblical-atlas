@@ -3,6 +3,8 @@ id: zipora
 name: Ziporá
 names:
 - name: Ziporá
+  zh:
+    name: 西坡拉
 perspicacia: '1200004748'
 summary: Hija de Jetró, sacerdote de Madián, y esposa de Moisés, con quien tuvo a Guersom y a Eliezer. Camino de Egipto circuncidó
   a un hijo con un pedernal; tras el éxodo, su padre la llevó al campamento.
@@ -19,12 +21,21 @@ links:
 - title: 'Perspicacia: «Ziporá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zipor%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西坡拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%9D%A1%E6%8B%89/
 - title: Éxodo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/2/
   type: bible
+  zh:
+    title: 出埃及记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/2/
 - title: Éxodo 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/18/
   type: bible
+  zh:
+    title: 出埃及记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/18/
 relations:
 - type: kin
   person: jetro
@@ -37,6 +48,8 @@ relations:
   reason: 'Éx 2:21: Reuel, es decir, Jetró, se la dio a Moisés como esposa.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出2:21：流珥（也就是叶忒罗）把她给摩西作妻子。
 - type: lived_in
   place: madian
   inferred: false
@@ -47,10 +60,21 @@ relations:
   reason: 'Éx 2:16-21: era una de las siete hijas del sacerdote de Madián.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出2:16-21：她是米甸祭司七个女儿之一。
 history:
 - date: '2026-09-29'
   change: 'Se añade Nú 12:1: Perspicacia «Ziporá» y «Cusita» la identifican con la esposa cusita por la que Míriam y Aarón
     criticaron a Moisés.'
   source: numeros-12
+  zh:
+    change: 补充了民12:1：《洞悉圣经》“西坡拉”和“古实人”认为她就是米利暗和亚伦批评摩西时提到的古实妻子。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 西坡拉
+  reason: 《洞悉圣经》“西坡拉”和“古实人”；出2:16-22；4:20、24-26；18:2-6；民12:1，那里因她的阿拉伯血统称她为古实人，不是因为摩西另娶了妻子。
+  summary: 米甸祭司叶忒罗的女儿，摩西的妻子，和摩西生了革舜和以利以谢。去埃及的路上，她用燧石给一个儿子行了割礼；出埃及后，父亲把她带回营地。
+  checked_on: '2026-11-27'
+  status: pending

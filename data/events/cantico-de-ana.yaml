@@ -9,12 +9,16 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1180 y 1117 a.e.c. (tiempo narrativo: al entregar a Samuel en Siló)'
+  zh:
+    text: '约公元前1180年至公元前1117年之间（叙事时间：把撒母耳留在示罗时）'
 narrative_order:
   series: 1-samuel
   order: 2001
   elapsed:
     days: 0
     reason: '1Sa 2:1; Perspicacia «Ana»: el cántico es de la misma visita en que presentan a Samuel en el tabernáculo.'
+    zh:
+      reason: '撒上2:1；《洞悉圣经》“哈拿”：这首歌是在同一次上示罗的时候唱的，那次他们把撒母耳献在会幕里。'
 places:
 - silo
 people:
@@ -34,5 +38,15 @@ links:
 - title: 1 Samuel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/2/
   type: bible
+  zh:
+    title: '撒母耳记上 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/2/'
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: '哈拿歌颂耶和华'
+  summary: '把撒母耳留在示罗时，哈拿欢喜祷告：没有谁像耶和华那样圣洁，他使骄傲的人降卑，扶起穷人，使不生育的妇人生养众多，赐能力给他的王、他的受膏者。'
+  reason: '与献撒母耳同一时刻：他出生之后，约公元前1180年（书卷表），扫罗受膏之前，公元前1117年（研究3）。《洞悉圣经》“哈拿”第1条。'
+  checked_on: '2026-11-25'
+  status: 'pending'

@@ -1,4 +1,3 @@
-# biblical-atlas: fuentes de la cobertura de jeremias. Esquema en docs/investigacion/README.md.
 si-jeremias:
   title: 'Libro bíblico número 24: Jeremías'
   work: “Toda Escritura es inspirada de Dios y provechosa”
@@ -6,6 +5,11 @@ si-jeremias:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '圣经的第24卷——耶利米书'
+    work: '《圣经全部是受上帝感示的，都是有益的》'
+    url: 'https://wol.jw.org/cmn-Hans/wol/d/r23/lp-chs/1101990085'
+    checked_on: '2026-11-27'
 jr-2:
   title: Sirvamos en “la parte final de los días”
   work: Dios nos habla mediante Jeremías
@@ -13,6 +17,11 @@ jr-2:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '在“末后的日子”事奉上帝'
+    work: '《上帝通过耶利米给我们的话》'
+    url: 'https://wol.jw.org/cmn-Hans/wol/d/r23/lp-chs/1102010141'
+    checked_on: '2026-11-27'
 w07-jeremias:
   title: Puntos sobresalientes del libro de Jeremías
   work: La Atalaya (15 de marzo de 2007)
@@ -20,6 +29,11 @@ w07-jeremias:
   level: 1
   published: 2007
   checked_on: '2026-10-12'
+  zh:
+    title: '耶利米书经文选讲'
+    work: '《守望台》（2007年3月15日）'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E6%9D%82%E5%BF%97/w20070315/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6%E7%BB%8F%E6%96%87%E9%80%89%E8%AE%B2/'
+    checked_on: '2026-11-27'
 it-norte:
   title: Norte
   work: Perspicacia para comprender las Escrituras
@@ -27,6 +41,11 @@ it-norte:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '北'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8C%97/'
+    checked_on: '2026-11-27'
 it-bet-hakerem:
   title: Bet-hakerem
   work: Perspicacia para comprender las Escrituras
@@ -34,6 +53,11 @@ it-bet-hakerem:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '伯哈基琳'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%93%88%E5%9F%BA%E7%90%B3/'
+    checked_on: '2026-11-27'
 it-cerco-de-sitiar:
   title: Cerco de sitiar, antemural
   work: Perspicacia para comprender las Escrituras
@@ -41,6 +65,11 @@ it-cerco-de-sitiar:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '土垒，围墙'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9C%9F%E5%9E%92%E5%9B%B4%E5%A2%99/'
+    checked_on: '2026-11-27'
 it-jeremias-libro:
   title: Jeremías, Libro de
   work: Perspicacia para comprender las Escrituras
@@ -48,6 +77,11 @@ it-jeremias-libro:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '耶利米书'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/'
+    checked_on: '2026-11-27'
 it-ufaz:
   title: Ufaz
   work: Perspicacia para comprender las Escrituras
@@ -55,6 +89,11 @@ it-ufaz:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '乌法'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E6%B3%95/'
+    checked_on: '2026-11-27'
 jr-4:
   title: Evitemos los engaños de un corazón traicionero
   work: Dios nos habla mediante Jeremías
@@ -62,6 +101,11 @@ jr-4:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '提防诡诈的心'
+    work: '《上帝通过耶利米给我们的话》'
+    url: 'https://wol.jw.org/cmn-Hans/wol/d/r23/lp-chs/1102010143'
+    checked_on: '2026-11-27'
 mwb17-03-israel-olvido-a-jehova:
   title: Israel olvidó a Jehová
   work: Guía de actividades para la reunión Vida y Ministerio Cristianos (marzo de 2017)
@@ -69,6 +113,11 @@ mwb17-03-israel-olvido-a-jehova:
   level: 1
   published: 2017
   checked_on: '2026-10-12'
+  zh:
+    title: '以色列忘记了耶和华（耶利米书第13章）'
+    work: '《传道与生活聚会手册》（2017年3月）'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E8%80%B6%E5%92%8C%E5%8D%8E%E8%A7%81%E8%AF%81%E4%BA%BA%E8%81%9A%E4%BC%9A%E6%89%8B%E5%86%8C/2017%E5%B9%B43%E6%9C%88%E8%81%9A%E4%BC%9A%E6%89%8B%E5%86%8C/3%E6%9C%8827%E6%97%A5-4%E6%9C%882%E6%97%A5%E8%81%9A%E4%BC%9A%E8%8A%82%E7%9B%AE%E8%A1%A8/%E4%BB%A5%E8%89%B2%E5%88%97%E5%BF%98%E8%AE%B0%E4%BA%86%E8%80%B6%E5%92%8C%E5%8D%8E/'
+    checked_on: '2026-11-27'
 it-hambre:
   title: Hambre
   work: Perspicacia para comprender las Escrituras
@@ -76,6 +125,11 @@ it-hambre:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '饥荒'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%A5%A5%E8%8D%92/'
+    checked_on: '2026-11-27'
 it-alfarero:
   title: Alfarero
   work: Perspicacia para comprender las Escrituras
@@ -83,6 +137,11 @@ it-alfarero:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '陶匠'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%99%B6%E5%8C%A0/'
+    checked_on: '2026-11-27'
 it-pasjur:
   title: Pasjur
   work: Perspicacia para comprender las Escrituras
@@ -90,6 +149,11 @@ it-pasjur:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '巴施户珥'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%96%BD%E6%88%B7%E7%8F%A5/'
+    checked_on: '2026-11-27'
 it-imer:
   title: Imer
   work: Perspicacia para comprender las Escrituras
@@ -97,6 +161,11 @@ it-imer:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '音麦'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9F%B3%E9%BA%A6/'
+    checked_on: '2026-11-27'
 jr-7:
   title: “Saturaré al alma cansada”
   work: Dios nos habla mediante Jeremías
@@ -104,6 +173,11 @@ jr-7:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '“疲倦的人，我必使他安舒”'
+    work: '《上帝通过耶利米给我们的话》'
+    url: 'https://wol.jw.org/cmn-Hans/wol/d/r23/lp-chs/1102010146'
+    checked_on: '2026-11-27'
 it-malkiya:
   title: Malkiya
   work: Perspicacia para comprender las Escrituras
@@ -111,6 +185,11 @@ it-malkiya:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '玛基雅'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%9F%BA%E9%9B%85/'
+    checked_on: '2026-11-27'
 it-maaseya:
   title: Maaseya
   work: Perspicacia para comprender las Escrituras
@@ -118,6 +197,11 @@ it-maaseya:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '玛西雅'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%A5%BF%E9%9B%85/'
+    checked_on: '2026-11-27'
 it-jehova-es-nuestra-justicia:
   title: Jehová Es Nuestra Justicia
   work: Perspicacia para comprender las Escrituras
@@ -125,6 +209,11 @@ it-jehova-es-nuestra-justicia:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '耶和华是我们的正义之源'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%92%8C%E5%8D%8E%E6%98%AF%E6%88%91%E4%BB%AC%E7%9A%84%E6%AD%A3%E4%B9%89%E4%B9%8B%E6%BA%90/'
+    checked_on: '2026-11-27'
 it-higuera:
   title: Higuera
   work: Perspicacia para comprender las Escrituras
@@ -132,6 +221,11 @@ it-higuera:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '无花果'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%97%A0%E8%8A%B1%E6%9E%9C/'
+    checked_on: '2026-11-27'
 jr-5:
   title: ¿A quiénes escogemos como amigos?
   work: Dios nos habla mediante Jeremías
@@ -139,6 +233,11 @@ jr-5:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '你选择跟怎样的人做朋友？'
+    work: '《上帝通过耶利米给我们的话》'
+    url: 'https://wol.jw.org/cmn-Hans/wol/d/r23/lp-chs/1102010144'
+    checked_on: '2026-11-27'
 it-hananias:
   title: Hananías
   work: Perspicacia para comprender las Escrituras
@@ -146,6 +245,11 @@ it-hananias:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '哈拿尼雅'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E5%B0%BC%E9%9B%85/'
+    checked_on: '2026-11-27'
 it-azur:
   title: Azur
   work: Perspicacia para comprender las Escrituras
@@ -153,6 +257,11 @@ it-azur:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '押朔'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E6%9C%94/'
+    checked_on: '2026-11-27'
 it-qolaya:
   title: Qolaya
   work: Perspicacia para comprender las Escrituras
@@ -160,6 +269,11 @@ it-qolaya:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '哥莱雅'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E8%8E%B1%E9%9B%85/'
+    checked_on: '2026-11-27'
 it-nehelam:
   title: Nehelam
   work: Perspicacia para comprender las Escrituras
@@ -167,6 +281,11 @@ it-nehelam:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '尼希兰'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%8C%E5%85%B0/'
+    checked_on: '2026-11-27'
 it-goa:
   title: Goá
   work: Perspicacia para comprender las Escrituras
@@ -174,6 +293,11 @@ it-goa:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '歌亚'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E4%BA%9A/'
+    checked_on: '2026-11-25'
 it-hanamel:
   title: Hanamel
   work: Perspicacia para comprender las Escrituras
@@ -181,6 +305,11 @@ it-hanamel:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '哈拿默'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E9%BB%98/'
+    checked_on: '2026-11-27'
 it-mahseya:
   title: Mahseya
   work: Perspicacia para comprender las Escrituras
@@ -188,6 +317,11 @@ it-mahseya:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '玛希雅'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%B8%8C%E9%9B%85/'
+    checked_on: '2026-11-27'
 it-nerias:
   title: Nerías
   work: Perspicacia para comprender las Escrituras
@@ -195,6 +329,11 @@ it-nerias:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '尼利亚'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%88%A9%E4%BA%9A/'
+    checked_on: '2026-11-27'
 it-prision:
   title: Prisión
   work: Perspicacia para comprender las Escrituras
@@ -202,6 +341,11 @@ it-prision:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '监牢'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%91%E7%89%A2/'
+    checked_on: '2026-11-27'
 it-recabitas:
   title: Recabitas
   work: Perspicacia para comprender las Escrituras
@@ -209,6 +353,11 @@ it-recabitas:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '利甲人'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E7%94%B2%E4%BA%BA/'
+    checked_on: '2026-11-27'
 it-habazinias:
   title: Habazinías
   work: Perspicacia para comprender las Escrituras
@@ -216,6 +365,11 @@ it-habazinias:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '哈巴洗尼雅'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%B7%B4%E6%B4%97%E5%B0%BC%E9%9B%85/'
+    checked_on: '2026-11-27'
 it-hanan:
   title: Hanán
   work: Perspicacia para comprender las Escrituras
@@ -223,6 +377,11 @@ it-hanan:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '哈南'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%8D%97/'
+    checked_on: '2026-11-27'
 it-igdalias:
   title: Igdalías
   work: Perspicacia para comprender las Escrituras
@@ -230,6 +389,11 @@ it-igdalias:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '伊基达利'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%9F%BA%E8%BE%BE%E5%88%A9/'
+    checked_on: '2026-11-27'
 it-delaya:
   title: Delayá
   work: Perspicacia para comprender las Escrituras
@@ -237,6 +401,11 @@ it-delaya:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '第莱雅'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%AC%AC%E8%8E%B1%E9%9B%85/'
+    checked_on: '2026-11-27'
 it-jehudi:
   title: Jehudí
   work: Perspicacia para comprender las Escrituras
@@ -244,6 +413,11 @@ it-jehudi:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '犹底'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%BA%95/'
+    checked_on: '2026-11-27'
 it-jerahmeel:
   title: Jerahmeel
   work: Perspicacia para comprender las Escrituras
@@ -251,6 +425,11 @@ it-jerahmeel:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '耶拉篾'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%8B%89%E7%AF%BE/'
+    checked_on: '2026-11-27'
 it-azriel:
   title: Azriel
   work: Perspicacia para comprender las Escrituras
@@ -258,6 +437,11 @@ it-azriel:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '亚斯列'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E5%88%97/'
+    checked_on: '2026-11-27'
 it-abdeel:
   title: Abdeel
   work: Perspicacia para comprender las Escrituras
@@ -265,6 +449,11 @@ it-abdeel:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '亚伯叠'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BC%AF%E5%8F%A0/'
+    checked_on: '2026-11-27'
 it-selemias:
   title: Selemías
   work: Perspicacia para comprender las Escrituras
@@ -272,6 +461,11 @@ it-selemias:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '示利米雅'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%88%A9%E7%B1%B3%E9%9B%85/'
+    checked_on: '2026-11-27'
 it-jehucal:
   title: Jehucal
   work: Perspicacia para comprender las Escrituras
@@ -279,6 +473,11 @@ it-jehucal:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '犹甲'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E7%94%B2/'
+    checked_on: '2026-11-27'
 it-iriya:
   title: Iriya
   work: Perspicacia para comprender las Escrituras
@@ -286,6 +485,11 @@ it-iriya:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '伊利雅'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%88%A9%E9%9B%85/'
+    checked_on: '2026-11-27'
 it-jehonatan:
   title: Jehonatán
   work: Perspicacia para comprender las Escrituras
@@ -293,6 +497,11 @@ it-jehonatan:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '耶何拿单'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E6%8B%BF%E5%8D%95/'
+    checked_on: '2026-11-27'
 it-panadero:
   title: Panadero
   work: Perspicacia para comprender las Escrituras
@@ -300,6 +509,11 @@ it-panadero:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '烤，烤饼的人'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%83%A4%E7%83%A4%E9%A5%BC%E7%9A%84%E4%BA%BA/'
+    checked_on: '2026-11-27'
 it-ebed-melec:
   title: Ébed-mélec
   work: Perspicacia para comprender las Escrituras
@@ -307,6 +521,11 @@ it-ebed-melec:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '以伯米勒'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E4%BC%AF%E7%B1%B3%E5%8B%92/'
+    checked_on: '2026-11-27'
 it-nergal-sarezer:
   title: Nergal-sarézer
   work: Perspicacia para comprender las Escrituras
@@ -314,6 +533,11 @@ it-nergal-sarezer:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '尼甲沙利薛'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E7%94%B2%E6%B2%99%E5%88%A9%E8%96%9B/'
+    checked_on: '2026-11-27'
 it-samgar-nebo:
   title: Samgar-nebo
   work: Perspicacia para comprender las Escrituras
@@ -321,6 +545,11 @@ it-samgar-nebo:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '桑甲尼波'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A1%91%E7%94%B2%E5%B0%BC%E6%B3%A2/'
+    checked_on: '2026-11-27'
 it-sarsekim:
   title: Sarsekim
   work: Perspicacia para comprender las Escrituras
@@ -328,6 +557,11 @@ it-sarsekim:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '撒西金'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%A5%BF%E9%87%91/'
+    checked_on: '2026-11-27'
 it-nebusazban:
   title: Nebusazbán
   work: Perspicacia para comprender las Escrituras
@@ -335,6 +569,11 @@ it-nebusazban:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '尼布沙斯班'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%83%E6%B2%99%E6%96%AF%E7%8F%AD/'
+    checked_on: '2026-11-27'
 it-rabmag:
   title: Rabmag
   work: Perspicacia para comprender las Escrituras
@@ -342,6 +581,11 @@ it-rabmag:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '术士长'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%AF%E5%A3%AB%E9%95%BF/'
+    checked_on: '2026-11-27'
 it-efai:
   title: Efai
   work: Perspicacia para comprender las Escrituras
@@ -349,6 +593,11 @@ it-efai:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '以斐'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%90/'
+    checked_on: '2026-11-27'
 it-baalis:
   title: Baalís
   work: Perspicacia para comprender las Escrituras
@@ -356,6 +605,11 @@ it-baalis:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '巴利斯'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%88%A9%E6%96%AF/'
+    checked_on: '2026-11-27'
 it-hosaya:
   title: Hosaya
   work: Perspicacia para comprender las Escrituras
@@ -363,6 +617,11 @@ it-hosaya:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '何沙雅'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E6%B2%99%E9%9B%85/'
+    checked_on: '2026-11-27'
 it-jezanias:
   title: Jezanías
   work: Perspicacia para comprender las Escrituras
@@ -370,6 +629,11 @@ it-jezanias:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '耶撒尼亚'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%92%92%E5%B0%BC%E4%BA%9A/'
+    checked_on: '2026-11-27'
 it-hofra:
   title: Hofrá
   work: Perspicacia para comprender las Escrituras
@@ -377,6 +641,11 @@ it-hofra:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '何弗拉'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E5%BC%97%E6%8B%89/'
+    checked_on: '2026-11-27'
 it-reina-de-los-cielos:
   title: Reina de los cielos
   work: Perspicacia para comprender las Escrituras
@@ -384,6 +653,11 @@ it-reina-de-los-cielos:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '天后'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A9%E5%90%8E/'
+    checked_on: '2026-11-27'
 it-madmen:
   title: Madmén
   work: Perspicacia para comprender las Escrituras
@@ -391,6 +665,11 @@ it-madmen:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '玛得缅'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%BE%97%E7%BC%85/'
+    checked_on: '2026-11-27'
 it-bet-diblataim:
   title: Bet-diblataim
   work: Perspicacia para comprender las Escrituras
@@ -398,6 +677,11 @@ it-bet-diblataim:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '伯低比拉廷'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E4%BD%8E%E6%AF%94%E6%8B%89%E5%BB%B7/'
+    checked_on: '2026-11-27'
 it-bet-gamul:
   title: Bet-gamul
   work: Perspicacia para comprender las Escrituras
@@ -405,6 +689,11 @@ it-bet-gamul:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '伯迦末'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E8%BF%A6%E6%9C%AB/'
+    checked_on: '2026-11-27'
 it-bet-meon:
   title: Bet-meón
   work: Perspicacia para comprender las Escrituras
@@ -412,6 +701,11 @@ it-bet-meon:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '伯梅安'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E6%A2%85%E5%AE%89/'
+    checked_on: '2026-11-27'
 it-merataim:
   title: Merataim
   work: Perspicacia para comprender las Escrituras
@@ -419,6 +713,11 @@ it-merataim:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '米拉廷'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%8B%89%E5%BB%B7/'
+    checked_on: '2026-11-27'
 it-peqod:
   title: Peqod
   work: Perspicacia para comprender las Escrituras
@@ -426,6 +725,11 @@ it-peqod:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '比割'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%89%B2/'
+    checked_on: '2026-11-27'
 it-merodac:
   title: Merodac
   work: Perspicacia para comprender las Escrituras
@@ -433,6 +737,11 @@ it-merodac:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '米罗达'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%BD%97%E8%BE%BE/'
+    checked_on: '2026-11-27'
 it-mini:
   title: Miní
   work: Perspicacia para comprender las Escrituras
@@ -440,3 +749,8 @@ it-mini:
   level: 1
   published: null
   checked_on: '2026-10-12'
+  zh:
+    title: '米尼'
+    work: '《洞悉圣经》'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%B0%BC/'
+    checked_on: '2026-11-27'

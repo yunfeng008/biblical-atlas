@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: de 537 a por lo menos 515 a.e.c.
+  zh:
+    text: '公元前537年至至少公元前515年'
 places:
 - jerusalen
 person: josue-sumo-sacerdote
@@ -27,3 +29,10 @@ sources:
 search: Jesúa
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '约书亚（耶书亚），大祭司'
+  summary: '归回之民的第一位大祭司。公元前537年他们归回时和公元前520年圣殿工程恢复时，他都在任；不知道他什么时候卸任。'
+  reason: '《洞悉圣经》“耶书亚”第4条；该1:1在大利乌第二年称他为大祭司。圣殿在公元前515年建成（研究3，事件表）。'
+  search: '耶书亚'
+  checked_on: '2026-11-27'
+  status: pending

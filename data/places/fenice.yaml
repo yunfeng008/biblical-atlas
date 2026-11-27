@@ -4,6 +4,9 @@ name: Fenice
 names:
 - name: Fenice
   note: Perspicacia hace venir el nombre de una raíz que significa «palmera».
+  zh:
+    name: 菲尼斯
+    note: 《洞悉圣经》说这个名字来自一个意思是“棕树”的词根。
 type: port
 lat: null
 lon: null
@@ -26,6 +29,9 @@ candidates:
     de Lutro, unos 65 km al oeste de Bellos Puertos. Punto de OpenBible.'
   coord_source: openbible:a9ee958
   coord_url: https://www.openbible.info/geo/ancient/a9ee958/phoenix
+  zh:
+    name: 卢特罗（卢特罗），在克里特岛南岸一个海角东边
+    reason: 《洞悉圣经》：新世界译本的读法，一个朝东北和东南开的港口，可能和卢特罗弯曲的海湾相符，在佳澳以西约65公里。OpenBible 的点。
 - name: Fineka (Finikas), al otro lado del mismo cabo
   geometry:
     type: point
@@ -40,6 +46,9 @@ candidates:
     de puerto. Punto de OpenBible.'
   coord_source: openbible:a9ee958
   coord_url: https://www.openbible.info/geo/ancient/a9ee958/phoenix
+  zh:
+    name: 菲内卡（菲尼卡斯），在同一个海角的另一边
+    reason: 《洞悉圣经》收录了另一个提议：它有两个小湾，朝西南和西北，今天不能作港口。OpenBible 的点。
 summary: Puerto de la costa sur de Creta, al oeste de Bellos Puertos. La tripulación del barco de Pablo quiso pasar allí el
   invierno, pero la tormenta los alejó de la isla hasta Malta.
 reason: Perspicacia «Fenice»; Hch 27:12, 13. Perspicacia presenta dos sitios y no decide; el texto de la TNM se inclina por
@@ -52,8 +61,21 @@ links:
 - title: 'Perspicacia: «Fenice»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Fenice/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“菲尼斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8F%B2%E5%B0%BC%E6%96%AF/
 - title: Hechos 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/27/
   type: bible
+  zh:
+    title: 使徒行传 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/27/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 菲尼斯
+  summary: 克里特岛南岸的一处港口，在佳澳以西。保罗那条船的水手想在那里过冬，但风暴把他们吹离小岛，直到马耳他。
+  reason: 《洞悉圣经》“菲尼斯”；徒27:12、13。《洞悉圣经》提出两个地点，没有决定；新世界译本的经文倾向于第一个。
+  checked_on: '2026-11-25'
+  status: pending

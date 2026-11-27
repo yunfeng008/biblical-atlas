@@ -41,16 +41,34 @@ links:
 - title: 2 Reyes 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/20/
   type: bible
+  zh:
+    title: '列王纪下 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/20/'
 - title: Isaías 39 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/39/
   type: bible
+  zh:
+    title: '以赛亚书 39（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/39/'
 - title: 'Perspicacia: «Merodac-baladán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Merodac-balad%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“米罗达巴拉但”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%BD%97%E8%BE%BE%E5%B7%B4%E6%8B%89%E4%BD%86/'
 history:
 - date: '2026-09-30'
   change: 'Se funde con el suceso igual de 2 Reyes, dueño del relato: toma su título, su resumen y su orden en la serie de
     2 Reyes, y suma Babilonia, desde donde llegaron los enviados.'
   source: 2-reyes-20
+  zh:
+    change: '与列王纪下相同的事件合并，由列王纪下那件主导叙述：采用它的标题、摘要和在王下系列中的顺序，并加上巴比伦——使者就是从那里来的。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '希西家把宝库给巴比伦的使者看'
+  summary: '巴比伦王米罗达巴拉但派人送书信和礼物给希西家，希西家把宝库和军械库的一切都给使者看了。以赛亚宣告，这一切都要被带到巴比伦，他的几个儿子要在那里的王宫里侍奉。'
+  reason: '《洞悉圣经》“米罗达巴拉但”，“派使团去见希西家”一节：使团可能在希西家第十四年，即公元前732年，或者不久之后到达。米罗达巴拉但没有定位在耶路撒冷：他是从巴比伦派使者来的。'
+  checked_on: '2026-11-25'
+  status: pending

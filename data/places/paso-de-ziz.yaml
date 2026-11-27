@@ -3,11 +3,19 @@ id: paso-de-ziz
 name: Paso de Ziz
 names:
 - name: Paso de Ziz
+  zh:
+    name: '洗斯坡'
 - name: Ziz
   note: Título del artículo de Perspicacia.
+  zh:
+    name: '洗斯'
+    note: '《洞悉圣经》文章的标题。'
 - name: Wadi Hasasa (Nahal Hazezon)
   modern: true
   note: Nombre actual del uadi con el que Perspicacia identifica de ordinario la subida, unos 10 km al noroeste de En-Guedí.
+  zh:
+    name: '哈萨萨干河（哈洗逊溪）'
+    note: '《洞悉圣经》通常用来指认该上坡路所在旱谷的现今名称，位于隐基底西北约10公里处。'
 type: valley
 lat: 31.5607
 lon: 35.38364
@@ -27,5 +35,15 @@ links:
 - title: 'Perspicacia: «Ziz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ziz/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“洗斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E6%96%AF/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '洗斯坡'
+  summary: '约沙法时代，摩押、亚扪和亚扪人进攻犹大时走过的隘口。通常认为是哈萨萨干河，在隐基底西北约10公里。'
+  reason: '《洞悉圣经》“洗斯”；代下20:16。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible在瓦迪哈萨萨（纳哈尔哈谢宗）的点，《洞悉圣经》说人们通常用它来认定那个上坡；干谷不是一个点。'
+  checked_on: '2026-11-27'
+  status: pending

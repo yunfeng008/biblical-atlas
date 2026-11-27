@@ -3,6 +3,8 @@ id: eliab-el-gadita
 name: Eliab
 names:
 - name: Eliab
+  zh:
+    name: 以利押
 perspicacia: 1200001292#5
 disambiguation: Eliab el gadita, tercero de los once (1Cr 12:9); no el hermano de David, el músico levita ni los príncipes
   de Rubén y Zabulón.
@@ -22,6 +24,9 @@ links:
 - title: 'Perspicacia: «Eliab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%8A%BC/
 relations:
 - type: tie
   person: david
@@ -32,5 +37,15 @@ relations:
   reason: '1Cr 12:8, 9, 14: gadita que se pasó a David y llegó a ser jefe de su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:8、9、14：迦得人以利押归顺大卫，后来做了他军队里的首领。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 迦得人以利押，十一位勇士中的第三位（代上12:9）；不是大卫的哥哥、利未乐师，也不是流便和西布伦的首领。
+  name: 以利押
+  reason: 《洞悉圣经》“以利押”第5条；代上12:8-15。
+  summary: 迦得人，是渡过涨水的约旦河、在旷野归顺大卫的十一位迦得勇士中的第三位，那时扫罗正在追赶大卫。
+  checked_on: '2026-11-27'
+  status: pending

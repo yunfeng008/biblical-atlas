@@ -3,6 +3,8 @@ id: azarias-hijo-de-sofonias
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#2
 disambiguation: Azarías hijo de Sofonías (1Cr 6:36); no es ninguno de los otros Azarías que numera Perspicacia «Azarías».
 distinct_from:
@@ -42,6 +44,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: kin
   person: sofonias-hijo-de-tahat
@@ -52,5 +57,15 @@ relations:
   reason: '1Cr 6:36: Azarías, «hijo de Sofonías».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:36：亚撒利雅是“西番雅的儿子”。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 西番雅的儿子亚撒利雅（代上6:36）；不是《洞悉圣经》“亚撒利雅”编号的其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第2条；代上6:36。
+  summary: 哥辖的利未人，西番雅的儿子、约珥的父亲；先知撒母耳的祖先。
+  checked_on: '2026-11-27'
+  status: pending

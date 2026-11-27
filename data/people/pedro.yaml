@@ -4,15 +4,32 @@ name: Pedro
 names:
 - name: Pedro
   note: Nombre griego que en la Biblia solo lleva él.
+  zh:
+    name: '彼得'
+    note: '希腊名字，圣经里只有他用这个名字。'
 - name: Simón
   note: Nombre griego; como Symeón, sale de un verbo hebreo que significa «oír» (nota de estudio de Mt 10:2).
+  zh:
+    name: '西门'
+    note: '希腊名字；和西面一样，出自一个意思是“听”的希伯来动词（太10:2的学习注释）。'
 - name: Symeón
   note: Forma griega del nombre hebreo Simeón (Hch 15:14), según la nota de estudio de Mt 10:2.
+  zh:
+    name: '西面'
+    note: '希伯来名字西缅的希腊形式（徒15:14），按太10:2的学习注释。'
 - name: Cefas
   note: Equivalente semítico de Pedro (Jn 1:42).
+  zh:
+    name: '矶法'
+    note: '彼得的闪米特语对应词（约1:42）。'
 - name: Simón Pedro
+  zh:
+    name: '西门彼得'
 - name: Barjonás
   note: «Hijo de Jonás» con la palabra aramea bar; forma que da la nota de estudio de Mt 16:17.
+  zh:
+    name: '巴约拿'
+    note: '“约拿的儿子”，用亚兰语 bar 这个词；太16:17的学习注释给出的形式。'
 disambiguation: El apóstol. No es Simón el mago de Samaria, ni Simón el curtidor de Jope, con quien se hospedó, ni los demás
   Simón que numera Perspicacia.
 date:
@@ -24,6 +41,8 @@ date:
   chronology: tnm
   text: c. 29-64 e.c.
   note: 'Actividad conocida: desde que conoce a Jesús, en el otoño de 29, hasta su segunda carta, hacia 64.'
+  zh:
+    note: '已知的活动：从29年秋天认识耶稣，到约64年写第二封信。'
 summary: Apóstol, hijo de Juan o Jonás y hermano de Andrés. Pescador en el mar de Galilea, casado. Portavoz en Pentecostés,
   abrió el camino a samaritanos y gentiles. Desde Babilonia escribió su primera carta y quizá la segunda.
 reason: Perspicacia «Pedro» da sus cinco nombres (párr. 2), su familia y su oficio (párr. 3 y 4; casado según 1Co 9:5) y su
@@ -116,6 +135,8 @@ relations:
   reason: Mr 1:29-31 nombra a su suegra; Perspicacia «Pedro», párr. 4, da su matrimonio por 1Co 9:5.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '可1:29-31提到他的岳母；《洞悉圣经》“彼得”第4段按林前9:5认定他的婚姻。'
 - type: accompanies
   person: juan-apostol
   word: companion
@@ -136,6 +157,8 @@ relations:
     Perspicacia «Pedro», párr. 7, y «Juan», párr. 30.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路22:8：耶稣派他们一起去预备逾越节；后来他们一起去圣殿（徒3:1），去撒玛利亚（徒8:14）。《洞悉圣经》“彼得”第7段和“约翰”第30段。'
 - type: accompanies
   person: santiago-hijo-de-zebedeo
   caption: socio en la pesca
@@ -150,6 +173,10 @@ relations:
     y a Getsemaní (Perspicacia «Pedro», párr. 3 y 7).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    caption: '打鱼的合伙人'
+    inverse_caption: '打鱼的合伙人'
+    reason: '路5:10：雅各和约翰是西门的打鱼合伙人。耶稣带他们三人去看改变形像和客西马尼（《洞悉圣经》“彼得”第3、7段）。'
 - type: lived_in
   place: capernaum
   inferred: false
@@ -161,6 +188,8 @@ relations:
     casa con Andrés.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“彼得”第3段：他先住在伯赛大（约1:44），后来住在迦百农（路4:31、38），在那里和安得烈合住。'
 - type: lived_in
   place: babilonia
   date:
@@ -182,6 +211,8 @@ relations:
     su estancia allí y no da ruta: es residencia, no parada de un viaje. «Babilonia» dice que fue por su colonia judía.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '彼前5:13从巴比伦问候，按“彼得前书、后书”，巴比伦是幼发拉底河畔的城市。《洞悉圣经》“彼得”谈到他在那里逗留，没有给出路线：这是住处，不是旅途中的一站。“巴比伦”说他去那里是因为那里的犹太侨民。'
 - type: accompanies
   person: juan-marcos
   caption: «Marcos mi hijo»
@@ -202,6 +233,10 @@ relations:
   reason: Marcos estaba con él cuando escribió la primera carta (1Pe 5:13); Perspicacia «Pedro, Cartas de», párr. 3.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    caption: '“马可，我的儿子”'
+    inverse_caption: '彼得称他为“马可，我的儿子”'
+    reason: '写第一封信时马可和他在一起（彼前5:13）；《洞悉圣经》“彼得前书、后书”第3段。'
 - type: accompanies
   person: silas
   caption: escribió 1 Pedro por medio de él
@@ -222,6 +257,10 @@ relations:
   reason: Perspicacia («Pedro, Cartas de», párr. 1) dice que se valió de Silvano para escribir la primera carta (1Pe 5:12).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    caption: '藉他写了彼得前书'
+    inverse_caption: '彼得前书的代笔人'
+    reason: '《洞悉圣经》（“彼得前书、后书”第1段）说他藉西拉写了第一封信（彼前5:12）。'
 - type: lived_in
   place: betsaida
   inferred: false
@@ -232,6 +271,8 @@ relations:
     mudarse a Capernaúm.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约1:44称伯赛大为“安得烈和彼得的城”；《洞悉圣经》“彼得”第3段说他搬到迦百农之前住在那里。'
 - type: disciple_of
   person: jesus
   inferred: false
@@ -265,6 +306,8 @@ relations:
   reason: 'Mt 4:18-20: deja las redes para seguir a Jesús, que lo hará pescador de hombres.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太4:18-20：他撇下渔网跟从耶稣，耶稣要使他成为得人的渔夫。'
 - type: kin
   person: jonas-padre-de-pedro
   word: father
@@ -278,6 +321,8 @@ relations:
   reason: 'Mt 16:17: Jesús lo llama «Simón hijo de Jonás». Perspicacia «Jonás», núm. 2.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太16:17：耶稣称他为“西门·巴约拿”。《洞悉圣经》“约拿”第2条。'
 - type: lived_in
   place: galilea
   inferred: false
@@ -287,6 +332,8 @@ relations:
   reason: 'Mr 14:70: los que están en el patio lo reconocen como galileo, y el relato no lo desmiente.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '可14:70：院子里的人认出他是加利利人，记载没有否认。'
 - type: tie
   person: simon-el-curtidor
   word: host
@@ -306,6 +353,8 @@ relations:
   reason: 'Hch 9:43 y 10:6, 32: se queda bastantes días en Jope en casa de Simón; Perspicacia «Simón», núm. 9, lo pone en 36.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒9:43和10:6、32：他在约帕硝皮匠西门的家住了好些日子；《洞悉圣经》“西门”第9条把这事定在36年。'
 - type: holds_office
   office: apostle
   inferred: false
@@ -317,6 +366,8 @@ relations:
     su primer párrafo.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '彼前1:1：他在信的开头自称耶稣基督的使徒。《洞悉圣经》“彼得”从第一段起就把他当作使徒。'
 - type: holds_office
   office: elder
   inferred: false
@@ -327,37 +378,69 @@ relations:
     congregación cristiana, lo nombra con Pablo como anciano con autoridad de apóstol que supervisaba a otros ancianos.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: '彼前5:1：彼得对长老说话，说自己也是长老。《洞悉圣经》“长老”在基督徒会众一节，把他和保罗列为有使徒权柄、监督其他长老的长老。'
 links:
 - title: 'Perspicacia: «Pedro»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pedro/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“彼得”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BD%BC%E5%BE%97/'
 - title: 'Perspicacia: «Pedro, Cartas de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pedro-Cartas-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“彼得前书、后书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BD%BC%E5%BE%97%E5%89%8D%E4%B9%A6%E3%80%81%E5%90%8E%E4%B9%A6/'
 - title: Hechos 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/10/
   type: bible
+  zh:
+    title: '使徒行传 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/10/'
 perspicacia: '1200003451'
 history:
 - date: '2026-09-29'
   change: 'Symeón deja de figurar como forma hebrea: la nota de estudio de Mt 10:2, más reciente que Perspicacia, dice que
     es la forma griega de Simeón.'
+  zh:
+    change: '西面不再列为希伯来形式：太10:2的学习注释比《洞悉圣经》新，说它是西缅的希腊形式。'
   source: mateo-10
 - date: '2026-09-29'
   change: 'La razón no citaba el texto que lo da por casado: 1Co 9:5, que Perspicacia «Pedro», párr. 4, usa como prueba en
     vez de deducirlo de la suegra.'
+  zh:
+    change: 'reason 原来没有引用证明他已婚的经文：林前9:5，《洞悉圣经》“彼得”第4段用这节经文作证据，而不是从岳母推断。'
   source: 1-corintios-9
 - date: '2026-09-29'
   change: La relación con su suegra decía que Perspicacia deduce de ella el matrimonio. Perspicacia «Pedro», párr. 4, lo da
     por 1Co 9:5 y cuenta aparte lo de la suegra (Mr 1:29-31).
+  zh:
+    change: '和岳母的关系原来写《洞悉圣经》从她推断婚姻。《洞悉圣经》“彼得”第4段按林前9:5认定婚姻，岳母的事（可1:29-31）另行叙述。'
   source: 1-corintios-9
 - date: '2026-10-14'
   change: 'La frase sobre su muerte suma 2Pe 1:14: hacia 64 Pedro la sabía cercana, como Jesús le había dado a entender. Sigue
     sin fecha ni lugar en las fuentes leídas.'
+  zh:
+    change: '关于他去世的句子加上彼后1:14：约在64年，彼得知道自己的死近了，正如耶稣让他明白的。资料里仍没有日期和地点。'
   source: 2-pedro-1
 - date: '2026-10-14'
   change: 'La relación lived_in con Babilonia (c. 62-64) dice ahora por qué es residencia y no un viaje: Perspicacia «Pedro»
     habla de su estancia allí sin ruta. Suma «Pedro» y «Babilonia» a sus fuentes; las demás relaciones no cambian.'
+  zh:
+    change: '住在巴比伦（约62–64年）的关系现在说明为什么是住处而不是旅途中的一站：《洞悉圣经》“彼得”谈到他在那里逗留，没有路线。来源加上“彼得”和“巴比伦”；其他关系不变。'
   source: 1-pedro-5
 checked_on: '2026-10-15'
 status: verified
+zh:
+  name: '彼得'
+  disambiguation: '使徒。不是撒玛利亚的术士西门，不是约帕的硝皮匠西门（彼得住在他家里），也不是《洞悉圣经》列举的其他西门。'
+  summary: '使徒，约翰或约拿的儿子，安得烈的兄弟。在加利利海打鱼，已婚。五旬节时作代言人，为撒玛利亚人和外邦人开路。从巴比伦写了第一封信，也许还有第二封。'
+  reason: '《洞悉圣经》“彼得”给出他的五个名字（第2段）、家庭和职业（第3、4段；按林前9:5，他已婚），以及他在使徒行传里的角色（第17–22段）；“彼得前书、后书”把他的书信放在巴比伦。'
+  not_claimed:
+  - '彼得在罗马或在那里领导会众：《洞悉圣经》说这种想法只靠可疑的传统支持。'
+  - '他去世的年份和地点：约21:18、19预言他怎样死，彼后1:14说约在64年他的死近了，但读过的资料没有给出日期和地点。'
+  - '他受任命管理其他使徒：《洞悉圣经》表明别人派他去，他作见证，而不是作审判官。'
+  checked_on: '2026-11-25'
+  status: pending

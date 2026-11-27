@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 607 y 593 a.e.c. (tiempo narrativo: tras la noticia de la caída de Jerusalén y antes de la visión del templo)'
+  zh:
+    text: '公元前607至593年间（叙事时间：耶路撒冷陷落的消息传来之后、圣殿的异象之前）'
 narrative_order:
   series: ezequiel
   order: 234001
@@ -37,8 +39,21 @@ links:
 - title: 'Perspicacia: «Pastor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pastor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“牧人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%A7%E4%BA%BA/'
 - title: Ezequiel 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/34/
   type: bible
+  zh:
+    title: '以西结书 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/34/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '以西结向以色列的牧人说预言，宣布一位牧人'
+  summary: '耶和华谴责以色列的首领，他们利用羊群，任凭羊群四散。他要亲自寻找他的羊，在羊群中间施行审判，立他的仆人大卫作唯一的牧人。'
+  reason: '《洞悉圣经》“以西结书”：耶路撒冷陷落的消息传来后，复兴占了主导，圣殿的异象在公元前593年。2007年《守望台》把结34:23放在那消息之后。没有点名地点。'
+  checked_on: '2026-11-25'
+  status: pending

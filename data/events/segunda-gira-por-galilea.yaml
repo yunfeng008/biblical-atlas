@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 e.c., tras la Pascua
+  zh:
+    text: '公元31年，逾越节之后'
 narrative_order:
   series: a7
   order: 38
@@ -48,8 +50,19 @@ history:
   change: Entre los doce de Lu 8:1 va Bartolomé, el nombre de las listas de apóstoles (Mt 10:3); sale natanael, que tiene
     ficha aparte con mismo_que pendiente.
   source: mateo-10
+  zh:
+    change: '在路8:1的十二人当中，巴多罗买是使徒名单上的名字（太10:3）；拿但业去掉，他另有单独档案，同为一人的判定待定。'
 - date: '2026-09-29'
   change: Faltaba Susana, que Lu 8:3 nombra entre las mujeres que los sostenían; entra en el resumen y en personas.
   source: lucas-8
+  zh:
+    change: '原来漏了苏撒拿，路8:3点名她在供养他们的妇女当中；补入概述和人物。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '第二次在加利利巡回，十二使徒同行'
+  summary: '耶稣带着十二使徒和几位他医治过的妇女走遍各城各村，其中有抹大拉的马利亚、约亚拿和苏撒拿，她们用自己的财物支持他们。'
+  reason: '附录A7-C第19行：加利利。《洞悉圣经》“约亚拿”（第2段）介绍她是希律的管家苦撒的妻子。'
+  checked_on: '2026-11-25'
+  status: pending

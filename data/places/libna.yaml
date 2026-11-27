@@ -4,6 +4,9 @@ name: Libná
 names:
 - name: Libná
   note: No es la Libná del desierto (Nú 33:20), el núm. 1 de Perspicacia.
+  zh:
+    name: 立拿
+    note: 不是旷野的立拿（民33:20），《洞悉圣经》的第1条。
 type: city
 lat: 31.629897
 lon: 34.873472
@@ -35,19 +38,40 @@ links:
 - title: 'Perspicacia: «Libná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Libn%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“立拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%AB%8B%E6%8B%BF/
 - title: Josué 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/10/
   type: bible
+  zh:
+    title: 约书亚记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/10/
 - title: Josué 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/12/
   type: bible
+  zh:
+    title: 约书亚记 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/12/
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: 约书亚记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/
 history:
 - date: '2026-09-30'
   change: 2Re 19:8 dice que Senaquerib peleaba contra Libná, no que acampara allí; Perspicacia «Rabsaqué» dice que luchaba
     contra ella.
   source: 2-reyes-19
+  zh:
+    change: 王下19:8说西拿基立是在跟立拿作战，不是驻扎在那里；《洞悉圣经》“拉伯沙基”说他是在攻打它。
 checked_on: '2026-10-13'
 status: verified
+zh:
+  coord_note: 特尔·博尔纳特（特尔·布雷纳），《洞悉圣经》说今天更倾向的地点；以前提议的是特尔·萨菲，它看来就是迦特。
+  name: 立拿
+  reason: 《洞悉圣经》“立拿”第2条；书10:29、30；15:42；21:13。特尔·博尔纳特在拉吉北北东约8公里。OpenBible：只取这个点。
+  summary: 约书亚在拉吉之前攻取的迦南王城。属于犹大，是祭司的城；它背叛了约兰王，西拿基立在公元前732年攻打它。
+  checked_on: '2026-11-25'
+  status: pending

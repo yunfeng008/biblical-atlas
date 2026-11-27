@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
     2 Samuel)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：押沙龙的叛乱，在与大卫立约之后、撒母耳记下写成之前）'
 narrative_order:
   series: 2-samuel
   order: 17024
@@ -37,5 +39,15 @@ links:
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: '撒母耳记下 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/17/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '押沙龙渡过约旦河，立亚玛撒统领军队'
+  summary: '押沙龙带着以色列人渡过约旦河，让表弟亚玛撒代替约押统领军队，在基列地安营。'
+  reason: '撒下17:24–26；《洞悉圣经》“亚玛撒”第1条。日期：在与大卫立约之后（公元前1070年之后），在迦得和拿单写完撒母耳记下之前，约公元前1040年（研究3）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

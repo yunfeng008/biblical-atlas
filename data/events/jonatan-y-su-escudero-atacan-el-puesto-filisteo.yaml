@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+  zh:
+    text: '公元前1117年至公元前1078年之间（叙事时间：扫罗统治初期）'
 narrative_order:
   series: 1-samuel
   order: 13023
@@ -40,8 +42,21 @@ links:
 - title: 1 Samuel 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/13/
   type: bible
+  zh:
+    title: '撒母耳记上 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/13/'
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: '撒母耳记上 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约拿单和拿兵器的仆人袭击密抹的非利士哨所'
+  summary: '约拿单没告诉扫罗，就和拿兵器的仆人穿过播薛和西尼两块峭壁之间的山谷。非利士人请他们上去，这是耶和华给他的信号：他爬上哨所，两人杀了约20人。'
+  reason: '撒上13:23；14:1-14；《洞悉圣经》“密抹”第3、4段、“播薛”和“西尼”。拿兵器的仆人没有名字。日期：扫罗受膏（1117年，研究3）之后、他去世（1078年，《洞悉圣经》“约拿单”第2条）之前。'
+  checked_on: '2026-11-25'
+  status: pending

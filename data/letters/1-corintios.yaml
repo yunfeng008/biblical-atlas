@@ -17,6 +17,8 @@ recipients:
   text: Congregación de Corinto
   places:
   - corinto
+  zh:
+    text: '哥林多会众'
 people:
 - sostenes-companero-de-pablo
 - apolos
@@ -38,10 +40,14 @@ context_origin:
   sources:
   - it-corintios
   - 1-corintios-7
+  zh:
+    summary: '第三次宣教旅程：保罗在以弗所已有一段时间。革来家的人告诉他哥林多有纷争，会众还写信向他提问（林前7:1）。'
 context_destination:
   summary: Ciudad de moral muy relajada; cerca se celebraban los juegos ístmicos, que Pablo usa como ejemplo.
   sources:
   - it-corintios
+  zh:
+    summary: '这座城市道德风气十分败坏；附近举办地峡运动会，保罗以此为例。'
 reason: La Tabla y el estudio 3 dan Éfeso y c. 55; en 1Co 16:8 Pablo dice que se quedará en Éfeso hasta Pentecostés.
 sources:
 - tnm-tabla
@@ -56,16 +62,31 @@ links:
 - title: 'Perspicacia: «Corintios, Cartas a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Corintios-Cartas-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哥林多前书、后书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E4%B9%A6%E5%90%8E%E4%B9%A6/'
 - title: 1 Corintios 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-corintios/16/
   type: bible
+  zh:
+    title: '哥林多前书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E4%B9%A6/16/'
 history:
 - date: '2026-09-29'
   change: El contexto añade la carta con preguntas que la congregación de Corinto mandó a Pablo (1Co 7:1), que Perspicacia
     cuenta entre los motivos de la carta.
+  zh:
+    change: '背景补充了哥林多会众写信向保罗提问的事（林前7:1），《洞悉圣经》把这列为写信的原因之一。'
   source: 1-corintios-7
 - date: '2026-09-29'
   change: El Sóstenes que nombra la carta es sostenes-companero-de-pablo; que sea el jefe de sinagoga de Hch 18 solo es posible.
+  zh:
+    change: '信中提到的所提尼是保罗的同工所提尼；他是否就是徒18章的会堂主管所提尼，只是一种可能。'
   source: it-sostenes
 checked_on: '2026-09-29'
 status: verified
+zh:
+  book: '哥林多前书'
+  reason: '圣经卷目和研究3给出以弗所和约55年；林前16:8说保罗要留在以弗所直到五旬节。'
+  checked_on: '2026-11-25'
+  status: pending

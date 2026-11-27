@@ -2,6 +2,8 @@
 id: entrega-de-las-ofrendas-en-el-templo-468
 title: Esdras entrega las ofrendas en el templo
 date:
+  zh:
+    text: '公元前468年阿布月（到达后第四天）'
   from: -467
   to: -467
   precision: month
@@ -39,8 +41,21 @@ links:
 - title: 'Perspicacia: «Esdras»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esdras/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以斯拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%AF%E6%8B%89/'
 - title: Esdras 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/8/
   type: bible
+  zh:
+    title: '以斯拉记 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/8/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '以斯拉在圣殿献上供物'
+  summary: '第四天，在上帝的殿里把一切称了，交给祭司米利末，以利亚撒和利未人约撒拔、挪亚底也在场。归回的人为全以色列献上燔祭。'
+  reason: '拉8:32-35；《洞悉圣经》“米利末”第2条、“以利亚撒”第5条和“挪亚底”第1条。他们在阿布月1日到达，住了三天，第四天献上（拉8:32、33）。'
+  checked_on: '2026-11-25'
+  status: pending

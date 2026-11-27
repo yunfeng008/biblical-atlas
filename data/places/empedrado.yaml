@@ -3,10 +3,18 @@ id: empedrado
 name: Empedrado
 names:
 - name: Empedrado
+  zh:
+    name: '铺华石处'
 - name: Gábbatha
   note: Nombre hebreo del lugar (Jn 19:13); su origen es incierto y quizá signifique colina, altura o espacio abierto.
+  zh:
+    name: '厄巴大'
+    note: '这个地方的希伯来语名字（约19:13）；来源不肯定，或许意思是小山、高处或空地。'
 - name: Lithóstroton
   note: 'Nombre griego: suelo de piedra, tal vez un mosaico.'
+  zh:
+    name: '利索斯托顿'
+    note: '希腊语名字：石头地面，或许是马赛克地面。'
 type: region
 lat: null
 lon: null
@@ -31,6 +39,9 @@ candidates:
     alrededor del palacio.'
   coord_source: openbible:aec23b1
   coord_url: https://www.openbible.info/geo/ancient/aec23b1/gabbatha
+  zh:
+    name: '希律大帝王宫前的广场'
+    reason: '《洞悉圣经》和约19:13的学习注释给出这个选择，但没有说就是这里。中心和半径来自 OpenBible：王宫周围500米。'
 - name: Junto a la Fortaleza Antonia, al noroeste del templo
   geometry:
     type: point
@@ -44,6 +55,9 @@ candidates:
   reason: 'Perspicacia dice que algunos eruditos lo prefieren. Punto de OpenBible: el convento de las Hermanas de Sion.'
   coord_source: openbible:aec23b1
   coord_url: https://www.openbible.info/geo/ancient/aec23b1/gabbatha
+  zh:
+    name: '安东尼堡垒旁，在圣殿西北'
+    reason: '《洞悉圣经》说有些学者更认可这里。OpenBible 的点：锡安修女会的修道院。'
 summary: Sitio pavimentado de Jerusalén donde Pilato ocupó el tribunal y sentenció a Jesús, el 14 de nisán de 33. Se relaciona
   con la residencia del gobernador; nadie sabe dónde estaba exactamente.
 reason: Perspicacia «Empedrado, El» y la nota de estudio de Jn 19:13. De OpenBible solo tomamos los puntos.
@@ -55,8 +69,21 @@ links:
 - title: 'Perspicacia: «Empedrado, El»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Empedrado-El/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“铺石地”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%93%BA%E7%9F%B3%E5%9C%B0/'
 - title: Juan 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/19/
   type: bible
+  zh:
+    title: '约翰福音 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '铺华石处'
+  summary: '耶路撒冷铺着石头的地方，彼拉多在那里坐上审判席，判了耶稣的刑，在33年尼散月14日。它与总督的官邸有关；没有人确切知道它在哪里。'
+  reason: '《洞悉圣经》“铺石地”和约19:13的学习注释。我们只取 OpenBible 的点。'
+  coord_note: '耶路撒冷城内总督官邸旁铺着石头地面的广场；不是一座城市。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: netanel-hijo-de-zuar
 name: Netanel
 names:
 - name: Netanel
+  zh:
+    name: 拿坦业
 perspicacia: 1200003236#1
 disambiguation: Netanel hijo de Zuar, jefe de Isacar en el desierto; no el hermano de David ni los levitas y sacerdotes de
   ese nombre.
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Netanel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Netanel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿坦业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%9D%A6%E4%B8%9A/
 relations:
 - type: kin
   person: zuar
@@ -33,6 +38,8 @@ relations:
   reason: Nú 1:8 y 2:5 lo llaman hijo de Zuar. Perspicacia admite que «hijo» signifique descendiente.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:8和2:5称他为琐珥的儿子。《洞悉圣经》承认“儿子”也可以指后代。
 - type: accompanies
   person: moises
   word: companion
@@ -42,6 +49,8 @@ relations:
   reason: 'Nú 1:4, 8, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、8、44：他是十二位首领之一，和摩西、亚伦一起登记以色列人。
 - type: accompanies
   person: aaron
   word: companion
@@ -51,6 +60,8 @@ relations:
   reason: 'Nú 1:4, 8, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、8、44：他是十二位首领之一，和摩西、亚伦一起登记以色列人。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -63,3 +74,11 @@ distinct_from:
 - netanel-descendiente-de-pasjur
 - netanel-de-la-casa-de-jedaya
 - netanel-musico-de-la-procesion
+
+zh:
+  disambiguation: 琐珥的儿子拿坦业，旷野中以萨迦的首领；不是大卫的哥哥，也不是同名的利未人和祭司。
+  name: 拿坦业
+  reason: 《洞悉圣经》“拿坦业”第1条；民1:8、16；2:5、6。
+  summary: 琐珥的儿子，是以萨迦支派的首领。他在西奈监督本支派的人口登记，率领五万四千四百名士兵，扎营在犹大旁边、东面。
+  checked_on: '2026-11-27'
+  status: pending

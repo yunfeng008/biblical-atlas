@@ -3,8 +3,13 @@ id: sabetai
 name: Sabetái
 names:
 - name: Sabetái
+  zh:
+    name: '沙比太'
 - name: Sabetai
   note: Grafía de Perspicacia.
+  zh:
+    name: '沙比太'
+    note: '《洞悉圣经》的写法。'
 perspicacia: '1200003924'
 summary: Levita de después del exilio que, con Mesulam, se puso del lado de Jonatán y Jahzeya. Perspicacia ve posible que
   sea el levita que ayudó a Esdras a enseñar la Ley.
@@ -17,6 +22,9 @@ links:
 - title: 'Perspicacia: «Sabetai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sabetai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙比太”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E6%AF%94%E5%A4%AA/'
 relations:
 - type: same_as
   person: sabetai-levita-de-tiempos-de-nehemias
@@ -29,5 +37,13 @@ relations:
   reason: Perspicacia «Sabetai» ve posible que sea el levita que ayudaba a explicar la Ley junto a Esdras (Ne 8:7).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“沙比太”认为他可能是与以斯拉一同讲解律法的利未人（尼8:7）。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '沙比太'
+  summary: '被掳归回后的利未人，与米书兰一同站在约拿单和雅谢雅一边。《洞悉圣经》认为他可能是协助以斯拉教导律法的利未人。'
+  reason: '《洞悉圣经》“沙比太”；拉10:15。'
+  checked_on: '2026-11-27'
+  status: pending

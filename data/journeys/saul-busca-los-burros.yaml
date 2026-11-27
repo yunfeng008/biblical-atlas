@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1117 a.e.c.
+  zh:
+    text: '约公元前1117年'
 companions: []
 summary: Saúl y un sirviente buscan los burros de Quis por Efraín, Salisá, Saalim y Benjamín. En la tierra de Zuf, Samuel
   lo unge rey, y al volver se cumplen las señales junto a Zelzá y al árbol de Tabor.
@@ -43,6 +45,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1117 a.e.c.
+    zh:
+      text: '约公元前1117年'
   note: Salida de la búsqueda con un sirviente.
   reason: '1Sa 9:3, 4: Saúl sale a buscar los burros de Quis y recorre primero la región montañosa de Efraín. Suceso ancla:
     saul-busca-los-burros-de-quis (c. 1117, estudio 3).'
@@ -52,6 +56,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '带着一个仆人出发去找驴。'
+    reason: '撒上9:3、4：扫罗出发去找基士的驴，先走遍以法莲山区。锚定事件：“扫罗找基士的驴”（约1117年，研究3）。'
 - order: 2
   place: salisa
   reference: 1Sa 9:4
@@ -63,6 +70,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1117 a.e.c.
+    zh:
+      text: '约公元前1117年'
   note: null
   reason: '1Sa 9:4 nombra después la tierra de Salisá. Suceso ancla: saul-busca-los-burros-de-quis (c. 1117, estudio 3).'
   sources:
@@ -71,6 +80,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒上9:4接着提到沙利沙地。锚定事件：“扫罗找基士的驴”（约1117年，研究3）。'
 - order: 3
   place: saalim
   reference: 1Sa 9:4
@@ -82,6 +93,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1117 a.e.c.
+    zh:
+      text: '约公元前1117年'
   note: null
   reason: '1Sa 9:4 dice que pasan por la tierra de Saalim. Suceso ancla: saul-busca-los-burros-de-quis (c. 1117, estudio 3).'
   sources:
@@ -90,6 +103,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒上9:4说他们经过沙琳地。锚定事件：“扫罗找基士的驴”（约1117年，研究3）。'
 - order: 4
   place: benjamin
   reference: 1Sa 9:4
@@ -101,6 +116,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1117 a.e.c.
+    zh:
+      text: '约公元前1117年'
   note: null
   reason: '1Sa 9:4: recorren también toda la tierra de Benjamín sin hallarlos. Suceso ancla: saul-busca-los-burros-de-quis
     (c. 1117, estudio 3).'
@@ -110,6 +127,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒上9:4：他们也走遍便雅悯全地，没有找到。锚定事件：“扫罗找基士的驴”（约1117年，研究3）。'
 - order: 5
   place: zuf
   reference: 1Sa 9:5–10:1
@@ -121,6 +140,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1117 a.e.c.
+    zh:
+      text: '公元前1117年'
   note: Encuentra a Samuel en una ciudad de esa tierra; allí lo unge rey.
   reason: '1Sa 9:5-27 y 10:1 sitúan en la tierra de Zuf el encuentro y la unción, según Perspicacia «Zuf», núm. 2. Suceso
     ancla: saul-ungido-rey (1117, estudio 3).'
@@ -131,6 +152,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在那地的一座城里遇见撒母耳；撒母耳在那里膏他为王。'
+    reason: '撒上9:5-27和10:1把相见和膏立放在苏弗地，按《洞悉圣经》“苏弗”条第2条。锚定事件：“扫罗受膏为王”（1117年，研究3）。'
 - order: 6
   place: zelza
   reference: 1Sa 10:2
@@ -142,6 +166,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1117 a.e.c.
+    zh:
+      text: '公元前1117年'
   note: Junto a la tumba de Raquel le dicen que los burros han aparecido.
   reason: '1Sa 10:2 anuncia el paso por la tumba de Raquel en Zelzá, y 10:9 dice que las señales se cumplieron ese día. Suceso
     ancla: saul-se-une-a-los-profetas (1117).'
@@ -151,6 +177,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在拉结的坟墓旁，有人告诉他驴已经找到了。'
+    reason: '撒上10:2预告经过洗拉拉结的坟墓，10:9说那些预兆当天都应验了。锚定事件：“扫罗加入先知行列”（1117年）。'
 - order: 7
   place: arbol-grande-de-tabor
   reference: 1Sa 10:3, 4
@@ -162,6 +191,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1117 a.e.c.
+    zh:
+      text: '公元前1117年'
   note: Última parada con ficha. El relato sigue hasta la colina del Dios verdadero, sin ficha, donde se une a los profetas.
   reason: '1Sa 10:3, 4 anuncia el encuentro junto al árbol grande de Tabor, y 10:9, 10 lo da por cumplido. Suceso ancla: saul-se-une-a-los-profetas
     (1117, estudio 3).'
@@ -171,3 +202,12 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '最后一个有档案的站。经文继续讲到真神的山，没有档案，他在那里加入先知行列。'
+    reason: '撒上10:3、4预告在塔泊大橡树旁相见，10:9、10说应验了。锚定事件：“扫罗加入先知行列”（1117年，研究3）。'
+zh:
+  name: '扫罗找父亲的驴'
+  summary: '扫罗和一个仆人找基士的驴，走遍以法莲、沙利沙、沙琳和便雅悯。到了苏弗地，撒母耳膏他为王；回来时，洗拉和他泊大橡树旁的预兆都应验了。'
+  reason: '撒上9章和10章按次序给出各站。研究3把扫罗受膏定在公元前1117年。'
+  checked_on: '2026-11-27'
+  status: pending

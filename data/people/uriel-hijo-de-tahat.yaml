@@ -3,6 +3,8 @@ id: uriel-hijo-de-tahat
 name: Uriel
 names:
 - name: Uriel
+  zh:
+    name: 乌列
 perspicacia: 1200004522#1
 disambiguation: Uriel hijo de Táhat (1Cr 6:24); no es ninguno de los otros Uriel que numera Perspicacia «Uriel».
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Uriel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uriel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E5%88%97/
 relations:
 - type: kin
   person: tahat-hijo-de-asir
@@ -27,5 +32,15 @@ relations:
   reason: 1Cr 6:24 lo da como hijo de Táhat.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:24说他是他哈的儿子。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 他哈的儿子乌列（代上6:24），不是《洞悉圣经》“乌列”列出的其他乌列。
+  name: 乌列
+  reason: 《洞悉圣经》“乌列”第1条；代上6:24。
+  summary: 哥辖族利未人，他哈的儿子、乌西雅的父亲。
+  checked_on: '2026-11-27'
+  status: pending

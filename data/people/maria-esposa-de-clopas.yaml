@@ -3,10 +3,18 @@ id: maria-esposa-de-clopas
 name: María, la esposa de Clopas
 names:
 - name: María
+  zh:
+    name: '马利亚'
 - name: la otra María
   note: Así la llama Mateo (Mt 27:61; 28:1).
+  zh:
+    name: '那个马利亚'
+    note: '马太这样称呼她（太27:61；28:1）。'
 - name: María la madre de Santiago
   note: Así la llaman Mr 16:1 y Lu 24:10.
+  zh:
+    name: '雅各的母亲马利亚'
+    note: '可16:1和路24:10这样称呼她。'
 disambiguation: «La otra María» de Mateo; no es María Magdalena, ni la madre de Jesús, ni María de Betania, ni la madre de
   Juan Marcos.
 distinct_from:
@@ -33,16 +41,35 @@ links:
 - title: 'Perspicacia: «María»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mar%C3%ADa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“马利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%A9%AC%E5%88%A9%E4%BA%9A/'
 - title: 'Perspicacia: «Clopas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Clopas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“革罗罢”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%A9%E7%BD%97%E7%BD%A2/'
 - title: Juan 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/19/
   type: bible
+  zh:
+    title: '约翰福音 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/19/'
 search: María
 perspicacia: 1200002918#4
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '革罗罢的妻子马利亚'
+  search: '马利亚'
+  disambiguation: '马太说的“那个马利亚”；不是抹大拉的马利亚，不是耶稣的母亲，不是伯大尼的马利亚，也不是约翰马可的母亲。'
+  summary: '革罗罢的妻子；她的儿子是小雅各和约西。她在刑柱旁，看到耶稣的身体安放在哪里，尼散月16日和其他妇女一起去了坟墓。'
+  reason: '《洞悉圣经》“马利亚”第4部分（第28–29段）和“革罗罢”；太27:56、61；28:1和约19:25。'
+  not_claimed:
+  - '革罗罢的妻子马利亚是耶稣的姨妈：这只是传统说法。'
+  checked_on: '2026-11-25'
+  status: pending
 relations:
 - type: disciple_of
   person: jesus
@@ -54,3 +81,5 @@ relations:
   reason: 'Mt 27:55, 56: es una de las mujeres que habían seguido a Jesús desde Galilea para servirle.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太27:55、56：她是从加利利跟随耶稣、服侍他的妇女之一。'

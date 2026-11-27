@@ -12,6 +12,8 @@ date:
   type: anchored
   chronology: tnm
   text: entre 1 a.e.c. y 1 e.c.
+  zh:
+    text: '公元前1年到公元1年之间'
 companions: []
 summary: Unos astrólogos de Oriente llegan a Jerusalén preguntando por el rey de los judíos. Herodes los manda a Belén; ven
   al niño en una casa, le dan oro, olíbano y mirra y vuelven a su tierra por otro camino.
@@ -31,6 +33,8 @@ stops:
   unknown_area:
     words: Oriente
     direction: east
+    zh:
+      words: '东方'
     guesses:
     - name: región de Babilonia
       type: ellipse
@@ -45,6 +49,10 @@ stops:
         Babilonia o Mesopotamia, y Ejemplos de fe, de la lejana Babilonia. «Este» da esa dirección.
       checked_on: '2026-10-02'
       status: conjecture
+      zh:
+        name: '巴比伦地区'
+        note: '我们画的椭圆，覆盖巴比伦平原和美索不达米亚南部，从巴比伦城以北到海湾。没有资料给出轮廓。'
+        reason: '《洞悉圣经》“星”说他们来自巴比伦附近；“希律”认为他们可能从巴比伦或美索不达米亚来，《真正的信心》说他们来自遥远的巴比伦。“东方”条给出这个方向。'
     - name: Partia
       type: circle
       center: {lat: 35.5, lon: 56.0}
@@ -57,6 +65,10 @@ stops:
         medopersa de astrología, en Partia. Solo lo recoge; no lo afirma.
       checked_on: '2026-10-02'
       status: conjecture
+      zh:
+        name: '帕提亚'
+        note: '帕提亚候选地点在我们档案里的350公里圆圈，位于里海东南。没有资料给出轮廓。'
+        reason: '《人类寻求上帝》第4章提到，有些学者认为他们属于帕提亚一个迦勒底和米底波斯的占星学派。书里只是提到，没有肯定。'
   reference: Mt 2:1, 2
   date:
     from: 0
@@ -66,6 +78,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 1 a.e.c. y 1 e.c.
+    zh:
+      text: '公元前1年到公元1年之间'
   note: Salida. Allí vieron la estrella; la fuente no dice qué país era ni a qué distancia queda.
   reason: Mt 2:1, 2 los trae de Oriente, y la nota de estudio de 2:2 entiende que es donde estaban al ver la estrella. Perspicacia
     «Astrólogos» habla de las partes orientales sin situarlas.
@@ -74,6 +88,9 @@ stops:
   - it-astrologos
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '出发地。他们在那里看见了那颗星；资料没有说那是哪个国家，也没有说有多远。'
+    reason: '太2:1、2带他们从东方来，2:2的学习注释认为那里就是他们看见星的地方。《洞悉圣经》“占星者”只说东方一带，没有定出地点。'
 - order: 1
   place: jerusalen
   reference: Mt 2:1-8
@@ -85,6 +102,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 1 a.e.c. y 1 e.c.
+    zh:
+      text: '公元前1年到公元1年之间'
   note: Vienen de Oriente, que el texto no sitúa. Herodes les pregunta en secreto cuándo vieron la estrella.
   reason: Mt 2:1-8. Suceso astrologos-ante-herodes; tabla A7-A, fila 7.
   sources:
@@ -93,6 +112,9 @@ stops:
   - it-herodes
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们从东方来，经文没有定出地点。希律暗暗问他们看见星是什么时候。'
+    reason: '太2:1-8。见“占星者见希律”事件；表A7-A第7行。'
 - order: 2
   place: belen
   reference: Mt 2:9-12
@@ -104,6 +126,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 1 a.e.c. y 1 e.c.
+    zh:
+      text: '公元前1年到公元1年之间'
   note: Llegada. Un sueño les avisa de no volver a Herodes; regresan a su país por otra ruta que no se nombra.
   reason: Mt 2:9-12. Suceso astrologos-en-belen; la nota de Mt 2:11.
   sources:
@@ -112,10 +136,15 @@ stops:
   - it-astrologos
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '到达。梦中警告他们不要回希律那里；他们从另一条路回自己的国家，那条路没有写明。'
+    reason: '太2:9-12。见“占星者在伯利恒”事件；太2:11的注释。'
 - order: 3
   place: null
   unknown_area:
     words: su país
+    zh:
+      words: '他们的国家'
     guesses:
     - name: región de Babilonia
       type: ellipse
@@ -130,6 +159,10 @@ stops:
         Babilonia o Mesopotamia, y Ejemplos de fe, de la lejana Babilonia. «Este» da esa dirección.
       checked_on: '2026-10-02'
       status: conjecture
+      zh:
+        name: '巴比伦地区'
+        note: '我们画的椭圆，覆盖巴比伦平原和美索不达米亚南部，从巴比伦城以北到海湾。没有资料给出轮廓。'
+        reason: '《洞悉圣经》“星”说他们来自巴比伦附近；“希律”认为他们可能从巴比伦或美索不达米亚来，《真正的信心》说他们来自遥远的巴比伦。“东方”条给出这个方向。'
     - name: Partia
       type: circle
       center: {lat: 35.5, lon: 56.0}
@@ -142,6 +175,10 @@ stops:
         medopersa de astrología, en Partia. Solo lo recoge; no lo afirma.
       checked_on: '2026-10-02'
       status: conjecture
+      zh:
+        name: '帕提亚'
+        note: '帕提亚候选地点在我们档案里的350公里圆圈，位于里海东南。没有资料给出轮廓。'
+        reason: '《人类寻求上帝》第4章提到，有些学者认为他们属于帕提亚一个迦勒底和米底波斯的占星学派。书里只是提到，没有肯定。'
   reference: Mt 2:12
   date:
     from: 0
@@ -151,6 +188,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 1 a.e.c. y 1 e.c.
+    zh:
+      text: '公元前1年到公元1年之间'
   note: Avisados en un sueño, se marchan por otro camino sin volver a Herodes. La fuente no dice dónde queda su país.
   reason: Mt 2:12 los devuelve a su país, sin situarlo ni darle rumbo. Es donde vieron la estrella (Jesús, cap. 7), así
     que su zona probable es la de Oriente.
@@ -160,3 +199,13 @@ stops:
   - jy-cap-7
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '梦中得到警告，他们从另一条路离开，没有回希律那里。资料没有说他们的国家在哪里。'
+    reason: '太2:12让他们回自己的国家，没有写明地点和方向。那是他们看见星的地方（《耶稣——道路、真理、生命》第7章），所以他们可能的区域在东方。'
+zh:
+  name: '占星者从东方到伯利恒'
+  group: '东方来的占星者'
+  summary: '几位东方占星者来到耶路撒冷，问犹太人的王在哪里。希律打发他们去伯利恒；他们在一所房子里看见孩子，献上黄金、乳香和没药，从另一条路回自己的国家。'
+  reason: '太2:1-12给出各站；表A7-A第7行。马太没有写明他们的国家，也没有说他们有几个人（《洞悉圣经》“占星者”）：他们没有人物档案，出发地和返回地都是未知区域。'
+  checked_on: '2026-11-25'
+  status: pending

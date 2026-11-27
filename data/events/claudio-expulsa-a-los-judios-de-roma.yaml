@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 49 o principios de 50 e.c.
+  zh:
+    text: '公元49年或50年初'
 narrative_order:
   series: hechos
   order: 1800
@@ -33,5 +35,15 @@ links:
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/18/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '革老丢把犹太人逐出罗马'
+  summary: '革老丢皇帝下令，要所有犹太人离开罗马。亚居拉和百基拉因此离开意大利，在哥林多定居，不久后保罗在那里遇见他们。'
+  reason: '研究3第25段和《洞悉圣经》“革老丢”第3段：这道命令是革老丢在位的第九年颁布的。路加在徒18:2顺便提到这事；那是在保罗到达哥林多之前。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: judas-hermano-de-jesus
 name: Judas, hermano de Jesús
 names:
 - name: Judas
+  zh:
+    name: '犹大'
 - name: Judas, hermano de Santiago
   note: Así se presenta en su carta (Jud 1).
+  zh:
+    name: '雅各的弟兄犹大'
+    note: '他在书信中这样介绍自己（犹1）。'
 disambiguation: El escritor de la carta de Judas. No es el apóstol Judas hijo de Santiago (Tadeo), ni Judas Iscariote,
   ni Judas Barsabás.
 date:
@@ -16,6 +21,9 @@ date:
   chronology: tnm
   text: c. 33-65 e.c.
   note: Desde que ora con los apóstoles en 33 hasta su carta, hacia 65.
+  zh:
+    text: '约公元33–65年'
+    note: '从33年和使徒们一起祷告，到约65年写信。'
 distinct_from:
 - tadeo
 - judas-iscariote
@@ -48,6 +56,8 @@ relations:
   reason: 'Perspicacia, párr. 23: acompañó a su madre María.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》第23段：他陪伴母亲马利亚。'
 - type: kin
   person: jose-esposo-de-maria
   word: father
@@ -60,6 +70,8 @@ relations:
     entre ellos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:55的注释称耶稣的兄弟是约瑟和马利亚的小儿子。《洞悉圣经》“约瑟”第8条把他算在其中。'
 - type: lived_in
   place: nazaret
   inferred: true
@@ -68,6 +80,8 @@ relations:
   reason: La nota de Mt 13:54 dice que de Nazaret era la familia cercana de Jesús; 13:56 pone allí a sus hermanas.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:54的注释说耶稣的近亲住在拿撒勒；13:56提到他的姐妹也在那里。'
 - type: holds_office
   office: elder
   inferred: true
@@ -79,24 +93,45 @@ relations:
     que mandaron cartas a las congregaciones. «Judas», núm. 5, lo da como el escritor de la carta (Jud 1).
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“长老”把监督其他长老的长老中算上了门徒雅各和犹大，他们给各会众写信。“犹大”第5条说他是犹大书的作者（犹1）。'
 links:
 - title: 'Perspicacia: «Judas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Judas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7/'
 - title: 'Perspicacia: «Judas, Carta de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Judas-Carta-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹大书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7%E4%B9%A6/'
 perspicacia: 1200002541#5
 history:
 - date: '2026-09-29'
   change: 'La relación con Jesús pasa a deducido: false, porque Mt 13:55 lo dice. Lo que deduce Perspicacia es que ese Judas
     escribió la carta.'
   source: mateo-13
+  zh:
+    change: '和耶稣的关系改成推断：不是，因为太13:55明说了。《洞悉圣经》推断的是这位犹大写了犹大书。'
 - date: '2026-10-15'
   change: 'Recibe el cargo elder: Perspicacia «Anciano» lo nombra junto a Santiago, con la misma razón que a su hermano.'
   source: it-anciano
+  zh:
+    change: '得到长老一职：《洞悉圣经》“长老”和雅各一起提到他，理由和他兄弟一样。'
 checked_on: '2026-10-15'
 status: verified
+zh:
+  name: '耶稣的兄弟犹大'
+  disambiguation: '犹大书的作者。不是使徒犹大（雅各的儿子，达太），不是加略人犹大，也不是犹大巴撒巴。'
+  summary: '耶稣同母异父的兄弟，雅各的兄弟。32年时他还不信耶稣，但五旬节之前已经和使徒们一起祷告。他约在65年写了犹大书。'
+  reason: '《洞悉圣经》“犹大”第5部分（第21–24段）和“犹大书”；圣经卷目给出约65年。'
+  not_claimed:
+  - '犹大是使徒：他自称耶稣基督的奴隶，提到使徒时把他们当作别人（犹1、17、18；《洞悉圣经》“犹大”第5条和《全本圣经都是受上帝感示而有益的》第65册）。'
+  checked_on: '2026-11-25'
+  status: pending
 not_claimed:
 - 'Que Judas fuera apóstol: se llama esclavo de Jesucristo y habla de los apóstoles como de otros (Jud 1, 17, 18; Perspicacia
   «Judas», núm. 5, y «Toda Escritura», libro 65).'

@@ -3,6 +3,8 @@ id: mas
 name: Mas
 names:
 - name: Mas
+  zh:
+    name: 玛施
 perspicacia: '1200002919'
 summary: Hijo de Aram, de la línea de Sem. Algunos lo ligan al monte Masio, en Mesopotamia, y otros a un desierto sirioarábigo
   que los anales asirios llaman Mas.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Mas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%96%BD/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: aram-hijo-de-sem
@@ -29,5 +37,14 @@ relations:
   reason: Gé 10:23 lo nombra el último de los hijos de Aram.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:23把他列为亚兰的儿子中最小的一位。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛施
+  reason: 《洞悉圣经》“玛施”；创10:23。代上1:17的马索拉文本作“米设”，可能是抄写错误。
+  summary: 亚兰的儿子，属闪一系。有人把他和美索不达米亚的玛施山联系起来，也有人把他和亚述年鉴所称的“玛施”——一片叙利亚—阿拉伯沙漠——联系起来。
+  checked_on: '2026-11-27'
+  status: pending

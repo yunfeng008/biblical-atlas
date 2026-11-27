@@ -3,6 +3,8 @@ id: laban
 name: Labán
 names:
 - name: Labán
+  zh:
+    name: 拉班
 perspicacia: '1200002655'
 disambiguation: Labán hijo de Betuel, suegro de Jacob; no el lugar del mismo nombre que nombra Deuteronomio.
 summary: Arameo de Harán, hermano de Rebeca y nieto de Nacor. Casó a Jacob con sus hijas Lea y Raquel, engañándolo con la
@@ -24,18 +26,33 @@ links:
 - title: 'Perspicacia: «Labán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lab%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉班”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E7%8F%AD/
 - title: Génesis 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/24/
   type: bible
+  zh:
+    title: 创世记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/24/
 - title: Génesis 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/29/
   type: bible
+  zh:
+    title: 创世记 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/29/
 - title: Génesis 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/32/
   type: bible
+  zh:
+    title: 创世记 32（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/32/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: betuel
@@ -48,6 +65,8 @@ relations:
   reason: 'Perspicacia «Labán», núm. 1: su padre fue Betuel; en Gé 24:50 los dos responden juntos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“拉班”第1条：他的父亲是彼土利；创24:50两个人一起回答。
 - type: lived_in
   place: ciudad-de-nacor
   inferred: false
@@ -56,6 +75,8 @@ relations:
   reason: 'Gé 24:29-32: su casa estaba en la ciudad de Nacor.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创24:29-32：他的家在拿鹤城。
 - type: lived_in
   place: haran
   inferred: false
@@ -66,6 +87,8 @@ relations:
   reason: 'Perspicacia «Labán», núm. 1, párr. 1: vivía en Harán, ciudad de Padán-aram.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“拉班”第1条，第1段：他住在哈兰，巴旦·亚兰的城市。
 - type: lived_in
   place: padan-aram
   inferred: false
@@ -75,6 +98,8 @@ relations:
   reason: Gé 25:20 lo llama Labán el arameo; Perspicacia «Labán», núm. 1, dice que vivía en Padán-aram.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创25:20称他为亚兰人拉班；《洞悉圣经》“拉班”第1条说他住在巴旦·亚兰。
 - type: kin
   person: nacor-hijo-de-tare
   word: grandfather
@@ -86,6 +111,8 @@ relations:
   reason: 'Gé 29:5: Jacob pregunta por Labán como nieto de Nacor.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创29:5：雅各问起拉班，说他是拿鹤的孙子。
 checked_on: '2026-09-29'
 status: verified
 date:
@@ -96,3 +123,13 @@ date:
   type: anchored
   chronology: tnm
   text: 1878-1761 a.e.c. (de la boda de su hermana Rebeca a su despedida de Jacob)
+  zh:
+    text: 公元前1878–1761年（从他妹妹利百加结婚到他和雅各告别）
+
+zh:
+  name: 拉班
+  disambiguation: 彼土利的儿子拉班，雅各的岳父；不是申命记提到的同名地方。
+  summary: 哈兰的亚兰人，利百加的兄弟，拿鹤的孙子。他把女儿利亚和拉结嫁给雅各，用长女骗了他，又多次改他的工价。最后在基列和他立了和平的约。
+  reason: 《洞悉圣经》“拉班”第1条，第1至3段；创24:29-60。
+  checked_on: '2026-11-27'
+  status: pending

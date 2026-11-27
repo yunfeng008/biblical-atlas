@@ -3,6 +3,8 @@ id: nahson
 name: Nahsón
 names:
 - name: Nahsón
+  zh:
+    name: 拿顺
 perspicacia: '1200003171'
 summary: 'Hijo de Aminadab y principal de Judá en el desierto: ayudó a Moisés en el primer censo y encabezaba las tropas de
   Judá en la marcha. Fue abuelo de Boaz.'
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Nahsón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nahs%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿顺”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E9%A1%BA/
 relations:
 - type: kin
   person: aminadab-hijo-de-ram
@@ -39,6 +44,8 @@ relations:
   reason: Rut 4:20.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 得4:20。
 - type: accompanies
   person: moises
   word: companion
@@ -48,6 +55,8 @@ relations:
   reason: 'Nú 1:4, 7, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、7、44：他是十二位首领之一，和摩西、亚伦一起登记以色列人。
 - type: accompanies
   person: aaron
   word: companion
@@ -57,5 +66,14 @@ relations:
   reason: 'Nú 1:4, 7, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、7、44：他是十二位首领之一，和摩西、亚伦一起登记以色列人。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 拿顺
+  reason: 《洞悉圣经》“拿顺”第1、2段；得4:20。
+  summary: 亚米拿达的儿子，是旷野中犹大的首领：他协助摩西作第一次人口登记，在行军时率领犹大的军队。他是波阿斯的祖父。
+  checked_on: '2026-11-27'
+  status: pending

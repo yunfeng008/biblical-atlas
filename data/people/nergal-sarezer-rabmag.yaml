@@ -3,6 +3,8 @@ id: nergal-sarezer-rabmag
 name: Nergal-Sarézer
 names:
 - name: Nergal-Sarézer
+  zh:
+    name: 尼甲沙利薛
 perspicacia: 1200003229#2
 disambiguation: El rabmag de Jer 39:3, 13, que ayudó a liberar a Jeremías; Perspicacia «Nergal-sarézer» lo separa por ese
   título del otro príncipe del mismo nombre.
@@ -16,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c.
+  zh:
+    text: 公元前607年
 summary: Alto príncipe del ejército de Nabucodonosor con el título de rabmag. Entró en Jerusalén tras la brecha de 607 a.e.c.
   y fue de los que ordenaron que Jeremías saliera del Patio de la Guardia.
 reason: Perspicacia «Nergal-sarézer», núm. 2, y «Rabmag»; Jer 39:3, 13, 14. La nota al pie traduce rabmag por mago principal
@@ -29,12 +33,21 @@ links:
 - title: 'Perspicacia: «Nergal-sarézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nergal-sar%C3%A9zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼甲沙利薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E7%94%B2%E6%B2%99%E5%88%A9%E8%96%9B/
 - title: 'Perspicacia: «Rabmag»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rabmag/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“术士长”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%AF%E5%A3%AB%E9%95%BF/
 - title: Jeremías 39 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/39/
   type: bible
+  zh:
+    title: 耶利米书 39（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/39/
 not_claimed:
 - 'Que sea Neriglisar, el rey que siguió a Evil-merodac: Perspicacia solo recoge que algunos eruditos lo piensan por el parecido
   del nombre.'
@@ -49,5 +62,17 @@ relations:
   reason: Jer 39:3, 13 lo cuenta entre los príncipes y hombres principales del rey de Babilonia, Nabucodonosor (Jer 39:11).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶39:3、13把他列在巴比伦王尼布甲尼撒的众首领和要人之中（耶39:11）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 耶39:3、13的拉墨，帮助释放耶利米；《洞悉圣经》“尼甲沙利薛”按这个头衔把他和同名的另一位首领分开。
+  name: 尼甲沙利薛
+  not_claimed:
+  - 他就是尼利格利沙、继以未米罗达为王的那位：《洞悉圣经》只收录了一些学者因名字相似而提出的看法。
+  reason: 《洞悉圣经》“尼甲沙利薛”第2条和“拉墨”；耶39:3、13、14。脚注把拉墨译作首席术士或首席占星家。
+  summary: 尼布甲尼撒军中的高级首领，头衔是拉墨。公元前607年城墙被攻破后，他进入耶路撒冷，是下令让耶利米从护卫兵院出来的人之一。
+  checked_on: '2026-11-27'
+  status: pending

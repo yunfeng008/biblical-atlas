@@ -3,6 +3,8 @@ id: asuero-de-esdras
 name: Asuero
 names:
 - name: Asuero
+  zh:
+    name: 亚哈随鲁
 perspicacia: 1200000142#2
 disambiguation: El rey persa de Esd 4:6, probablemente Cambises II (Perspicacia «Asuero», núm. 2); no Jerjes I, el Asuero
   del libro de Ester.
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Asuero»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asuero/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚哈随鲁”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88%E9%9A%8F%E9%B2%81/
 not_claimed:
 - 'Que fuera con seguridad Cambises II: Perspicacia lo da como probable o posible, no como cierto.'
 relations:
@@ -37,5 +42,17 @@ relations:
     serlo y «Asuero», núm. 2, que pudo serlo.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉4:6没有说他是谁。《洞悉圣经》“亚达薛西”第1条认为很可能，“波斯人”认为应该是他，“亚哈随鲁”第2条认为可能是他。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 拉4:6的波斯王亚哈随鲁，很可能是冈比西斯二世（《洞悉圣经》“亚哈随鲁”第2条）；不是以斯帖记的亚哈随鲁，人们认为那是薛西斯一世。
+  name: 亚哈随鲁
+  not_claimed:
+  - 他肯定是冈比西斯二世：《洞悉圣经》说可能或很可能，没有定论。
+  reason: 《洞悉圣经》“亚哈随鲁”第2条、“亚达薛西”第1条和“波斯人”；拉4:6。
+  summary: 波斯王，在他统治之初，犹太百姓的敌人向他控告犹大和耶路撒冷。《洞悉圣经》认为他很可能是冈比西斯，居鲁士的儿子。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: nadab-hijo-de-aaron
 name: Nadab
 names:
 - name: Nadab
+  zh:
+    name: 拿答
 perspicacia: 1200003159#1
 date:
   from: -1512
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1513-1512 a.e.c.
+  zh:
+    text: 公元前1513-1512年
 disambiguation: Hijo mayor de Aarón y sacerdote; no Nadab el hijo de Jeroboán, rey de Israel.
 distinct_from:
 - nadab-de-israel
@@ -40,12 +44,21 @@ links:
 - title: 'Perspicacia: «Nadab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nadab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿答”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E7%AD%94/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 - title: Éxodo 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/24/
   type: bible
+  zh:
+    title: 出埃及记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/24/
 relations:
 - type: kin
   person: aaron
@@ -63,6 +76,8 @@ relations:
   reason: 'Éx 6:23: hijo de Aarón y Eliseba.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:23：亚伦和以利沙巴的儿子。
 - type: kin
   person: eliseba
   word: mother
@@ -73,6 +88,8 @@ relations:
   reason: 'Éx 6:23: Eliseba se los dio a Aarón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:23：以利沙巴给亚伦生了他们。
 - type: kin
   person: abihu
   word: brother
@@ -90,6 +107,8 @@ relations:
   reason: 'Éx 6:23: Abihú, el siguiente hijo de Aarón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:23：亚比户是亚伦的下一个儿子。
 - type: kin
   person: eleazar-hijo-de-aaron
   word: brother
@@ -105,6 +124,8 @@ relations:
   reason: 'Éx 6:23: Eleazar es otro hijo de Aarón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:23：以利亚撒是亚伦的另一个儿子。
 - type: kin
   person: itamar
   word: brother
@@ -120,6 +141,8 @@ relations:
   reason: 'Éx 6:23: Itamar es otro hijo de Aarón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:23：以他玛是亚伦的另一个儿子。
 - type: born_in
   place: egipto
   inferred: true
@@ -130,6 +153,8 @@ relations:
     éxodo.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“拿答”第1条：亚伦和以利沙巴的长子（出6:23），生在埃及，随以色列出埃及。
 - type: died_in
   place: desierto-de-sinai
   date:
@@ -140,6 +165,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: 公元前1512年
   inferred: false
   sources:
   - levitico-10
@@ -149,9 +176,21 @@ relations:
   reason: 'Le 10:1, 2 y Nú 3:4: murió con Abihú ante Jehová, en el desierto de Sinaí, por ofrecer fuego no autorizado.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 利10:1、2和民3:4：他和亚比户在西奈旷野、耶和华面前死去，因为献了未经许可的火。
 history:
 - date: '2026-09-29'
   change: 'Su muerte en el desierto de Sinaí pasa a deducido: false, porque Nú 3:4 nombra ese desierto.'
   source: numeros-3
+  zh:
+    change: 他在西奈旷野的死从推断改为已核实，因为民3:4提到了那旷野。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚伦的长子和祭司；不是耶罗波安的儿子、以色列王拿答。
+  name: 拿答
+  reason: 《洞悉圣经》“拿答”第1条和“亚比户”；出6:23；24:1、9-11；28:1。日期：从登上西奈山（公元前1513年，研究3）到他在公元前1512年去世。
+  summary: 亚伦和以利沙巴的长子，生在埃及。他和父亲、亚比户及七十位长老一起登上西奈山，在异象中看见神。他作了祭司，却因献凡火而死，没有留下儿女。
+  checked_on: '2026-11-27'
+  status: pending

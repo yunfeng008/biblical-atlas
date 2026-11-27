@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+  zh:
+    text: '约公元前1450年至约公元前1400年之间（叙事时间：约书亚死后不久，非尼哈仍任大祭司）'
 narrative_order:
   series: jueces-apendice
   order: 21013
@@ -16,6 +18,8 @@ narrative_order:
     since: los-600-benjaminitas-se-refugian-en-el-penasco-de-rimon
     months: 4
     reason: 'Jue 20:47; 21:13, 14: pasan cuatro meses en el peñasco y vuelven cuando Israel les ofrece la paz.'
+    zh:
+      reason: '士20:47；21:13、14：他们在磐石上待了四个月，等以色列人向他们讲和，就回来了。'
 places:
 - penasco-de-rimon
 people: []
@@ -37,10 +41,22 @@ links:
 - title: Jueces 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/21/
   type: bible
+  zh:
+    title: '士师记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/21/'
 history:
 - date: '2026-09-29'
   change: 'Pasa de la serie jueces a jueces-apendice. Perspicacia «Jueces, Libro de», «Orden del libro», pone los capítulos
     19 a 21 poco después de morir Josué, aparte de los jueces; en su serie adelantaban Jue 1:8-11:3.'
   source: it-jueces
+  zh:
+    change: '从士师系列改到士师记附录系列。《洞悉圣经》“士师记”（“本书的次序”一节）说，第19至21章发生在约书亚死后不久，不属于士师的事迹；在原系列里，这些事排在士1:8-11:3之前。'
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: '以色列人向临门磐石的便雅悯人讲和'
+  summary: '百姓派人向临门磐石的便雅悯人讲和。他们回来了，得到了基列雅比的女子，但不够每个人都有。'
+  reason: '《洞悉圣经》“临门”第4条和“基列雅比”第2段：他们得到了那400个处女。日期：《洞悉圣经》“士师记”（“本书的次序”一节）：约书亚死后不久（约公元前1450年）；最后是一代人的时间：非尼哈仍任大祭司（《洞悉圣经》“非尼哈”）。'
+  checked_on: '2026-11-25'
+  status: pending

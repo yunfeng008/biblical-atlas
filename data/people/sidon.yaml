@@ -3,6 +3,8 @@ id: sidon
 name: Sidón
 names:
 - name: Sidón
+  zh:
+    name: 西顿
 perspicacia: '1200004113'
 disambiguation: Sidón hijo de Canaán; no la ciudad de Sidón, que tomó su nombre.
 summary: Primogénito de Canaán y antepasado de los sidonios. Su nombre lo lleva el puerto de Sidón, durante mucho tiempo la
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Sidón, sidonios»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sid%C3%B3n-sidonios/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西顿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E9%A1%BF/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: canaan
@@ -30,5 +38,15 @@ relations:
   reason: 'Gé 10:15: Sidón fue el primer hijo de Canaán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:15：西顿是迦南的长子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 迦南的儿子西顿；不是以他命名的西顿城。
+  name: 西顿
+  reason: 《洞悉圣经》“西顿、西顿人”第1段；创10:15。
+  summary: 迦南的长子，西顿人的先祖。西顿港就以他的名字命名，长期是腓尼基的主要城市。
+  checked_on: '2026-11-27'
+  status: pending

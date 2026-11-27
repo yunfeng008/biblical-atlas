@@ -3,6 +3,8 @@ id: so
 name: So
 names:
 - name: So
+  zh:
+    name: 梭
 perspicacia: '1200004172'
 summary: Rey de Egipto cuando reinaba Hosea. Hosea le envió mensajeros y dejó de pagar tributo a Asiria; al saberlo, el rey
   asirio lo encarceló.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «So»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/So/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“梭”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A2%AD/
 - title: 2 Reyes 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/17/
   type: bible
+  zh:
+    title: 列王纪下 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/17/
 relations:
 - type: holds_office
   place: egipto
@@ -31,5 +39,16 @@ relations:
   reason: 2Re 17:4 lo llama rey de Egipto.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下17:4称他为埃及王。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 梭
+  not_claimed:
+  - 他是不是奥索尔孔四世或沙巴卡：《洞悉圣经》认为这些认定不可靠，因为埃及年表不太确定。
+  reason: 《洞悉圣经》“梭”；王下17:4。
+  summary: 何细亚作王时的埃及王。何细亚派使者去见他，停止向亚述进贡；亚述王知道后把何细亚囚禁起来。
+  checked_on: '2026-11-27'
+  status: pending

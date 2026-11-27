@@ -3,6 +3,8 @@ id: cuarto
 name: Cuarto
 names:
 - name: Cuarto
+  zh:
+    name: '括土'
 perspicacia: '1200003604'
 date:
   from: 56
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 56 e.c. (fecha de Romanos)
+  zh:
+    text: '约公元56年（罗马书写成之年）'
 summary: Cristiano de Corinto que manda saludos a Roma en la carta. Tenía nombre latino y conocía a los de Roma; Perspicacia
   ve posible que viniera de esa congregación.
 reason: Perspicacia «Cuarto»; Ro 16:23. La fecha es la de Romanos, hacia 56 según la Tabla de los libros.
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Cuarto»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cuarto/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“括土”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%AC%E5%9C%9F/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/16/'
 relations:
 - type: lived_in
   place: corinto
@@ -36,5 +46,13 @@ relations:
   reason: Perspicacia «Cuarto» dice que vivía en Corinto, desde donde se escribió la carta (Ro 16:23).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“括土”说他住在哥林多，书信就是从那里写的（罗16:23）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '括土'
+  summary: '哥林多的基督徒，在书信里向罗马问候。他有拉丁名字，认识罗马的人；《洞悉圣经》认为他可能来自罗马会众。'
+  reason: '《洞悉圣经》“括土”；罗16:23。日期是罗马书的日期，按圣经卷目约在56年。'
+  checked_on: '2026-11-25'
+  status: pending

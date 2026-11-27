@@ -3,7 +3,11 @@ id: ziletai-de-manases
 name: Ziletái
 names:
 - name: Ziletái
+  zh:
+    name: 洗勒太
 - name: Ziletai
+  zh:
+    name: 洗勒太
 perspicacia: 1200004733#2
 disambiguation: Ziletái de Manasés, jefe de mil con David (1Cr 12:20); no el benjaminita hijo de Simeí.
 distinct_from:
@@ -18,6 +22,9 @@ links:
 - title: 'Perspicacia: «Ziletai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ziletai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“洗勒太”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E5%8B%92%E5%A4%AA/
 relations:
 - type: tie
   person: david
@@ -28,5 +35,15 @@ relations:
   reason: '1Cr 12:20, 21: se pasó a David, lo ayudó contra los saqueadores y llegó a ser jefe en su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:20、21：他投奔大卫，帮助他攻打抢掠的队伍，后来成了他军队中的首领。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 玛拿西的洗勒太，大卫手下的千夫长（代上12:20），不是示每的儿子便雅悯人洗勒太。
+  name: 洗勒太
+  reason: 《洞悉圣经》“洗勒太”第2条；代上12:19-21。
+  summary: 玛拿西的千夫长。大卫去洗革拉时，他离开扫罗投奔大卫。他和大卫一起攻打抢掠的队伍，后来成了大卫军队的首领。
+  checked_on: '2026-11-27'
+  status: pending

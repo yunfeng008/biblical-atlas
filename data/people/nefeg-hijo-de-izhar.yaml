@@ -3,6 +3,8 @@ id: nefeg-hijo-de-izhar
 name: Néfeg
 names:
 - name: Néfeg
+  zh:
+    name: 尼斐
 perspicacia: 1200003222#1
 disambiguation: Néfeg hijo de Izhar; no el hijo de David nacido en Jerusalén.
 summary: Levita, hijo de Izhar, con Coré y Zicrí por hermanos; primo de Moisés y Aarón.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Néfeg»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%A9feg/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼斐”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E6%96%90/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: izhar-hijo-de-cohat
@@ -28,7 +36,17 @@ relations:
   reason: 'Éx 6:21: hijo de Izhar.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:21：以斯哈的儿子。
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
 - nefeg-hijo-de-david
+
+zh:
+  disambiguation: 以斯哈的儿子尼斐；不是大卫在耶路撒冷生的儿子。
+  name: 尼斐
+  reason: 《洞悉圣经》“尼斐”第1条；出6:21。
+  summary: 利未人，是以斯哈的儿子，可拉和细基利是他的兄弟；是摩西和亚伦的堂兄弟。
+  checked_on: '2026-11-27'
+  status: pending

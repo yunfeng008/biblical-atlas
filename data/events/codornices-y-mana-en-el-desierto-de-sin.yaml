@@ -2,6 +2,8 @@
 id: codornices-y-mana-en-el-desierto-de-sin
 title: Jehová da codornices y maná en el desierto de Sin
 date:
+  zh:
+    text: '公元前1513年二月'
   from: -1512
   to: -1512
   precision: month
@@ -42,5 +44,15 @@ links:
 - title: Éxodo 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/16/
   type: bible
+  zh:
+    title: '出埃及记 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/16/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶和华在汛旷野赐鹌鹑和吗哪'
+  summary: '以色列人在第二个月15日到达汛旷野，因没有吃的而向摩西和亚伦抱怨。当天傍晚鹌鹑飞来，第二天早晨吗哪出现。'
+  reason: '出16:1给出日子和月份。《洞悉圣经》“吗哪”第1段说，头一次的吗哪是在公元前1513年第二个月的下半月，那是出埃及的年份，据研究3。'
+  checked_on: '2026-11-25'
+  status: pending

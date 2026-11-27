@@ -3,6 +3,8 @@ id: zacarias-sacerdote-de-josias
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#19
 summary: Sacerdote principal del reinado de Josías. Con Hilquías y Jehiel, al frente de la casa de Dios, dio a los sacerdotes
   2.600 animales y 300 reses para la Pascua del año 18 del rey.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 disambiguation: Uno de los tres jefes del templo que dieron animales para la Pascua de Josías (2Cr 35:8; Perspicacia «Zacarías»,
   núm. 19); no el profeta ni ningún otro Zacarías.
 relations:
@@ -25,6 +30,8 @@ relations:
   reason: 2Cr 35:8 lo pone entre quienes dirigían la casa de Dios.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下35:8把他列在管理上帝殿的人当中。
 - type: holds_office
   office: priest
   inferred: true
@@ -35,6 +42,8 @@ relations:
     (2Cr 35:8).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒迦利亚”第19条把他列在为逾越节提供牲畜的三位大祭司当中（代下35:8）。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -68,3 +77,11 @@ distinct_from:
 - zacarias-hijo-del-selanita
 - zacarias-hijo-de-jonatan
 - zacarias-trompetista-de-la-inauguracion
+
+zh:
+  disambiguation: 约西亚逾越节圣殿三位首领之一撒迦利亚（代下35:8；《洞悉圣经》“撒迦利亚”第19条），不是先知撒迦利亚，也不是其他撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第19条；代下35:8。
+  summary: 约西亚统治时期的大祭司。他和希勒家、耶歇一起管理上帝的殿，为王十八年的逾越节给祭司们二千六百只羊羔和三百头牛。
+  checked_on: '2026-11-27'
+  status: pending

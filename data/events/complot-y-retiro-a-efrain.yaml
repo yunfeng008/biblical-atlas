@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Principios de 33 e.c., antes de la llegada a Betania
+  zh:
+    text: '公元33年初，来到伯大尼之前'
 places:
 - jerusalen
 - efrain
@@ -35,3 +37,11 @@ narrative_order:
 search: El Sanedrín decide matarlo
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '公会决定杀他；耶稣退到以法莲'
+  summary: '公会开会，该亚法说一个人替全体百姓死是有益的。从那时起，他们图谋杀耶稣，耶稣带着门徒去了以法莲。'
+  reason: '附录A7-F给出地点；约11:54的学习注释指出以法莲的位置（《耶稣》第91章）。年份：《洞悉圣经》“拉撒路”（第7段）把复活定在33年初，附录A7-G把来到伯大尼定在33年尼散月8日。'
+  search: '公会 决定杀耶稣'
+  checked_on: '2026-11-25'
+  status: pending

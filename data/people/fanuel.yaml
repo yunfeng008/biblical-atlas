@@ -3,6 +3,8 @@ id: fanuel
 name: Fanuel
 names:
 - name: Fanuel
+  zh:
+    name: '法内力'
 perspicacia: '1200003457'
 summary: Israelita de la tribu de Aser, padre de la profetisa Ana, que vio al niño Jesús en el templo. Su nombre es la forma
   griega de Penuel.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Fanuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Fanuel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“法内力”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%95%E5%86%85%E5%8A%9B/'
 - title: Lucas 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/2/
   type: bible
+  zh:
+    title: '路加福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/2/'
 relations:
 - type: kin
   person: aser-hijo-de-jacob
@@ -28,5 +36,13 @@ relations:
   reason: Perspicacia «Fanuel» lo da como descendiente de Aser; Lu 2:36 dice que su hija era de esa tribu.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“法内力”说他是亚设的后代；路2:36说他的女儿属于这个支派。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '法内力'
+  summary: '亚设支派的以色列人，女先知亚拿的父亲，亚拿在圣殿里看见了婴孩耶稣。他的名字是毗努伊勒的希腊语形式。'
+  reason: '《洞悉圣经》“法内力”和路2:36。'
+  checked_on: '2026-11-25'
+  status: pending

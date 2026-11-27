@@ -3,7 +3,11 @@ id: mesac
 name: Mesac
 names:
 - name: Mesac
+  zh:
+    name: 米煞
 - name: Misael
+  zh:
+    name: 米沙利
 disambiguation: Misael, compañero de Daniel, al que en Babilonia llamaron Mesac; no es el levita Misael hijo de Uziel.
 date:
   from: -616
@@ -13,6 +17,8 @@ date:
   type: anchored
   chronology: tnm
   text: llevado a Babilonia en 617 a.e.c.
+  zh:
+    text: 公元前617年被带到巴比伦
 summary: Nombre babilonio de Misael, uno de los tres compañeros de Daniel llevados a Babilonia en 617 a.e.c. Se negó con
   sus compañeros a adorar la imagen de oro y un ángel los libró del horno.
 reason: 'Perspicacia «Mesac» y «Daniel», núm. 2: educado tres años en la corte (Da 1) y nombrado sobre el distrito de Babilonia
@@ -30,9 +36,15 @@ links:
 - title: 'Perspicacia: «Mesac»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesac/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米煞”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%85%9E/
 - title: Daniel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/1/
   type: bible
+  zh:
+    title: 但以理书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/1/
 not_claimed:
 - 'Que siguiera vivo cuando cayó Babilonia en 539 a.e.c.: la Biblia no lo dice.'
 relations:
@@ -47,6 +59,8 @@ relations:
   checked_on: '2026-09-29'
   word: companion
   status: verified
+  zh:
+    reason: 但1:6、7和《洞悉圣经》“米煞”：但以理的三位同伴之一。
 - type: lived_in
   place: babilonia
   inferred: false
@@ -58,6 +72,8 @@ relations:
     vivió.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米煞”：在宫廷受教育，后来管理巴比伦省。不知道他活到什么时候。
 - type: tie
   person: aspenaz
   word: custodian
@@ -69,6 +85,8 @@ relations:
   reason: 'Da 1:3-11: Aspenaz trae a los cuatro jóvenes, les cambia el nombre y se ocupa de su formación y su comida.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但1:3-11：亚施毗拿带来四位年轻人，给他们改名，负责他们的教育和饮食。
 - type: tie
   person: nabucodonosor-ii
   word: master
@@ -81,6 +99,8 @@ relations:
   reason: 'Da 1:19: tras el examen, los cuatro se quedan al servicio del rey.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但1:19：考试之后，四人留在王那里供职。
 - type: lived_in
   place: jerusalen
   date:
@@ -91,6 +111,8 @@ relations:
     type: anchored
     chronology: tnm
     text: hasta 617 a.e.c.
+    zh:
+      text: 到公元前617年
   inferred: true
   sources:
   - daniel-1
@@ -100,6 +122,8 @@ relations:
     en 617.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但1:3、6：犹大的年轻人；《洞悉圣经》“米煞”说，四人在公元前617年从耶路撒冷被掳到巴比伦。
 - type: lived_in
   place: provincia-de-babilonia
   inferred: false
@@ -112,6 +136,8 @@ relations:
     núm. 2: en puestos fuera de la corte.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但2:49：王派他和两位同伴管理巴比伦省；《洞悉圣经》“但以理”第2条：在宫廷之外任职。
 - type: accompanies
   person: abednego
   word: companion
@@ -122,9 +148,21 @@ relations:
   reason: 'Da 3:12-30: los tres administran juntos la provincia, se niegan juntos a adorar la estatua y juntos salen del horno.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但3:12-30：三人一起管理那省，一起拒绝敬拜偶像，一起从火窑中出来。
 perspicacia: '1200003007'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - misael-hijo-de-uziel
 - misael-junto-a-esdras
+
+zh:
+  disambiguation: 但以理的同伴米沙利，在巴比伦被称为米煞；不是利未人米沙利、乌薛的儿子。
+  name: 米煞
+  not_claimed:
+  - 他活到公元前539年巴比伦陷落之后：圣经没有这样说。
+  reason: 《洞悉圣经》“米煞”和“但以理”第2条：在宫廷受教育三年（但1章），管理巴比伦省（但2:49）；火窑在但3章。
+  summary: 米沙利的巴比伦名字，米沙利是但以理的三位同伴之一，公元前617年被带到巴比伦。他和同伴们拒绝敬拜金像，一位天使救他们脱离火窑。
+  checked_on: '2026-11-27'
+  status: pending

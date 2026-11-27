@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 628 a.e.c.
+  zh:
+    text: '公元前628年'
 companions: []
 summary: Nekó le avisa que no viene contra Judá, pero Josías se disfraza y le sale al paso en la llanura de Meguidó. Herido
   por los arqueros, lo llevan en otro carro a Jerusalén; murió en el camino o al llegar.
@@ -28,10 +30,14 @@ history:
   change: Decía que murió en Jerusalén. 2Cr 35:24 solo dice que lo trajeron y murió, y Perspicacia «Josías», núm. 1, deja
     abierto si fue en el camino o al llegar, como ya dice muerte-de-josias.
   source: 2-cronicas-35
+  zh:
+    change: '原来写他在耶路撒冷去世。代下35:24只说他们把他带回来，他就死了，《洞悉圣经》“约西亚”条第1条没有定他是死在路上还是到了才死，“约西亚之死”事件也这样说。'
 - date: '2026-10-13'
   change: La nota de la parada 3 decía que 2Cr 35:24 lo hace morir al llegar; el versículo no lo precisa y Perspicacia «Josías»,
     núm. 1, lo deja abierto.
   source: 2-cronicas-35
+  zh:
+    change: '第3站的注释原来写代下35:24说他到的时候才死；这节经文没有说得这么具体，《洞悉圣经》“约西亚”条第1条也没有定下来。'
 checked_on: '2026-10-13'
 status: verified
 narrative_order:
@@ -49,12 +55,17 @@ stops:
     type: anchored
     chronology: tnm
     text: 628 a.e.c.
+    zh:
+      text: '公元前628年'
   note: 'Salida deducida: el texto dice que salió a enfrentarse con Nekó.'
   reason: 2Cr 35:20 dice que Josías salió contra Nekó sin nombrar desde dónde; Jerusalén es su capital. Suceso muerte-de-josias.
   sources:
   - 2-cronicas-35
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '推断的出发点：经文说他出来迎战尼哥。'
+    reason: '代下35:20说约西亚出来迎战尼哥，没有说从哪里出发；耶路撒冷是他的京城。“约西亚之死”事件。'
 - order: 2
   place: meguido
   reference: 2Re 23:29; 2Cr 35:22, 23
@@ -66,6 +77,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 628 a.e.c.
+    zh:
+      text: '公元前628年'
   note: Pelea disfrazado en la llanura.
   reason: '2Re 23:29 y 2Cr 35:22, 23: lo hieren en Meguidó. Suceso muerte-de-josias.'
   sources:
@@ -74,6 +87,9 @@ stops:
   - it-meguido
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在平原上乔装作战。'
+    reason: '王下23:29和代下35:22、23：他在米吉多受了伤。“约西亚之死”事件。'
 - order: 3
   place: jerusalen
   reference: 2Re 23:30; 2Cr 35:24
@@ -85,6 +101,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 628 a.e.c.
+    zh:
+      text: '公元前628年'
   note: 2Re 23:30 habla de llevar su cadáver; 2Cr 35:24 lo trae herido. Perspicacia «Josías» deja abierto si murió en el camino
     o al llegar.
   reason: '2Re 23:30 y 2Cr 35:24: lo traen en carro a Jerusalén y lo entierran allí. Suceso muerte-de-josias.'
@@ -94,3 +112,12 @@ stops:
   - it-josias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '王下23:30说运送他的尸体；代下35:24说把受了伤的他带回来。《洞悉圣经》“约西亚”条没有定他是死在路上还是到了才死。'
+    reason: '王下23:30和代下35:24：他们用车把他带到耶路撒冷，葬在那里。“约西亚之死”事件。'
+zh:
+  name: '约西亚迎战尼哥'
+  summary: '尼哥告诉他，自己不是来攻打犹大的，但约西亚乔装改扮，在米吉多平原迎战他。弓箭手射伤了他，他们用另一辆车把他带回耶路撒冷；他在路上或到的时候死了。'
+  reason: '王下23:29、30和代下35:20-24给出出发、米吉多和返回。“约西亚之死”事件的日期，公元前628年。'
+  checked_on: '2026-11-27'
+  status: pending

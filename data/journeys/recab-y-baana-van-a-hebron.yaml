@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1077-1075 a.e.c. (tiempo narrativo: al final de los dos años de reinado de Is-Bóset)'
+  zh:
+    text: '约公元前1077–1075年（叙事时间：伊施波设在位两年的末期）'
 companions:
 - baana-hijo-de-rimon
 summary: Los dos hijos de Rimón entran a mediodía en casa de Is-Bóset, lo matan en su cama y caminan toda la noche por el
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: al final de los dos años de reinado de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设在位两年的末期）'
   note: El texto no nombra la ciudad.
   reason: '2Sa 4:5-7 no dice dónde vivía Is-Bóset; Perspicacia «Mahanaim» pone allí el asesinato, en su capital. Fecha: la
     del suceso recab-y-baana-matan-a-is-boset.'
@@ -51,6 +55,9 @@ stops:
   - it-david
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '经文没有提到那座城。'
+    reason: '撒下4:5-7没有说伊施波设住在哪里；《洞悉圣经》“玛哈念”条把谋杀放在那里，他的京城。日期：“利甲和巴拿杀了伊施波设”事件的日期。'
 - order: 2
   place: araba
   reference: 2Sa 4:7
@@ -62,6 +69,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: al final de los dos años de reinado de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设在位两年的末期）'
   note: Caminan toda la noche.
   reason: '2Sa 4:7: con la cabeza de Is-Bóset marchan de noche por el camino del Arabá. Fecha: la del suceso recab-y-baana-matan-a-is-boset.'
   sources:
@@ -71,6 +80,9 @@ stops:
   - it-is-boset
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们走了一整夜。'
+    reason: '撒下4:7：他们带着伊施波设的首级，夜间走亚拉巴的路。日期：“利甲和巴拿杀了伊施波设”事件的日期。'
 - order: 3
   place: hebron
   reference: 2Sa 4:8-12
@@ -82,6 +94,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1077-1075 a.e.c. (tiempo narrativo: justo después de la muerte de Is-Bóset)'
+    zh:
+      text: '约公元前1077–1075年（叙事时间：伊施波设死后不久）'
   note: Los cuelgan junto al estanque de Hebrón.
   reason: '2Sa 4:8-12: llevan la cabeza al rey en Hebrón y él manda matarlos. Fecha: la del suceso david-manda-matar-a-recab-y-baana.'
   sources:
@@ -93,3 +107,12 @@ stops:
   - it-is-boset
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们被挂在希伯仑的池旁。'
+    reason: '撒下4:8-12：他们把首级带给希伯仑的王，王下令杀了他们。日期：“大卫下令杀利甲和巴拿”事件的日期。'
+zh:
+  name: '利甲和巴拿把伊施波设的首级带到希伯仑'
+  summary: '临门的两个儿子在正午进入伊施波设的家，在床上杀了他，带着他的首级连夜走过亚拉巴。到了希伯仑，大卫下令处死他们。'
+  reason: '撒下4:5-12。经文没有提到伊施波设的城；《洞悉圣经》“玛哈念”条认为那里是他的京城。《洞悉圣经》“利甲”条第1条和“巴拿”条第1条。在1077年到约1075年之间。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Tras la Pascua de 32 e.c.
+  zh:
+    text: '公元32年逾越节之后'
 places:
 - galilea
 - region-de-samaria
@@ -38,13 +40,27 @@ history:
 - date: '2026-09-29'
   change: El resumen no contaba la oferta del escriba de Mt 8:19, 20, que es la parte de Mateo en este suceso; se añade.
   source: mateo-8
+  zh:
+    change: '概述原来没有讲太8:19、20中文士的自荐，那是马太福音在这件事里的部分；补上。'
 - date: '2026-09-29'
   change: 'Faltaba lo que solo cuenta Lucas: la aldea samaritana que no lo recibió y la reprensión a Santiago y Juan (Lu 9:52-55).
     Los dos entran en personas.'
   source: lucas-9
+  zh:
+    change: '补上只有路加才记载的内容：不接待他的撒玛利亚村子和对雅各、约翰的责备（路9:52-55）。两人都列入人物。'
 - date: '2026-09-29'
   change: 'Jn 7:2-9 es otra escena, en Galilea y con sus hermanos, antes de salir: pasa a sus-hermanos-lo-animan-a-ir-a-judea.
     Aquí queda la subida en secreto (Jn 7:10).'
   source: juan-7
+  zh:
+    change: '约7:2-9是另一个场景，在加利利，和他的弟弟们在一起，在出发之前：归入 sus-hermanos-lo-animan-a-ir-a-judea。这里留下暗中上去（约7:10）。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '往耶路撒冷去：为王国舍弃一切'
+  summary: '往耶路撒冷去的路上，一个撒玛利亚村子不接待他，耶稣责备了想求火从天上降下来的雅各和约翰。一位文士表示要跟从他，耶稣提醒他自己没有安身的地方；对另外的人，他说王国的事最重要。'
+  reason: '附录A7-E的表格给出了时间和地点。表格说“加利利和撒玛利亚”；路9:52提到一个撒玛利亚村子。《耶稣》第65章。'
+  search: '去耶路撒冷'
+  checked_on: '2026-11-25'
+  status: pending

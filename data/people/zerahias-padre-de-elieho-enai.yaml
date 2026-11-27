@@ -3,6 +3,8 @@ id: zerahias-padre-de-elieho-enai
 name: Zerahías
 names:
 - name: Zerahías
+  zh:
+    name: 西拉希雅
 perspicacia: 1200004705#2
 disambiguation: El padre de Elieho-Enái (Esd 8:4); no el sacerdote antepasado de Esdras, hijo de Uzí.
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Zerahías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zerah%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西拉希雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%8B%89%E5%B8%8C%E9%9B%85/
 relations:
 - type: kin
   person: pahat-moab
@@ -27,5 +32,15 @@ relations:
   reason: Esd 8:4 pone a su hijo entre los hijos de Pahat-Moab; Perspicacia «Zerahías», núm. 2, lo liga a esa casa.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:4把他的儿子列在巴哈·摩押的子孙当中；《洞悉圣经》“西拉希雅”第2条把他和这个家族联系起来。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 伊利约乃的父亲西拉希雅（拉8:4），不是祭司西拉希雅（乌西的儿子，以斯拉的先祖）。
+  name: 西拉希雅
+  reason: 《洞悉圣经》“西拉希雅”第2条；拉8:4。
+  summary: 伊利约乃的父亲。公元前468年以斯拉的旅程中，他的儿子带领巴哈·摩押家族的二百个男子。
+  checked_on: '2026-11-27'
+  status: pending

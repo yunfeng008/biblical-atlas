@@ -3,11 +3,19 @@ id: daberat
 name: Daberat
 names:
 - name: Daberat
+  zh:
+    name: 大比拉
 - name: Rabit
   note: Nombre de Jos 19:20 en el texto masorético; Perspicacia cree que es Daberat, como lee el Manuscrito Vaticano 1209.
+  zh:
+    name: 拉璧
+    note: 书19:20马索拉文本中的名字；《洞悉圣经》认为它就是大比拉，和梵蒂冈抄本1209的读法一样。
 - name: Khirbet Dabura (Horvat Devora)
   modern: true
   note: Ruinas con las que Perspicacia identifica la ciudad, junto a la aldea de Dabburiya, en el lado noroeste del Tabor.
+  zh:
+    name: 达布拉废墟（霍尔瓦特底波拉）
+    note: 《洞悉圣经》把这座城定在这里，靠近达布里亚村，在塔博山西北一侧。
 type: city
 lat: 32.697284
 lon: 35.377531
@@ -29,14 +37,34 @@ links:
 - title: 'Perspicacia: «Daberat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Daberat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“达比拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BE%BE%E6%AF%94%E6%8B%89/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: 约书亚记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/
 - title: 'Perspicacia: «Rabit»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rabit/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉璧”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E7%92%A7/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 大比拉
+  summary: 西布伦边界上提到的一座城，归给革顺人时算在以萨迦名下；可能就是书19:20的拉璧。它在塔博山西北端旁边。
+  reason: 《洞悉圣经》“达比拉”和“拉璧”；书19:12、20；21:28；代上6:72。OpenBible：只取这个点。
+  coord_note: OpenBible 在达布拉废墟（霍尔瓦特底波拉）的点。
+  checked_on: '2026-11-25'
+  status: pending

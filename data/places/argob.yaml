@@ -3,8 +3,13 @@ id: argob
 name: Argob
 names:
 - name: Argob
+  zh:
+    name: '亚珥歌伯'
 - name: Tierra de los refaím
   note: Así se conocía la región según Dt 3:13. Los refaím eran un pueblo de gran estatura; Og fue el último de ellos en Basán.
+  zh:
+    name: '利乏音人之地'
+    note: '申3:13如此称呼该地区。利乏音人是身材高大的民族；噩是巴珊最后一位利乏音人。'
 type: region
 lat: null
 lon: null
@@ -28,6 +33,10 @@ candidates:
   note: 'Centro calculado por nosotros: punto medio entre Edréi (32,6253 N; 36,1061 E) y Golán (32,7811 N; 35,9347 E) de OpenBible,
     dos ciudades de Basán. El radio de 25 km también es nuestro.'
   coord_source: calculation
+  zh:
+    name: '莱贾以西、朝向雅穆河的肥沃平原'
+    reason: '《洞悉圣经》认为它比莱贾更可能：申3:5提到乡村，而在无天然防御的平原上需要高墙。'
+    note: '中心由我们计算：OpenBible的以得来（北纬32.6253；东经36.1061）和戈兰（北纬32.7811；东经35.9347）两座巴珊城市的中点。25公里半径也是我们设定的。'
 - name: Al-Ledja, campo de lava al sur de Damasco
   geometry:
     type: point
@@ -42,6 +51,9 @@ candidates:
     de OpenBible.
   coord_source: openbible:a42a5b2
   coord_url: https://www.openbible.info/geo/ancient/a42a5b2/argob
+  zh:
+    name: '大马士革以南的熔岩地莱贾'
+    reason: '《洞悉圣经》称这是传统位置，在大马士革以南约32公里，但并不倾向于此。这是OpenBible的点。'
 summary: Región de Basán con sesenta ciudades amuralladas y muchos pueblos rurales, el reino de Og. Israel la conquistó al
   este del Jordán; Jaír tomó toda la región y quedó para la media tribu de Manasés.
 reason: 'Perspicacia «Argob», núm. 2, y «Refaím», párr. 3; Dt 3:4, 5, 13, 14. El sitio no es seguro: la zona favorecida la
@@ -56,8 +68,20 @@ links:
 - title: 'Perspicacia: «Argob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Argob/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚珥歌伯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8F%A5%E6%AD%8C%E4%BC%AF/'
 - title: Deuteronomio 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/3/
   type: bible
+  zh:
+    title: '申命记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/3/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '亚珥歌伯'
+  summary: '巴珊地区，有六十座设防城和许多乡村，是噩的王国。以色列在约旦河东征服了它；睚珥夺取全地，后归玛拿西半支派。'
+  reason: '《洞悉圣经》“亚珥歌伯”第2条，及“利乏音人”第3段；申3:4、5、13、14。地点不确定：偏好的区域是我们计算的。'
+  checked_on: '2026-11-25'
+  status: pending

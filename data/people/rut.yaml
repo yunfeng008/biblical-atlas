@@ -3,6 +3,8 @@ id: rut
 name: Rut
 names:
 - name: Rut
+  zh:
+    name: '路得'
 perspicacia: '1200003776'
 summary: Moabita, viuda de Mahlón. No quiso dejar a su suegra Noemí y la acompañó a Belén. Allí espigó en el campo de Boaz,
   se casó con él y fue madre de Obed, abuelo de David.
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Rut»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rut/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“路得”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B7%AF%E5%BE%97/'
 relations:
 - type: kin
   person: noemi
@@ -28,6 +33,8 @@ relations:
   reason: 'Rut 1:6-8, 14 y 22: nuera de Noemí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '得1:6-8、14和22：拿俄米的儿媳。'
 - type: born_in
   place: moab
   inferred: false
@@ -37,6 +44,8 @@ relations:
   reason: 'Rut 2:11: dejó su tierra natal; 1:4 y 22 la llaman moabita.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '得2:11：她离开了本族本土；1:4和22称她为摩押女子。'
 - type: lived_in
   place: belen
   inferred: false
@@ -46,5 +55,13 @@ relations:
   reason: Rut 1:22 la lleva a Belén y 2:23 dice que siguió viviendo con su suegra.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '得1:22把她带到伯利恒，2:23说她继续与婆婆同住。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '路得'
+  summary: '摩押女子，玛伦的遗孀。她不肯离开婆婆拿俄米，随她到伯利恒。在那里到波阿斯的田里拾穗，嫁给他，生了俄备得，即大卫的祖父。'
+  reason: '《洞悉圣经》“路得”第1-3段及末段；得1:4-4:17。'
+  checked_on: '2026-11-27'
+  status: pending

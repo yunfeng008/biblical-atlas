@@ -3,6 +3,8 @@ id: agag-de-tiempos-de-saul
 name: Agag
 names:
 - name: Agag
+  zh:
+    name: 亚甲
 perspicacia: 1200000130#2
 date:
   from: -1116
@@ -12,6 +14,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: en el reinado de Saúl)'
+  zh:
+    text: 约公元前1117至1078年间（叙事时间：扫罗在位期间）
 disambiguation: Agag, rey amalequita que venció Saúl y ejecutó Samuel (Perspicacia, núm. 2); no el Agag de tiempos de Balaam.
 distinct_from:
 - agag-de-tiempos-de-balaam
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Agag»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Agag/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚甲”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%94%B2/
 - title: 1 Samuel 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/15/
   type: bible
+  zh:
+    title: 撒母耳记上 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/15/
 not_claimed:
 - 'Que Agag fuera su nombre propio: Perspicacia deja abierto que fuera un título de los reyes de Amalec.'
 relations:
@@ -42,6 +52,8 @@ relations:
     alrededores.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上15:8称他为亚玛力人的王；《洞悉圣经》“亚玛力人”把他们的领土放在内革及周边。
 - type: died_in
   place: guilgal
   inferred: false
@@ -52,5 +64,17 @@ relations:
   reason: '1Sa 15:33: Samuel lo despedazó delante de Jehová en Guilgal.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上15:33：撒母耳在吉甲耶和华面前把他碎尸。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 扫罗打败、撒母耳处死的亚玛力王亚甲（《洞悉圣经》第2条）；不是巴兰时代的亚甲。
+  name: 亚甲
+  not_claimed:
+  - 亚甲是他的本名：《洞悉圣经》没有定论，说这可能是亚玛力王的称号。
+  reason: 《洞悉圣经》“亚甲”第2条；撒上15:8、9、20、32、33。
+  summary: 扫罗时代的亚玛力王。扫罗活捉了他，违背耶和华的命令饶了他一命；撒母耳在吉甲杀了他。
+  checked_on: '2026-11-27'
+  status: pending

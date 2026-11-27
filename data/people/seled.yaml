@@ -3,6 +3,8 @@ id: seled
 name: Séled
 names:
 - name: Séled
+  zh:
+    name: 西列
 perspicacia: '1200003888'
 summary: Hijo de Nadab, de la rama de Jerahmeel en Judá. Murió sin hijos.
 reason: Perspicacia «Séled»; 1Cr 2:30.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Séled»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%A9led/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%88%97/
 relations:
 - type: kin
   person: nadab-hijo-de-samai
@@ -23,5 +28,14 @@ relations:
   reason: '1Cr 2:30: hijo de Nadab.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:30：拿答的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 西列
+  reason: 《洞悉圣经》“西列”；代上2:30。
+  summary: 拿答的儿子，出自犹大支派耶拉篾一脉。他没有留下儿女就死了。
+  checked_on: '2026-11-27'
+  status: pending

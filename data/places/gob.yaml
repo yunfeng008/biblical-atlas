@@ -3,6 +3,8 @@ id: gob
 name: Gob
 names:
 - name: Gob
+  zh:
+    name: '歌伯'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,14 @@ candidates:
   coord_source: calculation
   note: Centro en el punto de la ficha guezer (Tel Gezer, OpenBible aed6538); radio de 10 km elegido por nosotros.
   checked_on: '2026-09-29'
+  zh:
+    name: '基色附近一个未确认的地点'
+    reason: '《洞悉圣经》“歌伯”提到，一些人认为它在基色附近，因为代上20:4把第一场战斗放在那里。'
+    note: '中心是基色条目里的点（基色遗址 Tel Gezer，OpenBible aed6538）；10公里半径是我们定的。'
+  zh:
+    name: '基色附近一个未确认的地点'
+    reason: '《洞悉圣经》“歌伯”提到，一些人认为它在基色附近，因为代上20:4把第一场战斗放在那里。'
+    note: '中心是基色条目里的点（基色遗址 Tel Gezer，OpenBible aed6538）；10公里半径是我们定的。'
 - name: Gat, si Gob es un error de copia
   geometry:
     type: point
@@ -39,6 +49,12 @@ candidates:
   coord_source: openbible:a18873f
   coord_url: https://www.openbible.info/geo/ancient/a18873f/gath-1
   checked_on: '2026-09-29'
+  zh:
+    name: '迦特，如果歌伯是抄写错误'
+    reason: '《洞悉圣经》“歌伯”说，许多学者读作迦特，就是第三场战斗发生的城市（撒下21:20）。用的是迦特条目那个候选地点的点：萨菲废丘，OpenBible 的点。'
+  zh:
+    name: '迦特，如果歌伯是抄写错误'
+    reason: '《洞悉圣经》“歌伯”说，许多学者读作迦特，就是第三场战斗发生的城市（撒下21:20）。用的是迦特条目那个候选地点的点：萨菲废丘，OpenBible 的点。'
 summary: 'Lugar donde los guerreros de David vencieron dos veces a gigantes que luchaban con los filisteos. No se sabe dónde
   estaba: unos lo toman por un error de copia por Gat y otros, por un sitio junto a Guézer.'
 reason: 'Perspicacia «Gob»; 2Sa 21:18, 19; 1Cr 20:4. Ni jw.org ni nadie lo sitúa con seguridad: dos candidatos.'
@@ -49,5 +65,23 @@ links:
 - title: 'Perspicacia: «Gob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gob/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“歌伯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E4%BC%AF/'
+  zh:
+    title: '《洞悉圣经》“歌伯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E4%BC%AF/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '歌伯'
+  summary: '大卫的勇士两次在那里击败与非利士人并肩作战的巨人。不知道它在哪里：有人认为歌伯是抄错的迦特，也有人认为它是基色附近的一个地方。'
+  reason: '《洞悉圣经》“歌伯”；撒下21:18、19；代上20:4。jw.org 和其他人都没有确实定位它：有两个候选地点。'
+  checked_on: '2026-11-25'
+  status: pending
+zh:
+  name: '歌伯'
+  summary: '大卫的勇士两次在那里击败与非利士人并肩作战的巨人。不知道它在哪里：有人认为歌伯是抄错的迦特，也有人认为它是基色附近的一个地方。'
+  reason: '《洞悉圣经》“歌伯”；撒下21:18、19；代上20:4。jw.org 和其他人都没有确实定位它：有两个候选地点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: jehiel-descendiente-de-ladan
 name: Jehiel
 names:
 - name: Jehiel
+  zh:
+    name: 耶歇
 - name: Jehielí
   note: Forma de 1Cr 26:21, 22. Perspicacia «Jehiel», núm. 2, la refiere a él o a la casa paterna que tomó su nombre.
+  zh:
+    name: 耶希伊利
+    note: 代上26:21、22的写法。《洞悉圣经》“耶歇”第2条认为，这个写法指他本人或以他命名的父家。
 perspicacia: 1200002366#2
 summary: Levita guersonita, cabeza de los hijos de Ladán. En los últimos años de David, él y los suyos guardaban el tesoro
   de la casa de Jehová, donde se depositaron las piedras preciosas donadas para el templo.
@@ -21,6 +26,9 @@ links:
 - title: 'Perspicacia: «Jehiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶希伊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%B8%8C%E4%BC%8A/
 relations:
 - type: kin
   person: guerson
@@ -32,6 +40,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上29:8称他为革顺人；《洞悉圣经》“耶歇”第2条说，经拉但一系，他是革顺的后裔。
 - type: kin
   person: ladan-hijo-de-guerson
   word: ancestor
@@ -44,6 +54,8 @@ relations:
     Guersón por medio de Ladán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:8把他列为拉但众子的首领；《洞悉圣经》“耶歇”第2条说，他经拉但一系是革顺的后裔。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -57,3 +69,11 @@ distinct_from:
 - jehiel-descendiente-de-elam
 - jehiel-descendiente-de-harim
 - jehiel-padre-de-secanias
+
+zh:
+  name: 耶歇
+  disambiguation: 革顺后裔拉但家族的耶歇，管理圣所的库房（代上23:8；29:8）。他不是陪约柜的利未乐师，也不是王子们的老师。
+  summary: 革顺后裔的利未人，拉但子孙的首领。大卫晚年，他和他的人看守耶和华殿的库房，百姓为圣殿捐献的宝石就存放在那里。
+  reason: 《洞悉圣经》“耶歇”第2条；代上23:6-8；26:21、22；29:8。
+  checked_on: '2026-11-27'
+  status: pending

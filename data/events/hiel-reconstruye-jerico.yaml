@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 940 y c. 920 a.e.c. (tiempo narrativo: en los días de Acab)'
+  zh:
+    text: 约公元前940–约公元前920年（叙事时间：亚哈的日子）
 narrative_order:
   series: 1-reyes
   order: 16034
@@ -37,8 +39,21 @@ links:
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 - title: 'Perspicacia: «Hiel, II»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hiel-II/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希伊勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E4%BC%8A%E5%8B%92/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 伯特利人希伊勒重建耶利哥
+  summary: 在亚哈的日子，伯特利人希伊勒重新修建耶利哥。他立根基的时候失去了长子亚比兰，安门的时候失去了幼子西割，正如耶和华借约书亚所说的。
+  reason: 王上16:34；《洞悉圣经》“希伊勒”、“亚比兰”第2条和“西割”第2条：约书亚的誓言在约五个世纪后应验。日期：亚哈在位期间，约公元前940–920年（《洞悉圣经》“亚比兰”）。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: amiel-hijo-de-guemali
 name: Amiel
 names:
 - name: Amiel
+  zh:
+    name: 亚米利
 perspicacia: 1200000233#1
 date:
   from: -1511
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1512 a.e.c.
+  zh:
+    text: 公元前1512年
 disambiguation: Amiel hijo de Guemalí, espía de Dan; no el padre de Makir de Lo-Debar ni el padre de Bat-Seba.
 summary: Uno de los jefes de la tribu de Dan, hijo de Guemalí, elegido entre los doce espías que Moisés mandó a Canaán. Fue de los diez
   que desanimaron al pueblo con su informe. Murió por el castigo de Jehová.
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Amiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚米利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%B1%B3%E5%88%A9/
 - title: Números 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/13/
   type: bible
+  zh:
+    title: 民数记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/13/
 relations:
 - type: kin
   person: guemali
@@ -39,9 +49,19 @@ relations:
   reason: Nú 13:12 lo llama hijo de Guemalí.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民13:12称他为迦玛列的儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - amiel-padre-de-makir
 - eliam-padre-de-bat-seba
 - amiel-hijo-de-obed-edom
+
+zh:
+  disambiguation: 迦玛列的儿子亚米利，但的探子；不是罗底巴人玛吉的父亲，也不是拔示巴的父亲。
+  name: 亚米利
+  reason: 《洞悉圣经》“亚米利”第1条；民13:12、31-33；14:36-38（只有约书亚和迦勒得以存活）。
+  summary: 但支派的首领之一，迦玛列的儿子，是摩西派往迦南的十二个探子之一。他是十个用报告使百姓灰心的探子之一，死于耶和华的惩罚。
+  checked_on: '2026-11-27'
+  status: pending

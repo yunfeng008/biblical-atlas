@@ -3,6 +3,8 @@ id: ben
 name: Ben
 names:
 - name: Ben
+  zh:
+    name: 本
 perspicacia: '1200000631#1'
 summary: Músico levita de la segunda división que acompañó al Arca cuando David la subió a Jerusalén.
 reason: Perspicacia «Ben», núm. 1, la única persona del artículo; 1Cr 15:18. No sale en las listas de instrumentos de los
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Ben»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ben/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“本”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%AC/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 本
+  reason: 《洞悉圣经》“本”第1条，该条唯一的同名人物；代上15:18。20、21节的乐器名单里没有他。
+  summary: 大卫把约柜抬到耶路撒冷时伴随的第二班利未乐师。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 647 y 580 a.e.c. (tiempo narrativo: durante la obra de Jeremías)'
+  zh:
+    text: 公元前647–580年（叙事时间：耶利米传道期间）
 places:
 - egipto
 people:
@@ -31,13 +33,28 @@ links:
 - title: Jeremías 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/46/
   type: bible
+  zh:
+    title: 耶利米书 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/46/
 - title: 'Perspicacia: «Jeremías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/
 history:
 - date: '2026-10-13'
   change: 'Sale de la serie jeremias (orden 46013): el capítulo no nombra rey ni da año, y el libro va por temas, así que
     nada lo sitúa antes o después de los demás.'
   source: it-jeremias-libro
+  zh:
+    change: 从耶利米系列中去掉（顺序46013）：这一章没有提到王，也没有给出年份，耶利米书又是按主题编排的，所以没有什么能把它放在其他事件之前或之后。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米宣告尼布甲尼撒要攻打埃及
+  summary: 耶和华告诉耶利米，巴比伦王要入侵埃及：密夺、挪弗和答比匿要听见警报，挪弗要被烧毁，挪的亚扪和法老要被交出来。他应许雅各要从被掳之地回来。
+  reason: 耶46:13没有给出日期和地点，所以没有把任何人定位到具体地点。上下限：耶利米在公元前647年蒙召（研究3），这卷书在公元前580年结束（圣经卷目）。《洞悉圣经》“耶利米书”认为这话已经应验。
+  checked_on: '2026-11-25'
+  status: pending

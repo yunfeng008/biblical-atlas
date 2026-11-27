@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras el pacto con David y antes de acabarse 2 Samuel)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：与大卫立约之后、撒母耳记下结束之前）'
 companions: []
 summary: Dos años después de lo de Tamar, Absalón invita a los hijos del rey al esquileo de Baal-Hazor y hace matar a Amnón.
   Luego huye a Guesur, con su abuelo Talmái, y se queda allí tres años.
@@ -42,6 +44,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras el pacto con David y antes de acabarse 2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：与大卫立约之后、撒母耳记下结束之前）'
   note: Invita al rey, que no va y deja ir a Amnón.
   reason: '2Sa 13:24-27: Absalón va a ver al rey para invitarlo. Fecha: la del suceso absalon-hace-matar-a-amnon.'
   sources:
@@ -51,6 +55,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他请王来，王没有去，让暗嫩去了。'
+    reason: '撒下13:24-27：押沙龙去见王，请王赴宴。日期见“押沙龙在巴力夏琐叫人杀死暗嫩”事件。'
 - order: 2
   place: baal-hazor
   reference: 2Sa 13:23, 28, 29
@@ -62,6 +69,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras el pacto con David y antes de acabarse 2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：与大卫立约之后、撒母耳记下结束之前）'
   note: Sus siervos matan a Amnón en el banquete.
   reason: '2Sa 13:23, 28, 29: en el esquileo de Baal-Hazor, cerca de Efraín, matan a Amnón. Fecha: la del suceso absalon-hace-matar-a-amnon.'
   sources:
@@ -72,6 +81,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他的仆人在宴席上杀死暗嫩。'
+    reason: '撒下13:23、28、29：在巴力夏琐剪羊毛时，靠近以法莲的地方，他们杀死暗嫩。日期见“押沙龙在巴力夏琐叫人杀死暗嫩”事件。'
 - order: 3
   place: guesur
   reference: 2Sa 13:37, 38
@@ -83,6 +95,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras el pacto con David y antes de acabarse 2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：与大卫立约之后、撒母耳记下结束之前）'
   note: Con Talmái, rey de Guesur y abuelo suyo.
   reason: '2Sa 13:37, 38: huye a Guesur y se queda tres años. Fecha: la del suceso absalon-huye-a-guesur.'
   sources:
@@ -93,3 +107,12 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '和他外祖父、基述王达买在一起。'
+    reason: '撒下13:37、38：他逃往基述，住了三年。日期见“押沙龙逃到基述，到外祖父达买那里”事件。'
+zh:
+  name: '押沙龙杀死暗嫩，逃往基述'
+  summary: '他玛的事过了两年，押沙龙请王的儿子们到巴力夏琐去剪羊毛，叫人杀死暗嫩。然后他逃往基述，投奔外祖父达买，在那里住了三年。'
+  reason: '撒下13:23-38。《洞悉圣经》“押沙龙”第6段把巴力夏琐定在耶路撒冷东北偏北约22公里处，基述在加利利海东边。没有年份：在公元前1070年（图版B7）到约1040年之间。'
+  checked_on: '2026-11-25'
+  status: pending

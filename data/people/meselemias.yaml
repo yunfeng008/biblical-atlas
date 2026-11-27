@@ -3,6 +3,8 @@ id: meselemias
 name: Meselemías
 names:
 - name: Meselemías
+  zh:
+    name: 米施利米雅
 perspicacia: '1200003009'
 summary: Levita coreíta, cabeza de una división de porteros cuando David organizó el servicio del santuario. Su hijo Zacarías
   guardaba la entrada de la tienda de reunión.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Meselemías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meselem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米施利米雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%96%BD%E5%88%A9%E7%B1%B3%E9%9B%85/
 relations:
 - type: kin
   person: core-padre-de-meselemias
@@ -26,6 +31,8 @@ relations:
   reason: 1Cr 26:1 lo llama hijo de Coré (o Qoré, según la nota).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:1称他为可拉的儿子（注释作“科拉”）。
 - type: same_as
   person: selemias-portero
   certainty: probable
@@ -37,5 +44,14 @@ relations:
   reason: 'Perspicacia «Meselemías» y «Selemías», núm. 1: el Selemías de 1Cr 26:14 es probablemente él.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“米施利米雅”和“示利米雅”第1条：代上26:14的示利米雅很可能就是他。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 米施利米雅
+  reason: 《洞悉圣经》“米施利米雅”；代上9:21。
+  summary: 可拉族的利未人，在大卫组织圣所事奉时主持守门的一班。他的儿子撒迦利亚看守会幕的入口。
+  checked_on: '2026-11-27'
+  status: pending

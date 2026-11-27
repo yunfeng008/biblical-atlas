@@ -3,6 +3,8 @@ id: abdiel
 name: Abdiel
 names:
 - name: Abdiel
+  zh:
+    name: 押迭
 perspicacia: '1200000015'
 summary: Gadita, hijo de Guní y padre de Ahí. Vivió en Galaad y Basán, tierras de ganado al este del Jordán.
 reason: Perspicacia «Abdiel»; 1Cr 5:15, 16.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Abdiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abdiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“押比叠”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E6%AF%94%E5%8F%A0/
 relations:
 - type: kin
   person: guni-el-gadita
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 5:15: Abdiel, «hijo de Guní».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:15：押迭是“基尼的儿子”。
 - type: lived_in
   place: galaad
   inferred: true
@@ -32,6 +39,8 @@ relations:
   reason: Perspicacia «Abdiel» lo sitúa en Galaad y Basán (1Cr 5:16).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“押迭”把他放在基列和巴珊（代上5:16）。
 - type: lived_in
   place: basan
   inferred: true
@@ -41,5 +50,14 @@ relations:
   reason: Perspicacia «Abdiel» lo sitúa en Galaad y Basán (1Cr 5:16).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“押迭”把他放在基列和巴珊（代上5:16）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 押迭
+  reason: 《洞悉圣经》“押迭”；代上5:15、16。
+  summary: 迦得人，基尼的儿子、亚希的父亲。住在约旦河东的畜牧之地基列和巴珊。
+  checked_on: '2026-11-27'
+  status: pending

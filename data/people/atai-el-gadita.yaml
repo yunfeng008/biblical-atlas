@@ -3,7 +3,11 @@ id: atai-el-gadita
 name: Atái
 names:
 - name: Atái
+  zh:
+    name: 亚他
 - name: Atai
+  zh:
+    name: 亚他
 perspicacia: 1200000465#2
 summary: Gadita, el sexto de los once guerreros de Gad que cruzaron el Jordán crecido para unirse a David en el desierto,
   cuando Saúl lo perseguía.
@@ -15,6 +19,9 @@ links:
 - title: 'Perspicacia: «Atai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚泰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%B3%B0/
 disambiguation: Atái el gadita, sexto de los once (1Cr 12:11); no el nieto de Sesán ni el hijo de Rehoboam.
 relations:
 - type: tie
@@ -26,8 +33,18 @@ relations:
   reason: '1Cr 12:8, 11, 14: gadita que se pasó a David y llegó a ser jefe de su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:8、11、14：迦得人投奔大卫，成了他军队的首领。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - atai-hijo-de-jarha
 - atai-hijo-de-rehoboam
+
+zh:
+  disambiguation: 迦得人亚他，十一位中的第六位（代上12:11）；不是示珊的孙子，也不是罗波安的儿子。
+  name: 亚他
+  reason: 《洞悉圣经》“亚他”第2条；代上12:8-15。
+  summary: 迦得人，是十一位迦得勇士中的第六位；他们渡过涨水的约旦河，在旷野加入大卫，那时扫罗正在追赶他。
+  checked_on: '2026-11-27'
+  status: pending

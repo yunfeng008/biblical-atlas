@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras el pacto con David y antes de acabarse 2 Samuel)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：与大卫立约之后、撒母耳记下结束之前）'
 companions: []
 summary: Tras la visita de la mujer de Tecoa, el rey permite volver a Absalón. Joab va a Guesur y lo trae a Jerusalén, pero
   David no quiere verlo.
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras el pacto con David y antes de acabarse 2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：与大卫立约之后、撒母耳记下结束之前）'
   note: El rey le da permiso.
   reason: '2Sa 14:21, 22: el rey manda a Joab traer a Absalón. Fecha: la del suceso joab-trae-a-absalon-de-guesur.'
   sources:
@@ -49,6 +53,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '王给了他许可。'
+    reason: '撒下14:21、22：王派约押去把押沙龙带回来。日期：“约押把押沙龙从基述带回来”事件的日期。'
 - order: 2
   place: guesur
   reference: 2Sa 14:23
@@ -60,6 +67,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras el pacto con David y antes de acabarse 2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：与大卫立约之后、撒母耳记下结束之前）'
   note: null
   reason: '2Sa 14:23: Joab va a Guesur. Fecha: la del suceso joab-trae-a-absalon-de-guesur.'
   sources:
@@ -70,6 +79,8 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒下14:23：约押去基述。日期：“约押把押沙龙从基述带回来”事件的日期。'
 - order: 3
   place: jerusalen
   reference: 2Sa 14:23, 24
@@ -81,6 +92,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras el pacto con David y antes de acabarse 2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：与大卫立约之后、撒母耳记下结束之前）'
   note: Vuelve con Absalón, que no ve al rey.
   reason: '2Sa 14:23, 24: regresa con Absalón, al que el rey no recibe. Fecha: la del suceso joab-trae-a-absalon-de-guesur.'
   sources:
@@ -91,3 +104,12 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他带着押沙龙回来，押沙龙却没有见王。'
+    reason: '撒下14:23、24：他带着押沙龙回来，王却没有接见他。日期：“约押把押沙龙从基述带回来”事件的日期。'
+zh:
+  name: '约押把押沙龙从基述带回来'
+  summary: '提哥亚妇人来见王之后，王允许押沙龙回来。约押去基述，把他带到耶路撒冷，但大卫不愿见他。'
+  reason: '撒下14:21-24。《洞悉圣经》“约押”条第2条和“押沙龙”条。没有年份：在公元前1070年（图版B7）到约1040年（各书卷年表）之间。'
+  checked_on: '2026-11-27'
+  status: pending

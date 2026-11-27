@@ -3,6 +3,8 @@ id: jeus-hijo-de-simei
 name: Jeús
 names:
 - name: Jeús
+  zh:
+    name: 耶乌斯
 perspicacia: 1200002457#3
 disambiguation: El levita hijo de Simeí (1Cr 23:10, 11); no Jeús hijo de Esaú ni los demás Jeús que numera Perspicacia.
 distinct_from:
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Jeús»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Je%C3%BAs/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶乌施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%8C%E6%96%BD/
 relations:
 - type: kin
   person: simei-hijo-de-guerson
@@ -31,6 +36,8 @@ relations:
   reason: 1Cr 23:10 lo cuenta entre los cuatro hijos de Simeí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:10把他算在示米的四个儿子当中。
 - type: kin
   person: berias-hijo-de-simei
   word: brother
@@ -41,5 +48,15 @@ relations:
   reason: 1Cr 23:11 junta a Jeús y Berías en una sola casa paterna; Perspicacia «Jeús», núm. 3, llama a Berías su hermano.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:11把耶乌斯和比利雅合为一个父家；《洞悉圣经》“耶乌斯”第3条称比利雅为他的兄弟。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶乌斯
+  disambiguation: 示米的儿子、利未人耶乌斯（代上23:10、11）；不是以扫的儿子耶乌斯，也不是《洞悉圣经》编号的其他耶乌斯。
+  summary: 革顺的利未人，示米的儿子。他和兄弟比利雅的儿子不多，所以后代算作一个父家。
+  reason: 《洞悉圣经》“耶乌斯”第3条；代上23:10、11。
+  checked_on: '2026-11-27'
+  status: pending

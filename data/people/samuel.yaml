@@ -3,6 +3,8 @@ id: samuel
 name: Samuel
 names:
 - name: Samuel
+  zh:
+    name: 撒母耳
 date:
   from: -1179
   to: -1079
@@ -12,6 +14,8 @@ date:
   chronology: tnm
   text: 'c. 1180-c. 1080 a.e.c. (tiempo narrativo: de su niñez en Siló a su muerte, antes de que David se refugie en Gat,
     1Sa 25:1)'
+  zh:
+    text: 约公元前1180—约公元前1080年（叙事时间：从他在示罗的童年到他去世，大卫逃到迦特之前，撒上25:1）
 summary: Profeta levita, hijo de Elcaná y Ana, criado en el tabernáculo de Siló. Juzgó a Israel desde Ramá, ungió a Saúl y
   después a David. Murió antes de que David reinara.
 reason: Perspicacia «Samuel», párr. 1-4, 6, 7, 10, 11. Profeta antes de ungir a Saúl en 1117 (1Sa 3; estudio 3). Vive de c.
@@ -47,25 +51,39 @@ links:
 - title: 'Perspicacia: «Samuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samuel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒母耳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E6%AF%8D%E8%80%B3/
 - title: 1 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/3/
   type: bible
+  zh:
+    title: 撒母耳记上 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/3/
 perspicacia: '1200003824'
 history:
 - date: '2026-09-29'
   change: El nombre del padre pasa a la grafía de la TNM, Elcaná (1Sa 1:1); Elqaná es la de Perspicacia.
   source: 1-samuel-1
+  zh:
+    change: 父亲的名字改用新世界译本的拼法以利加拿（撒上1:1）；Elqaná是《洞悉圣经》的拼法。
 - date: '2026-09-29'
   change: 'Empezaba en 1117, pero 1Sa 3 lo muestra profeta en Siló en vida de Elí: ahora arranca c. 1180, inicio de 1 Samuel,
     y acaba con su muerte, anterior a la de Saúl en 1078 (1Sa 25:1).'
   source: 1-samuel-3
+  zh:
+    change: 原来从公元前1117年算起，但撒上3章显示他在以利活着的时候已在示罗作先知：现在从约公元前1180年（撒母耳记上开头）算起，到他去世为止，早于扫罗在公元前1078年去世（撒上25:1）。
 - date: '2026-09-29'
   change: La razón explica la nueva fecha de su vida, de c. 1180 a su muerte antes que Saúl.
   source: 1-samuel-3
+  zh:
+    change: 理由说明了他生平的新日期，从约公元前1180年到他比扫罗先去世。
 - date: '2026-09-29'
   change: 'Acababa en 1078, con la muerte de Saúl. Ahora acaba c. 1080: muere antes de que David se refugie en Gat, donde
     pasa dieciséis meses hasta esa muerte.'
   source: 1-samuel-25
+  zh:
+    change: 原来以公元前1078年（扫罗去世）为终点。现在以约公元前1080年为终点：他在大卫逃到迦特之前去世，大卫在迦特住了十六个月，直到扫罗去世。
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -79,6 +97,8 @@ relations:
   reason: '1Sa 1:19, 20: Ana concibió de Elcaná y dio a luz a Samuel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上1:19、20：哈拿从以利加拿怀孕，生了撒母耳。
 - type: kin
   person: ana-madre-de-samuel
   word: mother
@@ -89,6 +109,8 @@ relations:
   reason: '1Sa 1:20 y 2:19: Ana lo dio a luz y es llamada su madre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上1:20和2:19：哈拿生了他，被称为他的母亲。
 - type: born_in
   place: ramataim-zofim
   inferred: true
@@ -98,6 +120,8 @@ relations:
   reason: 'Perspicacia «Ramá», núm. 5: allí nació Samuel. 1Sa 1:19, 20 cuenta que Ana concibió tras volver a su casa de Ramá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“拉玛”第5条：撒母耳生在那里。撒上1:19、20记载哈拿回到拉玛的家后怀了孕。
 - type: lived_in
   place: silo
   inferred: false
@@ -108,6 +132,8 @@ relations:
   reason: '1Sa 1:24, 28 y 2:11, 18: Ana lo dejó en Siló, donde servía delante de Jehová.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上1:24、28和2:11、18：哈拿把他留在示罗，他在那里侍奉耶和华。
 - type: lived_in
   place: ramataim-zofim
   inferred: false
@@ -124,6 +150,8 @@ relations:
   reason: '1Sa 7:17: allí estaba su casa y allí levantó un altar; Perspicacia «Ramá», núm. 5.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上7:17：他的家在那里，他在那里筑了一座坛；《洞悉圣经》“拉玛”第5条。
 - type: tie
   person: eli
   word: custodian
@@ -138,6 +166,8 @@ relations:
     dice que lo dejó a su cuidado.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上1:24-28：哈拿小时候就把他带到示罗的以利那里；撒上3:1：他在以利的督导下侍奉耶和华。《洞悉圣经》“撒母耳”说哈拿把他留在以利身边。
 - type: holds_office
   office: prophet
   inferred: false
@@ -148,6 +178,8 @@ relations:
   reason: Todo Israel, de Dan a Beer-Seba, supo que Jehová lo había acreditado como profeta (1Sa 3:20).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 从但到别是巴的全以色列都知道耶和华立他为先知（撒上3:20）。
 - type: holds_office
   office: judge
   inferred: false
@@ -158,6 +190,17 @@ relations:
     7:15-17).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 他从米斯巴开始作士师（撒上7:6），一生在伯特利、吉甲、米斯巴和拉玛审判以色列（撒上7:15-17）。
 not_claimed:
 - 'Que Samuel volviera de la muerte para hablar con Saúl en En-Dor: Perspicacia «Saúl» dice que lo que dijo la médium era
   de origen demoníaco.'
+
+zh:
+  name: 撒母耳
+  not_claimed:
+  - 撒母耳从死里回来在隐多珥和扫罗说话：《洞悉圣经》“扫罗”说交鬼的人所说的话来自邪灵。
+  reason: 《洞悉圣经》“撒母耳”第1-4、6、7、10、11段。公元前1117年膏立扫罗之前，他已是先知（撒上3；研究3）。他从约公元前1180年（圣经卷目）活到约公元前1080年，大卫逃到迦特之前去世（撒上25:1）。
+  summary: 利未人先知，以利加拿和哈拿的儿子，在示罗的会幕里长大。他从拉玛审判以色列，膏立了扫罗，后来又膏立大卫。他在大卫作王之前去世。
+  checked_on: '2026-11-27'
+  status: pending

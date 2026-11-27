@@ -3,9 +3,14 @@ id: anim
 name: Anim
 names:
 - name: Anim
+  zh:
+    name: '亚宁'
 - name: Khirbet Ghuwein et-Tahta (Horvat ʽAnim)
   modern: true
   note: Ruinas con las que Perspicacia identifica la ciudad, unos 5 km al sur de Estemoa.
+  zh:
+    name: '下基尔贝特古温（霍尔瓦特亚宁）'
+    note: '《洞悉圣经》认定该城的遗址，在埃斯特莫阿以南约5公里。'
 type: city
 lat: 31.353601
 lon: 35.063521
@@ -23,5 +28,14 @@ links:
 - title: 'Perspicacia: «Anim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Anim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚宁”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%BF%B5/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚宁'
+  summary: '犹大山地南部的一座城，位于下基尔贝特古温（霍尔瓦特亚宁），在埃斯特莫阿以南约5公里、希伯仑西南偏南约19公里。'
+  reason: '《洞悉圣经》“亚宁”；书15:50。OpenBible：仅取该点。'
+  checked_on: '2026-11-25'
+  status: pending

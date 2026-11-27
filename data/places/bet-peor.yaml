@@ -3,6 +3,8 @@ id: bet-peor
 name: Bet-Peor
 names:
 - name: Bet-Peor
+  zh:
+    name: '伯毗珥'
 type: city
 lat: 31.777021
 lon: 35.738498
@@ -25,13 +27,31 @@ links:
 - title: 'Perspicacia: «Bet-peor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-peor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯毗珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E7%90%B5%E7%8F%A5/'
 - title: Deuteronomio 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/3/
   type: bible
+  zh:
+    title: '申命记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/3/'
 - title: Deuteronomio 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/34/
   type: bible
+  zh:
+    title: '申命记 34（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/34/'
 checked_on: '2026-09-29'
 status: verified
 not_claimed:
 - 'Que se sepa dónde estaba: Perspicacia dice que no se conoce su emplazamiento preciso.'
+zh:
+  name: '伯毗珥'
+  summary: '摩押地的一座城，当时属西宏王国，可能在毗珥山坡上。以色列在对面的谷中安营，摩西在那里重申律法并被埋葬。后来属流便。'
+  reason: '《洞悉圣经》“伯毗珥”；申3:29；4:46。OpenBible：仅取这些点。'
+  coord_note: 'OpenBible将其定在基尔贝特隐穆萨，与给毗珥的点相同。《洞悉圣经》不知道确切地点：靠近死海东北端；有人提议基尔贝特谢赫贾伊勒。'
+  not_claimed:
+  - '已知其所在：《洞悉圣经》说其确切位置不详。'
+  checked_on: '2026-11-25'
+  status: pending

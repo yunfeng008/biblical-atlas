@@ -48,6 +48,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他满有耶和华的灵，穿过基列。'
+    reason: '士11:29说他经过基列和玛拿西，往米斯巴去。锚定事件：“耶弗他向耶和华许愿”（约1173年，《洞悉圣经》“耶弗他”条）。'
 - order: 2
   place: manases
   reference: Jue 11:29
@@ -67,6 +70,8 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '士11:29提到玛拿西，在基列和米斯巴之间。锚定事件：“耶弗他向耶和华许愿”（约1173年，《洞悉圣经》“耶弗他”条）。'
 - order: 3
   place: mizpa-de-galaad
   reference: Jue 11:29-31
@@ -87,6 +92,9 @@ stops:
   - it-mizpa
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '基列的米斯巴。他许愿后从这里出发攻打亚扪。'
+    reason: '士11:29-31：他到了基列的米斯巴，向耶和华许愿，愿把从家里出来迎接他的第一个献上。锚定事件：“耶弗他向耶和华许愿”（约1173年）。'
 - order: 4
   place: aroer-de-gad
   reference: Jue 11:33
@@ -107,6 +115,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '《洞悉圣经》“亚罗珥”条第2条只说可能是迦得的亚罗珥，在拉巴对面。'
+    reason: '士11:33提到亚罗珥是杀戮的起点。是不是迦得的亚罗珥只是《洞悉圣经》的一种可能，不是定论。锚定事件：“耶弗他击败亚扪人”（约1173年）。'
 - order: 5
   place: minit
   reference: Jue 11:33
@@ -126,6 +137,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他一路前进，攻取了二十座城。'
+    reason: '士11:33：他从亚罗珥到米匿击败他们。锚定事件：“耶弗他击败亚扪人”（约1173年，《洞悉圣经》“耶弗他”条）。'
 - order: 6
   place: abel-keramim
   reference: Jue 11:33
@@ -146,6 +160,8 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '士11:33说追击直到亚备克拉明。锚定事件：“耶弗他击败亚扪人”（约1173年，《洞悉圣经》“耶弗他”条）。'
 - order: 7
   place: mizpa-de-galaad
   reference: Jue 11:34
@@ -165,3 +181,12 @@ stops:
   - it-mizpa
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达站。他唯一的女儿跳舞出来迎接他。'
+    reason: '士11:34：他回到米斯巴的家，女儿出来迎接他。锚定事件：“耶弗他向女儿履行所许的愿”（约1173年）。'
+zh:
+  name: '耶弗他攻打亚扪的战役'
+  summary: '耶弗他满有耶和华的灵，穿过基列和玛拿西到达米斯巴，许了愿，从亚罗珥到米匿和亚备克拉明击败亚扪人。回到米斯巴时，女儿出来迎接他。'
+  reason: '士11:29-34按顺序给出各站。《洞悉圣经》“耶弗他”条把他开始作士师、连同这次胜利定在约公元前1173年。'
+  checked_on: '2026-11-25'
+  status: pending

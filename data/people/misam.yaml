@@ -3,6 +3,8 @@ id: misam
 name: Misam
 names:
 - name: Misam
+  zh:
+    name: 米珊
 perspicacia: '1200003080'
 summary: Benjamita, hijo o descendiente de Elpaal, cabeza de una casa de antepasados.
 reason: Perspicacia «Misam»; 1Cr 8:1, 11, 12.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Misam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Misam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米珊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%8F%8A/
 relations:
 - type: kin
   person: elpaal
@@ -24,5 +29,14 @@ relations:
   reason: 1Cr 8:12 lo pone entre los hijos de Elpaal; Perspicacia «Misam» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:12把他列在以利巴力的儿子中；《洞悉圣经》“米珊”没有说明他是儿子还是后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 米珊
+  reason: 《洞悉圣经》“米珊”；代上8:1、11、12。
+  summary: 便雅悯人，是以利巴力的儿子或后代，一家之长。
+  checked_on: '2026-11-27'
+  status: pending

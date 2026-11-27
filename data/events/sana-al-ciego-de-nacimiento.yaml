@@ -11,6 +11,8 @@ date:
   text: Fiesta de los Tabernáculos de 32 e.c.
   detail:
     month: tisri
+  zh:
+    text: '公元32年住棚节'
 narrative_order:
   series: a7
   order: 65
@@ -35,6 +37,17 @@ links:
 - title: Juan 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/9/
   type: bible
+  zh:
+    title: '约翰福音 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/9/'
 search: ciego de nacimiento
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶稣使生来瞎眼的人看见'
+  summary: '一个安息日，耶稣把泥抹在一个生来瞎眼的讨饭人的眼睛上，叫他去西罗亚池洗一洗，那人就看见了。法利赛人盘问他和他的父母，把他赶了出去。'
+  reason: '附录A7-E的表格把它和圣殿里的教导放在同一行（耶路撒冷，32年住棚节）。因为《耶稣》第70章把它定在另一天，一个安息日，人物也不同，所以另立一件事。'
+  search: '生来瞎眼的人'
+  checked_on: '2026-11-25'
+  status: pending

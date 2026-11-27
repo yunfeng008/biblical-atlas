@@ -3,9 +3,14 @@ id: taanac
 name: Taanac
 names:
 - name: Taanac
+  zh:
+    name: '他纳'
 - name: Tell Taʽanakh
   modern: true
   note: Sitio con el que Perspicacia identifica la ciudad, unos 8 km al sur-sureste de Meguidó.
+  zh:
+    name: '特尔他纳克'
+    note: '《洞悉圣经》认定这座城的遗址，在米吉多东南偏南约8公里。'
 type: city
 lat: 32.521526
 lon: 35.219122
@@ -29,15 +34,34 @@ links:
 - title: 'Perspicacia: «Taanac»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Taanac/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“他纳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E7%BA%B3/'
 - title: Josué 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/12/
   type: bible
+  zh:
+    title: '约书亚记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/12/'
 - title: Josué 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/17/
   type: bible
+  zh:
+    title: '约书亚记 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/17/'
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: '约书亚记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/'
 checked_on: '2026-10-12'
 status: verified
 coord_note: Punto de Tell Taʽanakh, unos 8 km al sur-sureste de Meguidó, el sitio que da Perspicacia.
+zh:
+  name: '他纳'
+  summary: '耶斯列谷南边、靠近米吉多的一座城。约书亚打败了它的王；它分给玛拿西和利未人，但迦南人还住在那里。'
+  reason: '《洞悉圣经》“他纳”：特尔他纳克，在米吉多东南偏南约8公里；书12:21。OpenBible：只取这个点。'
+  coord_note: '特尔他纳克的点，在米吉多东南偏南约8公里，是《洞悉圣经》给的遗址。'
+  checked_on: '2026-11-25'
+  status: pending

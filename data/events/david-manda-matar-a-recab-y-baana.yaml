@@ -11,6 +11,9 @@ date:
   text: 'c. 1077-1075 a.e.c. (tiempo narrativo: justo después de la muerte de Is-Bóset)'
   note: «David», párr. 20, e «Is-bóset», párr. 3, ponen la muerte de Is-Bóset unos dos años después de 1077; «Hebrón», núm.
     3, párr. 5, pone el paso de Abner a David hacia el final del reinado en Hebrón (1070).
+  zh:
+    text: '约公元前1077–1075年（叙事时间：伊施波设死后不久）'
+    note: '《洞悉圣经》“大卫”第20段和“伊施波设”第3段认为，伊施波设死于公元前1077年后约两年；“希伯仑”第3条第5段把押尼珥归顺大卫放在希伯仑统治快结束时（公元前1070年）。'
 narrative_order:
   series: 2-samuel
   order: 4008
@@ -47,5 +50,15 @@ links:
 - title: 2 Samuel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/4/
   type: bible
+  zh:
+    title: '撒母耳记下 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/4/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫下令处死利甲和巴拿'
+  summary: '凶手带着伊施波设的首级来见大卫，指望得赏。大卫想起他怎样处置了报扫罗死讯的人，就下令杀了他们；把首级葬在押尼珥的墓里。'
+  reason: '撒下4:8–12；《洞悉圣经》“利甲”第1条和“希伯仑”。他们被挂在希伯仑的池旁。日期：《洞悉圣经》“大卫”和“伊施波设”；“希伯仑”会把日期推迟到约公元前1070年。'
+  checked_on: '2026-11-25'
+  status: 'pending'

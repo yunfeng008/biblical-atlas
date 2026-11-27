@@ -4,6 +4,9 @@ name: Quibrot-Hataavá
 names:
 - name: Quibrot-Hataavá
   note: 'Quiere decir «lugares de entierro del deseo» (nota de Nú 11:34): allí enterraron a los que codiciaron carne.'
+  zh:
+    name: '基博罗哈他瓦'
+    note: '意思是“贪欲之人的葬地”（民11:34的注释）：贪吃肉的人葬在那里。'
 type: region
 lat: 28.788667
 lon: 34.275439
@@ -26,8 +29,21 @@ links:
 - title: 'Perspicacia: «Quibrot-hataavá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quibrot-hataav%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基博罗哈他瓦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%8D%9A%E7%BD%97%E5%93%88%E4%BB%96%E7%93%A6/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '基博罗哈他瓦'
+  summary: '以色列人在旷野的营地，位于西奈和哈洗录之间。百姓在那里索要肉食，耶和华降下鹌鹑供一个月之久，并以大屠杀惩罚贪婪之人，将其葬于该地。'
+  reason: '《洞悉圣经》“基博罗哈他瓦”；民11:4-35。地图B3将其无疑地标出。OpenBible：仅取该点。'
+  coord_note: '位于传统西奈山和哈洗录之间半途的埃尔韦伊斯埃尔埃贝里格（《洞悉圣经》作鲁伊斯埃尔埃贝里吉）地点。地图B3标出该点，无疑问标记。'
+  checked_on: '2026-11-27'
+  status: pending

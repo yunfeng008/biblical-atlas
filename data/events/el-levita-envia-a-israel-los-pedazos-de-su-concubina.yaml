@@ -9,11 +9,15 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+  zh:
+    text: '约公元前1450年至约公元前1400年之间（叙事时间：约书亚死后不久，非尼哈仍任大祭司）'
 narrative_order:
   series: jueces-apendice
   order: 19029
   elapsed:
     reason: 'Jue 19:28, 29: por la mañana sale hacia su casa y, al llegar, la parte en pedazos. El texto no dice cuánto tarda.'
+    zh:
+      reason: '士19:28、29：早上他动身回家，到了家，就把尸身切成碎块。经文没有说用了多长时间。'
 places:
 - region-montanosa-de-efrain
 - israel
@@ -34,10 +38,22 @@ links:
 - title: Jueces 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/19/
   type: bible
+  zh:
+    title: '士师记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/19/'
 history:
 - date: '2026-09-29'
   change: 'Pasa de la serie jueces a jueces-apendice. Perspicacia «Jueces, Libro de», «Orden del libro», pone los capítulos
     19 a 21 poco después de morir Josué, aparte de los jueces; en su serie adelantaban Jue 1:8-11:3.'
   source: it-jueces
+  zh:
+    change: '从士师系列改到士师记附录系列。《洞悉圣经》“士师记”（“本书的次序”一节）说，第19至21章发生在约书亚死后不久，不属于士师的事迹；在原系列里，这些事排在士1:8-11:3之前。'
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: '利未人把妾的尸块送到以色列各地'
+  summary: '回到家后，利未人把尸身切成十二块，送一块到以色列的每个地区。看到的人都说，自从出埃及以来从没有发生过这样的事，要求大家商量对策。'
+  reason: '《洞悉圣经》“士师记”（“本书的次序”一节）：第19至21章的事大概发生在约书亚死后不久，约公元前1450年（研究3）。最后的界限是一代人的时间：非尼哈仍任大祭司（《洞悉圣经》“非尼哈”）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,9 +3,14 @@ id: nebalat
 name: Nebalat
 names:
 - name: Nebalat
+  zh:
+    name: 尼巴拉
 - name: Beit Nebala (Horvat Nevallat)
   modern: true
   note: Sitio con el que Perspicacia suele identificar la ciudad, en una colina al estenoreste de Lod.
+  zh:
+    name: 贝特·尼巴拉（霍尔瓦特·尼瓦拉特）
+    note: 《洞悉圣经》一般认为这座城就是这个地方，在卢德东北偏东的一座山丘上。
 type: city
 lat: 31.986436
 lon: 34.9589
@@ -24,5 +29,15 @@ links:
 - title: 'Perspicacia: «Nebalat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nebalat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼巴拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B7%B4%E6%8B%89/
 checked_on: '2026-10-14'
 status: verified
+zh:
+  coord_note: 贝特·纳巴拉，OpenBible 的认定，就是《洞悉圣经》当作通常的那个。
+  name: 尼巴拉
+  reason: 《洞悉圣经》“尼巴拉”；尼11:31、34。OpenBible：只取这个点。
+  summary: 便雅悯人从被掳回来后定居的地方。认定为贝特·尼巴拉，在一座小山丘上，在卢德东北偏东约6公里。
+  checked_on: '2026-11-25'
+  status: pending

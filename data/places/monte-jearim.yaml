@@ -4,6 +4,9 @@ name: Monte Jearim
 names:
 - name: Monte Jearim
   note: Jearim significa «bosques» (Perspicacia).
+  zh:
+    name: 耶琳山
+    note: 耶琳意思是“树林”（《洞悉圣经》）。
 type: mountain
 lat: 31.781111
 lon: 35.051111
@@ -21,5 +24,15 @@ links:
 - title: 'Perspicacia: «Jearim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jearim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶琳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%90%B3/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 把它放在离基斯拉不到1公里的地方，基斯拉就是基撒仑的地点；我们取这个点。
+  name: 耶琳山
+  reason: 《洞悉圣经》“耶琳”和“基撒仑”；书15:10。OpenBible：只取这个点。
+  summary: 犹大北边界上的山。看来基撒仑就在它的山顶，经文把它的北坡也这样叫。
+  checked_on: '2026-11-25'
+  status: pending

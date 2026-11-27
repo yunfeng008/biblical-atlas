@@ -3,11 +3,19 @@ id: neftoah
 name: Neftóah
 names:
 - name: Neftóah
+  zh:
+    name: 尼弗多亚
 - name: Manantial de las aguas de Neftóah
   note: Así lo llaman Jos 15:9 y 18:15.
+  zh:
+    name: 尼弗多亚水泉
+    note: 书15:9和18:15这样叫它。
 - name: Lifta (ʽEn Neftoah)
   modern: true
   note: Manantial de Lifta con el que Perspicacia suele identificar Neftóah, al oestenoroeste del monte del templo.
+  zh:
+    name: 利夫塔（隐·尼弗多亚）
+    note: 利夫塔的泉，《洞悉圣经》一般认为尼弗多亚就是它，在圣殿山西北偏西。
 type: spring
 lat: 31.794392
 lon: 35.196606
@@ -27,8 +35,21 @@ links:
 - title: 'Perspicacia: «Neftóah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Neft%C3%B3ah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼弗多亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%BC%97%E5%A4%9A%E4%BA%9A/
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: 约书亚记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 的利夫塔的点。它是一处泉水。
+  name: 尼弗多亚
+  reason: 《洞悉圣经》“尼弗多亚”；书15:9；18:15。OpenBible：只取这个点。
+  summary: 犹大和便雅悯边界上的泉。一般认为在利夫塔，在圣殿山西北偏西约4公里，虽然书18:15看来把它放在基列耶琳以西。
+  checked_on: '2026-11-25'
+  status: pending

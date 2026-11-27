@@ -3,6 +3,8 @@ id: eder-hijo-de-musi
 name: Éder
 names:
 - name: Éder
+  zh:
+    name: 以得
 perspicacia: 1200001257#2
 disambiguation: El merarita de la línea de Musí (1Cr 23:23; 24:30); no el benjaminita Éder que numera Perspicacia.
 summary: Levita merarita de la línea de Musí; su casa recibió tareas en el servicio cuando David organizó a los levitas.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Éder»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89der/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以德”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%BE%B7/
 relations:
 - type: kin
   person: musi
@@ -27,7 +32,17 @@ relations:
   reason: 1Cr 23:23 y 24:30 lo nombran segundo de los hijos de Musí; Perspicacia «Éder», núm. 2, lo hace descendiente de Musí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:23和24:30把他列为母示儿子的第二位；《洞悉圣经》“以得”第2条说他是母示的后代。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - eder-descendiente-de-berias
+
+zh:
+  disambiguation: 母示一系的米拉利人（代上23:23；24:30）；不是《洞悉圣经》编号的便雅悯人以得。
+  name: 以得
+  reason: 《洞悉圣经》“以得”第2条；代上23:23；24:30。
+  summary: 母示一系的米拉利利未人；大卫组织利未人时，他的家族在圣殿服侍中得了任务。
+  checked_on: '2026-11-27'
+  status: pending

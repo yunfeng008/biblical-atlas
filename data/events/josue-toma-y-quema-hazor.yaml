@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: durante la conquista de Canaán, tras la campaña del sur)'
+  zh:
+    text: '公元前1473年至公元前1467年之间（叙事时间：征服迦南期间，在南方战役之后）'
 narrative_order:
   series: josue
   order: 11010
@@ -33,8 +35,21 @@ links:
 - title: Josué 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/11/
   type: bible
+  zh:
+    title: '约书亚记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/11/'
 - title: 'Perspicacia: «Hazor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hazor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“夏琐”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%8F%E7%90%90/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约书亚攻取夏琐，放火烧了它'
+  summary: '得胜之后，约书亚回头攻打夏琐——那是那些王国的首城，杀了它的王，放火烧了那城。其他的城他夺取了却没有烧，以色列人得了战利品和牲畜。'
+  reason: '研究3：进入迦南（公元前1473年）至全面征服结束（1467年）之间。《洞悉圣经》“约书亚”第1条：北方战役在南方战役之后。“夏琐”：唯一烧掉的山丘上的城。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -21,18 +21,24 @@ recipients:
   - capadocia
   - asia
   - bitinia
+  zh:
+    text: '小亚细亚五个地区的基督徒：本都、加拉太、加帕多家、亚细亚和庇推尼。'
 context_origin:
   summary: Pedro la escribe en Babilonia por medio de Silvano, quizá su amanuense, con Marcos a su lado, antes de la persecución
     de Nerón de 64.
   sources:
   - it-pedro-cartas
   - it-silas
+  zh:
+    summary: '彼得在巴比伦写了这封信，借西拉传达，西拉可能是他的代笔人，马可也在他身边；写于64年尼禄的迫害之前。'
 context_destination:
   summary: Cristianos judíos y gentiles que sufrían pruebas duras. Pedro los anima a aguantar y a portarse bien;
     menciona ancianos, señal de que ya había congregaciones.
   sources:
   - it-pedro-cartas
   - it-ponto
+  zh:
+    summary: '遭受严峻考验的犹太基督徒和外邦基督徒。彼得鼓励他们忍耐、行为端正；他提到长老，说明当时已经有了会众。'
 reason: La Tabla y el estudio 3 dan Babilonia y c. 62-64; Perspicacia «Pedro, Cartas de» (párr. 1, 3, 4 y 6) explica
   el lugar, la fecha y a Silvano.
 sources:
@@ -45,16 +51,29 @@ links:
 - title: 'Perspicacia: «Pedro, Cartas de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pedro-Cartas-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“彼得前书、后书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BD%BC%E5%BE%97%E5%89%8D%E4%B9%A6%E5%90%8E%E4%B9%A6/'
 - title: 1 Pedro 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-pedro/5/
   type: bible
+  zh:
+    title: '彼得前书 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BD%BC%E5%BE%97%E5%89%8D%E4%B9%A6/5/'
 history:
 - date: '2026-10-14'
   change: 'Daba a Silvano por amanuense sin reservas, como el recuadro de «Pedro, Cartas de». 1Pe 5:12 solo dice «mediante
     Silvano» y «Silas, Silvano» lo ve posible: queda como duda.'
   source: 1-pedro-5
+  zh:
+    change: '先前按《洞悉圣经》“彼得前书、后书”里附框的说法，毫不保留地认定西拉是代笔人。彼前5:12只说“借着西拉”，而“西拉”条目认为这只是可能：现存疑。'
 checked_on: '2026-10-14'
 status: verified
 people:
 - silas
 - juan-marcos
+zh:
+  book: '彼得前书'
+  reason: '圣经卷目和研究3给出巴比伦和约62–64年；《洞悉圣经》“彼得前书、后书”（第1、3、4、6段）解释了地点、日期和西拉。'
+  checked_on: '2026-11-25'
+  status: pending

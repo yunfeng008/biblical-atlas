@@ -3,8 +3,13 @@ id: maria-madre-de-jesus
 name: María
 names:
 - name: María
+  zh:
+    name: '马利亚'
 - name: María, la madre de Jesús
   note: Así se la distingue de las otras cinco Marías de la Biblia (Perspicacia).
+  zh:
+    name: '耶稣的母亲马利亚'
+    note: '这样把她和其他五位马利亚区分开（《洞悉圣经》）。'
 disambiguation: La madre de Jesús, esposa de José, de Nazaret.
 distinct_from:
 - maria-magdalena
@@ -42,6 +47,8 @@ relations:
   reason: 'Lu 1:36: Gabriel llama a Elisabet pariente de María.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路1:36：加百列称以利沙伯是马利亚的亲戚。'
 - type: lived_in
   place: nazaret
   inferred: false
@@ -53,6 +60,8 @@ relations:
   reason: Lu 1:26, 27; Perspicacia «Nazaret» (párr. 2).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路1:26、27；《洞悉圣经》“拿撒勒”（第2段）。'
 - type: lived_in
   place: belen
   inferred: true
@@ -63,6 +72,8 @@ relations:
     allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太2:11：占星者在一所伯利恒的房子里找到她和孩子；《洞悉圣经》“约瑟”第8条说他们当时住在那里。'
 - type: lived_in
   place: egipto
   inferred: false
@@ -71,6 +82,8 @@ relations:
   reason: Mt 2:14, 15.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太2:14、15。'
 - type: kin
   person: david
   word: ancestor
@@ -81,6 +94,8 @@ relations:
   reason: 'Perspicacia «María», núm. 1: era judía, del linaje de David; por eso Lu 1:32 puede llamar a David padre de Jesús.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“马利亚”第1条：她是犹太人，出自大卫的谱系；所以路1:32可以称大卫为耶稣的父亲。'
 - type: kin
   person: heli
   word: father
@@ -91,6 +106,8 @@ relations:
   reason: 'Perspicacia «Helí» y la nota de Lu 3:23: Lucas sigue la línea de María, y Helí era su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“以利”和路3:23的注释：路加记载的是马利亚的谱系，希里是她的父亲。'
 - type: accompanies
   person: juan-apostol
   caption: cuidada por
@@ -101,13 +118,30 @@ relations:
   reason: 'Jn 19:26, 27: Jesús la confía al discípulo que amaba, que la acoge en su casa; la nota del v. 27 dice que era Juan.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约19:26、27：耶稣把她托付给所爱的门徒，门徒把她接回家；第27节的注释说那门徒是约翰。'
+    caption: '受他照顾'
+    inverse_caption: '照顾她'
 links:
 - title: 'Perspicacia: «María»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mar%C3%ADa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“马利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%A9%AC%E5%88%A9%E4%BA%9A/'
 - title: Lucas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/1/
   type: bible
+  zh:
+    title: '路加福音 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/1/'
 perspicacia: 1200002918#1
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '马利亚'
+  disambiguation: '耶稣的母亲，约瑟的妻子，拿撒勒人。'
+  summary: '耶稣的母亲，大卫的后代，犹大支派的人。她住在拿撒勒，已经和约瑟订婚，这时加百列向她宣布了耶稣的降生。她是以利沙伯的亲戚，耶稣升天以后仍然是忠心的门徒。'
+  reason: '《洞悉圣经》“马利亚”（第1条：第4、6、7和18段）讲了她的谱系、宣布、和以利沙伯的亲属关系，以及她最后一次出现在徒1:14。'
+  checked_on: '2026-11-25'
+  status: pending

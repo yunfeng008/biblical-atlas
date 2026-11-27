@@ -9,6 +9,9 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1473 a.e.c. (tiempo narrativo: en las llanuras de Moab, tras vencer a Sehón y a Og)'
+  zh:
+    text: '约公元前1473年（叙事时间：在摩押平原，战胜西宏和噩之后）'
+    note: '界限：战胜噩，约公元前1473年（《洞悉圣经》“巴珊”第5段），和民数记在摩押平原结束，在1473年（研究3），在申1:3的演讲之前。'
   note: 'Límites: la victoria sobre Og, hacia 1473 a.e.c. (Perspicacia «Basán», párr. 5), y el final de Números en las llanuras
     de Moab, en 1473 (estudio 3), antes de los discursos de Dt 1:3.'
 narrative_order:
@@ -46,12 +49,27 @@ links:
 - title: Números 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/27/
   type: bible
+  zh:
+    title: '民数记 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/27/'
 - title: 'Perspicacia: «Josué»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Josu%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约书亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E4%B9%A6%E4%BA%9A/'
 history:
 - date: '2026-09-29'
   change: El resumen recoge también el ruego de Moisés de Dt 3:23-26, que cuenta el mismo aviso desde el lado de Moisés.
   source: deuteronomio-3
+  zh:
+    change: '摘要也收录了摩西在申3:23-26的恳求，那段经文从摩西的角度讲述了同样的吩咐。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西立约书亚为接替他的人'
+  summary: '摩西求过约旦河，但耶和华告诉他，他只能从高处望见那地，因为米利巴的事。摩西为百姓求一个牧人，在以利亚撒和会众面前，把手按在约书亚身上。'
+  reason: '民27:12-23；《洞悉圣经》“约书亚”第1条，和“以利亚撒”第1条。摩西只接到上去的通知。日期：战胜噩之后，约公元前1473年（《洞悉圣经》“巴珊”），在民数记于1473年写完之前（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

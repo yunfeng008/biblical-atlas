@@ -3,6 +3,8 @@ id: amasias-sacerdote-de-betel
 name: Amasías
 names:
 - name: Amasías
+  zh:
+    name: 亚玛谢
 perspicacia: 1200000224#3
 disambiguation: Sacerdote del becerro de Betel en días de Jeroboán II; no es Amasías, rey de Judá e hijo de Jehoás.
 distinct_from:
@@ -17,6 +19,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 829 y 804 a.e.c. (tiempo narrativo: mientras Amós profetizaba, con Jeroboán II en el trono)'
+  zh:
+    text: 约公元前829至804年间（叙事时间：阿摩司说预言、耶罗波安二世在位期间）
 summary: Sacerdote de Betel, centro del culto al becerro. Acusó a Amós de conspirar contra Jeroboán II y quiso echarlo a Judá.
   Amós le anunció que su familia caería y que él moriría en tierra impura.
 reason: Perspicacia «Amasías», núm. 3; Am 7:10-17. La fecha es la de su choque con Amós.
@@ -27,9 +31,15 @@ links:
 - title: 'Perspicacia: «Amasías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amas%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E8%B0%A2/
 - title: Amós 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/7/
   type: bible
+  zh:
+    title: 阿摩司书 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/7/
 relations:
 - type: lived_in
   place: betel
@@ -40,5 +50,15 @@ relations:
   reason: Am 7:10 lo presenta como sacerdote de Betel, y allí le prohíbe a Amós seguir profetizando (7:13).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 摩7:10说他是伯特利的祭司，他在那里禁止阿摩司继续说预言（7:13）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 耶罗波安二世时代伯特利牛犊的祭司；不是犹大王亚玛谢，约阿施的儿子。
+  name: 亚玛谢
+  reason: 《洞悉圣经》“亚玛谢”第3条；摩7:10-17。年代是他和阿摩司冲突的时间。
+  summary: 伯特利的祭司，那里是拜牛犊的中心。他指控阿摩司密谋反对耶罗波安二世，想把他赶回犹大。阿摩司预告他的家人要遭祸，他本人要死在不洁之地。
+  checked_on: '2026-11-27'
+  status: pending

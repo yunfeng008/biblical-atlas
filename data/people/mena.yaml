@@ -3,6 +3,8 @@ id: mena
 name: Mená
 names:
 - name: Mená
+  zh:
+    name: '米拿'
 perspicacia: '1200002980'
 summary: Antepasado lejano de Jesús por la línea de María, de poco después de la época de David. Lucas lo llama hijo de Matatá.
 reason: Perspicacia «Mená»; Lu 3:31.
@@ -13,9 +15,15 @@ links:
 - title: 'Perspicacia: «Mená»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Men%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“米拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%8B%BF/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: matata
@@ -26,5 +34,13 @@ relations:
   reason: 'Lu 3:31: Mená, hijo de Matatá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:31：米拿是玛达他的儿子。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '米拿'
+  summary: '耶稣的远祖，属马利亚一系，生活在大卫时代之后不久。路加称他为玛达他的儿子。'
+  reason: '《洞悉圣经》“米拿”；路3:31。'
+  checked_on: '2026-11-25'
+  status: pending

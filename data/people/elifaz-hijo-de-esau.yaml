@@ -3,6 +3,8 @@ id: elifaz-hijo-de-esau
 name: Elifaz
 names:
 - name: Elifaz
+  zh:
+    name: 以利法
 perspicacia: 1200001313#1
 disambiguation: Elifaz hijo de Esaú; no Elifaz el temanita, compañero de Job, que quizá descendía de él.
 summary: Primogénito de Esaú y Adá, nacido en Canaán. Fue padre de Temán, Omar, Zefó, Gatam y Quenaz, y de Amalec con su concubina
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Elifaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elifaz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利法”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%B3%95/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: esau
@@ -31,6 +39,8 @@ relations:
   reason: 'Gé 36:4, 10: hijo de Esaú.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:4、10：以扫的儿子。
 - type: kin
   person: ada-hija-de-elon
   word: mother
@@ -41,6 +51,8 @@ relations:
   reason: 'Gé 36:4, 10: hijo de Adá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:4、10：亚大的儿子。
 - type: kin
   person: timna-concubina-de-elifaz
   word: concubine
@@ -52,6 +64,8 @@ relations:
   reason: 'Gé 36:12: Timná era concubina de Elifaz.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:12：亭拿是以利法的妾。
 - type: born_in
   place: canaan
   inferred: false
@@ -60,7 +74,17 @@ relations:
   reason: 'Gé 36:5, 6: Esaú tuvo a sus hijos en Canaán antes de irse a Seír.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:5、6：以扫在去西珥之前在迦南生了儿子们。
 distinct_from:
 - elifaz-el-temanita
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 以扫的儿子以利法；不是约伯的朋友、提幔人以利法，他可能就是这个以利法的后代。
+  name: 以利法
+  reason: 《洞悉圣经》“以利法”第1条；创36:4、10-12、15、16。
+  summary: 以扫和亚大的长子，生在迦南。他是提幔、欧玛、洗弗、迦坦和基纳斯的父亲，又和妾亭拿生了亚玛力。他和儿子们都是以东的族长。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: ela-hijo-de-uzi
 name: Elá
 names:
 - name: Elá
+  zh:
+    name: 以拉
 perspicacia: 1200001273#5
 summary: Benjamita, hijo de Uzí y nieto de Micrí, que se estableció en Jerusalén después del destierro.
 reason: Perspicacia «Elah», núm. 5; 1Cr 9:3, 8.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Elah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%8B%89/
 relations:
 - type: kin
   person: uzi-hijo-de-micri
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 9:8: Elá, hijo de Uzí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:8：乌西的儿子以拉。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -32,6 +39,8 @@ relations:
   reason: '1Cr 9:3, 8, 9: de los benjamitas que vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:3、8、9：住在耶路撒冷的便雅悯人。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -42,3 +51,11 @@ distinct_from:
 - ela-hijo-de-caleb
 disambiguation: 'Elá, entrada núm. 5 de «Elah» en Perspicacia: benjamita hijo de Uzí. No el rey de Israel, el jeque de Edom,
   el padre de Hosea ni el de Simeí.'
+
+zh:
+  disambiguation: 《洞悉圣经》“以拉”第5条以拉：便雅悯人，乌西的儿子。不是以色列王、何细亚的父亲、以东的族长，也不是示每的父亲。
+  name: 以拉
+  reason: 《洞悉圣经》“以拉”第5条；代上9:3、8。
+  summary: 便雅悯人，乌西的儿子、米基利的孙子，流亡后定居耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

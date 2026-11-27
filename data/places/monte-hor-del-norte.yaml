@@ -4,6 +4,9 @@ name: Monte Hor
 names:
 - name: Monte Hor
   note: Se llama igual que el monte de la frontera de Edom donde murió Aarón (Perspicacia «Hor», núm. 2).
+  zh:
+    name: 何珥山
+    note: 跟以东边界上亚伦死的那座何珥山同名（《洞悉圣经》“何珥”第2条）。
 type: mountain
 lat: null
 lon: null
@@ -25,6 +28,10 @@ candidates:
   coord_source: openbible:a62fa2d
   coord_url: https://www.openbible.info/geo/ancient/a62fa2d/mount-hor-2
   note: Primer punto de la ficha «Mount Hor 2» de OpenBible, que es el del Hermón.
+  zh:
+    name: 黑门山
+    note: OpenBible 的“何珥山2”条目的第一个点，就是黑门山的点。
+    reason: 按《洞悉圣经》，有研究者认为就是黑门山。
 - name: Cordillera del Líbano o una de sus cumbres
   geometry:
     type: zone
@@ -40,6 +47,10 @@ candidates:
   coord_source: openbible:a730058
   coord_url: https://www.openbible.info/geo/ancient/a730058/lebanon
   note: 'Centro: punto de la ficha «Lebanon» de OpenBible. Radio nuestro.'
+  zh:
+    name: 黎巴嫩山岭或它的一座高峰
+    note: 中心：OpenBible 的“黎巴嫩”条目的点。半径是我们定的。
+    reason: 也有人认为它是整个黎巴嫩山岭或它最高的一座山峰（《洞悉圣经》）。
 summary: Monte del límite norte de la tierra de Canaán, entre el mar Grande y Lebó-Hamat. No se sabe cuál es; no es el monte
   Hor donde murió Aarón.
 reason: Perspicacia «Hor», núm. 2; Nú 34:7, 8.
@@ -53,8 +64,20 @@ links:
 - title: 'Perspicacia: «Hor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何珥山”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E7%8F%A5%E5%B1%B1/
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: 民数记 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 何珥山
+  reason: 《洞悉圣经》“何珥”第2条；民34:7、8。
+  summary: 迦南地北界的山，在大海和哈马口之间。不知道是哪一座；不是亚伦死的那座何珥山。
+  checked_on: '2026-11-25'
+  status: pending

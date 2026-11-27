@@ -3,8 +3,13 @@ id: hemam
 name: Hemam
 names:
 - name: Hemam
+  zh:
+    name: 希幔
 - name: Homam
   note: Forma de 1 Cr 1:39 en el texto masorético; la Septuaginta dice Hemam (Perspicacia «Hemam»).
+  zh:
+    name: 荷幔
+    note: 代上1:39马索拉文本的形式；七十士译本作希幔（《洞悉圣经》“希幔”）。
 perspicacia: '1200001981'
 summary: Descendiente de Seír el horeo por su padre Lotán. En otra lista su nombre aparece como Homam.
 reason: Perspicacia «Hemam»; Gé 36:22.
@@ -16,9 +21,15 @@ links:
 - title: 'Perspicacia: «Hemam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hemam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希幔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%B9%94/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: lotan
@@ -31,5 +42,14 @@ relations:
   reason: 'Gé 36:22: hijo de Lotán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:22：他是罗坍的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 希幔
+  reason: 《洞悉圣经》“希幔”；创36:22。
+  summary: 西珥的何利人后裔，是他父亲罗坍所生。在另一份名单里，他的名字写作荷幔。
+  checked_on: '2026-11-27'
+  status: pending

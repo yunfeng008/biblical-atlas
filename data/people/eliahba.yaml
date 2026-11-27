@@ -3,6 +3,8 @@ id: eliahba
 name: Eliahbá
 names:
 - name: Eliahbá
+  zh:
+    name: 以利亚巴
 perspicacia: '1200001294'
 summary: Saalbonita, uno de los treinta guerreros de David; quizá era de Saalbim.
 reason: Perspicacia «Eliahbá» y «Saalbonita»; 2Sa 23:32.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Eliahbá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliahb%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利雅哈巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E9%9B%85%E5%93%88%E5%B7%B4/
 relations:
 - type: tie
   person: david
@@ -26,5 +31,14 @@ relations:
   reason: '2Sa 23:32: uno de los treinta guerreros de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:32：他是大卫三十名勇士之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以利亚巴
+  reason: 《洞悉圣经》“以利亚巴”和“沙本尼人”；撒下23:32。
+  summary: 沙本尼人，是大卫三十名勇士之一；可能来自沙宾。
+  checked_on: '2026-11-27'
+  status: pending

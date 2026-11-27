@@ -33,14 +33,31 @@ links:
 - title: 2 Corintios 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-corintios/12/
   type: bible
+  zh:
+    title: '哥林多后书 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%90%8E%E4%B9%A6/12/'
 - title: 'Perspicacia: «Pablo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pablo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“保罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%9D%E7%BD%97/'
 search: Pablo visión tercer cielo paraíso
 history:
 - date: '2026-09-29'
   change: 'orden 12002 la ponía tras sucesos de 55, aunque es de hacia 41 (Perspicacia «Pablo», párr. 9): la serie sigue el
     orden en que pasaron. Pasa a 1000, antes que todos.'
   source: it-pablo
+  zh:
+    change: '编号12002把它排在55年的事件之后，但它是约41年的事（《洞悉圣经》“保罗”第9段）：系列按事情发生的顺序排列。改为1000，排在所有事件之前。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗在异象中被提到第三层天'
+  summary: '写这封信十四年前，保罗有了一个异象，真实得让他不知道自己是在身内还是身外。他听见了不许重复的话。'
+  reason: '《洞悉圣经》“保罗”第9段把它定在约41年，大概在保罗被派到大数和去安提阿之间，没有说在哪里。大数只是那几年的停留地。林后12:2的注释认定那个人就是保罗。'
+  search: '保罗 异象 第三层天 乐园'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '第三层天和乐园不是地图上的地点：学习注释把它们理解为弥赛亚王国，以及一个可以是地上的、属灵的或天上的乐园。'

@@ -3,6 +3,8 @@ id: hira
 name: Hirá
 names:
 - name: Hirá
+  zh:
+    name: 希拉
 perspicacia: '1200002034'
 summary: Hombre de Adulam, amigo de Judá. Judá acampó cerca de él, y más tarde lo mandó con un cabrito a recuperar la prenda
   que había dejado a la supuesta prostituta.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Hirá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hir%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希拉赫”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E6%8B%89%E8%B5%AB/
 relations:
 - type: lived_in
   place: adulam
@@ -25,6 +30,8 @@ relations:
   reason: 'Gé 38:1, 12: el texto lo llama adulamita, natural de Adulam.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创38:1、12：经文称他为亚杜兰人，是亚杜兰本地人。
 - type: tie
   person: juda-hijo-de-jacob
   word: friend
@@ -34,5 +41,14 @@ relations:
   reason: 'Gé 38:12, 20: el texto lo llama amigo de Judá, y va con él a Timná.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创38:12、20：经文称他为犹大的朋友，他和犹大一起去亭拿。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 希拉
+  reason: 《洞悉圣经》“希拉”和“亚杜兰”第2段；创38:1、12、20-23。
+  summary: 亚杜兰人，犹大的朋友。犹大在他附近安营，后来派他带着一只山羊羔，去取回留在那自称妓女的女子那里的抵押物。
+  checked_on: '2026-11-27'
+  status: pending

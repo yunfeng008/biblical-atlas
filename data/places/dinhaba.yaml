@@ -3,6 +3,8 @@ id: dinhaba
 name: Dinhabá
 names:
 - name: Dinhabá
+  zh:
+    name: 亭哈巴
 type: city
 lat: 31.798459
 lon: 35.722377
@@ -21,8 +23,22 @@ links:
 - title: 'Perspicacia: «Dinhabá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dinhab%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亭哈巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%AD%E5%93%88%E5%B7%B4/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亭哈巴
+  summary: 比拉的城，比拉是提到的第一位以东王。
+  reason: 《洞悉圣经》“亭哈巴”：它的位置不确定；创36:32。OpenBible：只取这个点。
+  coord_note: 《洞悉圣经》没有给它定位；这个点是 OpenBible 的，可能不对。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: jehoiaquim
 name: Jehoiaquim
 names:
 - name: Jehoiaquim
+  zh:
+    name: 约雅敬
 - name: Eliaquim
   note: Su nombre antes de que Nekó lo cambiara (2Re 23:34).
+  zh:
+    name: 以利亚敬
+    note: 尼哥给他改名之前的名字（王下23:34）。
 date:
   from: -627
   to: -617
@@ -13,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: 628-618 a.e.c.
+  zh:
+    text: 公元前628–618年
 summary: Hijo de Josías, puesto en el trono por Nekó. Gobernó con injusticia, mató al profeta Uriya y quemó el rollo de Jeremías.
   Fue vasallo de Babilonia, se rebeló y al parecer murió durante el sitio.
 reason: Perspicacia «Jehoiaquim», párr. 1-6; 2Re 23:34-24:6, Jer 26:20-23 y 36:21-26.
@@ -39,9 +46,15 @@ links:
 - title: 'Perspicacia: «Jehoiaquim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehoiaquim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约雅敬”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E9%9B%85%E6%95%AC/
 - title: 2 Reyes 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/23/
   type: bible
+  zh:
+    title: 列王纪下 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/23/
 relations:
 - type: kin
   person: josias
@@ -63,6 +76,8 @@ relations:
   reason: Hijo de Josías y Zebidá (2Re 23:34, 36).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 约西亚和西比大的儿子（王下23:34、36）。
 - type: succeeds
   person: jehoacaz-de-juda
   inferred: false
@@ -75,6 +90,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 约阿施的兄弟约哈斯只作了三个月的王，尼哥把他抓走以后，约雅敬作了犹大王（王下23:31-34）。第34节说尼哥立他作王，代替他父亲约西亚。
 - type: kin
   person: zebida
   word: mother
@@ -85,6 +102,8 @@ relations:
   reason: '2Re 23:36: su madre se llamaba Zebidá.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下23:36：他母亲名叫西比大。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -94,6 +113,8 @@ relations:
   reason: '2Re 23:36: reinó once años en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下23:36：他在耶路撒冷作王十一年。
 - type: tie
   person: neko
   word: master
@@ -105,6 +126,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 628-625 a.e.c.
+    zh:
+      text: 公元前628–625年
   inferred: true
   sources:
   - 2-reyes-23
@@ -115,6 +138,8 @@ relations:
     «Jehoiaquim» dice que lo fue hasta Carquemis (625).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 尼哥立他作王，向他征收贡物（王下23:34、35）。《洞悉圣经》“尼哥”说尼哥让他作臣属；“约雅敬”说他臣属到迦基米施之战（公元前625年）。
 - type: tie
   person: nabucodonosor-ii
   word: master
@@ -126,6 +151,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 620-618 a.e.c.
+    zh:
+      text: 公元前620–618年
   inferred: false
   sources:
   - 2-reyes-24
@@ -137,6 +164,8 @@ relations:
     párr. 2, fecha la rebelión en 618.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 王下24:1：他作了尼布甲尼撒的臣仆三年，后来反叛。研究3把臣属的年份定在公元前620年；《洞悉圣经》“约雅斤”第2段把反叛定在公元前618年。
 - type: kin
   person: nehusta
   word: wife
@@ -147,6 +176,8 @@ relations:
   reason: Madre de Joaquín, hijo de Jehoiaquim (2Re 24:6, 8). Perspicacia «Nehustá» la llama esposa del rey.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 约雅斤的母亲（王下24:6、8），约雅敬的儿子。《洞悉圣经》“尼护施她”称她为王的妻子。
 - type: kin
   person: sedequias
   word: half_brother
@@ -158,6 +189,8 @@ relations:
     medio hermanos.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 他们都是约西亚的儿子，母亲不同，是西比大和哈慕她（王下23:36；24:18）。《洞悉圣经》“西底家”第4条称他们为同父异母的兄弟。
 - type: died_in
   place: jerusalen
   inferred: true
@@ -169,6 +202,8 @@ relations:
     que tirarían su cadáver fuera de las puertas de Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约雅敬”第6段和《耶和华的话语借耶利米传给我们》第2章：看来他死于围城期间。耶22:19预言要把他的尸体扔到耶路撒冷城门外。
 - type: tie
   person: nabucodonosor-ii
   word: enemy
@@ -180,6 +215,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 618 a.e.c.
+    zh:
+      text: 公元前618年
   inferred: false
   sources:
   - 2-cronicas-36
@@ -190,6 +227,8 @@ relations:
     tras su rebelión, y «Joaquín», párr. 2, la fecha en 618.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下36:6：尼布甲尼撒上来攻打他，给他戴上铜链，要把他带走。《洞悉圣经》“尼布甲尼撒”把围城放在他反叛之后，“约雅斤”第2段把这事定在公元前618年。
 disambiguation: Rey de Judá, hijo de Josías, que antes se llamaba Eliaquim. No es Eliaquim hijo de Abiud ni Eliaquim hijo
   de Meleá, antepasados de Jesús.
 perspicacia: '1200002377'
@@ -197,9 +236,13 @@ history:
 - date: '2026-10-12'
   change: El resumen no decía que quemó el rollo que le leyó Jehudí (Jer 36:21-26; Perspicacia «Jehoiaquim», párr. 4).
   source: jeremias-36
+  zh:
+    change: 摘要原来没有提到他烧了犹底给他读的书卷（耶36:21-26；《洞悉圣经》“约雅敬”第4段）。
 - date: '2026-10-12'
   change: La razón cita ya el pasaje de la quema del rollo, que el resumen recoge ahora.
   source: jeremias-36
+  zh:
+    change: 理由现在引用了烧书卷的那段经文，摘要也收录了这件事。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -207,3 +250,11 @@ distinct_from:
 - eliaquim-hijo-de-hilquias
 - eliaquim-hijo-de-melea
 - eliaquim-trompetista-de-la-inauguracion
+
+zh:
+  name: 约雅敬
+  disambiguation: 犹大王约雅敬，约西亚的儿子，原名以利亚敬。不是亚比玉的儿子以利亚敬，也不是米利亚的儿子以利亚敬，他们都是耶稣的先祖。
+  summary: 约西亚的儿子，尼哥立他作王。他行事不公，杀了先知乌利亚，烧了耶利米的书卷。他先是巴比伦的臣属，后来反叛，看来死于围城期间。
+  reason: 《洞悉圣经》“约雅敬”第1至6段；王下23:34–24:6，耶26:20-23和36:21-26。
+  checked_on: '2026-11-27'
+  status: pending

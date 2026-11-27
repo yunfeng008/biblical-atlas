@@ -3,8 +3,13 @@ id: soco-cerca-de-arubot
 name: Socó
 names:
 - name: Socó
+  zh:
+    name: '梭哥'
 - name: Socoh
   note: Otra forma que da la nota de 1Re 4:10.
+  zh:
+    name: '梭哥'
+    note: '王上4:10注释给的另一种写法。'
 type: city
 lat: 32.3421
 lon: 35.03202
@@ -23,5 +28,15 @@ links:
 - title: 'Perspicacia: «Socó, Socoh»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Soc%C3%B3-Socoh/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“梭哥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A2%AD%E5%93%A5/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '梭哥'
+  summary: '所罗门的一位督办便哈南的儿子管辖的地区的地方，在亚鲁拔和希弗地附近。有人提议是舒韦凯特拉司废墟，在撒玛利亚西北偏西约15公里。'
+  reason: '《洞悉圣经》“梭哥”第3条；王上4:10及其注释。OpenBible：只取这个点。'
+  coord_note: '舒韦凯特拉司废墟的点，是《洞悉圣经》收录的提议地点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 e.c., tras la Pascua
+  zh:
+    text: '公元31年，逾越节之后'
 narrative_order:
   series: a7
   order: 39
@@ -34,5 +36,14 @@ history:
   change: La TNM escribe Belcebú, no Beelzebub, y Mt 12:24 pone la acusación en boca de los fariseos; Mr 3:22 la da a los
     escribas.
   source: mateo-12
+  zh:
+    change: '新世界译本写的是“别西卜”，不是“Beelzebub”；太12:24说这话的是法利赛人，可3:22说是文士。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '赶鬼，讲到不得赦免的罪'
+  summary: '耶稣使一个又瞎又哑的被鬼附的人得了自由。法利赛人和从耶路撒冷来的文士说他是靠别西卜赶鬼；他警告说，亵渎圣灵的罪不得赦免。'
+  reason: '附录A7-C第20行：加利利。《耶稣》一书（第41章）说那些文士是从耶路撒冷来的。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: amasa-hijo-de-itra
 name: Amasá
 names:
 - name: Amasá
+  zh:
+    name: 亚玛撒
 perspicacia: 1200000220#1
 disambiguation: Amasá hijo de Itrá y de Abigaíl, jefe del ejército de Absalón; no Amasá hijo de Hadlai, el efraimita de 2
   Crónicas 28.
@@ -20,12 +22,21 @@ links:
 - title: 'Perspicacia: «Amasá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amas%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E6%92%92/
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记下 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/17/
 - title: 2 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/19/
   type: bible
+  zh:
+    title: 撒母耳记下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/19/
 relations:
 - type: kin
   person: itra
@@ -39,6 +50,8 @@ relations:
   reason: 2Sa 17:25 lo hace hijo de Itrá el israelita.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下17:25说他是以色列人以特拉的儿子。
 - type: kin
   person: abigail-hija-de-nahas
   word: mother
@@ -50,6 +63,8 @@ relations:
   reason: '2Sa 17:25: su padre tuvo relaciones con Abigaíl hija de Nahás; Perspicacia «Abigail», núm. 2, la da por su madre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下17:25：他的父亲和拿哈施的女儿亚比该有了他；《洞悉圣经》“亚比该”第2条认为亚比该是他的母亲。
 - type: kin
   person: joab-hijo-de-zeruya
   word: cousin
@@ -61,6 +76,8 @@ relations:
   reason: '2Sa 17:25: su madre era hermana de Zeruyá, la madre de Joab. Perspicacia «Amasá», núm. 1, los llama primos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下17:25：他母亲是洗鲁雅的姐妹，洗鲁雅是约押的母亲。《洞悉圣经》“亚玛撒”第1条称他们为表兄弟。
 - type: kin
   person: david
   word: uncle
@@ -74,6 +91,8 @@ relations:
   reason: 2Sa 17:25 da a Abigaíl por su madre y 1Cr 2:16, 17 la hace hermana de David; Perspicacia duda si era media hermana.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下17:25说亚比该是他的母亲，代上2:16、17说亚比该是大卫的姐妹；《洞悉圣经》不确定她是不是同父异母的姐妹。
 - type: died_in
   place: gabaon
   sources:
@@ -83,6 +102,8 @@ relations:
   inferred: false
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下20:8-10：约押在基遍的大石头旁杀了他。
 - type: tie
   person: absalon
   word: master
@@ -93,6 +114,8 @@ relations:
   reason: '2Sa 17:25: Absalón pone a Amasá al frente del ejército en lugar de Joab.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下17:25：押沙龙立亚玛撒为元帅，代替约押。
 - type: tie
   person: david
   word: master
@@ -105,7 +128,17 @@ relations:
   reason: '2Sa 19:13: David le promete el mando del ejército en lugar de Joab; 20:4, 5: le manda convocar a Judá.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 撒下19:13：大卫答应让他代替约押统领军队；20:4、5：大卫派他召集犹大人。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - amasa-hijo-de-hadlai
+
+zh:
+  disambiguation: 以特拉的儿子亚玛撒，押沙龙军队的元帅；不是哈第莱的儿子亚玛撒，代下28的以法莲人。
+  name: 亚玛撒
+  reason: 《洞悉圣经》“亚玛撒”第1条；撒下17:25；代上2:16、17。
+  summary: 大卫的外甥，押沙龙和约押的表兄弟。押沙龙让他代替约押统领军队；反叛失败后，大卫答应给他这个职位，但约押背信杀了他。
+  checked_on: '2026-11-27'
+  status: pending

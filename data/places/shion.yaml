@@ -3,8 +3,13 @@ id: shion
 name: Shion
 names:
 - name: Shion
+  zh:
+    name: '伸'
 - name: Shión
   note: Grafía de Perspicacia.
+  zh:
+    name: '伸'
+    note: '《洞悉圣经》的拼写。'
 type: city
 lat: 32.712202
 lon: 35.344494
@@ -23,8 +28,21 @@ links:
 - title: 'Perspicacia: «Shión»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Shi%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“示安（城）”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%AE%89%E5%9F%8E/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伸'
+  summary: '以萨迦的一座城。拿撒勒稍东的阿云沙因也许保留了它的名字，人们有所保留地认为它就是这城。'
+  reason: '《洞悉圣经》“示按”；书19:19。OpenBible：仅取该点。'
+  coord_note: '阿云沙因的点，OpenBible的第二个认定，也就是《洞悉圣经》给出的那个。'
+  checked_on: '2026-11-27'
+  status: pending

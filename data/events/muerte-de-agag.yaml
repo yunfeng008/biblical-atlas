@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: en el reinado de Saúl, antes de la unción de David)'
+  zh:
+    text: '公元前1117年至公元前1078年之间（叙事时间：扫罗统治期间，大卫受膏之前）'
 narrative_order:
   series: 1-samuel
   order: 15032
@@ -36,8 +38,21 @@ links:
 - title: 'Perspicacia: «Agag»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Agag/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚甲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%94%B2/'
 - title: 1 Samuel 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/15/
   type: bible
+  zh:
+    title: '撒母耳记上 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/15/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚甲死在撒母耳手里，在吉甲'
+  summary: '撒母耳叫人把亚甲带来，亚甲以为自己已经脱离危险。撒母耳告诉他，他的母亲要丧失儿子，正如他的刀使别的妇女丧失儿子，就在耶和华面前，在吉甲把他切成碎块。'
+  reason: '《洞悉圣经》“亚甲”第2条，和“撒母耳”：撒母耳执行了扫罗没有执行的命令。日期：扫罗统治时期为公元前1117年至1078年，根据《洞悉圣经》“亚甲”第1条；从他在1117年受膏开始（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: juda-hijo-de-jacob
 name: Judá
 names:
 - name: Judá
+  zh:
+    name: 犹大
 disambiguation: Judá hijo de Jacob; no la tribu, el reino ni los levitas de ese nombre.
 summary: Cuarto hijo de Jacob y Lea. Propuso vender a José en vez de matarlo; años después se ofreció como esclavo en lugar
   de Benjamín. De él viene la tribu real de Israel.
@@ -28,9 +30,15 @@ links:
 - title: 'Perspicacia: «Judá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jud%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“犹大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A4%A7/
 - title: Génesis 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/29/
   type: bible
+  zh:
+    title: 创世记 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/29/
 relations:
 - type: kin
   person: jacob
@@ -48,6 +56,8 @@ relations:
   reason: 'Perspicacia «Judá», párr. 2: cuarto hijo de Jacob y su esposa Lea (Gé 29:35).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“犹大”第2段：雅各和妻子利亚的第四个儿子（创29:35）。
 - type: kin
   person: lea
   word: mother
@@ -60,6 +70,8 @@ relations:
   reason: 'Perspicacia «Judá», párr. 2: cuarto hijo de Jacob y su esposa Lea (Gé 29:35).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“犹大”第2段：雅各和妻子利亚的第四个儿子（创29:35）。
 - type: born_in
   place: haran
   inferred: true
@@ -72,6 +84,8 @@ relations:
     nació.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“犹大”第2段：他大约九岁之前住在哈兰（巴旦·亚兰），和雅各一家一起离开；他在那里出生。
 - type: kin
   person: sua-suegro-de-juda
   word: father_in_law
@@ -83,6 +97,8 @@ relations:
   reason: 'Gé 38:2: Judá se casa con la hija de Súa, un cananeo.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创38:2：犹大娶了迦南人书亚的女儿。
 - type: lived_in
   place: adulam
   inferred: true
@@ -93,6 +109,8 @@ relations:
   reason: 'Gé 38:1: pone su tienda junto a Hirá, el adulamita; Perspicacia «Judá» dice que se estableció cerca de él.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创38:1：他在亚杜兰人希拉旁边支搭帐篷；《洞悉圣经》“犹大”说他在他附近定居。
 - type: lived_in
   place: egipto
   inferred: false
@@ -101,6 +119,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: entra en Egipto con la casa de Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他和雅各一家一起进埃及。
 - type: lived_in
   place: gosen
   inferred: false
@@ -111,6 +131,8 @@ relations:
     con su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创47:4-6、11：法老让约瑟的兄弟住在歌珊（兰塞地），约瑟把他们和父亲安置在那里。
 - type: died_in
   place: egipto
   inferred: false
@@ -119,6 +141,8 @@ relations:
   reason: 'Éx 1:1, 6: llegó a Egipto con Jacob y allí murió, como sus hermanos y toda aquella generación.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出1:1、6：他和雅各一起到了埃及，死在那里，和他的兄弟们和那一代人一样。
 perspicacia: 1200002538#1
 checked_on: '2026-10-14'
 status: verified
@@ -129,3 +153,11 @@ distinct_from:
 - juda-de-la-procesion-del-muro
 - juda-levita-de-zorobabel
 - juda-musico-de-la-procesion
+
+zh:
+  name: 犹大
+  disambiguation: 雅各的儿子犹大；不是支派、王国，也不是同名的利未人。
+  summary: 雅各和利亚的第四个儿子。他提议把约瑟卖掉，不要杀他；多年后，他愿意代替便雅悯作奴隶。以色列王室的支派从他而来。
+  reason: 《洞悉圣经》“犹大”第1条，第2、4和10段，和“利亚”第5段；创29:35、37:26、27和44:18-34。
+  checked_on: '2026-11-27'
+  status: pending

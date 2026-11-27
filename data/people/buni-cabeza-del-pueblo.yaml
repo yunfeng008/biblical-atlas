@@ -3,6 +3,8 @@ id: buni-cabeza-del-pueblo
 name: Buní
 names:
 - name: Buní
+  zh:
+    name: 布尼
 perspicacia: 1200000840#3
 summary: Uno de los jefes del pueblo; él o un descendiente suyo selló la promesa de fidelidad que se hizo bajo Nehemías en
   455 a.e.c.
@@ -14,9 +16,20 @@ links:
 - title: 'Perspicacia: «Buní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bun%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“布尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%83%E5%B0%BC/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - buni-levita-de-la-confesion
 - buni-padre-de-hasabias
 disambiguation: Buní, cabeza del pueblo en la lista de Ne 10:15 (Perspicacia «Buní», núm. 3).
+
+zh:
+  disambiguation: 尼10:15名单中的百姓首领布尼（《洞悉圣经》“布尼”第3条）。
+  name: 布尼
+  reason: 《洞悉圣经》“布尼”第3条；尼10:15。
+  summary: 百姓的首领之一；他或他的一个后代签了尼希米手下公元前455年立的忠诚之约。
+  checked_on: '2026-11-27'
+  status: pending

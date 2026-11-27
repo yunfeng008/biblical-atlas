@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+  zh:
+    text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死前）'
 companions: []
 summary: Sobornado por Acaz, el rey de Asiria toma Damasco y conquista el norte de Israel, con Galaad y Galilea, y destierra
   a su gente.
@@ -41,6 +43,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死前）'
   note: 'Destierra a su gente a Quir, cuyo sitio no se conoce. La visita de Acaz (2Re 16:10) la cuenta su propio suceso, acaz-va-a-damasco-a-ver-a-tiglat-pileser.'
   reason: '2Re 16:9: sube a Damasco, la toma y mata a Rezín. Perspicacia «Damasco»: atacó en cuanto recibió el soborno. Suceso tiglat-pileser-toma-damasco. 2Cr 28:20 dice que atacó a Acaz, sin lugar.'
   sources:
@@ -52,6 +56,9 @@ stops:
   - it-acaz
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他把那地的人掳到基尔，基尔的位置无人知道。亚哈斯的访问（王下16:10）由它自己的事件记述，“亚哈斯去大马士革见提革拉·毗列色”。'
+    reason: '王下16:9：他上去攻取大马士革，杀了利汛。《洞悉圣经》“大马士革”条：他一收到贿赂就进攻。“提革拉·毗列色攻取大马士革”事件。代下28:20说他攻打亚哈斯，没有说地点。'
 - order: 2
   place: ijon
   reference: 2Re 15:29
@@ -63,6 +70,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死前）'
   note: 'Perspicacia «Tiglat-piléser III» cuenta el norte antes que Damasco; «Péqah» cuenta antes Damasco y dice que el norte parece de esa misma campaña. Ninguna da orden de marcha; seguimos el de nuestros sucesos.'
   reason: '2Re 15:29 da siete lugares sin orden de marcha; seguimos el del texto. Suceso tiglat-pileser-deporta-al-norte-de-israel.'
   sources:
@@ -72,6 +81,9 @@ stops:
   - it-peqah
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '《洞悉圣经》“提革拉·毗列色三世”条先讲北方，后讲大马士革；“比加”条先讲大马士革，说北方似乎是同一次战役。没有哪一条给出进军次序；我们按自己事件的次序。'
+    reason: '王下15:29列出七个地方，没有进军次序；我们按经文的次序。“提革拉·毗列色掳走以色列北部的人”事件。'
 - order: 3
   place: abel-de-bet-maaca
   reference: 2Re 15:29
@@ -83,6 +95,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死前）'
   note: null
   reason: '2Re 15:29, segundo lugar de la lista, sin orden de marcha. Mismo suceso.'
   sources:
@@ -91,6 +105,8 @@ stops:
   - it-abel-bet-maaca
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    reason: '王下15:29，清单上的第二个地方，没有进军次序。同一事件。'
 - order: 4
   place: janoah-del-norte
   reference: 2Re 15:29
@@ -102,6 +118,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死前）'
   note: 'Perspicacia da su sitio por incierto; el punto es el que prefiere la mayoría.'
   reason: '2Re 15:29, tercer lugar de la lista, sin orden de marcha. Mismo suceso.'
   sources:
@@ -110,6 +128,9 @@ stops:
   - it-janoah
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '《洞悉圣经》说它的位置不确定；这个点是大多数人赞成的。'
+    reason: '王下15:29，清单上的第三个地方，没有进军次序。同一事件。'
 - order: 5
   place: quedes-de-neftali
   reference: 2Re 15:29
@@ -121,6 +142,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死前）'
   note: null
   reason: '2Re 15:29, cuarto lugar de la lista, sin orden de marcha. Mismo suceso.'
   sources:
@@ -129,6 +152,8 @@ stops:
   - it-quedes
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    reason: '王下15:29，清单上的第四个地方，没有进军次序。同一事件。'
 - order: 6
   place: hazor
   reference: 2Re 15:29
@@ -140,6 +165,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死前）'
   note: null
   reason: '2Re 15:29, quinto lugar de la lista, sin orden de marcha. Mismo suceso.'
   sources:
@@ -148,6 +175,8 @@ stops:
   - it-hazor
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    reason: '王下15:29，清单上的第五个地方，没有进军次序。同一事件。'
 - order: 7
   place: galaad
   reference: 2Re 15:29
@@ -159,6 +188,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死前）'
   note: 'Al este del Jordán. 1Cr 5:26 nombra a los desterrados de Rubén, Gad y media Manasés; su camino es otro viaje.'
   reason: '2Re 15:29, sexto lugar de la lista, sin orden de marcha. Perspicacia «Galaad» dice que se llevó al exilio a su gente. Mismo suceso.'
   sources:
@@ -168,6 +199,9 @@ stops:
   - 1-cronicas-5
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '在约旦河东。代上5:26提到吕便、迦得和半个玛拿西支派被掳走；他们的路线是另一趟旅程。'
+    reason: '王下15:29，清单上的第六个地方，没有进军次序。《洞悉圣经》“基列”条说他把那地的人掳走了。同一事件。'
 - order: 8
   place: galilea
   reference: 2Re 15:29
@@ -179,6 +213,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+    zh:
+      text: '公元前762年到约758年之间（叙事时间：亚哈斯贿赂之后、比加死前）'
   note: 'El texto la llama toda la tierra de Neftalí. Aquí acaba el viaje: ninguna fuente cuenta su vuelta.'
   reason: '2Re 15:29, último lugar de la lista, sin orden de marcha. Mismo suceso.'
   sources:
@@ -186,4 +222,13 @@ stops:
   - it-tiglat-pileser
   - it-galilea
   checked_on: '2026-10-02'
+  status: pending
+  zh:
+    note: '经文称之为整个拿弗他利地。旅程到这里结束：没有任何资料记述他回去。'
+    reason: '王下15:29，清单上的最后一个地方，没有进军次序。同一事件。'
+zh:
+  name: '提革拉·毗列色三世攻打大马士革和以色列的战役'
+  summary: '亚哈斯贿赂后，亚述王攻取大马士革，征服以色列北部，包括基列和加利利，把那地的人掳走。'
+  reason: '王下16:9和15:29；《洞悉圣经》“提革拉·毗列色三世”、“比加”和“大马士革”条。次序和日期按锚定事件。米拿现的贡物（王下15:19）是另一个条目，只在一个地方，由它的事件定位。'
+  checked_on: '2026-11-25'
   status: pending

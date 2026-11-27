@@ -3,6 +3,8 @@ id: eliel-el-gadita
 name: Eliel
 names:
 - name: Eliel
+  zh:
+    name: 以利业
 perspicacia: 1200001302#7
 disambiguation: Eliel el gadita, séptimo de los once (1Cr 12:11); no los dos Eliel de la lista de los valientes ni los levitas.
 distinct_from:
@@ -24,6 +26,9 @@ links:
 - title: 'Perspicacia: «Eliel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%B8%9A/
 relations:
 - type: tie
   person: david
@@ -34,5 +39,15 @@ relations:
   reason: '1Cr 12:8, 11, 14: gadita que se pasó a David y llegó a ser jefe de su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:8、11、14：迦得人以利业归顺大卫，后来做了他军队里的首领。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 迦得人以利业，十一位勇士中的第七位（代上12:11）；不是勇士名单上的另外两位以利业，也不是利未人。
+  name: 以利业
+  reason: 《洞悉圣经》“以利业”第7条；代上12:8-15。
+  summary: 迦得人，是渡过涨水的约旦河、在旷野归顺大卫的十一位迦得勇士中的第七位，那时扫罗正在追赶大卫。
+  checked_on: '2026-11-27'
+  status: pending

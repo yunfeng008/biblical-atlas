@@ -3,6 +3,8 @@ id: tahat
 name: Táhat
 names:
 - name: Táhat
+  zh:
+    name: '他哈'
 type: region
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: punto medio de las tres flechas con que el mapa B3 señala ese tramo, calculado ajustando la imagen a dieciséis
     lugares con punto de OpenBible. Radio nuestro.'
+  zh:
+    name: '按B3地图，在从利撒到加低斯的路上'
+    reason: 'B3地图用问号把九个营地归在一起，从基希拉他到摩西罗，在从利撒到加低斯的路上。'
+    note: '中心：B3地图标这段路的三个箭头的中点，把图像对照十六个有 OpenBible 点的地方校准后算出。半径是我们定的。'
 summary: Campamento de Israel en el desierto, entre Maquelot y Taré. No se sabe dónde estaba. Las otras entradas de Perspicacia
   con este nombre son personas.
 reason: Perspicacia «Táhat», núm. 4; Nú 33:26, 27.
@@ -36,8 +42,20 @@ links:
 - title: 'Perspicacia: «Táhat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/T%C3%A1hat/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“他哈”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E5%93%88/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '他哈'
+  summary: '以色列人在旷野的营地，在玛吉罗和他拉之间。不知道它在哪里。《洞悉圣经》里同名的其他条目都是人名。'
+  reason: '《洞悉圣经》“他哈”第4条；民33:26、27。'
+  checked_on: '2026-11-25'
+  status: pending

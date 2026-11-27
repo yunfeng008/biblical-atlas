@@ -3,6 +3,8 @@ id: julio
 name: Julio
 names:
 - name: Julio
+  zh:
+    name: '犹流'
 date:
   from: 58
   to: 59
@@ -22,15 +24,29 @@ links:
 - title: 'Perspicacia: «Julio»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Julio/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹流”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E6%B5%81/'
 - title: Hechos 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/27/
   type: bible
+  zh:
+    title: '使徒行传 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/27/'
 perspicacia: '1200002553'
 history:
 - date: '2026-09-29'
   change: «Banda de Augusto» pasa a «regimiento de Augusto», la forma de la TNM actual en Hch 27:1; Perspicacia «Julio» aún
     usa la antigua.
+  zh:
+    change: '“奥古斯都营”改为“奥古斯都团”，这是现行《新世界译本》徒27:1的说法；《洞悉圣经》“犹流”仍用旧说法。'
   source: hch-27
 checked_on: '2026-09-29'
 status: verified
 relations: []
+zh:
+  name: '犹流'
+  summary: '奥古斯都团的罗马军官，负责押送保罗去罗马。他善待保罗，在海难中阻止士兵杀死囚犯。'
+  reason: '《洞悉圣经》“犹流”；徒27:1-44。这次航行约在58年出发，约在59年到达罗马（研究3，第27段）。'
+  checked_on: '2026-11-25'
+  status: pending

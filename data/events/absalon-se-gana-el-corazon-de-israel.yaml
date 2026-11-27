@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：押沙龙的叛乱，在大卫于耶路撒冷统治期间）'
 narrative_order:
   series: 2-samuel
   order: 15001
@@ -34,8 +36,21 @@ links:
 - title: 'Perspicacia: «Absalón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Absal%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“押沙龙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E6%B2%99%E9%BE%99/'
 - title: 2 Samuel 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/15/
   type: bible
+  zh:
+    title: '撒母耳记下 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/15/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '押沙龙赢得以色列人的心'
+  summary: '押沙龙备了战车、马匹和五十个奔跑的人，清早站在城门口的路旁，接见来找王打官司的人，判他们有理，亲吻他们。这样就偷走了以色列人的忠心。'
+  reason: '撒下15:1–6：城门就是王所在的耶路撒冷的城门；《洞悉圣经》“押沙龙”。日期：在与大卫立约之后（约公元前1070年），撒母耳记下写成之前（约公元前1040年，书卷表）；图版B7。'
+  checked_on: '2026-11-25'
+  status: 'pending'

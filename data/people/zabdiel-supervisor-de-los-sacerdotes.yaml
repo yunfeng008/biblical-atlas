@@ -3,6 +3,8 @@ id: zabdiel-supervisor-de-los-sacerdotes
 name: Zabdiel
 names:
 - name: Zabdiel
+  zh:
+    name: 撒巴第业
 perspicacia: 1200004647#2
 summary: Sacerdote destacado, de una familia importante, que estaba al frente de 128 sacerdotes valientes en Jerusalén después
   del destierro.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Zabdiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zabdiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒巴第业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E5%B7%B4%E7%AC%AC%E4%B8%9A/
 relations:
 - type: lived_in
   place: jerusalen
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 11:10, 14: supervisor de sacerdotes que vivían en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:10、14：他监督住在耶路撒冷的祭司。
 - type: holds_office
   office: priest
   inferred: false
@@ -32,8 +39,18 @@ relations:
   reason: Perspicacia «Zabdiel», núm. 2, lo llama sacerdote; Ne 11:10, 14.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒巴第业”第2条称他为祭司；尼11:10、14。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - zabdiel-padre-de-jasobeam
 disambiguation: Zabdiel, sacerdote, supervisor en Jerusalén (Ne 11:14) (Perspicacia «Zabdiel», núm. 2).
+
+zh:
+  disambiguation: 撒巴第业，祭司，耶路撒冷的监督（尼11:14）（《洞悉圣经》“撒巴第业”第2条）。
+  name: 撒巴第业
+  reason: 《洞悉圣经》“撒巴第业”第2条；尼11:14。
+  summary: 杰出的祭司，出自一个重要的家族，被掳归回后在耶路撒冷率领一百二十八个勇敢的祭司。
+  checked_on: '2026-11-27'
+  status: pending

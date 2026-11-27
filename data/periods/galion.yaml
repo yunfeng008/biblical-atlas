@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: verano de 51 a verano de 52 e.c.
+  zh:
+    text: '公元51年夏天到52年夏天'
 places:
 - acaya
 summary: Procónsul de Acaya que rechazó la acusación de los judíos contra Pablo en Corinto. Algunos eruditos prefieren
@@ -25,3 +27,10 @@ sources:
 search: Galión
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '迦流，亚该亚方伯'
+  summary: '亚该亚的方伯，他驳回了犹太人在哥林多对保罗的控告。有些学者认为他的任期是52–53年。'
+  reason: '《洞悉圣经》“迦流”和研究3（第25段）根据德尔斐铭文定出他一年的任期：从51年夏天到52年夏天。'
+  search: '迦流'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: adan
 name: Adán
 names:
 - name: Adán
+  zh:
+    name: 亚当
 date:
   from: -4025
   to: -3095
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 4026-3096 a.e.c.
+  zh:
+    text: 公元前4026-3096年
 summary: Primer hombre. Dios lo formó del polvo y lo puso en el jardín de Edén. Desobedeció a sabiendas, perdió el paraíso
   para él y sus hijos, y murió a los 930 años.
 reason: 'Perspicacia «Adán», núm. 1, párr. 6, 11 y 13: creado en 4026 a.e.c. y muerto en 3096. El cuadro del estudio 3 da
@@ -32,9 +36,15 @@ links:
 - title: 'Perspicacia: «Adán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ad%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚当”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%BD%93/
 - title: Génesis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/2/
   type: bible
+  zh:
+    title: 创世记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/2/
 relations:
 - type: lived_in
   place: eden
@@ -46,6 +56,8 @@ relations:
   reason: 'Perspicacia «Adán», párr. 7: su hogar era el jardín de Edén (Gé 2:8, 15); del párr. 11: Dios lo expulsó de allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚当”第7段：他的家是伊甸园（创2:8、15）；第11段：上帝把他从那里赶出去。
 - type: kin
   person: eva
   word: wife
@@ -57,6 +69,15 @@ relations:
   reason: 'Gé 2:22-25: Dios le lleva la mujer y el texto la llama su esposa. Perspicacia «Adán», párr. 7, y «Eva», párr. 3.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创2:22-25：上帝把女人带到他面前，经文称她为他的妻子。《洞悉圣经》“亚当”第7段和“夏娃”第3段。
 perspicacia: '1200000089'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 亚当
+  reason: 《洞悉圣经》“亚当”第1条第6、11、13段：公元前4026年受造，公元前3096年去世。研究3的年表给出相同的年份。
+  summary: 第一个人。上帝用尘土造了他，把他安置在伊甸园里。他明知故犯地违背了上帝，失去了自己和儿女的乐园，930岁时去世。
+  checked_on: '2026-11-27'
+  status: pending

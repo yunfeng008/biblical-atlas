@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 844 y c. 803 a.e.c. (tiempo narrativo: reinado de Jeroboán II)'
+  zh:
+    text: 约公元前844–约公元前803年（叙事时间：耶罗波安二世在位期间）
 narrative_order:
   series: 2-reyes
   order: 14025
@@ -38,8 +40,21 @@ links:
 - title: 2 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/14/
   type: bible
+  zh:
+    title: 列王纪下 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/14/
 - title: 'Perspicacia: «Jeroboán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerobo%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶罗波安”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%BD%97%E6%B3%A2%E5%AE%89/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 耶罗波安二世收复以色列的边界，正如约拿所宣告的
+  summary: 耶和华曾借迦特希弗人约拿宣告，以色列要脱离苦难。耶罗波安二世收复以色列的边界，从哈马口到盐海，征服大马士革和哈马。
+  reason: 王下14:25-28；《洞悉圣经》“耶罗波安”第2条和“约拿”第1条，认为先知就在那个统治期间。耶罗波安二世在位时间是约公元前844–约803年（附表A6-A和A6-B）。
+  checked_on: '2026-11-25'
+  status: pending

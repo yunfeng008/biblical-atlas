@@ -3,8 +3,13 @@ id: jehonadab-hijo-de-recab
 name: Jehonadab
 names:
 - name: Jehonadab
+  zh:
+    name: 约拿达
 - name: Jonadab
   note: Forma abreviada que, según las notas de la TNM, usa el hebreo para este hombre en Jer 35:6, 10 y 19.
+  zh:
+    name: 约拿达
+    note: 简称；按《新世界译本》的注释，希伯来文在耶35:6、10、19这样称呼这个人。
 perspicacia: 1200002379#2
 disambiguation: Hijo de Recab y compañero de Jehú; no es Jehonadab hijo de Simeá, sobrino de David.
 distinct_from:
@@ -20,9 +25,15 @@ links:
 - title: 'Perspicacia: «Jehonadab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehonadab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约拿达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8B%BF%E8%BE%BE/
 - title: 2 Reyes 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/10/
   type: bible
+  zh:
+    title: 列王纪下 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/10/
 relations:
 - type: kin
   person: recab-padre-de-jehonadab
@@ -35,6 +46,8 @@ relations:
   reason: 2Re 10:15, 23 lo llaman hijo de Recab; Perspicacia «Recab», núm. 2, admite que fuera su padre o un antepasado.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下10:15、23称他为利甲的儿子；《洞悉圣经》“利甲”第2条认为利甲是他的父亲或先祖。
 - type: accompanies
   person: jehu-de-israel
   word: companion
@@ -46,6 +59,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 905 a.e.c.
+    zh:
+      text: 约公元前905年
   inferred: false
   sources:
   - 2-reyes-10
@@ -54,5 +69,15 @@ relations:
     «Jehonadab», núm. 2, lo llama su compañero.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下10:15、16、23：他上了耶户的战车，和耶户一起去撒玛利亚，在耶户身边进了巴力庙；《洞悉圣经》“约拿达”第2条称他为耶户的同伴。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 约拿达
+  disambiguation: 利甲的儿子，耶户的同伴；不是示米亚的儿子约拿达，大卫的侄子。
+  summary: 利甲的儿子。他亲自去迎接耶户，和耶户握手，上了他的战车；在撒玛利亚，他和耶户一起进了巴力庙。他的后代利甲人遵守他的规矩。
+  reason: 《洞悉圣经》“约拿达”第2条；王下10:15-23；耶35:6-19。
+  checked_on: '2026-11-27'
+  status: pending

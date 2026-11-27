@@ -3,6 +3,8 @@ id: merab
 name: Merab
 names:
 - name: Merab
+  zh:
+    name: 米拉
 perspicacia: '1200002987'
 summary: Hija mayor del rey Saúl. Su padre se la prometió a David, pero la dio por esposa a Adriel el meholatita, con quien
   tuvo cinco hijos.
@@ -16,12 +18,21 @@ links:
 - title: 'Perspicacia: «Merab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Merab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“梅拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A2%85%E6%8B%89/
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: 撒母耳记上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/
 - title: 1 Samuel 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/18/
   type: bible
+  zh:
+    title: 撒母耳记上 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/18/
 relations:
 - type: kin
   person: saul
@@ -34,6 +45,8 @@ relations:
   reason: '1Sa 14:49: la mayor de las dos hijas de Saúl.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上14:49：扫罗两个女儿中的长女。
 - type: kin
   person: mical
   word: sister
@@ -45,5 +58,14 @@ relations:
   reason: '1Sa 14:49: Merab era la mayor y Mical la menor.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上14:49：米拉是长女，米甲是次女。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 米拉
+  reason: 《洞悉圣经》“米拉”第1、2段；撒上14:49。
+  summary: 扫罗王的长女。父亲曾答应把她许配给大卫，却把她嫁给了米何拉人亚得列，她和亚得列生了五个儿子。
+  checked_on: '2026-11-27'
+  status: pending

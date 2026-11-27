@@ -4,6 +4,9 @@ name: Efraín
 names:
 - name: Efraín
   note: Territorio de la tribu que descendía de Efraín, hijo de José. No es la ciudad de Efraín, que tiene su propia ficha.
+  zh:
+    name: '以法莲'
+    note: '属于以法莲支派的领土，以法莲是约瑟的儿子。不是以法莲城，另有条目。'
 type: region
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
   note: 'Centro calculado por nosotros: punto medio entre Siló (32,0557 N; 35,2895 E) y Siquem (32,2136 N; 35,2819 E) de OpenBible.
     El radio de 20 km también es nuestro.'
   coord_source: calculation
+  zh:
+    name: '国土中部，在约旦河西'
+    reason: '《洞悉圣经》把它放在中部，约旦河西，北边是玛拿西，南边是便雅悯和但；示罗和示剑是它的城市。'
+    note: '我们计算的中心：OpenBible 的示罗（北纬32,0557度；东经35,2895度）和示剑（北纬32,2136度；东经35,2819度）两点的中点。20公里半径也是我们定的。'
 summary: 'Territorio de la tribu de Efraín, en el centro de la tierra al oeste del Jordán: montañoso, de suelo fértil y antes
   muy arbolado. Allí estaban Siló, con el tabernáculo, y Siquem.'
 reason: Perspicacia «Efraín», núm. 2, apartado «Territorio tribal»; Sl 108:8. Zona calculada por nosotros.
@@ -49,11 +56,28 @@ links:
 - title: 'Perspicacia: «Efraín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Efra%C3%ADn/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以法莲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%B3%95%E8%8E%B2/'
 - title: Salmo 108 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/108/
   type: bible
+  zh:
+    title: '诗篇 108（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/108/'
 - title: Salmo 60 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/60/
   type: bible
+  zh:
+    title: '诗篇 60（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/60/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '以法莲'
+  summary: '以法莲支派的领土，在约旦河西国土的中部：多山、土地肥沃、以前树木很多。示罗在那里，有会幕；示剑也在那里。'
+  reason: '《洞悉圣经》“以法莲”第2条，“支派领土”一节；诗108:8。区域是我们计算的。'
+  not_claimed:
+  - '我们没有画出它的边界；地图上的点只是在这片土地里的一个参考。'
+  checked_on: '2026-11-25'
+  status: pending

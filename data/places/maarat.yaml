@@ -3,6 +3,8 @@ id: maarat
 name: Maarat
 names:
 - name: Maarat
+  zh:
+    name: 玛腊
 type: city
 lat: 31.621389
 lon: 35.102222
@@ -22,11 +24,25 @@ links:
 - title: 'Perspicacia: «Maarat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maarat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛腊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%85%8A/
 not_claimed:
 - No afirmamos que Maarat (Jos 15:59) sea la Marot de Miq 1:12. Perspicacia solo recoge que algunos las igualan.
 history:
 - date: '2026-09-29'
   change: Se anota que no se afirma su identidad con la ciudad homónima de Miqueas 1, como hace la ficha de esa ciudad.
   source: it-maarat
+  zh:
+    change: 注明不肯定它跟弥迦书第1章那个同名城市是同一个，就像那个城市的条目所做的那样。
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: 贝特乌马尔，OpenBible 的第六个定点：《洞悉圣经》把它放在这个村子附近。第一个是基尔贝特·库芬。
+  name: 玛腊
+  not_claimed:
+  - 我们不肯定玛腊（书15:59）就是弥1:12的玛罗。《洞悉圣经》只收录了有人把两者等同的看法。
+  reason: 《洞悉圣经》“玛腊”；书15:59。OpenBible：只取这个点。
+  summary: 犹大山区的一个居民点。最可能在贝特乌马尔附近，在希伯仑以北约11公里。有人把它等同于弥1:12的玛罗。
+  checked_on: '2026-11-25'
+  status: pending

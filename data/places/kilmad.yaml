@@ -3,6 +3,8 @@ id: kilmad
 name: Kilmad
 names:
 - name: Kilmad
+  zh:
+    name: 基迈
 type: region
 lat: 34.8065
 lon: 48.516247
@@ -22,8 +24,23 @@ links:
 - title: 'Perspicacia: «Kilmad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kilmad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基迈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E8%BF%88/
 - title: Ezequiel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/27/
   type: bible
+  zh:
+    title: 以西结书 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/27/
 checked_on: '2026-10-13'
 status: verified
+zh:
+  coord_note: 米底亚的点，OpenBible 的第一个定点。我们只取这个点：jw.org 没有给基迈定位。
+  name: 基迈
+  not_claimed:
+  - 它是米底亚，还是 OpenBible 提议的其他地点：jw.org 没有这样说。
+  reason: 《洞悉圣经》“基迈”；结27:23、24。jw.org 和经文都没有给它定位。OpenBible 的坐标：我们只取这个点。
+  summary: 向推罗出售华美的衣服、染色的布料、地毯和绳索的地方。不知道在哪里。
+  checked_on: '2026-11-25'
+  status: pending

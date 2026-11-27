@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 940 y 920 a.e.c. (tiempo narrativo: durante el reinado de Acab)'
+  zh:
+    text: '公元前940至920年间（叙事时间：亚哈在位期间）'
 narrative_order:
   series: 1-reyes
   order: 18041
@@ -37,5 +39,15 @@ links:
 - title: 1 Reyes 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/18/
   type: bible
+  zh:
+    title: '列王纪上 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/18/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '以利亚在迦密山祷告，下雨了，他跑在亚哈前面到耶斯列'
+  summary: '在迦密山顶，以利亚脸伏在两膝之间祷告。第七次，他的仆人看见一小片云从海上升起；大雨落下，以利亚跑在亚哈的车前，一直跑到耶斯列。'
+  reason: '《洞悉圣经》“以利亚”第1条第5段：那段路跑了约30公里；“亚哈”第1条第4段。雅各书5:18提到那个祷告。亚哈在位期间（附录A6-A）。'
+  checked_on: '2026-11-25'
+  status: pending

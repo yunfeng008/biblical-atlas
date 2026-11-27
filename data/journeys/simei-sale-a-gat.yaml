@@ -13,6 +13,9 @@ date:
   text: c. 1034 a.e.c.
   note: 'Tres años después del confinamiento (1Re 2:39), que el estudio 3 pone al empezar el reinado de Salomón, en 1037:
     1037 menos 3 da 1034.'
+  zh:
+    text: '约公元前1034年'
+    note: '在囚禁三年之后（王上2:39），研究3把囚禁放在所罗门登基之初，即1037年：1037减3得1034年。'
 companions: []
 summary: Salomón obliga a Simeí a vivir en Jerusalén sin cruzar el Cedrón. Tres años más tarde, Simeí va en burro a Gat por
   dos esclavos fugados; a su regreso, el rey ordena su muerte.
@@ -39,6 +42,9 @@ stops:
     text: c. 1034 a.e.c.
     note: 'Tres años después del confinamiento (1Re 2:39), que el estudio 3 pone al empezar el reinado de Salomón, en 1037:
       1037 menos 3 da 1034.'
+    zh:
+      text: '约公元前1034年'
+      note: '在囚禁三年之后（王上2:39），研究3把囚禁放在所罗门登基之初，即1037年：1037减3得1034年。'
   note: 'Confinado por orden de Salomón: si cruza el valle de Cedrón, morirá.'
   reason: 1Re 2:36-38 lo confina en Jerusalén y 2:40 cuenta que salió. Fecha del suceso simei-va-a-gat-a-buscar-a-sus-esclavos,
     cuenta nuestra.
@@ -47,6 +53,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '按所罗门的命令被囚禁：如果他越过汲沦谷，就得死。'
+    reason: '王上2:36-38把他囚禁在耶路撒冷，2:40说他出去了。“示每到迦特去找他的奴仆”事件的日期，是我们的推算。'
 - order: 2
   place: gat
   reference: 1Re 2:39, 40
@@ -60,6 +69,9 @@ stops:
     text: c. 1034 a.e.c.
     note: 'Tres años después del confinamiento (1Re 2:39), que el estudio 3 pone al empezar el reinado de Salomón, en 1037:
       1037 menos 3 da 1034.'
+    zh:
+      text: '约公元前1034年'
+      note: '在囚禁三年之后（王上2:39），研究3把囚禁放在所罗门登基之初，即1037年：1037减3得1034年。'
   note: Recupera a dos esclavos que habían huido junto al rey Akís.
   reason: 1Re 2:39, 40 nombra Gat, donde reinaba Akís. Fecha del suceso simei-va-a-gat-a-buscar-a-sus-esclavos, cuenta nuestra.
   sources:
@@ -68,6 +80,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他找回两个逃到亚吉王那里的奴仆。'
+    reason: '王上2:39、40提到迦特，亚吉在那里作王。“示每到迦特去找他的奴仆”事件的日期，是我们的推算。'
 - order: 3
   place: jerusalen
   reference: 1Re 2:40-46
@@ -81,6 +96,9 @@ stops:
     text: c. 1034 a.e.c.
     note: 'Tres años después del confinamiento (1Re 2:39), que el estudio 3 pone al empezar el reinado de Salomón, en 1037:
       1037 menos 3 da 1034.'
+    zh:
+      text: '约公元前1034年'
+      note: '在囚禁三年之后（王上2:39），研究3把囚禁放在所罗门登基之初，即1037年：1037减3得1034年。'
   note: Benaya lo ejecuta por orden del rey.
   reason: '1Re 2:40-46: vuelve de Gat y Salomón lo manda matar. Fecha del suceso salomon-manda-matar-a-simei, cuenta nuestra.'
   sources:
@@ -88,4 +106,13 @@ stops:
   - it-simei
   - si-3
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '比拿雅按王的命令处死他。'
+    reason: '王上2:40-46：他从迦特回来，所罗门下令杀了他。“所罗门下令杀示每”事件的日期，是我们的推算。'
+zh:
+  name: '示每出去到迦特'
+  summary: '所罗门叫示每住在耶路撒冷，不许越过汲沦谷。三年后，示每骑驴去迦特找两个逃走的奴仆；他回来后，王下令处死他。'
+  reason: '王上2:36-46记述出发和返回。“示每到迦特去找他的奴仆”和“所罗门下令杀示每”事件的日期：我们从1037年起算三年，因此定为待定。'
+  checked_on: '2026-11-27'
   status: pending

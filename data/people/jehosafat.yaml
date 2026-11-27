@@ -3,6 +3,8 @@ id: jehosafat
 name: Jehosafat
 names:
 - name: Jehosafat
+  zh:
+    name: 约沙法
 date:
   from: -936
   to: -912
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 937-913 a.e.c.
+  zh:
+    text: 公元前937–913年
 summary: Hijo de Asá. Mandó enseñar la Ley por las ciudades de Judá y mejoró los tribunales. Casó a su hijo con Atalía, hija
   de Acab, y en Ramot-Galaad, luchando al lado de Acab, casi perdió la vida.
 reason: Perspicacia «Jehosafat», núm. 3, párr. 3, 5, 6 y 9; 1Re 22:41-50 y 2Cr 17-20.
@@ -31,9 +35,15 @@ links:
 - title: 'Perspicacia: «Jehosafat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehosafat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约沙法”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%B2%99%E6%B3%95/
 - title: 1 Reyes 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/22/
   type: bible
+  zh:
+    title: 列王纪上 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/22/
 relations:
 - type: kin
   person: asa
@@ -50,6 +60,8 @@ relations:
   reason: '1Re 22:41: Jehosafat hijo de Asá; 22:42 nombra a su madre, Azubá.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:41：亚撒的儿子约沙法；22:42提到他母亲亚苏巴。
 - type: succeeds
   person: asa
   inferred: false
@@ -61,6 +73,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 父亲死后，他登基作王（王上15:24）。
 - type: tie
   person: acab
   word: ally
@@ -72,6 +86,8 @@ relations:
   reason: '1Re 22:2-4, 29: se une a Acab contra Ramot-Galaad; 22:44 dice que vivió en paz con el rey de Israel.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:2-4、29：他和亚哈一起攻打拉末·基列；22:44说他与以色列王和好。
 - type: kin
   person: azuba-hija-de-silhi
   word: mother
@@ -83,6 +99,8 @@ relations:
   reason: '1Re 22:42 nombra a su madre: Azubá, hija de Silhí.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:42提到他母亲：西利希的女儿亚苏巴。
 - type: kin
   person: david
   word: ancestor
@@ -93,6 +111,8 @@ relations:
   reason: '1Re 22:50: lo entierran en la Ciudad de David, su antepasado.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:50：他葬在大卫城，他先祖的城。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -103,6 +123,8 @@ relations:
   reason: '1Re 22:42: reinó 25 años en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:42：他在耶路撒冷作王二十五年。
 - type: died_in
   place: jerusalen
   inferred: true
@@ -113,6 +135,8 @@ relations:
     reinaba.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上22:50记载他葬在大卫城，没有说他死在哪里；我们取葬地，也就是他作王的城市。
 - type: tie
   person: mesa-rey-de-moab
   word: enemy
@@ -123,6 +147,8 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下3:7、24：他答应去攻打背叛的摩押王。
 - type: tie
   person: ocozias-de-israel
   word: ally
@@ -134,6 +160,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下20:35、36：他和以色列的亚哈谢结盟，合伙造船；《洞悉圣经》“亚哈谢”第1条称之为海上联盟。
 - type: tie
   person: acab
   word: host
@@ -143,16 +171,24 @@ relations:
   reason: '2Cr 18:2: Jehosafat baja a Samaria a ver a Acab, que sacrifica muchas ovejas y reses para él y su gente.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下18:2：约沙法下到撒玛利亚去见亚哈，亚哈为他和随从宰了许多牛羊。
 history:
 - date: '2026-09-28'
   change: Perspicacia «Jehosafat» y el estudio 3 daban 936 a.e.c.; la tabla A6-A, más reciente, da 937.
   source: tnm-a6-a
+  zh:
+    change: 《洞悉圣经》“约沙法”和研究3原来给出公元前936年；较新的附录A6-A给出937年。
 - date: '2026-09-30'
   change: La razón de la relación con Asá citaba 22:42, que nombra a la madre; el padre está en 1Re 22:41.
   source: 1-reyes-22
+  zh:
+    change: 和亚撒的关系理由原来引用22:42，那里提到的是母亲；父亲在王上22:41。
 - date: '2026-09-30'
   change: «Casi murió con él» podía leerse como con su hijo; fue al lado de Acab (1Re 22:29-33). Ramot-Galaad, como la TNM.
   source: 1-reyes-22
+  zh:
+    change: “差点和他一起死”可能被理解为和他儿子一起死；实际是和亚哈并肩作战（王上22:29-33）。拉末·基列按《新世界译本》的写法。
 perspicacia: 1200002383#3
 disambiguation: Rey de Judá, hijo de Asá; no es el padre de Jehú, ni el registrador hijo de Ahilud, ni el comisario hijo de
   Parúah.
@@ -162,3 +198,11 @@ distinct_from:
 - jehosafat-hijo-de-ahilud
 - jehosafat-hijo-de-parua
 - jehosafat-hijo-de-nimsi
+
+zh:
+  name: 约沙法
+  disambiguation: 犹大王约沙法，亚撒的儿子；不是耶户的父亲，也不是亚希律的儿子、那个史官，也不是巴路亚的儿子、那个督办。
+  summary: 亚撒的儿子。他派人走遍犹大的城市教导律法，整顿了审判制度。他让儿子娶了亚哈的女儿亚他利雅；在拉末·基列和亚哈并肩作战时，他差点丧命。
+  reason: 《洞悉圣经》“约沙法”第3条，第3、5、6、9段；王上22:41-50和代下17-20章。
+  checked_on: '2026-11-27'
+  status: pending

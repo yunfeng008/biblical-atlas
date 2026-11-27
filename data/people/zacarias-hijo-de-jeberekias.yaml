@@ -3,6 +3,8 @@ id: zacarias-hijo-de-jeberekias
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#15
 disambiguation: Testigo de Isaías en tiempos de Acaz, hijo de Jeberekías; no el abuelo de Ezequías, ni el rey de Israel, ni
   el profeta, ni el padre de Juan el Bautista.
@@ -48,9 +50,15 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 - title: Isaías 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/8/
   type: bible
+  zh:
+    title: 以赛亚书 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/8/
 relations:
 - type: kin
   person: jeberekias
@@ -62,5 +70,15 @@ relations:
   reason: Is 8:2 lo llama Zacarías hijo de Jeberekías.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛8:2称他为耶比利家的儿子撒迦利亚。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 亚哈斯时代以赛亚的见证人撒迦利亚，耶比利家的儿子，不是希西家的外祖父撒迦利亚、以色列王撒迦利亚、先知撒迦利亚，也不是施洗约翰的父亲撒迦利亚。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第15条和“耶比利家”；赛8:1、2。
+  summary: 耶比利家的儿子。以赛亚请他和祭司乌利亚作忠实的见证人，见证以赛亚在大牌上写下玛黑珥沙拉勒哈施巴斯的名字。
+  checked_on: '2026-11-27'
+  status: pending

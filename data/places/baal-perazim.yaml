@@ -4,8 +4,14 @@ name: Baal-Perazim
 names:
 - name: Baal-Perazim
   note: Significa «amo de las brechas» (nota de 2Sa 5:20). David le dio el nombre tras la victoria.
+  zh:
+    name: '巴力毗拉心'
+    note: '意思是“缺口之主”（撒下5:20的注释）。大卫在胜利后给那地方起了这名。'
 - name: Monte Perazim
   note: Perspicacia «Baal-perazim» supone que es el monte Perazim de Is 28:21, que recuerda esta victoria.
+  zh:
+    name: '毗拉心山'
+    note: '《洞悉圣经》“巴力毗拉心”推测，这就是赛28:21所说的毗拉心山，那里记念着这次胜利。'
 type: region
 lat: null
 lon: null
@@ -27,6 +33,9 @@ candidates:
   coord_source: openbible:a6bf059
   coord_url: https://www.openbible.info/geo/ancient/a6bf059/baal-perazim
   checked_on: '2026-09-29'
+  zh:
+    name: '圣殿山西北西的谢赫贝德尔'
+    reason: '《洞悉圣经》“巴力毗拉心”，第3段：根据赛28:21以及逃往基遍和基色的方向，有些人把它放在西北，可能在谢赫贝德尔。OpenBible的点。'
 - name: Junto a la llanura baja de Refaím
   geometry:
     type: zone
@@ -41,6 +50,10 @@ candidates:
   note: 'Centro: el punto de OpenBible del valle de Refaím. Radio nuestro.'
   coord_source: calculation
   checked_on: '2026-09-29'
+  zh:
+    name: '利乏音低谷旁边'
+    reason: '《洞悉圣经》“巴力毗拉心”，第3段：另一些学者把它定在那个谷附近，即圣殿山以南。'
+    note: '中心：OpenBible利乏音谷的地点。半径是我们设定的。'
 summary: Lugar cercano a Jerusalén donde David venció a los filisteos, que dejaron allí sus ídolos. Lo llamó así porque Jehová
   abrió brecha en el enemigo como la abren las aguas.
 reason: 'Perspicacia «Baal-perazim», párr. 1 y 3; 2Sa 5:17-21; 1Cr 14:11. No se sabe el sitio: dos candidatos.'
@@ -53,8 +66,20 @@ links:
 - title: 'Perspicacia: «Baal-perazim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal-perazim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴力毗拉心”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8A%9B%E6%AF%94%E6%8B%89%E8%BE%9B/'
 - title: 2 Samuel 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/5/
   type: bible
+  zh:
+    title: '撒母耳记下 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/5/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '巴力毗拉心'
+  summary: '耶路撒冷附近的一个地方，大卫在那里击败了非利士人，非利士人把偶像丢在那里。大卫给那地方起名叫巴力毗拉心，因为耶和华像水冲开一样在敌人中间冲开缺口。'
+  reason: '《洞悉圣经》“巴力毗拉心”，第1、3段；撒下5:17-21；代上14:11。地点不明：有两个候选。'
+  checked_on: '2026-11-25'
+  status: pending

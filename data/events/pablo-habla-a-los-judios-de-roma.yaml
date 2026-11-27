@@ -35,17 +35,35 @@ history:
   change: El suceso abarcaba Hch 28:17-31; la segunda reunión (28:23-28) y los dos años de predicación (28:30, 31) pasan a
     sucesos propios.
   source: hch-28
+  zh:
+    change: '这件事原来涵盖徒28:17-31；第二次聚会（28:23-28）和两年的传道（28:30、31）分到各自的事件去了。'
 - date: '2026-09-29'
   change: Queda la primera reunión, a los tres días de llegar (Hch 28:17-22).
   source: hch-28
+  zh:
+    change: '只剩下到达三天后的第一次聚会（徒28:17-22）。'
 - date: '2026-09-29'
   change: Con solo la primera reunión, la fecha es la de la llegada, c. 59; los años 59-61 van al suceso de los dos años.
   source: hch-28
+  zh:
+    change: '只有第一次聚会，日期就是到达的日期，约59年；59-61年归到两年的事件里。'
 - date: '2026-09-29'
   change: El resumen cubre solo la primera reunión.
   source: hch-28
+  zh:
+    change: '摘要只涵盖第一次聚会。'
 - date: '2026-09-29'
   change: La razón cita el nuevo tramo y su fecha.
   source: hch-28
+  zh:
+    change: '理由引用新的经文段落和它的日期。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗向罗马的犹太首领讲话'
+  summary: '到达三天后，保罗召集犹太人的重要人物，向他们说明自己是无罪被解送来的，不得已才上诉该撒。他们没有从犹太收到关于他的消息，很想听他讲。'
+  reason: '徒28:17-22和《为上帝的王国作彻底的见证》第27章第10-13段。到达罗马约在59年（研究3第27段）。'
+  search: '保罗 罗马 租来的房子'
+  checked_on: '2026-11-25'
+  status: pending

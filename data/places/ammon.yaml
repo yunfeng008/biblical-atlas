@@ -4,6 +4,9 @@ name: Ammón
 names:
 - name: Ammón
   note: Nombre del pueblo que descendía de Ammón, hijo de Lot, en Sl 83:7.
+  zh:
+    name: '亚扪'
+    note: '诗83:7中罗得之子亚扪的后裔民族的名称。'
 type: country
 lat: 31.9547
 lon: 35.9343
@@ -44,11 +47,27 @@ links:
 - title: 'Perspicacia: «Ammonitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ammonitas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚扪人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%89%AA%E4%BA%BA/'
 - title: 'Perspicacia: «Ammón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amm%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚扪”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%89%AA/'
 - title: Salmo 83 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/83/
   type: bible
+  zh:
+    title: '诗篇 83（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/83/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '亚扪'
+  summary: '亚扪人的土地，他们是罗得的儿子亚扪的后代，位于下约旦河以东。亚摩利人将他们推向北部和东部；他们几乎总是以色列的敌人。'
+  reason: '《洞悉圣经》“亚扪人”，第1、2段，以及“亚扪”；诗83:7、8。OpenBible：仅取该点。'
+  coord_note: 'OpenBible为整个领土设定的代表点。'
+  checked_on: '2026-11-25'
+  status: pending

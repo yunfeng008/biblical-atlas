@@ -3,6 +3,8 @@ id: punon
 name: Punón
 names:
 - name: Punón
+  zh:
+    name: '普嫩'
 type: region
 lat: 30.62775
 lon: 35.493647
@@ -23,8 +25,21 @@ links:
 - title: 'Perspicacia: «Punón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pun%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“普嫩”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%99%AE%E5%AB%A9/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '普嫩'
+  summary: '以色列人的营地，位于撒摩拿和阿博之间，在离开何珥山之后一段时间。通常将其等同于亚拉巴以东的费南。'
+  reason: '《洞悉圣经》“普嫩”；民33:42,43。尚未确定位置。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在基尔贝特法伊南的地点，通常用以认定，在艾因胡斯卜东南约30公里。地图B3标在那里。'
+  checked_on: '2026-11-27'
+  status: pending

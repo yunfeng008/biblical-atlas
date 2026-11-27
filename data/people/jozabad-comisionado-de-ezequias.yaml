@@ -3,6 +3,8 @@ id: jozabad-comisionado-de-ezequias
 name: Jozabad
 names:
 - name: Jozabad
+  zh:
+    name: 约萨拔
 perspicacia: 1200002532#4
 disambiguation: Comisionado de Ezequías (2Cr 31:13). Perspicacia «Jozabad», núm. 4, lo cree levita; no es ninguno de los guerreros
   que se pasaron a David.
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Jozabad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jozabad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约撒拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%92%92%E6%8B%94/
 relations:
 - inferred: false
   type: accompanies
@@ -36,6 +41,8 @@ relations:
   reason: '2Cr 31:13: uno de los diez levitas que ayudaban a Conanías con las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:13：十个利未人之一，帮助哥南雅管理捐献，是王的命令。
 - inferred: false
   type: accompanies
   person: simei-hermano-de-conanias
@@ -45,5 +52,15 @@ relations:
   reason: '2Cr 31:12, 13: ayudante de Simeí, el segundo encargado de las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:12、13：示米的助手，示米是管理捐献的第二负责人，是王的命令。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约萨拔
+  disambiguation: 希西家委派的人（代下31:13）。《洞悉圣经》“约萨拔”第4条认为他是利未人；不是投奔大卫的那些战士。
+  summary: 利未人，希西家王任命的十个人之一，他们帮助哥南雅和他的兄弟示米看管百姓带到圣殿的东西。
+  reason: 《洞悉圣经》“约萨拔”第4条；代下31:12、13。
+  checked_on: '2026-11-27'
+  status: pending

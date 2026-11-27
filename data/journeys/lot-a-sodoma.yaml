@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+  zh:
+    text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
 companions: []
 summary: Las peleas entre los pastores de Lot y los de Abrán obligan a separarse. Lot elige el distrito del Jordán, bien regado,
   lleva su campamento al este y acaba poniendo su tienda cerca de Sodoma.
@@ -41,6 +43,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Elige desde el campamento de Abrán, entre Betel y Hai.
   reason: Gé 13:3-9 sitúa la disputa y la propuesta de Abrán en el campamento junto a Betel. Fecha narrativa del suceso «Abrán
     y Lot se separan».
@@ -50,6 +54,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在亚伯兰的营地里做选择，营地在伯特利和艾之间。'
+    reason: '创13:3-9把争吵和亚伯兰的提议放在伯特利附近的营地。“亚伯兰和罗得分开”事件的叙事日期。'
 - order: 2
   place: distrito-del-jordan
   reference: Gé 13:10, 11
@@ -61,6 +68,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Una región con mucha agua, antes de que Sodoma fuera destruida.
   reason: Gé 13:11 dice que Lot escogió todo el distrito del Jordán y se fue hacia el este. Misma fecha narrativa.
   sources:
@@ -69,6 +78,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在所多玛被毁之前，那是个水源充足的地区。'
+    reason: '创13:11说罗得选了整个约旦河地区，往东去了。叙事日期相同。'
 - order: 3
   place: sodoma
   reference: Gé 13:12, 13; 14:12
@@ -80,6 +92,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: 'Sodoma no tiene punto seguro: el mapa no la dibuja.'
   reason: Gé 13:12 lo acerca a Sodoma y Gé 14:12 lo muestra viviendo ya en ella. Misma fecha narrativa.
   sources:
@@ -89,3 +103,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '所多玛没有确定的地点：地图上没有画它。'
+    reason: '创13:12说他靠近所多玛，创14:12说他已经住在那里。叙事日期相同。'
+zh:
+  name: '罗得往约旦河地区去'
+  summary: '罗得的牧人和亚伯兰的牧人争吵，只好分开。罗得选了水源充足的约旦河地区，把营地往东迁，最后在所多玛附近支搭帐篷。'
+  reason: '创13:5-13记述选择和迁移，创14:12说罗得已经住在所多玛。“亚伯兰和罗得分开”事件的叙事日期。'
+  checked_on: '2026-11-27'
+  status: pending

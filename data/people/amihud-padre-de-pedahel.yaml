@@ -3,6 +3,8 @@ id: amihud-padre-de-pedahel
 name: Amihud
 names:
 - name: Amihud
+  zh:
+    name: 亚米忽
 perspicacia: 1200000234#3
 disambiguation: Amihud el padre de Pedahel; no el simeonita padre de Semuel ni el efraimita padre de Elisamá.
 distinct_from:
@@ -20,8 +22,22 @@ links:
 - title: 'Perspicacia: «Amihud»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amihud/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚米忽”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%B1%B3%E5%BF%BD/
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: 民数记 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 毗达黑的父亲亚米忽；不是西缅人示母利的父亲，也不是以法莲人以利沙玛的父亲。
+  name: 亚米忽
+  reason: 《洞悉圣经》“亚米忽”第3条；民34:28。
+  summary: 毗达黑的父亲，毗达黑是拿弗他利的首领；摩西临终前，耶和华任命他协助分配迦南。
+  checked_on: '2026-11-27'
+  status: pending

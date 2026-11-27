@@ -2,6 +2,9 @@
 id: jehova-da-a-moises-la-ley-del-nazareato
 title: Jehová da a Moisés la ley del nazareato
 date:
+  zh:
+    text: '公元前1512年西弗月（以珥月）'
+    note: '介于西弗月1日（民1:1）与西弗月20日（民10:11）之间，那时营离开西奈。《洞悉圣经》“民数记”只认为民7:1-88和9:1-15不在叙述次序里。'
   from: -1511
   to: -1511
   precision: month
@@ -35,11 +38,27 @@ links:
 - title: Números 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/6/
   type: bible
+  zh:
+    title: '民数记 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/6/'
 - title: 'Perspicacia: «Nazareo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nazareo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“离俗人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A6%BB%E4%BF%97%E4%BA%BA/'
 - title: 'Perspicacia: «Números, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%BAmeros-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“民数记”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B0%91%E6%95%B0%E8%AE%B0/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华把拿细耳人的律法给摩西'
+  summary: '男人或女人可以许愿作拿细耳人：不喝酒，不吃葡萄出产的任何东西，不剃头，不接近死尸。律法说明了玷污时怎么办，以及愿如何结束。'
+  reason: '民6:1-21。《洞悉圣经》“离俗人”称这些拿细耳人是自愿的，把他们与上帝终身指定的拿细耳人（如参孙）区分开来。月份是按书卷的次序推断的。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -2,6 +2,8 @@
 id: esdras-lee-la-ley-ante-el-pueblo-455
 title: Esdras lee la Ley al pueblo ante la Puerta del Agua
 date:
+  zh:
+    text: '公元前455年提斯利月1日'
   from: -454
   to: -454
   precision: day
@@ -61,5 +63,15 @@ links:
 - title: Nehemías 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/8/
   type: bible
+  zh:
+    title: '尼希米记 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/8/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '以斯拉在水门前的广场向民众宣读律法'
+  summary: '以斯拉在水门前的广场上，站在木台上，从黎明到正午宣读律法，旁边有十三个人，又有十三名利未人讲解。之后他们劝勉哭泣的民众要欢庆。'
+  reason: '尼8:2：七月一日；《洞悉圣经》“米书兰”第18条把它定在公元前455年。顺序108001：本书按时间顺序（第1段），此事在城墙于以禄月完工之后。'
+  checked_on: '2026-11-25'
+  status: pending

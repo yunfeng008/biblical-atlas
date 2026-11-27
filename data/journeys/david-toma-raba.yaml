@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: con el Arca ya en Jerusalén y antes de terminarse 2 Samuel)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：约柜已经在耶路撒冷，撒母耳记下结束之前）'
 companions: []
 summary: Joab toma la ciudad de las aguas y pide a David que venga a terminar la conquista. David reúne al pueblo, toma Rabá,
   recibe la corona de Malcam y vuelve con el ejército a Jerusalén.
@@ -41,6 +43,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: con el Arca ya en Jerusalén y antes de terminarse 2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：约柜已经在耶路撒冷，撒母耳记下结束之前）'
   note: Recibe el aviso de Joab.
   reason: '2Sa 11:1 y 12:27, 28: David seguía en Jerusalén cuando Joab le manda mensajeros. Fecha: la del suceso david-conquista-raba.'
   sources:
@@ -50,6 +54,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他收到约押的通知。'
+    reason: '撒下11:1和12:27、28：约押派使者时，大卫还在耶路撒冷。日期见“大卫攻取拉巴”事件。'
 - order: 2
   place: raba
   reference: 2Sa 12:29-31
@@ -61,6 +68,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: con el Arca ya en Jerusalén y antes de terminarse 2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：约柜已经在耶路撒冷，撒母耳记下结束之前）'
   note: Se lleva un gran botín.
   reason: '2Sa 12:29: David reúne a los soldados, va a Rabá y la conquista. Fecha: la del suceso david-conquista-raba.'
   sources:
@@ -71,6 +80,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他带走大批战利品。'
+    reason: '撒下12:29：大卫集合士兵，去拉巴，攻取了它。日期见“大卫攻取拉巴”事件。'
 - order: 3
   place: jerusalen
   reference: 2Sa 12:31
@@ -82,6 +94,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: con el Arca ya en Jerusalén y antes de terminarse 2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：约柜已经在耶路撒冷，撒母耳记下结束之前）'
   note: null
   reason: '2Sa 12:31 y 1Cr 20:3: David y el ejército regresan a Jerusalén. Fecha: la del suceso david-conquista-raba.'
   sources:
@@ -90,3 +104,11 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒下12:31和代上20:3：大卫和军队回到耶路撒冷。日期见“大卫攻取拉巴”事件。'
+zh:
+  name: '大卫攻取拉巴'
+  summary: '约押攻取了水城，叫大卫来完成征服。大卫集合百姓，攻取拉巴，取了玛勒堪的王冠，带着军队回到耶路撒冷。'
+  reason: '撒下12:26-31和代上20:1-3。《洞悉圣经》“拉巴”条第1条和“约押”条第2条：约押只攻取了一部分。约公元前1070–1040年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

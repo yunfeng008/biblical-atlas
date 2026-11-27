@@ -3,8 +3,13 @@ id: jaare-oreguim
 name: Jaaré-Oreguim
 names:
 - name: Jaaré-Oreguim
+  zh:
+    name: 雅列俄珥敬
 - name: Jaaré-oreguim
   note: Grafía de Perspicacia.
+  zh:
+    name: 雅列俄珥敬
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200002260'
 summary: 'Padre de Elhanán según 2Sa 21:19, el único pasaje que da este nombre. Perspicacia lo toma por un error de copia:
   el relato paralelo de 1Cr 20:5 llama Jaír al padre.'
@@ -18,6 +23,9 @@ links:
 - title: 'Perspicacia: «Jaaré-oreguim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jaar%C3%A9-oreguim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅雷俄珥金”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E9%9B%B7%E4%BF%84%E7%8F%A5%E9%87%91/
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -33,3 +41,12 @@ relations:
     y «Jaír», núm. 4, creen que este nombre es un error de copia.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上20:5称伊勒哈难的父亲为睚珥，而撒母耳记的平行记载称他为雅列俄珥敬。《洞悉圣经》“雅列俄珥敬”和“睚珥”第4条认为，这个名字是抄写错误。
+
+zh:
+  name: 雅列俄珥敬
+  reason: 《洞悉圣经》“雅列俄珥敬”和“睚珥”第4条；撒下21:19。
+  summary: 据撒下21:19，他是伊勒哈难的父亲，这是唯一给出这个名字的经文。《洞悉圣经》认为这是抄写错误：代上20:5的平行记载称父亲为睚珥。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: oholibama-jeque-de-edom
 name: Oholibamá
 names:
 - name: Oholibamá
+  zh:
+    name: 阿何利巴玛
 perspicacia: 1200003312#2
 disambiguation: El jeque Oholibamá; no Oholibamá, la esposa de Esaú.
 distinct_from:
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Oholibamá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Oholibam%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“奥何利巴玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A5%A5%E4%BD%95%E5%88%A9%E5%B7%B4%E7%8E%9B/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: esau
@@ -32,6 +40,8 @@ relations:
   reason: 'Gé 36:40, 43: jeque de los que descendieron de Esaú.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:40、43：以扫后代中的族长之一。
 - type: lived_in
   place: edom
   inferred: false
@@ -42,6 +52,8 @@ relations:
   reason: 'Gé 36:43: jeques de Edom, según las regiones que ocuparon.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:43：以东的族长，按他们占领的地区排列。
 - type: holds_office
   place: edom
   office: sheikh
@@ -51,5 +63,15 @@ relations:
   reason: 1Cr 1:51-54 lo cuenta entre los jeques de Edom.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上1:51-54把他算在以东的族长当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 族长阿何利巴玛；不是以扫的妻子阿何利巴玛。
+  name: 阿何利巴玛
+  reason: 《洞悉圣经》“阿何利巴玛”第2条；创36:41。
+  summary: 以东族长，列在以扫后代的最后一份名单里。有人认为这些名字其实是地名，指的是阿何利巴玛族长所在的地方。
+  checked_on: '2026-11-27'
+  status: pending

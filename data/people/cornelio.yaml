@@ -3,6 +3,8 @@ id: cornelio
 name: Cornelio
 names:
 - name: Cornelio
+  zh:
+    name: '哥尼流'
 date:
   from: 36
   to: 36
@@ -13,6 +15,8 @@ date:
   text: otoño de 36 e.c.
   detail:
     season: autumn
+  zh:
+    text: '公元36年秋天'
 summary: 'Centurión del regimiento italiano con casa en Cesarea, gentil incircunciso temeroso de Dios. En el otoño
   de 36 recibió espíritu santo con sus parientes y amigos: los primeros gentiles incircuncisos en la congregación.'
 reason: Perspicacia «Cornelio» (párr. 2 a 6) fecha la visión en el otoño de 36; el estudio 3 pone la visita de Pedro
@@ -32,13 +36,27 @@ relations:
   reason: Hch 10:1, 24.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒10:1、24。'
 links:
 - title: 'Perspicacia: «Cornelio»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cornelio/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哥尼流”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E5%B0%BC%E6%B5%81/'
 - title: Hechos 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/10/
   type: bible
+  zh:
+    title: '使徒行传 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/10/'
 perspicacia: '1200001041'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哥尼流'
+  summary: '意大利营的百夫长，家在该撒利亚，是敬畏上帝的未受割礼的外邦人。36年秋天，他和亲属朋友一起接受了圣灵：会众里第一批未受割礼的外邦人。'
+  reason: '《洞悉圣经》“哥尼流”（第2至6段）把异象定在36年秋天；研究3把彼得的访问定在36年。'
+  checked_on: '2026-11-25'
+  status: pending

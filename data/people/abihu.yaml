@@ -3,6 +3,8 @@ id: abihu
 name: Abihú
 names:
 - name: Abihú
+  zh:
+    name: 亚比户
 perspicacia: '1200000039'
 date:
   from: -1512
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1513-1512 a.e.c.
+  zh:
+    text: 公元前1513-1512年
 summary: Segundo hijo de Aarón y Eliseba, nacido en Egipto. Con Nadab subió al Sinaí y vio la gloria de Dios. Fue nombrado
   sacerdote y poco después murió por ofrecer un fuego ilegítimo, sin dejar hijos.
 reason: 'Perspicacia «Abihú»; Éx 6:23; 24:1, 9-11; 28:1. Fecha: de la subida al Sinaí (1513 a.e.c., estudio 3) a la instalación
@@ -34,12 +38,21 @@ links:
 - title: 'Perspicacia: «Abihú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abih%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E6%88%B7/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 - title: Éxodo 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/24/
   type: bible
+  zh:
+    title: 出埃及记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/24/
 relations:
 - type: kin
   person: aaron
@@ -57,6 +70,8 @@ relations:
   reason: 'Éx 6:23: hijo de Aarón y Eliseba.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 出6:23：亚伦和以利沙巴的儿子。
 - type: kin
   person: eliseba
   word: mother
@@ -67,6 +82,8 @@ relations:
   reason: 'Éx 6:23: Eliseba se los dio a Aarón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:23：以利沙巴给亚伦生了他们。
 - type: born_in
   place: egipto
   inferred: true
@@ -76,6 +93,8 @@ relations:
   reason: 'Perspicacia «Abihú», párr. 1: hijo de Aarón y Eliseba (Éx 6:23), nació en Egipto y ya era adulto en el éxodo.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚比户”第1段：亚伦和以利沙巴的儿子（出6:23），生于埃及，出埃及时已是成年人。
 - type: died_in
   place: desierto-de-sinai
   date:
@@ -86,6 +105,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1512 a.e.c.
+    zh:
+      text: 公元前1512年
   inferred: false
   sources:
   - levitico-10
@@ -95,9 +116,20 @@ relations:
   reason: 'Le 10:1, 2 y Nú 3:4: murió con Nadab ante Jehová, en el desierto de Sinaí, por ofrecer fuego no autorizado.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 利10:1、2和民3:4：他和拿答因献上未经许可的火，在耶和华面前死在西奈旷野。
 history:
 - date: '2026-09-29'
   change: 'Su muerte en el desierto de Sinaí pasa a deducido: false, porque Nú 3:4 nombra ese desierto.'
   source: numeros-3
+  zh:
+    change: '他在西奈旷野的死改为 inferred: false，因为民3:4提到了那片旷野。'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚比户
+  reason: 《洞悉圣经》“亚比户”；出6:23；24:1、9-11；28:1。年代：从上西奈山（公元前1513年，研究3）到公元前1512年祭司职分设立。
+  summary: 亚伦和以利沙巴的第二个儿子，生于埃及。他和拿答上了西奈山，看见了上帝的荣耀。他被立为祭司，不久因献上不合法的火而死，没有留下儿子。
+  checked_on: '2026-11-27'
+  status: pending

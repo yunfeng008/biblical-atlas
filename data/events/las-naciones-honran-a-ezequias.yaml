@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 732 y 716 a.e.c. (tiempo narrativo: tras la derrota de Senaquerib y en vida de Ezequías)'
+  zh:
+    text: '公元前732–716年之间（叙事时间：在西拿基立战败之后、希西家在世时）'
 narrative_order:
   series: 2-cronicas
   order: 32022
@@ -31,3 +33,10 @@ sources:
 - tnm-a6-b
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '许多人把礼物带到耶路撒冷，列国尊敬希西家'
+  summary: '耶路撒冷从西拿基立手中得救后，耶和华使四境安宁。许多人把献给耶和华的供物和精选的礼物带到这城送给希西家，从此列国都非常尊敬他。'
+  reason: '代下32:22、23：在公元前732年亚述战败（研究3）之后、希西家公元前716年去世（附录A6-B表）之前。经文没有说是谁送了礼物。'
+  checked_on: '2026-11-25'
+  status: pending

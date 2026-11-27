@@ -3,6 +3,8 @@ id: zerahias-hijo-de-uzi
 name: Zerahías
 names:
 - name: Zerahías
+  zh:
+    name: 西拉希雅
 perspicacia: 1200004705#1
 summary: Sacerdote de la línea de Eleazar y Finehás, hijo de Uzí y padre de Merayot.
 reason: Perspicacia «Zerahías», núm. 1; 1Cr 6:6, 51.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Zerahías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zerah%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西拉希雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%8B%89%E5%B8%8C%E9%9B%85/
 relations:
 - type: kin
   person: uzi-hijo-de-buqui
@@ -25,8 +30,18 @@ relations:
   reason: 1Cr 6:6 lo da como hijo de Uzí.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代上6:6说他是乌西的儿子。
 disambiguation: El sacerdote hijo de Uzí, antepasado de Esdras (1Cr 6:6; Esd 7:4), núm. 1 de Perspicacia; no el padre de Elieho-Enái.
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - zerahias-padre-de-elieho-enai
+
+zh:
+  disambiguation: 祭司西拉希雅，乌西的儿子，以斯拉的先祖（代上6:6；拉7:4），《洞悉圣经》第1条，不是伊利约乃的父亲西拉希雅。
+  name: 西拉希雅
+  reason: 《洞悉圣经》“西拉希雅”第1条；代上6:6、51。
+  summary: 以利亚撒和非尼哈一系的祭司，乌西的儿子、米拉约的父亲。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 920 y c. 917 a.e.c. (tiempo narrativo: tras Ramot-Galaad y antes de la alianza con Ocozías de Israel)'
+  zh:
+    text: '约公元前920年到约917年之间（叙事时间：拉末·基列之后、与以色列王亚哈谢结盟之前）'
 narrative_order:
   series: jehosafat
   order: 2
@@ -41,6 +43,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 920 y c. 917 a.e.c. (tiempo narrativo: tras Ramot-Galaad y antes de la alianza con Ocozías de Israel)'
+    zh:
+      text: '约公元前920年到约917年之间（叙事时间：拉末·基列之后、与以色列王亚哈谢结盟之前）'
   note: Los invasores acampan en Hazazón-Tamar, que es En-Guedí.
   reason: 2Cr 20:5 lo pone de pie en la casa de Jehová. Misma fecha narrativa del viaje, entre muerte-de-acab y las-naves-de-jehosafat-se-destrozan-en-ezion-gueber.
   sources:
@@ -49,6 +53,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '入侵者在哈洗逊他玛，也就是隐基底，安营。'
+    reason: '代下20:5说他站在耶和华的殿里。这次行程的叙事日期相同，在“亚哈死在拉末基列”和“约沙法的船只在以旬迦别失事”事件之间。'
 - order: 2
   place: tecoa
   reference: 2Cr 20:20-25
@@ -60,6 +67,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 920 y c. 917 a.e.c. (tiempo narrativo: tras Ramot-Galaad y antes de la alianza con Ocozías de Israel)'
+    zh:
+      text: '约公元前920年到约917年之间（叙事时间：拉末·基列之后、与以色列王亚哈谢结盟之前）'
   note: El texto dice desierto de Tecoa; la ficha es la ciudad, que lleva ese nombre entre los suyos.
   reason: '2Cr 20:20: salen al desierto de Tecoa, que Perspicacia «Teqoa» pone al este de la ciudad. Misma fecha narrativa
     del viaje, entre muerte-de-acab y las-naves-de-jehosafat-se-destrozan-en-ezion-gueber.'
@@ -69,6 +78,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '经文说提哥亚旷野；档案是那座城，提哥亚是它的名字之一。'
+    reason: '代下20:20：他们出发到提哥亚旷野，《洞悉圣经》“提哥亚”条把它放在城东边。这次行程的叙事日期相同，在“亚哈死在拉末基列”和“约沙法的船只在以旬迦别失事”事件之间。'
 - order: 3
   place: valle-de-beraca
   reference: 2Cr 20:26
@@ -80,6 +92,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 920 y c. 917 a.e.c. (tiempo narrativo: tras Ramot-Galaad y antes de la alianza con Ocozías de Israel)'
+    zh:
+      text: '约公元前920年到约917年之间（叙事时间：拉末·基列之后、与以色列王亚哈谢结盟之前）'
   note: Al cuarto día se reúnen allí para bendecir a Jehová.
   reason: 2Cr 20:26 nombra el valle y explica su nombre. Misma fecha narrativa del viaje, entre muerte-de-acab y las-naves-de-jehosafat-se-destrozan-en-ezion-gueber.
   sources:
@@ -88,6 +102,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '第四天，他们聚集在那里称颂耶和华。'
+    reason: '代下20:26提到那山谷，解释它的名字。这次行程的叙事日期相同，在“亚哈死在拉末基列”和“约沙法的船只在以旬迦别失事”事件之间。'
 - order: 4
   place: jerusalen
   reference: 2Cr 20:27, 28
@@ -99,6 +116,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 920 y c. 917 a.e.c. (tiempo narrativo: tras Ramot-Galaad y antes de la alianza con Ocozías de Israel)'
+    zh:
+      text: '约公元前920年到约917年之间（叙事时间：拉末·基列之后、与以色列王亚哈谢结盟之前）'
   note: Vuelven con música al templo.
   reason: '2Cr 20:27, 28: regresan alegres a Jerusalén. Misma fecha narrativa del viaje, entre muerte-de-acab y las-naves-de-jehosafat-se-destrozan-en-ezion-gueber.'
   sources:
@@ -106,3 +125,12 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们带着音乐回到圣殿。'
+    reason: '代下20:27、28：他们欢欢喜喜地回到耶路撒冷。这次行程的叙事日期相同，在“亚哈死在拉末基列”和“约沙法的船只在以旬迦别失事”事件之间。'
+zh:
+  name: '约沙法对抗亚扪和摩押'
+  summary: '亚扪、摩押和西珥人入侵犹大。约沙法在耶路撒冷祷告，出发到提哥亚旷野，入侵者自相残杀。他们收拾战利品，在比拉迦赞美耶和华，唱着歌回来。'
+  reason: '代下20章接续从拉末·基列回来（代下19:1），在与以色列王亚哈谢造船之前（代下20:35-37）。日期见“亚哈死在拉末基列”和“约沙法的船只在以旬迦别失事”事件。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: joel-hijo-de-pedaya
 name: Joel
 names:
 - name: Joel
+  zh:
+    name: 约珥
 perspicacia: 1200002481#8
 disambiguation: Joel hijo de Pedaya, príncipe de la media tribu de Manasés; no el hijo de Samuel ni el profeta.
 distinct_from:
@@ -27,6 +29,9 @@ links:
 - title: 'Perspicacia: «Joel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%8F%A5/
 relations:
 - type: kin
   person: pedaya-padre-de-joel
@@ -37,6 +42,8 @@ relations:
   reason: '1Cr 27:20: Joel hijo de Pedaya.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:20：比大雅的儿子约珥。
 - type: holds_office
   office: leader
   inferred: false
@@ -45,5 +52,15 @@ relations:
   reason: '1Cr 27:20, 22: era el líder de la media tribu de Manasés, uno de los príncipes de las tribus de Israel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:20、22：他是半个玛拿西支派的首领，是以色列各支派的首领之一。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约珥
+  disambiguation: 比大雅的儿子约珥，半个玛拿西支派的首领；不是撒母耳的儿子，也不是先知。
+  summary: 比大雅的儿子，大卫时代约旦河西半个玛拿西支派的首领。
+  reason: 《洞悉圣经》“约珥”第8条；代上27:20。
+  checked_on: '2026-11-27'
+  status: pending

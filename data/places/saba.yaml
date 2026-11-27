@@ -3,8 +3,13 @@ id: saba
 name: Saba
 names:
 - name: Saba
+  zh:
+    name: '示巴'
 - name: Seba
   note: Otra lectura que da la nota de Job 6:19.
+  zh:
+    name: '西巴'
+    note: '伯6:19脚注给出的另一种读法。'
 type: region
 lat: null
 lon: null
@@ -26,11 +31,26 @@ links:
 - title: 'Perspicacia: «Sabeos»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sabeos/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“示巴人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%B7%B4%E4%BA%BA/'
 - title: 'Perspicacia: «Seba»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seba/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“示巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%B7%B4/'
 - title: Job 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/6/
   type: bible
+  zh:
+    title: '约伯记 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/6/'
 checked_on: '2026-09-29'
 status: pending
+zh:
+  name: '示巴'
+  summary: '约伯记6:19提到的商队之地。不知道他们出自圣经中哪个示巴；《洞悉圣经》把他们与抢走约伯牲畜的示巴人归为一类。'
+  reason: '《洞悉圣经》“示巴人”第1条：将伯1:14、15和6:19归在一起，并在多个西巴之间存疑。“乌斯”：他们从南方来袭。“示巴”第6条，阿拉伯西南部的王国（据一些资料，即今也门），未引用约伯记。'
+  checked_on: '2026-11-27'
+  status: pending

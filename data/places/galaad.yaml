@@ -3,16 +3,30 @@ id: galaad
 name: Galaad
 names:
 - name: Galaad
+  zh:
+    name: 基列
 - name: Tierra de Galaad
   note: En Jos 22:9 abarca todo el territorio israelita al este del Jordán, Basán incluido (Perspicacia «Galaad», núm. 4).
+  zh:
+    name: 基列地
+    note: 书22:9用它指约旦河东所有以色列人的领土，包括巴珊（《洞悉圣经》“基列”第4条）。
 parts:
 - name: Galeed
   note: Nombre hebreo del montón de piedras del pacto de Jacob y Labán (Gé 31:47, 48); Perspicacia cree que de él viene el
     de la región.
+  zh:
+    name: 迦勒得
+    note: 雅各和拉班立约的那堆石头的希伯来名字（创31:47、48）；《洞悉圣经》认为这个地区的名字来自它。
 - name: Jegar-Sahadutá
   note: Nombre arameo que Labán dio al mismo montón de piedras (Gé 31:47).
+  zh:
+    name: 伊迦尔撒哈杜他
+    note: 拉班给同一堆石头起的亚兰名字（创31:47）。
 - name: Atalaya
   note: Otro nombre del montón de piedras y la columna del pacto (Gé 31:49).
+  zh:
+    name: 望楼
+    note: 那堆石头和立约的柱子的另一个名字（创31:49）。
 type: region
 lat: 32.187016
 lon: 35.69211
@@ -62,19 +76,40 @@ links:
 - title: 'Perspicacia: «Galaad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Galaad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%88%97/
 - title: 'Perspicacia: «Galeed»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Galeed/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦勒得”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%8B%92%E5%BE%97/
 - title: Génesis 31 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/31/
   type: bible
+  zh:
+    title: 创世记 31（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/31/
 history:
 - date: '2026-10-12'
   change: El resumen añade el bálsamo curativo por el que se conocía la región (Jer 8:22; Perspicacia «Galaad», núm. 4, párr.
     7).
   source: jeremias-8
+  zh:
+    change: 摘要加上它出名的治病的乳香（耶8:22；《洞悉圣经》“基列”第4条第7段）。
 - date: '2026-10-12'
   change: La razón cita el párrafo 7 de «Galaad» y Jer 8:22, de donde sale el bálsamo del resumen.
   source: jeremias-8
+  zh:
+    change: 理由引用了“基列”第7段和耶8:22，摘要里的乳香就出自那里。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 基列
+  summary: 约旦河东的山区，在雅博河谷两边，因它的乳香出名。拉班在那里追上雅各，两人在一堆石头旁边立约讲和，他们称那堆石头为迦勒得。
+  reason: 《洞悉圣经》“基列”第4条第5和第7段，和“迦勒得”第2至4段；创31:21-25、47-49；耶8:22。OpenBible 的坐标：我们只取这个点。
+  coord_note: OpenBible 给这个山区的代表点。迦勒得的确切地点不知道。
+  checked_on: '2026-11-25'
+  status: pending

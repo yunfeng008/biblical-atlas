@@ -3,6 +3,8 @@ id: benaya-hijo-de-jeiel
 name: Benaya
 names:
 - name: Benaya
+  zh:
+    name: 比拿雅
 perspicacia: 1200000632#5
 disambiguation: El levita asafita abuelo de Jahaziel (2Cr 20:14); no el hijo de Jehoiadá, el piratonita, el simeonita ni los
   músicos de David.
@@ -27,6 +29,9 @@ links:
 - title: 'Perspicacia: «Benaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Benaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比拿雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%BF%E9%9B%85/
 relations:
 - type: kin
   person: jeiel-hijo-de-matanias
@@ -37,5 +42,15 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下20:14：耶利的儿子比拿雅。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 亚萨后代的利未人、雅哈悉的祖父（代下20:14）；不是耶何耶大的儿子、比拉顿人、西缅人，也不是大卫的乐师。
+  name: 比拿雅
+  reason: 《洞悉圣经》“比拿雅”第5条；代下20:14。
+  summary: 亚萨后代的利未人，耶利的儿子，雅哈悉的祖父；雅哈悉就是在入侵面前向约沙法说话的利未人。
+  checked_on: '2026-11-27'
+  status: pending

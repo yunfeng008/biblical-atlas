@@ -3,6 +3,8 @@ id: harbona
 name: Harboná
 names:
 - name: Harboná
+  zh:
+    name: 哈波拿
 perspicacia: '1200001874'
 summary: Funcionario de la corte de Asuero. Estaba entre los siete que el rey mandó a llamar a Vasti, y en el banquete de
   Ester le hizo saber que Hamán había levantado un madero para Mardoqueo.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Harboná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Harbon%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈波拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%B3%A2%E6%8B%BF/
 relations:
 - type: tie
   person: jerjes-i
@@ -27,5 +32,14 @@ relations:
   reason: 'Est 1:10 (también 7:9): uno de los funcionarios de la corte del rey Asuero.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:10（另见7:9）：亚哈随鲁王宫廷官员之一。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 哈波拿
+  reason: 《洞悉圣经》“哈波拿”；斯1:10-12；7:9、10。
+  summary: 亚哈随鲁王的宫廷官员。他是王派去召瓦实提的七个人之一；在以斯帖的筵席上，他告诉王哈曼已经为末底改竖起了木架。
+  checked_on: '2026-11-27'
+  status: pending

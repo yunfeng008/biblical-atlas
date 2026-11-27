@@ -3,6 +3,8 @@ id: levi-hijo-de-simeon
 name: Leví
 names:
 - name: Leví
+  zh:
+    name: '利未'
 perspicacia: 1200002727#2
 disambiguation: Leví hijo de Simeón (Lu 3:29, 30); no Leví hijo de Jacob, ni Leví hijo de Melquí, ni el apóstol Mateo.
 distinct_from:
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Leví»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lev%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利未”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%9C%AA/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: simeon-hijo-de-judas
@@ -31,5 +39,14 @@ relations:
   reason: 'Lu 3:29, 30: Leví, hijo de Simeón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:29、30：利未是西缅的儿子。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '利未'
+  disambiguation: '西缅的儿子利未（路3:29、30）；不是雅各的儿子利未，不是麦基的儿子利未，也不是使徒马太。'
+  summary: '耶稣的祖先，属拿单一系，在所罗巴伯之前。路加称他为西缅的儿子。'
+  reason: '《洞悉圣经》“利未”第2条；路3:29。'
+  checked_on: '2026-11-25'
+  status: pending

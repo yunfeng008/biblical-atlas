@@ -2,6 +2,8 @@
 id: babilonia-bajo-los-partos
 title: Los partos dominan Babilonia
 date:
+  zh:
+    text: '公元前2世纪中叶'
   from: -199
   to: -100
   precision: range
@@ -23,3 +25,11 @@ sources:
 search: partos Babilonia
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '帕提亚人统治巴比伦'
+  summary: '在米特里达梯一世王的统治下，帕提亚人控制巴比伦。他们在公元1世纪仍保持独立，不受罗马控制。'
+  reason: '《洞悉圣经》「巴比伦」第2条：公元前2世纪中叶时，米特里达梯一世和帕提亚人已经统治该城；「帕提亚人」说他们在公元1世纪仍独立。'
+  search: '帕提亚人 巴比伦'
+  checked_on: '2026-11-25'
+  status: pending

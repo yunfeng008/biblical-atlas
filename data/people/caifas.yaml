@@ -3,8 +3,13 @@ id: caifas
 name: Caifás
 names:
 - name: Caifás
+  zh:
+    name: '该亚法'
 - name: José Caifás
   note: Nombre completo que da Perspicacia.
+  zh:
+    name: '约瑟·该亚法'
+    note: '《洞悉圣经》给出的全名。'
 date:
   from: 18
   to: 36
@@ -13,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 18 a c. 36 e.c.
+  zh:
+    text: '约公元18年到约公元36年'
 relations:
 - type: kin
   person: anas
@@ -24,6 +31,8 @@ relations:
   reason: Jn 18:13 dice que Anás era el suegro de Caifás.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约18:13说亚那是该亚法的岳父。'
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -36,6 +45,8 @@ relations:
     duda.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太26:3和26:57提到该亚法的院子和房子；附录B12-B把这房子定在耶路撒冷，带问号。'
 summary: Sumo sacerdote de c. 18 a c. 36 e.c. y yerno de Anás. Dirigió el complot contra Jesús, lo juzgó ante el
   Sanedrín y siguió persiguiendo a los apóstoles.
 reason: Perspicacia «Caifás» (párr. 2-4) y las notas de Mt 26:3 y Jn 11:49 dan los años del cargo.
@@ -54,10 +65,23 @@ links:
 - title: 'Perspicacia: «Caifás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Caif%C3%A1s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“该亚法”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%AF%A5%E4%BA%9A%E6%B3%95/'
 - title: Mateo 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/26/
   type: bible
+  zh:
+    title: '马太福音 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/26/'
 search: Caifás
 perspicacia: '1200000856'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '该亚法'
+  summary: '约公元18年到约公元36年的大祭司，是亚那的女婿。他策划谋害耶稣，在公会前审判耶稣，后来继续迫害使徒。'
+  reason: '《洞悉圣经》“该亚法”（第2-4段）以及太26:3和约11:49的注释给出他任职的年份。'
+  search: '该亚法'
+  checked_on: '2026-11-25'
+  status: pending

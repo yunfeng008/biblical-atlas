@@ -3,8 +3,13 @@ id: libia
 name: Libia
 names:
 - name: Libia
+  zh:
+    name: 利比亚
 - name: Regiones de Libia cerca de Cirene
   note: 'Así la nombra Hch 2:10: su parte occidental, según Perspicacia.'
+  zh:
+    name: 利比亚靠近古利奈的地区
+    note: 徒2:10这样叫它：按《洞悉圣经》，是它的西部。
 type: region
 lat: 32.820946
 lon: 21.851229
@@ -25,8 +30,21 @@ links:
 - title: 'Perspicacia: «Libia, libios»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Libia-libios/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“利比亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%AF%94%E4%BA%9A/
 - title: Hechos 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/2/
   type: bible
+  zh:
+    title: 使徒行传 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/2/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 用古利奈的点代表整个利比亚，就是古利奈那个条目的同一个点；跟徒2:10提到的地区相符。
+  name: 利比亚
+  reason: 《洞悉圣经》“利比亚，利比亚人”第1至3段；徒2:10。OpenBible 的坐标：我们只取这个点。
+  summary: 北非在埃及以西的土地。埃及军队里有利比亚人，他们攻打过犹大。公元33年五旬节，在耶路撒冷有来自靠近古利奈地区的犹太人和皈依者。
+  checked_on: '2026-11-25'
+  status: pending

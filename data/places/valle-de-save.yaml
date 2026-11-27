@@ -3,12 +3,20 @@ id: valle-de-save
 name: Valle de Savé
 names:
 - name: Valle de Savé
+  zh:
+    name: '沙微谷'
 - name: Valle del Rey
   note: Otro nombre que le da Gé 14:17; Perspicacia cree que es el mismo valle de 2Sa 18:18.
+  zh:
+    name: '王谷'
+    note: '创14:17给的另一个名字；《洞悉圣经》认为它就是撒下18:18的那片山谷。'
 parts:
 - name: Monumento de Absalón
   note: Columna que Absalón se levantó en este valle por no tener hijo varón (2Sa 18:18; Perspicacia «Absalón»). No es otro
     nombre del valle.
+  zh:
+    name: '押沙龙纪念碑'
+    note: '押沙龙因为没有儿子，在这片山谷为自己立的柱子（撒下18:18；《洞悉圣经》“押沙龙”）。不是这片山谷的另一个名字。'
 type: valley
 lat: null
 lon: null
@@ -31,6 +39,10 @@ candidates:
   note: 'Centro: punto de OpenBible en la unión de los valles de Cedrón y de Hinón. Radio nuestro.'
   coord_source: openbible:a402ee4
   coord_url: https://www.openbible.info/geo/ancient/a402ee4/valley-of-shaveh
+  zh:
+    name: '在耶路撒冷附近'
+    reason: '《洞悉圣经》把它放在耶路撒冷附近的可能位置，约瑟夫把押沙龙的纪念碑放在那里，但说确切地点查不出来。'
+    note: '中心：OpenBible 在汲沦溪谷和欣嫩谷交汇处的点。半径是我们定的。'
 summary: Valle donde el rey de Sodoma salió al encuentro de Abrán tras su victoria y donde Melquisedec lo bendijo. Estaba,
   probablemente, cerca de Jerusalén. Absalón se levantó allí una columna con su nombre.
 reason: Perspicacia «Savé, Llanura baja de»; Gé 14:17, 18. Hoy no se puede fijar el sitio exacto.
@@ -44,9 +56,20 @@ links:
 - title: 'Perspicacia: «Savé, Llanura baja de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sav%C3%A9-Llanura-baja-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙微平原”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E5%BE%AE%E5%B9%B3%E5%8E%9F/'
 history:
 - date: '2026-09-29'
   change: El resumen añade la columna de Absalón en el valle del Rey (2Sa 18:18; Perspicacia «Absalón»).
   source: 2-samuel-18
+  zh:
+    change: '摘要补充了王谷里的押沙龙柱子（撒下18:18；《洞悉圣经》“押沙龙”）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '沙微谷'
+  summary: '所多玛王出来迎接亚伯兰的山谷，那是在他得胜之后，麦基洗德在那里祝福他。它可能在耶路撒冷附近。押沙龙在那里为自己立了一根柱子，留作纪念。'
+  reason: '《洞悉圣经》“沙微平原”；创14:17、18。今天不能定出确切地点。'
+  checked_on: '2026-11-25'
+  status: pending

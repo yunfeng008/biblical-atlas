@@ -3,6 +3,8 @@ id: bimhal
 name: Bimhal
 names:
 - name: Bimhal
+  zh:
+    name: 比哈
 perspicacia: '1200000741'
 summary: Aserita, hijo de Jaflet, uno de los jefes principales de la tribu.
 reason: Perspicacia «Bimhal»; 1Cr 7:30, 33, 40.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Bimhal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bimhal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“宾哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%BE%E5%93%88/
 relations:
 - type: kin
   person: jaflet
@@ -23,5 +28,14 @@ relations:
   reason: 1Cr 7:33 lo cuenta entre los hijos de Jaflet.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:33把他算在雅弗勒的儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 比哈
+  reason: 《洞悉圣经》“比哈”；代上7:30、33、40。
+  summary: 亚设人，雅弗勒的儿子，支派的主要首领之一。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,9 +3,14 @@ id: lakis
 name: Lakís
 names:
 - name: Lakís
+  zh:
+    name: 拉吉
 - name: Tell ed-Duweir (Tel Lakhish)
   modern: true
   note: Montículo con el que Perspicacia identifica hoy la ciudad, unos 24 km al oeste de Hebrón.
+  zh:
+    name: 特尔·杜韦尔（特尔·拉吉）
+    note: 《洞悉圣经》认为今天这座城就是这个土丘，在希伯仑以西约24公里。
 type: city
 lat: 31.565278
 lon: 34.849167
@@ -36,15 +41,31 @@ links:
 - title: 'Perspicacia: «Lakís»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lak%C3%ADs/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉吉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E5%90%89/
 - title: 2 Reyes 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/18/
   type: bible
+  zh:
+    title: 列王纪下 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/18/
 history:
 - date: '2026-09-29'
   change: El resumen no decía que Josué conquistó la ciudad (Jos 10:31, 32; Perspicacia «Lakís», párr. 2).
   source: josue-10
+  zh:
+    change: 摘要没有说约书亚攻取了这座城（书10:31、32；《洞悉圣经》“拉吉”第2段）。
 - date: '2026-09-29'
   change: La razón cita ahora la conquista de Josué y el párrafo de Perspicacia que la cuenta.
   source: josue-10
+  zh:
+    change: 理由现在引用约书亚的征服和《洞悉圣经》讲述它的那一段。
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: 拉吉
+  reason: 《洞悉圣经》“拉吉”第1、2、5和第7段：特尔·杜韦尔，在希伯仑以西约24公里；书10:31、32；王下18:14和耶34:7。OpenBible：只取这个点。
+  summary: 示非拉的坚固城，在耶路撒冷到埃及的路上。约书亚围攻第二天就攻取了它；西拿基立在公元前732年围攻它，它是最后倒在巴比伦面前的几座城之一。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jahat-izharita
 name: Jáhat
 names:
 - name: Jáhat
+  zh:
+    name: 雅哈
 perspicacia: 1200002289#4
 disambiguation: El izharita de 1Cr 24:22; no Jáhat hijo de Simeí, el guersonita, ni los demás Jáhat que numera Perspicacia.
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Jáhat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/J%C3%A1hat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%93%88/
 relations:
 - type: kin
   person: selomit-descendiente-de-izhar
@@ -31,5 +36,15 @@ relations:
     Selomot.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:22把他列在示罗密的儿子之中；《洞悉圣经》“雅哈”第4条说他通过示罗密出自益悉。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 代上24:22的益悉人；不是示每的儿子（革顺人），也不是《洞悉圣经》编号的其他雅哈。
+  name: 雅哈
+  reason: 《洞悉圣经》“雅哈”第4条；代上24:22。
+  summary: 在大卫统治时期服侍的利未人；他出自哥辖的儿子益悉，经由示罗密。
+  checked_on: '2026-11-27'
+  status: pending

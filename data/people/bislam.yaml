@@ -3,6 +3,8 @@ id: bislam
 name: Bislam
 names:
 - name: Bislam
+  zh:
+    name: 比施兰
 perspicacia: '1200000752'
 date:
   from: -521
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 522 a.e.c.
+  zh:
+    text: 公元前522年
 summary: Opositor a la reconstrucción del templo. Con Mitrídates, Tabeel y otros compañeros escribió al rey persa Artajerjes
   una carta en arameo con acusaciones falsas contra los judíos.
 reason: Perspicacia «Bislam» y «Artajerjes», núm. 1; Esd 4:7. Fecha del reinado de ese Artajerjes (estudio 3).
@@ -24,6 +28,9 @@ links:
 - title: 'Perspicacia: «Bislam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bislam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比施兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%96%BD%E5%85%B0/
 relations:
 - type: accompanies
   person: mitridates-opositor-del-templo
@@ -36,6 +43,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 522 a.e.c.
+    zh:
+      text: 公元前522年
   sources:
   - esdras-4
   - it-bislam
@@ -44,6 +53,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉4:7：比施兰、米特利达和他别一起给亚达薛西写信。
 - type: accompanies
   person: tabeel-opositor-del-templo
   word: fellow_worker
@@ -55,6 +66,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 522 a.e.c.
+    zh:
+      text: 公元前522年
   sources:
   - esdras-4
   - it-bislam
@@ -63,6 +76,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉4:7：比施兰、米特利达和他别一起给亚达薛西写信。
 - type: lived_in
   place: region-de-samaria
   date:
@@ -73,6 +88,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 522 a.e.c.
+    zh:
+      text: 公元前522年
   inferred: true
   sources:
   - it-artajerjes
@@ -82,5 +99,14 @@ relations:
     del estudio 3.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚达薛西”第1条说，拉4:7的信出自撒马利亚各城的人。年份见研究3。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 比施兰
+  reason: 《洞悉圣经》“比施兰”和“亚达薛西”第1条；拉4:7。这位亚达薛西在位的时间见研究3。
+  summary: 反对重建圣殿的人。他和米特利达、他别及其他同伴一起，用亚兰文给波斯王亚达薛西写信，用假指控告犹大人。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: maaseya-levita-que-explico-la-ley
 name: Maaseya
 names:
 - name: Maaseya
+  zh:
+    name: 玛西雅
 perspicacia: 1200002811#15
 disambiguation: El levita Maaseya que explicaba la Ley (Ne 8:7); no el Maaseya que estaba a la derecha de Esdras ni los demás
   Maaseya.
@@ -35,6 +37,9 @@ links:
 - title: 'Perspicacia: «Maaseya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maaseya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%A5%BF%E9%9B%85/
 relations:
 - type: accompanies
   person: esdras
@@ -46,6 +51,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   sources:
   - nehemias-8
   - it-maaseya
@@ -53,5 +60,15 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼8:7-9：他在公元前455年七月，向百姓讲解以斯拉宣读的律法。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 讲解律法的利未人玛西雅（尼8:7）；不是站在以斯拉右边的玛西雅，也不是其他的玛西雅。
+  name: 玛西雅
+  reason: 《洞悉圣经》“玛西雅”第15条；尼8:7。
+  summary: 利未人，和其他人一起向百姓讲解以斯拉在耶路撒冷宣读的律法的意思。
+  checked_on: '2026-11-27'
+  status: pending

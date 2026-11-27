@@ -3,6 +3,8 @@ id: tarso
 name: Tarso
 names:
 - name: Tarso
+  zh:
+    name: '大数'
 type: city
 lat: 36.913028
 lon: 34.892056
@@ -22,8 +24,20 @@ links:
 - title: 'Perspicacia: «Tarso»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tarso/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“大数”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E6%95%B0/'
 - title: Hechos 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/22/
   type: bible
+  zh:
+    title: '使徒行传 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/22/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '大数'
+  summary: '基利家的首府、保罗的家乡，一世纪时以学术中心闻名。保罗第一次去耶路撒冷之后回到了这里。'
+  reason: '《洞悉圣经》“大数”（第1、4、6段）；徒9:30；11:25；21:39；22:3。坐标来自 OpenBible：只取该点。'
+  checked_on: '2026-11-25'
+  status: pending

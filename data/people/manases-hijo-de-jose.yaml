@@ -3,6 +3,8 @@ id: manases-hijo-de-jose
 name: Manasés
 names:
 - name: Manasés
+  zh:
+    name: 玛拿西
 perspicacia: 1200002882#1
 disambiguation: Manasés hijo de José, de quien viene la tribu; no el rey Manasés de Judá.
 distinct_from:
@@ -26,12 +28,21 @@ links:
 - title: 'Perspicacia: «Manasés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Manas%C3%A9s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛拿西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8B%BF%E8%A5%BF/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 - title: Génesis 48 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/48/
   type: bible
+  zh:
+    title: 创世记 48（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/48/
 relations:
 - type: kin
   person: jose-hijo-de-jacob
@@ -49,6 +60,8 @@ relations:
   reason: Gé 41:50, 51.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 创41:50、51。
 - type: kin
   person: asenat
   word: mother
@@ -60,6 +73,8 @@ relations:
   reason: Gé 41:50.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创41:50。
 - type: kin
   person: efrain
   word: brother
@@ -72,6 +87,8 @@ relations:
   reason: 'Gé 41:51, 52: Manasés es el primero y Efraín el segundo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创41:51、52：玛拿西是长子，以法莲是次子。
 - type: born_in
   place: egipto
   inferred: false
@@ -83,6 +100,8 @@ relations:
   reason: 'Gé 41:50, 51: nace de Asenat en Egipto, antes del hambre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创41:50、51：他在饥荒之前生于埃及，母亲是亚西纳。
 - type: kin
   person: jacob
   word: grandfather
@@ -93,5 +112,15 @@ relations:
   reason: 'Gé 48:5: Jacob, padre de José, lo declara hijo suyo, como a Rubén y Simeón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创48:5：约瑟的父亲雅各宣布他为自己的儿子，像流便和西缅一样。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 约瑟的儿子玛拿西，玛拿西支派的祖先；不是犹大的玛拿西王。
+  name: 玛拿西
+  reason: 《洞悉圣经》“玛拿西”第1条；创41:50、51。
+  summary: 约瑟和亚西纳的长子，生在埃及。雅各收他为自己的儿子，但祝福时却把优先给了他年幼的弟弟以法莲。玛拿西支派由他而来。
+  checked_on: '2026-11-27'
+  status: pending

@@ -4,10 +4,19 @@ name: Juan Marcos
 names:
 - name: Juan
   note: Nombre hebreo.
+  zh:
+    name: '约翰'
+    note: '希伯来名字。'
 - name: Marcos
   note: Sobrenombre romano.
+  zh:
+    name: '马可'
+    note: '罗马绰号。'
 - name: Juan Marcos
   note: Forma que usa Hechos.
+  zh:
+    name: '约翰马可'
+    note: '使徒行传用的形式。'
 disambiguation: Juan, de sobrenombre Marcos, hijo de María de Jerusalén y primo de Bernabé; escribió el Evangelio de Marcos.
   No es el apóstol Juan, ni Juan el Bautista, ni los demás Juan.
 distinct_from:
@@ -33,25 +42,39 @@ links:
 - title: 'Perspicacia: «Marcos»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Marcos/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“马可”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%A9%AC%E5%8F%AF/'
 - title: Hechos 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/13/
   type: bible
+  zh:
+    title: '使徒行传 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/13/'
 perspicacia: '1200002902'
 history:
 - date: '2026-09-29'
   change: 'Se añade que quizá era el joven de Mr 14:51, 52: Perspicacia «Marcos» lo cree probable y la nota de estudio lo
     da como posible.'
+  zh:
+    change: '加上他可能是可14:51、52的青年：《洞悉圣经》“马可”认为很可能，学习注释认为可能。'
   source: marcos-14
 - date: '2026-09-29'
   change: La razón cita ahora Mr 14:51, 52, de donde sale lo del joven que huyó.
+  zh:
+    change: 'reason 现在引用可14:51、52，青年逃走的事就出自那里。'
   source: marcos-14
 - date: '2026-09-29'
   change: La relación con Pablo de 60-61 pasa a decir colaborador en los dos sentidos, como lo llama Col 4:11; el resto de
     la lista no cambia.
+  zh:
+    change: '60–61年与保罗的关系现在按西4:11的说法，在两方面都写同工；其余不变。'
   source: colosenses-4
 - date: '2026-10-14'
   change: El resumen acababa en Perga. Perspicacia «Marcos» lo pone luego con Pablo en Roma y con Pedro en Babilonia. Sigue
     la vuelta a Jerusalén (Hch 13:13); la frase de Getsemaní se acorta por las 40 palabras.
+  zh:
+    change: '摘要原来只写到别加。《洞悉圣经》“马可”说他后来在罗马和保罗在一起，在巴比伦和彼得在一起。仍保留回耶路撒冷（徒13:13）；客西马尼那句因40词限制缩短了。'
   source: 1-pedro-5
 checked_on: '2026-10-14'
 status: verified
@@ -73,6 +96,8 @@ relations:
   reason: Va como ayudante al empezar el primer viaje y se vuelve a Jerusalén desde Perga (Hch 12:25; 13:5, 13).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '第一次旅程开始时他作为助手同行，从别加回到耶路撒冷（徒12:25；13:5、13）。'
 - type: accompanies
   person: bernabe
   date:
@@ -91,6 +116,8 @@ relations:
   reason: Tras la disputa con Pablo, Bernabé se lo lleva a Chipre (Hch 15:39).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '和保罗争论之后，巴拿巴带他去了塞浦路斯（徒15:39）。'
 - type: accompanies
   person: pablo
   word: fellow_worker
@@ -110,6 +137,8 @@ relations:
   reason: Está con Pablo en Roma, es uno de sus colaboradores judíos y saluda a Colosas y a Filemón (Col 4:10, 11; Flm 24).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '他在罗马和保罗在一起，是保罗的犹太同工之一，向歌罗西人和腓利门问候（西4:10、11；门24）。'
 - type: kin
   person: maria-madre-de-juan-marcos
   word: mother
@@ -122,6 +151,8 @@ relations:
     5.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒12:12说到玛利亚的家，“约翰的母亲，就是那称呼马可的约翰”。《洞悉圣经》“马可”和“玛利亚”第5条。'
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -132,3 +163,12 @@ relations:
     de María de Jerusalén.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒12:12、25：他母亲在耶路撒冷有房子，巴拿巴和扫罗从那里带他走；《洞悉圣经》称他为耶路撒冷的玛利亚的儿子。'
+zh:
+  name: '约翰马可'
+  disambiguation: '约翰，又名马可，耶路撒冷的玛利亚的儿子，巴拿巴的表兄弟；写了马可福音。他不是使徒约翰，不是施洗者约翰，也不是其他的约翰。'
+  summary: '耶路撒冷的玛利亚的儿子，巴拿巴的表兄弟；写了马可福音。他在别加离开第一次旅程，回到耶路撒冷；后来在罗马和保罗在一起，在巴比伦和彼得在一起。也许他就是从客西马尼赤身逃走的青年。'
+  reason: '《洞悉圣经》“马可”认定他就是使徒行传的约翰马可和徒13:5、13的约翰，并认为他很可能就是可14:51、52的青年。'
+  checked_on: '2026-11-25'
+  status: pending

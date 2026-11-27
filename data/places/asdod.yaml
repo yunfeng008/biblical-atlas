@@ -4,11 +4,20 @@ name: Asdod
 names:
 - name: Asdod
   note: Nombre hebreo, el que usa la Traducción del Nuevo Mundo en Hch 8:40.
+  zh:
+    name: '亚锁都'
+    note: '希伯来语名字，新世界译本在徒8:40用这个名字。'
 - name: Azoto
   note: Nombre griego con el que se la conocía en el siglo I.
+  zh:
+    name: '亚锁都'
+    note: '希腊语名字，公元1世纪通用的叫法。'
 - name: Esdud (Tel Ashdod)
   modern: true
   note: Lugar con el que Perspicacia identifica la ciudad antigua.
+  zh:
+    name: '埃斯杜德（特尔阿什杜德）'
+    note: '《洞悉圣经》认为古城就在这个地方。'
 type: city
 lat: 31.7572
 lon: 34.6578
@@ -36,8 +45,20 @@ links:
 - title: 'Perspicacia: «Asdod»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asdod/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚实突”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%AE%9E%E7%AA%81/'
 - title: Hechos 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/8/
   type: bible
+  zh:
+    title: '使徒行传 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/8/'
 checked_on: '2026-10-15'
 status: verified
+zh:
+  name: '亚锁都'
+  summary: '非利士的城市，是最重要的五座城之一，在沿海的军用大道旁。罗马重建了它；腓力给埃塞俄比亚人施洗后到了那里，继续传道，直到凯撒里亚。'
+  reason: '《洞悉圣经》“亚实突”（第2和第10段）；徒8:40的学习注释，解释了这两个名字。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

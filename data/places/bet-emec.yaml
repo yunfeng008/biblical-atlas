@@ -3,11 +3,19 @@ id: bet-emec
 name: Bet-Émec
 names:
 - name: Bet-Émec
+  zh:
+    name: '伯以墨'
 - name: Bet-émeq
   note: Grafía de Perspicacia.
+  zh:
+    name: '伯以墨'
+    note: '《洞悉圣经》的拼写。'
 - name: Tell Mimas (Tel Bet HaʽEmeq)
   modern: true
   note: Sitio con el que Perspicacia identifica la ciudad; cerca queda el pueblo abandonado de ʽAmqa, que guarda el nombre.
+  zh:
+    name: '特尔米马斯（特尔伯以墨）'
+    note: '《洞悉圣经》认定该城为此遗址；附近有废弃的阿姆卡村，保留了名称。'
 type: city
 lat: 32.965833
 lon: 35.151944
@@ -26,8 +34,21 @@ links:
 - title: 'Perspicacia: «Bet-émeq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-%C3%A9meq/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯以墨”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E4%BC%8A%E9%BA%A6/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '伯以墨'
+  summary: '亚设的一座城，被认定为特尔米马斯，位于亚柯东北8公里。附近的阿姆卡村似乎保留了其名称。'
+  reason: '《洞悉圣经》“伯以墨”；书19:27。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在特尔米马斯（特尔伯以墨）的点。'
+  checked_on: '2026-11-25'
+  status: pending

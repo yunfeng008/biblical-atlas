@@ -3,6 +3,8 @@ id: elieho-enai-hijo-de-meselemias
 name: Elieho-Enái
 names:
 - name: Elieho-Enái
+  zh:
+    name: 以利何乃
 perspicacia: 1200001301#1
 disambiguation: El hijo de Meselemías, portero (1Cr 26:3); no los otros Elieho-enai de Perspicacia «Elieho-enai».
 summary: Séptimo hijo del coreíta Meselemías, nombrado portero en días de David.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Elieho-enai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elieho-enai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利约埃奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E7%BA%A6%E5%9F%83%E5%A5%88/
 relations:
 - type: kin
   person: meselemias
@@ -25,7 +30,17 @@ relations:
   reason: 1Cr 26:2, 3 lo nombra el séptimo de los hijos de Meselemías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:2、3说他是米施利米雅的第七个儿子。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - elieho-enai-hijo-de-zerahias
+
+zh:
+  disambiguation: 米施利米雅的儿子、守门人（代上26:3）；不是《洞悉圣经》“以利何乃”条下的其他以利何乃。
+  name: 以利何乃
+  reason: 《洞悉圣经》“以利何乃”第1条；代上26:3。
+  summary: 可拉后代米施利米雅的第七个儿子，大卫时代被任命为守门人。
+  checked_on: '2026-11-27'
+  status: pending

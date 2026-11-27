@@ -3,8 +3,13 @@ id: jacob
 name: Jacob
 names:
 - name: Jacob
+  zh:
+    name: 雅各
 - name: Israel
   note: Nombre que recibió tras luchar con un ángel junto al Jaboq (Gé 32:28).
+  zh:
+    name: 以色列
+    note: 在雅博渡口与天使摔跤后得的名（创32:28）。
 date:
   from: -1857
   to: -1710
@@ -13,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1858-1711 a.e.c.
+  zh:
+    text: 公元前1858-1711年
 disambiguation: Jacob hijo de Isaac, llamado Israel; no el Jacob padre de José, el esposo de María.
 summary: Hijo de Isaac y Rebeca, gemelo menor de Esaú. Vivió veinte años en Harán, donde se casó con Lea y Raquel. De sus
   doce hijos salieron las tribus de Israel. Murió en Egipto a los 147 años.
@@ -60,9 +67,15 @@ links:
 - title: 'Perspicacia: «Jacob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jacob/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅各”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%90%84/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: isaac
@@ -81,6 +94,8 @@ relations:
   reason: 'Perspicacia «Jacob», párr. 2: hijo de Isaac y Rebeca (Gé 25:24-26).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“雅各”第2段：他是以撒和利百加的儿子（创25:24-26）。
 - type: kin
   person: rebeca
   word: mother
@@ -92,6 +107,8 @@ relations:
   reason: 'Perspicacia «Jacob», párr. 2: hijo de Isaac y Rebeca (Gé 25:24-26).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“雅各”第2段：他是以撒和利百加的儿子（创25:24-26）。
 - type: lived_in
   place: haran
   date:
@@ -102,6 +119,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1781-1761 a.e.c.
+    zh:
+      text: 公元前1781-1761年
   inferred: false
   sources:
   - si-3
@@ -113,6 +132,8 @@ relations:
     años.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 研究3把他逃往哈兰定在公元前1781年、返回定在公元前1761年；《洞悉圣经》“雅各”第10段算作二十年。
 - type: lived_in
   place: siquem
   inferred: false
@@ -122,6 +143,8 @@ relations:
   reason: 'Perspicacia «Jacob», párr. 28: compró un terreno junto a Siquem y se quedó allí (Gé 33:18-20).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“雅各”第28段：他在示剑旁边买了一块地，住在那里（创33:18-20）。
 - type: lived_in
   place: betel
   inferred: false
@@ -131,6 +154,8 @@ relations:
   reason: 'Perspicacia «Jacob», párr. 30 a 32: por mandato de Dios se trasladó a Betel y vivió allí un tiempo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“雅各”第30至32段：他按上帝的命令迁往伯特利，在那里住了一段时间。
 - type: lived_in
   place: hebron
   inferred: false
@@ -141,6 +166,8 @@ relations:
   reason: 'Perspicacia «Jacob», párr. 34: se trasladó a Hebrón, donde vivía Isaac (Gé 35:27).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“雅各”第34段：他迁往希伯仑，以撒住在那里（创35:27）。
 - type: lived_in
   place: egipto
   date:
@@ -151,6 +178,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1728-1711 a.e.c.
+    zh:
+      text: 公元前1728-1711年
   inferred: false
   sources:
   - it-jacob
@@ -164,6 +193,8 @@ relations:
   reason: 'Perspicacia «Jacob», párr. 38 y 41: llegó a Egipto en 1728 y murió allí en 1711, tras 17 años (Gé 47:28).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“雅各”第38和41段：他于公元前1728年到了埃及，在那里住了17年后，于公元前1711年去世（创47:28）。
 - type: died_in
   place: egipto
   date:
@@ -174,6 +205,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1711 a.e.c.
+    zh:
+      text: 公元前1711年
   inferred: false
   sources:
   - it-jacob
@@ -184,6 +217,8 @@ relations:
   reason: 'Perspicacia «Jacob», párr. 41: murió en 1711 a.e.c. después de vivir 17 años en Egipto (Gé 47:28).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“雅各”第41段：他在埃及住了17年后，于公元前1711年去世（创47:28）。
 - type: lived_in
   place: beer-seba
   inferred: false
@@ -193,6 +228,8 @@ relations:
   reason: 'Gé 28:10: sale de Beer-Seba hacia Harán; Perspicacia «Jacob», párr. 10: tenía 77 años.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创28:10：他离开别是巴，往哈兰去；《洞悉圣经》“雅各”第10段：他当时77岁。
 - type: kin
   person: laban
   word: uncle
@@ -204,6 +241,8 @@ relations:
   reason: 'Gé 28:2 y 29:10: Labán es hermano de su madre; desde la boda con Lea y Raquel, también su suegro.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创28:2和29:10：拉班是他母亲的兄弟；从他娶利亚和拉结起，拉班也是他的岳父。
 - type: kin
   person: lea
   word: wife
@@ -218,6 +257,8 @@ relations:
   reason: 'Gé 29:23-25: Labán le da a Lea en la noche de bodas; Perspicacia «Lea», párr. 3: fue su primera esposa.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创29:23-25：新婚之夜拉班把利亚给了他；《洞悉圣经》“利亚”第3段：她是他的第一位妻子。
 - type: kin
   person: raquel
   word: wife
@@ -234,6 +275,8 @@ relations:
     Gé 46:19 la llama esposa de Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创29:18-28：雅各为她服侍了七年，娶利亚一周后，拉班把她给了他作妻子。创46:19称她为雅各的妻子。
 - type: kin
   person: bilha
   word: secondary_wife
@@ -247,6 +290,8 @@ relations:
   reason: 'Gé 30:3, 4: Raquel se la entrega como esposa; Perspicacia «Bilhá» la llama esposa secundaria.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创30:3、4：拉结把她给了雅各作妻子；《洞悉圣经》“辟拉”称她为妾。
 - type: kin
   person: zilpa
   word: secondary_wife
@@ -260,6 +305,8 @@ relations:
   reason: 'Gé 30:9: Lea se la entrega como esposa; Perspicacia «Zilpá» la llama esposa secundaria.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创30:9：利亚把她给了雅各作妻子；《洞悉圣经》“悉帕”称她为妾。
 - type: lived_in
   place: sucot
   inferred: false
@@ -270,6 +317,8 @@ relations:
   reason: 'Gé 33:17: se hizo allí una casa; Perspicacia «Jacob», núm. 1: quizá vivió allí varios años.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创33:17：他在那里为自己盖了房子；《洞悉圣经》“雅各”第1条：他也许在那里住了好几年。
 - type: lived_in
   place: padan-aram
   inferred: false
@@ -283,6 +332,8 @@ relations:
   reason: 'Gé 33:18: Jacob llegaba de Padán-Aram, donde había servido a Labán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创33:18：雅各从巴旦亚兰回来，他曾在那里服侍拉班。
 - type: lived_in
   place: mamre
   inferred: false
@@ -292,6 +343,8 @@ relations:
   reason: 'Gé 35:27: llegó a Mamré, junto a Quiryat-Arbá, es decir, Hebrón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创35:27：他到了幔利附近的基列亚巴，就是希伯仑。
 - type: lived_in
   place: canaan
   inferred: false
@@ -307,6 +360,8 @@ relations:
   reason: 'Gé 37:1: siguió viviendo en Canaán, donde su padre había residido como extranjero.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 创37:1：他继续住在迦南，他的父亲曾在那里寄居。
 - type: lived_in
   place: gosen
   inferred: false
@@ -316,6 +371,8 @@ relations:
   reason: 'Gé 47:27: Israel se quedó con su familia en la tierra de Gosén, en Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创47:27：以色列带着家人住在埃及的歌珊地。
 - type: kin
   person: abrahan
   word: grandfather
@@ -326,8 +383,18 @@ relations:
   reason: 'Gé 48:15, 16: llama a Abrahán e Isaac sus padres; Abrahán era el padre de Isaac, su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创48:15、16：他称亚伯拉罕和以撒为他的父；亚伯拉罕是以撒的父亲，也就是他的祖父。
 perspicacia: 1200002279#1
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - jacob-hijo-de-mattan
+
+zh:
+  disambiguation: 以撒的儿子雅各，又名以色列；不是马利亚的丈夫约瑟的父亲雅各。
+  name: 雅各
+  reason: 《洞悉圣经》“雅各”第1条第2、10、13、25和41段：他生于公元前1858年，死于公元前1711年。研究3的图表也是这几年。
+  summary: 以撒和利百加的儿子，是以扫的孪生弟弟。他在哈兰住了二十年，在那里娶了利亚和拉结。以色列的众支派从他的十二个儿子而来。他在埃及去世，享年147岁。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: lahmi
 name: Lahmí
 names:
 - name: Lahmí
+  zh:
+    name: 拉哈米
 perspicacia: '1200002666'
 summary: Gigante de los refaím de Gat, hermano de Goliat el guitita. Elhanán hijo de Jaír lo derribó en una guerra contra
   los filisteos. Según Perspicacia, el relato paralelo de Samuel lo nombraba antes de un error de copia.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Lahmí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lahm%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉哈米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E5%93%88%E7%B1%B3/
 - title: 1 Crónicas 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/20/
   type: bible
+  zh:
+    title: 历代志上 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/20/
 not_claimed:
 - 'Que fuera sin duda hermano del Goliat al que mató David: Perspicacia «Refaím» y «Goliat» ven posible que hubiera dos hombres
   con ese nombre.'
@@ -33,6 +41,8 @@ relations:
   reason: 1Cr 20:5 lo llama hermano de Goliat el guitita; Perspicacia «Lahmí» lo entiende del Goliat que venció David.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上20:5称他为迦特人歌利亚的兄弟；《洞悉圣经》“拉哈米”理解为大卫打败的那个歌利亚。
 - type: born_in
   place: gat
   inferred: false
@@ -42,6 +52,8 @@ relations:
   reason: 1Cr 20:8 lo cuenta entre los descendientes de los refaím en Gat; Perspicacia «Refaím» entiende que nacieron allí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上20:8把他算在迦特的利乏音人后代当中；《洞悉圣经》“利乏音人”认为他们生在那里。
 - type: died_in
   place: gob
   inferred: true
@@ -53,5 +65,16 @@ relations:
     Perspicacia «Lahmí» (Perspicacia «Gob»).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上20:5没有说他死在哪里。撒母耳记的平行记载把这次死放在迦布，如果那里读的是拉哈米，《洞悉圣经》“拉哈米”这样认为（《洞悉圣经》“迦布”）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 拉哈米
+  summary: 迦特的利乏音巨人，迦特人歌利亚的兄弟。睚珥的儿子伊勒哈难在和非利士人打仗的时候杀了他。按《洞悉圣经》的说法，撒母耳记的平行记载在抄写出错之前提到过他。
+  reason: 《洞悉圣经》“拉哈米”、“歌利亚”和“利乏音人”；代上20:5、8。
+  not_claimed:
+  - 他无疑是被大卫打死的歌利亚的兄弟：《洞悉圣经》“利乏音人”和“歌利亚”认为可能有两个同名的人。
+  checked_on: '2026-11-27'
+  status: pending

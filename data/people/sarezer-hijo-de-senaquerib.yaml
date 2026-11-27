@@ -3,6 +3,8 @@ id: sarezer-hijo-de-senaquerib
 name: Sarézer
 names:
 - name: Sarézer
+  zh:
+    name: 沙利色
 perspicacia: 1200003954#1
 disambiguation: El hijo de Senaquerib (Perspicacia «Sarézer», núm. 1); no el enviado de Betel en tiempos de Darío I (sarezer-de-betel,
   núm. 2).
@@ -19,12 +21,21 @@ links:
 - title: 'Perspicacia: «Sarézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sar%C3%A9zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙利薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E5%88%A9%E8%96%9B/
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: 列王纪下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: 以赛亚书 37（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/
 relations:
 - type: kin
   person: senaquerib
@@ -37,6 +48,8 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛37:38：亚得米勒和沙利色是西拿基立的儿子。
 - type: kin
   person: esar-hadon
   word: brother
@@ -47,5 +60,15 @@ relations:
   reason: Is 37:38 da a los dos como hijos de Senaquerib; Perspicacia «Sarézer», núm. 1, llama a Esar-Hadón su hermano.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛37:38说两人都是西拿基立的儿子；《洞悉圣经》“沙利色”第1条称以撒哈顿为他们的兄弟。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 西拿基立的儿子（《洞悉圣经》“沙利色”第1条）；不是大利乌一世时代伯特利派来的使者（第2条）。
+  name: 沙利色
+  reason: 《洞悉圣经》“沙利色”第1条；赛37:38；王下19:37。
+  summary: 亚述王西拿基立的儿子。他和亚得米勒一起在尼斯洛神的庙里杀了父亲，逃到亚拉腊。按他兄弟以撒哈顿的一块铭文，以撒哈顿后来去追捕凶手。
+  checked_on: '2026-11-27'
+  status: pending

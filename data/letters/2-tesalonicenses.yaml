@@ -17,6 +17,8 @@ recipients:
   text: Congregación de Tesalónica
   places:
   - tesalonica
+  zh:
+    text: '帖撒罗尼迦会众'
 people:
 - silas
 - timoteo
@@ -24,10 +26,14 @@ context_origin:
   summary: Pablo sigue en Corinto. Galión fue procónsul de Acaya del verano de 51 al verano de 52.
   sources:
   - si-3
+  zh:
+    summary: '保罗仍在哥林多。迦流在51年夏天到52年夏天任亚该亚方伯。'
 context_destination:
   summary: La misma congregación de la primera carta, todavía bajo persecución.
   sources:
   - it-tesalonicenses
+  zh:
+    summary: '和第一封信相同的会众，仍在受迫害。'
 reason: La Tabla de los libros y el estudio 3 dan Corinto y c. 51; 2Te 1:1 repite a los mismos tres remitentes.
 sources:
 - tnm-tabla
@@ -39,8 +45,19 @@ links:
 - title: 'Perspicacia: «Tesalonicenses, Cartas a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tesalonicenses-Cartas-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“帖撒罗尼迦前书、后书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%96%E6%92%92%E7%BD%97%E5%B0%BC%E8%BF%A6%E5%89%8D%E4%B9%A6%E5%90%8E%E4%B9%A6/'
 - title: 2 Tesalonicenses 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-tesalonicenses/1/
   type: bible
+  zh:
+    title: '帖撒罗尼迦后书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B8%96%E6%92%92%E7%BD%97%E5%B0%BC%E8%BF%A6%E5%90%8E%E4%B9%A6/1/'
 checked_on: '2026-09-28'
 status: verified
+zh:
+  book: '帖撒罗尼迦后书'
+  reason: '圣经卷目和研究3给出哥林多和约51年；帖后1:1重复提到相同的三位发信人。'
+  checked_on: '2026-11-25'
+  status: pending

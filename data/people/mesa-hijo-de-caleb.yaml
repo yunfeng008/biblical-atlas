@@ -3,6 +3,8 @@ id: mesa-hijo-de-caleb
 name: Mesá
 names:
 - name: Mesá
+  zh:
+    name: 米沙
 perspicacia: 1200003006#1
 summary: Hijo mayor de Caleb, el nieto de Pérez, en Judá. Fue padre de Zif; Perspicacia lo entiende como fundador de esa ciudad.
 reason: Perspicacia «Mesá», núm. 1, y «Zif», núm. 3; 1Cr 2:42.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mesá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mes%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%B2%99/
 relations:
 - type: kin
   person: caleb-hijo-de-hezron
@@ -24,9 +29,19 @@ relations:
   reason: '1Cr 2:42: Mesá, el primer hijo de Caleb, el hermano de Jerahmeel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:42：米沙是迦勒的长子，迦勒是耶拉篾的兄弟。
 disambiguation: Mesá hijo de Caleb, de Judá; no Mesá, el rey de Moab que se rebeló contra Israel.
 distinct_from:
 - mesa-rey-de-moab
 - mesa-hijo-de-saharaim
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 迦勒的儿子米沙，属犹大；不是反叛以色列的摩押王米沙。
+  name: 米沙
+  reason: 《洞悉圣经》“米沙”第1条和“西弗”第3条；代上2:42。
+  summary: 迦勒的长子，迦勒是法勒斯的孙子，属犹大。他是西弗的父亲；《洞悉圣经》认为他是那座城的建立者。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: mahla-hija-de-zelofehad
 name: Mahlá
 names:
 - name: Mahlá
+  zh:
+    name: 抹拉
 perspicacia: 1200002849#1
 disambiguation: Mahlá hija de Zelofehad; no el descendiente de Hamoléket de 1 Crónicas 7.
 summary: Primera en la lista de las hijas de Zelofehad, manasita. Junto con sus hermanas consiguió la herencia de su padre
@@ -18,15 +20,27 @@ links:
 - title: 'Perspicacia: «Mahlá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mahl%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛何拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E4%BD%95%E6%8B%89/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 - title: Números 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/27/
   type: bible
+  zh:
+    title: 民数记 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/27/
 - title: Números 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/36/
   type: bible
+  zh:
+    title: 民数记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/36/
 relations:
 - type: kin
   person: zelofehad
@@ -41,6 +55,8 @@ relations:
   reason: Nú 26:33 la nombra entre las hijas de Zelofehad.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:33把她列在西罗非哈的女儿中。
 - type: kin
   person: noa
   word: sister
@@ -53,6 +69,8 @@ relations:
   reason: 'Nú 26:33: Noá es otra de las hijas de Zelofehad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:33：挪阿也是西罗非哈的女儿之一。
 - type: kin
   person: hogla
   word: sister
@@ -65,6 +83,8 @@ relations:
   reason: 'Nú 26:33: Hoglá es otra de las hijas de Zelofehad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:33：曷拉也是西罗非哈的女儿之一。
 - type: kin
   person: milca-hija-de-zelofehad
   word: sister
@@ -77,6 +97,8 @@ relations:
   reason: 'Nú 26:33: Milcá es otra de las hijas de Zelofehad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:33：密迦也是西罗非哈的女儿之一。
 - type: kin
   person: tirza
   word: sister
@@ -89,7 +111,17 @@ relations:
   reason: 'Nú 26:33: Tirzá es otra de las hijas de Zelofehad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:33：得撒也是西罗非哈的女儿之一。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - mahla-de-hamoleket
+
+zh:
+  disambiguation: 西罗非哈的女儿抹拉；不是代上7章哈摩利吉的后代。
+  name: 抹拉
+  reason: 《洞悉圣经》“抹拉”第1条；民26:33。
+  summary: 西罗非哈的女儿中排在第一位的玛拿西人。她和姐妹们一起得到了父亲的产业，并嫁给了本支派的一位堂兄弟。
+  checked_on: '2026-11-27'
+  status: pending

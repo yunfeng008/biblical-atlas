@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 661-659 a.e.c.
+  zh:
+    text: '公元前661–659年'
 places:
 - jerusalen
 summary: Dos años en Jerusalén.
@@ -24,6 +26,15 @@ history:
 - date: '2026-09-28'
   change: Perspicacia «Amón» daba 661-660 a.e.c.; A6-B, más reciente, empieza el reinado de Josías en 659.
   source: tnm-a6-b
+  zh:
+    change: '《洞悉圣经》“亚们”条给出公元前661–660年；较新的附表A6-B从公元前659年开始算约西亚在位。'
 search: Amón rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '亚们在犹大作王'
+  summary: '在耶路撒冷作王两年。'
+  reason: '日期出自附表A6-B；本王在位到继任者登基为止。在位年数见王下21章。'
+  search: '亚们 王'
+  checked_on: '2026-11-27'
+  status: pending

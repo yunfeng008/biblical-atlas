@@ -3,6 +3,8 @@ id: joha-el-tizita
 name: Johá
 names:
 - name: Johá
+  zh:
+    name: 约哈
 perspicacia: 1200002487#1
 disambiguation: Johá el tizita, guerrero de David (1Cr 11:45); no el benjaminita cabeza de una familia de Jerusalén.
 distinct_from:
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Johá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joh%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%93%88/
 - title: 'Perspicacia: «Tizita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tizita/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“提悉人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E6%82%89%E4%BA%BA/
 relations:
 - type: kin
   person: simri-padre-de-jediael
@@ -31,6 +39,8 @@ relations:
   reason: 'Perspicacia «Simrí», núm. 2: probablemente era también padre de Johá, a quien 1Cr 11:45 llama hermano de Jediael.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“心利”第2条：心利很可能也是约哈的父亲，代上11:45称约哈为耶叠的兄弟。
 - type: tie
   person: david
   word: master
@@ -40,5 +50,15 @@ relations:
   reason: '1Cr 11:45: figura entre los valientes de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:45：他列在大卫的勇士当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 约哈
+  disambiguation: 提洗人约哈，大卫的勇士（代上11:45）；不是耶路撒冷一个家族的首领、那个便雅悯人。
+  summary: 提洗人，耶叠的兄弟，大卫的勇士之一。提洗人可能来自一个今天不知道的地方。
+  reason: 《洞悉圣经》“约哈”第1条、“提洗人”和“心利”第2条；代上11:45。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: abihail-hijo-de-huri
 name: Abihail
 names:
 - name: Abihail
+  zh:
+    name: 亚比亥
 - name: Abiháil
   note: Grafía de Perspicacia.
+  zh:
+    name: 亚比亥
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200000038#3
 disambiguation: Abihail hijo de Hurí (1Cr 5:13-17); no es ninguno de los otros Abihail que numera Perspicacia «Abiháil».
 distinct_from:
@@ -21,6 +26,9 @@ links:
 - title: 'Perspicacia: «Abiháil»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abih%C3%A1il/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E5%93%88/
 relations:
 - type: kin
   person: huri
@@ -31,6 +39,8 @@ relations:
   reason: 1Cr 5:14 da la línea de padre a hijo, de Buz a Abihail.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:14给出从布斯到亚比亥的父子世系。
 - type: lived_in
   place: galaad
   inferred: true
@@ -40,6 +50,8 @@ relations:
   reason: Perspicacia «Abiháil» lo sitúa en Galaad y Basán (1Cr 5:16).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚比亥”把他放在基列和巴珊（代上5:16）。
 - type: lived_in
   place: basan
   inferred: true
@@ -49,5 +61,15 @@ relations:
   reason: Perspicacia «Abiháil» lo sitúa en Galaad y Basán (1Cr 5:16).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚比亥”把他放在基列和巴珊（代上5:16）。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 户利的儿子亚比亥（代上5:13-17）；不是《洞悉圣经》“亚比亥”编号的其他亚比亥。
+  name: 亚比亥
+  reason: 《洞悉圣经》“亚比亥”第3条；代上5:13-17。
+  summary: 迦得人，户利的儿子、家族首领，定居在巴珊和基列。他有七个儿子。
+  checked_on: '2026-11-27'
+  status: pending

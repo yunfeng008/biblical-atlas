@@ -11,6 +11,8 @@ date:
   text: Fiesta de los Tabernáculos de 32 e.c.
   detail:
     month: tisri
+  zh:
+    text: '公元32年住棚节'
 places:
 - jerusalen
 - monte-moria
@@ -36,8 +38,20 @@ history:
   change: El último día (Jn 7:37-44, 21 de tisri) y la vuelta de los guardias con la defensa de Nicodemo (Jn 7:45-52) pasan
     a dos sucesos propios.
   source: juan-7
+  zh:
+    change: '最后一天（约7:37-44，提斯利月21日）和卫兵回来、尼哥底母为他辩护（约7:45-52）各立一件事。'
 - date: '2026-09-29'
   change: 'La vuelta de los guardias sin él sale del resumen: ahora es parte de nicodemo-defiende-a-jesus.'
   source: juan-7
+  zh:
+    change: '卫兵空手回来的事从概述中去掉：现在是 nicodemo-defiende-a-jesus 的一部分。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在住棚节教导；他们派卫兵去逮捕他'
+  summary: '过节的时候，众人议论耶稣。节期过半，他在圣殿里教导人；有人说他被鬼附，也有人信了他。法利赛人和祭司长派卫兵去逮捕他。'
+  reason: '附录A7-E的表格给出了时间和地点。约7:2和7:37的学习注释把节期定在32年秋天，最后一天是提斯利月21日。'
+  search: '住棚节 教导'
+  checked_on: '2026-11-25'
+  status: pending

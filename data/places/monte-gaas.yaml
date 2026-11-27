@@ -3,10 +3,15 @@ id: monte-gaas
 name: Monte Gaas
 names:
 - name: Monte Gaas
+  zh:
+    name: 迦实山
 parts:
 - name: Valles torrenciales de Gaas
   near: true
   note: Barrancos junto al monte, tierra de Hidái (2Sa 23:30); así los entiende Perspicacia «Gaas».
+  zh:
+    name: 迦实的急流谷
+    note: 山旁边的深谷，是希代的家乡（撒下23:30）；《洞悉圣经》“迦实”就是这样理解的。
 type: mountain
 lat: null
 lon: null
@@ -30,6 +35,10 @@ candidates:
   coord_source: openbible:ab05a42
   coord_url: https://www.openbible.info/geo/ancient/ab05a42/gaash
   note: 'Primera identificación de la ficha «Gaash» de OpenBible: a menos de 10 km de Khirbet Tibnah. Solo tomamos la zona.'
+  zh:
+    name: 提幔·西拉（基尔贝特·提伯纳）周围10公里以内
+    note: OpenBible 的“迦实”条目的第一个定点：在基尔贝特·提伯纳不到10公里。我们只取这个区域。
+    reason: 《洞悉圣经》“迦实”只把它放在提幔·西拉以南；OpenBible 的这个区域以那座城为中心，把它包括在内。
 summary: Monte al sur de Timnat-Sérah, la ciudad donde enterraron a Josué. Estaba en las montañas de Efraín, pero no se sabe
   su sitio exacto.
 reason: 'Perspicacia «Gaas» y «Timnat-sérah»; Jos 24:30. OpenBible: solo la zona.'
@@ -45,8 +54,20 @@ links:
 - title: 'Perspicacia: «Gaas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gaas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦实”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%AE%9E/
 - title: Josué 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/24/
   type: bible
+  zh:
+    title: 约书亚记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/24/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: 迦实山
+  reason: 《洞悉圣经》“迦实”和“提幔·西拉”；书24:30。OpenBible：只给区域。
+  summary: 提幔·西拉以南的山，约书亚葬在提幔·西拉。它在以法莲山区，但不知道确切位置。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: racal
 name: Racal
 names:
 - name: Racal
+  zh:
+    name: '拉甲'
 type: city
 lat: 31.422876
 lon: 35.132952
@@ -22,8 +24,21 @@ links:
 - title: 'Perspicacia: «Racal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Racal/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉哈勒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E5%93%88%E5%8B%92/'
 - title: 1 Samuel 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/30/
   type: bible
+  zh:
+    title: '撒母耳记上 30（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/30/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '拉甲'
+  summary: '犹大的地方，大卫把亚玛力人战利品的一部分送到那里。七十士译本在那里代之以迦密，有些希伯来学者认为那才是原文读法。'
+  reason: '《洞悉圣经》“拉甲”；撒上30:26，29。OpenBible：仅取该点。'
+  coord_note: '基尔贝特凯尔米勒地点，即迦密：《洞悉圣经》沿用《七十子译本》，读作迦密。《洞悉圣经》未予定位，只说一些希伯来语学者偏好该读法。'
+  checked_on: '2026-11-27'
+  status: pending

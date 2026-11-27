@@ -3,6 +3,8 @@ id: mahol
 name: Mahol
 names:
 - name: Mahol
+  zh:
+    name: 玛曷
 perspicacia: '1200002853'
 summary: Hombre cuyos hijos Hemán, Calcol y Dardá fueron sabios, aunque no tanto como Salomón. Hay quien entiende «hijos de
   Mahol» como un grupo de músicos y danzantes.
@@ -15,5 +17,15 @@ links:
 - title: 'Perspicacia: «Mahol»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mahol/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛何”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E4%BD%95/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 玛曷
+  reason: 《洞悉圣经》“玛曷”和“希幔”第1条；王上4:31。
+  summary: 一个人的名字，他的儿子希幔、甲各和达大都很有智慧，只是比不上所罗门。有人认为“玛曷的众子”是指一队乐师和舞者。
+  checked_on: '2026-11-27'
+  status: pending

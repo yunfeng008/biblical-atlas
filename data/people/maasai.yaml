@@ -3,6 +3,8 @@ id: maasai
 name: Maasái
 names:
 - name: Maasái
+  zh:
+    name: 玛阿赛
 perspicacia: '1200002810'
 summary: Sacerdote descendiente de Imer que volvió del destierro en Babilonia y vivió en Jerusalén.
 reason: Perspicacia «Maasai»; 1Cr 9:12.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Maasai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maasai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛赛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%B5%9B/
 relations:
 - type: kin
   person: adiel-hijo-de-jahzera
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 9:12: Maasái, hijo de Adiel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:12：玛阿赛，亚叠的儿子。
 - type: kin
   person: imer-padre-de-mesilemit
   word: ancestor
@@ -33,6 +40,8 @@ relations:
   reason: 1Cr 9:12 sube su linaje hasta Imer; Perspicacia «Maasai» lo llama descendiente de Imer.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:12把他的家谱上溯到音麦；《洞悉圣经》“玛赛”称他为音麦的后代。
 - type: holds_office
   office: priest
   inferred: false
@@ -41,6 +50,8 @@ relations:
   reason: 1Cr 9:10, 12 lo pone entre los sacerdotes.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:10、12把他列在祭司当中。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -50,5 +61,14 @@ relations:
   reason: '1Cr 9:2, 3, 12: de los sacerdotes que vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:2、3、12：住在耶路撒冷的祭司之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛阿赛
+  summary: 音麦后代的祭司，从巴比伦被掳之地回来，住在耶路撒冷。
+  reason: 《洞悉圣经》“玛赛”；代上9:12。
+  checked_on: '2026-11-27'
+  status: pending

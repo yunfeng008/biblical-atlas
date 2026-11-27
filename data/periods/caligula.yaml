@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 37-41 e.c.
+  zh:
+    text: '公元37–41年'
 places:
 - roma
 summary: Sucede a Tiberio en 37 y muere asesinado en 41. Perspicacia no une ningún suceso bíblico a su reinado.
@@ -22,3 +24,10 @@ sources:
 search: Calígula
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '该犹（卡利古拉），罗马皇帝'
+  summary: '他在37年继提比略位，41年被人暗杀。《洞悉圣经》没有把任何圣经事件和他的统治联系起来。'
+  reason: '《洞悉圣经》“凯撒”条的附框（公元37–41年）。“提比略”条说他在彼拉多回到罗马之前继位；“革老丢”条提到他被暗杀。'
+  search: '卡利古拉'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: hadadezer
 name: Hadadézer
 names:
 - name: Hadadézer
+  zh:
+    name: 哈大底谢
 perspicacia: '1200001798'
 summary: Rey arameo de Zobá, hijo de Rehob, con reyes vasallos a su servicio. Enemigo de Toi de Hamat, cayó ante David, que
   le tomó jinetes y carros y se llevó cobre de sus ciudades.
@@ -21,12 +23,21 @@ links:
 - title: 'Perspicacia: «Hadadézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hadad%C3%A9zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈达德谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%BE%BE%E5%BE%B7%E8%B0%A2/
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: 撒母耳记下 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/
 - title: 2 Samuel 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/10/
   type: bible
+  zh:
+    title: 撒母耳记下 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/10/
 relations:
 - type: kin
   person: rehob-padre-de-hadadezer
@@ -38,6 +49,8 @@ relations:
   inferred: false
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下8:3和12称他为利合的儿子哈大底谢。
 - type: holds_office
   place: zoba
   office: king
@@ -50,6 +63,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下8:3、5和12：他是琐巴王。
 - type: tie
   person: david
   word: enemy
@@ -63,5 +78,16 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下8:3-8：大卫打败他，夺走他臣仆的金盾牌，又从他的城里带走铜。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈大底谢
+  not_claimed:
+  - 哈大底谢在撒下8章的战败与亚扪人盟军叙利亚人的那场战争是不是同一场：《洞悉圣经》“琐巴”只认为可能。
+  reason: 《洞悉圣经》“哈大底谢”第1、4段；撒下8:3-12；代上18:3-10。
+  summary: 琐巴的亚兰王，利合的儿子，麾下有附庸王。他是哈马王陀以的敌人，败在大卫手下，大卫夺走了他的骑兵和战车，又从他的城里带走铜。
+  checked_on: '2026-11-27'
+  status: pending

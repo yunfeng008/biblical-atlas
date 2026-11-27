@@ -3,6 +3,8 @@ id: azricam-hijo-de-hasabias
 name: Azricam
 names:
 - name: Azricam
+  zh:
+    name: 亚斯利甘
 perspicacia: 1200000501#3
 summary: Levita merarita, hijo de Hasabías. Su descendiente Semaya vivió en Jerusalén después de volver del destierro.
 reason: Perspicacia «Azriqam», núm. 3; 1Cr 9:14.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Azriqam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azriqam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚斯利甘”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E5%88%A9%E7%94%98/
 relations:
 - type: kin
   person: hasabias-padre-de-azricam
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 9:14: Azricam, hijo de Hasabías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:14：哈沙比雅的儿子亚斯利甘。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -32,3 +39,11 @@ distinct_from:
 - azricam-hijo-de-nearias
 - azricam-jefe-del-palacio
 disambiguation: 'Azricam núm. 3 de Perspicacia: levita merarita, hijo de Hasabías. No el benjamita hijo de Azel.'
+
+zh:
+  disambiguation: 《洞悉圣经》第3条亚斯利甘：米拉利的利未人，哈沙比雅的儿子。不是亚色的儿子、便雅悯人。
+  name: 亚斯利甘
+  reason: 《洞悉圣经》“亚斯利甘”第3条；代上9:14。
+  summary: 米拉利的利未人，哈沙比雅的儿子。他的后代示玛雅在被掳归回后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

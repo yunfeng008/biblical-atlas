@@ -38,20 +38,30 @@ history:
 - date: '2026-10-02'
   change: 'Tito pasa a ir solo en Creta y Timoteo solo en Éfeso. Trófimo sale de companions y queda en la nota de Roma: se había quedado enfermo en Mileto.'
   source: it-trofimo
+  zh:
+    change: '提多只在革哩底同行，提摩太只在以弗所同行。特罗非摩从同伴中删去，留在罗马站的注释里：他曾病留在米利都。'
 - date: '2026-10-13'
   change: Las paradas 2 (Creta) y 3 (Éfeso) decían «orden cierto», pero la razón del viaje y la de la parada 2 dicen que no
     se sabe cuál fue antes. Pasan a «orden incierto».
   source: 1-timoteo-1
+  zh:
+    change: '第2站（革哩底）和第3站（以弗所）原来写着“顺序确定”，但旅程的说明和第2站的说明都说不知道哪个在先。改为“顺序不确定”。'
 - date: '2026-10-13'
   change: 'Nuevas paradas 6 (Troas) y 7 (Mileto), pendientes (2Ti 4:13, 20; Perspicacia «Troas», «Mileto»). La nota de Hch
     28:30 no ordena las visitas: Nicópolis (5) pasa a orden incierto y llega a 65. Roma es la 8, sin Trófimo.'
   source: 2-timoteo-4
+  zh:
+    change: '新增第6站（特罗亚）和第7站（米利都），待核实（提后4:13、20；《洞悉圣经》“特洛阿斯”、“米利都”）。徒28:30的注释没有给各次访问排序：尼哥波立（第5站）改为顺序不确定，到65年。罗马是第8站，没有特罗非摩。'
 - date: '2026-10-13'
   change: Trófimo vuelve a companions solo en la parada 7, Mileto, donde enfermó (2Ti 4:20; Perspicacia «Trófimo»).
   source: 2-timoteo-4
+  zh:
+    change: '特罗非摩回到同伴名单，只在第7站米利都同行，他在那里生病了（提后4:20；《洞悉圣经》“特罗非摩”）。'
 - date: '2026-10-13'
   change: El resumen nombra Troas y Mileto, las paradas nuevas de 2Ti 4:13, 20.
   source: 2-timoteo-4
+  zh:
+    change: '简介提到特罗亚和米利都，即提后4:13、20的新站点。'
 checked_on: '2026-10-13'
 status: verified
 stops:
@@ -73,6 +83,9 @@ stops:
   - it-pablo
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    note: '获释。'
+    reason: '徒28:30的学习版注释：看来他在61年左右受审，被判无罪。'
 - order: 2
   place: creta
   reference: Tit 1:5
@@ -84,6 +97,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 61-64 e.c. (tiempo narrativo: orden incierto, fecha aproximada)'
+    zh:
+      text: '约公元61–64年之间（叙事时间：顺序不确定，日期约略）'
   note: Deja a Tito para nombrar ancianos.
   reason: 'Perspicacia «Tito, Carta a»: estuvo en Creta con Tito entre su liberación y su último encierro. No se sabe si antes
     o después de Éfeso.'
@@ -92,6 +107,9 @@ stops:
   - tito-1
   checked_on: '2026-10-13'
   status: pending
+  zh:
+    note: '留下提多委任长老。'
+    reason: '《洞悉圣经》“提多书”：他在获释和最后一次被囚之间和提多一起在革哩底。不知道是在以弗所之前还是之后。'
 - order: 3
   place: efeso
   reference: 1Ti 1:3
@@ -103,6 +121,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 61-64 e.c. (tiempo narrativo: orden incierto, fecha aproximada)'
+    zh:
+      text: '约公元61–64年之间（叙事时间：顺序不确定，日期约略）'
   note: Deja a Timoteo.
   reason: '1Ti 1:3: dejó a Timoteo en Éfeso al partir hacia Macedonia (Perspicacia «Timoteo, Cartas a»). No se sabe si fue
     antes o después de Creta.'
@@ -111,6 +131,9 @@ stops:
   - 1-timoteo-1
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    note: '留下提摩太。'
+    reason: '提前1:3：他动身去马其顿时，把提摩太留在以弗所（《洞悉圣经》“提摩太前书、后书”）。不知道是在革哩底之前还是之后。'
 - order: 4
   place: macedonia
   reference: 1Ti 1:3; Tit 1:5
@@ -130,6 +153,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    note: '写了提摩太前书和提多书。'
+    reason: '《洞悉圣经》把提摩太前书和提多书定在61–64年之间，认为他是在马其顿写的。'
 - order: 5
   place: nicopolis
   reference: Tit 3:12
@@ -141,6 +167,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 61-65 e.c. (tiempo narrativo: orden incierto, fecha aproximada)'
+    zh:
+      text: '约公元61–65年之间（叙事时间：顺序不确定，日期约略）'
   note: Solo consta que pensaba invernar allí; algunos creen que allí lo arrestaron.
   reason: 'Tit 3:12: había decidido pasar allí el invierno. La nota de Hch 28:30 la cuenta entre sus visitas probables, sin
     orden; Perspicacia «Nicópolis» ve posible que allí lo arrestaran, hacia 65.'
@@ -150,6 +178,9 @@ stops:
   - tito-3
   checked_on: '2026-10-13'
   status: pending
+  zh:
+    note: '只知道他打算在那里过冬；有人认为他是在那里被捕的。'
+    reason: '多3:12：他已决定在那里过冬。徒28:30的注释把这次访问算在可能去过的地方里，没有排序；《洞悉圣经》“尼哥波立”认为他可能在那里被捕，约65年。'
 - order: 6
   place: troas
   reference: 2Ti 4:13
@@ -161,6 +192,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 61-65 e.c. (tiempo narrativo: orden incierto, fecha aproximada)'
+    zh:
+      text: '约公元61–65年之间（叙事时间：顺序不确定，日期约略）'
   note: Deja su capa, unos rollos y los pergaminos en casa de Carpo.
   reason: 2Ti 4:13. Perspicacia «Troas» ve probable que volviera tras su liberación de 61; la nota de Hch 28:30 cuenta Troas
     entre sus visitas probables. No se sabe en qué orden.
@@ -170,6 +203,9 @@ stops:
   - nota-hechos-28
   checked_on: '2026-10-13'
   status: pending
+  zh:
+    note: '把外衣、几卷书和皮卷留在加布家里。'
+    reason: '提后4:13。《洞悉圣经》“特洛阿斯”认为他可能在61年获释后回去过；徒28:30的注释把特罗亚算在可能去过的地方里。不知道顺序。'
 - order: 7
   place: mileto
   reference: 2Ti 4:20
@@ -181,6 +217,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 61-65 e.c. (tiempo narrativo: orden incierto, fecha aproximada)'
+    zh:
+      text: '约公元61–65年之间（叙事时间：顺序不确定，日期约略）'
   note: Trófimo enferma y se queda allí.
   reason: '2Ti 4:20. Perspicacia «Mileto»: parece que volvió tras su primer encierro, en un momento que no se dice; la nota
     de Hch 28:30 cuenta Mileto entre sus visitas probables.'
@@ -191,6 +229,9 @@ stops:
   - nota-hechos-28
   checked_on: '2026-10-13'
   status: pending
+  zh:
+    note: '特罗非摩生病，留在那里。'
+    reason: '提后4:20。《洞悉圣经》“米利都”：看来他在第一次被囚后回去过，时间没有说明；徒28:30的注释把米利都算在可能去过的地方里。'
 - order: 8
   place: roma
   reference: 2Ti 1:16, 17; 4:6-8
@@ -210,3 +251,12 @@ stops:
   - 2-timoteo-4
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    note: '写了提摩太后书。'
+    reason: '研究3（第28段）和《洞悉圣经》“提摩太前书、后书”把最后一次被囚定在65年左右。'
+zh:
+  name: '两次被囚罗马之间'
+  summary: '约61年获释后，保罗再次旅行：把提多留在革哩底、提摩太留在以弗所，从马其顿写信，打算在尼哥波立过冬，又经过特罗亚和米利都。约65年，他再次囚在罗马。'
+  reason: '《洞悉圣经》“保罗”、“提多书”和“提摩太前书、后书”；徒28:30的学习版注释。使徒行传没有记载这段，各站的顺序也不确定。提多留在革哩底，提摩太留在以弗所（多1:5；提前1:3）。'
+  checked_on: '2026-11-25'
+  status: pending

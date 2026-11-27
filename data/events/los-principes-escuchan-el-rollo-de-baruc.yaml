@@ -11,6 +11,8 @@ date:
   text: kislev de 624 a.e.c. (noviembre-diciembre)
   detail:
     month: kislev
+  zh:
+    text: '公元前624年基斯流月（11月—12月）'
 narrative_order:
   series: jeremias
   order: 236011
@@ -49,10 +51,22 @@ links:
 - title: Jeremías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/36/
   type: bible
+  zh:
+    title: '耶利米书 36（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/36/'
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 36011 a 236011: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: '叙事顺序从36011改为236011：系列按事件日期排序，因为这卷书是按主题编排的，不是按发生顺序。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '约雅敬的众首领听巴录的书卷'
+  summary: '米该雅向众首领讲述巴录所读的内容，众首领正在王宫书记的屋子里聚会。他们派犹底去取书卷，听了书卷就害怕，要求巴录和耶利米躲起来。'
+  reason: '和圣殿里那次宣读是同一天（耶36:11-14）；《洞悉圣经》“基玛利雅”第1条和“第莱雅”第2条讲了众首领的这次聚会。按日期排序。'
+  checked_on: '2026-11-25'
+  status: pending

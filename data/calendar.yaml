@@ -18,12 +18,20 @@ months:
     sources: [it-nisan, it-calendario, si-3]
     reason: Perspicacia «Nisán», párr. 1, y Perspicacia «Calendario», apartado «Calendario hebreo», párr. 7; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '尼散'
+      note: '被掳归回后犹太人沿用的巴比伦月名（尼2:1；斯3:7）。改用年份是约数。'
+      reason: '《洞悉圣经》“尼散”第1段和“历法”“希伯来历法”一节第7段；研究3第5段把回归定在公元前537年。'
   - name: Abib
     to: -536
     note: 'Nombre antiguo, que se asocia con las espigas aún tiernas (Éx 13:4). Antes del éxodo era el séptimo mes del año; desde el éxodo, el primero.'
     sources: [it-abib, it-nisan, it-calendario]
     reason: 'Perspicacia «Abib», párr. 1 y 2, y «Nisán», párr. 1: después del exilio lo sustituyó Nisán.'
     checked_on: '2026-09-28'
+    zh:
+      name: '亚笔'
+      note: '古名，和还嫩的麦穗有关（出13:4）。出埃及以前是七月；从出埃及起，是正月。'
+      reason: '《洞悉圣经》“亚笔”第1、2段和“尼散”第1段：被掳归回后，尼散取代了亚笔。'
   equivalent: marzo-abril
   festivals:
   - from: 14
@@ -33,6 +41,9 @@ months:
     sources: [it-fiesta, exodo-12, si-3]
     reason: 'Perspicacia «Fiesta», párr. 1 y recuadro: Dios la dio por medio de Moisés. La primera fue la noche de la salida de Egipto (Éx 12), en 1513 a.e.c. según el estudio 3.'
     checked_on: '2026-09-28'
+    zh:
+      name: '逾越节'
+      reason: '《洞悉圣经》“节期”第1段和附框：上帝借摩西颁布了这个节期。第一次逾越节是在离开埃及的那一夜（出12章），按研究3，是公元前1513年。'
   - from: 15
     to: 21
     name: Fiesta de los Panes Sin Levadura
@@ -40,6 +51,9 @@ months:
     sources: [it-fiesta, exodo-12, si-3]
     reason: 'Éx 12:15-20 la manda junto con la Pascua, al salir de Egipto en 1513 a.e.c. (estudio 3); Perspicacia «Fiesta», recuadro.'
     checked_on: '2026-09-28'
+    zh:
+      name: '除酵节'
+      reason: '出12:15-20在离开埃及的时候，连同逾越节一起吩咐了这个节期（公元前1513年，研究3）；《洞悉圣经》“节期”附框。'
   - from: 16
     to: 16
     name: Ofrenda de las primicias
@@ -47,6 +61,9 @@ months:
     sources: [levitico-23, si-3]
     reason: 'Le 23:10, 11 manda ofrecer la primera gavilla una vez en la tierra. Israel cruzó el Jordán en nisán de 1473 a.e.c. según el estudio 3.'
     checked_on: '2026-09-28'
+    zh:
+      name: '初熟节'
+      reason: '利23:10、11吩咐进入那地之后献上初熟的一捆庄稼。按研究3，以色列人在公元前1473年尼散月渡过约旦河。'
   weather: Las lluvias y el deshielo hacen crecer el Jordán.
   harvest: Cebada.
   sources:
@@ -54,6 +71,14 @@ months:
   reason: 'Columna de «Nisán» en B15 «El calendario hebreo»: equivalencia, fiestas, clima y cosechas.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '尼散'
+    equivalent: '3月至4月'
+    weather: '雨水和融雪使约旦河水上涨。'
+    harvest: '大麦。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“尼散”一栏：月份对应、节期、天气和收成。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: iyar
   order: 2
   name: Iyar
@@ -65,12 +90,20 @@ months:
     sources: [it-calendario, it-ziv, si-3]
     reason: Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6 y 8, y «Ziv», párr. 1; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '以珥'
+      note: '被掳归回后的月名，圣经里没有出现；塔木德和其他犹太著作有记载。被掳以前叫西弗。'
+      reason: '《洞悉圣经》“历法”“希伯来历法”一节第6、8段和“西弗”第1段；研究3第5段把回归定在公元前537年。'
   - name: Ziv
     to: -536
     note: 'Nombre de antes del exilio (1Re 6:1, 37). En Ziv empezó Salomón a construir el templo.'
     sources: [it-ziv, it-calendario]
     reason: Perspicacia «Ziv», párr. 1 y 4, y Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6.
     checked_on: '2026-09-28'
+    zh:
+      name: '西弗'
+      note: '被掳以前的月名（王上6:1、37）。所罗门在西弗月开始建造圣殿。'
+      reason: '《洞悉圣经》“西弗”第1、4段和“历法”“希伯来历法”一节第6段。'
   equivalent: abril-mayo
   festivals:
   - from: 14
@@ -80,6 +113,9 @@ months:
     sources: [numeros-9, si-3]
     reason: 'Nú 9:1-14 la manda en el segundo año tras la salida de Egipto, que el estudio 3 fecha en 1513 a.e.c.: es decir, 1512 a.e.c.'
     checked_on: '2026-09-28'
+    zh:
+      name: '补过逾越节'
+      reason: '民9:1-14在离开埃及后第二年吩咐了这个节期，按研究3，出埃及在公元前1513年，也就是说，这是在公元前1512年。'
   weather: Empieza la época seca, casi siempre con cielo limpio.
   harvest: Trigo.
   sources:
@@ -87,6 +123,14 @@ months:
   reason: 'Columna de «Iyar» en B15 «El calendario hebreo»: equivalencia, fiestas, clima y cosechas.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '以珥'
+    equivalent: '4月至5月'
+    weather: '旱季开始，天空大多晴朗。'
+    harvest: '小麦。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“以珥”一栏：月份对应、节期、天气和收成。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: sivan
   order: 3
   name: Siván
@@ -97,6 +141,10 @@ months:
     sources: [it-calendario, si-3]
     reason: Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6 y 7; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '西弯'
+      note: '被掳归回后犹太人沿用的巴比伦月名（斯8:9）。以前圣经只按数字称呼它：三月。'
+      reason: '《洞悉圣经》“历法”“希伯来历法”一节第6、7段；研究3第5段把回归定在公元前537年。'
   equivalent: mayo-junio
   festivals:
   - from: 6
@@ -106,6 +154,9 @@ months:
     sources: [levitico-23, exodo-23, si-3]
     reason: 'Le 23:10, 15, 16 cuenta sus 50 días desde la gavilla de primicias, ofrecida ya en la tierra: Israel cruzó el Jordán en nisán de 1473 a.e.c. (estudio 3). La Ley la mandó en 1513 a.e.c. (Éx 23:14-17).'
     checked_on: '2026-09-28'
+    zh:
+      name: '七七节（五旬节）'
+      reason: '利23:10、15、16说，从献初熟庄稼那天起数50天；献初熟庄稼时，以色列人已经进入那地：按研究3，他们在公元前1473年尼散月渡过约旦河。律法在公元前1513年吩咐了这个节期（出23:14-17）。'
   weather: Calor y cielo sin nubes.
   harvest: Trigo y brevas.
   sources:
@@ -113,6 +164,14 @@ months:
   reason: 'Columna de «Siván» en B15 «El calendario hebreo»: equivalencia, fiestas, clima y cosechas.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '西弯'
+    equivalent: '5月至6月'
+    weather: '天气炎热，万里无云。'
+    harvest: '小麦和早熟的无花果。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“西弯”一栏：月份对应、节期、天气和收成。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: tamuz
   order: 4
   name: Tamuz
@@ -123,6 +182,10 @@ months:
     sources: [it-calendario, si-3]
     reason: Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6 y 8; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '搭模斯'
+      note: '被掳归回后的月名，圣经里没有出现；塔木德和其他犹太著作有记载。以前圣经称它为四月。'
+      reason: '《洞悉圣经》“历法”“希伯来历法”一节第6、8段；研究3第5段把回归定在公元前537年。'
   equivalent: junio-julio
   weather: Sube el calor; en algunas zonas cae mucho rocío.
   harvest: Primeras uvas.
@@ -131,6 +194,14 @@ months:
   reason: 'Columna de «Tamuz» en B15 «El calendario hebreo»: equivalencia, clima y cosechas.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '搭模斯'
+    equivalent: '6月至7月'
+    weather: '天气更热；有些地方露水很重。'
+    harvest: '初熟的葡萄。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“搭模斯”一栏：月份对应、天气和收成。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: ab
   order: 5
   name: Ab
@@ -141,6 +212,10 @@ months:
     sources: [it-calendario, si-3]
     reason: Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6 y 8; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '阿布'
+      note: '被掳归回后的月名，圣经里没有出现；塔木德和其他犹太著作有记载。以前圣经称它为五月。'
+      reason: '《洞悉圣经》“历法”“希伯来历法”一节第6、8段；研究3第5段把回归定在公元前537年。'
   equivalent: julio-agosto
   weather: Los días más calurosos del año.
   harvest: Fruta de verano.
@@ -149,6 +224,14 @@ months:
   reason: 'Columna de «Ab» en B15 «El calendario hebreo»: equivalencia, clima y cosechas.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '阿布'
+    equivalent: '7月至8月'
+    weather: '一年中最热的日子。'
+    harvest: '夏天的果子。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“阿布”一栏：月份对应、天气和收成。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: elul
   order: 6
   name: Elul
@@ -159,6 +242,10 @@ months:
     sources: [it-calendario, si-3]
     reason: Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6 y 7; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '以禄'
+      note: '被掳归回后犹太人沿用的巴比伦月名（尼6:15）。以前圣经只按数字称呼它：六月。'
+      reason: '《洞悉圣经》“历法”“希伯来历法”一节第6、7段；研究3第5段把回归定在公元前537年。'
   equivalent: agosto-septiembre
   weather: Sigue haciendo calor.
   harvest: Dátiles, higos y uvas.
@@ -167,6 +254,14 @@ months:
   reason: 'Columna de «Elul» en B15 «El calendario hebreo»: equivalencia, clima y cosechas.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '以禄'
+    equivalent: '8月至9月'
+    weather: '天气仍然炎热。'
+    harvest: '枣子、无花果和葡萄。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“以禄”一栏：月份对应、天气和收成。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: tisri
   order: 7
   name: Tisri
@@ -178,12 +273,20 @@ months:
     sources: [it-etanim, it-calendario, si-3]
     reason: Perspicacia «Etanim», párr. 1 y 4, y Perspicacia «Calendario», apartado «Calendario hebreo», párr. 8; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '提斯利'
+      note: '被掳归回后的月名，圣经里没有出现。意思是“一年的开始”：初一是民用年的开始。'
+      reason: '《洞悉圣经》“以他念”第1、4段和“历法”“希伯来历法”一节第8段；研究3第5段把回归定在公元前537年。'
   - name: Etanim
     to: -536
     note: 'Nombre de antes del exilio (1Re 8:2). En este mes inauguró Salomón el templo.'
     sources: [it-etanim, it-calendario]
     reason: Perspicacia «Etanim», párr. 1 y 6, y Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6.
     checked_on: '2026-09-28'
+    zh:
+      name: '以他念'
+      note: '被掳以前的月名（王上8:2）。所罗门在这个月为圣殿举行落成典礼。'
+      reason: '《洞悉圣经》“以他念”第1、6段和“历法”“希伯来历法”一节第6段。'
   equivalent: septiembre-octubre
   festivals:
   - from: 1
@@ -193,6 +296,9 @@ months:
     sources: [it-fiesta, levitico-23, tnm-tabla]
     reason: 'Le 23:23-25 la manda; la tabla de libros de la Biblia de estudio fecha Levítico en 1512 a.e.c. Perspicacia «Fiesta», recuadro, la pone antes del exilio.'
     checked_on: '2026-09-28'
+    zh:
+      name: '吹角节'
+      reason: '利23:23-25吩咐了这个节期；《圣经·新世界译本》（学习版）的书卷表把利未记定在公元前1512年。《洞悉圣经》“节期”附框把它放在被掳以前。'
   - from: 10
     to: 10
     name: Día de Expiación
@@ -200,6 +306,9 @@ months:
     sources: [it-fiesta, levitico-16, levitico-23, tnm-tabla]
     reason: 'Le 16:29-34 lo instituye y Le 23:26-32 lo repite; la tabla de libros de la Biblia de estudio fecha Levítico en 1512 a.e.c. Perspicacia «Fiesta», recuadro, lo pone antes del exilio.'
     checked_on: '2026-09-28'
+    zh:
+      name: '赎罪日'
+      reason: '利16:29-34设立了这个日子，利23:26-32又重复了；《圣经·新世界译本》（学习版）的书卷表把利未记定在公元前1512年。《洞悉圣经》“节期”附框把它放在被掳以前。'
   - from: 15
     to: 21
     name: Fiesta de las Cabañas
@@ -207,6 +316,9 @@ months:
     sources: [it-fiesta, exodo-23, levitico-23, si-3]
     reason: 'Éx 23:16 la llama fiesta de la recolección, una de las tres del pacto de la Ley (1513 a.e.c., estudio 3); Le 23:34, 39-41 le da sus días. Perspicacia «Fiesta», apartado «Las tres grandes fiestas».'
     checked_on: '2026-09-28'
+    zh:
+      name: '住棚节'
+      reason: '出23:16称它为收藏节，是律法之约的三大节期之一（公元前1513年，研究3）；利23:34、39-41规定了它的日期。《洞悉圣经》“节期”“三大节期”一节。'
   - from: 22
     to: 22
     name: Asamblea solemne
@@ -214,6 +326,9 @@ months:
     sources: [it-fiesta, levitico-23, tnm-tabla]
     reason: 'Le 23:36 la pone al día siguiente de las Cabañas; la tabla de libros de la Biblia de estudio fecha Levítico en 1512 a.e.c.'
     checked_on: '2026-09-28'
+    zh:
+      name: '严肃会'
+      reason: '利23:36把它放在住棚节的第二天；《圣经·新世界译本》（学习版）的书卷表把利未记定在公元前1512年。'
   weather: Acaba el verano y llegan las primeras lluvias.
   harvest: Se ara la tierra.
   sources:
@@ -221,6 +336,14 @@ months:
   reason: 'Columna de «Tisri» en B15 «El calendario hebreo»: equivalencia, fiestas, clima y cosechas.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '提斯利'
+    equivalent: '9月至10月'
+    weather: '夏天结束，初雨来到。'
+    harvest: '开始耕地。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“提斯利”一栏：月份对应、节期、天气和收成。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: hesvan
   order: 8
   name: Hesván
@@ -232,18 +355,30 @@ months:
     sources: [it-bul, it-calendario, si-3]
     reason: Perspicacia «Bul», párr. 1, y Perspicacia «Calendario», apartado «Calendario hebreo», párr. 8; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '赫舍汪'
+      note: '马赫舍汪的简称，是被掳归回后的月名，圣经里没有出现；塔木德和约瑟夫斯用这个名字。'
+      reason: '《洞悉圣经》“布勒”第1段和“历法”“希伯来历法”一节第8段；研究3第5段把回归定在公元前537年。'
   - name: Marhesván
     from: -536
     note: Nombre completo del mes después del exilio, también escrito Marjesván. Con el tiempo se acortó en Hesván.
     sources: [it-bul, si-3]
     reason: Perspicacia «Bul», párr. 1; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '马赫舍汪'
+      note: '被掳归回后这个月的全称，也写作马赫斯汪；后来简称为赫舍汪。'
+      reason: '《洞悉圣经》“布勒”第1段；研究3第5段把回归定在公元前537年。'
   - name: Bul
     to: -536
     note: 'Nombre de antes del exilio (1Re 6:38). En Bul terminó Salomón el templo.'
     sources: [it-bul, it-calendario]
     reason: Perspicacia «Bul», párr. 1 y 4, y Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6.
     checked_on: '2026-09-28'
+    zh:
+      name: '布勒'
+      note: '被掳以前的月名（王上6:38）。所罗门在布勒月建成了圣殿。'
+      reason: '《洞悉圣经》“布勒”第1、4段和“历法”“希伯来历法”一节第6段。'
   equivalent: octubre-noviembre
   weather: Lluvias suaves.
   harvest: Aceitunas.
@@ -252,6 +387,14 @@ months:
   reason: 'Columna de «Hesván» en B15 «El calendario hebreo»: equivalencia, clima y cosechas.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '赫舍汪'
+    equivalent: '10月至11月'
+    weather: '细雨绵绵。'
+    harvest: '橄榄。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“赫舍汪”一栏：月份对应、天气和收成。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: kislev
   order: 9
   name: Kislev
@@ -262,6 +405,10 @@ months:
     sources: [it-calendario, si-3]
     reason: Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6 y 7; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '基斯流'
+      note: '被掳归回后犹太人沿用的巴比伦月名（亚7:1）。以前圣经只按数字称呼它：九月。'
+      reason: '《洞悉圣经》“历法”“希伯来历法”一节第6、7段；研究3第5段把回归定在公元前537年。'
   equivalent: noviembre-diciembre
   festivals:
   - from: 25
@@ -271,6 +418,9 @@ months:
     sources: [it-fiesta-dedicacion, it-fiesta]
     reason: 'Perspicacia «Fiesta de la dedicación», párr. 2 y 4: Judas Macabeo volvió a dedicar el templo un 25 de kislev, en 165 a.e.c., y desde entonces la fiesta se celebró cada año.'
     checked_on: '2026-09-28'
+    zh:
+      name: '献殿节'
+      reason: '《洞悉圣经》“献殿节”第2、4段：犹大·马加比在公元前165年基斯流月25日重新献殿，从那时起，这个节期每年都庆祝。'
   weather: Llueve más, hiela y nieva en los montes.
   harvest: Los rebaños se ponen a cubierto.
   sources:
@@ -278,6 +428,14 @@ months:
   reason: 'Columna de «Kislev» en B15 «El calendario hebreo»: equivalencia, fiestas, clima y cosechas.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '基斯流'
+    equivalent: '11月至12月'
+    weather: '雨下得更多，山上有霜有雪。'
+    harvest: '羊群进圈躲避。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“基斯流”一栏：月份对应、节期、天气和收成。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: tebet
   order: 10
   name: Tebet
@@ -288,6 +446,10 @@ months:
     sources: [it-calendario, si-3]
     reason: Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6 y 7; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '提别'
+      note: '被掳归回后犹太人沿用的巴比伦月名（斯2:16）。以前圣经只按数字称呼它：十月。'
+      reason: '《洞悉圣经》“历法”“希伯来历法”一节第6、7段；研究3第5段把回归定在公元前537年。'
   equivalent: diciembre-enero
   weather: El mes más frío, con lluvia y nieve en los montes.
   harvest: La vegetación crece.
@@ -296,6 +458,14 @@ months:
   reason: 'Columna de «Tebet» en B15 «El calendario hebreo»: equivalencia, clima y cosechas.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '提别'
+    equivalent: '12月至1月'
+    weather: '最冷的月份，山上有雨有雪。'
+    harvest: '植物生长。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“提别”一栏：月份对应、天气和收成。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: sebat
   order: 11
   name: Sebat
@@ -306,6 +476,10 @@ months:
     sources: [it-calendario, si-3]
     reason: Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6 y 7; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '细罢特'
+      note: '被掳归回后犹太人沿用的巴比伦月名（亚1:7）。以前圣经只按数字称呼它：十一月。'
+      reason: '《洞悉圣经》“历法”“希伯来历法”一节第6、7段；研究3第5段把回归定在公元前537年。'
   equivalent: enero-febrero
   weather: Afloja el frío, pero sigue lloviendo.
   harvest: Florecen los almendros.
@@ -314,6 +488,14 @@ months:
   reason: 'Columna de «Sebat» en B15 «El calendario hebreo»: equivalencia, clima y cosechas.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '细罢特'
+    equivalent: '1月至2月'
+    weather: '寒冷减弱，但仍在下雨。'
+    harvest: '杏树开花。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“细罢特”一栏：月份对应、天气和收成。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: adar
   order: 12
   name: Adar
@@ -324,6 +506,10 @@ months:
     sources: [it-calendario, si-3]
     reason: Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6 y 7; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '亚达'
+      note: '被掳归回后犹太人沿用的巴比伦月名（拉6:15）。以前圣经只按数字称呼它：十二月。'
+      reason: '《洞悉圣经》“历法”“希伯来历法”一节第6、7段；研究3第5段把回归定在公元前537年。'
   equivalent: febrero-marzo
   festivals:
   - from: 14
@@ -334,6 +520,9 @@ months:
     reason: 'Perspicacia «Purim», párr. 1: el decreto de Hamán estaba listo el 13 de nisán del año duodécimo de Asuero, al parecer primavera de 484 a.e.c.; el 13 de adar siguiente (Est 3:13; 9:20-22) cae en 483 a.e.c.'
     checked_on: '2026-09-28'
     status: verified
+    zh:
+      name: '普珥节'
+      reason: '《洞悉圣经》“普珥节”第1段：哈曼的诏令在亚哈随鲁第十二年尼散月13日备好，看来是公元前484年春天；下一个亚达月13日（斯3:13；9:20-22）在公元前483年。'
   weather: Tormentas frecuentes, con truenos y granizo.
   harvest: Lino.
   sources:
@@ -341,6 +530,14 @@ months:
   reason: 'Columna de «Adar» en B15 «El calendario hebreo»: equivalencia, fiestas, clima y cosechas.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '亚达'
+    equivalent: '2月至3月'
+    weather: '常有暴风雨，伴有雷声和冰雹。'
+    harvest: '亚麻。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“亚达”一栏：月份对应、节期、天气和收成。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: veadar
   order: 13
   name: Veadar
@@ -351,6 +548,10 @@ months:
     sources: [it-calendario, it-anio, si-3]
     reason: Perspicacia «Calendario», apartado «Calendario hebreo», párr. 3 y 8, y Perspicacia «Año», párr. 4; el estudio 3, párr. 5, fecha en 537 a.e.c. el regreso del exilio.
     checked_on: '2026-09-28'
+    zh:
+      name: '闰亚达'
+      note: '意思是“第二亚达”。是被掳归回后的月名；圣经没有提到这个加上去的月份。'
+      reason: '《洞悉圣经》“历法”“希伯来历法”一节第3、8段和“年”第4段；研究3第5段把回归定在公元前537年。'
   equivalent: marzo
   note: Mes que se intercalaba siete veces en cada ciclo de 19 años.
   sources:
@@ -358,6 +559,13 @@ months:
   reason: 'Columna de «Veadar» en B15 «El calendario hebreo»: equivalencia y frecuencia con que se añadía.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    name: '闰亚达'
+    equivalent: '3月'
+    note: '每19年中有7次加上这个月。'
+    reason: '附录B《圣经中希伯来人的历法和季节》“闰亚达”一栏：月份对应和加闰月的频率。'
+    checked_on: '2026-11-27'
+    status: pending
 
 # La explicación del calendario para la página «El calendario»: hechos cortos, cada uno con su fuente.
 explanation:
@@ -368,6 +576,12 @@ explanation:
   reason: 'Perspicacia «Calendario», párr. 5 de la introducción y párr. 2 y 5 del apartado «Calendario hebreo».'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '农历月'
+    text: '每个月从新月开始，持续29或30天（赛66:23）。希伯来语里“月”这个词含有“新”的意思。在圣经里，一个月通常算作30天。'
+    reason: '《洞悉圣经》“历法”引言第5段和“希伯来历法”一节第2、5段。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: mes-anadido
   title: El mes que se añadía
   text: 'Doce meses lunares suman unos 11 días menos que el año del sol. Para que las fiestas no se alejaran de sus cosechas, algunos años llevaban un mes decimotercero, que tras el exilio se llamó Veadar.'
@@ -375,6 +589,12 @@ explanation:
   reason: 'Perspicacia «Calendario», párr. 6 de la introducción y párr. 1 y 3 del apartado «Calendario hebreo»; «Nisán», párr. 3.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '要加上的一个月'
+    text: '十二个阴历月比阳历年少大约11天。为了使节期不偏离它们的收成，有些年份有第十三个月，被掳归回后称为闰亚达。'
+    reason: '《洞悉圣经》“历法”引言第6段和“希伯来历法”一节第1、3段；“尼散”第3段。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: ciclo-de-19-anos
   title: Cuándo se añadía
   text: 'La Biblia no dice cómo decidían qué año llevaba el mes de más; quizá miraban los equinoccios. El primer calendario judío fijo que se conoce, con siete meses añadidos cada 19 años, es de hacia 359 e.c.'
@@ -382,6 +602,12 @@ explanation:
   reason: 'Perspicacia «Calendario», apartado «Calendario hebreo», párr. 3 y 4; B15, columna de Veadar; «Año», párr. 5 y 6.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '什么时候加'
+    text: '圣经没有说他们怎么决定哪一年多加一个月；也许是看春分和秋分。已知最早的固定犹太历法大约在公元359年，每19年加七个月。'
+    reason: '《洞悉圣经》“历法”“希伯来历法”一节第3、4段；附录B闰亚达一栏；“年”第5、6段。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: anio-sagrado
   title: El año sagrado
   text: 'En el éxodo, Jehová mandó que el año empezara en primavera, con el mes de Abib, luego llamado Nisán (Éx 12:2; 13:4). Por ese año se contaban las fiestas: la Pascua caía el 14 de Nisán.'
@@ -389,6 +615,12 @@ explanation:
   reason: 'Perspicacia «Año», párr. 8 y 10; Perspicacia «Calendario», apartado «Calendario hebreo», párr. 10; «Nisán», párr. 4.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '圣年'
+    text: '出埃及的时候，耶和华吩咐一年从春天开始，以亚笔月（后来叫尼散月）为正月（出12:2；13:4）。节期按这一年计算：逾越节在尼散月14日。'
+    reason: '《洞悉圣经》“年”第8、10段；“历法”“希伯来历法”一节第10段；“尼散”第4段。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: anio-civil
   title: El año civil o agrícola
   text: 'El año del campo siguió empezando en otoño, con Etanim, luego Tisri (Éx 23:16). Así, el primer mes de un calendario era el séptimo del otro. La doble cuenta se nota sobre todo después del exilio.'
@@ -396,6 +628,12 @@ explanation:
   reason: 'Perspicacia «Año», párr. 8 y 9, y «Etanim», párr. 3 y 4.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '民用年或农业年'
+    text: '农事年仍然从秋天开始，以以他念月（后来叫提斯利月）为正月（出23:16）。这样，一个历法的正月就是另一个历法的七月。这种双重算法在被掳归回后尤其明显。'
+    reason: '《洞悉圣经》“年”第8、9段和“以他念”第3、4段。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: antes-del-exodo
   title: Antes del éxodo
   text: 'Hasta el éxodo el año se contaba de otoño a otoño y empezaba a mediados de nuestro septiembre, al acabar las cosechas. En tiempos de Noé el año tenía 12 meses de 30 días (Gé 7:11, 24).'
@@ -403,6 +641,12 @@ explanation:
   reason: 'Perspicacia «Año», párr. 3 y 7; Perspicacia «Calendario», párr. 3 de la introducción; «Nisán», párr. 1: Abib era antes el séptimo mes.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '出埃及以前'
+    text: '直到出埃及以前，一年从秋天算到秋天，在我们9月中旬、收成结束时开始。挪亚时代，一年有12个月，每月30天（创7:11、24）。'
+    reason: '《洞悉圣经》“年”第3、7段；“历法”引言第3段；“尼散”第1段：亚笔以前是七月。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: nombres-por-epoca
   title: Los nombres cambian con la época
   text: 'Antes del exilio la Biblia nombra solo cuatro meses: Abib, Ziv, Etanim y Bul. Los demás los llama por su número. Tras el exilio los judíos tomaron los nombres de Babilonia, como Nisán, Siván o Kislev.'
@@ -410,6 +654,12 @@ explanation:
   reason: 'Perspicacia «Calendario», apartado «Calendario hebreo», párr. 6, 7 y 8.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '月名随时代而变'
+    text: '被掳以前，圣经只提到四个有名字的月份：亚笔、西弗、以他念和布勒。其他的月份只按数字称呼。被掳归回后，犹太人采用了巴比伦的月名，如尼散、西弯或基斯流。'
+    reason: '《洞悉圣经》“历法”“希伯来历法”一节第6、7、8段。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: dia-hebreo
   title: Cuándo empezaba el día
   text: 'El día hebreo iba de una puesta de sol a la siguiente (Le 23:32), no de medianoche a medianoche como el nuestro. Por eso un día hebreo abarca parte de dos fechas nuestras.'
@@ -417,6 +667,12 @@ explanation:
   reason: 'Perspicacia «Día», párr. 3 y 4: los romanos contaban de medianoche a medianoche, como hoy.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '一天什么时候开始'
+    text: '希伯来人的一天从一次日落到下一次日落（利23:32），不像我们从午夜到午夜。因此，一个希伯来日子跨我们两个日期。'
+    reason: '《洞悉圣经》“日”第3、4段：罗马人从午夜到午夜计算，和今天一样。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: en-tiempos-de-jesus
   title: En tiempos de Jesús
   text: 'Los Evangelios y Hechos mencionan a menudo las fiestas judías, así que ese calendario seguía en uso en el siglo primero. Esas fiestas ayudan a situar en el tiempo lo que cuentan.'
@@ -424,6 +680,12 @@ explanation:
   reason: 'Perspicacia «Calendario», apartado «Calendario hebreo», párr. 13.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '在耶稣时代'
+    text: '福音书和使徒行传常常提到犹太节期，所以这套历法在公元一世纪仍在使用。这些节期有助于确定所记载事情的时间。'
+    reason: '《洞悉圣经》“历法”“希伯来历法”一节第13段。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: equivalencias
   title: Nuestros meses son solo una guía
   text: 'Un mes hebreo empieza con la luna nueva, así que cae entre dos de nuestros meses: Nisán es «marzo-abril». Las equivalencias son aproximadas y aplican hacia atrás nuestro calendario gregoriano, que entonces no existía.'
@@ -431,6 +693,12 @@ explanation:
   reason: 'Perspicacia «Calendario», apartado «Calendario hebreo», párr. 2 y 12 (correspondencia aproximada); B15, fila de equivalencias; apartado «Calendario juliano y gregoriano», párr. 1 y 2: el juliano es de 46 a.e.c. y el gregoriano, de 1582.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '我们的月份只是参考'
+    text: '希伯来月份从新月开始，所以落在我们两个月份之间：尼散月是“3月至4月”。这些对应只是约数，而且是把我们今天用的公历往前套用，当时并没有公历。'
+    reason: '《洞悉圣经》“历法”“希伯来历法”一节第2、12段（对应是约数）；附录B的对应行；“儒略历和公历”一节第1、2段：儒略历始于公元前46年，公历始于1582年。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: calendario-juliano
   title: Roma y el calendario juliano
   text: 'Roma usaba un calendario lunar hasta que Julio César implantó en 46 a.e.c. uno solar de 365 días, con un día más cada cuatro años y comienzo el 1 de enero. Es el calendario juliano.'
@@ -438,6 +706,12 @@ explanation:
   reason: 'Perspicacia «Calendario», apartado «Calendario juliano y gregoriano», párr. 1.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '罗马和儒略历'
+    text: '罗马以前用阴历，直到公元前46年尤利乌斯·凯撒推行365天的阳历，每四年加一天，从1月1日开始。这就是儒略历。'
+    reason: '《洞悉圣经》“历法”“儒略历和公历”一节第1段。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: calendario-gregoriano
   title: El calendario gregoriano
   text: 'El año juliano duraba unos 11 minutos más que el del sol. En 1582 se saltaron diez días para corregirlo: tras el 4 de octubre vino el 15. Es el calendario gregoriano, el que usamos hoy.'
@@ -445,6 +719,12 @@ explanation:
   reason: 'Perspicacia «Calendario», apartado «Calendario juliano y gregoriano», párr. 2.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '公历'
+    text: '儒略年比太阳年长大约11分钟。1582年跳过了十天来纠正：10月4日之后就是15日。这就是公历，也就是我们今天用的历法。'
+    reason: '《洞悉圣经》“历法”“儒略历和公历”一节第2段。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: egipto
   title: Egipto
   text: 'En el antiguo Egipto el año tenía 12 meses de 30 días, y cada año se sumaban cinco días más para ajustarlo al sol. Egipcios y romanos contaban el día de medianoche a medianoche.'
@@ -452,6 +732,12 @@ explanation:
   reason: 'Perspicacia «Año», párr. 4, y «Día», párr. 4.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '埃及'
+    text: '古埃及的一年有12个月，每月30天，每年再加上五天来配合太阳。埃及人和罗马人都是从午夜到午夜计算一天。'
+    reason: '《洞悉圣经》“年”第4段和“日”第4段。'
+    checked_on: '2026-11-27'
+    status: pending
 - id: babilonia
   title: Babilonia
   text: 'Babilonia usaba meses lunares y algunos años añadía un decimotercero. Contaba el día desde la salida del sol y los años de un rey desde el 1 de Nisán; los meses anteriores eran su año de ascenso.'
@@ -459,3 +745,9 @@ explanation:
   reason: 'Perspicacia «Año», párr. 4 y 12, y «Día», párr. 4.'
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    title: '巴比伦'
+    text: '巴比伦用阴历，有些年份加第十三个月。他们从日出开始计算一天，国王的年份从尼散月1日算起，在此之前的月份算作他的登基年。'
+    reason: '《洞悉圣经》“年”第4、12段和“日”第4段。'
+    checked_on: '2026-11-27'
+    status: pending

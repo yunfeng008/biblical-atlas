@@ -2,6 +2,8 @@
 id: aaron-detiene-la-plaga
 title: Aarón detiene la plaga tras la rebelión de Coré
 date:
+  zh:
+    text: '公元前1512年至1474年之间（叙事时间：加低斯的判决之后、亚伦在世时）'
   from: -1511
   to: -1473
   precision: range
@@ -36,8 +38,21 @@ links:
 - title: Números 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/16/
   type: bible
+  zh:
+    title: '民数记 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/16/'
 - title: 'Perspicacia: «Aarón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aar%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚伦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BC%A6/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚伦止住瘟疫——科拉叛乱之后'
+  summary: '第二天，百姓责怪摩西和亚伦害死了人，耶和华就降下瘟疫。亚伦拿着香跑去，站在死人与活人之间，止住了瘟疫；死了14700人。'
+  reason: '民16:41-50。《洞悉圣经》“亚伦”突出他赎罪时的信心和勇气。日期：加低斯的判决之后（公元前1512年，《洞悉圣经》“加低斯”）、亚伦去世之前（公元前1474年，《洞悉圣经》“亚伦”）。'
+  checked_on: '2026-11-25'
+  status: pending

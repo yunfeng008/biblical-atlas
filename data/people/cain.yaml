@@ -3,6 +3,8 @@ id: cain
 name: Caín
 names:
 - name: Caín
+  zh:
+    name: 该隐
 date:
   from: -4025
   to: -3095
@@ -11,6 +13,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 4026 y 3096 a.e.c. (tiempo narrativo: nace tras la creación de Adán y funda una ciudad que Adán llegó a ver)'
+  zh:
+    text: 在公元前4026年到公元前3096年之间（叙事时间：亚当被造后出生，建了一座亚当活着看到的城）
 summary: Primer hijo de Adán y Eva, agricultor. Dios no aceptó su ofrenda porque le faltaba fe. Mató por envidia a su hermano
   Abel y fue desterrado al este de Edén, donde edificó una ciudad.
 reason: Perspicacia «Caín», párr. 2, 4, 6 y 8; Gé 4:1-17. El estudio 3 pone la creación de Adán en 4026 a.e.c.; Perspicacia
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Caín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ca%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“该隐”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%AF%A5%E9%9A%90/
 - title: Génesis 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/4/
   type: bible
+  zh:
+    title: 创世记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/4/
 relations:
 - type: kin
   person: adan
@@ -40,6 +50,8 @@ relations:
   reason: 'Perspicacia «Caín», párr. 2: el primer niño que nació de Adán y Eva (Gé 4:1).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“该隐”第2段：亚当和夏娃生的第一个孩子（创4:1）。
 - type: kin
   person: eva
   word: mother
@@ -50,6 +62,8 @@ relations:
   reason: 'Perspicacia «Caín», párr. 2: el primer niño que nació de Adán y Eva (Gé 4:1).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“该隐”第2段：亚当和夏娃生的第一个孩子（创4:1）。
 - type: kin
   person: abel
   word: brother
@@ -63,6 +77,8 @@ relations:
     1, identifica con Abel.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 创4:2、8：亚伯是他的小兄弟。约壹3:12记着该隐杀了兄弟，《洞悉圣经》“亚伯”第1条认定那就是亚伯。
 - type: lived_in
   place: nod
   inferred: false
@@ -72,18 +88,33 @@ relations:
   reason: 'Gé 4:16: se instaló en la región del Destierro, al este de Edén.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创4:16：他住在伊甸以东的流亡之地。
 perspicacia: '1200000857'
 history:
 - date: '2026-09-29'
   change: La fecha acababa en 3896, antes de la muerte de Abel, pero Caín siguió vivo y fundó una ciudad que Adán, muerto
     en 3096, vio construir. Se amplía hasta 3096.
   source: genesis-4
+  zh:
+    change: 日期原来截止于3896年，也就是亚伯死前，但该隐继续活着，建了一座亚当（死于3096年）看见建成的城。日期延长到3096年。
 - date: '2026-09-29'
   change: La razón decía que lo posterior a la muerte de Abel no tenía año; ahora da el límite de 3096 que sale de Perspicacia
     «Adán».
   source: genesis-4
+  zh:
+    change: 原因原来还说亚伯死后的事没有年份；现在给出3096年的上限，出自《洞悉圣经》“亚当”。
 - date: '2026-10-14'
   change: La relación con Abel cita ahora 1Jn 3:12, que no nombra al hermano; Perspicacia «Abel», núm. 1, dice que era Abel.
   source: 1-juan-3
+  zh:
+    change: 和亚伯的关系现在引用约壹3:12，那里没有提兄弟的名字；《洞悉圣经》“亚伯”第1条说那就是亚伯。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 该隐
+  reason: 《洞悉圣经》“该隐”第2、4、6、8段；创4:1—17。研究3把亚当的创造定在公元前4026年；《洞悉圣经》“亚当”说亚当死于3096年，看见一座城建成，就是该隐的城。
+  summary: 亚当和夏娃的长子，农夫。神没有悦纳他的祭物，因为他缺乏信心。他出于嫉妒杀了兄弟亚伯，被赶到伊甸以东，在那里建了一座城。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 978 y 963 a.e.c. (tiempo narrativo: primeros años de Asá, antes de la asamblea de su año 15)'
+  zh:
+    text: '公元前978至963年间（叙事时间：亚撒最初几年，在他第15年的会众聚集之前）'
 narrative_order:
   series: 1-reyes
   order: 15011
@@ -34,16 +36,33 @@ links:
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: '列王纪上 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/'
 - title: 'Perspicacia: «Asá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/As%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92/'
 history:
 - date: '2026-10-13'
   change: 2Cr 14:3, 5 dice que quitó los lugares altos; Perspicacia «Asá», núm. 1, explica que eran los paganos y que Reyes
     habla de los dedicados a Jehová.
   source: 2-cronicas-14
+  zh:
+    change: '代下14:3、5说他除掉了邱坛；《洞悉圣经》“亚撒”第1条解释说，那些是拜异教神的邱坛，列王纪说的是敬拜耶和华的邱坛。'
 - date: '2026-10-13'
   change: La razón explica por qué Crónicas dice que quitó los lugares altos y Reyes que no.
   source: 2-cronicas-14
+  zh:
+    change: '原因解释了为什么历代志说他除掉了邱坛，列王纪却说没有除掉。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '亚撒清除犹大的偶像'
+  summary: '亚撒赶出娈童，除掉祖先的偶像、异教的祭坛和邱坛。敬拜耶和华的邱坛还留着，但他一生都忠于耶和华。'
+  reason: '王上15:11-14和代下14:2-5，《洞悉圣经》“亚撒”第1条把两者协调起来：除掉的邱坛是拜异教神的。他最初十年有和平，在第15年立约（公元前963年）之前。从公元前978年开始作王（附录A6-A）。'
+  checked_on: '2026-11-25'
+  status: pending

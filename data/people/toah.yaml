@@ -3,6 +3,8 @@ id: toah
 name: Tóah
 names:
 - name: Tóah
+  zh:
+    name: 陀亚
 perspicacia: '1200004434'
 summary: Levita cohatita, hijo de Zuf; de su línea salieron Samuel y el cantor Hemán. Perspicacia cree probable que sea Náhat
   y Tohu.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Tóah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/T%C3%B3ah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“陀亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%99%80%E4%BA%9A/
 relations:
 - type: same_as
   person: tohu
@@ -26,6 +31,8 @@ relations:
   reason: 'Perspicacia «Tóah»: probablemente es el Tohu de la genealogía de Samuel (1Cr 6:34).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“陀亚”：他很可能就是撒母耳家谱中的陀户（代上6:34）。
 - type: kin
   person: zuf
   word: father
@@ -35,5 +42,14 @@ relations:
   reason: '1Cr 6:35: Tóah, «hijo de Zuf».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:35：陀亚，“苏弗的儿子”。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 陀亚
+  reason: 《洞悉圣经》“陀亚”；代上6:34、35。
+  summary: 哥辖族利未人，苏弗的儿子；撒母耳和歌唱者希幔出自他的后代。《洞悉圣经》认为他很可能就是拿哈和陀户。
+  checked_on: '2026-11-27'
+  status: pending

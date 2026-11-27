@@ -4,6 +4,9 @@ name: María de Betania
 names:
 - name: María
   note: El texto bíblico la llama así; «de Betania» la distingue de las otras Marías.
+  zh:
+    name: '马利亚'
+    note: '圣经这样称呼她；“伯大尼的”把她和其他马利亚区分开。'
 disambiguation: La hermana de Marta y Lázaro; no es María Magdalena, ni la madre de Jesús, ni la esposa de Clopas, ni la madre
   de Juan Marcos.
 distinct_from:
@@ -25,6 +28,8 @@ relations:
   reason: Jn 11:1 nombra a María y a su hermana Marta; Lu 10:38, 39 también las presenta como hermanas.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约11:1提到马利亚和她的姐妹马大；路10:38、39也说她们是姐妹。'
 - type: lived_in
   place: betania
   inferred: false
@@ -33,6 +38,8 @@ relations:
   reason: Jn 11:1 llama a Betania la aldea de María y de Marta.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约11:1称伯大尼为马利亚和马大的村庄。'
 - type: tie
   person: jesus
   word: friend
@@ -44,6 +51,8 @@ relations:
     a los tres sus amigos íntimos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约11:5讲耶稣爱她和她的两个兄弟姐妹；《洞悉圣经》“伯大尼”第1条第2段称他们三人是耶稣的密友。'
 summary: Hermana de Marta y de Lázaro. Escuchaba a Jesús sentada a sus pies y, el 9 de nisán de 33, derramó sobre
   él un aceite de nardo muy costoso.
 reason: Perspicacia «María», apartado 2 (párr. 19-22); Lu 10:39 y Jn 12:3.
@@ -58,10 +67,26 @@ links:
 - title: 'Perspicacia: «María»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mar%C3%ADa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“马利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%A9%AC%E5%88%A9%E4%BA%9A/'
 - title: Juan 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/12/
   type: bible
+  zh:
+    title: '约翰福音 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/12/'
 search: María de Betania
 perspicacia: 1200002918#2
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '伯大尼的马利亚'
+  search: '伯大尼的马利亚'
+  disambiguation: '马大和拉撒路的姐妹；不是抹大拉的马利亚，不是耶稣的母亲，不是革罗罢的妻子，也不是约翰马可的母亲。'
+  summary: '马大和拉撒路的姐妹。她坐在耶稣脚前听他讲道，33年尼散月9日，把极贵重的哪哒香膏倒在耶稣身上。'
+  reason: '《洞悉圣经》“马利亚”第2部分（第19–22段）；路10:39和约12:3。'
+  not_claimed:
+  - '伯大尼的马利亚就是在加利利给耶稣的脚抹膏的有罪的女人（路7:36–50）。'
+  checked_on: '2026-11-25'
+  status: pending

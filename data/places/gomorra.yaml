@@ -3,6 +3,8 @@ id: gomorra
 name: Gomorra
 names:
 - name: Gomorra
+  zh:
+    name: '蛾摩拉'
 type: city
 lat: null
 lon: null
@@ -27,6 +29,14 @@ candidates:
   note: 'Centro: punto de OpenBible para el valle de Sidim. Radio nuestro.'
   coord_source: openbible:aa572e2
   coord_url: https://www.openbible.info/geo/ancient/aa572e2/gomorrah
+  zh:
+    name: '死海南端之下（西订谷）'
+    reason: '《洞悉圣经》认为它可能在死海南端附近；许多人相信它的废墟在水下（“蛾摩拉”第3段；“盐海”第7段）。'
+    note: '中心：OpenBible 的西订谷点。我们划的半径。'
+  zh:
+    name: '死海南端之下（西订谷）'
+    reason: '《洞悉圣经》认为它可能在死海南端附近；许多人相信它的废墟在水下（“蛾摩拉”第3段；“盐海”第7段）。'
+    note: '中心：OpenBible 的西订谷点。我们划的半径。'
 - name: Uadis al este y sureste del mar Muerto
   geometry:
     type: zone
@@ -44,6 +54,14 @@ candidates:
   note: 'Centro: punto de Numeira en OpenBible; Perspicacia no nombra ese sitio. Radio nuestro.'
   coord_source: openbible:aa572e2
   coord_url: https://www.openbible.info/geo/ancient/aa572e2/gomorrah
+  zh:
+    name: '死海以东和东南的河谷'
+    reason: '其他研究者认为它的废墟在这些河谷（“蛾摩拉”第3段）。1996年的杂志讲过这件事，但没有下定论。'
+    note: '中心：OpenBible 的努梅拉点；《洞悉圣经》没有提到这个遗址。我们划的半径。'
+  zh:
+    name: '死海以东和东南的河谷'
+    reason: '其他研究者认为它的废墟在这些河谷（“蛾摩拉”第3段）。1996年的杂志讲过这件事，但没有下定论。'
+    note: '中心：OpenBible 的努梅拉点；《洞悉圣经》没有提到这个遗址。我们划的半径。'
 summary: Una de las ciudades del Distrito, junto a Sodoma. Su rey Birsá se rebeló contra Kedorlaomer, y más tarde Dios la
   destruyó con Sodoma. Su sitio exacto se discute.
 reason: Perspicacia «Gomorra» (párr. 3-4) y «Mar Salado» (párr. 7); Gé 14:1-12 y 19:24-28.
@@ -58,8 +76,32 @@ links:
 - title: 'Perspicacia: «Gomorra»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gomorra/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“蛾摩拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%9B%BE%E6%91%A9%E6%8B%89/'
+  zh:
+    title: '《洞悉圣经》“蛾摩拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%9B%BE%E6%91%A9%E6%8B%89/'
 - title: Génesis 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/19/
   type: bible
+  zh:
+    title: '创世记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/19/'
+  zh:
+    title: '创世记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '蛾摩拉'
+  summary: '平原上的城市之一，与所多玛并列。它的王比拉背叛基大老玛，后来上帝把它和所多玛一起毁灭。它的确切位置有争议。'
+  reason: '《洞悉圣经》“蛾摩拉”（第3、4段）和“盐海”（第7段）；创14:1-12和19:24-28。'
+  checked_on: '2026-11-25'
+  status: pending
+zh:
+  name: '蛾摩拉'
+  summary: '平原上的城市之一，与所多玛并列。它的王比拉背叛基大老玛，后来上帝把它和所多玛一起毁灭。它的确切位置有争议。'
+  reason: '《洞悉圣经》“蛾摩拉”（第3、4段）和“盐海”（第7段）；创14:1-12和19:24-28。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de que Jefté empezara a juzgar)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：基甸死后、耶弗他开始作士师之前）'
 narrative_order:
   series: jueces
   order: 9046
@@ -35,5 +37,15 @@ links:
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: '士师记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚比米勒烧死示剑塔里的人'
+  summary: '示剑塔里的人躲进巴力比利土庙的地窖。亚比米勒和他的人从撒们山砍下树枝，堆在避难所旁放火烧了，约一千人丧生。'
+  reason: '《洞悉圣经》“巴力比利土”和“米罗”：这样就应验了约坦针对米罗家所说的话。日期与士9:1–4相同。'
+  checked_on: '2026-11-25'
+  status: 'pending'

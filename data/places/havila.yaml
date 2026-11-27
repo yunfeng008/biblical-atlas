@@ -4,6 +4,9 @@ name: Havilá
 names:
 - name: Havilá
   note: La tierra de Gé 2:11. Perspicacia distingue otra Havilá, la de Gé 25:18, y dos hombres con este nombre.
+  zh:
+    name: '哈腓拉'
+    note: '创2:11的土地。《洞悉圣经》把它和创25:18的另一个哈腓拉、以及两个同名的人区分开来。'
 type: region
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
   note: 'Centro: punto de OpenBible para Arabia. El radio de 900 km es nuestro.'
   coord_source: openbible:a59f6f5
   coord_url: https://www.openbible.info/geo/ancient/a59f6f5/arabia-1
+  zh:
+    name: '阿拉伯半岛'
+    reason: '有人认为它的金子、红玛瑙和玛瑙是阿拉伯的物产；J. 西蒙斯想到整个半岛。《洞悉圣经》怀疑一条河能环绕这么大的土地。'
+    note: '中心：OpenBible 的阿拉伯点。900公里半径是我们划的。'
 summary: Tierra que rodeaba el río Pisón, con oro de buena calidad, bedelio y ónice. Como no se sabe qué río era el Pisón,
   su ubicación sigue siendo incierta.
 reason: 'Perspicacia «Havilá», núm. 1, y «Pisón», párr. 3: Moisés usó el nombre que tuvo después del Diluvio. Gé 2:11, 12.'
@@ -39,8 +46,20 @@ links:
 - title: 'Perspicacia: «Havilá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Havil%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈腓拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%85%93%E6%8B%89/'
 - title: Génesis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/2/
   type: bible
+  zh:
+    title: '创世记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/2/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈腓拉'
+  summary: '比逊河环绕的土地，出产上好的金子、红玛瑙和玛瑙。因为不知道比逊是哪条河，它的位置仍然不确定。'
+  reason: '《洞悉圣经》“哈腓拉”第1条和“比逊”第3段：摩西用的是大洪水之后的名字。创2:11、12。'
+  checked_on: '2026-11-25'
+  status: pending

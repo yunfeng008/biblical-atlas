@@ -3,6 +3,8 @@ id: guibar
 name: Guibar
 names:
 - name: Guibar
+  zh:
+    name: 基巴
 perspicacia: '1200001676'
 summary: Quizá cabeza de una familia de la que 95 descendientes volvieron en 537 a.e.c. La lista de Nehemías dice Gabaón,
   y podría tratarse de gente de esa ciudad.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Guibar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guibar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基巴珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%B7%B4%E7%8F%A5/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 基巴
+  reason: 《洞悉圣经》“基巴”；拉2:20。
+  summary: 可能是一家之长，这家有95名后代在公元前537年回来。尼希米的名单写的是基遍，可能是指那座城的人。
+  checked_on: '2026-11-27'
+  status: pending

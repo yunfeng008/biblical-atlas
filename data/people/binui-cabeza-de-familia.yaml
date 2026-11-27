@@ -3,6 +3,8 @@ id: binui-cabeza-de-familia
 name: Binuí
 names:
 - name: Binuí
+  zh:
+    name: 宾内
 perspicacia: 1200000744#4
 summary: Israelita cuyos descendientes, trece según Perspicacia «Natán», figuran en la lista de los casados con extranjeras.
 reason: Perspicacia «Binuí», núm. 4; Esd 10:38, 44.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Binuí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Binu%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“宾内”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%BE%E5%86%85/
 relations: []
 checked_on: '2026-10-14'
 status: verified
@@ -24,3 +29,11 @@ distinct_from:
 - binui-levita
 - binui-hijo-de-henadad
 - binui-levita-firmante
+
+zh:
+  disambiguation: 拉10:38宾内的子孙的祖先；不是巴哈摩押的子孙中的宾内。
+  name: 宾内
+  reason: 《洞悉圣经》“宾内”第4条；拉10:38、44。
+  summary: 以色列人；他的后代按《洞悉圣经》“拿单”有十三人，列在娶外邦女子的名单中。
+  checked_on: '2026-11-27'
+  status: pending

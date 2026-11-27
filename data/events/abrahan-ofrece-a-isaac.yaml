@@ -2,6 +2,8 @@
 id: abrahan-ofrece-a-isaac
 title: Abrahán ofrece a Isaac en Moria
 date:
+  zh:
+    text: '公元前1913年至1881年之间（叙事时间：打发以实玛利之后、撒拉去世之前）'
   from: -1912
   to: -1880
   precision: range
@@ -42,5 +44,15 @@ links:
 - title: Génesis 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/22/
   type: bible
+  zh:
+    title: '创世记 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/22/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '亚伯拉罕在摩利亚献以撒'
+  summary: '上帝考验亚伯拉罕，叫他在摩利亚的一座山上献上以撒。第三天，他把儿子捆在祭坛上；天使拦住他，亚伯拉罕献上一只公绵羊，上帝起誓要祝福他。'
+  reason: '《洞悉圣经》“亚伯拉罕”第17段，把这事放在打发以实玛利（公元前1913年）约二十年后、在摩利亚山上；“以撒”认为他当时也许25岁。撒拉后来去世，是在公元前1881年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

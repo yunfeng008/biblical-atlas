@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: hasta 632 a.e.c.
+  zh:
+    text: '至公元前632年'
 attested_from: -739
 places:
 - ninive
@@ -36,6 +38,15 @@ history:
   change: Sale de sus sucesos la alianza de Hosea con So y su encarcelamiento. Está fechada entre 748 y 742, antes de 740,
     el año desde el que Perspicacia «Asiria» muestra a Asiria como potencia; esa fecha no se mueve.
   source: it-asiria
+  zh:
+    change: '何细亚与梭王结盟并被囚的事已从它的事件中去掉。这件事定在公元前748至742年之间，早于公元前740年——《洞悉圣经》“亚述”条从那年起把亚述列为强国；这个日期不动。'
 search: Asiria potencia mundial
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '亚述，第二个世界强国'
+  summary: '美索不达米亚北部的帝国，都城尼尼微。公元前740年攻取撒玛利亚，公元前732年入侵犹大。后来被巴比伦人、玛代人和西古提人攻灭。我们没有它崛起的日期。'
+  reason: '《洞悉圣经》“亚述”条和《看看“美地”》把尼尼微的陷落定在公元前632年。“亚述”条（“撒缦以色五世”一节）表明它在公元前740年攻取撒玛利亚时已统治以色列：从那时起它被确认为强国。'
+  search: '亚述 世界强国'
+  checked_on: '2026-11-27'
+  status: pending

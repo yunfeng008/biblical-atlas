@@ -4,9 +4,15 @@ name: Antilíbano
 names:
 - name: Antilíbano
   note: Así traduce la nota de Can 4:8 el hebreo Amaná.
+  zh:
+    name: '安提黎巴嫩'
+    note: '歌4:8的注释将希伯来语亚玛拿如此翻译。'
 - name: Amaná
   note: Nombre hebreo de Can 4:8. Perspicacia cree que designa la cordillera entera o su parte sur, donde nace el Abaná, hoy
     Barada.
+  zh:
+    name: '亚玛拿'
+    note: '歌4:8的希伯来语名称。《洞悉圣经》认为它指整个山脉或其南部，即亚罢拿河（今巴拉达河）发源之处。'
 type: mountain
 lat: 33.688889
 lon: 36.031667
@@ -26,8 +32,21 @@ links:
 - title: 'Perspicacia: «Antilíbano»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Antil%C3%ADbano/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“安提黎巴嫩”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B8%9C%E9%BB%8E%E5%B7%B4%E5%AB%A9%E5%B1%B1%E8%84%89/'
 - title: 'Perspicacia: «Amaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aman%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚玛拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E6%8B%BF/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '安提黎巴嫩'
+  summary: '黎巴嫩山系的东部山脉，与西部山脉平行约100公里，被贝卡谷隔开。其南端矗立着黑门山。'
+  reason: '《洞悉圣经》“安提黎巴嫩”，第1至3段，以及“亚玛拿”；歌4:8及其注释。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible给亚玛拿的点，在巴拉达河源头附近。代表整个山脉。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: jasen
 name: Jasén
 names:
 - name: Jasén
+  zh:
+    name: 雅顺
 - name: Hasem
   note: Así lo llama 1Cr 11:34.
+  zh:
+    name: 哈深
+    note: 代上11:34这样称呼他。
 perspicacia: '1200002335'
 summary: Hombre cuyos hijos figuran en la lista de los guerreros de David. En la lista paralela se llama Hasem el guizonita.
 reason: Perspicacia «Jasén»; 2Sa 23:32.
@@ -16,6 +21,16 @@ links:
 - title: 'Perspicacia: «Jasén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jas%C3%A9n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅善”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%96%84/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅顺
+  reason: 《洞悉圣经》“雅顺”；撒下23:32。
+  summary: 他的儿子们列在大卫勇士的名单里。在平行名单里他被称为基孙人哈深。
+  checked_on: '2026-11-27'
+  status: pending

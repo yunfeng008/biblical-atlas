@@ -3,6 +3,8 @@ id: sefarvaim
 name: Sefarvaim
 names:
 - name: Sefarvaim
+  zh:
+    name: '西法瓦音'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,10 @@ candidates:
   note: Primera identificación de OpenBible, que la une a Sibraim; solo tomamos el punto.
   coord_source: openbible:a282c15
   coord_url: https://www.openbible.info/geo/ancient/a282c15/sepharvaim
+  zh:
+    name: '在叙利亚，大马士革和哈马之间'
+    reason: '《洞悉圣经》认为它可能在叙利亚或巴比伦尼亚，因为经文把它与那些地区的地名并列。'
+    note: 'OpenBible的第一个认定，将其与西比拉音联系在一起；仅取该点。'
 - name: En Babilonia
   geometry:
     type: point
@@ -38,6 +44,10 @@ candidates:
   note: Segunda identificación de OpenBible, Sippar; solo tomamos el punto. Perspicacia no nombra Sippar.
   coord_source: openbible:a282c15
   coord_url: https://www.openbible.info/geo/ancient/a282c15/sepharvaim
+  zh:
+    name: '在巴比伦'
+    reason: '《洞悉圣经》承认的另一地区是巴比伦。'
+    note: 'OpenBible的第二个认定，西帕尔；仅取该点。《洞悉圣经》没有提到西帕尔。'
 - name: En Siria, entre Damasco y Hamat
   geometry:
     type: zone
@@ -55,6 +65,10 @@ candidates:
     entre Damasco y Hamat. El radio es nuestro.'
   coord_source: openbible:a282c15
   coord_url: https://www.openbible.info/geo/ancient/a282c15/sepharvaim
+  zh:
+    name: '在叙利亚，大马士革和哈马之间'
+    reason: '《洞悉圣经》“西法瓦音”认为可能在叙利亚或巴比伦，因为圣经将其与这两个地区的地方并列提及。'
+    note: '中心：OpenBible第一个标识（西伯莲）的第一解析结果，为大马士革与哈马之间区域的代表点。半径是我们定的。'
 - name: En Babilonia
   geometry:
     type: zone
@@ -70,6 +84,10 @@ candidates:
   note: 'Centro: punto de OpenBible para la ciudad de Babilonia, el mismo de la ficha babilonia. El radio es nuestro.'
   coord_source: openbible:a217d18
   coord_url: https://www.openbible.info/geo/ancient/a217d18/babylon-1
+  zh:
+    name: '在巴比伦'
+    reason: '《洞悉圣经》“西法瓦音”认为可能的另一地区，依据是与它一同出现的巴比伦地名。'
+    note: '中心：OpenBible中巴比伦城点，与巴比伦条目同一点。半径是我们定的。'
 summary: Ciudad vencida por Asiria antes de 732 a.e.c., de la que el rey asirio llevó gente a poblar Samaria. El rabsaqué
   la usó para decir que ningún dios libraba de Asiria.
 reason: 'Perspicacia «Sefarvaim»; 2Re 17:24; Is 36:19; 37:13. No se sabe dónde estaba: el mapa muestra las dos zonas que Perspicacia
@@ -86,13 +104,30 @@ links:
 - title: 'Perspicacia: «Sefarvaim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sefarvaim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西法瓦音”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%B3%95%E7%93%A6%E9%9F%B3/'
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: '列王纪下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/'
 - title: Isaías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/36/
   type: bible
+  zh:
+    title: '以赛亚书 36（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/36/'
 checked_on: '2026-09-30'
 status: verified
 not_claimed:
 - 'Un sitio concreto: Perspicacia solo dice que probablemente estaba en Siria o en Babilonia.'
+zh:
+  name: '西法瓦音'
+  summary: '公元前732年之前被亚述攻取的一座城邑，亚述王从那里掳人去填充撒马利亚。拉伯沙基曾用它来说，没有神能救脱离亚述的手。'
+  reason: '《洞悉圣经》“西法瓦音”；王下17:24；赛36:19；37:13。不知其所在：地图显示《洞悉圣经》认为可能的两个区域。'
+  not_claimed:
+  - '一个具体地点：《洞悉圣经》只说它可能在叙利亚或巴比伦。'
+  checked_on: '2026-11-27'
+  status: pending

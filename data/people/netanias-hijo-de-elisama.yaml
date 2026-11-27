@@ -3,6 +3,8 @@ id: netanias-hijo-de-elisama
 name: Netanías
 names:
 - name: Netanías
+  zh:
+    name: 尼探雅
 disambiguation: El padre de Ismael, el asesino de Guedalías; Perspicacia registra otros tres hombres llamados Netanías.
 perspicacia: 1200003237#4
 summary: Padre de Ismael, el hombre de linaje real que mató en Mizpá al gobernador Guedalías. Su propio padre fue Elisamá.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Netanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Netan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼探雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E6%8E%A2%E9%9B%85/
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: 列王纪下 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/
 relations:
 - type: kin
   person: elisama-abuelo-de-ismael
@@ -30,9 +38,19 @@ relations:
   reason: '2Re 25:25: Ismael, hijo de Netanías, hijo de Elisamá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下25:25：以实玛利是尼探雅的儿子、尼探雅是以利沙玛的儿子。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - netanias-hijo-de-selemias
 - netanias-hijo-de-asaf
 - netanias-levita-de-jehosafat
+
+zh:
+  disambiguation: 以实玛利的父亲、基大利的杀手；《洞悉圣经》还记有另外三位名叫尼探雅的人。
+  name: 尼探雅
+  reason: 《洞悉圣经》“尼探雅”第4条；王下25:23、25；耶40:8；41:1。
+  summary: 以实玛利的父亲，以实玛利是王室后裔，在米斯巴杀了总督基大利。他自己的父亲是以利沙玛。
+  checked_on: '2026-11-27'
+  status: pending

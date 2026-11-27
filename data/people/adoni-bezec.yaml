@@ -3,8 +3,13 @@ id: adoni-bezec
 name: Adoni-Bézec
 names:
 - name: Adoni-Bézec
+  zh:
+    name: 亚多尼比色
 - name: Adoni-bézeq
   note: Grafía de Perspicacia, que da al nombre el sentido de «señor de Bézeq».
+  zh:
+    name: 亚多尼比色
+    note: 《洞悉圣经》的拼写；《洞悉圣经》把这个名字的意思解释为“比色之主”。
 perspicacia: '1200000109'
 summary: Gobernante cananeo de Bézec que había mutilado a 70 reyes. Vencido por Judá y Simeón, sufrió el mismo castigo, reconoció
   que Dios le pagaba lo que hizo y murió en Jerusalén.
@@ -17,9 +22,15 @@ links:
 - title: 'Perspicacia: «Adoni-bézeq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adoni-b%C3%A9zeq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚多尼比色”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A4%9A%E5%B0%BC%E6%AF%94%E8%89%B2/
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: 士师记 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/
 relations:
 - type: lived_in
   place: bezec
@@ -31,6 +42,8 @@ relations:
   reason: Su nombre significa «señor de Bézeq», y Perspicacia «Bézeq», núm. 1, la llama su ciudad (Jue 1:5).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 他的名字意思是“比色之主”，《洞悉圣经》“比色”第1条称比色为他的城市（士1:5）。
 - type: died_in
   place: jerusalen
   inferred: false
@@ -39,5 +52,14 @@ relations:
   reason: 'Jue 1:7: lo llevaron a Jerusalén y allí murió.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士1:7：人们把他带到耶路撒冷，他死在那里。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 亚多尼比色
+  reason: 《洞悉圣经》“亚多尼比色”和“比色”第1条；士1:4-7。
+  summary: 比色的迦南统治者，曾砍掉七十位王的手脚大拇指。犹大和西缅打败他后，他受了同样的惩罚，承认上帝照他所行的报应他，死在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

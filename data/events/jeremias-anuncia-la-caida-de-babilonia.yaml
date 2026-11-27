@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 625 y 614 a.e.c. (tiempo narrativo: con Nabucodonosor ya rey y antes de que Seraya llevara la profecía a Babilonia)'
+  zh:
+    text: 公元前625–614年（叙事时间：尼布甲尼撒已经作王，在西莱雅把预言带到巴比伦之前）
 narrative_order:
   series: jeremias
   order: 550001
@@ -41,10 +43,22 @@ links:
 - title: Jeremías 50 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/50/
   type: bible
+  zh:
+    title: 耶利米书 50（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/50/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 50001 a 550001: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从50001改成550001：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米宣告巴比伦要倾覆
+  summary: 耶和华借耶利米宣告，玛代人和北方其他国家要攻取巴比伦，使彼勒和米罗达蒙羞。以色列和犹大要往锡安去，巴比伦要永远荒无人烟。
+  reason: 耶50:17称尼布甲尼撒为王，他在公元前625年开始掌权（《洞悉圣经》“巴比伦”）。按“西莱雅”第5条的说法，耶利米在公元前614年把针对巴比伦的书卷交给他。没有地点：没有把任何人定位到具体地点。按日期排序。
+  checked_on: '2026-11-25'
+  status: pending

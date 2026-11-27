@@ -3,6 +3,8 @@ id: adina
 name: Adiná
 names:
 - name: Adiná
+  zh:
+    name: 亚底拿
 perspicacia: '1200000099'
 summary: Rubenita, hijo de Sizá. Guerrero de David y jefe de los rubenitas, al frente de treinta hombres.
 reason: Perspicacia «Adiná»; 1Cr 11:42.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Adiná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adin%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚第拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%AC%AC%E6%8B%BF/
 relations:
 - type: kin
   person: siza
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 11:42: Adiná hijo de Sizá el rubenita.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:42：亚底拿是流便人西撒的儿子。
 - type: tie
   person: david
   word: master
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 11:42: figura entre los valientes de David; jefe de treinta rubenitas.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:42：他是大卫勇士中的一员，是三十名流便人的首领。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚底拿
+  reason: 《洞悉圣经》“亚底拿”；代上11:42。
+  summary: 流便人，西撒的儿子。大卫的勇士、流便人的首领，率领三十人。
+  checked_on: '2026-11-27'
+  status: pending

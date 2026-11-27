@@ -3,6 +3,8 @@ id: jetur
 name: Jetur
 names:
 - name: Jetur
+  zh:
+    name: 耶突
 perspicacia: '1200002455'
 summary: Hijo de Ismael. De él salió un pueblo que se enfrentó a los israelitas, y quizá los itureos eran de su linaje.
 reason: Perspicacia «Jetur»; Gé 25:15.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Jetur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jetur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊突”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E7%AA%81/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: ismael-hijo-de-abrahan
@@ -29,5 +37,14 @@ relations:
   reason: 'Gé 25:13-16: uno de los doce hijos de Ismael.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:13-16：以实玛利的十二个儿子之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶突
+  summary: 以实玛利的儿子。他的后代成了一个民族，和以色列人打仗；以土买人可能就是他的后代。
+  reason: 《洞悉圣经》“耶突”；创25:15。
+  checked_on: '2026-11-27'
+  status: pending

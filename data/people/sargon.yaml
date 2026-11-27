@@ -3,8 +3,13 @@ id: sargon
 name: Sargón
 names:
 - name: Sargón
+  zh:
+    name: 撒珥根
 - name: Sargón II
   note: Así lo llaman los historiadores, porque hubo antes un Sargón I, rey de Babilonia y no de Asiria.
+  zh:
+    name: 撒珥根二世
+    note: 历史学家这样称呼他，因为之前还有一位撒珥根一世，是巴比伦王，不是亚述王。
 perspicacia: '1200003842'
 disambiguation: El rey asirio de Isaías 20:1, sucesor de Salmanasar V y padre de Senaquerib.
 summary: Rey de Asiria. La Biblia lo nombra una vez, cuando su tartán tomó Asdod. Sus ruinas de Jorsabad, halladas desde 1843,
@@ -20,9 +25,15 @@ links:
 - title: 'Perspicacia: «Sargón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sarg%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“萨尔贡”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%90%A8%E5%B0%94%E8%B4%A1/
 - title: Isaías 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/20/
   type: bible
+  zh:
+    title: 以赛亚书 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/20/
 relations:
 - type: holds_office
   office: king
@@ -33,6 +44,8 @@ relations:
   reason: 'Is 20:1 lo llama «Sargón, el rey de Asiria», cuando envió al tartán contra Asdod.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛20:1称他为“亚述王撒珥根”，那时他派大元帅去攻打亚锁都。
 - type: succeeds
   person: salmanasar-v
   office: king
@@ -42,5 +55,15 @@ relations:
   reason: 'Perspicacia «Sargón», párr. 1: ocupó el trono de Asiria después de Salmanasar V. Is 20:1 lo llama rey de Asiria.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒珥根”第1段：他在撒缦以色五世之后登上亚述王位。赛20:1称他为亚述王。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 赛20:1提到的亚述王，撒缦以色五世的继承人、西拿基立的父亲。
+  name: 撒珥根
+  reason: 《洞悉圣经》“撒珥根”第1、2、7、9段；《以赛亚的预言》第一册第16章第5、6段；赛20:1。他在撒马利亚陷落的公元前740年或稍后开始作王。
+  summary: 亚述王。圣经只提到他一次，就是他的大元帅攻取亚锁都的时候。他在霍尔萨巴德的废墟自1843年被发现后，让怀疑他存在的人哑口无言。他在新王宫落成后不久去世。
+  checked_on: '2026-11-27'
+  status: pending

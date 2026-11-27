@@ -3,11 +3,19 @@ id: manantial-de-guihon
 name: Guihon
 names:
 - name: Guihon
+  zh:
+    name: 基训
 - name: Guihón
   note: Grafía de Perspicacia, que da su nombre actual, Ha Guihón. No es el río Guihon de Edén.
+  zh:
+    name: 基训
+    note: 《洞悉圣经》的拼法，它给出了今天的名字哈基训。不是伊甸的基训河。
 - name: Ha Guihón
   modern: true
   note: Nombre actual del manantial, según Perspicacia «Guihón», núm. 2.
+  zh:
+    name: 哈基训
+    note: 按《洞悉圣经》“基训”第2条，这个泉今天的名字。
 type: spring
 lat: 31.772919
 lon: 35.236383
@@ -30,8 +38,21 @@ links:
 - title: 'Perspicacia: «Guihón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guih%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基训”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E8%AE%AD/
 - title: 1 Reyes 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/1/
   type: bible
+  zh:
+    title: 列王纪上 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/1/
 checked_on: '2026-10-15'
 status: verified
+zh:
+  coord_note: OpenBible 的基训泉的点。
+  name: 基训
+  reason: 《洞悉圣经》“基训”第2条；王上1:33、38、45。OpenBible：只取这个点。
+  summary: 从汲沦谷一个洞里涌出的泉，在耶路撒冷大卫城东边。所罗门在那里受膏作王，离亚多尼雅设宴的隐罗结约700米。
+  checked_on: '2026-11-25'
+  status: pending

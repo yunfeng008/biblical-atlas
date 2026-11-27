@@ -3,6 +3,8 @@ id: obed-edom-musico
 name: Obed-Edom
 names:
 - name: Obed-Edom
+  zh:
+    name: 俄别以东
 perspicacia: 1200003291#2
 disambiguation: El músico y portero de 1Cr 15:18, 21; no el portero de 1Cr 15:24 (núm. 3) ni el hijo de Jedutún, que 1Cr 16:38
   nombra aparte. Perspicacia «Obed-edom» ve posible que sea el guitita.
@@ -24,5 +26,18 @@ links:
 - title: 'Perspicacia: «Obed-edom»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Obed-edom/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄别以东”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E5%88%AB%E4%BB%A5%E4%B8%9C/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 代上15:18、21提到的乐师兼守门人；不是代上15:24的守门人（第3条），也不是代上16:38单独提到的耶杜顿的儿子。《洞悉圣经》“俄别以东”认为他可能是迦特人。
+  name: 俄别以东
+  not_claimed:
+  - 他就是约柜在他家停放的迦特人：《洞悉圣经》只认为有可能。
+  reason: 《洞悉圣经》“俄别以东”第2条；代上15:18、21；16:5、37、38。
+  summary: 乐师兼守门人，参加了把约柜抬上耶路撒冷的游行。他很可能继续在约柜的帐幕前作乐师，并和68个弟兄一起作守门人。
+  checked_on: '2026-11-27'
+  status: pending

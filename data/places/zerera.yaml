@@ -3,8 +3,13 @@ id: zerera
 name: Zererá
 names:
 - name: Zererá
+  zh:
+    name: '西利拉'
 - name: Zeredá
   note: Lectura de veinte manuscritos hebreos en Jue 7:22, según Perspicacia.
+  zh:
+    name: '洗利达'
+    note: '士7:22二十份希伯来语抄本的读法，按《洞悉圣经》。'
 type: city
 lat: null
 lon: null
@@ -27,6 +32,10 @@ candidates:
   coord_source: calculation
   note: 'Centro calculado por nosotros: punto medio entre Shatta (32,5516 N; 35,4262 E), el punto de Bet-Sitá, y Tell Abu
     Sus (32,3743 N; 35,5609 E), el candidato favorecido de Abel-Meholá. Radio nuestro.'
+  zh:
+    name: '在伯示他和亚伯米何拉之间'
+    reason: '《洞悉圣经》：如果西利拉在伯示他和亚伯米何拉之间的路上，就不知道它的位置。'
+    note: '我们计算的中心：沙塔（北纬32,5516度；东经35,4262度），伯示他的点，和特尔阿布苏斯（北纬32,3743度；东经35,5609度），亚伯米何拉受青睐的可能地点，两点的中点。半径是我们定的。'
 - name: La misma Zaretán, al oeste del Jordán cerca de Adán
   geometry:
     type: zone
@@ -42,6 +51,10 @@ candidates:
     quedaba mucho más al sur.'
   coord_source: calculation
   note: La misma zona que el candidato favorecido de Zaretán en su ficha.
+  zh:
+    name: '就是撒拉但，在约旦河西、亚当附近'
+    reason: '《洞悉圣经》：洗利达就是撒拉但，但这个等同只有在逃跑方向朝向它时才成立，因为撒拉但在南边远得多。'
+    note: '和撒拉但条目里受青睐的可能地点同一个地区。'
 summary: Lugar hacia el que huyeron los madianitas tras la victoria de Gedeón, camino de Abel-Meholá. No se sabe dónde estaba;
   algunos lo igualan con Zaretán.
 reason: 'Perspicacia «Zererá»; Jue 7:22. Sin sitio seguro: dos candidatos que Perspicacia deja abiertos.'
@@ -54,8 +67,20 @@ links:
 - title: 'Perspicacia: «Zererá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zerer%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西利拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%88%A9%E6%8B%89/'
 - title: Jueces 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/7/
   type: bible
+  zh:
+    title: '士师记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/7/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '西利拉'
+  summary: '基甸得胜后米甸人逃往的地方，在去亚伯米何拉的路上。不知道它在哪里；有人把它等同于撒拉但。'
+  reason: '《洞悉圣经》“西利拉”；士7:22。没有确定的地点：《洞悉圣经》留下两个可能地点。'
+  checked_on: '2026-11-25'
+  status: pending

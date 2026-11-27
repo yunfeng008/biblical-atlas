@@ -3,11 +3,19 @@ id: estemoa
 name: Estemoa
 names:
 - name: Estemoa
+  zh:
+    name: 以实提摩
 - name: Estemó
   note: Así la llama Jos 15:50.
+  zh:
+    name: 以实提摩
+    note: 书15:50这样称呼它。
 - name: es Samuʽ (Eshtemoaʽ)
   modern: true
   note: Pueblo actual con el que Perspicacia hace corresponder la ciudad, al sursuroeste de Hebrón.
+  zh:
+    name: 萨姆村（以实提摩）
+    note: 今天的村子，《洞悉圣经》把这座城和它对应起来，在希伯仑西南偏南。
 type: city
 lat: 31.400792
 lon: 35.067075
@@ -28,9 +36,23 @@ links:
 - title: 'Perspicacia: «Estemoa, Estemó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Estemoa-Estem%C3%B3/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以实提摩”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%AE%9E%E6%8F%90%E6%91%A9/
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: 约书亚记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/
 checked_on: '2026-10-12'
 status: verified
 coord_note: As-Samuʽ, el pueblo actual con que la hace corresponder Perspicacia, al SSO de Hebrón.
+
+zh:
+  name: 以实提摩
+  summary: 犹大山区的一处居民点，后来给了利未人，在今天的萨姆村，在希伯仑西南偏南约15公里。大卫逃避扫罗时常去那里，也把战利品送给那里的朋友。
+  reason: 《洞悉圣经》“以实提摩”第3条；书15:50；21:14；撒上30:28。OpenBible：只取这个点。
+  coord_note: 萨姆村，就是《洞悉圣经》把它对应的今天的村子，在希伯仑西南偏南。
+  checked_on: '2026-11-25'
+  status: pending

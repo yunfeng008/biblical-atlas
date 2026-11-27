@@ -3,8 +3,13 @@ id: seleucia
 name: Seleucia
 names:
 - name: Seleucia
+  zh:
+    name: '西流基'
 - name: Seleucia Pieria
   note: Nombre con el que a veces se la distingue de otras ciudades llamadas Seleucia.
+  zh:
+    name: '皮埃里亚的西流基'
+    note: '有时用这个名字，以区别于其他叫西流基的城市。'
 type: port
 lat: 36.124
 lon: 35.922
@@ -22,8 +27,20 @@ links:
 - title: 'Perspicacia: «Seleucia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seleucia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西流基”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%B5%81%E5%9F%BA/'
 - title: Hechos 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/13/
   type: bible
+  zh:
+    title: '使徒行传 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/13/'
 checked_on: '2026-09-27'
 status: verified
+zh:
+  name: '西流基'
+  summary: '叙利亚安提阿的设防港口，在西南约20公里处；保罗和巴拿巴约在公元47年从这里启航。'
+  reason: '《洞悉圣经》“西流基”描述此地；见徒13:4。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

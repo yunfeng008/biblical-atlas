@@ -3,6 +3,8 @@ id: jeus-hijo-de-esau
 name: Jeús
 names:
 - name: Jeús
+  zh:
+    name: 耶乌斯
 perspicacia: 1200002457#1
 disambiguation: Jeús hijo de Esaú; no los Jeús de Benjamín, de Leví ni el hijo de Rehoboam.
 summary: Hijo de Esaú y de Oholibamá. Nació en Canaán, se fue con su familia a Seír y llegó a ser jeque de Edom.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Jeús»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Je%C3%BAs/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶乌施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%8C%E6%96%BD/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: esau
@@ -30,6 +38,8 @@ relations:
   reason: 'Gé 36:5, 14: hijo de Esaú.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:5、14：以扫的儿子。
 - type: kin
   person: oholibama-hija-de-ana
   word: mother
@@ -40,6 +50,8 @@ relations:
   reason: 'Gé 36:5, 14: hijo de Oholibamá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:5、14：阿何利巴玛的儿子。
 - type: born_in
   place: canaan
   inferred: false
@@ -49,6 +61,8 @@ relations:
   reason: 'Gé 36:5: nació en la tierra de Canaán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:5：生在迦南地。
 - type: lived_in
   place: seir
   inferred: false
@@ -58,6 +72,8 @@ relations:
   reason: 'Gé 36:6-8: la familia de Esaú se fue a la región montañosa de Seír.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:6-8：以扫一家搬到西珥山区。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -65,3 +81,11 @@ distinct_from:
 - jeus-hijo-de-eshec
 - jeus-hijo-de-simei
 - jeus-hijo-de-rehoboam
+
+zh:
+  name: 耶乌斯
+  disambiguation: 以扫的儿子耶乌斯；不是便雅悯人、利未人和罗波安的儿子那些耶乌斯。
+  summary: 以扫和阿何利巴玛的儿子。生在迦南，后来全家搬到西珥，成了以东的族长。
+  reason: 《洞悉圣经》“耶乌斯”第1条；创36:5-8、14、18。
+  checked_on: '2026-11-27'
+  status: pending

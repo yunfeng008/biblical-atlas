@@ -3,6 +3,8 @@ id: jarha
 name: Jarhá
 names:
 - name: Jarhá
+  zh:
+    name: 耶哈
 perspicacia: '1200002330'
 summary: Siervo egipcio de Sesán, de la casa de Jerahmeel. Sesán no tenía hijos varones y le dio una hija por esposa; su hijo
   Atái siguió la línea.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jarhá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jarh%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%93%88/
 relations:
 - type: tie
   person: sesan
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 2:34, 35: era siervo de Sesán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:34、35：他是示珊的仆人。
 - type: kin
   person: sesan
   word: father_in_law
@@ -33,6 +40,8 @@ relations:
   reason: '1Cr 2:35: Sesán le dio a su hija por esposa.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:35：示珊把女儿给了他作妻子。
 - type: kin
   person: ahlai-hija-de-sesan
   word: wife
@@ -43,5 +52,14 @@ relations:
   reason: '1Cr 2:31, 35; Perspicacia «Ahlai», núm. 1, y «Sesán»: la hija que recibió por esposa fue probablemente Ahlái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:31、35；《洞悉圣经》“阿海”第1条和“示珊”：他娶的女儿很可能是阿海。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶哈
+  reason: 《洞悉圣经》“耶哈”；代上2:34、35。
+  summary: 耶拉篾家族的示珊家里的埃及仆人。示珊没有儿子，就把一个女儿给了他作妻子；他的儿子亚太延续了这一系。
+  checked_on: '2026-11-27'
+  status: pending

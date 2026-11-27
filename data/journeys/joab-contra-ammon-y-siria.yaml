@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: David ya reina en Jerusalén)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：大卫已在耶路撒冷作王）'
 companions:
 - abisai
 summary: David envía a Joab con el ejército contra los ammonitas y los sirios que ellos han pagado. Joab vence a los sirios
@@ -41,6 +43,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: David ya reina en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫已在耶路撒冷作王）'
   note: David lo envía.
   reason: '2Sa 10:7 y 10:14: David envía a Joab, que al final vuelve a Jerusalén; de allí sale. Fecha: la del suceso joab-y-abisai-vencen-a-ammonitas-y-sirios.'
   sources:
@@ -49,6 +53,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '大卫派他去。'
+    reason: '撒下10:7和10:14：大卫派约押去，他最后回到耶路撒冷；他是从那里出发的。日期：“约押和亚比筛击败亚扪人和亚兰人”事件的日期。'
 - order: 2
   place: medeba
   reference: 2Sa 10:8-14; 1Cr 19:7-15
@@ -60,6 +67,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: David ya reina en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫已在耶路撒冷作王）'
   note: Joab lucha aquí contra los sirios. Abisái hace huir a los ammonitas hasta su ciudad, que Perspicacia cree que era
     Rabá, a unos 30 km; Joab no va a Rabá hasta la campaña siguiente.
   reason: '1Cr 19:7 acampa a los sirios ante Medebá, y Perspicacia «Medebá» dice que allí los venció Joab. «Rabá», núm. 1,
@@ -73,6 +82,9 @@ stops:
   - si-3
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '约押在这里与亚兰人作战。亚比筛把亚扪人赶回他们的城，《洞悉圣经》认为那是拉巴，约30公里远；约押要到下一次战役才去拉巴。'
+    reason: '代上19:7说亚兰人在米底巴前安营，《洞悉圣经》“米底巴”条说约押在那里击败了他们。“拉巴”条第1条只把代上19:9、15的城说成很可能是拉巴。日期：“约押和亚比筛击败亚扪人和亚兰人”事件的日期。'
 - order: 3
   place: jerusalen
   reference: 2Sa 10:14
@@ -84,6 +96,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: David ya reina en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫已在耶路撒冷作王）'
   note: null
   reason: '2Sa 10:14: cuando los ammonitas se encierran en su ciudad, Joab regresa a Jerusalén. Fecha: la del suceso joab-y-abisai-vencen-a-ammonitas-y-sirios.'
   sources:
@@ -92,3 +106,11 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒下10:14：亚扪人退回城里，约押返回耶路撒冷。日期：“约押和亚比筛击败亚扪人和亚兰人”事件的日期。'
+zh:
+  name: '约押攻打亚扪人和亚兰人'
+  summary: '大卫派约押率军攻打亚扪人和他们雇来的亚兰人。约押在米底巴前击败亚兰人，亚比筛把亚扪人赶回他们的城，约押返回耶路撒冷。'
+  reason: '撒下10:7-14和代上19:7-15。《洞悉圣经》“米底巴”条：约押在米底巴前击败了驻扎在那里的亚兰人；“拉巴”条第1条：亚比筛去的城很可能是拉巴。在公元前1070年到约1040年之间。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: semaya-sacerdote-descendiente-de-harim
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#18
 summary: Sacerdote de los hijos de Harim. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 relations:
 - type: kin
   person: harim-de-tiempos-de-david
@@ -26,6 +31,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:21把他列在哈林的儿子当中；《洞悉圣经》“示玛雅”第18条。这里的“儿子”是后代的意思，如《洞悉圣经》“哈林”第1条所说。
 - type: holds_office
   office: priest
   sources:
@@ -35,6 +42,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:18-22：他列在祭司儿子的名单里；《洞悉圣经》称他为祭司。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El sacerdote de los hijos de Harim de Esd 10:21; no los demás Semaya que registra Perspicacia.
@@ -65,3 +74,11 @@ distinct_from:
 - semaya-hijo-de-matanias
 - semaya-musico-de-la-procesion
 - semaya-sacerdote-de-la-inauguracion
+
+zh:
+  disambiguation: 拉10:21提到的哈林子孙中的祭司示玛雅；不是《洞悉圣经》记载的其他示玛雅。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”第18条；拉10:21、44。
+  summary: 哈林子孙中的祭司。他娶了外邦女子，以斯拉纠正这些婚姻时（公元前468—467年），他把妻子儿女都打发走了。
+  checked_on: '2026-11-27'
+  status: pending

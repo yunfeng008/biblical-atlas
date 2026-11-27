@@ -3,6 +3,8 @@ id: zibiah
 name: Zibíah
 names:
 - name: Zibíah
+  zh:
+    name: 西比雅
 perspicacia: '1200004727'
 summary: Madre del rey Jehoás de Judá, natural de Beer-Seba. Perspicacia la ve como esposa del rey Ocozías y, por tanto, nuera
   de Atalía; no dice si sufrió la matanza de la familia real.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Zibíah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zib%C3%ADah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西比亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%AF%94%E4%BA%9A/
 - title: 2 Reyes 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/12/
   type: bible
+  zh:
+    title: 列王纪下 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/12/
 relations:
 - type: born_in
   place: beer-seba
@@ -29,6 +37,8 @@ relations:
   reason: 2Re 12:1 la llama Zibíah de Beer-Seba; Perspicacia «Zibíah» dice que había nacido allí.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下12:1称她为别是巴的西比雅；《洞悉圣经》“西比雅”说她出生在那里。
 - type: kin
   person: atalia
   word: mother_in_law
@@ -39,5 +49,14 @@ relations:
   reason: 'Perspicacia «Zibíah»: si era esposa de Ocozías, como parece por 2Re 12:1, era nuera de Atalía.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西比雅”：如果她像王下12:1所暗示的那样是亚哈谢的妻子，她就是亚她利雅的儿媳。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 西比雅
+  reason: 《洞悉圣经》“西比雅”；王下12:1和代下24:1。
+  summary: 犹大王约阿施的母亲，别是巴人。《洞悉圣经》认为她是亚哈谢王的妻子，因此是亚她利雅的儿媳；没有说她是否遭遇了王室的杀戮。
+  checked_on: '2026-11-27'
+  status: pending

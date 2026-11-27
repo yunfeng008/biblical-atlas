@@ -3,6 +3,8 @@ id: amarias-hijo-de-azarias
 name: Amarías
 names:
 - name: Amarías
+  zh:
+    name: 亚玛利雅
 perspicacia: 1200000219#4
 disambiguation: Amarías hijo de Azarías (1Cr 6:11); no es ninguno de los otros Amarías que numera Perspicacia «Amarías».
 distinct_from:
@@ -25,6 +27,9 @@ links:
 - title: 'Perspicacia: «Amarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E5%88%A9%E9%9B%85/
 relations:
 - type: kin
   person: azarias-hijo-de-johanan
@@ -37,5 +42,15 @@ relations:
   reason: 1Cr 6:11 lo da como hijo de Azarías.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代上6:11说他是亚撒利雅的儿子。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 亚撒利雅的儿子亚玛利雅（代上6:11）；不是《洞悉圣经》“亚玛利雅”编号的其他亚玛利雅。
+  name: 亚玛利雅
+  reason: 《洞悉圣经》“亚玛利雅”第4条；代上6:11。
+  summary: 以利亚撒一脉的祭司，在米拉约的儿子亚玛利雅之后。他的父亲是亚撒利雅，儿子是另一位亚希突。
+  checked_on: '2026-11-27'
+  status: pending

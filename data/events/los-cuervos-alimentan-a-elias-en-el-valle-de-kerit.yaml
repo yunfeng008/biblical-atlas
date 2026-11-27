@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 940 y 920 a.e.c. (tiempo narrativo: durante el reinado de Acab)'
+  zh:
+    text: '公元前940–920年之间（叙事时间：在亚哈在位期间）'
 narrative_order:
   series: 1-reyes
   order: 17003
@@ -33,5 +35,15 @@ links:
 - title: 1 Reyes 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/17/
   type: bible
+  zh:
+    title: '列王纪上 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/17/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '乌鸦在基立溪旁喂养以利亚'
+  summary: '耶和华吩咐以利亚藏到约旦河东边，基立溪旁。他在那里喝溪水，乌鸦早晚给他送饼和肉，直到溪水干了。'
+  reason: '《洞悉圣经》“基立溪”和“以利亚”第1条第3段。没有单独的年份：日期就是按附录A6-A的亚哈在位期间。'
+  checked_on: '2026-11-25'
+  status: pending

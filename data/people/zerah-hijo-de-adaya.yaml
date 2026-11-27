@@ -3,6 +3,8 @@ id: zerah-hijo-de-adaya
 name: Zérah
 names:
 - name: Zérah
+  zh:
+    name: 谢拉
 perspicacia: null
 disambiguation: Zérah hijo de Adaya (1Cr 6:41), quizá el hijo de Idó; no es ninguno de los otros Zérah que numera Perspicacia
   «Zérah».
@@ -22,6 +24,9 @@ links:
 - title: 'Perspicacia: «Zérah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Z%C3%A9rah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“谢拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B0%A2%E6%8B%89/
 relations:
 - type: same_as
   person: zerah-hijo-de-ido
@@ -33,6 +38,8 @@ relations:
   reason: 'Perspicacia «Zérah», núm. 5: es posible que el Zérah de 1Cr 6:41 sea el de 6:21.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“谢拉”第5条：代上6:41的谢拉可能是6:21的谢拉。
 - type: kin
   person: adaya-hijo-de-etan
   word: father
@@ -42,5 +49,15 @@ relations:
   reason: '1Cr 6:41: Zérah, «hijo de Adaya».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:41：谢拉，“亚大雅的儿子”。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 亚大雅的儿子谢拉（代上6:41），可能是易多的儿子谢拉，不是《洞悉圣经》“谢拉”列出的其他谢拉。
+  name: 谢拉
+  reason: 《洞悉圣经》“谢拉”第5条；代上6:41。
+  summary: 亚萨一系的革顺族利未人，亚大雅的儿子、以特尼的父亲。《洞悉圣经》认为他可能是易多的儿子谢拉。
+  checked_on: '2026-11-27'
+  status: pending

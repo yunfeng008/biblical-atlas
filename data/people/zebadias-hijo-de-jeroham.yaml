@@ -3,6 +3,8 @@ id: zebadias-hijo-de-jeroham
 name: Zebadías
 names:
 - name: Zebadías
+  zh:
+    name: 西巴第雅
 perspicacia: 1200004670#3
 disambiguation: Zebadías hijo de Jeroham de Guedor (1Cr 12:7); no el hijo de Asahel ni los demás de ese nombre.
 distinct_from:
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Zebadías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zebad%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西巴第雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%B7%B4%E7%AC%AC%E9%9B%85/
 relations:
 - type: kin
   person: jeroham-de-guedor
@@ -33,6 +38,8 @@ relations:
   reason: '1Cr 12:7: Joelá y Zebadías, hijos de Jeroham de Guedor.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:7：约拉和西巴第雅是基多耶罗罕的儿子。
 - type: tie
   person: david
   word: master
@@ -42,5 +49,15 @@ relations:
   reason: '1Cr 12:7: se unió a David y lo apoyó en la guerra.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:7：他加入大卫，在战争中支持大卫。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 基多耶罗罕的儿子西巴第雅（代上12:7），不是亚撒黑的儿子西巴第雅，也不是其他同名的人。
+  name: 西巴第雅
+  reason: 《洞悉圣经》“西巴第雅”第3条；代上12:7。
+  summary: 便雅悯人，耶罗罕的儿子，来自基多。他和兄弟约拉一起去洗革拉支持大卫。
+  checked_on: '2026-11-27'
+  status: pending

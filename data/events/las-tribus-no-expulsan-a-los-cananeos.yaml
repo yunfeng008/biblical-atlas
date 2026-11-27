@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1117 a.e.c. (tiempo narrativo: tras el reparto de la tierra y antes del primer rey)'
+  zh:
+    text: '公元前1467年至公元前1117年之间（叙事时间：分地之后、第一位王之前）'
 narrative_order:
   series: jueces
   order: 1019
@@ -52,5 +54,15 @@ links:
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: '士师记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '各支派没有赶走迦南人'
+  summary: '便雅悯让耶布斯人留在耶路撒冷；玛拿西、以法莲、西布伦、亚设和拿弗他利与各城的迦南人住在一起，有时叫他们做苦工。亚摩利人把但人困在山地。'
+  reason: '士1:19、21、27-36。《洞悉圣经》“士师记”：他们因为没有赶走这些人，就接受了他们的宗教。约书亚记已经讲了犹大、以法莲和玛拿西的情况。界限：公元前1467年和公元前1117年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

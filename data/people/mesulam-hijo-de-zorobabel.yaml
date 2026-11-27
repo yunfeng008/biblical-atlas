@@ -3,6 +3,8 @@ id: mesulam-hijo-de-zorobabel
 name: Mesulam
 names:
 - name: Mesulam
+  zh:
+    name: 米书兰
 perspicacia: 1200003014#9
 disambiguation: Mesulam hijo de Zorobabel (núm. 9 de Perspicacia); no el antepasado de Safán ni los otros Mesulam de Perspicacia.
 summary: El primero de los hijos de Zorobabel que nombra la lista; descendiente del rey David.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mesulam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesulam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米书兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E4%B9%A6%E5%85%B0/
 relations:
 - type: kin
   person: zorobabel
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 3:19, 20: uno de los hijos de Zorobabel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:19、20：所罗巴伯的儿子之一。
 distinct_from:
 - mesulam-abuelo-de-safan
 - mesulam-hijo-de-hodavias
@@ -49,3 +56,11 @@ distinct_from:
 - mesulam-portero
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 所罗巴伯的儿子米书兰（《洞悉圣经》第9条）；不是沙番的先祖，也不是《洞悉圣经》其他的米书兰。
+  name: 米书兰
+  reason: 《洞悉圣经》“米书兰”；代上3:19、20。
+  summary: 名单中提到的所罗巴伯的儿子里的第一位；是大卫王的后代。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: mahalat-hija-de-ismael
 name: Mahalat
 names:
 - name: Mahalat
+  zh:
+    name: 玛哈拉
 perspicacia: 1200002840#1
 disambiguation: Mahalat hija de Ismael, esposa de Esaú; no la nieta de David que se casó con Rehoboam.
 summary: Hija de Ismael y hermana de Nebayot. Esaú la tomó por esposa, además de las que ya tenía, al ver que a su padre no
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Mahalat, I»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mahalat-I/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛哈拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%93%88%E6%8B%89/
 - title: Génesis 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/28/
   type: bible
+  zh:
+    title: 创世记 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/28/
 relations:
 - type: kin
   person: ismael-hijo-de-abrahan
@@ -31,6 +39,8 @@ relations:
   reason: Gé 28:9 la llama hija de Ismael, el hijo de Abrahán.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创28:9称她为以实玛利的女儿，以实玛利是亚伯拉罕的儿子。
 - type: kin
   person: nebayot
   word: brother
@@ -41,7 +51,19 @@ relations:
   reason: Gé 28:9 la llama hermana de Nebayot.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创28:9称她为尼拜约的妹妹。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - mahalat-hija-de-jerimot
+
+zh:
+  disambiguation: 以实玛利的女儿玛哈拉，以扫的妻子；不是嫁给罗波安的大卫的孙女。
+  name: 玛哈拉
+  not_claimed:
+  - 她是否就是以扫妻子名单中的巴实抹：《洞悉圣经》只说有可能。
+  reason: 《洞悉圣经》“玛哈拉（一）”第1条；创28:6-9。
+  summary: 以实玛利的女儿，尼拜约的妹妹。以扫娶她为妻——在他已有的妻子之外——因为他看出父亲不喜欢迦南女子。
+  checked_on: '2026-11-27'
+  status: pending

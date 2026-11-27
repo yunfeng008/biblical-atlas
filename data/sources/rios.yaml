@@ -7,6 +7,11 @@ natural-earth-rios:
   published: null
   checked_on: '2026-10-02'
   note: Cauce de hoy. Solo lo usamos para medir sobre él el punto de un río.
+  zh:
+    title: '河流与湖泊中心线，1:1000万（v5.1.2）'
+    work: 'Natural Earth（公有领域）'
+    note: '今日河道。仅用于在其上量取某条河的点。'
+    checked_on: '2026-11-27'
 dp-12:
   title: Un mensajero de Dios fortalece a Daniel
   work: ¡Prestemos atención a las profecías de Daniel!
@@ -14,3 +19,7 @@ dp-12:
   level: 1
   published: null
   checked_on: '2026-10-02'
+  zh:
+    title: '上帝的使者使但以理坚强'
+    work: '《要留意但以理的预言！》'
+    checked_on: '2026-11-27'

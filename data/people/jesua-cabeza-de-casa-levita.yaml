@@ -3,6 +3,8 @@ id: jesua-cabeza-de-casa-levita
 name: Jesúa
 names:
 - name: Jesúa
+  zh:
+    name: 耶书亚
 perspicacia: 1200002446#5
 summary: Cabeza de una casa de levitas; algunos de los suyos formaron parte del regreso guiado por Zorobabel (537 a.e.c.).
 reason: Perspicacia «Jesúa», núm. 5; Esd 2:40.
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Jesúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jes%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶书亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%A6%E4%BA%9A/
 relations:
 - type: kin
   person: hodavias-levita
@@ -27,6 +32,8 @@ relations:
   reason: 'Esd 2:40: los hijos de Jesúa y de Cadmiel son de los hijos de Hodavías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 拉2:40：耶书亚和甲篾的子孙属于何达威雅的子孙。
 - type: same_as
   person: jesua-padre-de-ezer
   certainty: possible
@@ -38,6 +45,8 @@ relations:
     lo engendra quizá es el cabeza de la casa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶书亚”第5条：以谢（耶书亚的儿子，尼3:19）可能属于同一个家族；生他的耶书亚也许就是这个家族的首领。
 - type: same_as
   person: jesua-hijo-de-azanias
   certainty: possible
@@ -49,6 +58,8 @@ relations:
     otro con el mismo nombre.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶书亚”第5条：在尼10:9签名的亚撒尼雅的儿子，是这个家族的代表，也许是另一个同名的人。
 - type: same_as
   person: jesua-hijo-de-cadmiel
   certainty: possible
@@ -60,11 +71,15 @@ relations:
     de Azanías, que fue un representante de esta casa o quizá otro con el mismo nombre.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶书亚”第5条把尼12:24的耶书亚归入这一条：他很可能就是签名的亚撒尼雅的儿子，是这个家族的代表，也许是另一个同名的人。
 history:
 - date: '2026-10-15'
   change: 'Sale la relación kin ancestor con cadmiel: pasa a jesua-hijo-de-cadmiel, ficha propia del Jesúa de Ne 12:24,
     que Perspicacia «Jesúa», núm. 5, da como probablemente el firmante hijo de Azanías.'
   source: nehemias-12
+  zh:
+    change: 去掉和甲篾的先祖关系：改归耶书亚（甲篾的儿子），尼12:24的耶书亚有自己的条目；《洞悉圣经》“耶书亚”第5条认为他很可能就是签名的亚撒尼雅的儿子。
 checked_on: '2026-10-15'
 status: verified
 distinct_from:
@@ -75,3 +90,11 @@ distinct_from:
 - josue-sumo-sacerdote
 - jesua-levita-que-explico-la-ley
 disambiguation: 'Jesúa núm. 5 de Perspicacia: cabeza de la casa levita de Esd 2:40; no el sumo sacerdote ni el de Pahat-Moab.'
+
+zh:
+  name: 耶书亚
+  disambiguation: 《洞悉圣经》第5条耶书亚：拉2:40的利未人家族首领；不是大祭司，也不是巴哈·摩押家的耶书亚。
+  summary: 一个利未人家族的首领；他家族的一些人参加了所罗巴伯带领的回归（公元前537年）。
+  reason: 《洞悉圣经》“耶书亚”第5条；拉2:40。
+  checked_on: '2026-11-27'
+  status: pending

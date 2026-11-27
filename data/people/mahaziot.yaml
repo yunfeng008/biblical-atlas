@@ -3,6 +3,8 @@ id: mahaziot
 name: Mahaziot
 names:
 - name: Mahaziot
+  zh:
+    name: 玛哈秀
 perspicacia: '1200002847'
 summary: El último de los 14 hijos de Hemán en la lista. La suerte 23 le dio la dirección de un grupo de músicos.
 reason: Perspicacia «Mahaziot»; 1Cr 25:4, 30.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Mahaziot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mahaziot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛哈修”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%93%88%E4%BF%AE/
 relations:
 - type: kin
   person: heman-hijo-de-joel
@@ -24,5 +29,14 @@ relations:
   reason: 1Cr 25:4, 30 lo cuenta entre los hijos de Hemán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:4、30把他列在希幔的儿子中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛哈秀
+  reason: 《洞悉圣经》“玛哈秀”；代上25:4、30。
+  summary: 名单中希幔的十四个儿子里最后一个。第二十三签让他负责一队乐师。
+  checked_on: '2026-11-27'
+  status: pending

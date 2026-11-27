@@ -3,6 +3,8 @@ id: neftali-hijo-de-jacob
 name: Neftalí
 names:
 - name: Neftalí
+  zh:
+    name: 拿弗他利
 disambiguation: Neftalí hijo de Jacob; no la tribu ni su territorio.
 summary: Hijo de Jacob y de Bilhá, sierva de Raquel; el segundo que ella tuvo, en Padán-aram. Raquel lo contó como suyo.
   Tuvo cuatro hijos.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Neftalí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Neftal%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿弗他利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%BC%97%E4%BB%96%E5%88%A9/
 - title: Génesis 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/30/
   type: bible
+  zh:
+    title: 创世记 30（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/30/
 relations:
 - type: kin
   person: jacob
@@ -38,6 +46,8 @@ relations:
   reason: 'Perspicacia «Neftalí», párr. 2: hijo de Jacob y Bilhá (Gé 30:7, 8).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“拿弗他利”第2段：雅各和辟拉的儿子（创30:7、8）。
 - type: born_in
   place: haran
   inferred: true
@@ -48,6 +58,8 @@ relations:
   reason: 'Perspicacia «Neftalí», párr. 2: nació en Padán-aram, donde Jacob vivía junto a Harán (Gé 30:8; 35:26).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“拿弗他利”第2段：生在巴旦亚兰，雅各住在哈兰附近（创30:8；35:26）。
 - type: kin
   person: bilha
   word: mother
@@ -60,6 +72,8 @@ relations:
   reason: 'Gé 30:7, 8: hijo que Bilhá le dio a Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创30:7、8：辟拉给雅各生的儿子。
 - type: lived_in
   place: egipto
   inferred: false
@@ -68,6 +82,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: entra en Egipto con la casa de Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他随雅各一家进入埃及。
 - type: lived_in
   place: gosen
   inferred: false
@@ -78,6 +94,8 @@ relations:
     con su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创47:4-6、11：法老让约瑟的兄弟住在歌珊、兰塞地，约瑟把他们和父亲安顿在那里。
 - type: died_in
   place: egipto
   inferred: false
@@ -86,10 +104,22 @@ relations:
   reason: 'Éx 1:1, 6: llegó a Egipto con Jacob y allí murió, como sus hermanos y toda aquella generación.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出1:1、6：他随雅各来到埃及，在那里去世，和他的兄弟及那一代人一样。
 perspicacia: '1200003180'
 history:
 - date: '2026-09-29'
   change: La razón de dónde nació cita Gé 30:8, donde nace, en lugar de Gé 29:4 y 31:41, que no lo nombran.
   source: genesis-30
+  zh:
+    change: 出生地的理由引用创30:8（他出生在那里），而不是创29:4和31:41，那两处没有提到他。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 雅各的儿子拿弗他利；不是支派，也不是那支派的地业。
+  name: 拿弗他利
+  reason: 《洞悉圣经》“拿弗他利”第1条第2、3段；创30:7、8和46:24。
+  summary: 雅各和拉结的使女辟拉的儿子，是她生的第二个儿子，生在巴旦亚兰。拉结把他算作自己的儿子。他有四个儿子。
+  checked_on: '2026-11-27'
+  status: pending

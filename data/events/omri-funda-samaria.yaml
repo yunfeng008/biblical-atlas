@@ -34,8 +34,21 @@ links:
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: '列王纪上 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/'
 - title: 'Perspicacia: «Sémer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%A9mer/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒默”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E9%BB%98/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '暗利买下撒玛利亚山，建城'
+  summary: '在得撒六年后，暗利向撒默买下撒玛利亚山，付了二他连得银子，在山上建了一座城，按原主的名字叫它撒玛利亚。'
+  reason: '王上16:23、24；《洞悉圣经》“撒默”第3条把他从那里开始统治的时间定在约公元前945年；“暗利”第3条：那是他统治的中期。'
+  checked_on: '2026-11-25'
+  status: pending

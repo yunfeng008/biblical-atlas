@@ -3,6 +3,8 @@ id: zacarias-hijo-del-selanita
 name: Zacarías
 names:
 - name: Zacarías
+  zh:
+    name: 撒迦利亚
 perspicacia: 1200004681#27
 summary: Judaíta, hijo del selanita, es decir, de la familia de Selá; descendientes suyos vivían en Jerusalén después del
   destierro.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Zacarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A/
 relations:
 - type: kin
   person: sela-hijo-de-juda
@@ -27,6 +32,8 @@ relations:
     de Selá.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:5称他为示拉人的儿子；《洞悉圣经》“示拉人”和“示拉”第2条说，这个家族是示拉的后代。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -61,3 +68,11 @@ distinct_from:
 - zacarias-trompetista-de-la-inauguracion
 - zeker
 disambiguation: Zacarías, judaíta, hijo de un selanita, antepasado de Maaseya (Perspicacia «Zacarías», núm. 27).
+
+zh:
+  disambiguation: 撒迦利亚，犹大人，示拉人的儿子，玛西雅的先祖（《洞悉圣经》“撒迦利亚”第27条）。
+  name: 撒迦利亚
+  reason: 《洞悉圣经》“撒迦利亚”第27条；尼11:5。
+  summary: 犹大人，示拉人（即示拉家族）的儿子；他的后代在被掳归回后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

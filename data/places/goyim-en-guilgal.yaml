@@ -4,6 +4,9 @@ name: Goyim
 names:
 - name: Goyim
   note: No son los dominios de Tidal de Gé 14:1 (Perspicacia, núm. 1).
+  zh:
+    name: '戈印'
+    note: '不是创14:1提到的提达的领地（《洞悉圣经》第1条）。'
 type: kingdom
 lat: null
 lon: null
@@ -21,8 +24,20 @@ links:
 - title: 'Perspicacia: «Goyim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Goyim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“戈印”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%88%88%E5%8D%B0/'
 - title: Josué 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/12/
   type: bible
+  zh:
+    title: '约书亚记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/12/'
 checked_on: '2026-09-29'
 status: pending
+zh:
+  name: '戈印'
+  summary: '约旦河西一个迦南王的领土，约书亚打败了他，就是吉甲的戈印王。再没有关于他的记载。'
+  reason: '《洞悉圣经》“戈印”第2条；书12:23。没有已知位置，不给点也不给区域。'
+  checked_on: '2026-11-25'
+  status: pending

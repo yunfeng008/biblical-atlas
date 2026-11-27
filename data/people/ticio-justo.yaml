@@ -3,8 +3,13 @@ id: ticio-justo
 name: Ticio Justo
 names:
 - name: Ticio Justo
+  zh:
+    name: '提多·犹士都'
 - name: Justo
   note: Perspicacia lo trata en «Justo», entrada 2; su artículo «Ticio Justo» remite allí.
+  zh:
+    name: '犹士都'
+    note: '《洞悉圣经》在“犹士都”第2条论述他；“提多·犹士都”条目指向那里。'
 perspicacia: 1200002561#2
 date:
   from: 50
@@ -30,9 +35,15 @@ links:
 - title: 'Perspicacia: «Justo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Justo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“犹士都”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E5%A3%AB%E9%83%BD/'
 - title: Hechos 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/18/
   type: bible
+  zh:
+    title: '使徒行传 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/18/'
 relations:
 - type: lived_in
   place: corinto
@@ -43,8 +54,17 @@ relations:
   reason: 'Hch 18:7: su casa, en Corinto, estaba pegada a la sinagoga.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒18:7：他在哥林多的房子紧挨着会堂。'
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
 - jesus-justo
 - jose-barsabas
+zh:
+  name: '提多·犹士都'
+  disambiguation: '他不是犹士都，即约瑟·巴撒巴的绰号，也不是耶稣·犹士都，保罗的同工：他们是《洞悉圣经》“犹士都”的第1、3条。'
+  summary: '哥林多敬拜上帝的信徒，很可能是归信者。他的房子挨着会堂，犹太人拒绝保罗之后，保罗继续从他家里传道。'
+  reason: '《洞悉圣经》“犹士都”第2条；徒18:7的学习注释；《为上帝的王国作彻底的见证》第19章第9段。保罗在哥林多从50年秋天到52年春天（研究3，第24、25段）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,9 +3,14 @@ id: ribla
 name: Riblá
 names:
 - name: Riblá
+  zh:
+    name: '利比拉'
 - name: Ribleh
   modern: true
   note: Pueblo junto a cuyas ruinas, a orillas del Orontes, Perspicacia sitúa por lo general la ciudad.
+  zh:
+    name: '利比拉'
+    note: '《洞悉圣经》通常将该城定在奥龙特斯河畔这村庄的废墟附近。'
 type: city
 lat: 34.459547
 lon: 36.572623
@@ -27,8 +32,20 @@ links:
 - title: 'Perspicacia: «Riblá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ribl%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利比拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%AF%94%E6%8B%89/'
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: '列王纪下 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '利比拉'
+  summary: '哈马地的一座城，位于奥龙特斯河畔。尼哥把约哈斯囚在那里，尼布甲尼撒在那里审判西底家。'
+  reason: '《洞悉圣经》“利比拉”第2条：通常认为位于今里布莱附近，在巴勒贝克东北约60公里处；王下23:33和25:6。OpenBible：仅取该点。'
+  checked_on: '2026-11-27'
+  status: pending

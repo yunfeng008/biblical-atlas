@@ -3,6 +3,8 @@ id: eston
 name: Estón
 names:
 - name: Estón
+  zh:
+    name: 以实顿
 perspicacia: '1200001428'
 summary: Judaíta, hijo de Mehir, de la línea de Kelub, y padre de Paséah y de Tehiná.
 reason: Perspicacia «Estón»; 1Cr 4:11, 12.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Estón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Est%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊施顿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%96%BD%E9%A1%BF/
 relations:
 - type: kin
   person: mehir
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 4:11: Mehir fue el padre de Estón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:11：米黑是以实顿的父亲。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以实顿
+  reason: 《洞悉圣经》“以实顿”；代上4:11、12。
+  summary: 犹大人，基绿家族的米黑的儿子，是巴西雅和提欣拿的父亲。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: partia
 name: Partia
 names:
 - name: Partia
+  zh:
+    name: '帕提亚'
 - name: Partos
   note: Hch 2:9 nombra al pueblo; Perspicacia «Partos» explica que eran los de Partia.
+  zh:
+    name: '帕提亚人'
+    note: '徒2:9提到这个民族；《洞悉圣经》“帕提亚人”解释说他们就是帕提亚的人。'
 type: country
 lat: null
 lon: null
@@ -28,6 +33,10 @@ candidates:
   coord_source: calculation
   note: 'Centro medido en ese mapa, ajustado con Jerusalén, Roma, Susa y el extremo sureste del Caspio: hacia 35,5° N y 56°
     E. OpenBible no tiene ficha de Partia. El radio es nuestro.'
+  zh:
+    name: '帕提亚，在里海东南'
+    reason: '《洞悉圣经》把帕提亚帝国的起源放在里海东南，精读本的五旬节地图也在那里标出帕提亚。'
+    note: '中心是在那张地图上量出来的，用耶路撒冷、罗马、苏撒和里海东南端校准：约北纬35.5度、东经56度。OpenBible 没有帕提亚的条目。半径是我们定的。'
 summary: Tierra de los partos, al sudeste del mar Caspio. Su imperio llegó a ir del Éufrates a la India y en el siglo I seguía
   libre de Roma. Judíos y prosélitos de allí oyeron a los discípulos en Pentecostés.
 reason: Perspicacia «Partos», párr. 1 y 2; Hch 2:9. El texto nombra al pueblo y la ficha es su tierra. La zona del mapa es
@@ -42,8 +51,22 @@ links:
 - title: 'Perspicacia: «Partos»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Partos/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“帕提亚人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%95%E6%8F%90%E4%BA%9A%E4%BA%BA/'
 - title: Hechos 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/2/
   type: bible
+  zh:
+    title: '使徒行传 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/2/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '帕提亚'
+  summary: '帕提亚人的土地，在里海东南。它的帝国曾经从幼发拉底河延伸到印度，公元1世纪仍然不受罗马统治。五旬节那天，那里的犹太人和皈依者听见了门徒讲道。'
+  reason: '《洞悉圣经》“帕提亚人”第1和第2段；徒2:9。经文提到的是这个民族，条目是他们的土地。地图上的区域是我们计算的。'
+  not_claimed:
+  - '我们没有画出它的边界，边界几个世纪以来变化很大；这个区域只是一个参考。'
+  checked_on: '2026-11-25'
+  status: pending

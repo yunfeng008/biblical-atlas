@@ -41,23 +41,44 @@ links:
 - title: 'Perspicacia: «Betel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Betel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯特利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E7%89%B9%E5%88%A9/'
 - title: 'Perspicacia: «Josías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jos%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约西亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E8%A5%BF%E4%BA%9A/'
 - title: 2 Reyes 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/22/
   type: bible
+  zh:
+    title: '列王纪下 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/22/'
 search: libro de la ley hallado Josías
 history:
 - date: '2026-09-30'
   change: La consulta a Huldá (2Re 22:14-20; 2Cr 34:22-28) pasa a su propio suceso, en otro sitio y con otra protagonista.
     2Cr 34:29-33 es la lectura del pacto de 2Re 23:1-3.
   source: 2-reyes-22
+  zh:
+    change: '求问户勒大的事（王下22:14-20；代下34:22-28）另立一件事，在另一个地点、由另一位主角来讲。代下34:29-33是王下23:1-3所记的立约宣读。'
 - date: '2026-09-30'
   change: El resumen deja la consulta a Huldá, que es ahora el suceso hulda-anuncia-la-calamidad-sobre-juda.
   source: 2-reyes-22
+  zh:
+    change: '摘要不再提求问户勒大的事，那现在是另一件事hulda-anuncia-la-calamidad-sobre-juda。'
 narrative_order:
   series: 2-reyes
   order: 22003
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '在圣殿里发现律法书'
+  summary: '约西亚第十八年，在修理圣殿的时候，大祭司希勒家发现了律法书。沙番把书念给王听，王撕裂衣服，派人去求问耶和华。'
+  reason: '《洞悉圣经》“伯特利”第16段把约西亚第十八年定在642年；“约西亚”第1条第5段；王下22:3、8-14。'
+  search: '律法书发现 约西亚'
+  checked_on: '2026-11-25'
+  status: pending

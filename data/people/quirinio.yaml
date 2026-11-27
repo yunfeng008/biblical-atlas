@@ -3,8 +3,13 @@ id: quirinio
 name: Quirinio
 names:
 - name: Quirinio
+  zh:
+    name: '居里扭'
 - name: Publio Sulpicio Quirinio
   note: Nombre completo, según Perspicacia y la nota de Lu 2:2.
+  zh:
+    name: '普布里奥·苏尔皮西奥·居里扭'
+    note: '全名，据《洞悉圣经》和路2:2的注释。'
 perspicacia: '1200003607'
 date:
   from: -1
@@ -14,6 +19,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 2 a.e.c.
+  zh:
+    text: '约公元前2年'
 summary: Senador romano, llamado Publio Sulpicio Quirinio, que gobernaba Siria cuando Augusto mandó el censo por el que Jesús
   nació en Belén. Parece que ocupó ese cargo dos veces; la segunda, hacia el año 6.
 reason: Perspicacia «Quirinio», párr. 1 y 5-7, y la nota de estudio de Lu 2:2, que pone su primer mandato entre 4 y 1 a.e.c.
@@ -24,9 +31,15 @@ links:
 - title: 'Perspicacia: «Quirinio»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quirinio/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“居里纽”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B1%85%E9%87%8C%E7%BA%BD/'
 - title: Lucas 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/2/
   type: bible
+  zh:
+    title: '路加福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/2/'
 relations:
 - type: lived_in
   place: siria
@@ -38,5 +51,13 @@ relations:
     2 a.e.c.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路2:2说他是叙利亚总督；《洞悉圣经》“居里纽”认为耶稣降生（公元前2年）时，他以总督代表的身份在那里。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '居里扭'
+  summary: '罗马元老，名叫普布里奥·苏尔皮西奥·居里扭，奥古斯都下令人口普查、耶稣在伯利恒降生时，他正在治理叙利亚。他似乎担任过两次这个职位；第二次约在公元6年。'
+  reason: '《洞悉圣经》“居里纽”第1和5–7段，和路2:2的学习注释，注释把他的第一次任期放在公元前4年到公元前1年之间。'
+  checked_on: '2026-11-25'
+  status: pending

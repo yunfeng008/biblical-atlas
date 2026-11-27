@@ -3,8 +3,13 @@ id: eliam-padre-de-bat-seba
 name: Eliam
 names:
 - name: Eliam
+  zh:
+    name: 以利暗
 - name: Amiel
   note: Así lo llama 1Cr 3:5. Perspicacia «Amiel», núm. 3, explica que es el mismo nombre con sus dos partes invertidas.
+  zh:
+    name: 亚米利
+    note: 代上3:5这样称呼他。《洞悉圣经》“亚米利”第3条解释说，这是同一个名字前后两部分调换了位置。
 perspicacia: 1200001296#1
 disambiguation: El padre de Bat-Seba; no Amiel el espía danita. Quizás es Eliam hijo de Ahitofel, uno de los valientes de
   David (2Sa 23:34).
@@ -24,11 +29,28 @@ links:
 - title: 'Perspicacia: «Eliam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以连”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%BF%9E/
 - title: 'Perspicacia: «Amiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚米利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%B1%B3%E5%88%A9/
 - title: 2 Samuel 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/11/
   type: bible
+  zh:
+    title: 撒母耳记下 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/11/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 拔示巴的父亲；不是但支派的探子亚米利。也许他就是亚希多弗的儿子以利暗，大卫的一位勇士（撒下23:34）。
+  name: 以利暗
+  reason: 《洞悉圣经》“以利暗”第1、2条和“亚米利”第3条；撒下11:3；代上3:5。
+  summary: 拔示巴的父亲，拔示巴先是赫人乌利亚的妻子，后来成为大卫王的妻子；历代志称他为亚米利。《洞悉圣经》“以利暗”认为可能、“亚米利”第3条认为很可能，他的父亲就是亚希多弗。
+  checked_on: '2026-11-27'
+  status: pending

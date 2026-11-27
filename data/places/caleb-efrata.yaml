@@ -3,6 +3,8 @@ id: caleb-efrata
 name: Caleb-Efrata
 names:
 - name: Caleb-Efrata
+  zh:
+    name: 迦勒以法他
 type: city
 lat: null
 lon: null
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Caleb-efrata»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Caleb-efrata/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦勒以法特”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%8B%92%E4%BB%A5%E6%B3%95%E7%89%B9/
 checked_on: '2026-10-12'
 status: pending
+
+zh:
+  name: 迦勒以法他
+  summary: 根据代上2:24的马索拉文本，犹大的孙子希斯仑死在这里。没有别的经文提到它，也没有定下来它在哪里。
+  reason: 《洞悉圣经》“迦勒以法特”和“希斯仑”第2条；代上2:24。jw.org 和经文都没有给它定位，所以我们不给点也不给地区。
+  checked_on: '2026-11-25'
+  status: pending

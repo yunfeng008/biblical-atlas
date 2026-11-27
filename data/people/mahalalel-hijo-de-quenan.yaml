@@ -3,8 +3,13 @@ id: mahalalel-hijo-de-quenan
 name: Mahalalel
 names:
 - name: Mahalalel
+  zh:
+    name: 玛勒列
 - name: Mahalaleel
   note: Forma del nombre en la genealogía de Jesús que da Lucas, según Perspicacia.
+  zh:
+    name: 玛勒列
+    note: 按《洞悉圣经》的说法，这是路加所记载的耶稣家谱中这个名字的形式。
 perspicacia: 1200002839#1
 disambiguation: Mahalalel hijo de Quenán, anterior al Diluvio; no el descendiente de Judá por Pérez, antepasado de Ataya.
 summary: Hijo de Quenán, de la línea de Set por Enós. A los 65 años fue padre de Jared; después tuvo más hijos e hijas y murió
@@ -19,9 +24,15 @@ links:
 - title: 'Perspicacia: «Mahalalel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mahalalel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛勒列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%8B%92%E5%88%97/
 - title: Génesis 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/5/
   type: bible
+  zh:
+    title: 创世记 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/5/
 relations:
 - type: kin
   person: quenan
@@ -35,7 +46,17 @@ relations:
   reason: 'Gé 5:12: Quenán tuvo a Mahalalel con 70 años.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创5:12：基南七十岁生了玛勒列。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - mahalalel-descendiente-de-perez
+
+zh:
+  disambiguation: 基南的儿子玛勒列，洪水以前的人物；不是法勒斯一系的犹大人、亚大雅的先祖。
+  name: 玛勒列
+  reason: 《洞悉圣经》“玛勒列”第1条；创5:12-17。
+  summary: 基南的儿子，属塞特经以挪士一系。他六十五岁生雅列，后来又生儿养女，活到八百九十五岁。
+  checked_on: '2026-11-27'
+  status: pending

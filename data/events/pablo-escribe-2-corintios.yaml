@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 55 e.c. (final del verano o principios del otoño)
+  zh:
+    text: '约公元55年（夏末或秋初）'
 narrative_order:
   series: hechos
   order: 2005
@@ -43,17 +45,35 @@ links:
 - title: 2 Corintios 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-corintios/1/
   type: bible
+  zh:
+    title: '哥林多后书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%90%8E%E4%B9%A6/1/'
 - title: 'Perspicacia: «Corintios, Cartas a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Corintios-Cartas-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哥林多书信”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E6%9E%97%E5%A4%9A%E4%B9%A6%E4%BF%A1/'
 - title: 2 Corintios 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-corintios/13/
   type: bible
+  zh:
+    title: '哥林多后书 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%90%8E%E4%B9%A6/13/'
 search: Pablo escribe segunda carta Corintios Macedonia
 history:
 - date: '2026-09-29'
   change: 'Pasa de la serie 2-corintios a hechos con el número 2005, tras Hch 20:1: build.py ordena por serie y lo ponía antes
     de que Pablo dejara Éfeso. Perspicacia pone Éfeso, Troas y luego Macedonia.'
   source: it-corintios
+  zh:
+    change: '从哥林多后书系列改为使徒行传系列，编号2005，排在徒20:1之后：构建脚本按系列排序，会把它排在保罗离开以弗所之前。《洞悉圣经》说顺序是以弗所、特罗亚、然后马其顿。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '保罗在马其顿写哥林多后书'
+  summary: '在马其顿，保罗因提多带来的消息受到鼓励，与提摩太一起写信给哥林多会众和整个亚该亚的圣徒，几个月后他会再去探望他们。'
+  reason: '《洞悉圣经》“哥林多书信”：这封信写于55年夏末或秋初的马其顿，很可能由提多带去。“提摩太”说提摩太当时与保罗在一起（林后1:1；2:13）。'
+  search: '保罗 写 哥林多后书 马其顿'
+  checked_on: '2026-11-25'
+  status: pending

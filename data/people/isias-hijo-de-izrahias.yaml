@@ -3,6 +3,8 @@ id: isias-hijo-de-izrahias
 name: Isías
 names:
 - name: Isías
+  zh:
+    name: 耶西雅
 perspicacia: 1200002231#1
 disambiguation: Isías hijo de Izrahías, de Isacar; no los otros Isías que numera Perspicacia.
 summary: Isacarita, hijo de Izrahías. Fue jefe de su tribu, y sus descendientes la hicieron crecer, porque tuvieron muchas
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Isías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Is%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊示亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E7%A4%BA%E4%BA%9A/
 relations:
 - type: kin
   person: izrahias-de-isacar
@@ -25,9 +30,19 @@ relations:
   reason: 1Cr 7:3 lo cuenta entre los hijos de Izrahías.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:3把他算在益斯拉希的儿子之中。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - isias-descendiente-de-moises
 - isias-el-coreita
 - isias-uzielita
+
+zh:
+  disambiguation: 益斯拉希的儿子耶西雅，属以萨迦；不是它编号的其他耶西雅。
+  name: 耶西雅
+  reason: 《洞悉圣经》“耶西雅”第1条；代上7:1、3、4。
+  summary: 以萨迦人，是益斯拉希的儿子。他是本支派的首领；他的后裔因为娶了很多妻子、生了很多儿子，使支派人数大增。
+  checked_on: '2026-11-27'
+  status: pending

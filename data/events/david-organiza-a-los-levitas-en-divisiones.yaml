@@ -59,10 +59,22 @@ links:
 - title: 'Perspicacia: «Levitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Levitas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利未人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%9C%AA%E4%BA%BA/'
 history:
 - date: '2026-10-13'
   change: 'Sin after a salomon-rey: ya va tras 1Cr 22:6-19, que lo lleva. Repetido, cada uno volvía a cerrar el tramo en esa
     fecha y dejaba sin sitio al suceso anterior.'
   source: 1-cronicas-23
+  zh:
+    change: '去掉排在所罗门作王之后的次序：它已排在代上22:6–19之后，由那段经文衔接。重复出现时，每一个都把这段时间收尾在这个日期，让前面的事件没有位置。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '大卫数点利未人，按班次组织他们'
+  summary: '大卫召集首领、祭司和利未人。数点三十岁以上的利未人共三万八千人，分派他们负责圣殿的工程、审判、守门和音乐，按革顺、哥辖、米拉利分班。'
+  reason: '代上23:1、2：他年老了，已经立所罗门为王。研究3第4段把所罗门的统治和大卫的去世定在公元前1037年。经文没有说他们在哪里集合。'
+  checked_on: '2026-11-25'
+  status: 'pending'

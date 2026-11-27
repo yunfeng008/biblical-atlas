@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+  zh:
+    text: '约公元47–48年之间（叙事时间：次序确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 1424
@@ -36,6 +38,17 @@ links:
 - title: Hechos 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/14/
   type: bible
+  zh:
+    title: '使徒行传 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/14/'
 search: Perga Atalia Pablo Bernabé
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在别加传道，下到亚大利港'
+  summary: '回程中，他们穿过彼西底，进入旁非利亚。这一次他们在别加传扬主的道，然后下到亚大利港，从那里乘船回叙利亚的安提阿。'
+  reason: '徒14:24、25；《洞悉圣经》“别加”说不知道那里有没有人信主。这是回到安提阿之前的最后一段路程，约在48年秋天（研究3第21段）。'
+  search: '别加 亚大利 保罗 巴拿巴'
+  checked_on: '2026-11-25'
+  status: pending

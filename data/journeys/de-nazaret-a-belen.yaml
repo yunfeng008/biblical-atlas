@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: entre c. 2 a.e.c. y 1 e.c.
+  zh:
+    text: '约公元前2年到公元1年之间'
 narrative_order:
   series: jose-esposo-de-maria
   order: 1
@@ -43,6 +45,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 2 a.e.c.
+    zh:
+      text: '公元前2年'
   note: Sale de Galilea hacia Judea.
   reason: 'Lu 2:4: José sube de la ciudad de Nazaret a Belén para inscribirse. Año del suceso nacimiento-de-jesus.'
   sources:
@@ -50,6 +54,9 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他从加利利出发往犹太去。'
+    reason: '路2:4：约瑟从拿撒勒城上到伯利恒去登记。年份见“耶稣诞生”事件。'
 - order: 2
   place: belen
   reference: Lu 2:4-21
@@ -61,6 +68,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1 de octubre de 2 a.e.c.
+    zh:
+      text: '约公元前2年10月1日'
     detail:
       month: tisri
   note: Nace Jesús; lo visitan unos pastores y lo circuncidan al octavo día.
@@ -72,6 +81,9 @@ stops:
   - jy-cap-5
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '耶稣出生；牧羊人来拜访，第八天给他行割礼。'
+    reason: '路2:6-21讲了在伯利恒的出生、牧羊人来访和割礼。日期见“耶稣诞生”和“牧羊人拜访耶稣”事件。'
 - order: 3
   place: jerusalen
   reference: Lu 2:22-38
@@ -83,6 +95,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 2 a.e.c.
+    zh:
+      text: '公元前2年'
   note: Lo presentan en el templo; Simeón y Ana hablan de él.
   reason: Lu 2:22 los hace subir a Jerusalén al acabar los días de la purificación. Fecha del suceso presentacion-en-el-templo.
   sources:
@@ -91,6 +105,9 @@ stops:
   - jy-cap-6
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们在圣殿里献上他；西面和亚拿讲论他。'
+    reason: '路2:22：洁净的日子满了，他们上耶路撒冷去。日期见“在圣殿献上耶稣”事件。'
 - order: 4
   place: belen
   reference: Mt 2:1, 11
@@ -102,6 +119,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 1 a.e.c. y 1 e.c.
+    zh:
+      text: '公元前1年到公元1年之间'
   note: Viven ya en una casa cuando llegan los astrólogos.
   reason: Mt 2:11 los encuentra en una casa de Belén. Las notas de estudio de Lu 2:39 y Mt 2:11 ponen esa visita después de
     la presentación. Fecha del suceso astrologos-en-belen.
@@ -111,3 +130,12 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '占星者来的时候，他们已经住在房子里。'
+    reason: '太2:11：在伯利恒的房子里找到他们。路2:39和太2:11的学习注释把这次拜访放在献上之后。日期见“占星者在伯利恒”事件。'
+zh:
+  name: '为人口登记从拿撒勒到伯利恒'
+  summary: '因为奥古斯都的人口登记，约瑟带着马利亚从拿撒勒上伯利恒，大卫的城。耶稣在那里出生，他们在耶路撒冷的圣殿里把他献上，占星者来的时候，一家人还住在伯利恒。'
+  reason: '路2:4-38给出头三个站点；太2:1、11给出最后一个。日期见“耶稣诞生”“牧羊人拜访耶稣”“在圣殿献上耶稣”和“占星者在伯利恒”事件。'
+  checked_on: '2026-11-25'
+  status: pending

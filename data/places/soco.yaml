@@ -3,12 +3,20 @@ id: soco
 name: Socó
 names:
 - name: Socó
+  zh:
+    name: '梭哥'
 - name: Socoh
   note: Otra grafía que da la nota de Jos 15:35.
+  zh:
+    name: '梭哥'
+    note: '书15:35注释给的另一种写法。'
 - name: Khirbet ʽAbbad (Horvat Sokho)
   modern: true
   note: Ruinas con las que Perspicacia identifica la Socó de la Sefelá; el nombre parece seguir en Khirbet Shuweikeh, algo
     al este.
+  zh:
+    name: '阿巴德废墟（霍尔瓦特梭哥）'
+    note: '《洞悉圣经》认定为示非拉的梭哥的废墟；这个名字似乎保留在东边不远的舒韦凯废墟。'
 type: city
 lat: 31.6822
 lon: 34.9749
@@ -30,5 +38,15 @@ links:
 - title: 'Perspicacia: «Socó, Socoh»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Soc%C3%B3-Socoh/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“梭哥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A2%AD%E5%93%A5/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '梭哥'
+  summary: '犹大示非拉的一座城，在以拉谷，亚西加东南偏东约4公里。非利士人在那里集合军队，然后大卫打败了歌利亚。'
+  reason: '《洞悉圣经》“梭哥”第1条；书15:35；撒上17:1。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 在阿巴德废墟（霍尔瓦特梭哥）的点。'
+  checked_on: '2026-11-25'
+  status: pending

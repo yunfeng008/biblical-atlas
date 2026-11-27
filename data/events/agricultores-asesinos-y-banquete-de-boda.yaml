@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 11
+  zh:
+    text: '公元33年尼散月11日'
 places:
 - monte-moria
 - jerusalen
@@ -41,3 +43,11 @@ narrative_order:
 search: Los agricultores asesinos y el banquete de boda
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '凶恶的园户和婚宴的比喻'
+  summary: '耶稣讲了园户杀死园主儿子的比喻和婚宴的比喻，都是针对拒绝他的领袖说的。'
+  reason: '附录A7-G的表格给出了日期和地点。太21:33–22:14。'
+  search: '凶恶的园户 婚宴'
+  checked_on: '2026-11-25'
+  status: pending

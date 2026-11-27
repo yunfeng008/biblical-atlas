@@ -3,6 +3,8 @@ id: andronico
 name: Andrónico
 names:
 - name: Andrónico
+  zh:
+    name: '安多尼古'
 date:
   from: 56
   to: 56
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 56 e.c. (fecha de Romanos)
+  zh:
+    text: '约公元56年（罗马书的写作日期）'
 summary: Judío cristiano de Roma al que Pablo saluda como pariente suyo. Había estado preso como él, era estimado
   entre los apóstoles y se hizo cristiano antes que Pablo.
 reason: Perspicacia «Andrónico»; Ro 16:7. La fecha es la de Romanos, escrita en Corinto hacia 56 según la Tabla de los libros.
@@ -22,9 +26,15 @@ links:
 - title: 'Perspicacia: «Andrónico»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Andr%C3%B3nico/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“安多尼古”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%89%E5%A4%9A%E5%B0%BC%E5%8F%A4/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/16/'
 perspicacia: '1200000274'
 checked_on: '2026-09-29'
 status: verified
@@ -38,6 +48,8 @@ relations:
   reason: Pablo lo saluda en la congregación de Roma (Ro 16:7).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '保罗在罗马会众中间向他问安（罗16:7）。'
 - type: accompanies
   person: pablo
   caption: compañero de prisión
@@ -50,6 +62,10 @@ relations:
     juntos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    caption: '狱友'
+    inverse_caption: '狱友'
+    reason: '罗16:7称他为保罗的狱友。经文和《洞悉圣经》都没有说他们在哪里、什么时候一起坐过监。'
 - type: kin
   person: pablo
   word: relative
@@ -61,3 +77,11 @@ relations:
     y no solo a un paisano.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '罗16:7：保罗称他为自己的亲属。《洞悉圣经》“安多尼古”认为，上下文指向血缘亲属，而不只是同乡。'
+zh:
+  name: '安多尼古'
+  summary: '罗马的犹太基督徒，保罗向他问安，称他是自己的亲属。他曾和保罗一起坐监，在使徒中很有名望，比保罗先成为基督徒。'
+  reason: '《洞悉圣经》“安多尼古”；罗16:7。日期是罗马书的写作日期，按书卷表，罗马书写于约56年，在哥林多。'
+  checked_on: '2026-11-25'
+  status: pending

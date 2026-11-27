@@ -13,10 +13,14 @@ date:
   type: anchored
   chronology: tnm
   text: c. 55 e.c. (final del verano o principios del otoño)
+  zh:
+    text: '约公元55年（夏末或秋初）'
 recipients:
   text: Congregación de Corinto
   places:
   - corinto
+  zh:
+    text: '哥林多会众'
 people:
 - timoteo
 - silas
@@ -28,10 +32,14 @@ context_origin:
   sources:
   - it-corintios
   - it-pablo
+  zh:
+    summary: '保罗离开以弗所，在特罗亚没找到提多，就去了马其顿，提多在那里给他带来了哥林多的消息。'
 context_destination:
   summary: Tito había ido a Corinto a ayudar con la colecta para los hermanos de Judea.
   sources:
   - it-corintios
+  zh:
+    summary: '提多曾去哥林多帮助筹集给犹大弟兄的捐献。'
 reason: La Tabla y el estudio 3 dan Macedonia y c. 55; 2Co 2:12, 13 cuenta el paso por Troas hacia Macedonia. La
   fuente solo dice la región.
 sources:
@@ -44,10 +52,21 @@ links:
 - title: 'Perspicacia: «Corintios, Cartas a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Corintios-Cartas-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哥林多前书、后书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E4%B9%A6%E5%90%8E%E4%B9%A6/'
 - title: 2 Corintios 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-corintios/2/
   type: bible
+  zh:
+    title: '哥林多后书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%90%8E%E4%B9%A6/2/'
 carriers:
 - tito
 checked_on: '2026-09-29'
 status: verified
+zh:
+  book: '哥林多后书'
+  reason: '圣经卷目和研究3给出马其顿和约55年；林后2:12、13讲述了经特罗亚前往马其顿的经过。资料只说了地区。'
+  checked_on: '2026-11-25'
+  status: pending

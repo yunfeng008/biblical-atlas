@@ -4,12 +4,21 @@ name: Mará
 names:
 - name: Mará
   note: Significa «amargura», por su agua (nota de Éx 15:23).
+  zh:
+    name: 玛拉
+    note: 意思是“苦”，因为它的水（出15:23的注释）。
 - name: Marah
   note: Grafía de Perspicacia y de la nota de Éx 15:23.
+  zh:
+    name: 玛拉
+    note: 《洞悉圣经》和出15:23注释的拼法。
 - name: ʽEin Hawwara
   modern: true
   note: Sitio con el que Perspicacia suele identificar Mará, unos 80 km al SSE de la actual Suez y cerca de la costa del mar
     Rojo.
+  zh:
+    name: 隐·哈瓦拉
+    note: 《洞悉圣经》一般认为玛拉就是这个地方，在今天的苏伊士东南偏南约80公里，靠近红海海岸。
 type: lake
 lat: 29.34604
 lon: 32.94284
@@ -32,8 +41,21 @@ links:
 - title: 'Perspicacia: «Marah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Marah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“马拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%A9%AC%E6%8B%89/
 - title: Éxodo 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/15/
   type: bible
+  zh:
+    title: 出埃及记 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/15/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: 隐·哈瓦拉的点，一般认为就是那里；地图 B3 标玛拉没有疑问标记，跟以琳不同。这是一个有水的地方：“湖”是列表里最接近的类型。
+  name: 玛拉
+  reason: 《洞悉圣经》“玛拉”；出15:22-25。一般认为就是隐·哈瓦拉，在苏伊士南东南约80公里，地图 B3 标它没有疑问。OpenBible：只取这个点。
+  summary: 以色列在西奈扎营的地方，离红海三天的路程。它的水是苦的，摩西把一棵树扔进去，水就变甜了。
+  checked_on: '2026-11-25'
+  status: pending

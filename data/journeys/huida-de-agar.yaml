@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1933 y 1932 a.e.c. (tiempo narrativo: a los diez años en Canaán y antes de nacer Ismael)'
+  zh:
+    text: '公元前1933年到1932年之间（叙事时间：在迦南十年后、以实玛利出生之前）'
 companions: []
 summary: Embarazada de Abrán y maltratada por Sarái, Agar huye por el camino de Sur. Junto a un manantial del desierto el
   ángel de Jehová la manda volver, y ella da nombre al pozo.
@@ -39,6 +41,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1933 y 1932 a.e.c. (tiempo narrativo: a los diez años en Canaán y antes de nacer Ismael)'
+    zh:
+      text: '公元前1933年到1932年之间（叙事时间：在迦南十年后、以实玛利出生之前）'
   note: El texto no dice en qué parte de Canaán acampaba Abrán.
   reason: Gé 16:3 dice que Abrán llevaba diez años en Canaán cuando Sarái le dio a Agar. Fecha del suceso «Sarái da a Agar
     a Abrán como esposa».
@@ -48,6 +52,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文没有说亚伯兰在迦南的哪一部分安营。'
+    reason: '创16:3说亚伯兰在迦南住了十年后，撒莱把夏甲给了他。日期见“撒莱把夏甲给亚伯兰为妻”事件。'
 - order: 2
   place: beer-lahai-roi
   reference: Gé 16:7-14
@@ -59,6 +66,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1933 y 1932 a.e.c. (tiempo narrativo: a los diez años en Canaán y antes de nacer Ismael)'
+    zh:
+      text: '公元前1933年到1932年之间（叙事时间：在迦南十年后、以实玛利出生之前）'
   note: El pozo queda entre Cadés y Bered, en el camino de Sur. Sin punto en el mapa.
   reason: Gé 16:7, 14 pone el encuentro en ese manantial y le da nombre. Fecha del suceso «El ángel de Jehová encuentra a
     Agar junto al pozo».
@@ -69,3 +78,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '那口井在加低斯和比列之间，在去书珥的路上。地图上没有标出。'
+    reason: '创16:7、14说相遇发生在那水泉旁，并给它起名。日期见“耶和华的天使在井旁遇见夏甲”事件。'
+zh:
+  name: '夏甲逃离撒莱'
+  summary: '夏甲怀了亚伯兰的孩子，被撒莱虐待，沿着去书珥的路逃走。在旷野的水泉旁，耶和华的天使叫她回去，她给那口井起名。'
+  reason: '创16:6-14记载这次逃亡和相遇。创16:3把它放在亚伯兰在迦南十年后，创16:16放在以实玛利出生（公元前1932年）之前。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -4,6 +4,9 @@ name: Hazor
 names:
 - name: Hazor
   note: Jer 49:28 habla de los reinos de Hazor.
+  zh:
+    name: '夏琐'
+    note: '耶49:28讲到夏琐的众王国。'
 type: region
 lat: 29.811417
 lon: 39.868306
@@ -23,5 +26,15 @@ links:
 - title: 'Perspicacia: «Hazor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hazor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“夏琐”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%8F%E7%90%90/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '夏琐'
+  summary: '阿拉伯旷野的地区，在约旦河东，有好几个王国。耶利米预告尼布甲尼撒会攻打它，它会永远荒凉。这不是迦南的夏琐。'
+  reason: '《洞悉圣经》“夏琐”第5条；耶49:28-33。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: 'OpenBible 给阿拉伯北部杜马·詹代勒周围约100公里地区的代表点；也是它给基达的那个点。'
+  checked_on: '2026-11-25'
+  status: pending

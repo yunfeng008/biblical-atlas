@@ -3,6 +3,8 @@ id: mesulam-hijo-de-berekias
 name: Mesulam
 names:
 - name: Mesulam
+  zh:
+    name: 米书兰
 perspicacia: 1200003014#16
 disambiguation: El hijo de Berekías que reparó dos tramos de la muralla (Ne 3:4, 30), núm. 16 de Perspicacia «Mesulam»; no
   los otros Mesulam que numera.
@@ -37,6 +39,9 @@ links:
 - title: 'Perspicacia: «Mesulam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesulam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米书兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E4%B9%A6%E5%85%B0/
 relations:
 - type: kin
   person: berekias-hijo-de-mesezabel
@@ -50,6 +55,8 @@ relations:
   reason: 'Ne 3:4, 30: Mesulam hijo de Berekías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:4、30：比利家的儿子米书兰。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -58,5 +65,15 @@ relations:
   reason: 'Ne 3:30: reparó el tramo que quedaba frente a su casa, en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:30：他在耶路撒冷修了自家对面的那段城墙。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 修了两段城墙的比利家的儿子（尼3:4、30），《洞悉圣经》“米书兰”第16条；不是其他的米书兰。
+  name: 米书兰
+  reason: 《洞悉圣经》“米书兰”第16条；尼3:4、30；6:18。
+  summary: 比利家的儿子、米示萨别的孙子。公元前455年，他修了耶路撒冷城墙的两段，第二段在他家对面。他的女儿嫁给了多比雅（亚扪人）的儿子约哈难。
+  checked_on: '2026-11-27'
+  status: pending

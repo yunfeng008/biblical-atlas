@@ -3,6 +3,8 @@ id: guesur
 name: Guesur
 names:
 - name: Guesur
+  zh:
+    name: '基述'
 type: kingdom
 lat: 32.766667
 lon: 35.7
@@ -28,12 +30,27 @@ links:
 - title: 'Perspicacia: «Guesur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guesur/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基述”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E8%BF%B0/'
 - title: Deuteronomio 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/3/
   type: bible
+  zh:
+    title: '申命记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/3/'
 history:
 - date: '2026-09-29'
   change: El nombre del rey va con la grafía de la TNM, Talmái (2Sa 13:37), y se añaden los tres años de 13:38.
   source: 2-samuel-13
+  zh:
+    change: '王的名字按新世界译本的拼法写作达买（撒下13:37），并加上13:38说的三年。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基述'
+  summary: '毗邻巴珊亚珥歌伯地区的亚兰王国，玛迦在它北面。以色列到了它的边界，却没有攻取它。押沙龙在外祖父基述王达买那里避难三年。'
+  reason: '《洞悉圣经》“基述”第1条；申3:14提到基述人是睚珥所取之地的边界。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 的代表点，在亚弗，在加利利海以东。'
+  checked_on: '2026-11-25'
+  status: pending

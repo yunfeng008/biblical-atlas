@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Entre el 17 de nisán y el 25 de iyar de 33 e.c.
+  zh:
+    text: '公元33年尼散月17日至以珥月25日之间'
 narrative_order:
   series: hechos
   order: 104
@@ -42,6 +44,17 @@ links:
 - title: Hechos 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/1/
   type: bible
+  zh:
+    title: '使徒行传 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/1/'
 search: No se vayan de Jerusalén
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在耶路撒冷吩咐他们等候圣灵'
+  summary: '耶稣和使徒在耶路撒冷聚会，吩咐他们不要离开这城，要等候父的应许：再过几天，他们就要受圣灵的洗。'
+  reason: '《耶稣——道路、真理、生命》第137章把这次聚会定在耶路撒冷，在加利利山上的聚会之后、升天之前。附录A7-H的表格把徒1:3-8列在尼散月16日之后的显现当中。'
+  search: '不要离开耶路撒冷'
+  checked_on: '2026-11-25'
+  status: pending

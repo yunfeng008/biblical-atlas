@@ -3,8 +3,13 @@ id: zeker
 name: Zéker
 names:
 - name: Zéker
+  zh:
+    name: 西结
 - name: Zacarías
   note: 'Así lo llama 1Cr 9:37. Perspicacia «Zéker» y «Zacarías», núm. 1: Zéker es la forma abreviada de Zacarías.'
+  zh:
+    name: 撒迦利亚
+    note: 代上9:37这样称呼他。《洞悉圣经》“西结”和“撒迦利亚”第1条：西结是撒迦利亚的简称。
 perspicacia: '1200004683'
 summary: Benjamita, descendiente de Jeiel, el padre de Gabaón. En 1Cr 9:37 se le llama Zacarías.
 reason: Perspicacia «Zéker»; 1Cr 8:29-31.
@@ -17,6 +22,9 @@ links:
 - title: 'Perspicacia: «Zéker»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Z%C3%A9ker/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E8%BF%A6/
 relations:
 - type: kin
   person: jeiel-de-gabaon
@@ -30,6 +38,8 @@ relations:
   reason: 1Cr 8:31 lo pone entre los hijos de Jeiel; Perspicacia «Zéker» lo llama descendiente de Jeiel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:31把他列在耶利的儿子们当中；《洞悉圣经》“西结”称他为耶利的后代。
 disambiguation: 'Zéker, llamado Zacarías en 1Cr 9:37: benjamita de la familia de Jeiel de Gabaón (Perspicacia «Zacarías»,
   núm. 1). No el portero hijo de Meselemías, el profeta ni los demás Zacarías.'
 checked_on: '2026-10-14'
@@ -65,3 +75,11 @@ distinct_from:
 - zacarias-hijo-del-selanita
 - zacarias-hijo-de-jonatan
 - zacarias-trompetista-de-la-inauguracion
+
+zh:
+  disambiguation: 西结，代上9:37称他为撒迦利亚：基遍人耶利家族的便雅悯人（《洞悉圣经》“撒迦利亚”第1条）。不是守门人米施利米雅的儿子撒迦利亚、先知撒迦利亚，也不是其他撒迦利亚。
+  name: 西结
+  reason: 《洞悉圣经》“西结”；代上8:29-31。
+  summary: 便雅悯人，基遍人耶利的后代。代上9:37称他为撒迦利亚。
+  checked_on: '2026-11-27'
+  status: pending

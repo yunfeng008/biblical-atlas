@@ -3,6 +3,8 @@ id: azarias-hijo-de-jehalelel
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#17
 summary: Levita merarita cuyo padre fue Jehalelel. Estuvo entre los que purificaron la casa de Jehová por orden de Ezequías.
 reason: Perspicacia «Azarías», núm. 17; 2Cr 29:12, 15.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 disambiguation: El merarita hijo de Jehalelel (Perspicacia «Azarías», núm. 17); no el cohatita padre de Joel de la misma lista
   ni los demás Azarías.
 distinct_from:
@@ -53,5 +58,15 @@ relations:
   reason: '2Cr 29:12: «Azarías hijo de Jehalelel», entre los meraritas.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下29:12：“耶哈利勒的儿子亚撒利雅”，列在米拉利人当中。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 米拉利人、耶哈利勒的儿子亚撒利雅（《洞悉圣经》“亚撒利雅”第17条）；不是同一名单中哥辖人、约珥的父亲，也不是其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第17条；代下29:12、15。
+  summary: 米拉利的利未人，父亲是耶哈利勒。希西家下令洁净耶和华的殿时，他在洁净的人当中。
+  checked_on: '2026-11-27'
+  status: pending

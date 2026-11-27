@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 716 y 661 a.e.c. (tiempo narrativo: durante el reinado de Manasés)'
+  zh:
+    text: '公元前716年到661年之间（叙事时间：玛拿西在位期间）'
 companions: []
 summary: Los jefes del ejército asirio capturan a Manasés con garfios y se lo llevan con grilletes a Babilonia. Allí se humilla
   y ora a Jehová, que lo devuelve a su trono en Jerusalén.
@@ -34,6 +36,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 716 y 661 a.e.c. (tiempo narrativo: durante el reinado de Manasés)'
+    zh:
+      text: '公元前716年到661年之间（叙事时间：玛拿西在位期间）'
   note: 'Salida deducida: el texto no dice dónde lo capturan.'
   reason: 2Cr 33:11 cuenta la captura sin decir el lugar; Jerusalén es su capital (2Cr 33:1). Fecha del reinado (suceso manases-llena-juda-de-idolatria).
   sources:
@@ -41,6 +45,9 @@ stops:
   - it-manases
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '推断的出发点：经文没有说在哪里抓住他。'
+    reason: '代下33:11记述被抓，没有说地点；耶路撒冷是他的京城（代下33:1）。在位时期的日期（“玛拿西使犹大充满偶像崇拜”事件）。'
 - order: 2
   place: babilonia
   reference: 2Cr 33:11-13
@@ -52,6 +59,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 716 y 661 a.e.c. (tiempo narrativo: durante el reinado de Manasés)'
+    zh:
+      text: '公元前716年到661年之间（叙事时间：玛拿西在位期间）'
   note: Perspicacia «Manasés» la llama una de las ciudades reales del rey de Asiria.
   reason: 2Cr 33:11 dice que lo llevaron a Babilonia; Perspicacia «Manasés», núm. 4, lo confirma. Fecha del reinado.
   sources:
@@ -60,6 +69,9 @@ stops:
   - it-babilonia
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '《洞悉圣经》“玛拿西”条称巴比伦是亚述王的王城之一。'
+    reason: '代下33:11说他们把他带到巴比伦；《洞悉圣经》“玛拿西”条第4条证实了这一点。在位时期的日期。'
 - order: 3
   place: jerusalen
   reference: 2Cr 33:13
@@ -71,9 +83,19 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 716 y 661 a.e.c. (tiempo narrativo: durante el reinado de Manasés)'
+    zh:
+      text: '公元前716年到661年之间（叙事时间：玛拿西在位期间）'
   note: null
   reason: '2Cr 33:13: Dios lo devuelve a su reinado en Jerusalén. Fecha del reinado.'
   sources:
   - 2-cronicas-33
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '代下33:13：神使他回到耶路撒冷的王位。在位时期的日期。'
+zh:
+  name: '玛拿西被掳到巴比伦'
+  summary: '亚述军队的将领用钩子抓住玛拿西，给他戴上脚镣，带到巴比伦。他在那里谦卑下来，向耶和华祷告，耶和华把他带回耶路撒冷的王位。'
+  reason: '代下33:10-13记述被掳和返回；没有说年份。按玛拿西在位时期定日期，和“玛拿西使犹大充满偶像崇拜”事件一样。'
+  checked_on: '2026-11-27'
+  status: pending

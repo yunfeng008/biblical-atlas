@@ -3,6 +3,8 @@ id: ismael-hijo-de-netanias
 name: Ismael
 names:
 - name: Ismael
+  zh:
+    name: 以实玛利
 disambiguation: El que asesinó a Guedalías; no es el hijo de Abrahán.
 date:
   from: -606
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c.
+  zh:
+    text: 公元前607年
 perspicacia: 1200002215#5
 summary: Jefe militar de linaje real que quedó en Judá tras 607 a.e.c. De acuerdo con Baalís, rey de Ammón, mató en Mizpá
   al gobernador Guedalías y a quienes lo acompañaban, y escapó a Ammón.
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Ismael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ismael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以实玛利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%AE%9E%E7%8E%9B%E5%88%A9/
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: 列王纪下 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/
 relations:
 - type: kin
   person: netanias-hijo-de-elisama
@@ -41,6 +51,8 @@ relations:
   reason: '2Re 25:23, 25: Ismael hijo de Netanías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下25:23、25：尼探雅的儿子以实玛利。
 - type: tie
   person: guedalias
   word: enemy
@@ -52,6 +64,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: 公元前607年
   inferred: false
   sources:
   - jeremias-40
@@ -60,6 +74,8 @@ relations:
   reason: 'Jer 40:14: lo enviaron para matar a Guedalías; Jer 41:2 cuenta que lo mató. Perspicacia «Ismael», núm. 5.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶40:14：有人派他去杀基大利；耶41:2记载他杀了基大利。《洞悉圣经》“以实玛利”第5条。
 - type: tie
   person: guedalias
   word: host
@@ -71,6 +87,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: 公元前607年
   inferred: true
   sources:
   - jeremias-41
@@ -79,6 +97,8 @@ relations:
     con una comida.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶41:1、2：他们在米斯巴一起吃饭时，他杀了基大利；《洞悉圣经》“以实玛利”第5条说，基大利用饭菜招待他们。
 distinct_from:
 - ismael-hijo-de-abrahan
 - ismael-hijo-de-azel
@@ -87,3 +107,11 @@ distinct_from:
 - ismael-descendiente-de-pasjur
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 杀害基大利的人；不是亚伯拉罕的儿子。
+  name: 以实玛利
+  reason: 《洞悉圣经》“以实玛利”第5条；王下25:23-25；耶40:13-41:15。
+  summary: 王室血统的军长，公元前607年之后留在犹大。他和亚扪王巴利斯合谋，在米斯巴杀了总督基大利和陪同他的人，逃往亚扪。
+  checked_on: '2026-11-27'
+  status: pending

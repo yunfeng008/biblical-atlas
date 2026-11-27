@@ -3,6 +3,8 @@ id: sinab
 name: Sinab
 names:
 - name: Sinab
+  zh:
+    name: 施纳
 perspicacia: '1200004059'
 summary: Rey de Admá, una de las cinco ciudades del sur del mar Salado que se rebelaron contra Kedorlaomer y fueron vencidas.
   Su nombre acadio alude al dios luna Sin.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Sinab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sinab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示纳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%BA%B3/
 relations:
 - type: lived_in
   place: adma
@@ -23,6 +28,8 @@ relations:
   reason: Gé 14:2 lo llama rey de Admá.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:2称他为押玛王。
 - type: tie
   person: bera
   word: ally
@@ -32,5 +39,14 @@ relations:
   reason: 'Gé 14:3, 8: unió sus fuerzas a las del rey de Sodoma y los demás rebeldes.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:3、8：他和所多玛王及其他反叛者联合起来。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 施纳
+  reason: 《洞悉圣经》“施纳”；创14:2、8-10。
+  summary: 押玛王，死海南边五座城中的一座城的王，这些城反叛基大老玛，后来被打败。他的阿卡德名字暗指月神辛。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: de 30 e.c. a 31 e.c., tras la Pascua
+  zh:
+    text: '公元30年到31年，逾越节之后'
 narrative_order:
   series: jesus
   order: 5
@@ -47,6 +49,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 30 e.c.
+    zh:
+      text: '公元30年'
   note: Enlace con la gira anterior.
   reason: Mr 2:13-22 lo deja junto al mar, en Capernaúm, tras llamar a Mateo. Fecha del suceso llamada-de-mateo.
   sources:
@@ -54,6 +58,9 @@ stops:
   - tnm-a7-c
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '和上一次出巡衔接。'
+    reason: '可2:13-22：呼召马太后，他留在海边迦百农。日期见“呼召马太”事件。'
 - order: 2
   place: judea
   reference: Lu 4:44
@@ -65,6 +72,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 30 e.c.
+    zh:
+      text: '公元30年'
   note: Predica en las sinagogas de Judea.
   reason: Lu 4:44 lo pone predicando en Judea. Que esta estancia lleve a la Pascua de Jn 5:1 lo dice el orden de la tabla
     A7-C, no el texto. Fecha del suceso predica-en-judea.
@@ -73,6 +82,9 @@ stops:
   - tnm-a7-c
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他在犹太的会堂里传道。'
+    reason: '路4:44说他在犹太传道。这次停留通向约5:1的逾越节，是表A7-C的次序说的，不是经文说的。日期见“在犹太传道”事件。'
 - order: 3
   place: jerusalen
   reference: Jn 5:1-47
@@ -84,6 +96,8 @@ stops:
     type: anchored
     chronology: tnm
     text: Pascua de 31 e.c.
+    zh:
+      text: '公元31年逾越节'
     detail:
       month: nisan
   note: Cura a un hombre junto al estanque de Betzata.
@@ -95,6 +109,9 @@ stops:
   - it-betzata
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在毕士大池边治好一个人。'
+    reason: '约5:1让他上耶路撒冷去过一个节；学习注释给出理由，认为那是31年的逾越节。日期见“在毕士大治病”事件。'
 - order: 4
   place: mar-de-galilea
   reference: Mt 12:9-21; Mr 3:1-12
@@ -106,6 +123,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 31 e.c., tras la Pascua
+    zh:
+      text: '公元31年，逾越节之后'
   note: 'Por el camino, las espigas en sábado (Mr 2:23-28), sin lugar: la tabla A7-C pone «al volver de Jerusalén (?)».'
   reason: Mr 3:7 lo lleva con sus discípulos al mar de Galilea tras curar la mano paralizada. Fechas de los sucesos espigas-en-sabado
     y mano-paralizada-en-sabado.
@@ -115,3 +134,12 @@ stops:
   - tnm-a7-c
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '路上，门徒在安息日掐麦穗（可2:23-28），没有地点：表A7-C写“回耶路撒冷的路上（？）”。'
+    reason: '可3:7：他治好枯干的手后，带着门徒往加利利海去。日期见“安息日掐麦穗”和“安息日治好枯干的手”事件。'
+zh:
+  name: '经犹太去过31年逾越节再回加利利'
+  summary: '他在犹太的会堂里传道，上去过31年的逾越节，在毕士大池边治好一个病人。回去的路上，门徒在安息日掐麦穗，他回到加利利，在海边继续治病。'
+  reason: '路4:44、约5章和可3章给出地点；次序见表A7-C。日期见“在犹太传道”“在毕士大治病”“安息日掐麦穗”和“安息日治好枯干的手”事件。'
+  checked_on: '2026-11-25'
+  status: pending

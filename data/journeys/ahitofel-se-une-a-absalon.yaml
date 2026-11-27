@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱，大卫在耶路撒冷作王期间）'
 companions: []
 summary: Mientras ofrece sacrificios en Hebrón, Absalón manda llamar a Ahitofel, que está en Guiló. Ahitofel le aconseja en
   Jerusalén; cuando Absalón prefiere el consejo de Husai, vuelve a su pueblo y se ahorca.
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱，大卫在耶路撒冷作王期间）'
   note: Absalón lo manda llamar desde Hebrón.
   reason: '2Sa 15:12: Ahitofel el guilonita estaba en Guiló, su ciudad. Fecha: la del suceso absalon-se-proclama-rey-en-hebron.'
   sources:
@@ -49,6 +53,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '押沙龙从希伯仑派人召他。'
+    reason: '撒下15:12：基罗人亚希多弗在基罗，他的城。日期见“押沙龙在希伯仑自立为王”事件。'
 - order: 2
   place: jerusalen
   reference: 2Sa 16:15–17:14
@@ -60,6 +67,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱，大卫在耶路撒冷作王期间）'
   note: Aconseja tomar a las concubinas y perseguir a David esa misma noche.
   reason: '2Sa 16:15: Ahitofel entra en Jerusalén con Absalón. Fecha: la del suceso absalon-toma-las-concubinas-de-su-padre.'
   sources:
@@ -70,6 +79,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他出主意叫押沙龙占他父亲的妃嫔，当夜就追赶大卫。'
+    reason: '撒下16:15：亚希多弗随押沙龙进了耶路撒冷。日期见“押沙龙占了他父亲的妃嫔”事件。'
 - order: 3
   place: guilo
   reference: 2Sa 17:23
@@ -82,6 +94,8 @@ stops:
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
       2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱，在与大卫立约之后、撒母耳记下结束之前）'
   note: Da instrucciones a su casa y se ahorca.
   reason: '2Sa 17:23: ensilla un burro y vuelve a su pueblo, que es Guiló (2Sa 15:12). Fecha: la del suceso muerte-de-ahitofel.'
   sources:
@@ -91,3 +105,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他料理家事，然后上吊自杀。'
+    reason: '撒下17:23：他备上驴，回到自己的城，就是基罗（撒下15:12）。日期见“亚希多弗之死”事件。'
+zh:
+  name: '亚希多弗投奔押沙龙'
+  summary: '押沙龙在希伯仑献祭时，派人召在基罗的亚希多弗。亚希多弗在耶路撒冷给他出主意；押沙龙采纳了户筛的计谋后，他回到自己的城，上吊自杀。'
+  reason: '撒下15:12；16:15-23；17:1-23。《洞悉圣经》“亚希多弗”条：他是基罗本地人。经文没有说他到了希伯仑，所以希伯仑不是站点。没有年份：约公元前1070–1040年。'
+  checked_on: '2026-11-25'
+  status: pending

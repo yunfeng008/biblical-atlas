@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: tras la muerte de Aarón y antes de vencer a Sehón)'
+  zh:
+    text: '公元前1474年至公元前1473年之间（叙事时间：亚伦死后、战胜西宏之前）'
 narrative_order:
   series: numeros
   order: 21010
@@ -45,5 +47,15 @@ links:
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人从阿伯起程，安营到亚嫩河'
+  summary: '以色列人在阿伯、摩押对面的以耶亚巴琳、撒烈谷旁边安营，最后到了亚嫩河一带，那是摩押和亚摩利人之间的边界。'
+  reason: '在亚伦去世（公元前1474年阿布月1日，《洞悉圣经》“亚伦”）和战胜西宏和噩（约公元前1473年，“巴珊”第5段）之间。《洞悉圣经》“撒烈”：在加低斯叛变三十八年之后。'
+  checked_on: '2026-11-25'
+  status: pending

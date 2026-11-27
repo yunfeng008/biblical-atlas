@@ -3,8 +3,13 @@ id: abihail-padre-de-zuriel
 name: Abihail
 names:
 - name: Abihail
+  zh:
+    name: 亚比亥
 - name: Abiháil
   note: Grafía de Perspicacia.
+  zh:
+    name: 亚比亥
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200000038#1
 disambiguation: Abihail el merarita, padre de Zuriel; no la esposa de Abisur, el gadita hijo de Hurí, la hija de Eliab ni
   el padre de Ester.
@@ -17,9 +22,15 @@ links:
 - title: 'Perspicacia: «Abiháil»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abih%C3%A1il/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E5%93%88/
 - title: Números 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/3/
   type: bible
+  zh:
+    title: 民数记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/3/
 relations:
 - type: kin
   person: merari
@@ -32,6 +43,8 @@ relations:
   reason: 'Perspicacia «Abiháil», núm. 1: era de la familia de Merarí (Nú 3:35).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚比亥”第1条：他属米拉利家族（民3:35）。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -39,3 +52,11 @@ distinct_from:
 - abihail-hijo-de-huri
 - abihail-hija-de-eliab
 - abihail-padre-de-ester
+
+zh:
+  disambiguation: 米拉利人亚比亥，苏列的父亲；不是亚比述的妻子、不是户利的儿子迦得人、不是以利押的女儿，也不是以斯帖的父亲。
+  name: 亚比亥
+  reason: 《洞悉圣经》“亚比亥”第1条；民3:35。
+  summary: 米拉利支的利未人。他的儿子苏列在出埃及时期领导米拉利人的父系家族。
+  checked_on: '2026-11-27'
+  status: pending

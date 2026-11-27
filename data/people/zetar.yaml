@@ -3,6 +3,8 @@ id: zetar
 name: Zetar
 names:
 - name: Zetar
+  zh:
+    name: 西达
 perspicacia: '1200004720'
 summary: Funcionario de la corte de Asuero en Susa, uno de los siete que el rey mandó a buscar a Vasti.
 reason: Perspicacia «Zetar»; Est 1:10, 11.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Zetar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zetar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西答”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%AD%94/
 relations:
 - type: tie
   person: jerjes-i
@@ -24,5 +29,14 @@ relations:
   reason: 'Est 1:10: uno de los siete funcionarios de la corte que servían en persona al rey Asuero.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:10：他在王宫供职的七个官员之一，亲自侍奉亚哈随鲁王。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 西达
+  reason: 《洞悉圣经》“西达”；斯1:10、11。
+  summary: 书珊亚哈随鲁王宫中的官员，是王派去请瓦实提的七个人之一。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: eubulo
 name: Eubulo
 names:
 - name: Eubulo
+  zh:
+    name: '友布罗'
 perspicacia: '1200001442'
 date:
   from: 65
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 65 e.c.
+  zh:
+    text: '约公元65年'
 summary: Cristiano que estaba en Roma durante el último encierro de Pablo y mandó saludos a Timoteo.
 reason: Perspicacia «Eubulo»; 2Ti 4:21. La nota de 2Ti 4:11 ve posible que fuera de la congregación local. Fecha de la carta,
   c. 65 (Tabla de los libros).
@@ -23,8 +27,20 @@ links:
 - title: 'Perspicacia: «Eubulo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eubulo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“友布罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%8B%E5%B8%83%E7%BD%97/'
 - title: 2 Timoteo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-timoteo/4/
   type: bible
+  zh:
+    title: '提摩太后书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%90%8E%E4%B9%A6/4/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '友布罗'
+  summary: '基督徒，保罗最后一次被囚期间在罗马，向提摩太问候。'
+  reason: '《洞悉圣经》“友布罗”；提后4:21。提后4:11的注释认为，他可能是当地会众的人。书信的日期约65年（圣经卷目）。'
+  checked_on: '2026-11-25'
+  status: pending

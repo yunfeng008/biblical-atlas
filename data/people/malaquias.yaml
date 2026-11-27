@@ -3,6 +3,8 @@ id: malaquias
 name: Malaquías
 names:
 - name: Malaquías
+  zh:
+    name: 玛拉基
 date:
   from: -442
   to: -442
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: después de 443 a.e.c.
+  zh:
+    text: 公元前443年以后
 summary: Profeta y escritor del último libro de las Escrituras Hebreas. No se sabe nada de su vida; su libro encaja con
   los abusos que Nehemías encontró al volver después de 443 a.e.c.
 reason: Perspicacia «Malaquías» y «Malaquías, Libro de», apartado «Cuándo se escribió»; la Tabla de los libros da Jerusalén
@@ -27,9 +31,15 @@ links:
 - title: 'Perspicacia: «Malaquías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Malaqu%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛拉基”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8B%89%E5%9F%BA/
 - title: Malaquías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Malaqu%C3%ADas/1/
   type: bible
+  zh:
+    title: 玛拉基书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%8E%9B%E6%8B%89%E5%9F%BA%E4%B9%A6/1/
 relations:
 - type: lived_in
   place: jerusalen
@@ -41,6 +51,8 @@ relations:
     type: anchored
     chronology: tnm
     text: después de 443 a.e.c.
+    zh:
+      text: 公元前443年以后
   inferred: true
   sources:
   - tnm-tabla
@@ -48,6 +60,8 @@ relations:
   reason: La Tabla de los libros sitúa en Jerusalén la escritura del libro; que viviera allí es deducción nuestra.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 书卷表把这本书的写作地点定在耶路撒冷；他住在那里是我们自己的推断。
 - type: holds_office
   office: prophet
   date:
@@ -58,6 +72,8 @@ relations:
     type: anchored
     chronology: tnm
     text: después de 443 a.e.c.
+    zh:
+      text: 公元前443年以后
   inferred: true
   sources:
   - malaquias-1
@@ -67,6 +83,15 @@ relations:
     profeta.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 玛1:1：耶和华通过他向以色列说话。《洞悉圣经》“玛拉基”和《圣经全书》第39册称他为先知。
 perspicacia: '1200002860'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 玛拉基
+  reason: 《洞悉圣经》“玛拉基”和“玛拉基书”（“何时写成”部分）；书卷表说，书写地点是耶路撒冷，时间是“公元前443年以后”。
+  summary: 先知，《希伯来语经卷》最后一卷的作者。他的生平一无所知；他的书与尼希米在公元前443年以后回来时发现的弊端相符。
+  checked_on: '2026-11-27'
+  status: pending

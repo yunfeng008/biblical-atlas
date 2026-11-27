@@ -3,20 +3,40 @@ id: belen
 name: Belén
 names:
 - name: Belén
+  zh:
+    name: '伯利恒'
 - name: Belén de Judea
   note: Así se la distinguía de la Belén de Zabulón (nota de estudio de Mt 2:1).
+  zh:
+    name: '犹太的伯利恒'
+    note: '这样称呼是为了把它和西布伦的伯利恒区分开来（太2:1的学习注释）。'
 - name: Efrata
   note: Nombre anterior de la ciudad, según Perspicacia (Gé 35:19; Miq 5:2).
+  zh:
+    name: '以法他'
+    note: '这座城以前的名字，据《洞悉圣经》（创35:19；弥5:2）。'
 - name: Efrat
   note: Forma abreviada de Efrata, según Perspicacia; así la llama Gé 35:16, 19.
+  zh:
+    name: '以法他'
+    note: '以法他的简称，据《洞悉圣经》；创35:16、19这样称呼它。'
 - name: Ciudad de David
   note: Así la llama Lu 2:4, 11 por ser la patria de David, según la nota de estudio; no es la Ciudad de David de Jerusalén.
+  zh:
+    name: '大卫的城'
+    note: '路2:4、11这样称呼它，因为那里是大卫的故乡，据学习注释；不是耶路撒冷的大卫城。'
 - name: Belén de Judá
   note: Así la llaman Jue 17:7-9 y 19:1, 2, 18, para distinguirla de la Belén de Zabulón, según Perspicacia «Belén», núm.
     1.
+  zh:
+    name: '犹大的伯利恒'
+    note: '士17:7-9和19:1、2、18这样称呼它，为了把它和西布伦的伯利恒区分开来，据《洞悉圣经》“伯利恒”第1条。'
 - name: Beit Lahm (Bet Lehem)
   modern: true
   note: Nombre que la ciudad lleva hoy, según Perspicacia «Belén», núm. 1.
+  zh:
+    name: '贝特莱赫姆'
+    note: '如今这座城市的名字，据《洞悉圣经》“伯利恒”第1条。'
 type: city
 lat: 31.704306
 lon: 35.207639
@@ -57,8 +77,20 @@ links:
 - title: 'Perspicacia: «Belén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bel%C3%A9n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯利恒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%88%A9%E6%81%92/'
 - title: Mateo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/2/
   type: bible
+  zh:
+    title: '马太福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/2/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '伯利恒'
+  summary: '犹大山区的小城，在圣殿山南偏西南约9公里。大卫出生在那里，公元前2年，耶稣也出生在那里，正如弥迦预言的。'
+  reason: '《洞悉圣经》“伯利恒”（第1条第2、8、9段）给出位置、规模和出生；太2:1的学习注释解释这个名字。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

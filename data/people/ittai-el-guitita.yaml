@@ -3,8 +3,13 @@ id: ittai-el-guitita
 name: Ittái
 names:
 - name: Ittái
+  zh:
+    name: 以太
 - name: Ittai
   note: Grafía de Perspicacia.
+  zh:
+    name: 以太
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200002245#1
 disambiguation: Ittái el guitita, que siguió a David en la huida ante Absalón; no Ittái hijo de Ribai, el benjaminita de Guibeá,
   uno de los hombres poderosos de David.
@@ -19,12 +24,21 @@ links:
 - title: 'Perspicacia: «Ittai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ittai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊泰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%B3%B0/
 - title: 2 Samuel 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/15/
   type: bible
+  zh:
+    title: 撒母耳记下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/15/
 - title: 2 Samuel 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/18/
   type: bible
+  zh:
+    title: 撒母耳记下 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/18/
 relations:
 - type: accompanies
   person: david
@@ -36,6 +50,8 @@ relations:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+    zh:
+      text: 公元前1070至约1040年之间（叙事时间：押沙龙叛乱期间，大卫在耶路撒冷作王）
   sources:
   - 2-samuel-15
   - it-ittai
@@ -43,6 +59,8 @@ relations:
   inferred: false
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下15:19-22：大卫请他回去，他却发誓要跟随王到王所在的地方，带着他的人和家眷过去了。
 - type: tie
   person: david
   word: master
@@ -53,6 +71,8 @@ relations:
   reason: '2Sa 18:2, 5, 12: David le da el mando de un tercio de sus hombres y le ordena tratar bien a Absalón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下18:2、5、12：大卫让他统领三分之一的人马，吩咐他善待押沙龙。
 - type: born_in
   place: gat
   inferred: true
@@ -63,7 +83,17 @@ relations:
     es probable.'
   checked_on: '2026-09-29'
   status: pending
+  zh:
+    reason: 撒下18:2称他为迦特人；《洞悉圣经》“以太”第1条认为他很可能是迦特本地人。待定：只是可能。
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
 - ittai-hijo-de-ribai
+
+zh:
+  disambiguation: 迦特人以太，在大卫逃离押沙龙时跟随大卫；不是利拜的儿子以太（基比亚的便雅悯人），大卫的大能勇士之一。
+  name: 以太
+  reason: 《洞悉圣经》“以太”第1条；撒下15:19-22。
+  summary: 迦特的勇士，是流亡的外邦人；《洞悉圣经》认为他很可能来自迦特。他刚到不久，大卫逃离押沙龙时，他不肯离开大卫，发誓跟随大卫至死。后来他统领了三分之一的军队。
+  checked_on: '2026-11-27'
+  status: pending

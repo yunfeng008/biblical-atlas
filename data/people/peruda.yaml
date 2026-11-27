@@ -3,7 +3,11 @@ id: peruda
 name: Perudá
 names:
 - name: Perudá
+  zh:
+    name: '比路大'
 - name: Peridá
+  zh:
+    name: '比莱雅'
 perspicacia: '1200003449'
 summary: Antepasado de una de las familias descendientes de siervos de Salomón; esa familia volvió del destierro con el grupo
   de Zorobabel. Nehemías lo llama Peridá.
@@ -16,5 +20,13 @@ links:
 - title: 'Perspicacia: «Perudá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Perud%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比路大”'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '比路大'
+  summary: '所罗门仆人的后代中一个家族的祖先；这个家族随所罗巴伯的群体从被掳之地回来。尼希米称他为比莱雅。'
+  reason: '《洞悉圣经》“比路大”；拉2:55。'
+  checked_on: '2026-11-27'
+  status: pending

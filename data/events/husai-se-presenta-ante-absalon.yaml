@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：押沙龙叛乱，大卫在耶路撒冷作王期间）'
 narrative_order:
   series: 2-samuel
   order: 16015
@@ -41,8 +43,21 @@ links:
 - title: 'Perspicacia: «Husai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Husai/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“户筛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%88%B7%E7%AD%9B/'
 - title: 2 Samuel 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/16/
   type: bible
+  zh:
+    title: '撒母耳记下 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/16/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '押沙龙进入耶路撒冷，户筛表示愿意服侍他'
+  summary: '押沙龙带着以色列人和亚希多弗占领了耶路撒冷。户筛拥他为王，面对他的嘲笑，回答说，他要服侍耶和华和百姓所选的人，就像他服侍大卫一样。'
+  reason: '撒下15:37；16:15-19；《洞悉圣经》“户筛”和“押沙龙”。日期：与大卫立约之后（约公元前1070年），撒母耳记下结束之前（约公元前1040年，书卷表）；附表B7。'
+  checked_on: '2026-11-25'
+  status: pending

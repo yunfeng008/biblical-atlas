@@ -4,6 +4,9 @@ name: Tubal
 names:
 - name: Tubal
   note: Pueblo y tierra; la persona tubal es el hijo de Jafet.
+  zh:
+    name: '杜巴'
+    note: '民族和土地；人名杜巴是雅弗的儿子。'
 type: region
 lat: 37.295556
 lon: 36.253611
@@ -25,8 +28,21 @@ links:
 - title: 'Perspicacia: «Tubal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tubal/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“杜巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9D%9C%E5%B7%B4/'
 - title: Isaías 66 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/66/
   type: bible
+  zh:
+    title: '以赛亚书 66（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/66/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '杜巴'
+  summary: '北方的一个民族和土地，几乎总是和米设一起被提到，向推罗出售奴隶和铜器。赛66:19把它列在要听见耶和华荣耀的列国之中。'
+  reason: '《洞悉圣经》“杜巴”第2条：大多数人把它等同于亚述铭文中的他巴利人，在小亚细亚东部。赛66:19。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 在他巴的点，在基利家东北，《洞悉圣经》认为杜巴的土地在那片地区；代表整个地区。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 65 e.c.
+  zh:
+    text: '约公元65年'
 companions: []
 summary: Demas, que había estado con Pablo en su primer encierro, lo abandona en el segundo y se marcha a Tesalónica, quizá
   su ciudad, por amor a este sistema.
@@ -34,6 +36,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 65 e.c.
+    zh:
+      text: '约公元65年'
   note: null
   reason: 'El texto no dice de dónde se fue: 2 Timoteo se escribe desde Roma, en el segundo encierro (regla 2b). Suceso segundo-encierro-en-roma.'
   sources:
@@ -41,6 +45,8 @@ stops:
   - it-demas
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    reason: '经文没有说他从哪里离开：提摩太后书写自罗马，是第二次坐监期间（规则2b）。见“第二次在罗马坐监”事件。'
 - order: 2
   place: tesalonica
   reference: 2Ti 4:10
@@ -52,6 +58,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 65 e.c.
+    zh:
+      text: '约公元65年'
   note: Pablo no dice que se volviera un opositor.
   reason: '2Ti 4:10: me abandonó y se fue a Tesalónica. Suceso segundo-encierro-en-roma, c. 65.'
   sources:
@@ -59,3 +67,12 @@ stops:
   - it-demas
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '保罗没有说他成了反对者。'
+    reason: '提后4:10：他离弃了我，去了帖撒罗尼迦。见“第二次在罗马坐监”事件，约65年。'
+zh:
+  name: '底马离开保罗'
+  summary: '底马曾在保罗第一次坐监时和他在一起，第二次坐监时却离弃了他，去了帖撒罗尼迦，也许那是他的家乡，因为贪爱现在的世界。'
+  reason: '《洞悉圣经》“底马”和提后4:10的学习注释；见“第二次在罗马坐监”事件，约65年。'
+  checked_on: '2026-11-25'
+  status: pending

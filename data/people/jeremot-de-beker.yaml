@@ -3,6 +3,8 @@ id: jeremot-de-beker
 name: Jeremot
 names:
 - name: Jeremot
+  zh:
+    name: 耶利末
 perspicacia: 1200002423#1
 disambiguation: Jeremot de la casa de Béker; no Jeremot hijo de Berías, de la casa de Elpaal, ni los levitas Jeremot.
 distinct_from:
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Jeremot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeremot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利摩”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E6%91%A9/
 relations:
 - type: kin
   person: beker-hijo-de-benjamin
@@ -32,6 +37,8 @@ relations:
   reason: 1Cr 7:8 lo pone entre los hijos de Béker; Perspicacia «Jeremot» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:8把他列在比结的众子中；《洞悉圣经》“耶利末”没有说明他是儿子还是后代。
 - type: born_in
   place: egipto
   inferred: true
@@ -42,5 +49,15 @@ relations:
     Jacob en 1728 a.e.c.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚勒篾”第1条：代上7:8所记比结的九个儿子生于埃及，是在公元前1728年雅各到达之后。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶利末
+  disambiguation: 比结家族的耶利末；不是以利巴力的后裔比利亚的儿子耶利末，也不是利未人耶利末。
+  summary: 便雅悯人，出自便雅悯的儿子比结的世系。
+  reason: 《洞悉圣经》“耶利末”第1条；代上7:6、8。
+  checked_on: '2026-11-27'
+  status: pending

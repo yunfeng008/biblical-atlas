@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1553 y 1552 a.e.c. (tiempo narrativo: poco después de huir de Egipto en 1553)'
+  zh:
+    text: '公元前1553至1552年（叙事时间：摩西于公元前1553年逃离埃及后不久）'
 narrative_order:
   series: exodo
   order: 2015
@@ -34,5 +36,15 @@ links:
 - title: Éxodo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/2/
   type: bible
+  zh:
+    title: '出埃及记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/2/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西在井边保护叶忒罗的女儿们'
+  summary: '在米甸的一口井边，摩西保护流珥（叶忒罗）的七个女儿不受牧人欺负，并给她们的羊群饮水。流珥请他吃饭；摩西留下来，娶了西坡拉。'
+  reason: '《洞悉圣经》“叶忒罗”：这段关系始于摩西逃离埃及后不久，逃于公元前1553年（研究3）。“西坡拉”讲了井边的情景。'
+  checked_on: '2026-11-25'
+  status: pending

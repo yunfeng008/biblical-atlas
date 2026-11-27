@@ -11,6 +11,8 @@ date:
   text: Otoño de 32 e.c., después de la Fiesta de los Tabernáculos
   detail:
     season: autumn
+  zh:
+    text: '公元32年秋天，住棚节之后'
 places:
 - judea
 people:
@@ -32,3 +34,11 @@ narrative_order:
 search: Come con un fariseo y denuncia su hipocresía
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '与法利赛人吃饭，揭露他们的虚伪'
+  summary: '一位法利赛人请他吃饭，见他饭前没有洗手，很惊讶。耶稣揭露法利赛人和律法专家的虚伪。'
+  reason: '附录A7-E的表格给出了时间和地点。表格说“可能在犹太”；《耶稣》第76章。'
+  search: '法利赛人吃饭 虚伪'
+  checked_on: '2026-11-25'
+  status: pending

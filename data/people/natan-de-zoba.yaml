@@ -3,6 +3,8 @@ id: natan-de-zoba
 name: Natán
 names:
 - name: Natán
+  zh:
+    name: 拿单
 perspicacia: 1200003184#3
 disambiguation: Natán de Zobá, padre de Igal; no el profeta Natán ni Natán hijo de David.
 distinct_from:
@@ -22,6 +24,9 @@ links:
 - title: 'Perspicacia: «Natán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%8D%95/
 relations:
 - type: lived_in
   place: zoba
@@ -31,5 +36,15 @@ relations:
   reason: '2Sa 23:36: Natán de Zobá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下23:36：琐巴的拿单。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 琐巴的拿单，以迦的父亲；不是先知拿单，也不是大卫的儿子拿单。
+  name: 拿单
+  reason: 《洞悉圣经》“拿单”第3条；撒下23:36。
+  summary: 琐巴人。他的儿子以迦和他的兄弟约珥都在大卫的勇士之中。
+  checked_on: '2026-11-27'
+  status: pending

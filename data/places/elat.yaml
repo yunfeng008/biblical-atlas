@@ -3,12 +3,20 @@ id: elat
 name: Elat
 names:
 - name: Elat
+  zh:
+    name: 以拉特
 - name: Elot
   note: Forma plural del nombre, según Perspicacia.
+  zh:
+    name: 以禄
+    note: 按《洞悉圣经》的说法，这个名字的复数形式。
 - name: ʽAqaba
   modern: true
   note: Ciudad actual en la que Perspicacia sitúa Elat, o muy cerca; la Elat israelí moderna está en el extremo noroeste del
     golfo.
+  zh:
+    name: 亚喀巴
+    note: 今天的城市，《洞悉圣经》把以拉特放在那里，或很近；现代以色列的以拉特在海湾西北端。
 type: port
 lat: 29.530676
 lon: 34.999999
@@ -32,13 +40,29 @@ links:
 - title: 'Perspicacia: «Elat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以拉特”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%8B%89%E7%89%B9/
 - title: Deuteronomio 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/2/
   type: bible
+  zh:
+    title: 申命记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/2/
 history:
 - date: '2026-09-29'
   change: La precisión pasa de zona a punto. Perspicacia sitúa Elat en ʽAqaba o a su lado, y el punto es el de ʽAqaba, primera
     identificación de OpenBible.
   source: it-elat
+  zh:
+    change: 精确度从地区改成点。《洞悉圣经》把以拉特放在亚喀巴或旁边，那个点是亚喀巴的点，OpenBible 的第一个定点。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 以拉特
+  summary: 以东在亚喀巴湾顶端的一座城，靠近以旬迦别。以色列绕过西珥时没有靠近它（申2:8）；几个世纪后它是所罗门的港口，在犹大和以东之间易手。
+  reason: 《洞悉圣经》“以拉特”第1至5段；申2:8。OpenBible：只取这个点。
+  coord_note: OpenBible 在亚喀巴的点，是它的第一个解析；《洞悉圣经》把以拉特放在亚喀巴或很近的地方。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,9 +3,14 @@ id: en-dor
 name: En-Dor
 names:
 - name: En-Dor
+  zh:
+    name: 隐多珥
 - name: Khirbet Safsafeh (Horvat Zafzafot)
   modern: true
   note: Sitio con el que Perspicacia suele identificar la ciudad, unos 11 km al sureste de Nazaret.
+  zh:
+    name: 萨弗萨费废墟（霍尔瓦特扎夫扎福特）
+    note: 《洞悉圣经》通常把这座城定在这里，在拿撒勒东南约11公里。
 type: city
 lat: 32.643614
 lon: 35.390222
@@ -26,11 +31,27 @@ links:
 - title: 'Perspicacia: «En-dor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/En-dor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“隐多珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9A%90%E5%A4%9A%E7%8F%A5/
 - title: Salmo 83 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/83/
   type: bible
+  zh:
+    title: 诗篇 83（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/83/
 - title: Josué 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/17/
   type: bible
+  zh:
+    title: 约书亚记 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/17/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 隐多珥
+  summary: 以萨迦平原上的一座城，归玛拿西，在塔博山以南几公里。诗篇83篇把它和西西拉的失败连在一起；扫罗在那里求问交鬼的妇人。
+  reason: 《洞悉圣经》“隐多珥”第1至3段；书17:11；诗83:10。人们通常把它定为萨弗萨费废墟，在拿撒勒东南。OpenBible：只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

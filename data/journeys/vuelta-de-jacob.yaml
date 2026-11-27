@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1761 a.e.c. y los años siguientes (antes de 1751 a.e.c.)
+  zh:
+    text: '公元前1761年及之后几年（在公元前1751年之前）'
 companions:
 - lea
 - raquel
@@ -63,6 +65,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1761 a.e.c.
+    zh:
+      text: '公元前1761年'
   note: Cruza el Río. El texto habla de Padán-Aram, la región donde está Harán.
   reason: Gé 31:18 lo hace salir de Padán-Aram, y Perspicacia «Jacob» mide el camino desde Harán. Fecha del suceso «Jacob
     sale de Padán-Aram hacia Canaán sin avisar a Labán».
@@ -73,6 +77,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他过了大河。经文说的是巴旦·亚兰，就是哈兰所在的地区。'
+    reason: '创31:18说他离开巴旦·亚兰，《洞悉圣经》“雅各”条从哈兰算路程。“雅各不告诉拉班，离开巴旦·亚兰往迦南去”事件的日期。'
 - order: 2
   place: galaad
   reference: Gé 31:21-55
@@ -84,6 +91,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1761 a.e.c.
+    zh:
+      text: '公元前1761年'
   note: Labán lo alcanza; levantan el montón de Galeed y hacen un pacto.
   reason: Gé 31:21 dice que se dirigió a la región montañosa de Galaad, y allí lo alcanza Labán. Fecha de los sucesos del
     encuentro y del pacto.
@@ -94,6 +103,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '拉班追上了他；他们堆起迦累得石堆，立了约。'
+    reason: '创31:21说他往基列山区去，拉班在那里追上他。相遇和立约诸事件的日期。'
 - order: 3
   place: mahanaim
   reference: Gé 32:1-21
@@ -105,6 +117,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1761 a.e.c.
+    zh:
+      text: '约公元前1761年'
   note: Ve a los ángeles de Dios y manda por delante regalos para Esaú.
   reason: Gé 32:1, 2 da nombre a Mahanaim por los ángeles. Fecha de los sucesos «Jacob ve a los ángeles de Dios en Mahanaim»
     y «Jacob se prepara para encontrarse con Esaú».
@@ -114,6 +128,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他看见上帝的天使，派人先把礼物送给以扫。'
+    reason: '创32:1、2说玛哈念因天使得名。“雅各在玛哈念看见上帝的天使”和“雅各准备见以扫”事件的日期。'
 - order: 4
   place: rio-jaboc
   reference: Gé 32:22, 23
@@ -125,6 +142,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1761 a.e.c.
+    zh:
+      text: '约公元前1761年'
   note: Pasa de noche por el vado con sus esposas, sus siervas y sus once hijos.
   reason: Gé 32:22, 23 le hace cruzar el Jaboc por la parte menos honda. Fecha del suceso «Jacob lucha con un ángel y recibe
     el nombre de Israel».
@@ -134,6 +153,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '夜里，他带着妻子、女仆和十一个儿子过了浅滩。'
+    reason: '创32:22、23说他从浅处过了雅博河。“雅各与天使摔跤，得名以色列”事件的日期。'
 - order: 5
   place: penuel
   reference: Gé 32:24–33:16
@@ -145,6 +167,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1761 a.e.c.
+    zh:
+      text: '约公元前1761年'
   note: Lucha con un ángel hasta el amanecer y recibe el nombre de Israel; después se encuentra con Esaú.
   reason: Gé 32:30, 31 llama Peniel y Penuel al lugar de la lucha, y Gé 33:1-16 sigue allí con Esaú. Fecha de los sucesos
     de la lucha y de la reconciliación.
@@ -156,6 +180,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他和天使摔跤到天亮，得名以色列；后来和以扫相见。'
+    reason: '创32:30、31把摔跤的地方叫作毗尼伊勒和毗努伊勒，创33:1-16接着在那里讲以扫。摔跤和和好诸事件的日期。'
 - order: 6
   place: sucot
   reference: Gé 33:17
@@ -167,6 +194,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1761 a.e.c.
+    zh:
+      text: '约公元前1761年'
   note: Se hace una casa y refugios para el ganado.
   reason: Gé 33:17 lleva a Jacob a Sucot y explica su nombre. Fecha del suceso «Jacob se establece en Sucot».
   sources:
@@ -176,6 +205,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他盖了房子，给牲畜搭了棚子。'
+    reason: '创33:17说雅各到了疏割，解释了这个名字。“雅各在疏割安顿下来”事件的日期。'
 - order: 7
   place: siquem
   reference: Gé 33:18-20
@@ -187,6 +219,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1761 y 1751 a.e.c. (tiempo narrativo: tras la vuelta de Jacob a Canaán y antes de nacer Benjamín)'
+    zh:
+      text: '公元前1761年到1751年之间（叙事时间：雅各回迦南之后、便雅悯出生之前）'
   note: Compra a los hijos de Hamor el campo donde acampa y levanta un altar.
   reason: Gé 33:18 dice que llegó sano y salvo a Siquem, en Canaán. Fecha narrativa del suceso «Jacob compra un campo junto
     a Siquem».
@@ -196,3 +230,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他向哈抹的儿子们买下安营的那块地，筑了一座坛。'
+    reason: '创33:18说他平安到了迦南的示剑。“雅各在示剑旁边买了一块田”事件的叙事日期。'
+zh:
+  name: '雅各从哈兰回迦南'
+  summary: '跟拉班过了二十年，雅各不告诉他，带着全家和羊群走了，在基列和他立约，在雅博河边和天使摔跤，和以扫和好，在疏割和示剑安顿下来。'
+  reason: '创31:17到33:20按顺序给出各站，何12:3、4记起那场摔跤。路上的诸事件都在公元前1761年；到示剑在便雅悯出生之前，没有自己的年份。'
+  checked_on: '2026-11-27'
+  status: pending

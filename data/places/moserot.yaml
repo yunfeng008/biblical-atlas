@@ -3,8 +3,13 @@ id: moserot
 name: Moserot
 names:
 - name: Moserot
+  zh:
+    name: 摩西罗
 - name: Moserá
   note: Singular del mismo nombre, el que usa Dt 10:6 al hablar de la muerte de Aarón (Perspicacia).
+  zh:
+    name: 摩西拉
+    note: 同一个名字的单数，申10:6在讲亚伦的死时用的（《洞悉圣经》）。
 type: region
 lat: null
 lon: null
@@ -27,6 +32,10 @@ candidates:
   coord_source: openbible:a88331e
   coord_url: https://www.openbible.info/geo/ancient/a88331e/moseroth
   note: 'Centro: primer punto de la ficha «Moseroth» de OpenBible, que es el del monte Hor. Radio nuestro.'
+  zh:
+    name: 在何珥山附近
+    note: 中心：OpenBible 的“摩西罗”条目的第一个点，就是何珥山的点。半径是我们定的。
+    reason: 《洞悉圣经》：它必须在亚伦死的地方何珥山附近，虽然不知道确切地点。
 - name: En la ruta de Risá a Cadés, según el mapa B3
   geometry:
     type: zone
@@ -42,6 +51,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: punto medio de las tres flechas con que el mapa B3 señala ese tramo, calculado ajustando la imagen a dieciséis
     lugares con punto de OpenBible. Radio nuestro.'
+  zh:
+    name: 在利撒到加低斯的路上，按地图 B3
+    note: 中心：地图 B3 用三个箭头标出这一段的中点，用 OpenBible 有点的十六个地点校准图像算出。半径是我们定的。
+    reason: 地图 B3 用疑问标记把九个营地归在一起，从基希拉他到摩西罗，在利撒到加低斯的路上。
 summary: Campamento de Israel entre Hasmoná y Bene-Jaacán. Dt 10:6 dice que allí murió Aarón, y por eso Perspicacia lo pone
   cerca del monte Hor. Israel quizá pasó dos veces. No se sabe el sitio.
 reason: Perspicacia «Moserá, Moserot» y «Bene-jaaqán»; Nú 33:30, 31, 38.
@@ -57,12 +70,26 @@ links:
 - title: 'Perspicacia: «Moserá, Moserot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Moser%C3%A1-Moserot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“摩西拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E8%A5%BF%E6%8B%89/
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: 民数记 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/
 history:
 - date: '2026-09-29'
   change: 'El resumen no decía lo principal de Moserá: que Israel acampaba allí cuando murió Aarón (Dt 10:6).'
   source: deuteronomio-10
+  zh:
+    change: 摘要没有讲摩西拉最主要的事：以色列扎营在那里时，亚伦死了（申10:6）。
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 摩西罗
+  reason: 《洞悉圣经》“摩西拉，摩西罗”和“比尼·雅干”；民33:30、31、38。
+  summary: 以色列在哈摩拿和比尼·雅干之间的营地。申10:6说亚伦死在那里，所以《洞悉圣经》把它放在何珥山附近。以色列可能经过了两次。不知道地点。
+  checked_on: '2026-11-25'
+  status: pending

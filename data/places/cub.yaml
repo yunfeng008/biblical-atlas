@@ -4,6 +4,9 @@ name: Cub
 names:
 - name: Cub
   note: Pueblo aliado de Egipto que Perspicacia no logra identificar.
+  zh:
+    name: 古巴
+    note: 埃及的盟国，《洞悉圣经》没能定下来它是谁。
 type: region
 lat: null
 lon: null
@@ -28,6 +31,10 @@ candidates:
   coord_url: https://www.openbible.info/geo/ancient/ac12af9/libya
   checked_on: '2026-10-13'
   status: alternative
+  zh:
+    name: 利比亚
+    reason: 《洞悉圣经》“库巴人”说，有些人认为古巴就是利比亚，像几个译本那样，但没有采纳这个看法。
+    note: 中心：OpenBible 给利比亚的点，和利比亚条目同一个。500公里的半径是我们定的，只标出地区。
 coord_note: 'Sin punto: jw.org no sabe qué pueblo era. Libia es la propuesta que recoge Perspicacia.'
 summary: Pueblo sin identificar, aliado de Egipto, que Ezequiel pone junto a Etiopía, Put y Lud entre los que caerían a espada
   cuando el juicio llegara a Egipto.
@@ -43,8 +50,24 @@ links:
 - title: 'Perspicacia: «Cub»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cub/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“库巴人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%93%E5%B7%B4%E4%BA%BA/
 - title: Ezequiel 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/30/
   type: bible
+  zh:
+    title: 以西结书 30（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/30/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 古巴
+  summary: 一个没有定下来的民族，埃及的盟友，以西结把它和埃塞俄比亚、弗、路德放在一起，说审判临到埃及时，他们都要倒在刀下。
+  reason: 《洞悉圣经》“库巴人”；结30:4、5。地图只显示那篇文章提议的地区。
+  coord_note: 没有点：jw.org 不知道它是哪个民族。《洞悉圣经》收录了利比亚这个提议。
+  not_claimed:
+  - 肯定古巴就是利比亚：《洞悉圣经》只说有些人这样认为。
+  checked_on: '2026-11-25'
+  status: pending

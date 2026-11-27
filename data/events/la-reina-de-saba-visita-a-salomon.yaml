@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: después de muchas obras de Salomón y antes de su muerte)'
+  zh:
+    text: '公元前1014年至公元前998年之间（叙事时间：所罗门完成许多工程之后、他去世之前）'
 narrative_order:
   series: 1-reyes
   order: 10001
@@ -36,8 +38,21 @@ links:
 - title: 'Perspicacia: «Seba»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seba/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“示巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%B7%B4/'
 - title: 1 Reyes 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/10/
   type: bible
+  zh:
+    title: '列王纪上 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/10/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '示巴女王拜访所罗门'
+  summary: '因为所罗门的名声，示巴女王带着大队骆驼来到耶路撒冷，用难题考问他。她佩服他的智慧，赞美耶和华，送给他金子和香膏，回到自己的国家。'
+  reason: '《洞悉圣经》“示巴”第6条：她是在所罗门完成许多工程一段时间后来的，那二十年工程在公元前1014年结束，根据“所罗门”。她来自阿拉伯西南部的王国。女王没有名字，也没有人物档案。'
+  checked_on: '2026-11-25'
+  status: pending

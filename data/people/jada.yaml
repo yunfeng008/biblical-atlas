@@ -3,6 +3,8 @@ id: jada
 name: Jadá
 names:
 - name: Jadá
+  zh:
+    name: 雅大
 perspicacia: '1200002281'
 summary: Hijo de Onam y hermano de Samái, de la rama de Jerahmeel en Judá. Fue padre de Jéter y Jonatán.
 reason: Perspicacia «Jadá»; 1Cr 2:28, 32.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jadá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jad%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%A4%A7/
 relations:
 - type: kin
   person: onam-hijo-de-jerahmeel
@@ -23,5 +28,14 @@ relations:
   reason: '1Cr 2:28: hijo de Onam.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:28：他是阿南的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅大
+  reason: 《洞悉圣经》“雅大”；代上2:28、32。
+  summary: 阿南的儿子、沙买的兄弟，出自犹大支派的耶拉篾一系。他是益帖和约拿单的父亲。
+  checked_on: '2026-11-27'
+  status: pending

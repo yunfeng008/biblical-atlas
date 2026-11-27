@@ -3,6 +3,8 @@ id: mattan
 name: Mattán
 names:
 - name: Mattán
+  zh:
+    name: '玛坦'
 perspicacia: '1200002936'
 summary: Antepasado de José, el esposo de María. Mateo lo da como padre de Jacob, así que sería el abuelo de José.
 reason: Perspicacia «Mattán»; Mt 1:15, 16.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Mattán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Matt%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“玛坦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%9D%A6/'
 relations:
 - type: kin
   person: eleazar-hijo-de-eliud
@@ -23,5 +28,13 @@ relations:
   reason: Mt 1:15.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太1:15。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '玛坦'
+  summary: '约瑟（马利亚的丈夫）的祖先。马太说他是雅各的父亲，所以他是约瑟的祖父。'
+  reason: '《洞悉圣经》“玛坦”；太1:15、16。'
+  checked_on: '2026-11-25'
+  status: pending

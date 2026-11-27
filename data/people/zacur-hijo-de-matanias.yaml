@@ -3,6 +3,8 @@ id: zacur-hijo-de-matanias
 name: Zacur
 names:
 - name: Zacur
+  zh:
+    name: 撒刻
 perspicacia: 1200004651#7
 summary: Levita, padre de Hanán e hijo de Matanías. Perspicacia ve posible que sea el levita que selló el arreglo fidedigno
   (Ne 10:12).
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Zacur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒刻”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E5%88%BB/
 relations:
 - type: kin
   person: matanias-abuelo-de-hanan
@@ -25,6 +30,8 @@ relations:
   reason: 'Ne 13:13: Zacur, hijo de Matanías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼13:13：玛他尼的儿子撒刻。
 - type: same_as
   person: zacur-levita-firmante
   certainty: possible
@@ -35,6 +42,8 @@ relations:
   reason: 'Perspicacia «Zacur», núm. 6 y 7: el padre de Hanán de Ne 13:13 posiblemente es el levita firmante.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒刻”第6和第7条：尼13:13哈难的父亲可能就是签约的利未人。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -44,3 +53,11 @@ distinct_from:
 - zacur-hijo-de-jaazias
 - zacur-padre-de-samua
 disambiguation: 'Zacur núm. 7 de Perspicacia: el padre de Hanán (Ne 13:13); no los demás Zacur que registra Perspicacia «Zacur».'
+
+zh:
+  disambiguation: 《洞悉圣经》第7条的撒刻：哈难的父亲（尼13:13），不是《洞悉圣经》“撒刻”记载的其他撒刻。
+  name: 撒刻
+  reason: 《洞悉圣经》“撒刻”第7条；尼13:10-13。
+  summary: 利未人，玛他尼的儿子、哈难的父亲。《洞悉圣经》认为他可能是签了可靠之约的那个利未人（尼10:12）。
+  checked_on: '2026-11-27'
+  status: pending

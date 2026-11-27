@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 6 a c. 15 e.c.
+  zh:
+    text: '约公元6年到约公元15年'
 places:
 - jerusalen
 summary: Quirinio lo nombró y Roma lo destituyó; después siguió influyendo como sumo sacerdote retirado.
@@ -21,3 +23,10 @@ sources:
 search: Anás
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '亚那，大祭司'
+  summary: '居里扭任命他，罗马把他撤职；后来他作为退任的大祭司继续施加影响。'
+  reason: '《洞悉圣经》“亚那”（第2段）和约18:13的注释。'
+  search: '亚那'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: remalias
 name: Remalías
 names:
 - name: Remalías
+  zh:
+    name: '利玛利'
 perspicacia: '1200003688'
 summary: Padre de Pécah, rey de Israel. Isaías se refiere a Pécah como «el hijo de Remalías», sin darle su nombre.
 reason: Perspicacia «Remalías»; Is 7:1, 4, 5, 9; 2Re 15:25.
@@ -14,8 +16,20 @@ links:
 - title: 'Perspicacia: «Remalías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Remal%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利玛利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E7%8E%9B%E5%88%A9%E9%9B%85/'
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: '列王纪下 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/列王纪下/15/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '利玛利'
+  summary: '以色列王比加的父亲。以赛亚称比加为“利玛利的儿子”，而不提他的名字。'
+  reason: '《洞悉圣经》“利玛利”；赛7:1、4、5、9；王下15:25。'
+  checked_on: '2026-11-27'
+  status: pending

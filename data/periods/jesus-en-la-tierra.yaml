@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 2 a.e.c.-33 e.c.
+  zh:
+    text: '公元前2年–公元33年'
 summary: Nacen Juan el Bautista y Jesús. Jesús predica desde el año 29 y muere el 14 de nisán del 33. Lo cuentan Mateo,
   Marcos, Lucas y Juan.
 reason: 'Estudio 3, párr. 16 y 17 y cuadro: los dos nacen en 2 a.e.c., el ministerio empieza en 29 y Jesús muere en 33 e.c.'
@@ -19,3 +21,11 @@ search: vida de Jesús en la tierra
 checked_on: '2026-09-28'
 status: verified
 note: 'El año frontera se repite a propósito: es el último de una época y el primero de la siguiente.'
+zh:
+  name: '耶稣在地上'
+  summary: '施浸者约翰和耶稣出生。耶稣从29年开始传道，公元33年尼散月14日去世。马太、马可、路加和约翰都讲述了这段生活。'
+  reason: '研究3，第16、17段和图表：两人在公元前2年出生，传道从29年开始，耶稣在公元33年去世。'
+  search: '耶稣在地上的生活'
+  note: '分界年份是特意重复的：它既是上一个时期的最后一年，也是下一个时期的第一年。'
+  checked_on: '2026-11-25'
+  status: pending

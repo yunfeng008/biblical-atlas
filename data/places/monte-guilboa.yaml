@@ -3,11 +3,19 @@ id: monte-guilboa
 name: Monte Guilboa
 names:
 - name: Guilboa
+  zh:
+    name: 基利波
 - name: Montañas de Guilboa
   note: Así lo llama la endecha de David por Saúl y Jonatán (2Sa 1:21).
+  zh:
+    name: 基利波群山
+    note: 大卫为扫罗和约拿单作的哀歌这样叫它（撒下1:21）。
 - name: Jebel Fuquʽah
   modern: true
   note: Monte con el que la tradición identifica Guilboa, según Perspicacia; es una cordillera caliza al sureste de Jezreel.
+  zh:
+    name: 杰贝勒·富库阿
+    note: 按《洞悉圣经》，传统认为基利波就是这座山；它是耶斯列东南的石灰岩山岭。
 type: mountain
 lat: 32.433889
 lon: 35.414444
@@ -29,11 +37,26 @@ links:
 - title: 'Perspicacia: «Guilboa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guilboa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基利波山”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%88%A9%E6%B3%A2%E5%B1%B1/
 - title: 'Perspicacia: «Saúl»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sa%C3%BAl/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“扫罗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%AB%E7%BD%97/
 - title: 1 Samuel 31 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/31/
   type: bible
+  zh:
+    title: 撒母耳记上 31（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/31/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: 基利波山
+  reason: 《洞悉圣经》“基利波山”第1-2段：按传统认定为杰贝勒·富库阿；“扫罗”第16段；撒上31:1-6。OpenBible：只取这个点。
+  summary: 耶斯列东南的石灰岩山丘岭。扫罗和他的三个儿子在那里跟非利士人作战，死在那里。
+  checked_on: '2026-11-25'
+  status: pending

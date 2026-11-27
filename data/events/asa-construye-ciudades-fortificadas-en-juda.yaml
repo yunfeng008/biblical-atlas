@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 978 y 968 a.e.c. (tiempo narrativo: los diez primeros años de Asá, en paz)'
+  zh:
+    text: '公元前978至968年间（叙事时间：亚撒最初十年和平时期）'
 narrative_order:
   series: 2-cronicas
   order: 14006
@@ -30,3 +32,10 @@ sources:
 - it-zerah
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '亚撒在和平年代加固犹大的城'
+  summary: '在和平时期，亚撒鼓励犹大人建造有城墙、城楼、城门和门闩的城。他有犹大兵三十万，便雅悯弓箭手二十八万。'
+  reason: '代下14:1、6-8；《洞悉圣经》“亚撒”第1条：他最初十年有和平，从公元前978年起（附录A6-A），在谢拉于公元前967年进攻之前。经文没有点名那些城：不定位任何人。'
+  checked_on: '2026-11-25'
+  status: pending

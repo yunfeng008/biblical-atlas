@@ -3,7 +3,11 @@ id: jerjes-i
 name: Jerjes I
 names:
 - name: Jerjes
+  zh:
+    name: 薛西斯
 - name: Asuero
+  zh:
+    name: 亚哈随鲁
 date:
   from: -495
   to: -474
@@ -12,6 +16,8 @@ date:
   type: anchored
   chronology: tnm
   text: corregente desde 496; rey hasta 475 a.e.c.
+  zh:
+    text: 自公元前496年起为共治王；为王至公元前475年
 summary: Hijo de Darío I. Perspicacia lo identifica con el Asuero del libro de Ester, que reinaba desde Susa sobre 127 distritos.
   Invadió Grecia en 480 a.e.c. y fue vencido en Salamina y Platea.
 reason: 'Perspicacia «Asuero», núm. 3, y «Persia, persas» (apartado «Los reinados de Jerjes y Artajerjes»): corregente desde
@@ -33,6 +39,9 @@ links:
 - title: 'Perspicacia: «Asuero»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asuero/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚哈随鲁”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88%E9%9A%8F%E9%B2%81/
 not_claimed:
 - 'Que Asuero sea con seguridad Jerjes I: Perspicacia dice que se cree.'
 relations:
@@ -48,6 +57,8 @@ relations:
   checked_on: '2026-10-03'
   word: father
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚哈随鲁”第3条：大利乌大帝的儿子。以斯帖记1:1的脚注也这样说：人们认为亚哈随鲁就是薛西斯一世，大利乌的儿子。
 - type: succeeds
   person: dario-i
   inferred: false
@@ -58,6 +69,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 《洞悉圣经》“大流士”第2条：大利乌死于公元前486年，他的儿子薛西斯继位。
 - type: lived_in
   place: susa
   date:
@@ -68,6 +81,8 @@ relations:
     type: anchored
     chronology: tnm
     text: de 496 a 475 a.e.c.
+    zh:
+      text: 公元前496至475年
   inferred: false
   sources:
   - it-asuero
@@ -78,6 +93,8 @@ relations:
     aquel castillo. «Persia, persas» fecha su muerte en 475.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚哈随鲁”第3条：他的京城在统治期间大部分时间都在书珊；斯1:2说他在书珊的宫中登基。“波斯、波斯人”把他的死定在公元前475年。
 - type: kin
   person: ester
   word: wife
@@ -90,6 +107,8 @@ relations:
     se cree que era Jerjes I.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 斯2:16、17：亚哈随鲁爱上以斯帖，立她为王后，代替瓦实提。按《洞悉圣经》“亚哈随鲁”第3条，人们认为他就是薛西斯一世。
 - type: kin
   person: vasti
   word: wife
@@ -100,6 +119,8 @@ relations:
   reason: 'Est 1:9-12, 17: Vasti era la reina del rey Asuero; Perspicacia «Vasti» la llama su reina consorte.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:9-12、17：瓦实提是亚哈随鲁王的王后；《洞悉圣经》“瓦实提”称她为王后配偶。
 - type: tie
   person: carsena
   word: adviser
@@ -111,6 +132,8 @@ relations:
     los llama sus consejeros más íntimos.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:13-15：甲示拿是波斯和玛代的七个王公之一，王向他们咨询；《洞悉圣经》“米母干”称他们为王最亲近的谋臣。
 - type: tie
   person: setar
   word: adviser
@@ -122,6 +145,8 @@ relations:
     los llama sus consejeros más íntimos.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:13-15：示达是波斯和玛代的七个王公之一，王向他们咨询；《洞悉圣经》“米母干”称他们为王最亲近的谋臣。
 - type: tie
   person: admata
   word: adviser
@@ -133,6 +158,8 @@ relations:
     los llama sus consejeros más íntimos.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:13-15：押玛他是波斯和玛代的七个王公之一，王向他们咨询；《洞悉圣经》“米母干”称他们为王最亲近的谋臣。
 - type: tie
   person: meres
   word: adviser
@@ -144,6 +171,8 @@ relations:
     los llama sus consejeros más íntimos.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:13-15：米力是波斯和玛代的七个王公之一，王向他们咨询；《洞悉圣经》“米母干”称他们为王最亲近的谋臣。
 - type: tie
   person: marsena
   word: adviser
@@ -155,6 +184,8 @@ relations:
     los llama sus consejeros más íntimos.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:13-15：玛西拿是波斯和玛代的七个王公之一，王向他们咨询；《洞悉圣经》“米母干”称他们为王最亲近的谋臣。
 - type: tie
   person: tarsis-principe-de-asuero
   word: adviser
@@ -166,6 +197,8 @@ relations:
     los llama sus consejeros más íntimos.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:13-15：他施斯是波斯和玛代的七个王公之一，王向他们咨询；《洞悉圣经》“米母干”称他们为王最亲近的谋臣。
 - type: tie
   person: memucan
   word: adviser
@@ -176,6 +209,8 @@ relations:
   reason: 'Est 1:16-21: Memucán habló ante el rey y los príncipes, y el rey hizo lo que él propuso.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:16-21：米母干在王和王公面前发言，王照他建议的去做。
 disambiguation: Jerjes I, el Asuero del libro de Ester (Perspicacia «Asuero», núm. 3); no el padre de Darío el medo ni el
   Asuero de Esd 4:6, probablemente Cambises.
 perspicacia: 1200000142#3
@@ -190,10 +225,24 @@ alternatives:
     type: anchored
     chronology: secular
     text: 486-465 a.e.c.
+    zh:
+      text: 公元前486–465年
   sources:
   - it-persia
   note: Las obras de consulta cuentan su reinado desde la muerte de Darío y lo cierran en 465; Perspicacia expone por qué
     prefiere 475.
+  zh:
+    note: 参考书按大利乌死后起算他的统治，止于公元前465年；《洞悉圣经》说明为什么取公元前475年。
 distinct_from:
 - asuero-de-esdras
 - asuero-padre-de-dario-el-medo
+
+zh:
+  name: 薛西斯一世
+  disambiguation: 薛西斯一世，就是以斯帖记中的亚哈随鲁（《洞悉圣经》“亚哈随鲁”第3条）；不是玛代人大利乌的父亲，也不是拉4:6的亚哈随鲁，很可能是冈比西斯。
+  summary: 大利乌一世的儿子。《洞悉圣经》认为他就是以斯帖记中的亚哈随鲁，从书珊统治一百二十七个省。他在公元前480年入侵希腊，在萨拉米和普拉提亚战败。
+  reason: 《洞悉圣经》“亚哈随鲁”第3条和“波斯、波斯人”（“薛西斯和亚达薛西的统治”一节）：自公元前496年起为共治王，独自作王至公元前475年。
+  not_claimed:
+  - 亚哈随鲁肯定就是薛西斯一世：《洞悉圣经》说人们认为如此。
+  checked_on: '2026-11-27'
+  status: pending

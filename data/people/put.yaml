@@ -3,6 +3,8 @@ id: put
 name: Put
 names:
 - name: Put
+  zh:
+    name: '弗'
 perspicacia: '1200003591'
 summary: Hijo de Cam. La Biblia no nombra a ninguno de sus descendientes, que sirvieron como soldados a Egipto y a Tiro; Perspicacia
   los relaciona con los libios del norte de África.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Put»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Put/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“弗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%99%AE%E7%89%B9/'
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: '创世记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/10/'
 relations:
 - type: kin
   person: cam
@@ -29,5 +37,13 @@ relations:
   reason: Gé 10:6 lo nombra entre los hijos de Cam.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '创10:6把他列在含的儿子中。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '弗'
+  summary: '含的儿子。圣经没有提到他的任何后代，他们曾为埃及和推罗当兵；《洞悉圣经》把他们与北非的利比亚人联系起来。'
+  reason: '《洞悉圣经》“弗”第1、2段；创10:6。'
+  checked_on: '2026-11-27'
+  status: pending

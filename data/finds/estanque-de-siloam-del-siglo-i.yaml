@@ -13,6 +13,8 @@ object_date:
   type: anchored
   chronology: tnm
   text: Siglo I
+  zh:
+    text: '公元1世纪'
 summary: Estanque trapezoidal con escalones, alimentado por el manantial de Guihón, a unos 100 m del Birket Silwan.
   Los arqueólogos creen que es el Siloam de Juan 9.
 reason: Perspicacia «Siloam» (párr. 2) describe la excavación y la fecha en el siglo I.
@@ -23,5 +25,14 @@ history:
 - date: '2026-09-29'
   change: La curación del ciego de Jn 9 tiene ahora su propio suceso, sana-al-ciego-de-nacimiento.
   source: juan-9
+  zh:
+    change: '约9章瞎子得医治的事现在有了自己的事件：耶稣使生来瞎眼的人看见。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: '一世纪的西罗亚池'
+  summary: '梯形水池，有台阶，由基训泉供水，离比尔凯特·西罗亚池约100米。考古学家认为这就是约9章的西罗亚池。'
+  reason: '《洞悉圣经》“西罗亚”（第2段）描述了发掘和一世纪的年代。'
+  checked_on: '2026-11-27'
+  status: pending

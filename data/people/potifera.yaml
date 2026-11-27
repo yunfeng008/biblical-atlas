@@ -3,6 +3,8 @@ id: potifera
 name: Potifera
 names:
 - name: Potifera
+  zh:
+    name: '波提非拉'
 perspicacia: '1200003535'
 disambiguation: El suegro de José; no Potifar, su amo.
 distinct_from:
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Potifera»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Potifera/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“波提非拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E6%8F%90%E9%9D%9E%E6%8B%89/'
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: '创世记 46（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/46/'
 relations:
 - type: lived_in
   place: 'on'
@@ -33,5 +41,14 @@ relations:
   reason: 'Gé 41:45, 50: el texto lo llama sacerdote de On.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创41:45、50：经文称他为安城的祭司。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '波提非拉'
+  disambiguation: '约瑟的岳父；不是他的主人波提乏。'
+  summary: '埃及安城的祭司，很可能事奉太阳神拉。他的女儿亚西纳是约瑟的妻子，玛拿西和以法莲的母亲。'
+  reason: '《洞悉圣经》“波提非拉”；创41:45、50。'
+  checked_on: '2026-11-27'
+  status: pending

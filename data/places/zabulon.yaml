@@ -4,6 +4,9 @@ name: Zabulón
 names:
 - name: Zabulón
   note: Territorio de la tribu que descendía de Zabulón, hijo de Jacob.
+  zh:
+    name: '西布伦'
+    note: '西布伦支派的领土，西布伦是雅各的儿子。'
 type: region
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
   note: 'Centro: el punto de Gat-Héfer de OpenBible (32,7381 N; 35,3197 E), ciudad del límite de Zabulón (Jos 19:13). El radio
     de 15 km es nuestro.'
   coord_source: calculation
+  zh:
+    name: '下加利利，在加利利海和地中海之间'
+    reason: '《洞悉圣经》把它放在两海之间，不接触任何一海的海岸；迦特希弗是它边界上的城市之一。'
+    note: '中心：OpenBible 中迦特希弗的点（北纬32.7381度；东经35.3197度），它是西布伦边界上的城市（书19:13）。半径15公里是我们定的。'
 summary: Territorio de la tribu de Zabulón, en el norte, entre el mar de Galilea y el Mediterráneo y sin costa propia. Lindaba
   con Aser, Neftalí e Isacar. Jesús predicó allí, como había anunciado Isaías.
 reason: Perspicacia «Zabulón», núm. 2, apartados «Herencia tribal» y «Actitud hacia la adoración verdadera»; notas de estudio
@@ -45,8 +52,20 @@ links:
 - title: 'Perspicacia: «Zabulón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zabul%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西布伦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%B8%83%E4%BC%A6/'
 - title: Mateo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/4/
   type: bible
+  zh:
+    title: '马太福音 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/4/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '西布伦'
+  summary: '西布伦支派的领土，在北部，在加利利海和地中海之间，没有自己的海岸。与亚设、拿弗他利和以萨迦接壤。耶稣在那里传过道，正如以赛亚预言的。'
+  reason: '《洞悉圣经》“西布伦”第2条“分得的土地”和“对真正崇拜的态度”两节；太4:13和4:16的学习注释。区域是我们计算的。'
+  checked_on: '2026-11-25'
+  status: pending

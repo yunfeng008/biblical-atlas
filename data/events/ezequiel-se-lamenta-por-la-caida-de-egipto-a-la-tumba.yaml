@@ -11,6 +11,8 @@ date:
   chronology: tnm
   text: 605 a.e.c.
   note: 'Eze 32:17: año 12, día 15, sin mes. «Tu palabra es la verdad» (2026) pone el año 12 en 605, igual que Eze 32:1.'
+  zh:
+    note: 结32:17：第十二年，十五日，没有写月份。《你的话就是真理》（2026）把第十二年定在公元前605年，和结32:1一样。
 places:
 - tel-abib
 - caldea
@@ -38,12 +40,27 @@ links:
 - title: Ezequiel 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/32/
   type: bible
+  zh:
+    title: 以西结书 32（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/32/
 - title: 'Perspicacia: «Ezequiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以西结”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93/
 history:
 - date: '2026-10-29'
   change: 'Pasa de 606 a 605. «Toda Escritura» (1990) daba 606 contando desde el año 9 en 609; «Tu palabra es la verdad» (2026) pone el año 12 en 605.'
   source: gwt-ezequiel
+  zh:
+    change: 从公元前606年改成605年。《圣经全部是受上帝感示的，都是有益的》（1990）从第九年是公元前609年算起，得出606年；《你的话就是真理》（2026）把第十二年定在605年。
 checked_on: '2026-10-29'
 status: pending
+
+zh:
+  title: 以西结为埃及下到阴间而哀悼
+  summary: 在被掳的第十二年，以西结为埃及哀悼：埃及要下到阴间，那里已经躺着亚述、以拦、米设和土巴、以东和西顿人，法老看见他们就得了安慰。
+  reason: 结32:17-32。《洞悉圣经》“埃及、埃及人”把这一章看作象征性的审判语言，“以拦”把以拦算在下到阴间的列国之中。没有叙事顺序，和结32:1一样。地点是根据《洞悉圣经》“以西结”推定的。
+  checked_on: '2026-11-25'
+  status: pending

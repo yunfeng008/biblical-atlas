@@ -3,8 +3,13 @@ id: jeatrai
 name: Jeatrái
 names:
 - name: Jeatrái
+  zh:
+    name: 耶特赖
 - name: Jeatrai
   note: Grafía de Perspicacia.
+  zh:
+    name: 耶特赖
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200002350'
 summary: Levita guersonita, hijo de Zérah, con quien se cierra la línea de Guersom en 1 Crónicas 6:20, 21.
 reason: Perspicacia «Jeatrai»; 1Cr 6:21.
@@ -15,6 +20,9 @@ links:
 - title: 'Perspicacia: «Jeatrai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeatrai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶特莱”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%89%B9%E8%8E%B1/
 relations:
 - type: kin
   person: zerah-hijo-de-ido
@@ -25,5 +33,14 @@ relations:
   reason: '1Cr 6:21: «su hijo Jeatrái», tras Zérah.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:21：在谢拉之后说“他的儿子耶特赖”。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶特赖
+  reason: 《洞悉圣经》“耶特赖”；代上6:21。
+  summary: 革顺的利未人，是谢拉的儿子；历代志上6:20、21革顺一系的家谱以他收尾。
+  checked_on: '2026-11-27'
+  status: pending

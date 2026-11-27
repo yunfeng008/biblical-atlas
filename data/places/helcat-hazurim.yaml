@@ -4,8 +4,14 @@ name: Helcat-Hazurim
 names:
 - name: Helcat-Hazurim
   note: 'La nota de 2Sa 2:16 da su sentido: campo de cuchillos de pedernal.'
+  zh:
+    name: '希勒甲哈素琳'
+    note: '撒下2:16的注释给出它的意思：燧石刀田。'
 - name: Helqat-hazurim
   note: Grafía de Perspicacia.
+  zh:
+    name: '希勒甲哈素琳'
+    note: '《洞悉圣经》的拼法。'
 type: plain
 lat: 31.847451
 lon: 35.183351
@@ -24,8 +30,21 @@ links:
 - title: 'Perspicacia: «Helqat-hazurim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Helqat-hazurim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希勒甲哈素琳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%8B%92%E7%94%B2%E5%93%88%E7%B4%A0%E7%90%B3/'
 - title: 2 Samuel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/2/
   type: bible
+  zh:
+    title: '撒母耳记下 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/2/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '希勒甲哈素琳'
+  summary: '基遍池边的田，伊施波设的十二个人和大卫的十二个人在那里互相杀死。这场战斗让这个地方得了这个名字。'
+  reason: '《洞悉圣经》“希勒甲哈素琳”；撒下2:12-16。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 把它放在基遍不到500米处，给它那座城的点；这片田没有自己的点。'
+  checked_on: '2026-11-25'
+  status: pending

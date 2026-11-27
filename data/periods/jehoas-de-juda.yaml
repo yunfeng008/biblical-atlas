@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 898-858 a.e.c.
+  zh:
+    text: '公元前898–858年'
 places:
 - jerusalen
 summary: Cuarenta años en Jerusalén.
@@ -23,3 +25,10 @@ sources:
 search: Jehoás rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '约阿施在犹大作王'
+  summary: '在耶路撒冷作王四十年。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。在位年数见王下12章。'
+  search: '约阿施 王'
+  checked_on: '2026-11-27'
+  status: pending

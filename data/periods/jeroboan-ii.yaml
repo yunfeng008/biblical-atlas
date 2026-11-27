@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 844-803 a.e.c.
+  zh:
+    text: '约公元前844–803年'
 places:
 - samaria
 summary: Cuarenta y un años en Samaria.
@@ -25,3 +27,10 @@ sources:
 search: Jeroboán II rey
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '耶罗波安二世在以色列作王'
+  summary: '在撒玛利亚作王四十一年。'
+  reason: '附表A6-A把他的开始放在约公元前844年，附表A6-B把撒迦利亚的开始放在约公元前803年；《洞悉圣经》“撒迦利亚”第14条把他的去世定在公元前803年。'
+  search: '耶罗波安二世 王'
+  checked_on: '2026-11-27'
+  status: pending

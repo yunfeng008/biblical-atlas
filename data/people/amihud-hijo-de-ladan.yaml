@@ -3,6 +3,8 @@ id: amihud-hijo-de-ladan
 name: Amihud
 names:
 - name: Amihud
+  zh:
+    name: 亚米忽
 perspicacia: 1200000234#1
 disambiguation: Amihud el efraimita, padre de Elisamá y antepasado de Josué; no el simeonita, el neftalita, el padre de Talmai
   ni el de Judá.
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Amihud»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amihud/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚米忽”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%B1%B3%E5%BF%BD/
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -37,3 +42,13 @@ relations:
   reason: '1Cr 7:26: Amihud era hijo de Ladán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:26：亚米忽是拉但的儿子。
+
+zh:
+  disambiguation: 以法莲人亚米忽，以利沙玛的父亲、约书亚的先祖；不是西缅人、不是拿弗他利人、不是达买的父亲，也不是犹大人。
+  name: 亚米忽
+  reason: 《洞悉圣经》“亚米忽”第1条；民1:10和2:18。按代上7:26，他的父亲是拉但。
+  summary: 以法莲人，拉但的儿子、以利沙玛的父亲；以利沙玛是公元前1512年以法莲的首领。他是约书亚的先祖。
+  checked_on: '2026-11-27'
+  status: pending

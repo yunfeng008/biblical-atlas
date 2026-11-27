@@ -3,6 +3,8 @@ id: selumiel
 name: Selumiel
 names:
 - name: Selumiel
+  zh:
+    name: 示路蔑
 perspicacia: '1200003996'
 summary: Hijo de Zurisadái y jefe de la tribu de Simeón. Colaboró en el censo del Sinaí, un año después del éxodo, y estaba
   al frente de las tropas simeonitas, en la división de Rubén.
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Selumiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Selumiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示路篾”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E8%B7%AF%E7%AF%BE/
 relations:
 - type: kin
   person: zurisadai
@@ -31,6 +36,8 @@ relations:
   reason: Nú 1:6 y 2:12 lo llaman hijo de Zurisadái. Perspicacia admite que «hijo» signifique descendiente.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:6和2:12称他为苏利沙代的儿子。《洞悉圣经》承认“儿子”可以指后代。
 - type: accompanies
   person: moises
   word: companion
@@ -40,6 +47,8 @@ relations:
   reason: 'Nú 1:4, 6, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、6、44：他是十二个首领之一，和摩西、亚伦一起登记以色列人。
 - type: accompanies
   person: aaron
   word: companion
@@ -49,5 +58,14 @@ relations:
   reason: 'Nú 1:4, 6, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、6、44：他是十二个首领之一，和摩西、亚伦一起登记以色列人。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 示路蔑
+  reason: 《洞悉圣经》“示路蔑”；民1:6、16；2:12。
+  summary: 苏利沙代的儿子，西缅支派的首领。他协助进行西奈的人口登记，那是出埃及一年之后的事；他率领西缅的军队，编在流便的队伍里。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: quis-hijo-de-abdi
 name: Quis
 names:
 - name: Quis
+  zh:
+    name: '基士'
 perspicacia: 1200002631#4
 summary: Levita de la rama de Merarí, hijo de Abdí. En el primer año de Ezequías fue de los que limpiaron el templo.
 reason: Perspicacia «Quis», núm. 4; 2Cr 29:12-17.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Quis»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quis/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基士”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%A3%AB/'
 disambiguation: El merarita hijo de Abdí de los días de Ezequías (Perspicacia «Quis», núm. 4); no el padre del rey Saúl ni
   los otros Quis.
 distinct_from:
@@ -30,5 +35,14 @@ relations:
   reason: '2Cr 29:12: «Quis hijo de Abdí», entre los meraritas.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '代下29:12：“亚伯底的儿子基士”，列在米拉利人中。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '基士'
+  disambiguation: '希西家日子的米拉利人，亚伯底的儿子（《洞悉圣经》“基士”第4条）；不是扫罗王的父亲，也不是其他基士。'
+  summary: '米拉利族的利未人，亚伯底的儿子。希西家元年，他是洁净圣殿的人之一。'
+  reason: '《洞悉圣经》“基士”第4条；代下29:12-17。'
+  checked_on: '2026-11-27'
+  status: pending

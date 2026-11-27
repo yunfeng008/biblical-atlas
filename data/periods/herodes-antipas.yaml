@@ -11,6 +11,9 @@ date:
   type: derived
   chronology: tnm
   text: c. 1 a.e.c.-entre 37 y 41 e.c.
+  zh:
+    text: '约公元前1年–37到41年之间'
+    note: '卡利古拉把他流放，卡利古拉按《洞悉圣经》“凯撒”条的附框在位37年到41年。没有出版物给出流放的年份，所以这段时期到41年为止，那是最晚可能的年份。'
   note: Lo destierra Calígula, emperador de 37 a 41 según el recuadro de Perspicacia «César». Ninguna publicación da el año,
     así que el tramo acaba en 41, el último posible.
 places:
@@ -31,3 +34,10 @@ sources:
 search: Herodes Antipas tetrarca de Galilea y Perea
 checked_on: '2026-10-19'
 status: pending
+zh:
+  name: '希律·安提帕，加利利和比利亚的分封王'
+  summary: '父亲的王国分封时，他得到加利利和比利亚。他下令斩首施浸者约翰，在耶路撒冷审问耶稣。卡利古拉最终把他流放到高卢。'
+  reason: '《洞悉圣经》“希律”（第2条）讲述分封和流放；路3:1说他在29年已在位。按《为上帝的王国作彻底的见证》第10章，卡利古拉后来把加利利和比利亚给了亚基帕一世。'
+  search: '希律·安提帕 加利利和比利亚的分封王'
+  checked_on: '2026-11-25'
+  status: pending

@@ -4,6 +4,9 @@ name: Simeón
 names:
 - name: Simeón
   note: Ciudades de la tribu que descendía de Simeón, hijo de Jacob.
+  zh:
+    name: '西缅'
+    note: '属于西缅支派的城镇，西缅是雅各的儿子。'
 type: region
 lat: null
 lon: null
@@ -25,6 +28,10 @@ candidates:
   reason: Jos 19:1-9 da a Simeón ciudades dentro de Judá, casi todas en el sur, alrededor de Beer-Seba.
   coord_source: calculation
   note: 'Centro: el punto de Beer-Seba de OpenBible (Tel Beer Sheva). El radio de 30 km es nuestro.'
+  zh:
+    name: '尼革夫的城镇，在别是巴一带'
+    reason: '书19:1-9把犹大境内的城镇分给西缅，几乎全在南部，别是巴一带。'
+    note: '中心：OpenBible 的别是巴点（特尔别是巴）。30公里半径是我们定的。'
 summary: 'Herencia de la tribu de Simeón: no un territorio propio, sino ciudades dentro de Judá, sobre todo en el Négueb.
   Así se cumplió lo que Jacob había dicho de esparcir a Simeón.'
 reason: Perspicacia «Simeón», núm. 1 y 2; Jos 19:1-9. Zona calculada por nosotros.
@@ -38,8 +45,20 @@ links:
 - title: 'Perspicacia: «Simeón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西缅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%BC%85/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '西缅'
+  summary: '西缅支派的产业：不是自己的领土，而是在犹大境内、主要在尼革夫的城镇。雅各说过要分散西缅，这话就这样应验了。'
+  reason: '《洞悉圣经》“西缅”第1、2条；书19:1-9。区域是我们计算的。'
+  checked_on: '2026-11-25'
+  status: pending

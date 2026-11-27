@@ -3,10 +3,15 @@ id: mamre
 name: Mamré
 names:
 - name: Mamré
+  zh:
+    name: 幔利
 parts:
 - name: Árboles grandes de Mamré
   note: Árboles del lugar entre los que vivió Abrahán y junto a los que levantó un altar (Gé 13:18; 18:1); eran del amorreo
     Mamré (Gé 14:13). Perspicacia «Mamré», núm. 2.
+  zh:
+    name: 幔利的大树
+    note: 这个地方的大树，亚伯拉罕住在它们中间，在它们旁边筑坛（创13:18；18:1）；它们属于亚摩利人幔利（创14:13）。《洞悉圣经》“幔利”第2条。
 type: region
 lat: 31.556536
 lon: 35.105336
@@ -32,14 +37,33 @@ links:
 - title: 'Perspicacia: «Mamré»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mamr%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“幔利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B9%94%E5%88%A9/
 - title: Génesis 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/18/
   type: bible
+  zh:
+    title: 创世记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/18/
 - title: Génesis 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/23/
   type: bible
+  zh:
+    title: 创世记 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/23/
 - title: Génesis 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/35/
   type: bible
+  zh:
+    title: 创世记 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/35/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: 拉玛特·哈利勒的点，在希伯仑以北约3公里，《洞悉圣经》当作通常的认定；有人把它放得稍靠西。
+  name: 幔利
+  reason: 《洞悉圣经》“幔利”第2条；创13:18；14:13。OpenBible 的坐标：我们只取这个点。
+  summary: 希伯仑旁边大树的地方，有许多泉水灌溉。是亚伯兰的主要住处，他在那里筑了一座坛；他从那里出发去救罗得。
+  checked_on: '2026-11-25'
+  status: pending

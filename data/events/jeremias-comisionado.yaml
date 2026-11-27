@@ -31,23 +31,43 @@ links:
 - title: 'Perspicacia: «Jeremías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3/
 - title: Jeremías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/1/
   type: bible
+  zh:
+    title: 耶利米书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/1/
 search: Jeremías comisionado profeta
 history:
 - date: '2026-10-12'
   change: 'La comisión abarca todo el capítulo 1: las visiones del almendro y de la olla y la promesa de protección son parte
     de ella, como la divide «Toda Escritura», libro 24, párr. 7.'
   source: si-jeremias
+  zh:
+    change: 蒙召包括整章第1章：杏树和烧开的锅的异象和保护的应许都是其中的一部分，正如《圣经全部是受上帝感示的，都是有益的》第24卷第7段所分的那样。
 - date: '2026-10-12'
   change: El resumen añade la excusa de Jeremías, las dos visiones y la promesa de Jehová (Jer 1:6, 11-19).
   source: jeremias-1
+  zh:
+    change: 摘要加上耶利米的推辞、两个异象和耶和华的应许（耶1:6、11-19）。
 - date: '2026-10-12'
   change: La razón cita la fuente que une todo el capítulo 1 en la comisión.
   source: si-jeremias
+  zh:
+    change: 原因引用了把整章第1章连成蒙召经过的来源。
 narrative_order:
   series: jeremias
   order: 1001
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: 耶和华立耶利米作先知
+  summary: 约西亚第十三年，耶和华呼召耶利米，他以年轻推辞，耶和华立他作列国的先知。借着杏树枝和烧开的锅，耶和华向他宣告北方的惩罚，并应许保护他。
+  reason: 研究3和《洞悉圣经》“耶利米”第6条第7段把呼召定在公元前647年；《圣经全部是受上帝感示的，都是有益的》第24卷第7段把耶1:1-19看作蒙召的经过。经文没有说这是在哪里发生的。
+  search: 耶利米 蒙召 先知
+  checked_on: '2026-11-25'
+  status: pending

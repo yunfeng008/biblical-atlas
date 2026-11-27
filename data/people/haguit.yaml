@@ -3,6 +3,8 @@ id: haguit
 name: Haguit
 names:
 - name: Haguit
+  zh:
+    name: 哈及
 perspicacia: '1200001817'
 summary: Esposa de David y madre de Adonías, el hijo que más tarde intentó hacerse con el trono.
 reason: Perspicacia «Haguit»; 2Sa 3:4.
@@ -14,8 +16,21 @@ links:
 - title: 'Perspicacia: «Haguit»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Haguit/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈及”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%8F%8A/
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: 撒母耳记下 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/3/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈及
+  reason: 《洞悉圣经》“哈及”；撒下3:4。
+  summary: 大卫的妻子，亚多尼雅的母亲；亚多尼雅后来想夺取王位。
+  checked_on: '2026-11-27'
+  status: pending

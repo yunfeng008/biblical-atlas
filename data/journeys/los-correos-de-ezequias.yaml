@@ -12,6 +12,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 746 y 745 a.e.c. (tiempo narrativo: al empezar el reinado de Ezequías)'
+  zh:
+    text: '公元前746年到745年之间（叙事时间：希西家登基之初）'
 companions: []
 summary: Ezequías invita a todo Israel a celebrar la Pascua en Jerusalén el segundo mes. Sus correos van de ciudad en ciudad
   por Efraín y Manasés hasta Zabulón; casi todos se burlan, pero algunos acuden.
@@ -29,6 +31,8 @@ history:
 - date: '2026-10-13'
   change: La razón decía que 2 Crónicas 30 aún no tenía sucesos; ya los tiene, y el viaje va con ezequias-invita-a-todo-israel-a-la-pascua.
   source: 2-cronicas-30
+  zh:
+    change: '理由原来写代下30章还没有事件；现在有了，这次行程属于“希西家邀请全以色列守逾越节”事件。'
 checked_on: '2026-10-13'
 status: verified
 stops:
@@ -43,6 +47,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 746 y 745 a.e.c. (tiempo narrativo: al empezar el reinado de Ezequías)'
+    zh:
+      text: '公元前746年到745年之间（叙事时间：希西家登基之初）'
   note: Salida. El aviso es para todo Israel, de Beer-Seba a Dan.
   reason: '2Cr 30:1-6: los manda el rey desde Jerusalén con sus cartas; Perspicacia «Ezequías», párr. 11.'
   sources:
@@ -50,6 +56,9 @@ stops:
   - it-ezequias
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '出发。通知是给全以色列的，从别是巴到但。'
+    reason: '代下30:1-6：王从耶路撒冷派他们带着书信去；《洞悉圣经》“希西家”条第11段。'
 - order: 2
   place: territorio-de-efrain
   reference: 2Cr 30:10
@@ -61,6 +70,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 746 y 745 a.e.c. (tiempo narrativo: al empezar el reinado de Ezequías)'
+    zh:
+      text: '公元前746年到745年之间（叙事时间：希西家登基之初）'
   note: Van de ciudad en ciudad; la gente se ríe de ellos.
   reason: 2Cr 30:10; Perspicacia «Efraín».
   sources:
@@ -68,6 +79,9 @@ stops:
   - it-efrain
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们走遍各城；百姓嘲笑他们。'
+    reason: '代下30:10；《洞悉圣经》“以法莲”条。'
 - order: 3
   place: manases
   reference: 2Cr 30:10, 11
@@ -79,6 +93,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 746 y 745 a.e.c. (tiempo narrativo: al empezar el reinado de Ezequías)'
+    zh:
+      text: '公元前746年到745年之间（叙事时间：希西家登基之初）'
   note: La media tribu del oeste, en el reino del norte.
   reason: '2Cr 30:10, 11; Perspicacia «Manasés»: algunos manasitas se humillan y van.'
   sources:
@@ -86,6 +102,9 @@ stops:
   - it-manases
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '西边的半个支派，在北国。'
+    reason: '代下30:10、11；《洞悉圣经》“玛拿西”条：有些玛拿西人谦卑下来，去了。'
 - order: 4
   place: zabulon
   reference: 2Cr 30:10, 11
@@ -97,6 +116,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 746 y 745 a.e.c. (tiempo narrativo: al empezar el reinado de Ezequías)'
+    zh:
+      text: '公元前746年到745年之间（叙事时间：希西家登基之初）'
   note: 'Llegada: el punto más lejano que nombra el texto. El texto no cuenta la vuelta.'
   reason: 2Cr 30:10, 11; Perspicacia «Zabulón».
   sources:
@@ -104,3 +125,13 @@ stops:
   - it-zabulon
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '到达：经文提到的最远点。经文没有记述返回。'
+    reason: '代下30:10、11；《洞悉圣经》“西布伦”条。'
+zh:
+  name: '希西家的送信人'
+  group: '希西家的送信人'
+  summary: '希西家邀请全以色列在二月到耶路撒冷守逾越节。他的送信人走遍以法莲和玛拿西的各城，直到西布伦；几乎人人都嘲笑他们，但有些人来了。'
+  reason: '代下30章给出路线。《洞悉圣经》“以法莲”条把这次逾越节放在希西家第一年，从尼散月745年算起（“希西家”条）；附表A6-B把他登基定在746年。他的事件是邀请守逾越节。'
+  checked_on: '2026-11-27'
+  status: pending

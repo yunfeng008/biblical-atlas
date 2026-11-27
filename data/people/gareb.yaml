@@ -3,6 +3,8 @@ id: gareb
 name: Gareb
 names:
 - name: Gareb
+  zh:
+    name: 迦勒
 perspicacia: 1200001609#1
 summary: Itrita de la tribu de Judá, uno de los treinta guerreros de David.
 reason: Perspicacia «Gareb», núm. 1, e «Itrita»; 2Sa 23:38.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Gareb»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gareb/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦立”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E7%AB%8B/
 relations:
 - type: tie
   person: david
@@ -26,5 +31,14 @@ relations:
   reason: '2Sa 23:38: uno de los treinta guerreros de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下23:38：他是大卫三十名勇士之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 迦勒
+  reason: 《洞悉圣经》“迦勒”第1条和“益帖人”；撒下23:38。
+  summary: 犹大支派的益帖人，是大卫三十名勇士之一。
+  checked_on: '2026-11-27'
+  status: pending

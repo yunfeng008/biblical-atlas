@@ -3,7 +3,11 @@ id: festo
 name: Festo
 names:
 - name: Festo
+  zh:
+    name: '非斯都'
 - name: Porcio Festo
+  zh:
+    name: '波求·非斯都'
 date:
   from: 58
   to: 58
@@ -12,6 +16,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 58 e.c. (llega como gobernador)
+  zh:
+    text: '约公元58年（到任总督）'
 summary: Porcio Festo, gobernador de Judea tras Félix, probablemente desde 58. Juzgó de nuevo a Pablo, que apeló
   a César, y presentó el caso al rey Agripa.
 reason: Perspicacia «Festo» (párr. 1 y 2) y el recuadro del cap. 25 de «Testimonio completo»; Hch 25 y 26.
@@ -25,9 +31,15 @@ links:
 - title: 'Perspicacia: «Festo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Festo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“非斯都”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%9E%E6%96%AF%E9%83%BD/'
 - title: Hechos 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/25/
   type: bible
+  zh:
+    title: '使徒行传 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/25/'
 perspicacia: '1200001512'
 checked_on: '2026-09-29'
 status: verified
@@ -42,6 +54,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 58 e.c.
+    zh:
+      text: '约公元58年'
   inferred: false
   sources:
   - it-festo
@@ -50,6 +64,8 @@ relations:
   checked_on: '2026-09-29'
   office: governor
   status: verified
+  zh:
+    reason: '徒24:27：腓力斯的继任者是波求·非斯都。'
 - type: lived_in
   place: cesarea
   date:
@@ -60,6 +76,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 58 e.c.
+    zh:
+      text: '约公元58年'
   inferred: false
   sources:
   - it-festo
@@ -67,6 +85,8 @@ relations:
   reason: Llega a Cesarea y juzga allí a Pablo (Hch 25:1, 6).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他来到该撒利亚，在那里审理保罗（徒25:1、6）。'
 - type: holds_office
   place: judea
   office: governor
@@ -79,3 +99,11 @@ relations:
     gobernador de Judea.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他接替腓力斯（徒24:27），到省里就职（徒25:1）。《洞悉圣经》“非斯都”称他为犹太总督。'
+zh:
+  name: '非斯都'
+  summary: '波求·非斯都，接替腓力斯任犹太总督，可能从58年起。他重新审理保罗，保罗向凯撒上诉，他又把案件呈给亚基帕王。'
+  reason: '《洞悉圣经》“非斯都”（第1、2段）和《作彻底的见证》第25章专框；徒25和26章。'
+  checked_on: '2026-11-25'
+  status: pending

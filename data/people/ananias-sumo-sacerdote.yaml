@@ -3,6 +3,8 @@ id: ananias-sumo-sacerdote
 name: Ananías, sumo sacerdote
 names:
 - name: Ananías
+  zh:
+    name: '亚拿尼亚'
 date:
   from: 48
   to: 58
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 48-58 e.c. (sumo sacerdote)
+  zh:
+    text: '约公元48–58年（任大祭司）'
 disambiguation: El sumo sacerdote de Hch 23 y 24. No es el discípulo de Damasco ni el marido de Safira.
 distinct_from:
 - ananias-de-damasco
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Ananías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Anan%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚拿尼亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%BF%E5%B0%BC%E4%BA%9A/'
 - title: Hechos 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/23/
   type: bible
+  zh:
+    title: '使徒行传 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/23/'
 perspicacia: 1200000267#3
 checked_on: '2026-09-29'
 status: verified
@@ -42,3 +52,12 @@ relations:
   reason: Preside el Sanedrín en Jerusalén (Hch 23:2).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他在耶路撒冷主持公会（徒23:2）。'
+zh:
+  name: '亚拿尼亚'
+  disambiguation: '徒23和24章的大祭司。他不是大马士革的门徒，也不是撒非喇的丈夫。'
+  summary: '约公元48到约58年的犹太大祭司，尼比丢的儿子。他下令在公会面前打保罗，又下到该撒利亚，在腓力斯面前控告保罗。'
+  reason: '《洞悉圣经》“亚拿尼亚”第3条；徒23:2-5和24:1。'
+  checked_on: '2026-11-25'
+  status: pending

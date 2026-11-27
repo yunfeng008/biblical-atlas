@@ -3,6 +3,8 @@ id: maaseya-descendiente-de-pasjur
 name: Maaseya
 names:
 - name: Maaseya
+  zh:
+    name: 玛西雅
 perspicacia: 1200002811#11
 summary: Sacerdote de los hijos de Pasjur. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Maaseya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maaseya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%A5%BF%E9%9B%85/
 relations:
 - type: kin
   person: pasjur-familia-sacerdotal
@@ -26,6 +31,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:22把他列在巴施户的子孙当中；《洞悉圣经》“玛西雅”第11条。这里的“儿子”指后代，《洞悉圣经》“哈琳”第1条也是这样说的。
 - type: holds_office
   office: priest
   sources:
@@ -35,6 +42,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:18-22：他列在祭司的儿子们当中；《洞悉圣经》称他为祭司。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El sacerdote de los hijos de Pasjur de Esd 10:22; no los demás Maaseya que registra Perspicacia.
@@ -58,3 +67,11 @@ distinct_from:
 - maaseya-hijo-de-itiel
 - maaseya-sacerdote-de-la-inauguracion
 - maaseya-trompetista-de-la-inauguracion
+
+zh:
+  name: 玛西雅
+  disambiguation: 拉10:22巴施户子孙中的祭司玛西雅；不是《洞悉圣经》记载的其他玛西雅。
+  summary: 巴施户子孙中的祭司。他娶了外邦女子，以斯拉纠正这些婚姻的时候（公元前468–467年），他把她们和孩子都打发走了。
+  reason: 《洞悉圣经》“玛西雅”第11条；拉10:22、44。
+  checked_on: '2026-11-27'
+  status: pending

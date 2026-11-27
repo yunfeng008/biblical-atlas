@@ -3,6 +3,8 @@ id: bealot-junto-a-aser
 name: Bealot
 names:
 - name: Bealot
+  zh:
+    name: '比亚绿'
 type: region
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
   reason: 1Re 4:16 lo pone con Aser en el distrito de Baaná; Perspicacia lo llama distrito próximo a Aser.
   note: 'Centro calculado por nosotros: el de la zona de Aser en su ficha. El radio de 40 km también es nuestro.'
   coord_source: calculation
+  zh:
+    name: '亚设境内附近'
+    reason: '王上4:16把它与亚设一起放在巴拿的辖区；《洞悉圣经》称之为靠近亚设的地区。'
+    note: '我们计算的中心：亚设区域条目中的中心。40公里半径也是我们设定的。'
 summary: Distrito vecino de Aser que administraba Baaná hijo de Husái, comisario de Salomón. No se sabe dónde estaba.
 reason: Perspicacia «Bealot», núm. 2; 1Re 4:16.
 sources:
@@ -35,5 +41,15 @@ links:
 - title: 'Perspicacia: «Bealot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bealot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比亚绿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E4%BA%9A%E5%BD%95/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '比亚绿'
+  summary: '亚设附近的一个地区，由所罗门的官员户筛的儿子巴拿管理。地点不明。'
+  reason: '《洞悉圣经》“比亚绿”，第2条；王上4:16。'
+  coord_note: '没有地点：OpenBible的地点落在南地，即犹大的比亚绿。区域按亚设附近计算。'
+  checked_on: '2026-11-25'
+  status: pending

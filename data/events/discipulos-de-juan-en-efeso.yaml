@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: invierno de 52-53 e.c.
+  zh:
+    text: '公元52–53年冬天'
 narrative_order:
   series: hechos
   order: 1901
@@ -29,5 +31,15 @@ history:
 - date: '2026-09-29'
   change: 'Era narrativa, pero el estudio 3 (párr. 26), que ya citaba, da el invierno de 52-53: es anclada.'
   source: si-3
+  zh:
+    change: '原来是叙事时间，但研究3（第26段）本来就引用了52-53年冬天：这是锚定年份的事件。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '十二位门徒奉耶稣的名受洗'
+  summary: '在以弗所，保罗遇到约十二个人，他们只知道约翰的洗礼。他们奉耶稣的名受了洗，领受了圣灵。'
+  reason: '徒19:1-7；研究3（第26段）把他到达以弗所的时间定在52-53年冬天。'
+  search: '约翰的洗礼 以弗所'
+  checked_on: '2026-11-25'
+  status: pending

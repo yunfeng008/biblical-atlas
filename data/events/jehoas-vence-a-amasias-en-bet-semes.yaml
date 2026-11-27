@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 858 y c. 844 a.e.c. (tiempo narrativo: tras la victoria sobre Edom y antes de la muerte de Jehoás)'
+  zh:
+    text: 公元前858–约公元前844年（叙事时间：战胜以东之后，在约阿施去世之前）
 narrative_order:
   series: 2-reyes
   order: 14008
@@ -39,8 +41,21 @@ links:
 - title: 2 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/14/
   type: bible
+  zh:
+    title: 列王纪下 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/14/
 - title: 'Perspicacia: «Amasías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amas%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E8%B0%A2/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 以色列王约阿施在伯示麦打败亚玛谢
+  summary: 亚玛谢因战胜以东而信心大增，向以色列王约阿施挑战，约阿施用荆棘和香柏树的比喻回答他。两军在伯示麦交战：犹大人逃跑，亚玛谢被俘。
+  reason: 王下14:8-13；《洞悉圣经》“亚玛谢”第2条、“约阿施”第2条和“伯示麦”第1条。约阿施死于约公元前844年（附表A6-A），亚玛谢从公元前858年开始作王。
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   text: Pascua de 30 e.c.
   detail:
     month: nisan
+  zh:
+    text: '公元30年逾越节'
 narrative_order:
   series: a7
   order: 15
@@ -34,5 +36,14 @@ history:
   change: 'Se añade el monte Moria, donde estaba el templo, detrás de Jerusalén: la expulsión pasa en el templo y Jn 2:23-25
     recorre la ciudad durante la fiesta.'
   source: juan-2
+  zh:
+    change: '加上摩利亚山，圣殿就在那里，排在耶路撒冷后面：赶出商人的事发生在圣殿里，约2:23-25讲他在节期期间走遍全城。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶稣把商人赶出圣殿'
+  summary: '在30年的逾越节，也就是他传道的第一个逾越节，耶稣推翻兑换银钱之人的桌子，把商人赶出圣殿。他说到三天内要重建“这殿”，是指自己的身体。'
+  reason: '附录A7-B第5行：30年逾越节，耶路撒冷。约2:13的学习注释解释为什么是30年春天的逾越节；2:14的学习注释把场景定在圣殿的外邦人院。'
+  checked_on: '2026-11-25'
+  status: pending

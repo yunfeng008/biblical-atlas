@@ -3,6 +3,8 @@ id: raquel
 name: Raquel
 names:
 - name: Raquel
+  zh:
+    name: '拉结'
 date:
   from: -1780
   to: -1750
@@ -11,6 +13,8 @@ date:
   type: narrative
   chronology: tnm
   text: 1781-1751 a.e.c. (de su encuentro con Jacob a su muerte, al nacer Benjamín)
+  zh:
+    text: '公元前1781-1751年（从与雅各相遇至生便雅悯时去世）'
 summary: Hija menor de Labán, prima de Jacob y su esposa preferida. Tras años estéril tuvo a José. Murió al dar a luz a Benjamín,
   camino de Belén; en días de Samuel su tumba seguía conocida, en Zelzá (Benjamín).
 reason: 'Perspicacia «Raquel», párr. 2, 3, 5 y 10; Gé 29:9-30, 30:22-24, 35:16-20; 1Sa 10:2, su tumba. Años: Jacob llega a
@@ -31,9 +35,15 @@ links:
 - title: 'Perspicacia: «Raquel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Raquel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉结”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E7%BB%93/'
 - title: Génesis 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/29/
   type: bible
+  zh:
+    title: '创世记 29（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/29/'
 not_claimed:
 - 'Dónde está exactamente su sepulcro: Perspicacia dice que hoy no se puede precisar.'
 relations:
@@ -47,6 +57,8 @@ relations:
   reason: 'Perspicacia «Raquel», párr. 2: hermana menor de Lea (Gé 29:16).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“拉结”第2段：利亚的妹妹（创29:16）。'
 - type: kin
   person: laban
   word: father
@@ -58,6 +70,8 @@ relations:
   reason: 'Gé 29:6, 10, 16: Raquel es la hija menor de Labán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创29:6、10、16：拉结是拉班的幼女。'
 - type: died_in
   place: canaan
   inferred: false
@@ -67,18 +81,34 @@ relations:
   reason: 'Gé 48:7: murió junto a Jacob en la tierra de Canaán, camino de Efrat, cuando volvían de Padán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创48:7：她从巴旦回来时，在迦南地往以法他的路上死在雅各身边。'
 perspicacia: '1200003621'
 history:
 - date: '2026-09-29'
   change: 'La fecha acababa en la vuelta a Canaán (1761), pero Raquel vive aún en Gé 33 y 35. Ahora llega a su muerte, antes
     de 1751: Benjamín tenía de 40 a 50 años en 1711 (Perspicacia «Benjamín»).'
   source: genesis-35
+  zh:
+    change: '日期原来止于回迦南（1761年），但拉结在创世记33章和35章还活着。现在延至她去世，在1751年之前：公元前1711年便雅悯40至50岁（《洞悉圣经》“便雅悯”）。'
 - date: '2026-09-29'
   change: Se añade que su tumba seguía conocida en tiempos de Samuel, en Zelzá, en territorio de Benjamín (1Sa 10:2; Perspicacia
     «Raquel», párr. 10).
   source: 1-samuel-10
+  zh:
+    change: '补充她的坟墓在撒母耳的日子仍为人所知，在便雅悯地的谢撒（撒上10:2；《洞悉圣经》“拉结”第10段）。'
 - date: '2026-09-29'
   change: La razón cita 1Sa 10:2 y el párrafo de Perspicacia sobre su tumba.
   source: 1-samuel-10
+  zh:
+    change: '理由引用撒上10:2和《洞悉圣经》论她坟墓的那一段。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '拉结'
+  summary: '拉班的幼女，雅各的表妹，也是他宠爱的妻子。多年不育后生了约瑟。她在往伯利恒的路上生便雅悯时死去；到撒母耳的日子，她的坟墓仍为人所知，在便雅悯地的谢撒。'
+  reason: '《洞悉圣经》“拉结”第2、3、5、10段；创29:9-30，30:22-24，35:16-20；撒上10:2，她的坟墓。年份：雅各于公元前1781年到哈兰认识她，公元前1761年回迦南（研读3）。'
+  not_claimed:
+  - '她坟墓的确切位置：《洞悉圣经》说今天无法确定。'
+  checked_on: '2026-11-27'
+  status: pending

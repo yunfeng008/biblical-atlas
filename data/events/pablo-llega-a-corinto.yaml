@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: otoño de 50 e.c.
+  zh:
+    text: '公元50年秋天'
 narrative_order:
   series: hechos
   order: 1801
@@ -36,3 +38,11 @@ sources:
 search: Pablo Áquila Priscila Corinto
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗到哥林多，与亚居拉和百基拉一起做工'
+  summary: '保罗在哥林多遇见从罗马被驱逐出来的犹太人亚居拉和百基拉，就住在他们家里，以织帐篷为业。每逢安息日，他在会堂里讲话。'
+  reason: '研究3（第24、25段）把到达定在50年秋天；《洞悉圣经》“亚居拉”讲述了这次相遇。'
+  search: '保罗 亚居拉 百基拉 哥林多'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+  zh:
+    text: '公元前1107年至公元前1078年之间（叙事时间：大卫逃避扫罗，扫罗死于1078年）'
 narrative_order:
   series: 1-samuel
   order: 23014
@@ -35,5 +37,15 @@ links:
 - title: 1 Samuel 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/23/
   type: bible
+  zh:
+    title: '撒母耳记上 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/23/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约拿单在何烈鼓励大卫'
+  summary: '大卫藏在西弗旷野，扫罗不停地追捕他。约拿单在何烈去见他，鼓励他，告诉他将来要作王，两人重申所立的约。'
+  reason: '撒上23:14-18；《洞悉圣经》“何烈”和“约拿单”第2条：这是他们最后一次见面。公元前1107年（大卫出生，研究3）至公元前1078年（扫罗去世，《洞悉圣经》“约拿单”第2条）之间。'
+  checked_on: '2026-11-25'
+  status: pending

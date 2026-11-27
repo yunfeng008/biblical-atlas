@@ -49,5 +49,14 @@ history:
 - date: '2026-09-29'
   change: 'Se añade presentes: sin ellos el sitio ponía a Jesús en Tiberíades, y estaba en Judea camino de Galilea.'
   source: lucas-3
+  zh:
+    change: '加上在场者：没有他们，地点会把耶稣放在提比哩亚，而他当时在犹太，正往加利利去。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约翰被囚；耶稣动身去加利利'
+  summary: '希律·安提帕把约翰关进监狱，因为约翰责备他娶了同父异母兄弟的妻子希罗底。耶稣知道后离开犹太，往加利利去。'
+  reason: '附录A7-B第8行：提比哩亚和犹太。《耶稣》一书（第18、19章）把它放在30年逾越节后在犹太逗留约八个月的末尾。'
+  checked_on: '2026-11-25'
+  status: pending

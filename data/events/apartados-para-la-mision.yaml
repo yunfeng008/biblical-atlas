@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: primavera de 47 e.c.
+  zh:
+    text: '公元47年春天'
 narrative_order:
   series: hechos
   order: 1301
@@ -34,3 +36,11 @@ sources:
 search: Bernabé y Saulo apartados
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '圣灵在安提阿把巴拿巴和扫罗分别出来'
+  summary: '安提阿的先知和教师正在服侍耶和华、禁食，圣灵吩咐把巴拿巴和扫罗分别出来。他们按手在二人身上，打发他们出去。'
+  reason: '徒13:1-3列出了先知和教师的名字；研究3（第21段）把他们出发的时间定在47年春天。'
+  search: '巴拿巴和扫罗 分别出来'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: quemuel-hijo-de-nacor
 name: Quemuel
 names:
 - name: Quemuel
+  zh:
+    name: '基母利'
 disambiguation: El hijo de Nacor; no Quemuel de Efraín ni el levita padre de Hasabías.
 perspicacia: 1200002587#1
 summary: Hijo de Nacor y Milcá, sobrino de Abrahán y padre de Aram.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Quemuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quemuel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基母利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%A9%86%E7%90%86/'
 - title: Génesis 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/22/
   type: bible
+  zh:
+    title: '创世记 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/22/'
 relations:
 - type: kin
   person: nacor-hijo-de-tare
@@ -28,6 +36,8 @@ relations:
   reason: 'Gé 22:20-23: hijo de Nacor, el hermano de Abrahán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创22:20-23：亚伯拉罕的兄弟拿鹤的儿子。'
 - type: kin
   person: milca-hija-de-haran
   word: mother
@@ -38,8 +48,17 @@ relations:
   reason: 'Gé 22:20-23: uno de los ocho hijos que Milcá dio a Nacor.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创22:20-23：密迦给拿鹤所生的八个儿子之一。'
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - quemuel-hijo-de-siftan
 - quemuel-padre-de-hasabias
+zh:
+  name: '基母利'
+  disambiguation: '拿鹤的儿子；不是以法莲的基母利，也不是利未人哈沙比雅的父亲。'
+  summary: '拿鹤和密迦的儿子，亚伯拉罕的侄子，亚兰的父亲。'
+  reason: '《洞悉圣经》“基母利”第1条；创22:20、21。'
+  checked_on: '2026-11-27'
+  status: pending

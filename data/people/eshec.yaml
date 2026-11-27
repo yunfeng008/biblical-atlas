@@ -3,8 +3,13 @@ id: eshec
 name: Éshec
 names:
 - name: Éshec
+  zh:
+    name: 以设
 - name: Ésheq
   note: Grafía de Perspicacia.
+  zh:
+    name: 以设
+    note: 《洞悉圣经》的拼法。
 perspicacia: '1200001424'
 summary: Benjamita descendiente del rey Saúl, hermano de Azel. Tuvo tres hijos; los de Ulam, el mayor, fueron arqueros valientes.
 reason: Perspicacia «Ésheq»; 1Cr 8:1, 33, 39, 40.
@@ -15,5 +20,15 @@ links:
 - title: 'Perspicacia: «Ésheq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89sheq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以设”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%AE%BE/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以设
+  reason: 《洞悉圣经》“以设”；代上8:1、33、39、40。
+  summary: 扫罗王后代的便雅悯人，亚色的兄弟。他有三个儿子；长子乌兰的儿子们都是英勇的弓箭手。
+  checked_on: '2026-11-27'
+  status: pending

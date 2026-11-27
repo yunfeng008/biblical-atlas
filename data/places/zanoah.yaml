@@ -3,9 +3,14 @@ id: zanoah
 name: Zanóah
 names:
 - name: Zanóah
+  zh:
+    name: '撒挪亚'
 - name: Khirbet Zanuʽ (Horvat Zanoah)
   modern: true
   note: Sitio con el que Perspicacia identifica la Zanóah de la Sefelá, unos 5 km al sureste de Bet-Semes.
+  zh:
+    name: '扎努废墟（霍尔瓦特撒挪亚）'
+    note: '《洞悉圣经》认定示非拉的撒挪亚的遗址，在伯示麦东南约5公里。'
 type: city
 lat: 31.71944
 lon: 35.00129
@@ -24,5 +29,14 @@ links:
 - title: 'Perspicacia: «Zanóah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zan%C3%B3ah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒挪亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E6%8C%AA%E4%BA%9A/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '撒挪亚'
+  summary: '犹大示非拉的一座城，在扎努废墟（霍尔瓦特撒挪亚），在伯示麦东南约5公里。被掳归回后它重新有人居住，也许它的居民修了耶路撒冷的谷门。'
+  reason: '《洞悉圣经》“撒挪亚”第1条；书15:34；尼3:13；11:30。不是山区的撒挪亚。OpenBible：只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

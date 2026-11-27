@@ -3,6 +3,8 @@ id: hobab
 name: Hobab
 names:
 - name: Hobab
+  zh:
+    name: 何巴
 perspicacia: '1200002045'
 summary: Cuñado de Moisés, hijo de Reuel (Jetró), quenita. Conocía el desierto, y Moisés le pidió que fuera con Israel como
   guía. Primero se negó; parece que al final los acompañó, y los suyos se asentaron al sur de Arad.
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Hobab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hobab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E5%B7%B4/
 relations:
 - type: kin
   person: jetro
@@ -27,6 +32,8 @@ relations:
   reason: Nú 10:29 lo llama hijo de Reuel, y la nota del versículo dice que Reuel es Jetró.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民10:29称他为流珥的儿子，本节的注释说流珥就是叶忒罗。
 - type: kin
   person: moises
   word: brother_in_law
@@ -37,6 +44,8 @@ relations:
   reason: 'Perspicacia «Hobab»: era cuñado de Moisés, porque su padre Reuel era el suegro de Moisés (Nú 10:29).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“何巴”：他是摩西的内兄，因为他父亲流珥是摩西的岳父（民10:29）。
 - type: lived_in
   place: madian
   inferred: true
@@ -47,16 +56,31 @@ relations:
     madianitas por el lugar.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民10:29、30：他是米甸人流珥的儿子，说要回自己的地方、自己的族人那里。《洞悉圣经》“基尼人”认为他们因居住地而属米甸人。
 history:
 - date: '2026-09-29'
   change: Se añade que sus descendientes se asentaron en el desierto de Judá, al sur de Arad, como dice Perspicacia «Hobab»
     con Jue 1:16.
   source: jueces-1
+  zh:
+    change: 补充：他的后裔住在犹大旷野、亚拉得南边，如《洞悉圣经》“何巴”结合士1:16所说。
 - date: '2026-09-29'
   change: La razón cita Jue 1:16, de donde sale el asentamiento de los suyos al sur de Arad.
   source: jueces-1
+  zh:
+    change: 理由引用士1:16，他的后裔在亚拉得南边定居就是从那里得来的。
 checked_on: '2026-09-29'
 status: verified
 not_claimed:
 - 'Que Hobab fuera el suegro de Moisés, como lo llama Jue 4:11: Perspicacia «Hobab» lo explica como otro nombre del suegro
   o como el que representaba a su padre Reuel.'
+
+zh:
+  name: 何巴
+  not_claimed:
+  - 何巴是摩西的岳父，如士4:11所称：《洞悉圣经》“何巴”解释为岳父的另一个名字，或代表他父亲流珥的人。
+  reason: 《洞悉圣经》“何巴”和“基尼人”；民10:29-32；士1:16。
+  summary: 摩西的内兄，是流珥（叶忒罗）的儿子，基尼人。他熟悉旷野，摩西请他和以色列人同行作向导。他起初拒绝；看来最后还是陪他们去了，他的后裔定居在亚拉得南边。
+  checked_on: '2026-11-27'
+  status: pending

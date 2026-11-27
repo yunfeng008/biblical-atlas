@@ -3,8 +3,13 @@ id: jehoas-de-juda
 name: Jehoás
 names:
 - name: Jehoás
+  zh:
+    name: 约阿施
 - name: Joás
   note: Forma abreviada del texto masorético.
+  zh:
+    name: 约阿施
+    note: 马索拉文本的简称。
 disambiguation: Rey de Judá, hijo de Ocozías; su tocayo Jehoás, nieto de Jehú, reinó en Israel.
 distinct_from:
 - jehoas-de-israel
@@ -22,6 +27,8 @@ date:
   type: anchored
   chronology: tnm
   text: 898-858 a.e.c.
+  zh:
+    text: 公元前898–858年
 summary: Hijo menor de Ocozías, escondido seis años en el templo. Coronado a los siete, reparó la casa de Jehová; muerto Jehoiadá,
   siguió a los ídolos e hizo matar a Zacarías. Sus siervos lo asesinaron.
 reason: Perspicacia «Jehoás», núm. 1, párr. 1-7; 2Re 11:21-12:21 y 2Cr 24.
@@ -40,9 +47,15 @@ links:
 - title: 'Perspicacia: «Jehoás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeho%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约阿施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E9%98%BF%E6%96%BD/
 - title: 2 Reyes 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/12/
   type: bible
+  zh:
+    title: 列王纪下 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/12/
 relations:
 - type: kin
   person: ocozias-de-juda
@@ -57,6 +70,8 @@ relations:
   reason: Era hijo del rey Ocozías (2Re 11:2).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 他是亚哈谢王的儿子（王下11:2）。
 - type: succeeds
   person: atalia
   inferred: false
@@ -68,6 +83,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 他们膏立他作王，处死了亚他利雅（王下11:12-16）。
 - type: kin
   person: atalia
   word: grandmother
@@ -79,6 +96,8 @@ relations:
   reason: '2Re 11:1, 2: Atalía era la madre de Ocozías, su padre; Perspicacia «Jehoás», núm. 1, la llama su abuela.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下11:1、2：亚他利雅是他父亲亚哈谢的母亲；《洞悉圣经》“约阿施”第1条称她为他的祖母。
 - type: kin
   person: jehoseba
   word: aunt
@@ -91,6 +110,8 @@ relations:
   reason: '2Re 11:2: Jehoseba era hermana de Ocozías, su padre; Perspicacia «Jehoás», núm. 1, y «Jehoseba» la llaman su tía.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下11:2：耶示巴是他父亲亚哈谢的姐妹；《洞悉圣经》“约阿施”第1条和“约示巴”称她为他的姑母。
 - type: lived_in
   place: monte-moria
   inferred: false
@@ -106,10 +127,14 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 905-898 a.e.c.
+    zh:
+      text: 约公元前905–898年
   reason: '2Re 11:2, 3: lo tuvieron escondido seis años en la casa de Jehová mientras reinaba Atalía, de la usurpación hacia
     905 a la coronación en 898 (estudio 3).'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下11:2、3：亚他利雅作王期间，他们把他藏在耶和华的殿里六年，从约公元前905年篡位到公元前898年加冕（研究3）。
 - type: kin
   person: zibiah
   word: mother
@@ -121,6 +146,8 @@ relations:
   reason: 2Re 12:1 da a Zibíah de Beer-Seba como su madre.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下12:1说他的母亲是别是巴人西比亚。
 - type: tie
   person: jehoiada-sumo-sacerdote
   word: adviser
@@ -133,6 +160,8 @@ relations:
     consejero.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下12:2：耶何耶大教导他的时候，他行得正；《洞悉圣经》“约阿施”第1条说，耶何耶大像父亲和谋士一样服侍他。
 - type: kin
   person: jehoram-de-juda
   word: grandfather
@@ -142,6 +171,8 @@ relations:
   reason: '2Re 12:18 lo cuenta entre sus antepasados: Jehoram fue padre de Ocozías, el padre de Jehoás.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下12:18把他列在先祖当中：约兰是亚哈谢的父亲，也就是约阿施的祖父。
 - type: kin
   person: jehosafat
   word: great_grandfather
@@ -151,6 +182,8 @@ relations:
   reason: '2Re 12:18 lo cuenta entre sus antepasados: Jehosafat fue padre de Jehoram, abuelo de Jehoás.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下12:18把他列在先祖当中：约沙法是约兰的父亲，约阿施的曾祖父。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -160,6 +193,8 @@ relations:
   reason: '2Re 12:1: reinó cuarenta años en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下12:1：他在耶路撒冷作王四十年。
 - type: died_in
   place: jerusalen
   inferred: true
@@ -172,6 +207,8 @@ relations:
     los dos en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下12:20：他们在去西拉路边的米罗宫杀了他；《洞悉圣经》“米罗”和“西拉”把这两处都定在耶路撒冷。
 - type: kin
   person: jehoadin
   word: wife
@@ -185,6 +222,8 @@ relations:
   reason: 2Re 14:1, 2 da a Jehoadín como madre de Amasías, hijo de Jehoás; Perspicacia «Jehoadín» la llama esposa de Jehoás.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下14:1、2说约耶但作亚玛谢的母亲，亚玛谢是约阿施的儿子；《洞悉圣经》“约耶但”称她为约阿施的妻子。
 - type: kin
   person: zacarias-hijo-de-jehoiada
   word: cousin
@@ -195,6 +234,16 @@ relations:
   reason: Perspicacia «Zacarías», núm. 12, llama a Zacarías primo de Jehoás, el rey que lo mandó apedrear (2Cr 24:20-22).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒迦利亚”第12条称撒迦利亚为约阿施的堂兄弟，就是那位派人用石头打死撒迦利亚的王（代下24:20-22）。
 perspicacia: 1200002373#1
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 约阿施
+  disambiguation: 犹大王，亚哈谢的儿子；他的同名者约阿施是耶户的孙子，在以色列作王。
+  summary: 亚哈谢最小的儿子，在圣殿里藏了六年。七岁登基，修缮耶和华的殿；耶何耶大死后，他随从偶像，叫人杀了撒迦利亚。他的臣仆把他刺杀了。
+  reason: 《洞悉圣经》“约阿施”第1条，第1至7段；王下11:21-12:21和代下24章。
+  checked_on: '2026-11-27'
+  status: pending

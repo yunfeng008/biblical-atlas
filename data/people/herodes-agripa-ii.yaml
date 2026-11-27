@@ -3,8 +3,13 @@ id: herodes-agripa-ii
 name: Herodes Agripa II
 names:
 - name: Herodes Agripa II
+  zh:
+    name: '希律·亚基帕二世'
 - name: Agripa
   note: Así lo llama Hechos 25 y 26.
+  zh:
+    name: '亚基帕'
+    note: '使徒行传25、26章这样称呼他。'
 date:
   from: 58
   to: 58
@@ -13,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 58 e.c. (audiencia de Pablo)
+  zh:
+    text: '约公元58年（保罗受审）'
 disambiguation: El Agripa de Hechos 25 y 26. Su padre, Herodes Agripa I, es el que mató a Santiago (Hch 12).
 distinct_from:
 - herodes-agripa-i
@@ -31,9 +38,15 @@ links:
 - title: 'Perspicacia: «Herodes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Herodes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希律”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%BE%8B/'
 - title: Hechos 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/25/
   type: bible
+  zh:
+    title: '使徒行传 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/25/'
 perspicacia: 1200002000#4
 checked_on: '2026-09-29'
 status: verified
@@ -49,6 +62,8 @@ relations:
     no dice de quién era hijo.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“希律”第4条和徒25:13的注释说他是希律·亚基帕一世和居普罗斯的儿子。圣经没有说他是谁的儿子。'
 - type: kin
   person: herodes-el-grande
   word: great_grandfather
@@ -59,6 +74,8 @@ relations:
   reason: Perspicacia y la nota de Hch 25:13 lo llaman bisnieto de Herodes el Grande.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '《洞悉圣经》和徒25:13的注释称他为大希律的曾孙。'
 - type: kin
   person: berenice
   word: sister
@@ -70,6 +87,8 @@ relations:
   reason: Hermana suya; llegan juntos a Cesarea a saludar a Festo (Hch 25:13).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他的妹妹；他们一起来到该撒利亚问候非斯都（徒25:13）。'
 - type: kin
   person: drusila
   word: sister
@@ -80,6 +99,8 @@ relations:
   reason: Otra hermana; por ella Félix era su cuñado (Hch 24:24).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '另一个妹妹；腓力斯因她成了他的妹夫（徒24:24）。'
 - type: lived_in
   place: roma
   inferred: false
@@ -88,3 +109,12 @@ relations:
   reason: Creció en la corte imperial de Roma y regresó allí con Berenice después del año 70.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他在罗马皇宫里长大，70年之后和百妮基一起回到那里。'
+zh:
+  name: '希律·亚基帕二世'
+  disambiguation: '使徒行传25、26章的亚基帕。他的父亲希律·亚基帕一世是杀死雅各的那一位（徒12章）。'
+  summary: '希律·亚基帕一世的儿子，希律王朝最后一位君王。约在58年，他和妹妹百妮基在该撒利亚听了保罗的申辩，认为他无罪。'
+  reason: '《洞悉圣经》“希律”第4部分（第1段和“保罗在他面前申辩”一节）；徒25:13–26:32。'
+  checked_on: '2026-11-25'
+  status: pending

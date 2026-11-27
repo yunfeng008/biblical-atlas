@@ -3,6 +3,8 @@ id: idbas
 name: Idbás
 names:
 - name: Idbás
+  zh:
+    name: 伊得巴施
 perspicacia: '1200002134'
 summary: Hombre de Judá que debió de ser hijo del fundador de Etam.
 reason: Perspicacia «Idbás»; 1Cr 4:3.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Idbás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Idb%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊得巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%BE%97%E5%B7%B4/
 relations:
 - type: kin
   person: hur-hijo-de-caleb
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 4:3, 4: los hijos del padre de Etam van entre «los hijos de Hur»; Perspicacia «Hur», núm. 1, cita 1Cr 4:1-4.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:3、4：以坦的父亲的儿子们列在“户珥的儿子”之中；《洞悉圣经》“户珥”第1条引用代上4:1-4。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 伊得巴施
+  reason: 《洞悉圣经》“伊得巴施”；代上4:3。
+  summary: 犹大人，很可能是以坦创建者的儿子。
+  checked_on: '2026-11-27'
+  status: pending

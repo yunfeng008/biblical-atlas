@@ -3,6 +3,8 @@ id: heman-hijo-de-joel
 name: Hemán
 names:
 - name: Hemán
+  zh:
+    name: 希幔
 perspicacia: 1200001982#2
 disambiguation: Hemán hijo de Joel (1Cr 6:33); no es ninguno de los otros Hemán que numera Perspicacia «Hemán».
 distinct_from:
@@ -22,6 +24,9 @@ links:
 - title: 'Perspicacia: «Hemán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hem%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希曼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E6%9B%BC/
 relations:
 - type: kin
   person: joel-hijo-de-samuel
@@ -34,6 +39,8 @@ relations:
   reason: '1Cr 6:33: Hemán, «hijo de Joel, hijo de Samuel».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:33：希幔是“约珥的儿子，撒母耳的儿子”。
 - type: tie
   person: david
   word: master
@@ -45,6 +52,8 @@ relations:
     del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:6：三位歌唱者首领中有希幔，他们都听命于王；25:5称希幔为王的先见。
 - type: holds_office
   office: visionary
   inferred: false
@@ -55,5 +64,15 @@ relations:
     ese título.'
   checked_on: '2026-10-15'
   status: verified
+  zh:
+    reason: 代上25:5称他为王的先见；《洞悉圣经》“先见”把他列为第一个有这个称号的人。
 checked_on: '2026-10-15'
 status: verified
+
+zh:
+  disambiguation: 约珥的儿子希幔（代上6:33）；不是《洞悉圣经》“希幔”编号的其他希幔。
+  name: 希幔
+  reason: 《洞悉圣经》“希幔”第2条；代上6:33；15:17、19；16:41、42；25:4、5。
+  summary: 哥辖的利未歌唱者，是先知撒母耳的孙子。约柜上行时，他敲击铜钹，后来和耶杜顿一起在基遍的帐幕事奉。他有十四个儿子和三个女儿。
+  checked_on: '2026-11-27'
+  status: pending

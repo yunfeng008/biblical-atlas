@@ -3,6 +3,8 @@ id: dan-jaan
 name: Dan-Jaán
 names:
 - name: Dan-Jaán
+  zh:
+    name: 但雅安
 type: city
 lat: null
 lon: null
@@ -24,6 +26,10 @@ candidates:
   reason: Perspicacia «Dan-jaán» ve posible que el nombre aluda a Dan o a un barrio cercano a esa ciudad.
   coord_source: calculation
   note: 'Centro: punto de Dan (Tel Dan) en OpenBible. Radio nuestro.'
+  zh:
+    name: 但或但的郊区
+    reason: 《洞悉圣经》“但雅安”认为，这个名字可能指但，或但城附近的一个区。
+    note: 中心：OpenBible 的但（特尔但）点。半径是我们定的。
 summary: Lugar del extremo norte por donde pasaron los hombres de Joab con el censo antes de girar hacia Sidón. Quizá era
   Dan o un barrio a sus afueras.
 reason: Perspicacia «Dan-jaán»; 2Sa 24:6. OpenBible no tiene ficha propia para él.
@@ -35,5 +41,15 @@ links:
 - title: 'Perspicacia: «Dan-jaán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dan-ja%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“但雅安”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%86%E9%9B%85%E5%AE%89/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 但雅安
+  summary: 最北边的地方，约押手下的人在人口调查时经过那里，然后转向西顿。它可能是但，或但城外的一个区。
+  reason: 《洞悉圣经》“但雅安”；撒下24:6。OpenBible 没有它自己的条目。
+  checked_on: '2026-11-25'
+  status: pending

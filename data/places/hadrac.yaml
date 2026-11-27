@@ -3,8 +3,13 @@ id: hadrac
 name: Hadrac
 names:
 - name: Hadrac
+  zh:
+    name: '哈得拉'
 - name: Hatarikka
   note: Nombre de las inscripciones asirias; Perspicacia recoge que se cree que es Hadrac.
+  zh:
+    name: '哈塔里卡'
+    note: '亚述铭文里的名字；《洞悉圣经》提到有人认为它就是哈得拉。'
 type: region
 lat: 35.905
 lon: 36.798611
@@ -26,8 +31,23 @@ links:
 - title: 'Perspicacia: «Hadrac»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hadrac/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈得拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%BE%97%E6%8B%89/'
 - title: Zacarías 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Zacar%C3%ADas/9/
   type: bible
+  zh:
+    title: '撒迦利亚书 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/9/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈得拉'
+  summary: '叙利亚的一片领土，撒迦利亚预告要受审判，和大马士革、哈马并列。它可能是一个城邦，统治着邻近的地方；提革拉·毗列色三世把它算在哈马的辖区里。'
+  reason: '《洞悉圣经》“哈得拉”第1、2段；亚9:1。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: 'OpenBible 在阿菲斯废丘的点，在阿勒颇西南：按《洞悉圣经》，那是被认为是哈塔里卡的土丘，但没有下定论。'
+  not_claimed:
+  - '哈得拉肯定就是阿菲斯废丘：《洞悉圣经》只说有人这样认为。'
+  checked_on: '2026-11-25'
+  status: pending

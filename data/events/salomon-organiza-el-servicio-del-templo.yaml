@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1026 y 998 a.e.c. (tiempo narrativo: tras la inauguración del templo y en vida de Salomón)'
+  zh:
+    text: 公元前1026–998年之间（叙事时间：圣殿落成之后，所罗门在世时）
 narrative_order:
   series: 2-cronicas
   order: 8012
@@ -30,5 +32,15 @@ links:
 - title: 'Perspicacia: «Salomón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salom%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“所罗门”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%80%E7%BD%97%E9%97%A8/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 所罗门安排圣殿的事奉
+  summary: 所罗门按摩西律法，在祭坛上献每日、每安息日、每月朔和一年三次节期的祭物，并按大卫的安排，让祭司、利未人和守门人按班次值班。
+  reason: 代下8:12-16。《洞悉圣经》“所罗门”：落成典礼上，即公元前1026年，全体祭司都参与供职，不按班次（代下5:11），所以这些班次是在那之后实行的。所罗门在位至998年。
+  checked_on: '2026-11-25'
+  status: pending

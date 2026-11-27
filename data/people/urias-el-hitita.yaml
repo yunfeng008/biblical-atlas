@@ -3,6 +3,8 @@ id: urias-el-hitita
 name: Urías
 names:
 - name: Urías
+  zh:
+    name: 乌利亚
 perspicacia: 1200004521#1
 disambiguation: Urías el hitita, primer esposo de Bat-Seba; no el sacerdote de tiempos de Isaías ni el que estuvo junto a
   Esdras.
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Urías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ur%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E5%88%A9%E4%BA%9A/
 relations:
 - type: kin
   person: bat-seba
@@ -31,6 +36,8 @@ relations:
   reason: 2Sa 11:3 la presenta como esposa de Urías, y Mt 1:6 la nombra por él.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下11:3说她是乌利亚的妻子，太1:6按他的名字提到她。
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -40,6 +47,8 @@ relations:
   reason: 'Perspicacia «Urías» (núm. 1): vivía en Jerusalén, cerca del palacio.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“乌利亚”（第1条）：他住在耶路撒冷，靠近王宫。
 - type: died_in
   place: raba
   inferred: false
@@ -50,6 +59,8 @@ relations:
   reason: '2Sa 11:16, 17: muere en el combate contra los hombres que salen de Rabá, junto a la muralla.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下11:16、17：他在和从拉巴出来的人交战时死在城墙边。
 - type: tie
   person: david
   word: master
@@ -61,12 +72,24 @@ relations:
   reason: '2Sa 11:9, 21, 24: duerme con los siervos de su señor, y Joab y el mensajero lo llaman siervo del rey.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下11:9、21、24：他和王的仆人们睡在王宫门口，约押和报信的人称他为王的仆人。
 history:
 - date: '2026-09-29'
   change: La razón cita 2Sa 11:3, que da a Bat-Seba como esposa de Urías.
   source: 2-samuel-11
+  zh:
+    change: 缘由引用了撒下11:3，那里说拔示巴是乌利亚的妻子。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - uriya-sacerdote-de-acaz
 - urias-junto-a-esdras
+
+zh:
+  disambiguation: 赫人乌利亚，拔示巴的第一任丈夫，不是以赛亚时代的祭司，也不是站在以斯拉旁边的乌利亚。
+  name: 乌利亚
+  reason: 《洞悉圣经》“乌利亚”第1条；太1:6及脚注。
+  summary: 赫人，大卫军队中的外邦战士，拔示巴的丈夫。他在外作战时，大卫和他的妻子同寝，后来安排他在战场上战死。
+  checked_on: '2026-11-27'
+  status: pending

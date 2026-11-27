@@ -3,8 +3,13 @@ id: valle-de-acor
 name: Valle de Acor
 names:
 - name: Valle de Acor
+  zh:
+    name: '亚割谷'
 - name: Llanura baja de Acor
   note: Otra lectura que da la nota de Os 2:15.
+  zh:
+    name: '亚割平原'
+    note: '何2:15注释给的另一种读法。'
 type: valley
 lat: 31.71667
 lon: 35.38333
@@ -28,19 +33,39 @@ links:
 - title: 'Perspicacia: «Acor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚割”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%89%B2/'
 - title: Oseas 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/2/
   type: bible
+  zh:
+    title: '何西阿书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/2/'
 - title: Josué 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/7/
   type: bible
+  zh:
+    title: '约书亚记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/7/'
 history:
 - date: '2026-09-30'
   change: La razón repetía la cita de Perspicacia y la nota de OpenBible. Queda una sola vez, con Is 65:10, versículo que
     Perspicacia usa para ver el valle como una zona amplia.
   source: isaias-65
+  zh:
+    change: '理由原来重复引用《洞悉圣经》和 OpenBible 的注释。只留一次，带赛65:10，《洞悉圣经》用这节经文把山谷看作一片宽广的地区。'
 - date: '2026-09-30'
   change: Se añade la promesa de Is 65:10, que Perspicacia «Acor» pone junto a la de Oseas 2:15.
   source: isaias-65
+  zh:
+    change: '补充了赛65:10的应许，《洞悉圣经》“亚割”把它和何西阿2:15的应许放在一起。'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '亚割谷'
+  summary: '犹大东北边界的山谷，亚干在那里被石头打死；它的名字意思是“困难”。何西阿和以赛亚预言，对回来的百姓来说，它会成为希望之门、牛群安歇的地方。'
+  reason: '《洞悉圣经》“亚割”第1–3段；书7:24-26和7:26的注释；何2:15；赛65:10。OpenBible 的坐标：我们只取这个点。'
+  coord_note: 'OpenBible 在布盖亚的点，在死海西北附近，是《洞悉圣经》认为可能的地方。别人把它放在盖特干河谷，靠近耶利哥。'
+  checked_on: '2026-11-25'
+  status: pending

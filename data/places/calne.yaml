@@ -3,6 +3,8 @@ id: calne
 name: Calné
 names:
 - name: Calné
+  zh:
+    name: 迦勒尼
 type: city
 lat: null
 lon: null
@@ -23,6 +25,9 @@ candidates:
   reason: 'Perspicacia: la tradición talmúdica y otros factores la pusieron en Nippur, unos 85 km al sureste de Babilonia.'
   coord_source: openbible:aee80af
   coord_url: https://www.openbible.info/geo/ancient/aee80af/calneh-1
+  zh:
+    name: 尼普尔
+    reason: 《洞悉圣经》：塔木德传统和其他因素把它放在尼普尔，在巴比伦东南约85公里。
 - name: Hursagkalama, junto a Quis
   geometry:
     type: point
@@ -36,6 +41,9 @@ candidates:
   reason: Perspicacia recoge a quien la identifica con Hursagkalama, ciudad hermana de Quis.
   coord_source: openbible:aee80af
   coord_url: https://www.openbible.info/geo/ancient/aee80af/calneh-1
+  zh:
+    name: 胡尔萨格卡拉马，在基士旁边
+    reason: 《洞悉圣经》收录了把它定为胡尔萨格卡拉马的人的看法，它是基士的姊妹城。
 summary: Ciudad que fundó Nemrod en Sinar, así que debía de estar en el sur de Mesopotamia; no se sabe dónde. Para la mayoría
   es distinta de la Calné que nombra Amós.
 reason: Perspicacia «Calné», núm. 1 y 2; Gé 10:10. Kulunu, otra propuesta de Perspicacia cerca de Babilonia, no tiene punto.
@@ -47,8 +55,21 @@ links:
 - title: 'Perspicacia: «Calné»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Caln%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%B0%BC/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 迦勒尼
+  summary: 宁录在示拿建立的城市，所以它应该在美索不达米亚南部；不知道在哪里。对大多数人来说，它和阿摩司提到的迦勒尼不同。
+  reason: 《洞悉圣经》“迦尼”第1和第2条；创10:10。《洞悉圣经》提议的另一个地点库鲁努，在巴比伦附近，没有点。
+  checked_on: '2026-11-25'
+  status: pending

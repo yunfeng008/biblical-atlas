@@ -3,6 +3,8 @@ id: mizpe-de-moab
 name: Mizpé de Moab
 names:
 - name: Mizpé de Moab
+  zh:
+    name: 摩押的米斯巴
 type: city
 lat: null
 lon: null
@@ -24,6 +26,9 @@ candidates:
     de OpenBible.'
   coord_source: openbible:ac702f1
   coord_url: https://www.openbible.info/geo/ancient/ac702f1/mizpeh-3
+  zh:
+    name: 摩押的基珥（基拉克）
+    reason: 《洞悉圣经》“米斯巴”第5条：有学者把它等同于摩押的基珥。OpenBible 的第一个定点的点。
 - name: Ruzm el-Mesrife, al oeste-suroeste de Medebá
   geometry:
     type: point
@@ -37,6 +42,9 @@ candidates:
   reason: 'Perspicacia «Mizpá, Mizpé», núm. 5: otros la ponen en este sitio. Punto de la segunda identificación de OpenBible.'
   coord_source: openbible:ac702f1
   coord_url: https://www.openbible.info/geo/ancient/ac702f1/mizpeh-3
+  zh:
+    name: 鲁兹姆·梅斯里弗，在米底巴西南偏西
+    reason: 《洞悉圣经》“米斯巴”第5条：也有人把它放在这个地方。OpenBible 的第二个定点的点。
 summary: Ciudad de Moab donde David dejó a su padre y a su madre, al amparo del rey moabita, mientras huía de Saúl. No se
   sabe con certeza dónde estaba.
 reason: Perspicacia «Mizpá, Mizpé», núm. 5; 1Sa 22:3, 4. Perspicacia duda entre dos sitios, así que no damos punto.
@@ -48,8 +56,20 @@ links:
 - title: 'Perspicacia: «Mizpá, Mizpé»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mizp%C3%A1-Mizp%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米斯巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%96%AF%E5%B7%B4/
 - title: 1 Samuel 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/22/
   type: bible
+  zh:
+    title: 撒母耳记上 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/22/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 摩押的米斯巴
+  reason: 《洞悉圣经》“米斯巴”第5条；撒上22:3、4。《洞悉圣经》在两个地点之间犹豫，所以我们不给点。
+  summary: 摩押的一座城，大卫逃避扫罗时，把父母留在那里，托摩押王照顾。不知道确切位置。
+  checked_on: '2026-11-25'
+  status: pending

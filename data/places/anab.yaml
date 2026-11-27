@@ -3,9 +3,14 @@ id: anab
 name: Anab
 names:
 - name: Anab
+  zh:
+    name: '亚拿'
 - name: Khirbet ʽAnab es-Saghireh
   modern: true
   note: Sitio con el que Perspicacia identifica el pueblo, 1,5 km al oeste de Edh Dhahiriya.
+  zh:
+    name: '小基尔贝特阿纳布'
+    note: '《洞悉圣经》认定该城镇的遗址，在代希里耶以西1.5公里。'
 type: city
 lat: 31.4121
 lon: 34.9549
@@ -24,8 +29,20 @@ links:
 - title: 'Perspicacia: «Anab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Anab/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%BF%E4%BC%AF/'
 - title: Josué 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/11/
   type: bible
+  zh:
+    title: '约书亚记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/11/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚拿'
+  summary: '犹大山地南部的一座城镇，在希伯仑与别是巴之间，位于中途。约书亚从那里赶出了亚衲族人。'
+  reason: '《洞悉圣经》“亚拿”：小基尔贝特阿纳布，在代希里耶以西1.5公里；书11:21。OpenBible：仅取该点。'
+  checked_on: '2026-11-25'
+  status: pending

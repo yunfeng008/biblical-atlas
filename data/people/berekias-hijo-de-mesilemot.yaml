@@ -3,6 +3,8 @@ id: berekias-hijo-de-mesilemot
 name: Berekías
 names:
 - name: Berekías
+  zh:
+    name: 比利家
 perspicacia: 1200000650#3
 disambiguation: Berekías hijo de Mesilemot, jefe de Efraín en días de Acaz; no el padre del profeta Zacarías ni los demás
   Berekías.
@@ -21,6 +23,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 760 a.e.c.
+  zh:
+    text: 约公元前760年
 summary: Uno de los jefes de Efraín que, tras oír al profeta Oded, no dejaron entrar en Samaria a los cautivos de Judá. Los
   vistieron, les dieron de comer y los devolvieron.
 reason: Perspicacia «Berekías», núm. 3; 2Cr 28:12-15. Fecha según Perspicacia «Jehohanán», núm. 4.
@@ -32,9 +36,15 @@ links:
 - title: 'Perspicacia: «Berekías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Berek%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比利基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%88%A9%E5%9F%BA%E9%9B%85/
 - title: 2 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: 历代志下 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/28/
 relations:
 - type: kin
   person: mesilemot-padre-de-berekias
@@ -46,6 +56,8 @@ relations:
   reason: '2Cr 28:12: Berekías hijo de Mesilemot.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:12：米施利莫的儿子比利家。
 - type: holds_office
   office: leader
   inferred: false
@@ -55,5 +67,15 @@ relations:
   reason: 2Cr 28:12 lo cuenta entre los jefes de los efraimitas que se enfrentaron al ejército.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:12把他算在起来对抗军队的以法莲人首领当中。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 米施利莫的儿子比利家，亚哈斯时代以法莲的首领；不是先知撒迦利亚的父亲，也不是其他比利家。
+  name: 比利家
+  reason: 《洞悉圣经》“比利家”第3条；代下28:12—15。日期按《洞悉圣经》“约哈难”第4条。
+  summary: 以法莲的首领之一；听了先知俄德的话后，他们没有让犹大的俘虏进入撒马利亚。他们给俘虏穿上衣服，供他们吃喝，把他们送回去。
+  checked_on: '2026-11-27'
+  status: pending

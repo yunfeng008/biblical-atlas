@@ -9,12 +9,16 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 920 y c. 917 a.e.c. (tiempo narrativo: tras Ramot-Galaad y antes de la alianza con Ocozías de Israel)'
+  zh:
+    text: 约公元前920–约公元前917年（叙事时间：拉末·基列之后，在与以色列王亚哈谢结盟之前）
 narrative_order:
   series: 2-cronicas
   order: 20026
   elapsed:
     days: 3
     reason: '2Cr 20:25, 26: el botín les lleva tres días y se reúnen al cuarto.'
+    zh:
+      reason: 代下20:25、26：他们花了三天收战利品，第四天聚在一起。
 places:
 - valle-de-beraca
 people:
@@ -33,5 +37,15 @@ links:
 - title: 2 Crónicas 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/20/
   type: bible
+  zh:
+    title: 历代志下 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/20/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 犹大在比拉迦谷称颂耶和华
+  summary: 第四天，犹大聚集在一个山谷里称颂耶和华。从此那山谷被称为比拉迦谷，意思是“祝福”。
+  reason: 代下20章在从拉末·基列回来之后，在与亚哈谢结盟（20:35）之前。和约沙法出征亚扪和摩押是同一个日期：在亚哈之死和约沙法的船在以旬迦别失事之间（附表A6-A）。
+  checked_on: '2026-11-25'
+  status: pending

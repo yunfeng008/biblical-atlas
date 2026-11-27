@@ -3,6 +3,8 @@ id: maluc-hijo-de-hasabias
 name: Maluc
 names:
 - name: Maluc
+  zh:
+    name: 玛鹿
 perspicacia: 1200002873#1
 summary: Levita merarita, hijo de Hasabías, antepasado del cantor Etán.
 reason: Perspicacia «Maluc», núm. 1; 1Cr 6:44, 45.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Maluc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maluc/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛陆”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E9%99%86/
 relations:
 - type: kin
   person: hasabias-hijo-de-amasias
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 6:44, 45: Maluc, «hijo de Hasabías».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:44、45：玛鹿，“哈沙比雅的儿子”。
 disambiguation: El levita merarita antepasado de Etán (1Cr 6:44, 45); no los Maluc de los días de Esdras.
 checked_on: '2026-10-14'
 status: verified
@@ -32,3 +39,11 @@ distinct_from:
 - maluc-cabeza-del-pueblo
 - maluc-sacerdote-firmante
 - maluc-sacerdote-de-zorobabel
+
+zh:
+  disambiguation: 米拉利族的利未人、以探的先祖（代上6:44、45）；不是以斯拉时代的那些玛鹿。
+  name: 玛鹿
+  reason: 《洞悉圣经》“玛鹿”第1条；代上6:44、45。
+  summary: 米拉利族的利未人，哈沙比雅的儿子，歌唱者以探的先祖。
+  checked_on: '2026-11-27'
+  status: pending

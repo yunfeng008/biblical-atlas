@@ -3,6 +3,8 @@ id: eliasib-descendiente-de-zatu
 name: Eliasib
 names:
 - name: Eliasib
+  zh:
+    name: 以利亚实
 perspicacia: 1200001298#4
 summary: Israelita de los hijos de Zatú. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Eliasib»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliasib/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利雅实”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E9%9B%85%E5%AE%9E/
 relations:
 - type: kin
   person: zatu
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:27把他列在萨土的儿子当中；《洞悉圣经》“以利亚实”第4条。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El de los hijos de Zatú de Esd 10:27; no los demás Eliasib que registra Perspicacia.
@@ -35,3 +42,11 @@ distinct_from:
 - eliasib-hijo-de-elioenai
 - eliasib-padre-de-jehohanan
 - eliasib-sumo-sacerdote
+
+zh:
+  disambiguation: 拉10:27萨土后代中的以利亚实；不是《洞悉圣经》记录的其他以利亚实。
+  name: 以利亚实
+  reason: 《洞悉圣经》“以利亚实”第4条；拉10:27、44。
+  summary: 萨土后代中的以色列人。他娶了外邦女子，以斯拉纠正这些婚姻时（公元前468-467年），他和儿子们一起把妻子打发走了。
+  checked_on: '2026-11-27'
+  status: pending

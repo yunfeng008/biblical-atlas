@@ -15,16 +15,22 @@ const ordenGrupo = (g) => { const i = ORDEN_GRUPOS.indexOf(g); return i < 0 ? OR
 // ninguno. Cortado se leía «Buscar pe» en el móvil y «Buscar persona, lugar» en la tableta.
 // BE.ajustarAyuda(input, ...cortos) lo usa también la portada.
 const lienzoAyuda = document.createElement('canvas').getContext('2d');
+const reponerAyuda = [];
 BE.ajustarAyuda = (input, ...cortos) => {
   if (!input || !lienzoAyuda) return;
   const textos = [input.placeholder, ...cortos];
+  // Los textos se traducen al ponerlos (BE.t, js/language.js): al llegar las cadenas, reponerAyuda() vuelve a ponerlos.
   const poner = () => {
     lienzoAyuda.font = getComputedStyle(input).font;
-    input.placeholder = textos.find((t) => lienzoAyuda.measureText(t).width <= input.clientWidth - 4) || '';
+    const ts = textos.map((k) => (BE.t ? BE.t(k) : k));
+    input.placeholder = ts.find((x) => lienzoAyuda.measureText(x).width <= input.clientWidth - 4) || '';
   };
+  reponerAyuda.push(poner);
   if (window.ResizeObserver) new ResizeObserver(poner).observe(input);
   document.fonts?.ready.then(poner);
 };
+/** Vuelve a poner la ayuda de cada caja con las cadenas ya cargadas (language.js la llama desde apply()). */
+BE.reponerAyuda = () => reponerAyuda.forEach((p) => p());
 BE.ajustarAyuda(document.getElementById('q'), 'Persona, lugar o año', 'Buscar');
 const TIPO_TEXTO = { persona: 'persona', lugar: 'lugar', carta: 'carta', viaje: 'viaje', evento: 'suceso', periodo: 'periodo', pasaje: 'capítulo', libro: 'libro', hallazgo: 'hallazgo', recorrido: 'recorrido', parada: 'parada' };
 
@@ -76,8 +82,16 @@ function resultadosTipos(q, fabrica = puntuador) {
 // ---------------------------------------------------------------------------
 // Años (B-03) y preguntas de forma fija (B-04)
 // ---------------------------------------------------------------------------
-/** «607 a.e.c.», «c. 51 e.c.», «51», «4026 aec» → año astronómico (537 a.e.c. = −536), o null. */
+/** «607 a.e.c.», «c. 51 e.c.», «51», «4026 aec» → año astronómico (537 a.e.c. = −536), o null.
+    En chino: «公元前607年», «公元50年», «约公元前607年», «前607年», «607年» (este último, como «607» solo, lo
+    resuelve anioPregunta: 607 a.e.c. si no cabe e.c.). */
 function leerAnio(s) {
+  const zh = norm(s).trim().replace(/[？?]/g, '').match(/^(?:约|大约)?\s*(?:(?:公元|西元)?\s*(前|后)?)?\s*(\d{1,4})\s*年?$/);
+  if (zh) {
+    const n = +zh[2];
+    if (zh[1] === '前') return n >= 1 ? 1 - n : null;
+    return n;
+  }
   const m = norm(s).trim().replace(/[¿?]/g, '').match(/^(?:c\.?\s*|hacia\s+|el\s+|en\s+|ano\s+)*(\d{1,4})\s*(a\.?\s*e\.?\s*c\.?|a\.?\s*c\.?|e\.?\s*c\.?|d\.?\s*c\.?)?$/);
   if (!m) return null;
   const n = +m[1];
@@ -91,7 +105,9 @@ const enRango = (y) => y >= BE.T_MIN - 1 && y <= BE.T_MAX;
 function anioPregunta(s) {
   const y = leerAnio(s);
   if (y == null) return null;
-  const conEra = /\d\s*[a-z]/.test(norm(s).trim());
+  // Con era explícita no se invierte: «公元50年» es 50 e.c., «公元前50年» es 50 a.e.c. Sin ella, un número
+  // que no cabe después de Cristo y sí antes es de antes.
+  const conEra = /\d\s*[a-z]/.test(norm(s).trim()) || /公元|西元|前|后/.test(norm(s).trim());
   return !conEra && !enRango(y) && enRango(1 - y) ? 1 - y : y;
 }
 /** Una entidad por su nombre, exacto o por el principio hasta el final de una palabra: persona, lugar, periodo o suceso.
@@ -152,6 +168,15 @@ function mesCercano(m, t) {
 }
 /** Nombre del mes en la época del año hebreo que empieza en y (Abib antes del exilio, Nisán después). */
 const nombreMesEn = (m, y) => BE.nombreMes?.(m, y)?.nombre || m.nombre;
+/** El idioma de quien lee (language.js, BE.idioma.current): sin él, español, como siempre. Se lee en cada llamada. */
+const esChino = () => BE.idioma?.current === 'zh';
+/** «Ir al 14 de sebat de 33 e.c.» / «前往公元33年sebat月14日»; sin día, «Ir a sebat de 33 e.c.» / «前往公元33年sebat月».
+    El nombre del mes hebreo sale de los datos, en español hasta que la capa de datos lo traduzca. */
+const tituloIrAMes = (dia, nombre, y) => (esChino()
+  ? `前往${fmtAnio(y)}${nombre}月${dia != null ? `${dia}日` : ''}`
+  : (dia != null ? `Ir al ${dia} de ${nombre} de ${fmtAnio(y)}` : `Ir a ${nombre} de ${fmtAnio(y)}`));
+/** «Ir a 607 a.e.c.» / «前往公元前607年». */
+const tituloIrAAnio = (y) => (esChino() ? `前往${fmtAnio(y)}` : `Ir a ${fmtAnio(y)}`);
 function irAMes(t, escala) {
   BE.historia.marcar();
   BE.irA ? BE.irA(t, escala) : BE.setT(t);
@@ -165,28 +190,26 @@ function enlaceMes(m) {
   BE.historia.dejar();
   location.href = `calendario.html${location.search}#desde=${encodeURIComponent(vista)}&mes=${encodeURIComponent(m.id)}${portada ? '' : '&volver=atras'}`;
 }
-function preguntasMes(nq) {
-  // «segundo Adar» es lo que quiere decir Veadar; «de adar» es como lo dice quien lo oyó y no lo leyó.
-  const q = nq.replace(/\b(?:segundo\s+adar|adar\s+segundo|adar\s+ii)\b/, 'veadar');
-  const r = q.replace(/^(?:el\s+)?(?:mes\s+)?(?:de\s+)?/, '').match(/^(?:(\d{1,2})\s+(?:de\s+)?)?([a-z]+)(?:\s+(?:de\s+|del\s+(?:ano\s+)?|en\s+)?(.+))?$/);
-  if (!r) return [];
-  const dia = r[1] ? +r[1] : null, anio = r[3] != null ? anioPregunta(r[3]) : null;
-  if (r[3] != null && anio == null) return [];
-  if (dia != null && (dia < 1 || dia > 30)) return [];
-  const { meses, exacto } = mesesPorNombre(r[2]);
+/** Variantes chinas del nombre de un mes que los datos no traen: «细罢» es otra forma de escribir Sebat, y «第二亚达»
+    es lo que quiere decir Veadar (como «segundo Adar» en español). */
+const MES_ALIAS_ZH = { '细罢': '舍巴特', '第二亚达': '闰亚达', '亚达第二': '闰亚达', '二亚达': '闰亚达' };
+/** Los resultados de un mes hebreo, con día y año o sin ellos. `palabra` es el nombre del mes tal como se escribió;
+    `esZh` dice si viene de la rama china (sus nombres tienen dos caracteres: no son un nombre a medio escribir). */
+function resultadosMes(dia, anio, palabra, esZh) {
+  const { meses, exacto } = mesesPorNombre(palabra);
   if (!meses.length || (!exacto && (dia != null || anio != null))) return [];
   const out = [];
   // «Ab» suelto, sin día ni año, es también el principio de Abrahán o Abdías: cuenta como un nombre a medio escribir.
-  const corto = exacto && r[2].length < 3 && dia == null && anio == null;
+  const corto = !esZh && exacto && palabra.length < 3 && dia == null && anio == null;
   for (const m of meses.slice(0, 3)) {
     const puntos = exacto && !corto ? 920 : 500;
     // Un nombre a medio escribir («tam») va detrás de las personas y los lugares que también empiezan así.
     const alFinal = !exacto || corto;
-    const equivale = m.equivale ? `más o menos ${m.equivale}` : '';
+    const equivale = m.equivale ? BE.t('más o menos {equivale}', { equivale: m.equivale }) : '';
     if (anio != null) {
       // Con año: el mes (o el día) de ese año, calculado al elegirlo; inicioMes avisa si ese año no tuvo Veadar.
-      const titulo = dia != null ? `Ir al ${dia} de ${nombreMesEn(m, anio)} de ${fmtAnio(anio)}` : `Ir a ${nombreMesEn(m, anio)} de ${fmtAnio(anio)}`;
-      out.push({ grupo: 'Meses hebreos', alFinal, titulo, meta: `mes hebreo${equivale ? ` · ${equivale}` : ''} · fecha aproximada, de lunas medias`, puntos: puntos + 30, accion: () => {
+      const titulo = tituloIrAMes(dia, nombreMesEn(m, anio), anio);
+      out.push({ grupo: 'Meses hebreos', alFinal, titulo, meta: BE.t('mes hebreo{equivale} · fecha aproximada, de lunas medias', { equivale: equivale ? ` · ${equivale}` : '' }), puntos: puntos + 30, accion: () => {
         const a = BE.inicioMes(anio, m.id);
         if (a != null) irAMes(dia != null ? a + (dia - 0.5) * BE.DIA : a + 0.5 * BE.DIA, dia != null ? 0.12 : 1.5);
       } });
@@ -195,14 +218,38 @@ function preguntasMes(nq) {
       if (c) {
         const t = dia != null ? c.M.a + (dia - 0.5) * BE.DIA : c.M.a + 0.5 * BE.DIA;
         const nombre = nombreMesEn(m, c.anio);
-        out.push({ grupo: 'Meses hebreos', alFinal, titulo: dia != null ? `Ir al ${dia} de ${nombre} de ${fmtAnio(Math.floor(t))}` : `Ir a ${nombre} de ${fmtAnio(Math.floor(t))}`,
-          meta: `el ${m.id === 'veadar' ? 'Veadar' : 'mes'} más cercano a la fecha del cursor${equivale ? ` · ${equivale}` : ''}`, puntos: puntos + 20, accion: () => irAMes(t, dia != null ? 0.12 : 1.5) });
+        out.push({ grupo: 'Meses hebreos', alFinal, titulo: tituloIrAMes(dia, nombre, Math.floor(t)),
+          meta: BE.t('el {mes} más cercano a la fecha del cursor{equivale}', { mes: m.id === 'veadar' ? 'Veadar' : BE.t('el mes'), equivale: equivale ? ` · ${equivale}` : '' }), puntos: puntos + 20, accion: () => irAMes(t, dia != null ? 0.12 : 1.5) });
       }
     }
-    const nota = m.id === 'veadar' ? 'el mes que se añadía algunos años; qué es y cuándo' : `qué mes era${m.fiestas?.length ? ', sus fiestas' : ''} y sus nombres`;
-    out.push({ grupo: 'Meses hebreos', alFinal, titulo: `${m.nombre} en «El calendario de la Biblia»`, meta: `${nota} · abre la página del calendario`, puntos, accion: () => enlaceMes(m) });
+    const nota = m.id === 'veadar' ? BE.t('el mes que se añadía algunos años; qué es y cuándo') : BE.t('qué mes era{fiestas} y sus nombres', { fiestas: m.fiestas?.length ? BE.t(', sus fiestas') : '' });
+    out.push({ grupo: 'Meses hebreos', alFinal, titulo: BE.t('{nombre} en «El calendario de la Biblia»', { nombre: m.nombre }), meta: BE.t('{nota} · abre la página del calendario', { nota }), puntos, accion: () => enlaceMes(m) });
   }
   return out;
+}
+function preguntasMes(nq) {
+  // Chino: «尼散», «尼散月», «尼散月14日», «公元33年尼散月», «公元33年尼散月14日», «33年尼散月», «闰亚达».
+  // El año va delante del mes y el día detrás, con «年», «月» y «日»; el «月» del nombre es opcional («尼散14日»).
+  if (/[\u4e00-\u9fff]/.test(nq)) {
+    const zhM = nq.match(/^(?:((?:约|大约)?\s*(?:公元|西元)?\s*(前|后)?\s*\d{1,4}\s*年)\s*)?([\u4e00-\u9fff]{1,8})\s*月?\s*(?:(\d{1,2})\s*日)?$/);
+    if (!zhM) return [];
+    const anio = zhM[1] != null ? anioPregunta(zhM[1]) : null;
+    if (zhM[1] != null && anio == null) return [];
+    const dia = zhM[4] ? +zhM[4] : null;
+    if (dia != null && (dia < 1 || dia > 30)) return [];
+    let palabra = norm(zhM[3].replace(/月$/, ''));
+    palabra = MES_ALIAS_ZH[palabra] || palabra;
+    if (!palabra) return [];
+    return resultadosMes(dia, anio, palabra, true);
+  }
+  // «segundo Adar» es lo que quiere decir Veadar; «de adar» es como lo dice quien lo oyó y no lo leyó.
+  const q = nq.replace(/\b(?:segundo\s+adar|adar\s+segundo|adar\s+ii)\b/, 'veadar');
+  const r = q.replace(/^(?:el\s+)?(?:mes\s+)?(?:de\s+)?/, '').match(/^(?:(\d{1,2})\s+(?:de\s+)?)?([a-z]+)(?:\s+(?:de\s+|del\s+(?:ano\s+)?|en\s+)?(.+))?$/);
+  if (!r) return [];
+  const dia = r[1] ? +r[1] : null, anio = r[3] != null ? anioPregunta(r[3]) : null;
+  if (r[3] != null && anio == null) return [];
+  if (dia != null && (dia < 1 || dia > 30)) return [];
+  return resultadosMes(dia, anio, r[2], false);
 }
 
 function preguntas(q) {
@@ -213,7 +260,7 @@ function preguntas(q) {
   // Un año suelto: «607» es 607 a.e.c. (anioPregunta).
   const y = anioPregunta(q);
   if (y != null) {
-    out.push({ grupo: 'Fechas', titulo: `Ir a ${fmtAnio(y)}`, meta: enRango(y) ? 'mueve el cursor de tiempo y enseña quién había' : 'fuera del tramo que cubre la línea de tiempo', puntos: 900, accion: () => saltarA(y + 0.5) });
+    out.push({ grupo: 'Fechas', titulo: tituloIrAAnio(y), meta: BE.t(enRango(y) ? 'mueve el cursor de tiempo y enseña quién había' : 'fuera del tramo que cubre la línea de tiempo'), puntos: 900, accion: () => saltarA(y + 0.5) });
     return out;
   }
   // «X y Y», «X ↔ Y», «de X a Y»: conexión entre dos (G-05)
@@ -221,7 +268,7 @@ function preguntas(q) {
   if (m) {
     const a = entidad(m[1], ['persona', 'lugar']), b = entidad(m[2], ['persona', 'lugar']);
     if (a && b && BE.selTexto(a.sel) !== BE.selTexto(b.sel)) {
-      out.push({ grupo: 'Preguntas', titulo: `¿Cómo se relaciona ${a.titulo} con ${b.titulo}?`, meta: 'caminos con cada paso, su fecha y su referencia', puntos: 950, sel: a.sel, accion: () => BE.conexion.abrir(BE.selTexto(a.sel), BE.selTexto(b.sel)) });
+      out.push({ grupo: 'Preguntas', titulo: BE.t('¿Cómo se relaciona {a} con {b}?', { a: a.titulo, b: b.titulo }), meta: BE.t('caminos con cada paso, su fecha y su referencia'), puntos: 950, sel: a.sel, accion: () => BE.conexion.abrir(BE.selTexto(a.sel), BE.selTexto(b.sel)) });
     }
   }
   // «qué pasaba en X en tiempos de Y», «quién había en X en la época de Y»
@@ -231,7 +278,7 @@ function preguntas(q) {
     const tr = b && tramoEntidad(b.sel);
     if (a && tr) {
       const t = Math.max(tr[0], Math.min(tr[1] - 0.01, (tr[0] + tr[1]) / 2));
-      out.push({ grupo: 'Preguntas', titulo: `${a.titulo} en tiempos de ${b.titulo}`, meta: `abre ${a.titulo} en ${fmtAnio(Math.floor(t))}, dentro de ${fechaCorta({ desde: Math.floor(tr[0]), hasta: Math.ceil(tr[1]) - 1 })}`, puntos: 950, sel: a.sel, accion: () => saltarA(t, a.sel) });
+      out.push({ grupo: 'Preguntas', titulo: BE.t('{a} en tiempos de {b}', { a: a.titulo, b: b.titulo }), meta: BE.t('abre {a} en {anio}, dentro de {tramo}', { a: a.titulo, anio: fmtAnio(Math.floor(t)), tramo: fechaCorta({ desde: Math.floor(tr[0]), hasta: Math.ceil(tr[1]) - 1 }) }), puntos: 950, sel: a.sel, accion: () => saltarA(t, a.sel) });
     }
     return out;
   }
@@ -239,18 +286,19 @@ function preguntas(q) {
   m = nq.match(/^(?:que pasaba en |quien habia en |quienes habia en |quien estaba en |donde estaba )?(.+?) en (?:el (?:ano )?)?(.+)$/);
   if (m) {
     const a = entidad(m[1]), y2 = anioPregunta(m[2]);
-    if (a && y2 != null) out.push({ grupo: 'Preguntas', titulo: `${a.titulo} en ${fmtAnio(y2)}`, meta: `abre la ficha con el cursor en ${fmtAnio(y2)}`, puntos: 950, sel: a.sel, accion: () => saltarA(y2 + 0.5, a.sel) });
+    if (a && y2 != null) out.push({ grupo: 'Preguntas', titulo: BE.t('{a} en {anio}', { a: a.titulo, anio: fmtAnio(y2) }), meta: BE.t('abre la ficha con el cursor en {anio}', { anio: fmtAnio(y2) }), puntos: 950, sel: a.sel, accion: () => saltarA(y2 + 0.5, a.sel) });
     // Sin ese nombre en los datos no se adivina otro parecido: se ofrece la fecha, que ya enseña quién había.
-    else if (y2 != null && enRango(y2)) out.push({ grupo: 'Fechas', titulo: `Ir a ${fmtAnio(y2)}`, meta: 'ese nombre no está en los datos como lugar ni persona; la fecha enseña quién había', puntos: 900, accion: () => saltarA(y2 + 0.5) });
+    else if (y2 != null && enRango(y2)) out.push({ grupo: 'Fechas', titulo: tituloIrAAnio(y2), meta: BE.t('ese nombre no está en los datos como lugar ni persona; la fecha enseña quién había'), puntos: 900, accion: () => saltarA(y2 + 0.5) });
   }
   // «Jerusalén 33», «Babilonia 539 a.e.c.», «Pablo 51»: lo mismo sin «en», solo con un lugar o una persona. Si lo
-  // primero es un libro, es un capítulo («Juan 3», «1 Corintios 13») y lo contesta el tipo pasaje.
+  // primero es un libro, es un capítulo («Juan 3», «1 Corintios 13») y lo contesta el tipo pasaje. En chino el año
+  // lleva «年»: «耶路撒冷 607年».
   if (!out.some((r) => r.grupo === 'Preguntas')) {
-    m = nq.match(/^(.+?)\s+((?:c\.?\s*)?\d{1,4}(?:\s*[a-z][a-z.\s]*)?)$/);
+    m = nq.match(/^(.+?)\s+((?:c\.?\s*)?\d{1,4}(?:\s*[a-z][a-z.\s]*)?\s*年?)$/);
     const y3 = m ? anioPregunta(m[2]) : null;
     if (y3 != null && !BE.libro(m[1])) {
       const a = entidad(m[1], ['lugar', 'persona']);
-      if (a) out.push({ grupo: 'Preguntas', titulo: `${a.titulo} en ${fmtAnio(y3)}`, meta: `abre la ficha con el cursor en ${fmtAnio(y3)}`, puntos: 950, sel: a.sel, accion: () => saltarA(y3 + 0.5, a.sel) });
+      if (a) out.push({ grupo: 'Preguntas', titulo: BE.t('{a} en {anio}', { a: a.titulo, anio: fmtAnio(y3) }), meta: BE.t('abre la ficha con el cursor en {anio}', { anio: fmtAnio(y3) }), puntos: 950, sel: a.sel, accion: () => saltarA(y3 + 0.5, a.sel) });
     }
   }
   return out;
@@ -422,7 +470,7 @@ function filaResultado(r, list = []) {
   if (r.accion && !r.sel) forma = r.grupo === 'Preguntas' ? 'conexion' : 'anio';
   else if (r.accion && r.grupo === 'Preguntas' && /^¿Cómo se relaciona/.test(r.titulo)) forma = 'conexion';
   else forma = FORMA_TIPO[r.sel?.tipo] || 'texto';
-  const tipo = deTipo ? (TIPO_TEXTO[r.sel.tipo] || '') : (TIPO_GRUPO[r.grupo] || '');
+  const tipo = BE.t(deTipo ? (TIPO_TEXTO[r.sel.tipo] || '') : (TIPO_GRUPO[r.grupo] || ''));
   let fecha = r.fechaTexto || '', meta = r.meta || '';
   if (fecha) {
     const o = objetoSel(r.sel), f = o?.fecha || o?.fecha_objeto;
@@ -445,12 +493,12 @@ function pintarResultados() {
   if (!q.value.trim()) { cerrarResultados(); return; }
   if (!resultados.length) {
     const sug = sugerencias(q.value);
-    caja.innerHTML = `<div class="sin-resultados">No encontramos «${esc(q.value.trim())}».${sug.length ? ` ¿Querías decir ${sug.map((s) => `<button type="button" class="enlace-texto" data-sugerencia="${esc(s.n)}">${esc(s.n)}</button>`).join(', ')}?` : ''}
-      <span class="sin-resultados__pista">Prueba con una persona («Pedro»), un lugar («Filipos»), un capítulo («Hch 16»), un año («607 a.e.c.») o dos nombres («Loida y Pablo»).</span></div>`;
+    caja.innerHTML = `<div class="sin-resultados">${BE.t('No encontramos «{q}».', { q: esc(q.value.trim()) })}${sug.length ? ` ${BE.t('¿Querías decir {sugerencias}?', { sugerencias: sug.map((s) => `<button type="button" class="enlace-texto" data-sugerencia="${esc(s.n)}">${esc(s.n)}</button>`).join(', ') })}` : ''}
+      <span class="sin-resultados__pista">${BE.t('Prueba con una persona («Pedro»), un lugar («Filipos»), un capítulo («Hch 16»), un año («607 a.e.c.») o dos nombres («Loida y Pablo»).')}</span></div>`;
   } else {
     let grupo = '';
     caja.innerHTML = resultados.map((r, i) => {
-      const cab = r.grupo !== grupo ? `<div class="be-results__group be-caps" role="presentation">${esc(r.grupo)}</div>` : '';
+      const cab = r.grupo !== grupo ? `<div class="be-results__group be-caps" role="presentation">${esc(BE.t(r.grupo))}</div>` : '';
       grupo = r.grupo;
       const tipoNodo = r.sel ? (BE.tipo(r.sel.tipo)?.nodo || 'evento') : 'evento';
       const inicial = r.accion && !r.sel ? (r.grupo === 'Fechas' || r.grupo === 'Meses hebreos' ? '◷' : '?') : r.titulo[0];
@@ -835,8 +883,8 @@ function textoCita(sel) {
   const c = BE.citas(refs)[0] || (sel.tipo === 'pasaje' ? { libro: BE.pasajeDeId(sel.id).libro, cap: BE.pasajeDeId(sel.id).cap } : null);
   if (c) wol = c.texto ? BE.urlCita(c) : BE.urlCapitulo(c.libro, c.cap);
   const pasaje = BE.pasajeEnlace?.linkFor(sel);   // #p=Hch16:1, el enlace que abre el pasaje (passage-link.js)
-  return [`${nombre}${o.resumen ? `: ${o.resumen}` : ''}`, refs && `Referencias: ${refs}.`, wol && `Leer en jw.org: ${wol}`, fuentes.length && `Fuentes: ${fuentes.join('; ')}.`, `Vista en biblical-atlas: ${location.href}`,
-    pasaje && `Pasaje en biblical-atlas: ${pasaje.url}`].filter(Boolean).join('\n');
+  return [`${nombre}${o.resumen ? `: ${o.resumen}` : ''}`, refs && BE.t('Referencias: {refs}.', { refs }), wol && BE.t('Leer en jw.org: {url}', { url: wol }), fuentes.length && BE.t('Fuentes: {fuentes}.', { fuentes: fuentes.join('; ') }), BE.t('Vista en biblical-atlas: {url}', { url: location.href }),
+    pasaje && BE.t('Pasaje en biblical-atlas: {url}', { url: pasaje.url })].filter(Boolean).join('\n');
 }
 function accionesFicha() {
   const cuerpo = $('#panel-cuerpo');
@@ -844,10 +892,10 @@ function accionesFicha() {
   const primera = cuerpo.querySelector('.be-card');
   if (!primera) return;
   const s = BE.selTexto(E.sel);
-  const relacionar = ['lugar', 'carta'].includes(E.sel.tipo) ? `<button type="button" class="be-btn be-btn--sm be-btn--ghost" data-relacionar="${esc(s)}">Relacionar con…</button>` : '';
+  const relacionar = ['lugar', 'carta'].includes(E.sel.tipo) ? `<button type="button" class="be-btn be-btn--sm be-btn--ghost" data-relacionar="${esc(s)}">${BE.t('Relacionar con…')}</button>` : '';
   // La persona ya lleva «Ver en el grafo» en su ficha; lo demás también puede ser el centro del grafo.
-  const grafo = E.sel.tipo !== 'persona' && BE.grafo ? `<button type="button" class="be-btn be-btn--sm be-btn--ghost" data-grafo="${esc(s)}">Ver en el grafo</button>` : '';
-  primera.insertAdjacentHTML('afterend', `<div class="acciones-estudio">${grafo}${relacionar}<button type="button" class="be-btn be-btn--sm be-btn--ghost" data-citar="${esc(s)}" title="Copia el resumen, las referencias, la fuente y el enlace a esta vista">Citar</button></div>`);
+  const grafo = E.sel.tipo !== 'persona' && BE.grafo ? `<button type="button" class="be-btn be-btn--sm be-btn--ghost" data-grafo="${esc(s)}">${BE.t('Ver en el grafo')}</button>` : '';
+  primera.insertAdjacentHTML('afterend', `<div class="acciones-estudio">${grafo}${relacionar}<button type="button" class="be-btn be-btn--sm be-btn--ghost" data-citar="${esc(s)}" title="${esc(BE.t('Copia el resumen, las referencias, la fuente y el enlace a esta vista'))}">${BE.t('Citar')}</button></div>`);
 }
 BE.pintores.push(accionesFicha);
 document.addEventListener('click', async (e) => {
@@ -858,7 +906,7 @@ document.addEventListener('click', async (e) => {
   BE.guardarHash();
   await new Promise((r) => setTimeout(r, 300));
   const texto = textoCita(sel);
-  try { await navigator.clipboard.writeText(texto); BE.avisar('Cita copiada: resumen, referencias, fuente y enlace.'); }
+  try { await navigator.clipboard.writeText(texto); BE.avisar(BE.t('Cita copiada: resumen, referencias, fuente y enlace.')); }
   catch { window.prompt('Copia la cita:', texto); }
 });
 
@@ -870,7 +918,7 @@ function anunciar() {
     const partes = [fmtCursor(E.t) + '.'];
     if (E.sel) partes.push(`${BE.nombreSel(E.sel)}.`);
     const w = BE.PERS.pablo && BE.lugarActual?.('pablo', E.t);
-    if (w) partes.push(`Pablo ${w.parada ? 'en' : 'de camino desde'} ${BE.L[w.id].nombre}.`);
+    if (w) partes.push(`${BE.t(w.parada ? '{persona} en {lugar}' : '{persona} de camino desde {lugar}', { persona: BE.PERS.pablo?.nombre || 'Pablo', lugar: BE.L[w.id].nombre })}.`);
     const txt = partes.join(' ');
     if (txt === ultimoAnuncio) return;
     ultimoAnuncio = txt;

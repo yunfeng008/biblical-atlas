@@ -4,10 +4,19 @@ name: Masá
 names:
 - name: Masá
   note: Significa «prueba». Perspicacia lo escribe Masah.
+  zh:
+    name: 玛撒
+    note: 意思是“试探”。《洞悉圣经》拼作玛萨。
 - name: Meribá
   note: Significa «riña». Hubo otro Meribá cerca de Cadés, sin el nombre Masá, que es un sitio distinto.
+  zh:
+    name: 米利巴
+    note: 意思是“争闹”。加低斯附近还有另一个米利巴，没有玛撒的名字，是另一个地方。
 - name: Masah
   note: Otra grafía, la de la nota de Éx 17:7 y de Perspicacia. Significa prueba.
+  zh:
+    name: 玛萨
+    note: 另一种拼法，出17:7注释和《洞悉圣经》的拼法。意思是试探。
 type: region
 lat: null
 lon: null
@@ -29,6 +38,9 @@ candidates:
     que no es seguro. Es el único sitio que menciona.
   coord_source: openbible:a296e06
   coord_url: https://www.openbible.info/geo/ancient/a296e06/massah
+  zh:
+    name: 在利非订旁边，在瓦迪·利法伊德，在传统西奈的西北
+    reason: 玛撒在利非订附近。《洞悉圣经》说许多地理学家把利非订放在瓦迪·利法伊德，但提醒说这不确定。这是它提到的唯一地点。
 summary: Paraje cercano a Refidim donde Israel, falto de agua, riñó con Moisés y desafió a Jehová. Moisés golpeó una roca
   y brotó agua; de ahí los nombres Masá y Meribá que recibió el sitio.
 reason: Perspicacia «Masah» y «Meribá», núm. 1. Sl 95:8 lo recuerda como aviso contra la terquedad; según Perspicacia, quizá
@@ -53,18 +65,42 @@ links:
 - title: 'Perspicacia: «Masah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Masah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%90%A8/
 - title: 'Perspicacia: «Meribá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Merib%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米利巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%88%A9%E5%B7%B4/
 - title: 'Perspicacia: «Refidim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Refidim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“利非订”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E9%9D%9E%E8%AE%A2/
 - title: Salmo 95 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/95/
   type: bible
+  zh:
+    title: 诗篇 95（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/95/
 - title: Éxodo 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/17/
   type: bible
+  zh:
+    title: 出埃及记 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/17/
 checked_on: '2026-10-14'
 status: verified
 coord_note: OpenBible le da el mismo punto que a Refidim, en Wadi Refayied. Perspicacia solo dice que estaba cerca de Refidim.
+zh:
+  coord_note: OpenBible 给它和利非订同一个点，在瓦迪·利法伊德。《洞悉圣经》只说它在利非订附近。
+  name: 玛撒
+  not_claimed:
+  - 知道它在哪里：《洞悉圣经》说利非订的位置不确定。
+  reason: 《洞悉圣经》“玛萨”和“米利巴”第1条。诗95:8把它记下来，作为反对固执的警告；按《洞悉圣经》，它可能也指加低斯的米利巴。
+  summary: 利非订附近的地方，以色列缺水，在那里跟摩西争闹，试探耶和华。摩西击打磐石，水就流出来；这个地方因此得了玛撒和米利巴的名字。
+  checked_on: '2026-11-25'
+  status: pending

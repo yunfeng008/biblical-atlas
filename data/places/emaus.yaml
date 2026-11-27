@@ -3,6 +3,8 @@ id: emaus
 name: Emaús
 names:
 - name: Emaús
+  zh:
+    name: '以马忤斯'
 type: city
 lat: null
 lon: null
@@ -23,6 +25,9 @@ candidates:
     armoniza con Lucas, aunque no se puede concluir (párr. 4).
   coord_source: openbible:ae7274b
   coord_url: https://www.openbible.info/geo/ancient/ae7274b/emmaus
+  zh:
+    name: '埃尔库贝巴'
+    reason: '在耶路撒冷西北约11公里，在一条罗马大道上，有公元1世纪的遗迹。《洞悉圣经》说它的距离与路加的记载相符，虽然不能下结论（第4段）。'
 - name: ʽAmwas
   geometry:
     type: point
@@ -37,6 +42,9 @@ candidates:
     (párr. 4).
   coord_source: openbible:ae7274b
   coord_url: https://www.openbible.info/geo/ancient/ae7274b/emmaus
+  zh:
+    name: '阿姆瓦斯'
+    reason: '这是最有名的候选地点，但离耶路撒冷约32公里，几乎是路24:13中60斯塔德的三倍（第4段）。'
 - name: Qalunyah (Mevasseret Ziyyon)
   geometry:
     type: point
@@ -50,6 +58,9 @@ candidates:
   reason: 'Queda a unos 6,5 km de Jerusalén: no alcanza los 60 estadios de Lucas (párr. 4).'
   coord_source: openbible:ae7274b
   coord_url: https://www.openbible.info/geo/ancient/ae7274b/emmaus
+  zh:
+    name: '加隆尼亚（梅瓦塞雷特锡安）'
+    reason: '离耶路撒冷约6.5公里：达不到路加说的60斯塔德（第4段）。'
 summary: Aldea adonde iban Cleopas y otro discípulo cuando Jesús resucitado caminó con ellos. Lucas la pone a unos 11 km de
   Jerusalén. Se han propuesto una docena de sitios y ninguno es seguro.
 reason: Perspicacia «Emaús» (párr. 3-4), Lu 24:13-33 y su nota de estudio, que da 60 estadios. El mapa B10 la dibuja.
@@ -63,8 +74,20 @@ links:
 - title: 'Perspicacia: «Emaús»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ema%C3%BAs/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以马乌斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E9%A9%AC%E4%B9%8C%E6%96%AF/'
 - title: Lucas 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/24/
   type: bible
+  zh:
+    title: '路加福音 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/24/'
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '以马忤斯'
+  summary: '村庄，革流巴和另一个门徒正往那里去，复活的耶稣与他们同行。路加说它离耶路撒冷约11公里。人们提出了十来个地点，没有一个是肯定的。'
+  reason: '《洞悉圣经》“以马乌斯”（第3、4段）、路24:13-33及其学习注释，给出60斯塔德。图版B10画出了它。'
+  checked_on: '2026-11-25'
+  status: pending

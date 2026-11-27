@@ -3,8 +3,13 @@ id: guibea-de-juda
 name: Guibeá
 names:
 - name: Guibeá
+  zh:
+    name: '基比亚'
 - name: Guibeah
   note: Otra grafía que da la nota de Jos 15:57; es la de Perspicacia.
+  zh:
+    name: '基比亚'
+    note: '书15:57的注释给出的另一种拼法；《洞悉圣经》用的就是这个拼法。'
 type: city
 lat: null
 lon: null
@@ -25,6 +30,9 @@ candidates:
   reason: Algunos eruditos la ponen en El Jabʽa, unos 12 km al oestesuroeste de Belén.
   coord_source: openbible:a2f0f05
   coord_url: https://www.openbible.info/geo/ancient/a2f0f05/gibeah-2
+  zh:
+    name: '贾巴'
+    reason: '一些学者把它放在贾巴，在伯利恒西南偏西约12公里。'
 - name: Al sureste de Hebrón, con Maón, Carmelo, Zif y Jutá
   geometry:
     type: zone
@@ -39,6 +47,10 @@ candidates:
   reason: Otros la buscan al sureste de Hebrón, porque la lista la nombra con ciudades de esa zona.
   coord_source: calculation
   note: 'Centro: media de los puntos de OpenBible de Maón, Carmelo, Zif y Jutá (Jos 15:55). Radio nuestro.'
+  zh:
+    name: '希伯仑东南，和玛云、迦密、洗弗、犹他在一起'
+    reason: '另一些人在希伯仑东南找它，因为那份名单把它和那个地区的城市放在一起。'
+    note: '中心：OpenBible 的玛云、迦密、洗弗、犹他四点的平均值（书15:55）。我们划的半径。'
 summary: Ciudad de la montaña de Judá. Unos la ponen en El Jabʽa, al oestesuroeste de Belén; otros al sureste de Hebrón. Quizá
   de aquí, o de la de Benjamín, era Micaya, madre del rey Abías.
 reason: 'Perspicacia «Guibeah», núm. 1; Jos 15:57; 2Cr 13:2. No es Guibeá de Benjamín. OpenBible: solo los puntos.'
@@ -50,5 +62,14 @@ links:
 - title: 'Perspicacia: «Guibeah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guibeah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基比亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E6%AF%94%E4%BA%9A/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '基比亚'
+  summary: '犹大山区的一座城。有人把它放在伯利恒西南偏西约12公里的贾巴；也有人放在希伯仑东南。亚比雅王的母亲米该雅可能来自这里，也可能来自便雅悯的基比亚。'
+  reason: '《洞悉圣经》“基比亚”第1条；书15:57；代下13:2。这不是便雅悯的基比亚。OpenBible：只取这些点。'
+  checked_on: '2026-11-25'
+  status: pending

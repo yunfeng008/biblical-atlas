@@ -3,8 +3,13 @@ id: core-padre-de-meselemias
 name: Coré
 names:
 - name: Coré
+  zh:
+    name: 可拉
 - name: Qoré
   note: Forma que da la nota de 1Cr 9:19 y título de su entrada en Perspicacia.
+  zh:
+    name: 可利
+    note: 代上9:19注释给的形式，也是《洞悉圣经》中这条目的标题。
 perspicacia: 1200002650#1
 summary: Levita cohatita, descendiente de Coré hijo de Izhar, de cuya línea salieron porteros del santuario. La TNM lo escribe
   Coré y su nota da Qoré.
@@ -18,6 +23,9 @@ links:
 - title: 'Perspicacia: «Qoré»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Qor%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“可利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%AF%E5%88%A9/
 relations:
 - type: kin
   person: ebiasaf
@@ -29,6 +37,8 @@ relations:
   reason: '1Cr 9:19: Coré (Qoré), hijo de Ebiasaf; Perspicacia «Qoré», núm. 1, dice que la lista se salta generaciones.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:19：可拉（可利），以比雅撒的儿子；《洞悉圣经》“可利”第1条说这份名单跳过了几代。
 - type: kin
   person: core-hijo-de-izhar
   word: ancestor
@@ -39,6 +49,8 @@ relations:
   reason: 1Cr 26:1 cuenta a su hijo entre los coreítas; Perspicacia «Qoré», núm. 1, lo llama descendiente de Coré.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:1把他的儿子算在可拉人当中；《洞悉圣经》“可利”第1条称他为可拉的后代。
 - type: kin
   person: asaf-descendiente-de-cohat
   word: ancestor
@@ -49,6 +61,8 @@ relations:
   reason: 1Cr 26:1 lo pone entre los hijos de Asaf; Perspicacia «Qoré», núm. 1, lo repite.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:1把他列在亚萨的儿子当中；《洞悉圣经》“可利”第1条也这样说。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -58,3 +72,11 @@ distinct_from:
 - core-hijo-de-imna
 disambiguation: 'Qoré núm. 1 de Perspicacia, que la TNM escribe Coré: levita cohatita de la línea de Coré. No Coré hijo de
   Izhar ni el hijo de Esaú.'
+
+zh:
+  disambiguation: 《洞悉圣经》“可利”第1条 Qoré，新世界译本写作可拉：哥辖的利未人，可拉家系的。不是以斯哈的儿子可拉，也不是以扫的儿子。
+  name: 可拉
+  reason: 《洞悉圣经》“可利”第1条；代上9:19及其注释。
+  summary: 哥辖的利未人，以斯哈的儿子可拉的后代，圣所的守门人出自他的家系。新世界译本写作可拉，注释给出 Qoré。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,13 +3,21 @@ id: hesbon
 name: Hesbón
 names:
 - name: Hesbón
+  zh:
+    name: '希实本'
 - name: Hisban
   modern: true
   note: Ruinas con las que Perspicacia identifica la ciudad, unos 20 km al suroeste de Ammán.
+  zh:
+    name: '希斯班'
+    note: '《洞悉圣经》认为这座城就是这处废墟，在安曼西南约20公里。'
 parts:
 - name: Bat-Rabim
   note: 'Puerta de Hesbón junto a sus estanques (Can 7:4). Perspicacia «Bat-rabim» da dos lecturas: una puerta que miraba
     hacia Rabá, o un nombre figurado de la ciudad populosa, que la puerta tomó por el gentío que la cruzaba.'
+  zh:
+    name: '拔拉宾'
+    note: '希实本的城门，在它的池子边（歌7:4）。《洞悉圣经》“拔拉宾”给出两种解释：一个朝向拉巴的城门，或是这座人多的城的比喻名字，城门因穿过的人多而得名。'
 type: city
 lat: 31.800811
 lon: 35.809062
@@ -44,22 +52,45 @@ links:
 - title: 'Perspicacia: «Hesbón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hesb%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希实本”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%AE%9E%E6%9C%AC/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: '民数记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/'
 - title: 'Perspicacia: «Bat-rabim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bat-rabim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拔拉宾”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%94%E6%8B%89%E5%AE%BE/'
 - title: El Cantar de los Cantares 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/el-cantar-de-los-cantares/7/
   type: bible
+  zh:
+    title: '雅歌 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%9B%85%E6%AD%8C/7/'
 history:
 - date: '2026-09-30'
   change: 'Añade que más tarde fue de Moab: Isaías y Jeremías la nombran en sus profecías contra Moab (Perspicacia «Hesbón»,
     párr. 4).'
   source: isaias-15
+  zh:
+    change: '加上它后来属摩押：以赛亚和耶利米在针对摩押的预言里提到它（《洞悉圣经》“希实本”第4段）。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '希实本'
+  summary: '约旦河东的城市，在亚嫩河和雅博河之间，今天叫希斯班。亚摩利王西宏从摩押人手里夺取了它；后来它属吕便，是迦得的利未人城市。它有水池。几个世纪后它又归摩押。'
+  reason: '《洞悉圣经》“希实本”第1-4段和“拔拉宾”；民21:25-30、34；歌7:4把书拉密女的眼睛比作它的水池。它就是希斯班废墟。OpenBible：只有一个点。'
+  checked_on: '2026-11-25'
+  status: pending

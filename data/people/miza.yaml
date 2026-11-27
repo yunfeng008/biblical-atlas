@@ -3,6 +3,8 @@ id: miza
 name: Mizá
 names:
 - name: Mizá
+  zh:
+    name: 米萨
 perspicacia: '1200003095'
 summary: Nieto de Esaú y Basemat por Reuel; fue jeque en Edom.
 reason: Perspicacia «Mizá»; Gé 36:13, 17.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Mizá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Miz%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%92%92/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: reuel-hijo-de-esau
@@ -29,6 +37,8 @@ relations:
   reason: 'Gé 36:13: hijo de Reuel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:13：流珥的儿子。
 - type: kin
   person: basemat-hija-de-ismael
   word: grandmother
@@ -38,6 +48,8 @@ relations:
   reason: 'Gé 36:13: se cuenta entre los hijos de Basemat, esposa de Esaú.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:13：他列在巴实抹的儿子中，巴实抹是以扫的妻子。
 - type: lived_in
   place: edom
   inferred: false
@@ -47,5 +59,14 @@ relations:
   reason: 'Gé 36:17: fue jeque en la tierra de Edom.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:17：他是以东地的族长。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 米萨
+  reason: 《洞悉圣经》“米萨”；创36:13、17。
+  summary: 以扫和巴实抹的孙子，经流珥而出；他是以东的族长。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: ela-padre-de-hosea
 name: Elá
 names:
 - name: Elá
+  zh:
+    name: 以拉
 - name: Elah
   note: Otra forma que da la nota de 2Re 15:30; es el título del artículo de Perspicacia.
+  zh:
+    name: 以拉
+    note: 王下15:30注释给出的另一种写法，也是《洞悉圣经》那篇文章的标题。
 perspicacia: 1200001273#4
 disambiguation: Padre del rey Hosea; no es Elá hijo de Baasá, rey de Israel, ni los demás Elá.
 distinct_from:
@@ -24,8 +29,22 @@ links:
 - title: 'Perspicacia: «Elah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%8B%89/
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: 列王纪下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 何细亚王的父亲；不是巴沙的儿子、以色列王以拉，也不是其他以拉。
+  name: 以拉
+  reason: 《洞悉圣经》“以拉”第4条；王下15:30。
+  summary: 何细亚的父亲，何细亚是以色列国的末代君王。
+  checked_on: '2026-11-27'
+  status: pending

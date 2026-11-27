@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1843 y 1818 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Esaú se case)'
+  zh:
+    text: '公元前1843至1818年（叙事时间：亚伯拉罕死后、以扫成婚之前）'
 narrative_order:
   series: genesis
   order: 26026
@@ -35,5 +37,15 @@ links:
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: '创世记 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/'
 checked_on: '2026-10-01'
 status: verified
+
+zh:
+  title: '以撒与亚比米勒立和平之约'
+  summary: '亚比米勒带着亚户撒和非各从基拉耳来请求立约，因为他看出耶和华与以撒同在。他们一同吃饭，第二天早晨起誓，和平分手；当天他们在示巴井找到水。'
+  reason: '《洞悉圣经》“亚比米勒”第2条和“以撒”第13段把这事放在亚伯拉罕死后（公元前1843年）；创26:34接着讲以扫的婚事，是公元前1818年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

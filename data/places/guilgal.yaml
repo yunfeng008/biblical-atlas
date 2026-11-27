@@ -4,9 +4,15 @@ name: Guilgal
 names:
 - name: Guilgal
   note: Perspicacia le da el sentido de «rodadura»; Jos 5:9 cuenta por qué se llamó así.
+  zh:
+    name: '吉甲'
+    note: '《洞悉圣经》解释它的意思是“滚动”；书5:9讲了它为什么叫这个名字。'
 - name: Guibeat-Haaralot
   note: Colina de los prepucios (nota de Jos 5:3), donde Josué circuncidó al pueblo. Perspicacia dice que el sitio acabó conociéndose
     como Guilgal.
+  zh:
+    name: '基比哈·哈拉洛'
+    note: '包皮山（书5:3的注释），约书亚在那里给百姓行割礼。《洞悉圣经》说，这个地方后来被称为吉甲。'
 type: city
 lat: 31.881883
 lon: 35.459969
@@ -41,18 +47,33 @@ links:
 - title: 'Perspicacia: «Guilgal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guilgal/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“吉甲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%89%E7%94%B2/'
 - title: Josué 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/4/
   type: bible
+  zh:
+    title: '约书亚记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/4/'
 - title: Josué 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/9/
   type: bible
+  zh:
+    title: '约书亚记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/9/'
 - title: Josué 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/14/
   type: bible
+  zh:
+    title: '约书亚记 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/14/'
 - title: Miqueas 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/miqueas/6/
   type: bible
+  zh:
+    title: '弥迦书 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BC%A5%E8%BF%A6%E4%B9%A6/6/'
 not_claimed:
 - 'Que sea con seguridad la Guilgal de Os 4:15; 9:15; 12:11 y Am 4:4; 5:5, que el atlas pone en guilgal-cerca-de-betel: Perspicacia
   «Guilgal», núm. 2, solo admite que quizá fuera esta.'
@@ -60,5 +81,16 @@ history:
 - date: '2026-09-29'
   change: La razón cita también Miq 6:5, que nombra esta Guilgal; la ficha se fundió con la de Miqueas.
   source: miqueas-6
+  zh:
+    change: '理由中也引用弥6:5，那处经文提到这个吉甲；本条目已与弥迦条目合并。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '吉甲'
+  summary: '以色列人在约旦河西的第一个营地，在耶利哥东界。约书亚在那里立起从约旦河取来的十二块石头，从那里指挥征服。'
+  reason: '《洞悉圣经》“吉甲”第1条第1-3段；书4:19、20和弥6:5。不是第2条那个伯特利附近的吉甲。OpenBible：只有一个点。'
+  coord_note: '凯尔贝特·梅弗吉尔，OpenBible 的首选认定，在古耶利哥东北约2公里。《洞悉圣经》只把它当作一个建议，不是确定的地点。'
+  not_claimed:
+  - '何4:15、9:15、12:11和摩4:4、5:5说的吉甲肯定就是这个，地图把那些经文放在伯特利附近的吉甲：《洞悉圣经》“吉甲”第2条只承认可能就是这个。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: abidan
 name: Abidán
 names:
 - name: Abidán
+  zh:
+    name: 亚比但
 perspicacia: '1200000033'
 summary: Hijo de Guideoní y jefe de la tribu de Benjamín en el censo del segundo año tras el éxodo. Mandaba a los 35.400 benjaminitas,
   acampados al oeste del tabernáculo.
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Abidán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abid%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比旦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E6%97%A6/
 relations:
 - type: kin
   person: guideoni
@@ -31,6 +36,8 @@ relations:
   reason: Nú 1:11 y 2:22 lo llaman hijo de Guideoní.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:11和2:22称他为基多尼的儿子。
 - type: accompanies
   person: moises
   word: companion
@@ -40,6 +47,8 @@ relations:
   reason: 'Nú 1:4, 11, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、11、44：他是与摩西、亚伦一起登记以色列人的十二位首领之一。
 - type: accompanies
   person: aaron
   word: companion
@@ -49,5 +58,14 @@ relations:
   reason: 'Nú 1:4, 11, 44: fue uno de los doce jefes que estuvieron con Moisés y Aarón para registrar a Israel.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民1:4、11、44：他是与摩西、亚伦一起登记以色列人的十二位首领之一。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 亚比但
+  reason: 《洞悉圣经》“亚比但”；民1:11、16；2:22、23。
+  summary: 基多尼的儿子，出埃及后第二年人口普查时便雅悯支派的首领。他率领35400名便雅悯人，在会幕西边安营。
+  checked_on: '2026-11-27'
+  status: pending

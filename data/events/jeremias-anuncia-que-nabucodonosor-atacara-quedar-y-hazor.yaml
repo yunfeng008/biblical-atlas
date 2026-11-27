@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 625 y 580 a.e.c. (tiempo narrativo: con Nabucodonosor ya rey de Babilonia, durante la obra de Jeremías)'
+  zh:
+    text: 公元前625–580年（叙事时间：尼布甲尼撒已经是巴比伦王，耶利米传道期间）
 places:
 - quedar
 - hazor-de-arabia
@@ -33,10 +35,22 @@ links:
 - title: Jeremías 49 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/49/
   type: bible
+  zh:
+    title: 耶利米书 49（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/49/
 history:
 - date: '2026-10-13'
   change: 'Sale de la serie jeremias (orden 49028): el capítulo no nombra rey ni da año, y el libro va por temas, así que
     nada lo sitúa antes o después de los demás.'
   source: it-jeremias-libro
+  zh:
+    change: 从耶利米系列中去掉（顺序49028）：这一章没有提到王，也没有给出年份，耶利米书又是按主题编排的，所以没有什么能把它放在其他事件之前或之后。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米宣告尼布甲尼撒要攻打基达和夏琐
+  summary: 耶和华吩咐上去攻打基达和夏琐各国，这些东方民族安居乐业，没有城墙。尼布甲尼撒要夺走他们的帐篷、骆驼和牲畜，夏琐要永远荒凉。
+  reason: 耶49:28、30称尼布甲尼撒为王，他在公元前625年开始掌权（《洞悉圣经》“巴比伦”）；这卷书在公元前580年结束（圣经卷目）。没有地点：没有把任何人定位到具体地点。《洞悉圣经》“基达”说他打垮了基达。
+  checked_on: '2026-11-25'
+  status: pending

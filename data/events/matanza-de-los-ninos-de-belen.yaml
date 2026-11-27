@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: entre 1 a.e.c. y 1 e.c.
+  zh:
+    text: '公元前1年至公元1年之间'
 narrative_order:
   series: a7
   order: 7
@@ -33,5 +35,15 @@ links:
 - title: Mateo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/2/
   type: bible
+  zh:
+    title: '马太福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/2/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '希律王下令屠杀伯利恒的男婴'
+  summary: '占星家骗了希律王，他就按星星出现的时间，下令杀掉伯利恒及附近所有两岁以内的男婴。马太看出，耶利米预言的拉结的哭声应验了。'
+  reason: '附表A7-A第7行。《洞悉圣经》“希律”第1条（“屠杀男婴”一节）把屠杀定在他死前不久。经文没有说希律王在伯利恒：所以这个事件不定位任何人物。'
+  checked_on: '2026-11-25'
+  status: pending

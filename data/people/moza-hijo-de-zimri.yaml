@@ -3,6 +3,8 @@ id: moza-hijo-de-zimri
 name: Mozá
 names:
 - name: Mozá
+  zh:
+    name: 摩萨
 perspicacia: 1200003130#2
 disambiguation: Mozá hijo de Zimrí, de la casa de Saúl; no el Mozá de Judá, hijo de Caleb con Efá.
 summary: Benjamita descendiente del rey Saúl, hijo de Zimrí y padre de Bineá.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Mozá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Moz%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“摩撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E6%92%92/
 relations:
 - type: kin
   person: zimri-hijo-de-jehoada
@@ -26,7 +31,17 @@ relations:
   reason: '1Cr 8:36: Zimrí fue padre de Mozá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:36：心利是摩萨的父亲。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - moza-hijo-de-caleb
+
+zh:
+  disambiguation: 心利的儿子摩萨，属扫罗家族；不是犹大的摩萨、迦勒和以法生的儿子。
+  name: 摩萨
+  reason: 《洞悉圣经》“摩萨”第2条；代上8:33-37。
+  summary: 便雅悯人，是扫罗王的后代、心利的儿子、比尼亚的父亲。
+  checked_on: '2026-11-27'
+  status: pending

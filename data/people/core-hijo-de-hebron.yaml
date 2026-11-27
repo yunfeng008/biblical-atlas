@@ -3,6 +3,8 @@ id: core-hijo-de-hebron
 name: Coré
 names:
 - name: Coré
+  zh:
+    name: 可拉
 perspicacia: 1200002648#2
 summary: Judaíta de la rama de Caleb; el primero de los cuatro hijos de Hebrón que da 1 Crónicas 2:43.
 reason: Perspicacia «Coré», núm. 2; 1Cr 2:43.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Coré»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cor%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“可拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%AF%E6%8B%89/
 relations:
 - type: kin
   person: hebron-hijo-de-maresa
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:43: hijo de Hebrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:43：希伯仑的儿子。
 disambiguation: Coré hijo de Hebrón, de Judá; no Coré el levita rebelde, hijo de Izhar, ni Coré hijo de Esaú.
 distinct_from:
 - core-hijo-de-esau
@@ -31,3 +38,11 @@ distinct_from:
 - core-hijo-de-imna
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 希伯仑的儿子可拉，犹大人；不是反抗的利未人可拉（以斯哈的儿子），也不是以扫的儿子可拉。
+  name: 可拉
+  reason: 《洞悉圣经》“可拉”第2条；代上2:43。
+  summary: 迦勒一系的犹大人；代上2:43列出的希伯仑的四个儿子中的长子。
+  checked_on: '2026-11-27'
+  status: pending

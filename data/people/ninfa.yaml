@@ -3,6 +3,8 @@ id: ninfa
 name: Ninfa
 names:
 - name: Ninfa
+  zh:
+    name: '宁法'
 perspicacia: '1200003284'
 date:
   from: 60
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 60-61 e.c. (fecha de Colosenses)
+  zh:
+    text: '约公元60–61年（歌罗西书的写作时间）'
 summary: Cristiana en cuya casa se reunía una congregación a la que Pablo manda saludos. Perspicacia la sitúa en Colosas o
   en Laodicea, o cerca; su artículo sobre Laodicea la pone, al parecer, allí.
 reason: Perspicacia «Ninfa» y «Laodicea, laodicenses», párr. 5; Col 4:15. La fecha es la de Colosenses, hacia 60-61 según la
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Ninfa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ninfa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“宁法”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%81%E6%B3%95/'
 - title: Colosenses 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/colosenses/4/
   type: bible
+  zh:
+    title: '歌罗西书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%AD%8C%E7%BD%97%E8%A5%BF%E4%B9%A6/4/'
 relations:
 - type: lived_in
   place: laodicea
@@ -40,5 +50,13 @@ relations:
     reunía en su casa. «Ninfa» deja abierta también Colosas.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '西4:15在老底嘉的兄弟当中问候了她，《洞悉圣经》“老底嘉，老底嘉人”认为那个会众在她家里聚会。“宁法”条也留下了歌罗西的可能。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '宁法'
+  summary: '基督徒，她家里聚会一个会众，保罗向那个会众问安。《洞悉圣经》把她放在歌罗西或老底嘉，或附近；“老底嘉”条似乎把她放在老底嘉。'
+  reason: '《洞悉圣经》“宁法”和“老底嘉人”第5段；西4:15。日期是歌罗西书的写作时间，按圣经卷目约在60–61年。'
+  checked_on: '2026-11-25'
+  status: pending

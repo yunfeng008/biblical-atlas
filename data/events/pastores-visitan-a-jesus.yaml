@@ -11,6 +11,8 @@ date:
   text: c. 1 de octubre de 2 a.e.c.
   detail:
     month: tisri
+  zh:
+    text: '约公元前2年10月1日'
 narrative_order:
   series: a7
   order: 5
@@ -33,3 +35,10 @@ sources:
 - jy-cap-5
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '牧羊人来探望刚出生的孩子'
+  summary: '一位天使向伯利恒附近夜间在野地看守羊群的牧羊人报信说孩子出生了。他们赶快去，在马槽里找到了孩子，把听见的事传开。'
+  reason: '附录A7-A第5行。路2:8的学习注释和《洞悉圣经》“伯利恒”（第10段）解释说，牧羊人夜间露宿在野地，说明那是在10月中旬下雨之前。'
+  checked_on: '2026-11-25'
+  status: pending

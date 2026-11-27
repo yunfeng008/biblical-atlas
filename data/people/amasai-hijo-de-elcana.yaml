@@ -3,8 +3,13 @@ id: amasai-hijo-de-elcana
 name: Amasái
 names:
 - name: Amasái
+  zh:
+    name: 亚玛赛
 - name: Amasai
   note: Grafía de Perspicacia.
+  zh:
+    name: 亚玛赛
+    note: 《洞悉圣经》的拼写。
 perspicacia: 1200000221#1
 disambiguation: Amasái hijo de Elcaná (1Cr 6:25, 35); no es ninguno de los otros Amasái que numera Perspicacia «Amasai».
 distinct_from:
@@ -20,6 +25,9 @@ links:
 - title: 'Perspicacia: «Amasai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amasai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛赛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E8%B5%9B/
 relations:
 - type: kin
   person: elcana-padre-de-amasai
@@ -30,6 +38,8 @@ relations:
   reason: 1Cr 6:25.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:25。
 - type: kin
   person: ahimot
   word: brother
@@ -39,5 +49,15 @@ relations:
   reason: 1Cr 6:25 los da como hermanos, hijos de Elcaná.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:25说他们是兄弟，都是以利加拿的儿子。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 以利加拿的儿子亚玛赛（代上6:25、35）；不是《洞悉圣经》“亚玛赛”编号的其他亚玛赛。
+  name: 亚玛赛
+  reason: 《洞悉圣经》“亚玛赛”第1条；代上6:25、35。
+  summary: 哥辖的利未人，以利加拿的儿子、玛哈的父亲；先知撒母耳和大卫的歌者希幔的先祖。
+  checked_on: '2026-11-27'
+  status: pending

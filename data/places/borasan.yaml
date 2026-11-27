@@ -3,6 +3,8 @@ id: borasan
 name: Borasán
 names:
 - name: Borasán
+  zh:
+    name: 波拉珊
 type: city
 lat: 31.281372
 lon: 34.797404
@@ -22,8 +24,22 @@ links:
 - title: 'Perspicacia: «Borasán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Boras%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“波拉珊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E6%8B%89%E7%8F%8A/
 - title: 1 Samuel 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/30/
   type: bible
+  zh:
+    title: 撒母耳记上 30（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/30/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 波拉珊
+  summary: 大卫和他的人逃避扫罗时常经过的地方；它分得了从亚玛力人那里夺来的战利品。有些学者认为它是亚珊，西缅在别是巴附近的飞地。
+  reason: 《洞悉圣经》“波拉珊”；撒上30:30、31。OpenBible：只取这个点。
+  coord_note: 阿珊废墟的点，OpenBible 的第一个定点，《洞悉圣经》把它当作亚珊。《洞悉圣经》只说有些学者这样认为。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: ara-hijo-de-jeter
 name: Ará
 names:
 - name: Ará
+  zh:
+    name: 亚拉
 perspicacia: '1200000322'
 disambiguation: Ará hijo de Jéter; no Ará hijo de Ulá, también aserita, ni el cabeza de familia que volvió de Babilonia.
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Ará»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ar%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%8B%89/
 relations:
 - type: kin
   person: jeter-de-aser
@@ -27,5 +32,15 @@ relations:
   reason: 1Cr 7:38 lo cuenta entre los hijos de Jéter.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:38把他列在耶帖的儿子当中。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 耶帖的儿子亚拉；不是乌拉的儿子亚拉（也是亚设人），也不是从巴比伦回来的家族首领。
+  name: 亚拉
+  reason: 《洞悉圣经》“亚拉”；代上7:30、38。
+  summary: 亚设人，耶帖的儿子。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: mahat-hijo-de-amasai
 name: Máhat
 names:
 - name: Máhat
+  zh:
+    name: 玛哈
 perspicacia: 1200002845#1
 summary: Levita cohatita, hijo de Amasái y padre de Elcaná; antepasado de Samuel y de Hemán, el cantor de la casa de Jehová.
 reason: Perspicacia «Máhat», núm. 1; 1Cr 6:35.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Máhat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/M%C3%A1hat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%93%88/
 relations:
 - type: kin
   person: amasai-hijo-de-elcana
@@ -23,9 +28,19 @@ relations:
   reason: '1Cr 6:35: Máhat, «hijo de Amasái».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:35：玛哈，“亚玛赛的儿子”。
 disambiguation: El antepasado de Samuel y de Hemán (1Cr 6:35), Perspicacia «Máhat», núm. 1. No es el levita del mismo nombre,
   también hijo de Amasái, de tiempos de Ezequías (núm. 2).
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - mahat-levita-de-ezequias
+
+zh:
+  disambiguation: 撒母耳和希幔的先祖（代上6:35），《洞悉圣经》“玛哈”第1条。不是同名利未人、也是亚玛赛的儿子，属希西家时代（第2条）。
+  name: 玛哈
+  reason: 《洞悉圣经》“玛哈”第1条；代上6:35。
+  summary: 哥辖族的利未人，亚玛赛的儿子，以利加拿的父亲；撒母耳和耶和华殿的歌唱者希幔的先祖。
+  checked_on: '2026-11-27'
+  status: pending

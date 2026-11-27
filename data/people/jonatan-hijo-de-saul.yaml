@@ -3,6 +3,8 @@ id: jonatan-hijo-de-saul
 name: Jonatán
 names:
 - name: Jonatán
+  zh:
+    name: 约拿单
 perspicacia: 1200002506#2
 disambiguation: Jonatán hijo del rey Saúl; no el levita que fue sacerdote de Miqueas y de los danitas, ni los demás Jonatán
   que numera Perspicacia.
@@ -42,27 +44,51 @@ links:
 - title: 'Perspicacia: «Jonatán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jonat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8B%BF%E5%8D%95/
 - title: 1 Samuel 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/13/
   type: bible
+  zh:
+    title: 撒母耳记上 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/13/
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: 撒母耳记上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/
 - title: 1 Samuel 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/18/
   type: bible
+  zh:
+    title: 撒母耳记上 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/18/
 - title: 1 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/19/
   type: bible
+  zh:
+    title: 撒母耳记上 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/19/
 - title: 1 Samuel 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/20/
   type: bible
+  zh:
+    title: 撒母耳记上 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/20/
 - title: 1 Samuel 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/23/
   type: bible
+  zh:
+    title: 撒母耳记上 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/23/
 - title: 1 Samuel 31 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/31/
   type: bible
+  zh:
+    title: 撒母耳记上 31（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/31/
 relations:
 - type: kin
   person: saul
@@ -85,6 +111,8 @@ relations:
   reason: 1Sa 13:16, 22 lo llama hijo de Saúl.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上13:16、22称他为扫罗的儿子。
 - type: kin
   person: ahinoam-hija-de-ahimaaz
   word: mother
@@ -97,6 +125,8 @@ relations:
     50 no lo dice.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约拿单”第2条认为他是亚希暖的儿子；“亚希暖”第1条说她应该是他母亲。撒上14:49、50没有这样说。
 - type: tie
   person: david
   word: friend
@@ -112,6 +142,8 @@ relations:
   reason: '1Sa 18:1, 3: nace entre los dos una gran amistad y hacen un pacto; en 19:2 Jonatán lo protege.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上18:1、3：他们两个结下深厚的友谊，立了约；19:2约拿单保护他。
 - type: died_in
   place: monte-guilboa
   inferred: false
@@ -125,5 +157,15 @@ relations:
     2).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上31:1、2、8：非利士人在基利波山杀了他，那场仗在公元前1078年（《洞悉圣经》“约拿单”第2条）。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约拿单
+  disambiguation: 扫罗王的儿子约拿单；不是米迦和但人的利未人，也不是《洞悉圣经》编号的其他约拿单。
+  summary: 扫罗王的长子，勇敢的战士，大卫忠诚的朋友。他在迦巴和密抹打败非利士人，和大卫立约，在父亲面前为大卫辩护。公元前1078年，他和扫罗一起死在基利波山。
+  reason: 《洞悉圣经》“约拿单”第2条；撒上13:3；14:13-15；18:1-4；20:30-34；31:2。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: hoba
 name: Hobá
 names:
 - name: Hobá
+  zh:
+    name: '何拔'
 type: region
 lat: null
 lon: null
@@ -24,6 +26,10 @@ candidates:
   reason: Gé 14:15 la sitúa al norte de Damasco; es lo único seguro.
   note: 'Centro calculado por nosotros: 35 km al norte del punto de Damasco de OpenBible (33,5111 N; 36,3064 E). Radio nuestro.'
   coord_source: calculation
+  zh:
+    name: '在大马士革以北'
+    reason: '创14:15把它放在大马士革以北；这是唯一确定的。'
+    note: '我们算出来的中心：OpenBible 的大马士革点向北35公里（北纬33.5111度，东经36.3064度）。我们划的半径。'
 - name: Manantial de Hoba, entre Damasco y Palmira
   geometry:
     type: point
@@ -36,6 +42,9 @@ candidates:
   reason: Algunos eruditos la relacionan con ese manantial, que parece conservar el nombre.
   coord_source: openbible:a6779cd
   coord_url: https://www.openbible.info/geo/ancient/a6779cd/hobah
+  zh:
+    name: '何拔泉，在大马士革和帕尔米拉之间'
+    reason: '一些学者把它和那处泉联系起来，那处泉看来还保留着这个名字。'
 summary: Lugar al norte de Damasco hasta donde Abrán persiguió a los reyes que se habían llevado a Lot.
 reason: Perspicacia «Hobá»; Gé 14:15. Su sitio exacto no se conoce.
 sources:
@@ -46,5 +55,14 @@ links:
 - title: 'Perspicacia: «Hobá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hob%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“何拔”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E6%8B%94/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '何拔'
+  summary: '大马士革以北的地方，亚伯兰追赶掳走罗得的诸王，一直追到那里。'
+  reason: '《洞悉圣经》“何拔”；创14:15。不知道它的确切位置。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: rehabias
 name: Rehabías
 names:
 - name: Rehabías
+  zh:
+    name: '利哈比雅'
 perspicacia: '1200003678'
 summary: Levita, hijo único de Eliezer y nieto de Moisés. Tuvo muchísimos hijos, y la familia que fundó seguía existiendo
   en el reinado de David.
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Rehabías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rehab%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利哈比雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E5%93%88%E6%AF%94%E9%9B%85/'
 relations:
 - type: kin
   person: eliezer-hijo-de-moises
@@ -29,6 +34,8 @@ relations:
   reason: 1Cr 23:17 dice que Eliezer no tuvo más hijos que él; Perspicacia «Rehabías» lo llama hijo único de Eliezer.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上23:17说以利以谢除他以外没有别的儿子；《洞悉圣经》“利哈比雅”称他为以利以谢的独子。'
 - type: kin
   person: moises
   word: grandfather
@@ -39,5 +46,13 @@ relations:
   reason: 1Cr 26:24, 25 lo pone en la línea de Moisés por Eliezer; Perspicacia «Rehabías» lo llama nieto de Moisés.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上26:24、25把他列在以利以谢所出的摩西世系中；《洞悉圣经》“利哈比雅”称他为摩西的孙子。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '利哈比雅'
+  summary: '利未人，以利以谢的独子，摩西的孙子。他儿女极多，他所建立的家系在大卫统治时期仍然存在。'
+  reason: '《洞悉圣经》“利哈比雅”；代上23:17；24:21。'
+  checked_on: '2026-11-27'
+  status: pending

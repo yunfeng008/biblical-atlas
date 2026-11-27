@@ -3,6 +3,8 @@ id: baaseya
 name: Baaseyá
 names:
 - name: Baaseyá
+  zh:
+    name: 巴西雅
 perspicacia: '1200000527'
 summary: Levita guersonita, hijo de Malkiya y antepasado de Asaf, el músico del templo.
 reason: Perspicacia «Baaseyá»; 1Cr 6:40.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Baaseyá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baasey%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E8%A5%BF%E9%9B%85/
 relations:
 - type: kin
   person: malkiya-hijo-de-etni
@@ -23,5 +28,14 @@ relations:
   reason: '1Cr 6:40: Baaseyá, «hijo de Malkiya».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:40：巴西雅是“玛基雅的儿子”。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 巴西雅
+  reason: 《洞悉圣经》“巴西雅”；代上6:40。
+  summary: 革顺的利未人，玛基雅的儿子，圣殿乐师亚萨的祖先。
+  checked_on: '2026-11-27'
+  status: pending

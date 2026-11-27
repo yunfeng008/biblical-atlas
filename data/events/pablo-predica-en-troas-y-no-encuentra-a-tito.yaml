@@ -37,14 +37,30 @@ links:
 - title: 2 Corintios 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-corintios/2/
   type: bible
+  zh:
+    title: '哥林多后书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%90%8E%E4%B9%A6/2/'
 - title: 'Perspicacia: «Troas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Troas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“特洛阿斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%89%B9%E6%B4%9B%E9%98%BF%E6%96%AF/'
 search: Pablo Troas Tito 2 Corintios 2:12
 history:
 - date: '2026-09-29'
   change: 'Pasa de la serie 2-corintios a hechos con el número 2002, tras Hch 20:1: build.py ordena por serie y lo ponía antes
     de que Pablo dejara Éfeso. Perspicacia pone Éfeso, Troas y luego Macedonia.'
   source: it-corintios
+  zh:
+    change: '从哥林多后书系列转到使徒行传系列，编号2002，在徒20:1之后：构建脚本按系列排序，原来把它排在保罗离开以弗所之前。《洞悉圣经》给出的顺序是以弗所、特罗亚，然后是马其顿。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗在特罗亚传道，没等到提多就前往马其顿'
+  summary: '离开以弗所后，保罗在特罗亚停留传道，受到很好的接待。但从哥林多来的提多没有到；保罗心里不安，就告别他们，去了马其顿。'
+  reason: '《洞悉圣经》“特洛阿斯”第4段讲述了第三次旅程中的这次停留，停留多久不知道。“哥林多前书、后书”把它放在55年五旬节之后。使徒行传的记载没有提到这次停留。'
+  search: '保罗 特罗亚 提多 哥林多后书2:12'
+  checked_on: '2026-11-25'
+  status: pending

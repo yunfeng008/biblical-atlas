@@ -3,6 +3,8 @@ id: zeboim-de-benjamin
 name: Zeboím
 names:
 - name: Zeboím
+  zh:
+    name: '洗波音'
 type: city
 lat: 32.002953
 lon: 34.895503
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Zeboím»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zebo%C3%ADm/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“洗波音”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E6%B3%A2%E9%9F%B3/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '洗波音'
+  summary: '便雅悯人从巴比伦回来后住的城；不知道它在哪里。不是撒上13:18的洗波音谷。'
+  reason: '《洞悉圣经》“洗波音”第2条；尼11:31、34。OpenBible：只取这个点。'
+  coord_note: '萨比耶废墟，是 OpenBible 的认定。《洞悉圣经》不知道这个地方；只把它和哈第、尼巴拉、罗德一起提到。'
+  checked_on: '2026-11-25'
+  status: pending

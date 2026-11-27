@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: de 537 a 515 a.e.c.
+  zh:
+    text: '公元前537年至公元前515年'
 places:
 - jerusalen
 person: zorobabel
@@ -23,3 +25,10 @@ sources:
 search: Zorobabel
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '所罗巴伯，犹大省长'
+  summary: '居鲁士任命的省长，管理归回的人；该1:1在公元前520年称他为犹大省长。圣经没有说他什么时候卸任。'
+  reason: '《洞悉圣经》“所罗巴伯”条：由居鲁士任命，从公元前537年领导，直到公元前515年圣殿建成。'
+  search: '所罗巴伯'
+  checked_on: '2026-11-27'
+  status: pending

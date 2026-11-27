@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 618-617 a.e.c.
+  zh:
+    text: '公元前618–617年'
 places:
 - jerusalen
 summary: Tres meses y diez días en Jerusalén.
@@ -23,3 +25,10 @@ sources:
 search: Joaquín rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '约雅斤在犹大作王'
+  summary: '在耶路撒冷作王三个月零十天。'
+  reason: '日期出自附表A6-B；本王在位到继任者登基为止。在位年数见王下24章。'
+  search: '约雅斤 王'
+  checked_on: '2026-11-27'
+  status: pending

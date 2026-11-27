@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 10
+  zh:
+    text: '公元33年尼散月10日'
 places:
 - jerusalen
 - betania
@@ -53,5 +55,15 @@ history:
   change: 'Jerusalén pasa a primer lugar: la limpieza del templo es lo principal (Mt 21:12, 13), y el mapa situaba a Jesús
     en Betania.'
   source: mateo-21
+  zh:
+    change: '耶路撒冷排第一：洁净圣殿是主要的事（太21:12、13），地图却把耶稣定位在伯大尼。'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '咒诅无花果树，再次洁净圣殿'
+  summary: '往耶路撒冷去的路上，他咒诅了一棵不结果子的无花果树。在圣殿里，他赶出买卖的人，因为他们把祷告的殿变成了贼窝。'
+  reason: '附录A7-G的表格给出了日期和地点。《洞悉圣经》“伯大尼”（第4段）说无花果树在从伯大尼来的路上；附录B12-A。'
+  search: '咒诅无花果树 洁净圣殿'
+  checked_on: '2026-11-25'
+  status: pending

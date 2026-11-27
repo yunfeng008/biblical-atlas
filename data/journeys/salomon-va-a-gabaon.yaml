@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1037 y 1034 a.e.c. (tiempo narrativo: al principio del reinado, antes de empezar el templo)'
+  zh:
+    text: '公元前1037年到1034年之间（叙事时间：在位之初，建殿之前）'
 narrative_order:
   series: salomon
   order: 1
@@ -38,6 +40,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1037 y 1034 a.e.c. (tiempo narrativo: al principio del reinado, antes de empezar el templo)'
+    zh:
+      text: '公元前1037年到1034年之间（叙事时间：在位之初，建殿之前）'
   note: Antes de salir reúne a los jefes y jueces de todo Israel.
   reason: '2Cr 1:2, 3: Salomón convoca a Israel y sale con la congregación. Fecha del suceso jehova-se-aparece-a-salomon-en-gabaon.'
   sources:
@@ -45,6 +49,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发之前，他召集全以色列的首领和审判官。'
+    reason: '代下1:2、3：所罗门召集以色列人，和会众一起出发。“耶和华在基遍向所罗门显现”事件的日期。'
 - order: 2
   place: gabaon
   reference: 1Re 3:4-14; 2Cr 1:3-12
@@ -56,6 +63,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1037 y 1034 a.e.c. (tiempo narrativo: al principio del reinado, antes de empezar el templo)'
+    zh:
+      text: '公元前1037年到1034年之间（叙事时间：在位之初，建殿之前）'
   note: Mil sacrificios en el altar de cobre y el sueño en que pide sabiduría.
   reason: 1Re 3:4, 5 y 2Cr 1:3-7 nombran Gabaón, el lugar alto principal. Fecha del suceso jehova-se-aparece-a-salomon-en-gabaon.
   sources:
@@ -64,6 +73,9 @@ stops:
   - it-gabaon
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在铜坛上献一千个祭牲，梦中求智慧。'
+    reason: '王上3:4、5和代下1:3-7提到基遍，是主要的邱坛。“耶和华在基遍向所罗门显现”事件的日期。'
 - order: 3
   place: jerusalen
   reference: 1Re 3:15; 2Cr 1:13
@@ -75,6 +87,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1037 y 1034 a.e.c. (tiempo narrativo: al principio del reinado, antes de empezar el templo)'
+    zh:
+      text: '公元前1037年到1034年之间（叙事时间：在位之初，建殿之前）'
   note: Ofrece sacrificios delante del arca del pacto y da un banquete a sus siervos.
   reason: '1Re 3:15 y 2Cr 1:13: al despertar vuelve a Jerusalén. Fecha del suceso jehova-se-aparece-a-salomon-en-gabaon.'
   sources:
@@ -82,3 +96,12 @@ stops:
   - 2-cronicas-1
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在约柜前献祭，给臣仆摆设宴席。'
+    reason: '王上3:15和代下1:13：他醒来回到耶路撒冷。“耶和华在基遍向所罗门显现”事件的日期。'
+zh:
+  name: '所罗门去基遍'
+  summary: '所罗门召集以色列的首领，和会众去基遍，那里有会幕。他献了一千个祭牲，耶和华在梦中答应赐他智慧。后来他回到耶路撒冷。'
+  reason: '王上3:4-15和代下1:2-13记述出发、异梦和返回。“耶和华在基遍向所罗门显现”事件的日期。'
+  checked_on: '2026-11-27'
+  status: pending

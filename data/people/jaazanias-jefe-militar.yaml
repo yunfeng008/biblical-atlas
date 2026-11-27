@@ -3,10 +3,18 @@ id: jaazanias-jefe-militar
 name: Jaazanías
 names:
 - name: Jaazanías
+  zh:
+    name: 雅撒尼亚
 - name: Jezanías
   note: Otra forma de su nombre, según Perspicacia (Jer 40:8; 42:1).
+  zh:
+    name: 耶撒尼亚
+    note: 据《洞悉圣经》，他的名字的另一种形式（耶40:8；42:1）。
 - name: Azarías
   note: Así lo llama Jer 43:2; Perspicacia «Jezanías» dice que es el mismo jefe.
+  zh:
+    name: 亚撒利雅
+    note: 耶43:2这样称呼他；《洞悉圣经》“耶撒尼亚”说他就是那位首领。
 disambiguation: El jefe militar hijo del maacatita; Perspicacia registra otros tres hombres llamados Jaazanías. Jer 43:2 lo
   llama Azarías, y no es ninguno de los otros Azarías que numera Perspicacia.
 distinct_from:
@@ -48,6 +56,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c.
+  zh:
+    text: 公元前607年
 perspicacia: 1200002264#4
 summary: Jefe militar de Judá, hijo de un maacatita, que se unió a Guedalías en Mizpá tras 607 a.e.c. Después persiguió a
   Ismael y ayudó a llevar a Egipto al resto del pueblo.
@@ -66,9 +76,15 @@ links:
 - title: 'Perspicacia: «Jaazanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jaazan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅撒尼亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%92%92%E5%B0%BC%E4%BA%9A/
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: 列王纪下 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/
 relations:
 - type: lived_in
   place: egipto
@@ -80,6 +96,8 @@ relations:
   reason: '2Re 25:26: los jefes del ejército se fueron a Egipto; Perspicacia «Jaazanías», núm. 4, dice que él fue uno de ellos.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 王下25:26：众军长都去了埃及；《洞悉圣经》“雅撒尼亚”第4条说他是其中之一。
 - type: kin
   person: hosaya-padre-de-jezanias
   word: father
@@ -93,5 +111,15 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶42:1称他为耶撒尼亚，是何沙雅的儿子；《洞悉圣经》“何沙雅”第1条和“耶撒尼亚”说他就是雅撒尼亚那位首领。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 玛迦人的儿子（军长）；《洞悉圣经》还记载另外三位名叫雅撒尼亚的人。耶43:2称他为亚撒利雅，他不是《洞悉圣经》编号的其他亚撒利雅。
+  name: 雅撒尼亚
+  reason: 《洞悉圣经》“雅撒尼亚”第4条；王下25:23、26；耶40:7、8；41:11-16；43:1-5。
+  summary: 犹大的军长，是玛迦人的儿子；公元前607年之后，他在米斯巴加入基大利。后来他追赶以实玛利，又帮助把余民带到埃及。
+  checked_on: '2026-11-27'
+  status: pending

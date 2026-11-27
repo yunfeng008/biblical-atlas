@@ -3,6 +3,8 @@ id: ahumai
 name: Ahumái
 names:
 - name: Ahumái
+  zh:
+    name: 亚户买
 perspicacia: '1200000174'
 summary: Judaíta, el primero de los dos hijos de Jáhat que se nombran; de ellos salieron las familias de los zoratitas.
 reason: Perspicacia «Ahumai»; 1Cr 4:2.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Ahumai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahumai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚户买”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%88%B7%E4%B9%B0/
 relations:
 - type: kin
   person: jahat-hijo-de-reaya
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 4:2: Jáhat fue padre de Ahumái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:2：雅哈是亚户买的父亲。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚户买
+  reason: 《洞悉圣经》“亚户买”；代上4:2。
+  summary: 犹大人，是雅哈所生的两个儿子中的长子；琐拉人的家族出自他们。
+  checked_on: '2026-11-27'
+  status: pending

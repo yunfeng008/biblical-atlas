@@ -2,6 +2,8 @@
 id: israel-sale-del-desierto-de-sinai
 title: Israel sale del desierto de Sinaí
 date:
+  zh:
+    text: '公元前1512年西弗月（以珥月）20日'
   from: -1511
   to: -1511
   precision: day
@@ -52,8 +54,21 @@ links:
 - title: Números 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/10/
   type: bible
+  zh:
+    title: '民数记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/10/'
 - title: 'Perspicacia: «Sinaí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sina%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西奈”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%A5%88/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人离开西奈旷野'
+  summary: '云彩升起，百姓第一次出发，一个支派接一个支派：犹大在前，然后是流便、以法莲，最后是但。他们从耶和华的山出发，走了三天，约柜在前头，往巴兰去。'
+  reason: '民10:11给出出埃及后第二年第二个月20日，研究3把出埃及定在公元前1513年。《洞悉圣经》“西奈”和“巴兰”：在山边住了将近一年后，他们往巴兰去。'
+  checked_on: '2026-11-25'
+  status: pending

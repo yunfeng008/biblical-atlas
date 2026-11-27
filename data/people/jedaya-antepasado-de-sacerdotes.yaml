@@ -3,6 +3,8 @@ id: jedaya-antepasado-de-sacerdotes
 name: Jedayá
 names:
 - name: Jedayá
+  zh:
+    name: 耶大雅
 perspicacia: 1200002356#5
 summary: Antepasado de los 973 sacerdotes que volvieron de Babilonia con Zorobabel. Perspicacia ve muy probable que fueran
   de la casa sacerdotal de Jedayá de tiempos de David.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jedayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeday%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶大雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%A4%A7%E9%9B%85/
 not_claimed:
 - 'Que el Jesúa de Esd 2:36 sea con seguridad el sacerdote de la novena división de David: Perspicacia «Jedayá», núm. 5, deja
   abierto que lo una a la línea del sumo sacerdote.'
@@ -29,6 +34,8 @@ relations:
   reason: 'Esd 2:36: sus descendientes se cuentan entre los sacerdotes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 拉2:36：他的后裔被算在祭司之中。
 - type: kin
   person: jesua-de-tiempos-de-david
   word: relative
@@ -42,6 +49,8 @@ relations:
     núm. 1; «Jedayá», núm. 5, deja abierto un lazo con la línea del sumo sacerdote.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 拉2:36只说“耶书亚家”。《洞悉圣经》“耶书亚”第1条认为他很可能就是第九班的耶书亚；“耶大雅”第5条没有排除他与大祭司一系的联系。
 - type: same_as
   person: jedaya-de-tiempos-de-david
   certainty: probable
@@ -53,6 +62,8 @@ relations:
     3.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶大雅”第5条：拉2:36的祭司很可能出自第3条那个耶大雅的父家。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -64,3 +75,13 @@ distinct_from:
 - jedaya-antepasado-de-uzi
 disambiguation: 'Jedayá núm. 5 de Perspicacia: antepasado de los sacerdotes de Esd 2:36. No es el sacerdote que vivió en Jerusalén
   (núm. 4).'
+
+zh:
+  disambiguation: 《洞悉圣经》“耶大雅”第5条：拉2:36祭司的先祖。不是住在耶路撒冷的祭司（第4条）。
+  name: 耶大雅
+  not_claimed:
+  - 拉2:36的耶书亚肯定就是大卫第九班的祭司：《洞悉圣经》“耶大雅”第5条没有排除他与大祭司一系的联系。
+  reason: 《洞悉圣经》“耶大雅”第5条；拉2:36。
+  summary: 973位祭司的先祖，他们和所罗巴伯一起从巴比伦回来。《洞悉圣经》认为他们很可能出自大卫时代耶大雅的祭司父家。
+  checked_on: '2026-11-27'
+  status: pending

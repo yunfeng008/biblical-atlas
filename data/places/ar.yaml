@@ -3,8 +3,13 @@ id: ar
 name: Ar
 names:
 - name: Ar
+  zh:
+    name: '亚珥'
 - name: Ar de Moab
   note: Así la llama Nú 21:28.
+  zh:
+    name: '摩押的亚珥'
+    note: '民21:28如此称呼它。'
 type: city
 lat: 31.359913
 lon: 35.782764
@@ -25,8 +30,21 @@ links:
 - title: 'Perspicacia: «Ar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8F%A5/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '亚珥'
+  summary: '摩押的一座城，可能是其首都，位于亚嫩谷南坡。其名有时指整个摩押。民21:28的谚语说，火从希实本发出，烧灭了它。'
+  reason: '《洞悉圣经》“亚珥”；民21:15、28。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在亚嫩河以南的基尔贝特巴卢阿的点。《洞悉圣经》不知确切位置。'
+  checked_on: '2026-11-25'
+  status: pending

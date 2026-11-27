@@ -3,6 +3,8 @@ id: nabopolasar
 name: Nabopolasar
 names:
 - name: Nabopolasar
+  zh:
+    name: 拿波帕拉撒
 perspicacia: null
 date:
   from: -644
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 645-625 a.e.c.
+  zh:
+    text: 约公元前645-625年
 summary: Rey de Babilonia que abrió la dinastía caldea y padre de Nabucodonosor. En su año 14, con el medo Ciaxares como aliado,
   tomó Nínive (632 a.e.c.). La Biblia no lo nombra.
 reason: Perspicacia «Babilonia», núm. 1 (dinastía hacia 645), «Nínive» (su año 14 fue 632 y el 21, 625) y «Medos, Media», párr.
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Medos, Media»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Medos-Media/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米底亚人米底亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%BA%95%E4%BA%9A%E4%BA%BA%E7%B1%B3%E5%BA%95%E4%BA%9A/
 - title: 'Perspicacia: «Nínive»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%ADnive/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼尼微”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B0%BC%E5%BE%AE/
 relations:
 - type: lived_in
   place: babilonia
@@ -39,5 +49,14 @@ relations:
   reason: Perspicacia lo presenta como rey de Babilonia, donde empezó su dinastía.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》把他说成巴比伦王，在那里开创了王朝。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 拿波帕拉撒
+  reason: 《洞悉圣经》“巴比伦”第1条（王朝约在公元前645年）、“尼尼微”（他第十四年是公元前632年，第二十一年是公元前625年）和“玛代人、玛代”第12、13段。
+  summary: 巴比伦王，开创迦勒底王朝，是尼布甲尼撒的父亲。他在位第十四年，与玛代人基亚克萨雷结盟，攻取尼尼微（公元前632年）。圣经没有提到他。
+  checked_on: '2026-11-27'
+  status: pending

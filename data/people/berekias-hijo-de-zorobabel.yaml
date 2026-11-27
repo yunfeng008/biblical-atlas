@@ -3,6 +3,8 @@ id: berekias-hijo-de-zorobabel
 name: Berekías
 names:
 - name: Berekías
+  zh:
+    name: 比利家
 perspicacia: 1200000650#4
 disambiguation: Berekías hijo de Zorobabel (núm. 4 de Perspicacia); no el padre del profeta Zacarías.
 summary: Hijo de Zorobabel, de la línea de David por Salomón.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Berekías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Berek%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比利基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%88%A9%E5%9F%BA%E9%9B%85/
 relations:
 - type: kin
   person: zorobabel
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 3:19, 20: uno de los hijos de Zorobabel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:19、20：所罗巴伯的儿子之一。
 distinct_from:
 - berekias-hijo-de-ido
 - berekias-hijo-de-asa
@@ -35,3 +42,11 @@ distinct_from:
 - berekias-hijo-de-mesezabel
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 所罗巴伯的儿子比利家（《洞悉圣经》第4条）；不是先知撒迦利亚的父亲。
+  name: 比利家
+  reason: 《洞悉圣经》“比利家”；代上3:19、20。
+  summary: 所罗巴伯的儿子，大卫经所罗门一系的后代。
+  checked_on: '2026-11-27'
+  status: pending

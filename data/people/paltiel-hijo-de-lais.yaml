@@ -4,8 +4,14 @@ name: Paltiel
 names:
 - name: Paltí
   note: Forma breve de 1Sa 25:44; Perspicacia «Paltí», núm. 2, remite a «Paltiel», núm. 2.
+  zh:
+    name: 帕提
+    note: 撒上25:44的简称；《洞悉圣经》“帕提”第2条转到“帕铁”第2条。
 - name: Paltiel
   note: Así lo llama 2Sa 3:15.
+  zh:
+    name: 帕铁
+    note: 撒下3:15这样称呼他。
 perspicacia: 1200003371#2
 disambiguation: Paltí o Paltiel hijo de Lais, de Galim, segundo marido de Mical; no Paltí hijo de Rafú, el espía, ni Paltiel
   hijo de Azán.
@@ -24,9 +30,15 @@ links:
 - title: 'Perspicacia: «Paltiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Paltiel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“帕铁”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%95%E9%93%81/
 - title: 1 Samuel 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/25/
   type: bible
+  zh:
+    title: 撒母耳记上 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/25/
 relations:
 - type: kin
   person: lais-de-galim
@@ -38,6 +50,8 @@ relations:
   reason: '1Sa 25:44: Paltí hijo de Lais.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上25:44：拉亿的儿子帕提。
 - type: kin
   person: mical
   word: wife
@@ -49,6 +63,8 @@ relations:
   reason: '1Sa 25:44: Saúl le había dado a su hija Mical, que era esposa de David.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上25:44：扫罗把女儿米甲给了他，米甲本是大卫的妻子。
 - type: lived_in
   place: galim
   inferred: false
@@ -58,5 +74,15 @@ relations:
   reason: 1Sa 25:44 lo da como de Galim, y Perspicacia «Galim» dice que vivía allí.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上25:44说他是迦琳人，《洞悉圣经》“迦琳”说他住在那里。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 拉亿的儿子帕提（帕铁），迦琳人，米甲的第二任丈夫；不是探子拉孚的儿子帕提，也不是亚散的儿子帕铁。
+  name: 帕提
+  reason: 《洞悉圣经》“帕铁”第2条和“帕提”第2条；撒上25:44；撒下3:13-16。
+  summary: 拉亿的儿子，迦琳人。大卫逃亡期间，扫罗把米甲给他为妻。大卫作王后索回米甲，他含泪送了她一段路，直到押尼珥命令他回去。
+  checked_on: '2026-11-27'
+  status: pending

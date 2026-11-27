@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+  zh:
+    text: '约公元前1450年到约1173年之间（叙事时间：约书亚死后、耶弗他开始作士师之前）'
 companions: []
 summary: Ehúd lleva el tributo a Eglón, rey de Moab, en Jericó. Al llegar a las imágenes talladas de Guilgal se vuelve, lo
   mata a solas y huye a Seirá; con los de Efraín corta a Moab los vados del Jordán.
@@ -38,6 +40,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：约书亚死后、耶弗他开始作士师之前）'
   note: Entrega el tributo y despide a los que lo llevaban. El texto no dice de dónde salió.
   reason: Jue 3:13 dice que Eglón tomó la ciudad de las palmeras, y La Atalaya del 15 de marzo de 1997 pone allí su palacio.
     Fecha del suceso «Ehúd mata a Eglón, rey de Moab».
@@ -47,6 +51,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他交上贡物，打发抬贡物的人回去。经文没有说他从哪里出发。'
+    reason: '士3:13说伊矶伦夺取棕树城，《守望台》1997年3月15日号把他的王宫定在那里。日期见“以笏杀死摩押王伊矶伦”事件。'
 - order: 2
   place: guilgal
   reference: Jue 3:19
@@ -58,6 +65,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：约书亚死后、耶弗他开始作士师之前）'
   note: Las imágenes talladas, o canteras.
   reason: 'Jue 3:19: al llegar a las imágenes talladas de Guilgal, Ehúd da media vuelta. La Atalaya calcula unos dos kilómetros
     desde el palacio. Fecha del suceso «Ehúd mata a Eglón, rey de Moab».'
@@ -67,6 +76,9 @@ stops:
   - it-guilgal
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '雕像，或采石场。'
+    reason: '士3:19：到了吉甲的雕像那里，以笏转身回去。《守望台》估计离王宫约两公里。日期见“以笏杀死摩押王伊矶伦”事件。'
 - order: 3
   place: jerico
   reference: Jue 3:19-25
@@ -78,6 +90,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：约书亚死后、耶弗他开始作士师之前）'
   note: Lo mata a solas en la habitación de la azotea y sale dejando las puertas cerradas.
   reason: Jue 3:20-23 cuenta la muerte de Eglón en su palacio. Fecha del suceso «Ehúd mata a Eglón, rey de Moab».
   sources:
@@ -85,6 +99,9 @@ stops:
   - w97-ehud
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他独自在楼上的房间杀死伊矶伦，出来时把门锁上。'
+    reason: '士3:20-23记载伊矶伦在王宫里被杀。日期见“以笏杀死摩押王伊矶伦”事件。'
 - order: 4
   place: seira
   reference: Jue 3:26
@@ -96,6 +113,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：约书亚死后、耶弗他开始作士师之前）'
   note: null
   reason: 'Jue 3:26: escapa, pasa otra vez por las imágenes talladas y se pone a salvo en Seirá. Fecha del suceso «Ehúd vence
     a Moab en los vados del Jordán».'
@@ -105,6 +124,8 @@ stops:
   - w97-ehud
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '士3:26：他逃走，再次经过雕像，在西拉安全脱身。日期见“以笏在约旦河的渡口打败摩押”事件。'
 - order: 5
   place: region-montanosa-de-efrain
   reference: Jue 3:27
@@ -116,6 +137,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：约书亚死后、耶弗他开始作士师之前）'
   note: Los israelitas bajan con él.
   reason: 'Jue 3:27: en la región montañosa de Efraín llama a los israelitas con el cuerno. Fecha del suceso «Ehúd vence a
     Moab en los vados del Jordán».'
@@ -124,6 +147,9 @@ stops:
   - w97-ehud
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '以色列人和他一起下来。'
+    reason: '士3:27：他在以法莲山区吹角，召集以色列人。日期见“以笏在约旦河的渡口打败摩押”事件。'
 - order: 6
   place: rio-jordan
   reference: Jue 3:28, 29
@@ -135,6 +161,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+    zh:
+      text: '约公元前1450年到约1173年之间（叙事时间：约书亚死后、耶弗他开始作士师之前）'
   note: Los vados hacia Moab; caen unos 10.000 moabitas.
   reason: 'Jue 3:28: bajan al Jordán y toman los pasos para que Moab no escape. Fecha del suceso «Ehúd vence a Moab en los
     vados del Jordán».'
@@ -143,3 +171,12 @@ stops:
   - it-ehud
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '通往摩押的渡口；约一万摩押人倒下。'
+    reason: '士3:28：他们下到约旦河，夺取渡口，不让摩押人逃走。日期见“以笏在约旦河的渡口打败摩押”事件。'
+zh:
+  name: '以笏拯救以色列人脱离摩押'
+  summary: '以笏把贡物送到耶利哥的摩押王伊矶伦那里。到了吉甲的雕像那里，他转身回去，独自杀死伊矶伦，逃往西拉；他和以法莲人一起，在约旦河的渡口截断摩押人。'
+  reason: '士师记3:15-30记载这次行程，《守望台》1997年3月15日号把伊矶伦的王宫定在耶利哥。没有确切年份：在约书亚去世之后、耶弗他开始作士师之前。'
+  checked_on: '2026-11-25'
+  status: pending

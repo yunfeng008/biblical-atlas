@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1737 y 1730 a.e.c. (tiempo narrativo: los siete años de abundancia que siguen al nombramiento de José)'
+  zh:
+    text: '公元前1737至1730年（叙事时间：约瑟受任命之后七年丰收的年间）'
 narrative_order:
   series: genesis
   order: 41052
@@ -35,5 +37,15 @@ links:
 - title: Génesis 41 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/41/
   type: bible
+  zh:
+    title: '创世记 41（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/41/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以法莲出生，约瑟的第二个儿子'
+  summary: '亚西纳在饥荒来临之前给约瑟生了第二个儿子。他给孩子起名叫以法莲，因为上帝使他在埃及多结果子。'
+  reason: '受任命之后，任命于公元前1737年（研究3）。雅各于公元前1728年来到（研究3），是饥荒第二年，所以丰收约在公元前1730年结束。《洞悉圣经》“以法莲”第1条：他出生在饥荒之前。'
+  checked_on: '2026-11-25'
+  status: pending

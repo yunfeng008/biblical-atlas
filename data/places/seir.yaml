@@ -3,12 +3,23 @@ id: seir
 name: Seír
 names:
 - name: Seír
+  zh:
+    name: '西珥'
 - name: Montañas de Seír
   note: Así la nombra Gé 14:6.
+  zh:
+    name: '西珥山地'
+    note: '创14:6这样称呼它。'
 - name: Región montañosa de Seír
   note: Así la llama Gé 36:8, 9.
+  zh:
+    name: '西珥山区'
+    note: '创36:8、9这样称呼它。'
 - name: Monte Seír
   note: Así llama Jos 24:4 a esta región montañosa. No es el monte Seír de la frontera norte de Judá (Jos 15:10).
+  zh:
+    name: '西珥山'
+    note: '书24:4这样称呼这片山区。这不是犹大北边边界的西珥山（书15:10）。'
 type: region
 lat: 30.1843
 lon: 35.3166
@@ -39,13 +50,28 @@ links:
 - title: 'Perspicacia: «Seír»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Se%C3%ADr/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%8F%A5/'
 - title: Génesis 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/32/
   type: bible
+  zh:
+    title: '创世记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/32/'
 history:
 - date: '2026-09-29'
   change: 'Dt 2:5, 12, 22: los hijos de Esaú desposeyeron a los horeos y Jehová les dio Seír; Perspicacia «Edom» y «Horeo»
     lo recogen.'
   source: deuteronomio-2
+  zh:
+    change: '申2:5、12、22：以扫的子孙夺取了何利人的地，耶和华将西珥赐给他们；《洞悉圣经》“以东”和“何利人”条目均有记载。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '西珥'
+  summary: '死海与亚喀巴湾之间的山区。亚伯兰时代住着何利人；以扫的后代把他们赶走，从耶和华承受那地为业。'
+  reason: '《洞悉圣经》“西珥”，第2条；创14:6。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible中该山区的代表点。'
+  checked_on: '2026-11-27'
+  status: pending

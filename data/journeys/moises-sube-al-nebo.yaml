@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1473 a.e.c.
+  zh:
+    text: '公元前1473年'
 companions: []
 summary: Acabados sus discursos, Moisés deja las llanuras de Moab y sube al Nebo, hasta la cima del Pisgá. Jehová le muestra
   la tierra prometida y allí muere, con 120 años.
@@ -39,6 +41,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1473 a.e.c.
+    zh:
+      text: '公元前1473年'
   note: Jehová le ordena subir, ver Canaán y morir en la montaña.
   reason: 'Dt 34:1: Moisés sube desde las llanuras desérticas de Moab. Fecha del suceso «Jehová manda a Moisés subir al monte
     Nebo».'
@@ -48,6 +52,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '耶和华命令他上山，看看迦南，死在山上。'
+    reason: '申34:1：摩西从摩押的旷野平原上山。“耶和华命令摩西上尼波山”事件的日期。'
 - order: 2
   place: monte-nebo
   reference: Dt 34:1-8
@@ -59,6 +66,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1473 a.e.c.
+    zh:
+      text: '公元前1473年'
   note: Ve la tierra desde la cima del Pisgá. Jehová lo entierra en un valle de Moab, frente a Bet-Peor.
   reason: Dt 34:1, 5 pone la subida al monte Nebo y la muerte en la tierra de Moab. Fecha del suceso «Muere Moisés en el monte
     Nebo».
@@ -68,3 +77,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他从毗斯迦山顶眺望那地。耶和华把他葬在摩押的一个山谷里，正对着伯·毗珥。'
+    reason: '申34:1、5说他上尼波山，死在摩押地。“摩西死在尼波山”事件的日期。'
+zh:
+  name: '摩西上尼波山'
+  summary: '讲完话，摩西离开摩押平原，上尼波山，到了毗斯迦山顶。耶和华让他看见应许之地，他死在那里，享年120岁。'
+  reason: '申32:48-52给出命令，申34:1-8记述上山和去世。研究3把摩西的死定在公元前1473年。'
+  checked_on: '2026-11-27'
+  status: pending

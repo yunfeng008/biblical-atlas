@@ -3,6 +3,8 @@ id: jeremias-sacerdote-firmante
 name: Jeremías
 names:
 - name: Jeremías
+  zh:
+    name: 耶利米
 perspicacia: 1200002421#9
 summary: Sacerdote, o la familia sacerdotal de ese nombre, entre los que sellaron en 455 a.e.c. el compromiso de andar en
   la Ley de Dios.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jeremías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 10:8 cierra la lista: «esos son los sacerdotes».'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼10:8结束这份名单：“这些都是祭司。”
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -34,3 +41,11 @@ distinct_from:
 - jeremias-profeta
 - jeremias-quinto-gadita
 disambiguation: Jeremías, sacerdote, o su casa, que selló la promesa de Ne 10 (Perspicacia «Jeremías», núm. 9).
+
+zh:
+  name: 耶利米
+  disambiguation: 耶利米，祭司或其家族，在尼10所记的承诺上盖印（《洞悉圣经》“耶利米”第9条）。
+  summary: 祭司，或该名的祭司家族，是公元前455年签署承诺遵行上帝律法的人之一。
+  reason: 《洞悉圣经》“耶利米”第9条；尼10:2。
+  checked_on: '2026-11-27'
+  status: pending

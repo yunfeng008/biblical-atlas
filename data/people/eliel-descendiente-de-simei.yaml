@@ -3,6 +3,8 @@ id: eliel-descendiente-de-simei
 name: Eliel
 names:
 - name: Eliel
+  zh:
+    name: 以利业
 perspicacia: 1200001302#3
 disambiguation: Eliel de la casa de Simeí; no el Eliel de la casa de Sasac, el antepasado de Samuel ni los demás Eliel.
 distinct_from:
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Eliel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%B8%9A/
 relations:
 - type: kin
   person: simei-padre-de-jaquim
@@ -34,6 +39,8 @@ relations:
   reason: 1Cr 8:21 lo pone entre los hijos de Simeí; Perspicacia «Eliel» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:21把他列在示每的儿子当中；《洞悉圣经》“以利业”没有说清他是儿子还是后代。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -42,5 +49,15 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单上的父家首领住在耶路撒冷。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 示每家族的以利业；不是沙煞家族的以利业、撒母耳的先祖，也不是其他以利业。
+  name: 以利业
+  reason: 《洞悉圣经》“以利业”第3条；代上8:20、21、28。
+  summary: 示每家族的便雅悯人。
+  checked_on: '2026-11-27'
+  status: pending

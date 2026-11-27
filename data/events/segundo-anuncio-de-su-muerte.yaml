@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Tras la Pascua de 32 e.c.
+  zh:
+    text: '公元32年逾越节之后'
 places:
 - galilea
 people:
@@ -35,5 +37,15 @@ history:
 - date: '2026-09-29'
   change: 'Se añade lo que cuenta Marcos: los discípulos no entendieron el anuncio y les daba miedo preguntar (Mr 9:32).'
   source: marcos-9
+  zh:
+    change: '加上马可记载的内容：门徒不明白这次预告，害怕问他（可9:32）。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '再次预告他的死'
+  summary: '走遍加利利的时候，耶稣再次告诉门徒，他会被交给人，被杀害，第三天复活。他们非常难过，不明白他的话，又害怕问他。'
+  reason: '附录A7-E的表格给出了时间和地点。《耶稣》第62章。'
+  search: '再次预告他的死'
+  checked_on: '2026-11-25'
+  status: pending

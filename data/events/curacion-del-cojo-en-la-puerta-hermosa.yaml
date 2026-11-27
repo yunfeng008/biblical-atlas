@@ -37,21 +37,42 @@ history:
   change: 'El año pasa de 33-34 a 33: Perspicacia «Herodes», núm. 2, pone la liberación del día siguiente en 33, poco después
     de Pentecostés.'
   source: it-herodes
+  zh:
+    change: '年份从33-34年改为33年：《洞悉圣经》“希律”第2条把第二天释放他们的时间定在33年，五旬节后不久。'
 - date: '2026-09-29'
   change: La nota decía que ninguna fuente daba el año; Perspicacia «Herodes» sí lo da.
   source: it-herodes
+  zh:
+    change: '注释原来认为没有任何来源给出年份；《洞悉圣经》“希律”确实给了。'
 - date: '2026-09-29'
   change: 'La curación pasa en una entrada del templo: el recinto del templo va primero y Jerusalén después, como en las demás
     escenas del templo.'
   source: hechos-3
+  zh:
+    change: '医治发生在圣殿的一个门口：圣殿院子排第一，耶路撒冷排第二，和其他圣殿场景一样。'
 - date: '2026-09-29'
   change: 'El discurso del Pórtico de Salomón (Hch 3:11-26) pasa a ser un suceso propio: cambian el sitio y la escena.'
   source: hechos-3
+  zh:
+    change: '所罗门廊下的讲道（徒3:11-26）另立一件事：地点和场景都变了。'
 - date: '2026-09-29'
   change: El resumen deja el discurso del Pórtico de Salomón, que ahora es un suceso aparte.
   source: hechos-3
+  zh:
+    change: '概述去掉所罗门廊下的讲道，现在它是单独的一件事。'
 - date: '2026-09-29'
   change: La razón cita solo los versículos de la curación y la fuente del año.
   source: it-herodes
+  zh:
+    change: '原因只引用医治的经文和年份的来源。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '彼得和约翰在美门医治一个瘸子'
+  summary: '在下午祷告的时候，彼得和约翰一起，奉耶稣的名医治了一个生来瘸腿、在美门讨饭的人；他和他们一起进了圣殿，赞美上帝。'
+  reason: '徒3:1-10和《为上帝的王国作彻底的见证》第4章（第1、2段）；《洞悉圣经》“彼得”把它算在他的神迹当中。年份出自《洞悉圣经》“希律”第2条。'
+  search: '美门 瘸子'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '《洞悉圣经》“希律”第2条把释放两位使徒的那天定在33年，五旬节后不久；《为上帝的王国作彻底的见证》第4章说，那是耶稣被定罪后的几个星期。'

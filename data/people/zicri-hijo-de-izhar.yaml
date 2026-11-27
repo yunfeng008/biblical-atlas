@@ -3,6 +3,8 @@ id: zicri-hijo-de-izhar
 name: Zicrí
 names:
 - name: Zicrí
+  zh:
+    name: 细基利
 perspicacia: 1200004728#1
 disambiguation: Zicrí hijo de Izhar; no ninguno de los otros once Zicrí que distingue Perspicacia.
 summary: Levita, tercer hijo de Izhar en la lista y nieto de Cohat.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Zicrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zicr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“齐基利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BD%90%E5%9F%BA%E5%88%A9/
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: 出埃及记 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/
 relations:
 - type: kin
   person: izhar-hijo-de-cohat
@@ -28,6 +36,8 @@ relations:
   reason: 'Éx 6:21: hijo de Izhar.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出6:21：以斯哈的儿子。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -42,3 +52,11 @@ distinct_from:
 - zicri-guerrero-efraimita
 - zicri-padre-de-joel
 - zicri-de-la-casa-de-abias
+
+zh:
+  disambiguation: 以斯哈的儿子细基利，不是《洞悉圣经》区分的其他十一位细基利。
+  name: 细基利
+  reason: 《洞悉圣经》“细基利”第1条；出6:21。
+  summary: 利未人，哥辖的孙子，在名单中是以斯哈的第三个儿子。
+  checked_on: '2026-11-27'
+  status: pending

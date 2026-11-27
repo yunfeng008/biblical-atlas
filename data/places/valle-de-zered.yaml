@@ -4,9 +4,15 @@ name: Valle de Zered
 names:
 - name: Valle de Zered
   note: La nota de Nú 21:12 da «wadi»; Perspicacia lo llama valle torrencial.
+  zh:
+    name: '撒烈溪'
+    note: '民21:12的注释作“干河谷”；《洞悉圣经》称它为干河谷。'
 - name: Wadi el-Hesa
   modern: true
   note: Uadi con el que Perspicacia suele identificar el valle torrencial; baja al extremo sureste del mar Muerto.
+  zh:
+    name: '海萨干河谷'
+    note: '《洞悉圣经》通常认定为这条干河谷的河道；它流向死海南端。'
 type: valley
 lat: 31.02701
 lon: 35.48533
@@ -28,8 +34,21 @@ links:
 - title: 'Perspicacia: «Zered, Valle torrencial de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zered-Valle-torrencial-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒烈溪谷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%83%88%E6%BA%AA%E8%B0%B7/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '撒烈溪'
+  summary: '流向死海南端的干河谷，把摩押和以东分开。以色列人在加低斯叛变后漂流三十八年，最后在它旁边安营。'
+  reason: '《洞悉圣经》“撒烈溪谷”和“以东”；民21:12。通常把它认定为海萨干河谷。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 给哈萨干河谷河道的代表点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: amarias-hebronita
 name: Amarías
 names:
 - name: Amarías
+  zh:
+    name: 亚玛利雅
 perspicacia: 1200000219#2
 disambiguation: El hebronita de 1Cr 23:19 y 24:23; no Amarías el antepasado de Sofonías ni los demás Amarías que numera Perspicacia.
 distinct_from:
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Amarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E5%88%A9%E9%9B%85/
 relations:
 - type: kin
   person: hebron-hijo-de-cohat
@@ -39,5 +44,15 @@ relations:
     de Hebrón.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上23:19和24:23把他列在希伯伦的儿子中第二位；《洞悉圣经》“亚玛利雅”第2条称他为希伯伦的后代。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 代上23:19和24:23的希伯伦人；不是西番雅的先祖亚玛利雅，也不是《洞悉圣经》编号的其他亚玛利雅。
+  name: 亚玛利雅
+  reason: 《洞悉圣经》“亚玛利雅”第2条；代上23:19；24:23。
+  summary: 希伯伦后裔的利未人，哥辖的儿子；大卫重组圣殿事奉时，他在希伯伦人名单上排第二。
+  checked_on: '2026-11-27'
+  status: pending

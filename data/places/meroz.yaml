@@ -3,6 +3,8 @@ id: meroz
 name: Meroz
 names:
 - name: Meroz
+  zh:
+    name: 米罗斯
 type: city
 lat: 33.032197
 lon: 35.529871
@@ -22,8 +24,21 @@ links:
 - title: 'Perspicacia: «Meroz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meroz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米罗斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%BD%97%E6%96%AF/
 - title: Jueces 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/5/
   type: bible
+  zh:
+    title: 士师记 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/5/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 的第一个定点基尔贝特·马鲁斯，也是《洞悉圣经》带保留提议的地点，在拿弗他利的基低斯以南约8公里。
+  name: 米罗斯
+  reason: 《洞悉圣经》“米罗斯”；士5:23。OpenBible：只取这个点。
+  summary: 位置不知道的地方，耶和华的天使咒诅了它的居民，因为巴拉跟西西拉作战时，他们没有来帮助。
+  checked_on: '2026-11-25'
+  status: pending

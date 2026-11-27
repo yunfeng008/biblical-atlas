@@ -3,6 +3,8 @@ id: ha-elef
 name: Ha-Élef
 names:
 - name: Ha-Élef
+  zh:
+    name: '哈以利弗'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,10 @@ candidates:
   reason: Jos 18:25-28 la nombra entre las ciudades de Benjamín de esa región, como Gabaón, Ramá y Guibeá.
   coord_source: calculation
   note: 'Centro nuestro: media de los puntos de Gabaón, Ramá y Guibeá de OpenBible. Radio nuestro.'
+  zh:
+    name: '耶路撒冷以北的山区'
+    reason: '书18:25-28把它列在那个地区的便雅悯城市当中，像基遍、拉玛和基比亚。'
+    note: '我们定的中心：OpenBible 的基遍、拉玛、基比亚三点的平均值。我们划的半径。'
 summary: Ciudad de Benjamín de lugar desconocido. Hay quien la une a Zelá como un solo nombre, pero así la lista no llegaría
   a las catorce ciudades que da el texto.
 reason: Perspicacia «Ha-élef» y «Zelá, Zelah»; Jos 18:28. Zona calculada por nosotros.
@@ -36,8 +42,20 @@ links:
 - title: 'Perspicacia: «Ha-élef»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ha-%C3%A9lef/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈以利弗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E4%BB%A5%E5%88%A9%E5%BC%97/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈以利弗'
+  summary: '便雅悯的一座城，位置不知道。有人把它和洗拉连成一个名字，但这样那份名单就达不到经文说的十四座城。'
+  reason: '《洞悉圣经》“哈以利弗”和“洗拉”；书18:28。我们算出来的区域。'
+  checked_on: '2026-11-25'
+  status: pending

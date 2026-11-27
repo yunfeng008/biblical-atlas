@@ -3,12 +3,20 @@ id: lehi
 name: Lehí
 names:
 - name: Lehí
+  zh:
+    name: 利希
 - name: Ramat-Lehí
   note: Nombre que le puso Sansón tras vencer con la quijada (Jue 15:17); según la nota al pie, significa ‘lugar encumbrado
     de la quijada’.
+  zh:
+    name: 拉末利希
+    note: 参孙用驴腮骨得胜后给它起的名字（士15:17）；按脚注的意思是“腮骨高地”。
 parts:
 - name: En-Hacore
   note: La fuente de Lehí que Dios abrió para Sansón (Jue 15:19), ‘fuente del que llama’. Perspicacia la escribe En-haqore.
+  zh:
+    name: 隐哈歌利
+    note: 利希的泉，上帝为参孙打开的（士15:19），意思是“呼求者的泉”。《洞悉圣经》拼作 En-haqore。
 type: region
 lat: 31.748796
 lon: 35.001006
@@ -33,8 +41,21 @@ links:
 - title: 'Perspicacia: «Lehí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Leh%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“利希”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E5%B8%8C/
 - title: Jueces 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/15/
   type: bible
+  zh:
+    title: 士师记 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/15/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: 基尔贝特·苏亚格，OpenBible 的第一个定点。《洞悉圣经》只把它当作提议，在伯示麦以东不到3公里。
+  name: 利希
+  reason: 《洞悉圣经》“利希”、“拉末利希”和“隐哈歌利”；士15:9-19；撒下23:11。2023年9月的《守望台》把它放在犹大的可能性较大。OpenBible：只取这个点。
+  summary: 犹大的地方，确切位置不知道，非利士人在那里找参孙，参孙用驴腮骨杀了一千人。隐哈歌利泉在那里为他涌出。后来沙玛在利希打败了非利士人。
+  checked_on: '2026-11-25'
+  status: pending

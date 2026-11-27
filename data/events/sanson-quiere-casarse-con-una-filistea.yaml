@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en vida de Sansón, después de Jefté)'
+  zh:
+    text: 约公元前1173–公元前1117年之间（叙事时间：参孙在世时，耶弗他之后）
 narrative_order:
   series: jueces
   order: 14001
@@ -36,8 +38,21 @@ links:
 - title: Jueces 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/14/
   type: bible
+  zh:
+    title: 士师记 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/14/
 - title: 'Perspicacia: «Sansón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sans%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“参孙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%82%E5%AD%99/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 参孙想娶亭拿的非利士女子
+  summary: 在亭拿，参孙看中一个非利士女子，请父母为他娶她。父母宁愿他娶以色列女子，却不知道耶和华正藉此寻找机会攻击非利士人。
+  reason: 士14:1-4；《洞悉圣经》“玛挪亚”：父母反对。只有参孙在亭拿。年代：耶弗他之后（约公元前1173年，“耶弗他”），因为士师记几乎是按顺序的（“士师记”），扫罗之前（1117年，研究3）。
+  checked_on: '2026-11-25'
+  status: pending

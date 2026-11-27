@@ -3,6 +3,8 @@ id: eliezer-hijo-de-zicri
 name: Eliezer
 names:
 - name: Eliezer
+  zh:
+    name: 以利以谢
 perspicacia: 1200001304#5
 disambiguation: Eliezer hijo de Zicrí, caudillo de Rubén con David; no el de Damasco, ni el hijo de Moisés, ni el antepasado
   de Jesús.
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Eliezer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliezer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BB%A5%E8%B0%A2/
 relations:
 - type: kin
   person: zicri-padre-de-eliezer
@@ -36,6 +41,8 @@ relations:
   reason: '1Cr 27:16: Eliezer hijo de Zicrí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:16：以利以谢是细基利的儿子。
 - type: holds_office
   office: leader
   inferred: false
@@ -44,5 +51,15 @@ relations:
   reason: '1Cr 27:16, 22: era el líder de los rubenitas, uno de los príncipes de las tribus de Israel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:16、22：他是流便人的领袖，是以色列各支派的首领之一。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 细基利的儿子以利以谢，大卫时代流便人的首领；不是大马士革的以利以谢、摩西的儿子，也不是耶稣的先祖。
+  name: 以利以谢
+  reason: 《洞悉圣经》“以利以谢”第5条；代上27:16。
+  summary: 流便人，细基利的儿子。大卫王时代，他做流便人的首领。
+  checked_on: '2026-11-27'
+  status: pending

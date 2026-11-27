@@ -3,6 +3,8 @@ id: hezron
 name: Hezrón
 names:
 - name: Hezrón
+  zh:
+    name: '希斯伦'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,9 @@ candidates:
   reason: El texto lo pone entre Cadés-Barnea y Addar; OpenBible da este radio alrededor de ʽAin el-Qudeirat.
   coord_source: openbible:ad5c4a1
   coord_url: https://www.openbible.info/geo/ancient/ad5c4a1/hezron
+  zh:
+    name: '在加低斯·巴尼亚不到10公里处'
+    reason: '经文把它放在加低斯·巴尼亚和亚达珥之间；OpenBible 以库代拉特泉为中心给出这个半径。'
 summary: Lugar de la frontera sur de Judá, entre Cadés-Barnea y Addar. El relato paralelo de Números parece unirlo con Addar
   en el nombre Hazar-Addar, así que estaba cerca de Addar o era el mismo sitio.
 reason: Perspicacia «Hezrón», núm. 3, y «Addar», núm. 2; Jos 15:3. OpenBible solo lo sitúa a menos de 10 km de Cadés-Barnea.
@@ -36,8 +41,20 @@ links:
 - title: 'Perspicacia: «Hezrón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hezr%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希斯伦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E6%96%AF%E4%BC%A6/'
 - title: 'Perspicacia: «Addar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Addar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚达珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%BE%BE%E7%8F%A5/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '希斯伦'
+  summary: '犹大南界上的地方，在加低斯·巴尼亚和亚达珥之间。民数记的平行记载看来把它和亚达珥连成哈萨亚达珥这个名字，所以它在亚达珥附近，或就是同一个地方。'
+  reason: '《洞悉圣经》“希斯伦”第3条和“亚达珥”第2条；书15:3。OpenBible 只把它放在加低斯·巴尼亚不到10公里处。'
+  checked_on: '2026-11-25'
+  status: pending

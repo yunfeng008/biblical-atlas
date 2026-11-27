@@ -38,9 +38,21 @@ links:
 - title: Hechos 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/27/
   type: bible
+  zh:
+    title: '使徒行传 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/27/'
 history:
 - date: '2026-09-29'
   change: 'El resumen decía que seguían la costa de Cilicia y Panfilia; Hch 27:5 dice que cruzaron por alta mar.'
   source: hch-27
+  zh:
+    change: '摘要原来写他们沿着基利家和旁非利亚的海岸航行；徒27:5说他们从公海穿过。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在米拉换乘一艘亚历山大的船'
+  summary: '顶风航行，他们在塞浦路斯的背风处航行，又从基利家和旁非利亚对开的公海穿过，到达吕基亚的米拉。在那里，犹流把囚犯送上一艘开往意大利的亚历山大运粮船。'
+  reason: '徒27:4-6及学习注释（27:6）；《洞悉圣经》“米拉”。前往罗马的行程在58年（研究3，第27段）。'
+  checked_on: '2026-11-25'
+  status: pending

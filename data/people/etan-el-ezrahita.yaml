@@ -3,6 +3,8 @@ id: etan-el-ezrahita
 name: Etán
 names:
 - name: Etán
+  zh:
+    name: 以坦
 perspicacia: 1200001434#1
 summary: Sabio de la tribu de Judá, descendiente de Zérah, al que Salomón superó en sabiduría; lo llaman ezrahíta. Fue padre
   de Azarías y quizá compuso el Salmo 89.
@@ -23,12 +25,21 @@ links:
 - title: 'Perspicacia: «Etán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Et%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以探”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%8E%A2/
 - title: 'Perspicacia: «Ezrahíta»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezrah%C3%ADta/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以西拉人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E6%8B%89%E4%BA%BA/
 - title: Salmo 89 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/89/
   type: bible
+  zh:
+    title: 诗篇 89（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/89/
 relations:
 - type: kin
   person: zerah-hijo-de-juda
@@ -44,12 +55,26 @@ relations:
     y «Ezrahíta» iguala ezrahíta a zerahíta.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:6说有个以坦是谢拉的儿子；《洞悉圣经》“以坦”第1条认为他很可能就是王上4:31的以斯拉人，“以斯拉人”条把以斯拉人和谢拉人看作同一个人。
 history:
 - date: '2026-09-30'
   change: 'La descendencia de Zérah es deducción de Perspicacia, que solo la da por probable: inferred pasa a true.'
   source: 1-reyes-4
+  zh:
+    change: 谢拉的后代是《洞悉圣经》的推断，只说很可能：inferred 改为 true。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - etan-hijo-de-quisi
 - etan-hijo-de-zima
+
+zh:
+  disambiguation: 不是革顺人利未人、西玛的儿子以坦（第2条），也不是米拉利歌唱者、基示的儿子以坦（他可能就是耶杜顿，第3条）。
+  name: 以坦
+  not_claimed:
+  - 他肯定写了诗篇89篇：《洞悉圣经》和《守望台》只认为这有可能。
+  reason: 《洞悉圣经》“以坦”第1条和“以斯拉人”；王上4:31；代上2:6、8。2006年7月15日的《守望台》也认为他很可能是诗篇89篇的作者。
+  summary: 犹大支派的智者，谢拉的后代，所罗门在智慧上超过了他；他被称为以斯拉人。他是亚撒利雅的父亲，可能写了诗篇89篇。
+  checked_on: '2026-11-27'
+  status: pending

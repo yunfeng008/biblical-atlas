@@ -4,9 +4,15 @@ name: Bet-Jesimot
 names:
 - name: Bet-Jesimot
   note: Significa «casa de las desolaciones» (Perspicacia).
+  zh:
+    name: '伯耶西末'
+    note: '意为“荒凉之家”（《洞悉圣经》）。'
 - name: Tell el-ʽAzeimeh
   modern: true
   note: Sitio con el que Perspicacia identifica la ciudad, junto al extremo nordeste del mar Muerto.
+  zh:
+    name: '特尔阿泽迈'
+    note: '《洞悉圣经》认定该城的地点，靠近死海东北端。'
 type: city
 lat: 31.782551
 lon: 35.62125
@@ -28,15 +34,32 @@ links:
 - title: 'Perspicacia: «Bet-jesimot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-jesimot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯耶西末”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E8%80%B6%E6%96%BD%E6%9C%AB/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 history:
 - date: '2026-10-13'
   change: El resumen añade que en días de Ezequiel era una ciudad fronteriza de Moab (Eze 25:9), como dice Perspicacia «Bet-jesimot».
   source: ezequiel-25
+  zh:
+    change: '摘要补充说，在以西结的日子，它是摩押的边界城市（结25:9），如《洞悉圣经》“伯耶西末”所述。'
 - date: '2026-10-13'
   change: La razón cita Eze 25:8-10, que sostiene el dato nuevo del resumen.
   source: ezequiel-25
+  zh:
+    change: '理由引用结25:8-10，支持摘要中的新资料。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '伯耶西末'
+  summary: '以色列在摩押平原最后营地的南端。它原属亚摩利王西宏，后归流便支派；在以西结时代，它守卫摩押的边界。'
+  reason: '《洞悉圣经》“伯耶西末”；民33:48、49，以及结25:8-10，后者将其列为摩押边界的城市之一。OpenBible：仅取这些点。'
+  coord_note: 'OpenBible的点在特尔阿泽迈，即今天所认定的地点，靠近死海东北端。'
+  checked_on: '2026-11-25'
+  status: pending

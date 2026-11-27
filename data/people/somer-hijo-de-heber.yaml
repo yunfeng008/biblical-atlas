@@ -3,8 +3,13 @@ id: somer-hijo-de-heber
 name: Somer
 names:
 - name: Somer
+  zh:
+    name: 朔默
 - name: Sémer
   note: Así lo llama 1Cr 7:34; la nota dice que es el Somer del versículo 32.
+  zh:
+    name: 朔默
+    note: 代上7:34这样称呼他；那节的注释说，他就是32节的朔默。
 perspicacia: 1200004081#1
 disambiguation: Somer o Sémer hijo de Héber, aserita; no Somer, padre de uno de los asesinos de Jehoás, ni Sémer, el dueño
   del monte de Samaria.
@@ -22,6 +27,9 @@ links:
 - title: 'Perspicacia: «Somer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Somer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“朔默”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%94%E9%BB%98/
 relations:
 - type: kin
   person: heber-hijo-de-berias
@@ -32,6 +40,8 @@ relations:
   reason: 1Cr 7:32 lo cuenta entre los hijos de Héber.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:32把他列在希百的儿子们当中。
 - type: born_in
   place: egipto
   inferred: true
@@ -42,6 +52,8 @@ relations:
     entraron allí con Jacob.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚兰”第3条：亚兰和他的父亲朔默（代上7:34）都出生在埃及，因为他们的祖父和曾祖父是随雅各进入埃及的。
 - type: kin
   person: helem-de-aser
   word: brother
@@ -51,5 +63,15 @@ relations:
   reason: 1Cr 7:35 llama a Hélem hermano de Sémer.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:35称希连为朔默的兄弟。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 希百的儿子朔默（或朔默），亚设人，不是约阿施凶手之一的父亲朔默，也不是撒玛利亚山的山主朔默。
+  name: 朔默
+  reason: 《洞悉圣经》“朔默”第1条和“朔默”第1条；代上7:32、34。
+  summary: 亚设人，希百的儿子；他的四个儿子都是族长。《洞悉圣经》“亚兰”第3条说他出生在埃及。
+  checked_on: '2026-11-27'
+  status: pending

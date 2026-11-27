@@ -3,6 +3,8 @@ id: mahalalel-descendiente-de-perez
 name: Mahalalel
 names:
 - name: Mahalalel
+  zh:
+    name: 玛勒列
 perspicacia: 1200002839#2
 summary: Judaíta descendiente de Pérez y antepasado de Ataya, que vivía en Jerusalén después del destierro. No es el Mahalalel
   de antes del Diluvio.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Mahalalel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mahalalel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛勒列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%8B%92%E5%88%97/
 relations:
 - type: kin
   person: perez
@@ -25,8 +30,18 @@ relations:
   reason: Perspicacia «Mahalalel», núm. 2, lo da como descendiente de Judá por Pérez (Ne 11:4).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“玛勒列”第2条说，按尼11:4，他是犹大经法勒斯而出的后代。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - mahalalel-hijo-de-quenan
 disambiguation: Mahalalel, judaíta de la línea de Pérez, antepasado de Ataya (Perspicacia «Mahalalel», núm. 2).
+
+zh:
+  disambiguation: 玛勒列，法勒斯一系的犹大人，亚大雅的先祖（《洞悉圣经》“玛勒列”第2条）。
+  name: 玛勒列
+  reason: 《洞悉圣经》“玛勒列”第2条；尼11:4。
+  summary: 犹大人，法勒斯的后代，亚大雅的先祖；亚大雅在被掳归回后住在耶路撒冷。不是洪水以前的那位玛勒列。
+  checked_on: '2026-11-27'
+  status: pending

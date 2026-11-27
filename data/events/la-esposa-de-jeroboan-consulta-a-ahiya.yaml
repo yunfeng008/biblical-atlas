@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 978 y c. 976 a.e.c. (tiempo narrativo: tras la guerra con Abías de Judá y poco antes de morir Jeroboán, cerca de 977)'
+  zh:
+    text: '公元前978–约公元前976年之间（叙事时间：在与犹大的亚比雅交战之后、耶罗波安去世前不久，约在977年）'
 narrative_order:
   series: 1-reyes
   order: 14001
@@ -37,18 +39,36 @@ links:
 - title: 1 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/14/
   type: bible
+  zh:
+    title: '列王纪上 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/14/'
 - title: 'Perspicacia: «Ahíya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ah%C3%ADya/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚希雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E9%9B%85/'
 search: esposa de Jeroboán Ahíya Siló
 history:
 - date: '2026-10-13'
   change: Va después de la batalla de 2Cr 13, como dice su fecha; sin el enganche, la serie 1-reyes la ponía antes en el mismo
     año.
   source: 2-cronicas-13
+  zh:
+    change: '排在代下13章那场仗之后，如它的日期所说；没有这个衔接，王上系列把它排在同一年更早的位置。'
 - date: '2026-10-14'
   change: Empieza en 978 y no en 980. La batalla puede ser de 980, pero Jeroboán muere «poco después, cerca de 977», y la consulta
     va justo antes.
   source: it-jeroboan
+  zh:
+    change: '开始年份是978年，不是980年。那场仗可能发生在980年，但耶罗波安“不久之后，大约在977年”去世，这次求问就在他去世之前。'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '耶罗波安的妻子去求问先知亚希雅'
+  summary: '儿子亚比雅病了，耶罗波安派妻子乔装去示罗。年老眼瞎的亚希雅得了耶和华的指示，认出了她：孩子会死，耶罗波安家将被除尽，以色列将被掳走。'
+  reason: '《洞悉圣经》“耶罗波安”第1条说，儿子生病是在打败犹大的亚比雅之后（公元前980–978年，附录A6-A），国王“不久之后，大约在977年”去世；拿答从约公元前976年开始作王（附录A6-A）。'
+  search: '耶罗波安妻子 亚希雅 示罗'
+  checked_on: '2026-11-25'
+  status: pending

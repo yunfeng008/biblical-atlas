@@ -3,6 +3,8 @@ id: salum-hijo-de-halohes
 name: Salum
 names:
 - name: Salum
+  zh:
+    name: 沙龙
 perspicacia: 1200003933#13
 disambiguation: El hijo de Halohés que reparó la muralla con sus hijas (Ne 3:12), núm. 13 de Perspicacia «Salum»; no los otros
   Salum que numera.
@@ -30,6 +32,9 @@ links:
 - title: 'Perspicacia: «Salum»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salum/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙龙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E9%BE%99/
 relations:
 - type: kin
   person: halohes-padre-de-salum
@@ -42,5 +47,15 @@ relations:
   reason: 'Ne 3:12: Salum hijo de Halohés; Perspicacia «Halohés», núm. 1, lo da como su padre.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:12：哈罗黑的儿子沙龙；《洞悉圣经》“哈罗黑”第1条说哈罗黑是他的父亲。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 哈罗黑的儿子沙龙，和女儿们一起修造城墙（尼3:12），《洞悉圣经》“沙龙”第13条；不是《洞悉圣经》列出的其他沙龙。
+  name: 沙龙
+  reason: 《洞悉圣经》“沙龙”第13条和“哈罗黑”第1条；尼3:12。
+  summary: 耶路撒冷半个区的首领，是哈罗黑的儿子或后代。公元前455年，他和女儿们一起修造了一段城墙。
+  checked_on: '2026-11-27'
+  status: pending

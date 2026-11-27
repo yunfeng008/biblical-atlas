@@ -3,6 +3,8 @@ id: jesua-ayudante-de-core
 name: Jesúa
 names:
 - name: Jesúa
+  zh:
+    name: 耶书亚
 perspicacia: 1200002446#2
 disambiguation: Ayudante de Coré en tiempos de Ezequías (2Cr 31:15). Perspicacia «Jesúa», núm. 2; no es el sacerdote de David
   ni el sumo sacerdote que volvió con Zorobabel.
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Jesúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jes%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶书亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%A6%E4%BA%9A/
 relations:
 - inferred: false
   type: accompanies
@@ -36,5 +41,15 @@ relations:
   reason: '2Cr 31:15: repartía las porciones en las ciudades de los sacerdotes bajo la dirección de Coré.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:15：他在祭司的各城分发份，归可拉管理。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 耶书亚
+  disambiguation: 希西家时代可拉的助手（代下31:15）。《洞悉圣经》“耶书亚”第2条；不是大卫时代的祭司，也不是和所罗巴伯一起回来的大祭司。
+  summary: 利未人，希西家作王的时候，在祭司的各城忠心地分发弟兄们的份，归守门人可拉管理。
+  reason: 《洞悉圣经》“耶书亚”第2条；代下31:14、15。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,11 +3,19 @@ id: hiram-artesano
 name: Hiram
 names:
 - name: Hiram
+  zh:
+    name: 希兰
 - name: Hiram-Abí
   note: Así lo llama el rey de Tiro en 2Cr 2:13. Perspicacia lo toma por un apelativo, quizá «obrero maestro» del rey, y no
     por parentesco.
+  zh:
+    name: 希兰亚比
+    note: 推罗王在代下2:13这样称呼他。《洞悉圣经》认为这是一个称号，也许是王的“首席工匠”，而不是亲属关系。
 - name: Hiram-Abiv
   note: Forma de 2Cr 4:16, que Perspicacia entiende en el mismo sentido que Hiram-Abí.
+  zh:
+    name: 希兰亚毕
+    note: 代下4:16的形式，《洞悉圣经》理解为和希兰亚比同样的意思。
 perspicacia: 1200002035#2
 disambiguation: El artesano del templo de Salomón (núm. 2 de Perspicacia «Hiram»); no Hiram, el rey de Tiro que lo envió.
 distinct_from:
@@ -20,6 +28,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1034 y 1027 a.e.c. (tiempo narrativo: durante la obra del templo)'
+  zh:
+    text: 公元前1034至1027年之间（叙事时间：圣殿工程期间）
 summary: Artesano, hijo de un broncista de Tiro y de una viuda israelita. Salomón lo hizo venir de Tiro, y fundió
   para el templo las dos columnas, el Mar, los carritos y los demás objetos de cobre.
 reason: Perspicacia «Hiram», núm. 2; 2Cr 2:13, 14 y 4:11-16; 1Re 7:13-45. La fecha es la de la obra del templo (1034-1027
@@ -34,9 +44,15 @@ links:
 - title: 'Perspicacia: «Hiram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hiram/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%85%B0/
 - title: 1 Reyes 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/7/
   type: bible
+  zh:
+    title: 列王纪上 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/7/
 not_claimed:
 - 'De qué tribu era su madre: 1Re 7:14 dice Neftalí y 2Cr 2:14, Dan. Perspicacia solo apunta cómo podrían encajar las dos.'
 relations:
@@ -50,6 +66,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上7:13、14：所罗门派人把他从推罗接来，那是他父亲的城市。
 - type: tie
   person: salomon
   word: master
@@ -62,5 +80,17 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上7:13、14、40、45：所罗门把他接来，他为王完成了耶和华殿里所有的铜器工作。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 所罗门圣殿的工匠（《洞悉圣经》“希兰”第2条）；不是派他来的推罗王希兰。
+  name: 希兰
+  not_claimed:
+  - 他母亲属哪个支派：王上7:14说拿弗他利，代下2:14说但。《洞悉圣经》只提示两者如何吻合。
+  reason: 《洞悉圣经》“希兰”第2条；代下2:13、14和4:11-16；王上7:13-45。日期是圣殿工程的日期（公元前1034-1027年，研究3）。
+  summary: 工匠，父亲是推罗的铜匠，母亲是以色列的寡妇。所罗门把他从推罗接来，他为圣殿铸造了两根柱子、铜海、铜盆座和其他铜器。
+  checked_on: '2026-11-27'
+  status: pending

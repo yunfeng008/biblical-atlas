@@ -3,8 +3,13 @@ id: rio-eufrates
 name: Río Éufrates
 names:
 - name: Río Éufrates
+  zh:
+    name: '幼发拉底河'
 - name: el Río
   note: Así lo llama Gé 31:21; la nota al pie dice que es el Éufrates.
+  zh:
+    name: '那河'
+    note: '创31:21这样称呼它；脚注说这就是幼发拉底河。'
 type: river
 lat: 36.4402
 lon: 38.2056
@@ -40,22 +45,46 @@ links:
 - title: 'Perspicacia: «Éufrates»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89ufrates/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“幼发拉底河”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B9%BC%E5%8F%91%E6%8B%89%E5%BA%95%E6%B2%B3/'
 - title: 'Perspicacia: «Tifsah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tifsah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提弗萨”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%BC%97%E8%90%A8/'
 - title: Génesis 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/2/
   type: bible
+  zh:
+    title: '创世记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/2/'
 - title: Génesis 31 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/31/
   type: bible
+  zh:
+    title: '创世记 31（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/31/'
 - title: Salmo 72 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/72/
   type: bible
+  zh:
+    title: '诗篇 72（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/72/'
 history:
 - date: '2026-10-12'
   change: 'Perspicacia «Éufrates» no pone a Jeremías al sur de Carquemis: solo mide hasta allí la distancia mínima y ve posible
     que escondiera el cinturón donde cruzaron los babilonios.'
   source: it-eufrates
+  zh:
+    change: '《洞悉圣经》“幼发拉底”并未把耶利米定在迦基米施以南：只是量到那里的最短距离，并认为他可能把腰带藏在他们渡过幼发拉底河的地方。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '幼发拉底河'
+  summary: '伊甸河道的第四支流，也是西南亚最长的河流，约2700公里。发源于土耳其东部，穿过叙利亚和美索不达米亚，流入波斯湾。'
+  reason: '《洞悉圣经》“幼发拉底”，第2段以及“支流与河道”和“边界；耶利米曾在那里”专栏；创2:14。该点是我们定的：迦基米施与提弗萨之间河道的中点，以免遮住提弗萨。'
+  coord_note: '我们自己的计算：在Natural Earth当前河道上，卡尔凯米什（相距47公里）与提弗萨（相距55公里）之间122公里的中点。《洞悉圣经》量的是耶利米旅程至卡尔凯米什以南最近河点的距离。'
+  checked_on: '2026-11-27'
+  status: pending

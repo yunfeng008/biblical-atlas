@@ -3,6 +3,8 @@ id: alejandro-calderero
 name: Alejandro
 names:
 - name: Alejandro
+  zh:
+    name: '亚历山大'
 perspicacia: 1200000192#6
 date:
   from: 65
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 65 e.c.
+  zh:
+    text: '约公元65年'
 disambiguation: El artesano del cobre de 2Ti 4:14, 15. Perspicacia lo separa del hijo de Simón de Cirene, del pariente de
   Anás y del judío de Éfeso, y solo ve posible que sea el expulsado junto con Himeneo.
 distinct_from:
@@ -33,9 +37,15 @@ links:
 - title: 'Perspicacia: «Alejandro»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Alejandro/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚历山大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7/'
 - title: 2 Timoteo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-timoteo/4/
   type: bible
+  zh:
+    title: '提摩太后书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%90%8E%E4%B9%A6/4/'
 relations:
 - type: tie
   person: pablo
@@ -47,6 +57,8 @@ relations:
   reason: '2Ti 4:14, 15: causó a Pablo mucho daño y luchó con empeño contra lo que él predicaba.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '提后4:14、15：他给保罗造成很大伤害，竭力反对保罗所传讲的。'
 - type: same_as
   person: alejandro-expulsado
   certainty: possible
@@ -57,5 +69,17 @@ relations:
   reason: Perspicacia «Alejandro», núm. 5, y la nota de 2Ti 4:14 ven posible que sea el mismo que Pablo expulsó con Himeneo.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“亚历山大”第5条和提后4:14的学习注释认为，他有可能就是保罗和许米乃一起开除的那个人。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '亚历山大'
+  disambiguation: '提后4:14、15提到的铜匠。《洞悉圣经》把他和古利奈人西门的儿子、亚那的亲属以及以弗所的犹太人区分开来，只认为他有可能是和许米乃一起被开除的那个人。'
+  summary: '做金属活的人，给保罗造成很大伤害，极力反对保罗传讲的信息。保罗提醒提摩太提防他，并把报应交给耶和华。'
+  reason: '《洞悉圣经》“亚历山大”第6条；提后4:14、15及学习注释，注释解释说希腊语原词可指任何金属工匠。书信日期约65年（书卷表）。'
+  not_claimed:
+  - '他给保罗造成了什么伤害：经文没有说，注释只提到有人把这和保罗被捕联系起来。'
+  - '他就是和许米乃一起被开除的亚历山大：《洞悉圣经》和提后4:14的学习注释都只说有可能。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: samir-de-juda
 name: Samir
 names:
 - name: Samir
+  zh:
+    name: '沙密'
 type: city
 lat: 31.4355
 lon: 34.9265
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Samir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Samir/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙密”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E5%AF%86/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '沙密'
+  summary: '犹大山地的一座城。这个名称似乎仍保留在基尔贝特索梅拉，但人们认为它位于比雷附近，在希伯仑西南约20公里处。'
+  reason: '《洞悉圣经》“沙密”第2条；书15:48。不是以法莲的沙密，即士师陀拉的那座城。OpenBible：仅取该点。'
+  coord_note: '基尔贝特比拉，OpenBible的第三个认同地点：即《洞悉圣经》将其定位在旁的比雷。第一个基尔贝特苏马拉保留了原名。'
+  checked_on: '2026-11-27'
+  status: pending

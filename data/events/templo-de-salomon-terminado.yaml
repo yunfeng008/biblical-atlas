@@ -35,9 +35,15 @@ links:
 - title: 'Perspicacia: «Salomón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salom%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“所罗门”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%80%E7%BD%97%E9%97%A8/
 - title: 1 Reyes 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/6/
   type: bible
+  zh:
+    title: 列王纪上 6（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/6/
 search: templo de Salomón terminado
 narrative_order:
   series: 1-reyes
@@ -47,12 +53,26 @@ history:
   change: 'Sale 1Re 8:1-66: Perspicacia «Salomón» pone la inauguración en Etanim de 1026 a.e.c., pasados once meses desde
     el final de la obra, y ya es un suceso propio. Entra 1Re 7:51 (2Cr 5:1), el final de la obra.'
   source: it-salomon
+  zh:
+    change: 删去王上8:1-66：《洞悉圣经》“所罗门”把落成典礼放在公元前1026年以他念月，在工程结束十一个月后，那已是它自己的事件。加入王上7:51（代下5:1），工程的结束。
 - date: '2026-09-30'
   change: El resumen recoge 1Re 7:51 y dice cuándo fue la inauguración, que ahora es otro suceso (Perspicacia «Salomón», apartado
     «Inauguración del templo»).
   source: 1-reyes-7
+  zh:
+    change: 摘要引用王上7:51，并说明落成典礼的时间，那现在是另一个事件（《洞悉圣经》“所罗门”中“圣殿落成”一节）。
 - date: '2026-09-30'
   change: La inauguración es ahora su propio suceso (1 Reyes 8); la búsqueda apunta al final de la obra.
   source: 1-reyes-7
+  zh:
+    change: 落成典礼现在是它自己的事件（列王纪上8）；搜索指向工程的结束。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 所罗门圣殿完工
+  summary: 七年半后，圣殿在布勒月完工。所罗门把大卫分别为圣的物件存放在圣殿的库房里；十一个月后，在住棚节时举行落成典礼。
+  reason: 研究3把完工定在1027年；《洞悉圣经》“所罗门”第13、17段。布勒是第八个月，即日历上的赫斯万月。
+  search: 所罗门圣殿完工
+  checked_on: '2026-11-25'
+  status: pending

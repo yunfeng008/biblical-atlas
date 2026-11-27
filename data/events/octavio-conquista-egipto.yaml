@@ -26,8 +26,20 @@ history:
   change: 'Se quita Mt 2:13-15 de pasajes: ese texto cuenta la huida, no la conquista. El vínculo con la huida queda en el
     resumen.'
   source: mateo-2
+  zh:
+    change: '把太2:13-15从经文中删去：那段经文讲的是逃亡，不是征服。与逃亡的关联留在摘要中。'
 - date: '2026-09-29'
   change: La razón ya no cita Mt 2:13-15, que no narra la conquista; la huida a esa provincia queda como dato de Perspicacia.
   source: mateo-2
+  zh:
+    change: '理由不再引用太2:13-15，因为它没有叙述征服；逃到那个行省作为《洞悉圣经》的资料保留。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '屋大维使埃及成为罗马行省'
+  summary: '屋大维在亚克兴击败安东尼和克利奥帕特拉后，征服埃及，埃及成为罗马的行省。后来约瑟和马利亚带着耶稣逃到那里。'
+  reason: '《洞悉圣经》“埃及，埃及人”把亚克兴定在公元前31年，把征服定在公元前30年；也提到耶稣一家后来逃到那个行省。'
+  search: '屋大维 埃及 罗马行省'
+  checked_on: '2026-11-25'
+  status: pending

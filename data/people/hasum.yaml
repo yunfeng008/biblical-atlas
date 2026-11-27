@@ -3,6 +3,8 @@ id: hasum
 name: Hasum
 names:
 - name: Hasum
+  zh:
+    name: 哈顺
 perspicacia: '1200001907'
 summary: Cabeza de una familia israelita; 223 de sus miembros según Esd 2, 328 según Ne 7, volvieron de Babilonia con Zorobabel.
 reason: Perspicacia «Hasum»; Esd 2:19.
@@ -18,11 +20,23 @@ links:
 - title: 'Perspicacia: «Hasum»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hasum/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈顺”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E9%A1%BA/
 history:
 - date: '2026-10-14'
   change: El resumen daba como hecho la cifra de Esd 2; Ne 7 da otra. Perspicacia «Nehemías, Libro de» ve posible que las
     dos listas salgan de registros distintos.
   source: nehemias-7
+  zh:
+    change: 摘要原来把拉2章的数字当作定论；尼7章给出的是另一个数字。《洞悉圣经》“尼希米记”认为两个名单可能出自不同的记录。
 checked_on: '2026-10-14'
 status: verified
 relations: []
+
+zh:
+  name: 哈顺
+  reason: 《洞悉圣经》“哈顺”；拉2:19。
+  summary: 一个以色列家族的首领；拉2章说他家族中有223人、尼7章说328人跟着所罗巴伯从巴比伦回来。
+  checked_on: '2026-11-27'
+  status: pending

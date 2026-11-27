@@ -10,6 +10,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: con el Arca ya en Jerusalén y antes de terminarse 2 Samuel)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：约柜已经在耶路撒冷，撒母耳记下写完之前）'
 narrative_order:
   series: 2-samuel
   order: 11014
@@ -42,5 +44,15 @@ links:
 - title: 2 Samuel 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/11/
   type: bible
+  zh:
+    title: '撒母耳记下 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/11/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '赫人乌利亚死在拉巴前面'
+  summary: '乌利亚把大卫的一封信交给约押，信里吩咐把他留在最激烈的战斗中。他死在拉巴的城墙边，约押的一个使者把消息告诉王。'
+  reason: '研究3把约柜到达耶路撒冷放在1070年之后，把撒母耳记下结束放在约公元前1040年。《洞悉圣经》“乌利亚”第1条，和“拉巴”第1条：一支箭在他靠近城墙时射中了他。'
+  checked_on: '2026-11-25'
+  status: pending

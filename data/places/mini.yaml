@@ -3,6 +3,8 @@ id: mini
 name: Miní
 names:
 - name: Miní
+  zh:
+    name: 米尼
 type: kingdom
 lat: null
 lon: null
@@ -27,6 +29,10 @@ candidates:
   coord_source: openbible:ae1054e
   coord_url: https://www.openbible.info/geo/ancient/ae1054e/minni
   checked_on: '2026-10-12'
+  zh:
+    name: 在凡湖东南
+    note: 中心：OpenBible 给米尼在卡莱奇的点。150公里的半径是我们定的。
+    reason: 《洞悉圣经》“米尼”说，几乎所有注释者都把它放在凡湖东南；“亚实基拿”第2条也把它放在那里。
 - name: Del lago Van al río Araxes
   geometry:
     type: zone
@@ -41,6 +47,10 @@ candidates:
     con 90 km de radio.'
   coord_source: calculation
   checked_on: '2026-10-12'
+  zh:
+    name: 从凡湖到阿拉斯河
+    note: 我们算的：在凡湖北岸（北纬39.0度，东经43.0度）和伊格迪尔附近的阿拉斯河（北纬39.6度，东经44.6度）之间的中点，半径90公里。
+    reason: 《洞悉圣经》“米尼”收录了有制图者把它放得更靠北，在从凡湖到阿拉斯河的地带。
 summary: Reino antiguo llamado a luchar contra Babilonia junto con Ararat y Askenaz. Se cree que sus habitantes eran los manneos;
   cuando cayó Babilonia, en 539 a.e.c., estaba bajo el Imperio medopersa.
 reason: Perspicacia «Miní», párr. 1-3; Jer 51:27. Su sitio exacto no se conoce, así que lleva dos zonas candidatas.
@@ -53,8 +63,20 @@ links:
 - title: 'Perspicacia: «Miní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Min%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%B0%BC/
 - title: Jeremías 51 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/51/
   type: bible
+  zh:
+    title: 耶利米书 51（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/51/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: 米尼
+  reason: 《洞悉圣经》“米尼”第1-3段；耶51:27。确切地点不知道，所以有两个候选区域。
+  summary: 被召来跟亚拉腊和亚实基拿一起攻打巴比伦的古王国。认为居民是曼尼人；巴比伦在公元前539年倒下时，它在米底亚波斯帝国之下。
+  checked_on: '2026-11-25'
+  status: pending

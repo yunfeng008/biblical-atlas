@@ -3,6 +3,8 @@ id: monte-seir-de-juda
 name: Monte Seír
 names:
 - name: Monte Seír
+  zh:
+    name: 西珥山
 type: mountain
 lat: 31.7966
 lon: 35.0653
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Seír»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Se%C3%ADr/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%8F%A5/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 的肖雷什村的点；《洞悉圣经》把这座山放在那个村子南边的山顶上。
+  name: 西珥山
+  reason: 《洞悉圣经》“西珥”第3条；书15:10。OpenBible：只取这个点。
+  summary: 犹大北边界的山，在巴烈（就是基列耶琳）和基撒仑之间，在耶路撒冷以西约15公里。不是以东的西珥地区。
+  checked_on: '2026-11-25'
+  status: pending

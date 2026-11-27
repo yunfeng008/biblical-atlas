@@ -8,6 +8,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y c. 1078 a.e.c. (tiempo narrativo: en los días de Saúl)'
+  zh:
+    text: 公元前1117–约公元前1078年之间（叙事时间：扫罗在位的日子）
 narrative_order:
   series: 1-cronicas
   order: 5010
@@ -32,3 +34,10 @@ sources:
 checked_on: '2026-10-12'
 status: verified
 id: rubenitas-gaditas-y-manasitas-vencen-a-los-hagritas
+
+zh:
+  title: 流便、迦得和半个玛拿西支派打败夏甲人
+  summary: 约旦河东的支派有44,760名战士，他们求上帝帮助，打败夏甲人及其盟友耶突人、拿非施人和拿答人。他们夺取牲畜，住在那地。
+  reason: 代上5:10把这事放在扫罗的日子（公元前1117–约公元前1078年，扫罗时期）；《洞悉圣经》“拿非施”把这次战争与5:18-22的战争连在一起。战场在基列以东，没有具名地点：不定位任何人。
+  checked_on: '2026-11-25'
+  status: pending

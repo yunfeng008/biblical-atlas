@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. principios de 32 e.c.
+  zh:
+    text: '约公元32年初'
 narrative_order:
   series: a7
   order: 49
@@ -41,3 +43,10 @@ sources:
 - it-salome
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '希律下令斩施洗约翰的头'
+  summary: '在希律·安提帕的生日宴会上，他答应给希罗底的女儿她所求的；女儿在母亲的指使下要了约翰的头。后来，希律听见耶稣的事，心里不安。'
+  reason: '附录A7-D第8行：提比哩亚，31或32年。《洞悉圣经》“希罗底”把死亡定在32年，《耶稣》一书（第51章）定在那年逾越节前不久。'
+  checked_on: '2026-11-25'
+  status: pending

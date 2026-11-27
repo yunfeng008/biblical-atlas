@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱之后，大卫已经在耶路撒冷作王）'
 companions: []
 summary: Judá pide al rey que vuelva. David baja de Mahanaim al Jordán, perdona a Simeí y se despide de Barzilái. Cruza hacia
   Guilgal con Kimham y, tras la disputa entre Judá e Israel, llega a su casa en Jerusalén.
@@ -41,6 +43,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱之后，大卫已经在耶路撒冷作王）'
   note: Se sienta a la puerta y manda recado a los ancianos de Judá.
   reason: '2Sa 19:8-14: el rey sigue en Mahanaim cuando Judá le pide que vuelva. Fecha: la del suceso david-pide-a-juda-que-lo-haga-volver.'
   sources:
@@ -49,6 +53,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他坐在城门口，派人去见犹大的长老。'
+    reason: '撒下19:8-14：犹大人请他回去时，王还在玛哈念。日期见“大卫请犹大人接他回去”事件。'
 - order: 2
   place: rio-jordan
   reference: 2Sa 19:15-39
@@ -60,6 +67,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱之后，大卫已经在耶路撒冷作王）'
   note: Simeí baja desde Bahurim y Barzilái desde Roguelim.
   reason: '2Sa 19:15-39: el rey llega al Jordán, perdona a Simeí y se despide de Barzilái. Fecha: la del suceso david-perdona-a-simei-junto-al-jordan.'
   sources:
@@ -69,6 +78,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '示每从巴户琳下来，巴西莱从罗基琳下来。'
+    reason: '撒下19:15-39：王到了约旦河，赦免示每，辞别巴西莱。日期见“大卫在约旦河边赦免示每”事件。'
 - order: 3
   place: guilgal
   reference: 2Sa 19:40-43
@@ -80,6 +92,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱之后，大卫已经在耶路撒冷作王）'
   note: Judá e Israel discuten por el rey.
   reason: '2Sa 19:15, 40: el rey cruza hacia Guilgal y Kimham va con él. Fecha: la del suceso juda-e-israel-discuten-por-el-rey-en-guilgal.'
   sources:
@@ -88,6 +102,9 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '犹大和以色列人为王争吵。'
+    reason: '撒下19:15、40：王渡过约旦河往吉甲去，金罕和他同去。日期见“犹大和以色列人在吉甲为王争吵”事件。'
 - order: 4
   place: jerusalen
   reference: 2Sa 20:2, 3
@@ -99,6 +116,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la rebelión de Absalón, con David ya rey en Jerusalén)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱之后，大卫已经在耶路撒冷作王）'
   note: Recluye a las diez concubinas.
   reason: '2Sa 20:2, 3: los de Judá lo acompañan desde el Jordán y llega a su casa de Jerusalén. Fecha: la del suceso david-recluye-a-sus-diez-concubinas.'
   sources:
@@ -107,3 +126,12 @@ stops:
   - tnm-tabla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他把十个妃嫔禁闭起来。'
+    reason: '撒下20:2、3：犹大人陪他从约旦河回来，他到了耶路撒冷的家。日期见“大卫把十个妃嫔禁闭起来”事件。'
+zh:
+  name: '大卫回到耶路撒冷'
+  summary: '犹大人请王回来。大卫从玛哈念下到约旦河，赦免示每，辞别巴西莱。渡河往吉甲去，带着金罕，犹大和以色列人争吵过后，他回到耶路撒冷的家。'
+  reason: '撒下19:8-43和20:2、3给出各站。《洞悉圣经》“示每”条第12条和“洗巴”条。没有年份：约公元前1070年（研究3）到约1040年（书卷表）。'
+  checked_on: '2026-11-25'
+  status: pending

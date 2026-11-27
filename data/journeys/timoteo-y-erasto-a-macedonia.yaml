@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 55 e.c.
+  zh:
+    text: '约公元55年'
 narrative_order:
   series: timoteo
   order: 2
@@ -41,6 +43,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 55 e.c.
+    zh:
+      text: '约公元55年'
   note: Pablo se queda un tiempo más en la provincia de Asia.
   reason: 'Hch 19:21, 22: estando en Éfeso, Pablo manda a Macedonia a Timoteo y a Erasto. Suceso pablo-envia-a-timoteo-y-erasto-a-macedonia,
     c. 55.'
@@ -49,6 +53,9 @@ stops:
   - it-timoteo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '保罗在亚细亚省又住了一段时间。'
+    reason: '徒19:21、22：保罗在以弗所，派提摩太和以拉都去马其顿。见“保罗派提摩太和以拉都去马其顿”事件，约55年。'
 - order: 2
   place: macedonia
   reference: Hch 19:22; 2Co 1:1
@@ -60,6 +67,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 55 e.c.
+    zh:
+      text: '约公元55年'
   note: La visita a Corinto que anuncia 1Co 4:17 y 16:10 no consta; si la hubo, fue antes de salir de Éfeso.
   reason: Hch 19:22 da el destino, y 2Co 1:1 pone a Timoteo con Pablo en Macedonia al escribir esa carta. Suceso pablo-escribe-2-corintios,
     c. 55.
@@ -69,3 +78,12 @@ stops:
   - it-timoteo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '林前4:17和16:10预告的哥林多之行没有记载；如果有，也是在离开以弗所之前。'
+    reason: '徒19:22给出目的地，林后1:1说保罗在马其顿写那封信时，提摩太和他在一起。见“保罗写哥林多后书”事件，约55年。'
+zh:
+  name: '提摩太和以拉都去马其顿'
+  summary: '保罗在亚细亚又住一段时间，先派服事他的提摩太和以拉都去马其顿。他从那里写哥林多后书时，提摩太已经和他在一起。'
+  reason: '见“保罗派提摩太和以拉都去马其顿”和“保罗写哥林多后书”事件，约55年。《洞悉圣经》“提摩太”不知道他有没有经过哥林多（林前16:10）。'
+  checked_on: '2026-11-25'
+  status: pending

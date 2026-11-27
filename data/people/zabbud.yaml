@@ -3,6 +3,8 @@ id: zabbud
 name: Zabbud
 names:
 - name: Zabbud
+  zh:
+    name: 撒拔
 perspicacia: '1200004645'
 summary: De los hijos de Bigvái. Con Utái guio a 70 varones de esa casa en el viaje de Esdras de 468 a.e.c.
 reason: Perspicacia «Zabbud»; Esd 8:1, 14.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Zabbud»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zabbud/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒布”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E5%B8%83/
 relations:
 - type: kin
   person: bigvai-cabeza-de-familia
@@ -24,6 +29,8 @@ relations:
   reason: 'Esd 8:14: de los hijos de Bigvái.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:14：属毕威的子孙。
 - type: accompanies
   person: esdras
   date:
@@ -34,6 +41,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -41,5 +50,14 @@ relations:
   reason: 'Esd 8:1, 14: subió con Esdras con Utái y 70 varones.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:1、14：他和乌太及七十个男子一起随以斯拉上去。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 撒拔
+  reason: 《洞悉圣经》“撒拔”；拉8:1、14。
+  summary: 毕威的子孙之一。他和乌太一起带领本家七十个男子参加公元前468年以斯拉的旅程。
+  checked_on: '2026-11-27'
+  status: pending

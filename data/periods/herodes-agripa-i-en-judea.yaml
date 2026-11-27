@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 41-44 e.c.
+  zh:
+    text: '公元41–44年'
 places:
 - judea
 - jerusalen
@@ -27,3 +29,10 @@ sources:
 search: Herodes Agripa I rey de Judea
 checked_on: '2026-10-19'
 status: verified
+zh:
+  name: '希律·亚基帕一世，犹太王'
+  summary: '革老丢在41年把犹太和撒马利亚给他，他在耶路撒冷作王。他在那里杀了雅各，囚禁彼得，44年死在该撒利亚。'
+  reason: '徒12:1的注释和《为上帝的王国作彻底的见证》第10章的附框给出41年和他在耶路撒冷的都城；注释和《洞悉圣经》“希律”（第3条）把他的死定在44年。'
+  search: '希律·亚基帕一世 犹太王'
+  checked_on: '2026-11-25'
+  status: pending

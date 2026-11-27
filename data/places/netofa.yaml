@@ -3,6 +3,8 @@ id: netofa
 name: Netofá
 names:
 - name: Netofá
+  zh:
+    name: 尼陀法
 type: city
 lat: 31.66765
 lon: 35.22103
@@ -28,5 +30,15 @@ links:
 - title: 'Perspicacia: «Netofá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Netof%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼陀法”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E9%99%80%E6%B3%95/
 checked_on: '2026-10-14'
 status: verified
+zh:
+  coord_note: 基尔贝特·巴德·法卢，OpenBible 的第一个定点，也是它的拼法；《洞悉圣经》拼作基尔贝特·贝德·法卢，只把它当作可能。
+  name: 尼陀法
+  reason: 《洞悉圣经》“尼陀法”；撒下23:28、29。OpenBible：只取这个点。
+  summary: 犹大的小居民点，可能在伯利恒东南偏南约4公里。大卫的勇士玛哈莱和希立就是那里的人。
+  checked_on: '2026-11-25'
+  status: pending

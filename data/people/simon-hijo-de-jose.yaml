@@ -3,6 +3,8 @@ id: simon-hijo-de-jose
 name: Simón
 names:
 - name: Simón
+  zh:
+    name: '西门'
 perspicacia: 1200004131#4
 disambiguation: Medio hermano de Jesús, menor que él. No es Simón Pedro ni el apóstol Simón el cananita, ni los demás Simón
   del Nuevo Testamento.
@@ -31,6 +33,9 @@ links:
 - title: 'Perspicacia: «Simón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sim%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E9%97%A8/'
 relations:
 - type: kin
   person: jose-esposo-de-maria
@@ -44,6 +49,8 @@ relations:
     entre ellos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:55的注释称耶稣的兄弟是约瑟和马利亚的小儿子。《洞悉圣经》“约瑟”第8条把他算在其中。'
 - type: kin
   person: maria-madre-de-jesus
   word: mother
@@ -54,6 +61,8 @@ relations:
   reason: Mt 13:55 da a María como madre de Jesús y a Simón entre sus hermanos; la nota los hace hijos de María.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:55说马利亚是耶稣的母亲，西门是她的儿子之一；注释说他们是马利亚的儿子。'
 - type: lived_in
   place: nazaret
   inferred: true
@@ -62,10 +71,21 @@ relations:
   reason: La nota de Mt 13:54 dice que de Nazaret era la familia cercana de Jesús; 13:56 pone allí a sus hermanas.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:54的注释说耶稣的近亲住在拿撒勒；13:56提到他的姐妹也在那里。'
 history:
 - date: '2026-09-29'
   change: 'El resumen decía, con Perspicacia «Simón», núm. 4, que no consta si estaba en Jerusalén en 33. «Testimonio
     completo», más reciente, dice que María vio allí a cuatro de sus hijos.'
   source: bt-2
+  zh:
+    change: '摘要原来按《洞悉圣经》“西门”第4条说，不知道他33年是否在耶路撒冷。《作彻底的见证》是较新的书，说马利亚在那里看到了她的四个儿子。'
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '西门'
+  disambiguation: '耶稣同母异父的兄弟，比耶稣小。不是西门彼得，也不是使徒奋锐党的西门，也不是新约里其他西门。'
+  summary: '耶稣同母异父的小兄弟，拿撒勒人提到过他。32年他还不信耶稣；后来改变了，33年和门徒们一起在耶路撒冷聚会。'
+  reason: '《洞悉圣经》“西门”第4条；太13:55和可6:3。《作彻底的见证》第2章第17段说，马利亚的四个儿子都在徒1:14的聚会中。'
+  checked_on: '2026-11-25'
+  status: pending

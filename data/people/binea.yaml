@@ -3,6 +3,8 @@ id: binea
 name: Bineá
 names:
 - name: Bineá
+  zh:
+    name: 比尼亚
 perspicacia: '1200000743'
 summary: Benjamita descendiente de Jonatán, el hijo de Saúl; hijo de Mozá.
 reason: Perspicacia «Bineá»; 1Cr 8:33-37, 40.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Bineá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bine%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比尼亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%B0%BC%E4%BA%9A/
 relations:
 - type: kin
   person: moza-hijo-de-zimri
@@ -25,5 +30,14 @@ relations:
   reason: '1Cr 8:37: Mozá fue padre de Bineá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:37：摩撒是比尼亚的父亲。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 比尼亚
+  reason: 《洞悉圣经》“比尼亚”；代上8:33—37、40。
+  summary: 便雅悯人，扫罗的儿子约拿单的后代；摩撒的儿子。
+  checked_on: '2026-11-27'
+  status: pending

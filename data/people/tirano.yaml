@@ -3,6 +3,8 @@ id: tirano
 name: Tirano
 names:
 - name: Tirano
+  zh:
+    name: '推喇奴'
 perspicacia: '1200004497'
 not_claimed:
 - 'Quién era Tirano, si el dueño de la sala o un maestro de la escuela: jw.org no lo dice.'
@@ -16,8 +18,22 @@ links:
 - title: 'Perspicacia: «Tirano»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tirano/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“推拉诺”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8E%A8%E6%8B%89%E8%AF%BA/'
 - title: Hechos 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/19/
   type: bible
+  zh:
+    title: '使徒行传 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/19/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '推喇奴'
+  summary: '名字和以弗所的一所学校连在一起。保罗离开会堂后，在推喇奴的讲堂里每天讲道，长达两年。'
+  reason: '《洞悉圣经》“推拉诺”只把他和那所学校的讲堂连在一起；徒19:9、10。'
+  not_claimed:
+  - '推喇奴是谁，是讲堂的主人还是学校的一位老师：jw.org没有说。'
+  checked_on: '2026-11-25'
+  status: pending

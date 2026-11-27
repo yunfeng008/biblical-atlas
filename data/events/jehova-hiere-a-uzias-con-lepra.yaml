@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 829 y 777 a.e.c. (tiempo narrativo: durante el reinado de Uzías)'
+  zh:
+    text: 公元前829–777年（叙事时间：乌西雅在位期间）
 narrative_order:
   series: 2-reyes
   order: 15005
@@ -39,13 +41,28 @@ links:
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: 列王纪下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/
 - title: 'Perspicacia: «Uzías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%A5%BF%E9%9B%85/
 history:
 - date: '2026-10-13'
   change: 'El templo pasa a ser el primer lugar: la lepra le sale junto al altar del incienso, delante de los sacerdotes (2Cr
     26:19).'
   source: 2-cronicas-26
+  zh:
+    change: 圣殿成为第一个地点：大麻风是在香坛旁边、祭司面前发出来的（代下26:19）。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶和华击打乌西雅，使他长大麻风
+  summary: 乌西雅长了大麻风，直到去世都独居；他的儿子约坦管理王宫，审判百姓。历代志记载，他是在圣殿里烧香的时候遭此灾的。
+  reason: 王下15:5；代下26:16-21和《洞悉圣经》“乌西雅”第3条：大麻风是在圣殿里发出来的。没有年份；发生在他作王期间，公元前829–777年（附表A6-A和A6-B）。
+  checked_on: '2026-11-25'
+  status: pending

@@ -13,6 +13,9 @@ date:
   text: c. 1948-1943 a.e.c. (salida de Ur calculada; en Harán hasta la salida hacia Canaán)
   note: 'Taré tenía 130 años al nacer Abrahán en 2018 a.e.c. y unos 200 al salir de Ur: 2018 menos 70 da 1948. La estancia
     acaba en 1943, con el pacto.'
+  zh:
+    text: '约公元前1948–1943年（离开吾珥的推算日期；在哈兰住到出发去迦南）'
+    note: '他拉130岁生亚伯拉罕，亚伯拉罕生于公元前2018年，离开吾珥时约200岁：2018减70得1948年。在哈兰的居住在1943年结束，那时立了约。'
 companions:
 - tare
 - sara
@@ -47,6 +50,8 @@ stops:
     chronology: tnm
     text: c. 1948 a.e.c.
     note: 'Taré tenía 130 años al nacer Abrahán en 2018 a.e.c. y unos 200 al salir de Ur: 2018 menos 70 da 1948.'
+    zh:
+      note: '他拉130岁生亚伯拉罕，亚伯拉罕生于公元前2018年，离开吾珥时约200岁：2018减70得1948年。'
   note: Ur de los caldeos, donde había muerto Harán, el hermano de Abrán.
   reason: Gé 11:31 pone la salida en Ur de los caldeos, y Hch 7:2 sitúa allí la primera llamada. Fecha calculada del suceso
     «Taré sale de Ur y se establece en Harán».
@@ -58,6 +63,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '迦勒底的吾珥，亚伯兰的兄弟哈兰死在那里。'
+    reason: '创11:31说从迦勒底的吾珥出发，徒7:2说第一次呼召在那里。推算日期见“他拉离开吾珥，定居哈兰”事件。'
 - order: 2
   place: haran
   reference: Gé 11:31, 32; Hch 7:4
@@ -70,6 +78,8 @@ stops:
     chronology: tnm
     text: c. 1948-1943 a.e.c.
     note: Llegada en la fecha calculada de la salida de Ur (1948); la estancia acaba en 1943, cuando Abrán cruza el Éufrates.
+    zh:
+      note: '按离开吾珥的推算日期（1948年）到达；居住在1943年结束，那时亚伯兰渡过幼发拉底河。'
   note: Viven allí hasta que muere Taré, con 205 años.
   reason: Gé 11:31, 32 dice que se quedaron a vivir en Harán y que Taré murió allí; Hch 7:4 hace salir a Abrahán después de
     esa muerte.
@@ -80,4 +90,13 @@ stops:
   - it-abrahan
   - si-3
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '他们住在那里，直到他拉去世，享年205岁。'
+    reason: '创11:31、32说他们住在哈兰，他拉死在那里；徒7:4说他拉死后亚伯拉罕才出发。'
+zh:
+  name: '从吾珥到哈兰'
+  summary: '神在吾珥呼召亚伯兰。他拉带着亚伯兰、撒莱和罗得往迦南去，但一家人住在了哈兰，一直住到他拉去世。'
+  reason: '创11:31、32记述离开吾珥和在哈兰的居住；徒7:2-4把呼召放在哈兰之前。日期是我们根据《洞悉圣经》“亚伯拉罕”条推算的，和出发事件一样。'
+  checked_on: '2026-11-25'
   status: pending

@@ -11,6 +11,8 @@ date:
   text: final de la Fiesta de los Tabernáculos de 32 e.c.
   detail:
     month: tisri
+  zh:
+    text: '公元32年住棚节末'
 narrative_order:
   series: a7
   order: 64
@@ -33,5 +35,15 @@ links:
 - title: Juan 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/7/
   type: bible
+  zh:
+    title: '约翰福音 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/7/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '尼哥底母在法利赛人面前为耶稣辩护'
+  summary: '卫兵空手回来，惊叹耶稣说话的方式。法利赛人嘲笑他们，藐视百姓。尼哥底母提醒他们，律法不许不先听被告的申辩就定罪，他们就骂他是加利利人。'
+  reason: '约7:45-52。《耶稣》第67章把它放在节期最后一天之后，《洞悉圣经》“尼哥底母”第2段把它放在节期结束时。次序64，按 id 排在 invita-a-los-sedientos-a-beber 之后。'
+  checked_on: '2026-11-25'
+  status: pending

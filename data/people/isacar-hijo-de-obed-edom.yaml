@@ -3,6 +3,8 @@ id: isacar-hijo-de-obed-edom
 name: Isacar
 names:
 - name: Isacar
+  zh:
+    name: 以萨迦
 perspicacia: 1200002230#3
 disambiguation: El hijo de Obed-Edom, portero (1Cr 26:5); no Isacar el hijo de Jacob (Perspicacia «Isacar», núm. 1 y 3).
 summary: Séptimo hijo de Obed-Edom. Con su familia hacía guardia al sur del santuario.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Isacar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Isacar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以萨迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%90%A8%E8%BF%A6/
 relations:
 - type: kin
   person: obed-edom-coreita
@@ -25,7 +30,17 @@ relations:
   reason: '1Cr 26:5: el séptimo de los hijos de Obed-Edom.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:5：他是俄别以东众子中的第七个。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - isacar-hijo-de-jacob
+
+zh:
+  disambiguation: 俄别以东的儿子，守门人（代上26:5）；不是雅各的儿子以萨迦（《洞悉圣经》“以萨迦”第1、3条）。
+  name: 以萨迦
+  reason: 《洞悉圣经》“以萨迦”第3条；代上26:5。
+  summary: 俄别以东的第七个儿子。他和家人一起在圣所南边值班。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jadua-hijo-de-johanan
 name: Jadúa
 names:
 - name: Jadúa
+  zh:
+    name: 耶杜亚
 perspicacia: 1200002283#2
 summary: Hijo de Johanán, llamado Jonatán en Ne 12:11, y último sumo sacerdote descendiente de Aarón que nombran las Escrituras
   Hebreas. Quinta generación tras Jesúa, pudo vivir en el reinado de Darío el persa.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jadúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jad%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅杜亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%9D%9C%E4%BA%9A/
 relations:
 - type: kin
   person: johanan-hijo-de-joiada
@@ -27,6 +32,8 @@ relations:
   reason: 'Ne 12:11: Jonatán, que Perspicacia identifica con Johanán, fue padre de Jadúa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:11：约拿单（《洞悉圣经》认为就是约哈难）是耶杜亚的父亲。
 - type: succeeds
   person: johanan-hijo-de-joiada
   office: high_priest
@@ -38,9 +45,19 @@ relations:
     las Escrituras Hebreas.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:22把他列在约哈难之后；《洞悉圣经》“耶杜亚”第2条称他为希伯来圣经提到的最后一位大祭司。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - jadua-cabeza-del-pueblo
 disambiguation: 'Jadúa núm. 2 de Perspicacia: el sumo sacerdote hijo de Johanán (Ne 12:11, 22); no los demás Jadúa que registra
   Perspicacia «Jadúa».'
+
+zh:
+  disambiguation: 《洞悉圣经》“耶杜亚”第2条：大祭司，约哈难的儿子（尼12:11、22）；不是它记载的其他耶杜亚。
+  name: 耶杜亚
+  reason: 《洞悉圣经》“耶杜亚”第2条；尼12:11、22。
+  summary: 约哈难的儿子，尼12:11称他为约拿单，是希伯来圣经提到的最后一位亚伦后裔大祭司。他是耶书亚之后第五代，可能生活在波斯王大利乌的统治时期。
+  checked_on: '2026-11-27'
+  status: pending

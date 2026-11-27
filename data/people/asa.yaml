@@ -3,6 +3,8 @@ id: asa
 name: Asá
 names:
 - name: Asá
+  zh:
+    name: 亚撒
 date:
   from: -977
   to: -936
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 978-937 a.e.c.
+  zh:
+    text: 公元前978-937年
 summary: Nieto de Rehoboam. Limpió Judá de ídolos y quitó a su abuela Maacá del puesto de reina madre. Venció al etíope Zérah,
   pero pagó a Siria contra Baasá en vez de confiar en Jehová.
 reason: Perspicacia «Asá», núm. 1, párr. 1, 2, 4, 6 y 10; 1Re 15:9-24 y 2Cr 14-16.
@@ -28,9 +32,15 @@ links:
 - title: 'Perspicacia: «Asá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/As%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92/
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: 列王纪上 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/
 relations:
 - type: kin
   person: abias-de-juda
@@ -46,6 +56,8 @@ relations:
   reason: Perspicacia lo llama hijo de Abiyam (1Re 15:8).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》称他为亚比央的儿子（王上15:8）。
 - type: succeeds
   person: abias-de-juda
   inferred: false
@@ -57,6 +69,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 他继承了父亲的王位（王上15:8）。
 - type: kin
   person: maaca-hija-de-uriel
   word: grandmother
@@ -68,6 +82,8 @@ relations:
   reason: 1Re 15:10, 13 llama a Maacá su abuela.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:10、13称玛迦为他的祖母。
 - type: kin
   person: david
   word: ancestor
@@ -77,6 +93,8 @@ relations:
   reason: 1Re 15:11, 24 llama a David su antepasado.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上15:11、24称大卫是他的先祖。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -85,6 +103,8 @@ relations:
   reason: '1Re 15:10: reinó 41 años en Jerusalén.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上15:10：他在耶路撒冷作王41年。
 - type: tie
   person: baasa
   word: enemy
@@ -96,6 +116,8 @@ relations:
   reason: '1Re 15:16, 32: siempre hubo guerra entre Asá y Baasá.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:16、32：亚撒和巴沙之间一直有战争。
 - type: died_in
   place: jerusalen
   inferred: true
@@ -106,6 +128,8 @@ relations:
     reinaba.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:24记载他葬在大卫城，没有说他死在哪里；我们采用安葬地，也就是他作王的城市。
 - type: kin
   person: azuba-hija-de-silhi
   word: wife
@@ -117,6 +141,8 @@ relations:
   reason: 1Re 22:41, 42 da a Azubá como madre de Jehosafat, hijo de Asá; Perspicacia «Silhí» la llama esposa de Asá.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下22:41、42说阿苏巴是约沙法的母亲，约沙法是亚撒的儿子；《洞悉圣经》“示利希”称她为亚撒的妻子。
 - type: tie
   person: ben-hadad-hijo-de-tabrimon
   word: ally
@@ -128,6 +154,8 @@ relations:
   reason: '1Re 15:18, 19: Asá le recuerda a Ben-Hadad el pacto que hay entre los dos y le manda plata y oro.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:18、19：亚撒提醒便哈达他们两人之间有约，并送去银子和金子。
 - type: tie
   person: azarias-hijo-de-oded
   word: adviser
@@ -139,6 +167,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 963 a.e.c.
+    zh:
+      text: 公元前963年
   sources:
   - 2-cronicas-15
   - it-azarias
@@ -147,13 +177,25 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下15:2-8：亚撒利雅对他说话，亚撒听了就壮起胆来；《洞悉圣经》“亚撒利雅”第6条说亚撒利雅催促他寻求耶和华。
 history:
 - date: '2026-09-28'
   change: Perspicacia «Asá» daba 977-937 a.e.c.; la tabla A6-A, más reciente, empieza su reinado en 978.
   source: tnm-a6-a
+  zh:
+    change: 《洞悉圣经》“亚撒”给出公元前977-937年；较新的 A6-A 年表把他的统治开始定在978年。
 perspicacia: 1200000397#1
 disambiguation: Asá núm. 1 de Perspicacia, rey de Judá. No el levita padre de Berekías.
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - asa-hijo-de-elcana
+
+zh:
+  disambiguation: 《洞悉圣经》第1条的亚撒，犹大王。不是比利家的父亲利未人。
+  name: 亚撒
+  reason: 《洞悉圣经》“亚撒”第1条第1、2、4、6、10段；王上15:9-24和代下14-16。
+  summary: 罗波安的孙子。他洁净犹大的偶像，废除了祖母玛迦太后的地位。他打败了古实人谢拉，但他出钱请叙利亚对付巴沙，而不是信靠耶和华。
+  checked_on: '2026-11-27'
+  status: pending

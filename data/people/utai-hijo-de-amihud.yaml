@@ -3,6 +3,8 @@ id: utai-hijo-de-amihud
 name: Utái
 names:
 - name: Utái
+  zh:
+    name: 乌太
 perspicacia: 1200004526#1
 summary: Judaíta de la familia de Pérez. Al volver del destierro en Babilonia fue de los primeros que se establecieron en
   Jerusalén.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Utai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Utai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌泰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E6%B3%B0/
 relations:
 - type: kin
   person: amihud-hijo-de-omri
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 9:4: Utái, hijo de Amihud.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:4：亚米忽的儿子乌太。
 - type: kin
   person: perez
   word: ancestor
@@ -34,6 +41,8 @@ relations:
   reason: 1Cr 9:4 lo cuenta entre los descendientes de Pérez, hijo de Judá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:4把他列在犹大的儿子法勒斯的后代中。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -43,9 +52,19 @@ relations:
   reason: '1Cr 9:3, 4: de los de Judá que se establecieron en Jerusalén tras el destierro.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:3、4：他是被掳归回后定居耶路撒冷的犹大人之一。
 disambiguation: El judaíta hijo de Amihud (1Cr 9:4), núm. 1 de Perspicacia «Utai»; no el Utái de los hijos de Bigvái que volvió
   con Esdras.
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - utai-descendiente-de-bigvai
+
+zh:
+  disambiguation: 亚米忽的儿子犹大人乌太（代上9:4），《洞悉圣经》“乌太”第1条，不是随以斯拉回来的毕威子孙乌太。
+  name: 乌太
+  reason: 《洞悉圣经》“乌太”第1条；代上9:3、4。
+  summary: 法勒斯家族的犹大人。被掳归回巴比伦后，他是最早定居耶路撒冷的人之一。
+  checked_on: '2026-11-27'
+  status: pending

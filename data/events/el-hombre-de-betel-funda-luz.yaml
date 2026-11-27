@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1117 a.e.c. (tiempo narrativo: tras el reparto de la tierra y antes del primer rey)'
+  zh:
+    text: '公元前1467年至公元前1117年之间（叙事时间：分地之后、第一位王之前）'
 narrative_order:
   series: jueces
   order: 1026
@@ -30,5 +32,15 @@ links:
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: '士师记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '伯特利人到赫人之地建立路斯城'
+  summary: '那个帮助攻取伯特利的人没有留在以色列人当中。他去了赫人的地方，在那里建了一座城，起名叫路斯；写这卷书的时候，那城还叫这个名字。'
+  reason: '《洞悉圣经》“路斯二”第2条：他不像喇合，没有加入以色列；士1:26。这事发生在攻取伯特利之后。界限：公元前1467年和公元前1117年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

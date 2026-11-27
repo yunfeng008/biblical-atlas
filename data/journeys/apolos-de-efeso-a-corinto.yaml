@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 52-53 e.c.
+  zh:
+    text: '约公元52–53年'
 companions: []
 summary: Apolos, judío de Alejandría, llega a Éfeso, donde Áquila y Priscila le explican mejor el camino de Dios. Con una
   carta de los hermanos pasa a Acaya, y en Corinto sigue la obra que Pablo empezó.
@@ -35,6 +37,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 52 e.c.
+    zh:
+      text: '约公元52年'
   note: Era natural de Alejandría; el texto no cuenta ese trayecto.
   reason: 'Hch 18:24: Apolos llega a Éfeso. Lugar y fecha del suceso apolos-en-efeso.'
   sources:
@@ -42,6 +46,9 @@ stops:
   - it-apolos
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他是亚历山大本地人；经文没有讲那段路程。'
+    reason: '徒18:24：亚波罗来到以弗所。地点和日期见“亚波罗在以弗所”事件。'
 - order: 2
   place: corinto
   reference: Hch 18:27–19:1
@@ -53,6 +60,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 52-53 e.c. (tiempo narrativo: después de llegar a Éfeso hacia 52)'
+    zh:
+      text: '约公元52–53年（叙事时间：约52年到达以弗所之后）'
   note: Riega lo que Pablo plantó (1Co 3:6).
   reason: Hch 18:27 lo lleva a Acaya, y Hch 19:1 dice que estaba en Corinto. Fecha del suceso apolos-en-acaya.
   sources:
@@ -62,3 +71,12 @@ stops:
   - it-apolos
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他浇灌保罗所栽种的（林前3:6）。'
+    reason: '徒18:27带他到亚该亚，徒19:1说他在哥林多。日期见“亚波罗在亚该亚”事件。'
+zh:
+  name: '亚波罗从以弗所到哥林多'
+  summary: '亚波罗是亚历山大的犹太人，来到以弗所，亚居拉和百基拉把上帝的道给他讲得更清楚。他带着弟兄们的信到了亚该亚，在哥林多继续保罗开始的工作。'
+  reason: '徒18:24、27和19:1给出两个站点。日期见“亚波罗在以弗所”和“亚波罗在亚该亚”事件。'
+  checked_on: '2026-11-25'
+  status: pending

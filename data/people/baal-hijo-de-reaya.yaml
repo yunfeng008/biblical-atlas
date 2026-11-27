@@ -3,6 +3,8 @@ id: baal-hijo-de-reaya
 name: Baal
 names:
 - name: Baal
+  zh:
+    name: 巴力
 perspicacia: 1200000505#2
 disambiguation: Baal hijo de Reayá (1Cr 5:5, 6); no es ninguno de los otros Baal que numera Perspicacia «Baal».
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Baal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴力”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8A%9B/
 relations:
 - type: kin
   person: reaya-hijo-de-miqueas
@@ -26,5 +31,15 @@ relations:
   reason: '1Cr 5:5: «su hijo Baal», tras Reayá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上5:5：“他的儿子巴力”，接在利艾雅之后。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 利艾雅的儿子巴力（代上5:5、6）；不是《洞悉圣经》“巴力”编号的其他巴力。
+  name: 巴力
+  reason: 《洞悉圣经》“巴力”第2条；代上5:5、6。
+  summary: 流便人，利艾雅的儿子、比拉的父亲；比拉是被亚述王提革拉·毗列色三世掳去的流便人首领。
+  checked_on: '2026-11-27'
+  status: pending

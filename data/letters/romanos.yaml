@@ -17,6 +17,8 @@ recipients:
   text: Congregación de Roma
   places:
   - roma
+  zh:
+    text: '罗马会众'
 people:
 - febe
 - aquila
@@ -57,11 +59,15 @@ context_origin:
   summary: Pablo la dicta a Tercio en Corinto; quizá la llevó Febe, de Cencreas, el puerto de Corinto.
   sources:
   - it-romanos
+  zh:
+    summary: '保罗在哥林多口述，由特土罗记录下来；可能是坚革哩的非比把信带去的，坚革哩是哥林多的港口。'
 context_destination:
   summary: Congregación de judíos y gentiles. Muchos judíos habían vuelto a Roma tras la muerte de Claudio, que
     los había expulsado. Pablo aún no había estado allí.
   sources:
   - it-romanos
+  zh:
+    summary: '由犹太人和外邦人组成的会众。革老丢死后，许多曾被他驱逐的犹太人回到了罗马。保罗还没有去过罗马。'
 reason: La Tabla y el estudio 3 dan Corinto y c. 56; Ro 16:22 nombra a Tercio como el que escribe y Ro 16:1 presenta
   a Febe.
 sources:
@@ -77,8 +83,19 @@ links:
 - title: 'Perspicacia: «Romanos, Carta a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Romanos-Carta-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“罗马书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E9%A9%AC%E4%B9%A6/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BD%97%E9%A9%AC%E4%B9%A6/16/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  book: '罗马书'
+  reason: '圣经卷目和研究3给出哥林多和约56年；罗16:22提到特土罗是执笔人，罗16:1介绍了非比。'
+  checked_on: '2026-11-25'
+  status: pending

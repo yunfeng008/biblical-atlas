@@ -3,6 +3,8 @@ id: amzi-hijo-de-zacarias
 name: Amzí
 names:
 - name: Amzí
+  zh:
+    name: 暗西
 perspicacia: 1200000255#2
 summary: Sacerdote, hijo de Zacarías y antepasado del Adaya que vivía en Jerusalén y servía en el templo en días de Nehemías.
 reason: Perspicacia «Amzí», núm. 2; Ne 11:12.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Amzí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amz%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“安西”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%89%E8%A5%BF/
 relations:
 - type: kin
   person: zacarias-hijo-de-pasjur
@@ -24,8 +29,18 @@ relations:
   reason: 'Ne 11:12: Amzí, hijo de Zacarías; Perspicacia «Amzí», núm. 2.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:12：暗西是撒迦利亚的儿子；《洞悉圣经》“暗西”第2条。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - amzi-hijo-de-bani
 disambiguation: Amzí, sacerdote, antepasado de Adaya (Perspicacia «Amzí», núm. 2).
+
+zh:
+  disambiguation: 暗西，祭司，亚大雅的先祖（《洞悉圣经》“暗西”第2条）。
+  name: 暗西
+  reason: 《洞悉圣经》“暗西”第2条；尼11:12。
+  summary: 祭司，撒迦利亚的儿子，是尼希米时代住在耶路撒冷、在圣殿任职的亚大雅的先祖。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: nahas-de-raba
 name: Nahás
 names:
 - name: Nahás
+  zh:
+    name: 拿哈施
 perspicacia: 1200003167#3
 disambiguation: El Nahás de Rabá, padre de Sobí; no Nahás, rey de los ammonitas, ni el padre de Abigaíl.
 distinct_from:
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Nahás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nah%C3%A1s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿辖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E8%BE%96/
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记下 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/17/
 relations:
 - type: lived_in
   place: raba
@@ -31,5 +39,15 @@ relations:
   reason: 2Sa 17:27 nombra a Sobí hijo de Nahás, de Rabá; Perspicacia «Nahás», núm. 3, lo da por habitante de la ciudad.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下17:27提到拉巴人、拿哈施的儿子朔比；《洞悉圣经》“拿哈施”第3条说他住在那城。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 拉巴的拿哈施，朔比的父亲；不是亚扪王拿哈施，也不是亚比该的父亲。
+  name: 拿哈施
+  reason: 《洞悉圣经》“拿哈施”第3条；撒下17:27。
+  summary: 亚扪人拉巴的居民，是朔比的父亲，朔比曾给在玛哈念的大卫送食物。《洞悉圣经》认为，他可能是大卫攻取那城后定居在那里的以色列人。
+  checked_on: '2026-11-27'
+  status: pending

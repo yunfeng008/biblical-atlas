@@ -3,11 +3,19 @@ id: azeca
 name: Azecá
 names:
 - name: Azecá
+  zh:
+    name: '亚西加'
 - name: Azeqá
   note: Grafía de Perspicacia.
+  zh:
+    name: '亚西加'
+    note: '《洞悉圣经》的拼写。'
 - name: Tell Zakariyeh (Tel ʽAzeqa)
   modern: true
   note: Sitio donde Perspicacia sitúa la ciudad, al noroeste de Hebrón; allí se han excavado muros y torres.
+  zh:
+    name: '特尔撒迦利亚（特尔亚西加）'
+    note: '《洞悉圣经》定位该城的地点，在希伯仑西北；那里发掘出城墙和塔楼。'
 type: city
 lat: 31.700226
 lon: 34.935696
@@ -31,16 +39,33 @@ links:
 - title: 'Perspicacia: «Azeqá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azeq%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚西加”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%A5%BF%E5%8A%A0/'
 - title: Josué 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/10/
   type: bible
+  zh:
+    title: '约书亚记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/10/'
 history:
 - date: '2026-10-12'
   change: El resumen no decía que Azecá y Lakís resistían aún a Babilonia cuando solo quedaban ellas (Jer 34:7; Perspicacia
     «Azeqá», párr. 5).
   source: jeremias-34
+  zh:
+    change: '摘要未说明当只剩亚西加和拉吉时，它们仍在抵抗巴比伦（耶34:7；《洞悉圣经》“亚西加”第5段）。'
 - date: '2026-10-12'
   change: La razón cita ahora Jer 34:7 y el párrafo de Perspicacia sobre la invasión babilonia.
   source: jeremias-34
+  zh:
+    change: '理由现引用耶34:7及《洞悉圣经》关于巴比伦入侵的段落。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '亚西加'
+  summary: '示非拉的一座城市，扼守以拉谷上游，希伯仑西北约26公里。以色列人追击五王至此；后属犹大，在耶路撒冷之前不久被巴比伦攻陷。'
+  reason: '《洞悉圣经》“亚西加”，第1、2、5段；书10:10、11；15:35；耶34:7。OpenBible：仅取该点。'
+  coord_note: '特尔撒迦利亚（特尔亚西加），《洞悉圣经》给出的地点。'
+  checked_on: '2026-11-25'
+  status: pending

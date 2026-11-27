@@ -3,8 +3,13 @@ id: llanura-de-saron
 name: Llanura de Sarón
 names:
 - name: Sarón
+  zh:
+    name: '沙仑'
 - name: Llanura costera
   note: Así traduce la TNM el nombre en Can 2:1; Perspicacia «Sarón», núm. 1, dice que la sulamita habla de esta llanura.
+  zh:
+    name: '海滨平原'
+    note: '新世界译本在雅歌2:1这样翻译这个名字；《洞悉圣经》“沙仑”第1条说，书拉密女说的是这片平原。'
 type: plain
 lat: 32.4
 lon: 34.883
@@ -23,6 +28,9 @@ shape:
   reason: 'Perspicacia «Sarón», núm. 1: llanura costera que baja unos 60 km desde el río Crocodilon (Nahr ez-Zerqa) hasta Jope, con 16 a 19 km de ancho.'
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '我们定的椭圆形：长60公里，宽17.5公里，是《洞悉圣经》给出宽度的平均值，沿海岸从纳赫尔泽卡河口到约帕。'
+    reason: '《洞悉圣经》“沙仑”第1条：沿海平原，从鳄鱼河（纳赫尔泽卡河）往下约60公里到约帕，宽16至19公里。'
 summary: Llanura fértil de la costa, de unos 60 km, del río Crocodilon a Jope; al parecer la invasión asiria la desoló en
   buena parte (Is 33:9). Al curar Pedro a Eneas, los de Lida y Sarón se volvieron al Señor.
 reason: 'Perspicacia «Sarón», apartado 1 (párr. 2 y 3); Hch 9:35. La coordenada es de OpenBible: solo tomamos el
@@ -39,13 +47,28 @@ links:
 - title: 'Perspicacia: «Sarón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sar%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙仑”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E4%BB%91/'
 - title: Hechos 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/9/
   type: bible
+  zh:
+    title: '使徒行传 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/9/'
 history:
 - date: '2026-09-30'
   change: 'Se añade lo que Perspicacia «Sarón», núm. 1, dice de Is 33:9: gran parte de la llanura quedó desolada en la invasión
     asiria del siglo VIII a.e.c.'
   source: isaias-33
+  zh:
+    change: '补充《洞悉圣经》“沙仑”第1条关于赛33:9的说法：公元前8世纪亚述入侵时，这片平原大片荒凉。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '沙仑平原'
+  summary: '海岸肥沃的平原，约60公里，从鳄鱼河到约帕；亚述入侵似乎使它大片荒凉（赛33:9）。彼得治好以尼雅后，吕大和沙仑的人都归向了主。'
+  reason: '《洞悉圣经》“沙仑”第1部分（第2和第3段）；徒9:35。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '这片平原的代表点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de que Jefté empezara a juzgar)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：基甸死后、耶弗他开始作士师之前）'
 narrative_order:
   series: jueces
   order: 9006
@@ -32,5 +34,15 @@ links:
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: '士师记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '示剑人立亚比米勒为王'
+  summary: '示剑的首领和米罗全家聚集在城里的大树和柱子旁，立亚比米勒为王。'
+  reason: '《洞悉圣经》“米罗”：看来米罗人也参与了立他为王。日期与士9:1–4相同。'
+  checked_on: '2026-11-25'
+  status: 'pending'

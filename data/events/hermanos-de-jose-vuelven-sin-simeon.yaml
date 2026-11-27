@@ -2,6 +2,8 @@
 id: hermanos-de-jose-vuelven-sin-simeon
 title: Los hermanos vuelven a Canaán sin Simeón
 date:
+  zh:
+    text: '公元前1729年至1728年之间（叙事时间：以撒去世约十年后、迁往埃及之前）'
   from: -1728
   to: -1727
   precision: range
@@ -41,6 +43,9 @@ links:
 - title: Génesis 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/42/
   type: bible
+  zh:
+    title: '创世记 42（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/42/'
 checked_on: '2026-10-02'
 status: verified
 history:
@@ -48,3 +53,12 @@ history:
   change: Hebrón pasa a ser el primer lugar; Canaán, una zona con el punto en Galilea, situaba a la familia a 140 km de la
     casa de Jacob.
   source: it-jacob
+  zh:
+    change: '希伯仑改为第一个地点；迦南是一个区域，它的点在加利利，把一家人放在离雅各家140公里的地方。'
+
+zh:
+  title: '兄弟们没有西缅回到迦南'
+  summary: '回去的路上，他们在口袋里发现了买粮的钱，吓了一跳。他们把经过告诉雅各，但他不肯放便雅悯走，尽管流便用他两个儿子的性命作担保。'
+  reason: '与创42:1-25是同一次旅行（《洞悉圣经》“雅各”第38段和“约瑟”第24段）。创42:29只说他们回到父亲那里，在迦南。希伯仑排在前面是推断出来的：“雅各”和“约瑟”条目说他们在公元前1750年把雅各留在那里。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: bizta
 name: Biztá
 names:
 - name: Biztá
+  zh:
+    name: 辟斯他
 perspicacia: '1200000764'
 summary: Funcionario de la corte de Asuero en Susa, uno de los siete que el rey envió para que Vasti se presentara en el banquete.
 reason: Perspicacia «Biztá»; Est 1:10, 11.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Biztá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bizt%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比斯他”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%96%AF%E4%BB%96/
 relations:
 - type: tie
   person: jerjes-i
@@ -24,5 +29,14 @@ relations:
   reason: 'Est 1:10: uno de los siete funcionarios de la corte que servían en persona al rey Asuero.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯1:10：在亚哈随鲁王面前亲自侍候的七个宫廷官员之一。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 辟斯他
+  reason: 《洞悉圣经》“辟斯他”；斯1:10、11。
+  summary: 亚哈随鲁王在书珊的宫廷官员，王派去请瓦实提来赴宴的七个人之一。
+  checked_on: '2026-11-27'
+  status: pending

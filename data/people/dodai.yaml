@@ -3,6 +3,8 @@ id: dodai
 name: Dodái
 names:
 - name: Dodái
+  zh:
+    name: 多代
 perspicacia: '1200001204'
 summary: Ahohíta que mandaba la división del segundo mes del rey David. Perspicacia lo ve como otra posible grafía de Dodó,
   el padre de Eleazar.
@@ -16,12 +18,21 @@ links:
 - title: 'Perspicacia: «Dodai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dodai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“杜代”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9D%9C%E4%BB%A3/
 - title: 'Perspicacia: «Dodó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dod%C3%B3/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“杜多”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9D%9C%E5%A4%9A/
 - title: 'Perspicacia: «Ahoah, Ahohí, ahohíta»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahoah-Ahoh%C3%AD-ahoh%C3%ADta/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚何亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BD%95%E4%BA%9A/
 relations:
 - type: same_as
   person: dodo-hijo-de-ahohi
@@ -35,6 +46,8 @@ relations:
     por su hijo Eleazar (1Cr 27:4).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“朵多”第2条：多代也许是朵多的另一种拼写；朵多本来由儿子以利亚撒代表，统领这个班次（代上27:4）。
 - type: kin
   person: ahoah
   word: ancestor
@@ -45,6 +58,8 @@ relations:
   reason: 1Cr 27:4 lo llama el ahohíta; Perspicacia «Ahoah» cuenta a los ahohítas entre sus descendientes.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:4称他为亚何亚人；《洞悉圣经》“亚何亚”把亚何亚人算在他的后代当中。
 - type: tie
   person: david
   word: master
@@ -54,5 +69,14 @@ relations:
   reason: '1Cr 27:1, 4: estaba al mando de la división que servía al rey el segundo mes.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:1、4：他统领在第二个月服侍王的班次。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 多代
+  reason: 《洞悉圣经》“多代”和“朵多”第2条；代上27:4。
+  summary: 亚何亚人，统领大卫王第二个月的班次。《洞悉圣经》认为他可能是朵多（以利亚撒的父亲）的另一种拼写。
+  checked_on: '2026-11-27'
+  status: pending

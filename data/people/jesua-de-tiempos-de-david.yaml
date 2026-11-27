@@ -3,6 +3,8 @@ id: jesua-de-tiempos-de-david
 name: Jesúa
 names:
 - name: Jesúa
+  zh:
+    name: 耶书亚
 perspicacia: 1200002446#1
 disambiguation: El de la novena división sacerdotal (1Cr 24:11); no Jesúa o Josué, el sumo sacerdote que volvió de Babilonia.
 distinct_from:
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Jesúa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jes%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶书亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%A6%E4%BA%9A/
 relations:
 - type: kin
   person: aaron
@@ -37,6 +42,8 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:11 da a esta casa el noveno.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:1先列出亚伦的子孙，分成各个班次，24:11把第九班分给这个父家。
 - type: holds_office
   office: priest
   inferred: false
@@ -46,5 +53,15 @@ relations:
   reason: '1Cr 24:11: encabeza una de las casas sacerdotales de 24:4-6; Perspicacia «Jesúa» lo trata como sacerdote.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:11：他是代上24:4-6所列祭司父家之一的首领；《洞悉圣经》“耶书亚”把他当作祭司。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 耶书亚
+  disambiguation: 第九祭司班次的那位（代上24:11）；不是耶书亚（约书亚），那个从巴比伦回来的大祭司。
+  summary: 大卫时代的祭司；他的父家得了二十四个祭司班次中的第九班。
+  reason: 《洞悉圣经》“耶书亚”第1条；代上24:11。
+  checked_on: '2026-11-27'
+  status: pending

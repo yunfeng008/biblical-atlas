@@ -3,6 +3,8 @@ id: ahinoam-esposa-de-david
 name: Ahinoam
 names:
 - name: Ahinoam
+  zh:
+    name: 亚希暖
 perspicacia: 1200000161#2
 disambiguation: La esposa de David, de Jezreel; no Ahinoam hija de Ahimáaz, la esposa de Saúl.
 distinct_from:
@@ -22,12 +24,21 @@ links:
 - title: 'Perspicacia: «Ahinoam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahinoam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希暖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E6%9A%96/
 - title: 1 Samuel 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/25/
   type: bible
+  zh:
+    title: 撒母耳记上 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/25/
 - title: 1 Samuel 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/30/
   type: bible
+  zh:
+    title: 撒母耳记上 30（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/30/
 relations:
 - type: lived_in
   place: jezreel-de-juda
@@ -44,6 +55,8 @@ relations:
     3, lo da como probable.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上25:43：她是耶斯列人。这处经文指向犹大山地的耶斯列，《洞悉圣经》“耶斯列”第3条认为很可能。
 - type: lived_in
   place: gat
   inferred: false
@@ -53,6 +66,8 @@ relations:
   reason: '1Sa 27:3: las dos esposas de David viven con él en Gat.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上27:3：大卫的两个妻子和他一起住在迦特。
 - type: lived_in
   place: ziclag
   inferred: false
@@ -62,6 +77,8 @@ relations:
   reason: '1Sa 30:1-5: vivía en Ziclag con David cuando los amalequitas la llevaron cautiva.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上30:1-5：亚玛力人把她掳走时，她和大卫住在洗革拉。
 - type: lived_in
   place: hebron
   inferred: false
@@ -71,5 +88,15 @@ relations:
   reason: '2Sa 2:2, 3: sube con David a Hebrón y se quedan a vivir allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下2:2、3：她随大卫上希伯仑，住在那里。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 大卫的妻子，耶斯列人；不是亚希玛斯的女儿、扫罗的妻子亚希暖。
+  name: 亚希暖
+  reason: 《洞悉圣经》“亚希暖”第2条；撒上25:43。
+  summary: 耶斯列的女子，大卫在亚比该之前娶的妻子。她随大卫去了非利士，被掳她的亚玛力人抢走后获救，在希伯仑给大卫生了长子暗嫩。
+  checked_on: '2026-11-27'
+  status: pending

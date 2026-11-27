@@ -3,6 +3,8 @@ id: rufo-hijo-de-simon
 name: Rufo
 names:
 - name: Rufo
+  zh:
+    name: '鲁弗'
 perspicacia: 1200003769#1
 disambiguation: El hijo de Simón de Cirene. Perspicacia lo separa del Rufo cristiano de Roma al que Pablo saluda en Ro 16:13.
 summary: Hermano de Alejandro; su padre era Simón de Cirene. Marcos lo nombra solo para identificar a su padre, que cargó
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Rufo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rufo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“鲁弗斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%B2%81%E5%BC%97%E6%96%AF/'
 - title: Marcos 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/marcos/15/
   type: bible
+  zh:
+    title: '马可福音 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%8F%AF%E7%A6%8F%E9%9F%B3/15/'
 relations:
 - type: kin
   person: simon-de-cirene
@@ -29,7 +37,16 @@ relations:
   reason: Mr 15:21 presenta a Simón de Cirene como padre de Alejandro y de Rufo.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '可15:21介绍古利奈人西门是亚历山大和鲁弗的父亲。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '鲁弗'
+  disambiguation: '古利奈人西门的儿子。《洞悉圣经》把他和保罗在罗16:13问候的罗马基督徒鲁弗区分开。'
+  summary: '亚历山大的兄弟；他的父亲是古利奈人西门。马可提到他，只是为了指明他的父亲——那位背耶稣的苦刑柱的人。'
+  reason: '《洞悉圣经》“鲁弗斯”第1条；可15:21和那节经文的学习注释。'
+  checked_on: '2026-11-25'
+  status: pending
 distinct_from:
 - rufo-de-roma

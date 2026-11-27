@@ -3,6 +3,8 @@ id: abiram-hijo-de-eliab
 name: Abiram
 names:
 - name: Abiram
+  zh:
+    name: 亚比兰
 perspicacia: 1200000048#1
 summary: Hermano de Datán e hijo del rubenita Eliab; cuando Israel salió de Egipto figuraba entre sus jefes de familia. Apoyó
   la rebelión de Coré contra Moisés, y la tierra se lo tragó con toda su casa.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Abiram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abiram/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E5%85%B0/
 - title: Salmo 106 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/106/
   type: bible
+  zh:
+    title: 诗篇 106（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/106/
 checked_on: '2026-09-30'
 status: verified
 relations:
@@ -39,5 +47,15 @@ relations:
   reason: 'Nú 16:1, 12: Abiram es hijo de Eliab.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民16:1、12：亚比兰是以利押的儿子。
 distinct_from:
 - abiram-hijo-de-hiel
+
+zh:
+  disambiguation: 以利押的儿子亚比兰，旷野的叛乱者；不是伯特利人希伊勒的长子，他死于父亲重建耶利哥时。
+  name: 亚比兰
+  reason: 《洞悉圣经》“亚比兰”第1条第1至4段；诗106:17。
+  summary: 大坍的兄弟、流便人以利押的儿子；以色列出埃及时，他是家族首领之一。他支持可拉反叛摩西，地把他和他全家都吞了下去。
+  checked_on: '2026-11-27'
+  status: pending

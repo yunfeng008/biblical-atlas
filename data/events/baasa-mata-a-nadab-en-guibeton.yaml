@@ -34,8 +34,21 @@ links:
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: '列王纪上 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/'
 - title: 'Perspicacia: «Nadab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nadab/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拿答”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E7%AD%94/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '巴沙在基比顿杀拿答'
+  summary: '拿答和以色列人围攻在非利士人手中的基比顿时，以萨迦支派的巴沙密谋反叛，在那里杀了他，在亚撒第三年自立为王。'
+  reason: '王上15:27、28；《洞悉圣经》“拿答”第4条和“基比顿”。附录A6-A的表格把巴沙作王开始定在约公元前975年。'
+  checked_on: '2026-11-25'
+  status: pending

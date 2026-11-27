@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1180 y 1117 a.e.c. (tiempo narrativo: en la vejez de Elí, antes de la captura del Arca)'
+  zh:
+    text: 约公元前1180–公元前1117年之间（叙事时间：以利年老时，约柜被掳之前）
 narrative_order:
   series: 1-samuel
   order: 2027
@@ -31,5 +33,15 @@ links:
 - title: 1 Samuel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/2/
   type: bible
+  zh:
+    title: 撒母耳记上 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/2/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 一个神人宣告对以利家的审判
+  summary: 一个无名的先知告诉以利，耶和华要夺去他家族的权柄，因为他尊敬儿子过于尊敬上帝。何弗尼和非尼哈必在同一天死去，上帝要拣选一位忠心的祭司。
+  reason: 经文没有提到地点；以利在示罗的会幕供职，那是信息中提到的居所（《洞悉圣经》“以利”第1条第4段）。年代：在扫罗于1117年受膏之前（研究3）。
+  checked_on: '2026-11-25'
+  status: pending

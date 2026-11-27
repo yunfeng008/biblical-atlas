@@ -3,9 +3,14 @@ id: meguido
 name: Meguidó
 names:
 - name: Meguidó
+  zh:
+    name: 米吉多
 - name: Tell el-Mutesellim (Tel Megiddo)
   modern: true
   note: Nombre actual del montículo donde estaba la ciudad, según Perspicacia «Meguidó».
+  zh:
+    name: 特尔·穆特塞利姆（特尔·米吉多）
+    note: 按《洞悉圣经》“米吉多”，这座城所在的土丘今天的名字。
 type: city
 lat: 32.585278
 lon: 35.184444
@@ -32,8 +37,20 @@ links:
 - title: 'Perspicacia: «Meguidó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meguid%C3%B3-2/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米吉多”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%90%89%E5%A4%9A-2/
 - title: 2 Reyes 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/23/
   type: bible
+  zh:
+    title: 列王纪下 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/23/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: 米吉多
+  reason: 《洞悉圣经》“米吉多”第1、2、6和第8段：特尔·穆特塞利姆，在耶路撒冷以北约90公里；王上9:15和王下23:29。OpenBible：只取这个点。
+  summary: 俯瞰耶斯列谷和它的路的城市。所罗门坚固了它，约西亚王在那里被法老尼哥打伤。
+  checked_on: '2026-11-25'
+  status: pending

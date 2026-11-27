@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+  zh:
+    text: 公元前1070–约公元前1040年之间（叙事时间：大卫在位末期）
 narrative_order:
   series: 2-samuel
   order: 24015
@@ -38,5 +40,15 @@ links:
 - title: 2 Samuel 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/24/
   type: bible
+  zh:
+    title: 撒母耳记下 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/24/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: 瘟疫因人口普查惩罚以色列
+  summary: 耶和华降下瘟疫，从但到别是巴死了70,000人。天使要去毁灭耶路撒冷时，耶和华在亚劳拿的禾场旁拦住他，大卫求自己承担惩罚。
+  reason: 撒下24:15-17。天使和死者都没有名字。在位末期（《洞悉圣经》“登记”和“迦得”第3条）：在1070年已在耶路撒冷和约1040年撒母耳记下结束之间（研究3）。
+  checked_on: '2026-11-25'
+  status: pending

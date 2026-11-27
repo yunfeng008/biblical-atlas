@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 917 y 905 a.e.c. (tiempo narrativo: tras la partida de Elías, en el reinado de Jehoram de Israel)'
+  zh:
+    text: '公元前917年到905年之间（叙事时间：以利亚离去之后，以色列王约兰统治时期）'
 narrative_order:
   series: eliseo
   order: 1
@@ -41,6 +43,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 917 a.e.c.
+    zh:
+      text: '约公元前917年'
   note: Vuelve a cruzar el río.
   reason: '2Re 2:13, 14: golpea el agua y cruza. Fecha del suceso elias-llevado-en-la-tempestad.'
   sources:
@@ -48,6 +52,9 @@ stops:
   - it-eliseo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他再次渡过河。'
+    reason: '王下2:13、14：他击打水面，走了过去。日期见“以利亚被旋风接去，以利沙接续他”事件。'
 - order: 2
   place: jerico
   reference: 2Re 2:15-22
@@ -59,6 +66,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 917 a.e.c.
+    zh:
+      text: '约公元前917年'
   note: Espera tres días a los que buscan a Elías y purifica el agua de la ciudad.
   reason: 2Re 2:15-18 lo deja en Jericó. Fechas de los sucesos los-hijos-de-los-profetas-buscan-a-elias y eliseo-sanea-el-agua-de-jerico.
   sources:
@@ -67,6 +76,9 @@ stops:
   - it-eliseo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他等了三天，等那些寻找以利亚的人回来，并使城里的水变好。'
+    reason: '王下2:15-18说他留在耶利哥。日期见“先知门徒寻找以利亚三天”和“以利沙治好耶利哥的水”事件。'
 - order: 3
   place: betel
   reference: 2Re 2:23, 24
@@ -78,6 +90,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 917 y 905 a.e.c. (tiempo narrativo: tras la partida de Elías, en el reinado de Jehoram de Israel)'
+    zh:
+      text: '公元前917年到905年之间（叙事时间：以利亚离去之后，以色列王约兰统治时期）'
   note: Unos niños se burlan de él por el camino.
   reason: '2Re 2:23: sube de Jericó hacia Betel. Fecha del suceso dos-osas-atacan-a-los-ninos-que-se-burlan-de-eliseo.'
   sources:
@@ -86,6 +100,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '一些孩子在路上嘲笑他。'
+    reason: '王下2:23：他从耶利哥上伯特利去。日期见“两只母熊袭击嘲笑以利沙的孩子”事件。'
 - order: 4
   place: monte-carmelo
   reference: 2Re 2:25
@@ -97,6 +114,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 917 y 905 a.e.c. (tiempo narrativo: tras la partida de Elías, en el reinado de Jehoram de Israel)'
+    zh:
+      text: '公元前917年到905年之间（叙事时间：以利亚离去之后，以色列王约兰统治时期）'
   note: null
   reason: '2Re 2:25: de allí va al monte Carmelo. Sin suceso propio: tiempo narrativo entre la partida de Elías y el final
     del reinado de Jehoram de Israel (tabla A6-A).'
@@ -106,6 +125,8 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王下2:25：他从那里去迦密山。没有专属事件：叙事时间在以利亚离去之后到以色列王约兰统治结束之前（附表A6-A）。'
 - order: 5
   place: samaria
   reference: 2Re 2:25
@@ -117,6 +138,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 917 y 905 a.e.c. (tiempo narrativo: tras la partida de Elías, en el reinado de Jehoram de Israel)'
+    zh:
+      text: '公元前917年到905年之间（叙事时间：以利亚离去之后，以色列王约兰统治时期）'
   note: null
   reason: '2Re 2:25: después vuelve a Samaria. Sin suceso propio: tiempo narrativo entre la partida de Elías y el final del
     reinado de Jehoram de Israel (tabla A6-A).'
@@ -126,3 +149,11 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王下2:25：之后他回到撒玛利亚。没有专属事件：叙事时间在以利亚离去之后到以色列王约兰统治结束之前（附表A6-A）。'
+zh:
+  name: '以利沙从约旦河回来'
+  summary: '拿着以利亚的外袍，以利沙分开约旦河，留在耶利哥，在那里治好水。往伯特利去的路上，几只母熊袭击嘲笑他的孩子。后来他去迦密山和撒玛利亚。'
+  reason: '王下2:13-25按次序给出各站。日期见“以利亚被旋风接去，以利沙接续他”“先知门徒寻找以利亚三天”“以利沙治好耶利哥的水”和“两只母熊袭击嘲笑以利沙的孩子”事件。'
+  checked_on: '2026-11-25'
+  status: pending

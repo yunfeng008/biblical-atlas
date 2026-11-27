@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: mucho después de la conquista, con Josué ya viejo)'
+  zh:
+    text: '公元前1467年至公元前1450年之间（叙事时间：征服结束很久之后，约书亚已经年老）'
 narrative_order:
   series: josue
   order: 23001
@@ -30,9 +32,23 @@ links:
 - title: Josué 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/23/
   type: bible
+  zh:
+    title: '约书亚记 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/23/'
 - title: 'Perspicacia: «Josué»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Josu%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约书亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E4%B9%A6%E4%BA%9A/'
 search: Josué exhorta a los ancianos de Israel
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '约书亚年老，向以色列的首领告别'
+  summary: '约书亚年老，临近去世，召集长老、首领、审判官和官员。他提醒他们耶和华怎样为他们争战，叫他们遵守律法，不与剩下的国家混杂，不侍奉他们的神。'
+  reason: '《洞悉圣经》“约书亚”第1条，关于他最后劝告的部分：他是在临终前不久这样做的。经文没有说在哪里。界限：全面征服结束于1467年，约书亚去世于约公元前1450年（研究3）。'
+  search: '约书亚 劝勉 以色列长老'
+  checked_on: '2026-11-25'
+  status: pending

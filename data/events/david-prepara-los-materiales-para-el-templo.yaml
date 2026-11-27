@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y 1037 a.e.c. (tiempo narrativo: tras el censo y antes de la muerte de David)'
+  zh:
+    text: '公元前1070年至1037年之间（叙事时间：人口普查之后、大卫去世之前）'
 narrative_order:
   series: 1-cronicas
   order: 22001
@@ -35,5 +37,15 @@ links:
 - title: 1 Crónicas 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/22/
   type: bible
+  zh:
+    title: '历代志上 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/22/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '大卫预备建造圣殿的材料'
+  summary: '大卫宣告，耶和华的殿和祭坛要建在禾场那里。他叫寄居的外邦人凿石头，积攒铁、铜和西顿人、推罗人运来的香柏木，因为所罗门年幼。'
+  reason: '代上22:1–5，在耶和华于禾场回应之后（21:28）；《洞悉圣经》“大卫”提到这些材料。在人口普查之后，统治末期（《洞悉圣经》“铭文”），大卫死于公元前1037年之前（研究3）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

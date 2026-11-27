@@ -3,6 +3,8 @@ id: galaad-padre-de-jefte
 name: Galaad
 names:
 - name: Galaad
+  zh:
+    name: 基列
 perspicacia: 1200001694#3
 disambiguation: Galaad, padre del juez Jefté; no Galaad hijo de Makir, ni el gadita de la lista de Abiháil, ni la región de
   Galaad.
@@ -20,8 +22,22 @@ links:
 - title: 'Perspicacia: «Galaad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Galaad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%88%97/
 - title: Jueces 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/11/
   type: bible
+  zh:
+    title: 士师记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/11/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 士师耶弗他的父亲基列；不是玛吉的儿子基列，也不是亚比孩名单里的迦得人基列，也不是基列地区。
+  name: 基列
+  reason: 《洞悉圣经》“基列”第3条和“耶弗他”第2、3段；士11:1、2。
+  summary: 耶弗他的父亲，耶弗他是他和一个做妓女的女子生的。他和正妻生的其他儿子在他（看来已经）去世后把耶弗他赶了出去。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 617 y 580 a.e.c. (tiempo narrativo: tras el destierro de Jeconías, durante la obra de Jeremías)'
+  zh:
+    text: 公元前617–580年（叙事时间：耶哥尼雅被掳之后，耶利米传道期间）
 narrative_order:
   series: jeremias
   order: 430001
@@ -36,13 +38,28 @@ links:
 - title: Jeremías 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/30/
   type: bible
+  zh:
+    title: 耶利米书 30（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/30/
 - title: 'Perspicacia: «Jeremías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 30001 a 430001: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: 叙事顺序从30001改成430001：这个系列按事件日期排列，因为耶利米书是按主题编排的，不是按事情发生的顺序。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶和华吩咐耶利米写下他的百姓要从流放中回来的话
+  summary: 耶和华叫耶利米把他的话写下来：经过一段艰难的日子，他要折断百姓的轭，把他们带回来，惩罚压迫他们的人，重建这城；他们要事奉大卫他们的王。
+  reason: 耶30章没有给出日期和地点：没有把任何人定位到具体地点。《圣经全部是受上帝感示的，都是有益的》第24卷第24段把它和写给与耶哥尼雅一起被掳的人的信连在一起（公元前617年，研究3）；这卷书在公元前580年完成（圣经卷目）。排在那封信之后。
+  checked_on: '2026-11-25'
+  status: pending

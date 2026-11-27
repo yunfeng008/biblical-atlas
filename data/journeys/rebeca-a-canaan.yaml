@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1878 a.e.c.
+  zh:
+    text: '约公元前1878年'
 companions:
 - debora-nodriza-de-rebeca
 summary: El siervo de Abrahán va con diez camellos a la ciudad de Nacor y encuentra a Rebeca junto al pozo. Ella acepta ir
@@ -42,6 +44,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1878 a.e.c.
+    zh:
+      text: '约公元前1878年'
   note: En Mesopotamia; la ciudad no tiene punto seguro. El siervo ora junto al pozo y Rebeca da de beber a sus camellos.
   reason: Gé 24:10 lleva al siervo a la ciudad de Nacor, y Gé 24:61 hace salir de allí a Rebeca. Fecha del suceso «El siervo
     de Abrahán encuentra esposa para Isaac».
@@ -51,6 +55,9 @@ stops:
   - it-mesopotamia
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在美索不达米亚；那座城没有确定的地点。仆人在井边祷告，利百加给他的骆驼喝水。'
+    reason: '创24:10说仆人到了拿鹤的城，创24:61说利百加从那里出发。“亚伯拉罕的仆人为以撒找到妻子”事件的日期。'
 - order: 2
   place: negueb
   reference: Gé 24:62-67
@@ -62,6 +69,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1878 a.e.c.
+    zh:
+      text: '公元前1878年'
   note: Isaac, que venía del camino de Beer-Lahái-Roí, sale al campo al anochecer y la ve llegar.
   reason: Gé 24:62 dice que Isaac vivía en el Négueb, y allí la lleva a la tienda de Sara. Fecha del suceso «Isaac se casa
     con Rebeca».
@@ -74,3 +83,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '以撒从庇耳·拉海·莱那条路来，傍晚出来到田间，看见她来了。'
+    reason: '创24:62说以撒住在南地，他把她带到撒拉的帐篷。“以撒娶利百加”事件的日期。'
+zh:
+  name: '利百加去迦南嫁给以撒'
+  summary: '亚伯拉罕的仆人带着十匹骆驼去拿鹤的城，在井边遇见利百加。她答应和他同去，队伍下到南地，以撒娶她为妻。'
+  reason: '创24章记述仆人去和带利百加回来；创24:59和35:8说她的乳母名叫底波拉。研究3把婚礼定在公元前1878年，那时以撒40岁（创25:20）。'
+  checked_on: '2026-11-27'
+  status: pending

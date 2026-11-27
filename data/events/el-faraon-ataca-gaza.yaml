@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 647 y 580 a.e.c. (tiempo narrativo: en días de Jeremías)'
+  zh:
+    text: '公元前647至580年间（叙事时间：耶利米在世的日子）'
 places:
 - gaza
 - egipto
@@ -30,16 +32,34 @@ links:
 - title: Jeremías 47 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/47/
   type: bible
+  zh:
+    title: '耶利米书 47（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/47/'
 - title: 'Perspicacia: «Gaza»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gaza/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“加沙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E6%B2%99/'
 - title: 'Perspicacia: «Faraón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Fara%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“法老”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%95%E8%80%81/'
 history:
 - date: '2026-10-13'
   change: 'Sale de la serie jeremias (orden 47001, tras jeremias-anuncia-el-fin-de-los-filisteos): el capítulo no nombra rey
     ni da año, y el libro va por temas, así que nada lo sitúa antes o después de los demás.'
   source: it-jeremias-libro
+  zh:
+    change: '从耶利米系列中去掉（次序47001，在 jeremias-anuncia-el-fin-de-los-filisteos 之后）：这章没有点名君王，也没有给年份，况且这卷书是按主题编排的，所以没有什么能把它定在其他事件之前或之后。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '法老攻打迦萨'
+  summary: '在耶利米在世的日子，一位埃及法老的军队攻打迦萨——在埃及到巴勒斯坦的路上的一座非利士城。耶利米已经领受了针对非利士人的信息。'
+  reason: '耶47:1提到他是为了给信息定年份。《洞悉圣经》“加沙”和“法老”把它放在耶利米在世的日子，没有年份也没有名字：在公元前647年（研究3）到580年（年表）之间。没有有档案的人被定位。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: hodias-levita-que-explico-la-ley
 name: Hodías
 names:
 - name: Hodías
+  zh:
+    name: 何达雅
 perspicacia: 1200002051#2
 disambiguation: El levita Hodías de los días de Esdras y Nehemías (Ne 8:7); no el de Judá, cuñado de Náham.
 distinct_from:
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Hodías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hod%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“荷第雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%8D%B7%E7%AC%AC%E9%9B%85/
 relations:
 - type: accompanies
   person: esdras
@@ -31,6 +36,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   sources:
   - nehemias-8
   - it-hodias
@@ -38,6 +45,8 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼8:7-9：以斯拉宣读律法时，他在公元前455年七月向百姓讲解律法。
 - type: same_as
   person: hodias-segundo-levita-firmante
   certainty: possible
@@ -48,5 +57,15 @@ relations:
   reason: 'Perspicacia «Hodías», núm. 2 a 4: probablemente uno de los dos levitas Hodías de Ne 10:10, 13 es el núm. 2.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“何达雅”第2-4条：尼10:10、13的两位利未人何达雅中，很可能有一位是第2条。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以斯拉和尼希米时代的利未人何达雅（尼8:7）；不是犹大的拿含的内兄。
+  name: 何达雅
+  reason: 《洞悉圣经》“何达雅”第2条；尼8:7。
+  summary: 利未人，在水门前向百姓讲解律法，后来呼召百姓赞美耶和华，并和百姓一起回顾民族的历史。
+  checked_on: '2026-11-27'
+  status: pending

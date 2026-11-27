@@ -3,6 +3,8 @@ id: hilquias-hijo-de-salum
 name: Hilquías
 names:
 - name: Hilquías
+  zh:
+    name: 希勒家
 perspicacia: 1200002026#4
 disambiguation: El sumo sacerdote de Josías; no es Hilquías de Anatot, el padre de Jeremías, ni el padre de Eliaquim.
 summary: Sumo sacerdote en el reinado de Josías. Mientras se reparaba el templo halló el libro de la Ley y encabezó a los
@@ -22,12 +24,21 @@ links:
 - title: 'Perspicacia: «Hilquías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hilqu%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希勒家”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%8B%92%E5%AE%B6/
 - title: 2 Reyes 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/22/
   type: bible
+  zh:
+    title: 列王纪下 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/22/
 - title: 2 Reyes 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/23/
   type: bible
+  zh:
+    title: 列王纪下 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/23/
 relations:
 - type: holds_office
   place: jerusalen
@@ -41,6 +52,8 @@ relations:
   reason: 2Re 22:4, 8 lo llama sumo sacerdote.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下22:4、8称他为大祭司。
 - type: kin
   person: salum-hijo-de-sadoc
   word: father
@@ -55,6 +68,8 @@ relations:
   reason: 1Cr 6:13 lo da como hijo de Salum.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上6:13说他是沙龙的儿子。
 - type: holds_office
   office: leader
   inferred: false
@@ -63,6 +78,8 @@ relations:
   reason: '2Cr 35:8: con Zacarías y Jehiel, dirigía la casa de Dios.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下35:8：他和撒迦利亚、耶希伊勒一起管理上帝的殿。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -74,3 +91,11 @@ distinct_from:
 - hilquias-junto-a-esdras
 - hilquias-familia-sacerdotal
 - hilquias-sacerdote-de-zorobabel
+
+zh:
+  disambiguation: 约西亚的大祭司；不是亚拿突的希勒家（耶利米的父亲），也不是以利亚敬的父亲。
+  name: 希勒家
+  reason: 《洞悉圣经》“希勒家”第4条，说他是沙龙的儿子；王下22:4、8-14。
+  summary: 约西亚王时代的大祭司。在修理圣殿时，他找到了律法书，并带领使者去请教女先知户勒大。
+  checked_on: '2026-11-27'
+  status: pending

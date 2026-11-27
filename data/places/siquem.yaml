@@ -3,26 +3,46 @@ id: siquem
 name: Siquem
 names:
 - name: Siquem
+  zh:
+    name: '示剑'
 - name: Tell Balata
   modern: true
   note: Sitio con el que Perspicacia identifica la ciudad, junto a Nablus.
+  zh:
+    name: '特尔巴拉塔'
+    note: '《洞悉圣经》认定这座城的遗址，在纳布卢斯附近。'
 parts:
 - name: Dios, el Dios de Israel
   near: true
   note: Nombre que Jacob puso al altar que levantó junto a la ciudad (Gé 33:20).
+  zh:
+    name: '神，以色列的神'
+    note: '雅各在城边筑坛时给坛起的名字（创33:20）。'
 - name: Bet-Miló
   note: 'Casa de Miló: quizá una fortaleza de Siquem, y tal vez la misma torre de Siquem. Su gente ayudó a hacer rey a Abimélec
     (Perspicacia «Miló»).'
+  zh:
+    name: '伯米罗'
+    note: '米罗之家：也许是示剑的一座堡垒，也许就是示剑塔。它的人帮助亚比米勒作王（《洞悉圣经》“米罗”）。'
 - name: Torre de Siquem
   note: Lugar fortificado de la ciudad. Sus líderes se escondieron en el templo de El-Berit y murieron en el incendio que
     causó Abimélec.
+  zh:
+    name: '示剑塔'
+    note: '城里设防的地方。它的首领躲进伊勒比利特庙，在亚比米勒放的火中丧生。'
 - name: Templo de Baal-Berit
   note: Casa del Baal de Siquem, llamado también El-Berit. Guardaba plata, y en su bóveda murieron unas mil personas (Perspicacia
     «Baal-berit»).
+  zh:
+    name: '巴力比利特庙'
+    note: '示剑的巴力的庙，也叫伊勒比利特。里面存着银子，约一千人死在它的地窖里（《洞悉圣经》“巴力比利特”）。'
 - name: Árbol grande de Meonenim
   near: true
   note: Árbol que se veía desde Siquem. Su nombre significa practicantes de magia; quizá allí se practicaba (Perspicacia «Meonenim,
     Árbol grande de»).
+  zh:
+    name: '米恶尼尼大树'
+    note: '从示剑能看到的一棵树。它的名字意思是行法术的人；也许那里有人行法术（《洞悉圣经》“米恶尼尼大树”）。'
 type: city
 lat: 32.213611
 lon: 35.281944
@@ -60,8 +80,20 @@ links:
 - title: 'Perspicacia: «Siquem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Siquem/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“示剑”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%89%91/'
 - title: 1 Reyes 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/12/
   type: bible
+  zh:
+    title: '列王纪上 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/12/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '示剑'
+  summary: '在基利心山和以巴路山之间的城，在国土中部。罗波安在那里登基，耶罗波安在那里建立了他的第一个首都。'
+  reason: '《洞悉圣经》“示剑”第4条，第3和第8段：特尔巴拉塔，在纳布卢斯附近，耶路撒冷以北约48公里；王上12:1、25。OpenBible：只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

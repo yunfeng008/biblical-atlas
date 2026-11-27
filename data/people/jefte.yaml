@@ -3,6 +3,8 @@ id: jefte
 name: Jefté
 names:
 - name: Jefté
+  zh:
+    name: 耶弗他
 date:
   from: -1172
   to: -1172
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1173 a.e.c.
+  zh:
+    text: 约公元前1173年
 summary: Galaadita de la tribu de Manasés al que sus medio hermanos echaron de casa. Los de Galaad lo llamaron para luchar
   contra Ammón y, tras vencer, juzgó a Israel seis años en Galaad.
 reason: 'Perspicacia «Jefté», párr. 2 a 7: sus seis años de juez empezaron hacia 1173 a.e.c., según los 300 años de Jue 11:26.
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Jefté»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeft%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶弗他”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%BC%97%E4%BB%96/
 - title: Jueces 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/11/
   type: bible
+  zh:
+    title: 士师记 11（新世界译本）
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/11/'
 perspicacia: '1200002413'
 checked_on: '2026-09-29'
 status: verified
@@ -41,6 +51,8 @@ relations:
   reason: 'Jue 11:1: su padre se llamaba Galaad; su madre había sido prostituta.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士11:1：他父亲名叫基列；他母亲曾是妓女。
 - type: lived_in
   place: tob
   inferred: false
@@ -51,6 +63,8 @@ relations:
   reason: 'Jue 11:3: huyó de sus medio hermanos y se asentó en la tierra de Tob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士11:3：他逃离同父异母的兄弟，在陀伯地住下来。
 - type: lived_in
   place: mizpa-de-galaad
   inferred: false
@@ -60,6 +74,8 @@ relations:
   reason: 'Jue 11:34: al volver de la batalla fue a su casa, en Mizpá.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士11:34：打完仗回来，他回到米斯巴的家。
 - type: kin
   person: manases-hijo-de-jose
   word: ancestor
@@ -70,6 +86,8 @@ relations:
   reason: Perspicacia «Jefté», párr. 1, lo cuenta entre los manasitas; Jue 11:1 lo llama galaadita.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶弗他”第1段把他算在玛拿西人当中；士11:1称他为基列人。
 - type: died_in
   place: galaad
   inferred: false
@@ -79,3 +97,12 @@ relations:
   reason: 'Jue 12:7: tras seis años de juez murió y lo enterraron en su ciudad, en Galaad. El texto no nombra la ciudad.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士12:7：作士师六年后，他死了，葬在基列的城里。经文没有说出城名。
+
+zh:
+  name: 耶弗他
+  summary: 玛拿西支派的基列人，同父异母的兄弟把他赶出家门。基列人请他去攻打亚扪人；得胜后，他在基列作以色列的士师六年。
+  reason: 《洞悉圣经》“耶弗他”第2至7段：按士11:26的300年推算，他作士师的六年始于约公元前1173年。士11章和12:7。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: johanan-hijo-de-elioenai
 name: Johanán
 names:
 - name: Johanán
+  zh:
+    name: 约哈难
 perspicacia: 1200002488#8
 disambiguation: Johanán hijo de Elioenái (núm. 8 de Perspicacia); no el primogénito de Josías ni el hijo de Caréah.
 summary: Hijo de Elioenái, en la lista de la casa de David que llega hasta los descendientes de Zorobabel.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Johanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Johan%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%93%88%E5%8D%97/
 relations:
 - type: kin
   person: elioenai-hijo-de-nearias
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 3:24: uno de los siete hijos de Elioenái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:24：以利约乃的七个儿子之一。
 distinct_from:
 - johanan-hijo-de-carea
 - johanan-hijo-de-josias
@@ -35,3 +42,11 @@ distinct_from:
 - johanan-hijo-de-joiada
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约哈难
+  disambiguation: 以利约乃的儿子约哈难（《洞悉圣经》第8条）；不是约西亚的长子，也不是加利亚的儿子。
+  summary: 以利约乃的儿子，在大卫家谱里，那家谱一直列到所罗巴伯的后代。
+  reason: 《洞悉圣经》“约哈难”；代上3:24。
+  checked_on: '2026-11-27'
+  status: pending

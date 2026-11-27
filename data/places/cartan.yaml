@@ -3,11 +3,19 @@ id: cartan
 name: Cartán
 names:
 - name: Cartán
+  zh:
+    name: 加珥坦
 - name: Quiryataim
   note: Nombre que le da 1Cr 6:76, según Perspicacia «Quiryataim», núm. 2.
+  zh:
+    name: 基列亭
+    note: 代上6:76给它的名字，见《洞悉圣经》“基列亭”第2条。
 - name: Khirbet el-Qureiyeh
   modern: true
   note: Sitio con el que Perspicacia suele identificar la ciudad, unos 21 km al oestenoroeste de la cuenca del Huleh.
+  zh:
+    name: 库雷耶废墟
+    note: 《洞悉圣经》通常把这座城定在这里，在胡拉盆地西北偏西约21公里。
 type: city
 lat: 33.111944
 lon: 35.4625
@@ -27,8 +35,22 @@ links:
 - title: 'Perspicacia: «Qartán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Qart%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“加珥坦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E7%8F%A5%E5%9D%A6/
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: 约书亚记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 加珥坦
+  summary: 拿弗他利的一座城，给了革顺人。它似乎就是代上6:76所说的基列亭。
+  reason: 《洞悉圣经》“加珥坦”；书21:32。OpenBible：只取这个点。
+  coord_note: 库雷耶废墟，在胡拉谷地以西，人们通常把它放在那里。
+  checked_on: '2026-11-25'
+  status: pending

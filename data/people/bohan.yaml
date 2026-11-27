@@ -4,6 +4,9 @@ name: Bohán
 names:
 - name: Bohán
   note: Quizá significa «pulgar» (Perspicacia).
+  zh:
+    name: 波罕
+    note: 也许意思是“拇指”（《洞悉圣经》）。
 perspicacia: 1200000785#1
 summary: Descendiente de Rubén cuyo nombre llevaba una piedra, mojón de la frontera de Judá con Benjamín, cerca del extremo
   noroeste del mar Salado.
@@ -16,9 +19,15 @@ links:
 - title: 'Perspicacia: «Bohán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Boh%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“波罕”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E7%BD%95/
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: 约书亚记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/
 relations:
 - type: kin
   person: ruben-hijo-de-jacob
@@ -31,5 +40,14 @@ relations:
   reason: Jos 15:6 lo llama hijo de Rubén; Perspicacia «Bohán», núm. 1, lo entiende como descendiente.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书15:6称他为流便的儿子；《洞悉圣经》“波罕”第1条理解为后代。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 波罕
+  reason: 《洞悉圣经》“波罕”第1、2条；书15:6；18:17。
+  summary: 流便的后代；一块石头用他的名字命名，是犹大和便雅悯边界的界石，靠近盐海的西北端。
+  checked_on: '2026-11-27'
+  status: pending

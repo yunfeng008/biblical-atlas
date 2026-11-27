@@ -3,6 +3,8 @@ id: jozabad-levita-de-tiempos-de-esdras
 name: Jozabad
 names:
 - name: Jozabad
+  zh:
+    name: 约萨拔
 perspicacia: 1200002532#8
 summary: Levita de los días de Esdras. Estaba casado con extranjeras y, cuando se corrigieron esos matrimonios (468-467 a.e.c.),
   las despidió junto con sus hijos. Perspicacia ve posible que sea el mismo que otros levitas Jozabad de esos años.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Jozabad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jozabad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约撒拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%92%92%E6%8B%94/
 relations:
 - type: same_as
   person: jozabad-levita-que-explico-la-ley
@@ -26,6 +31,8 @@ relations:
   reason: Perspicacia «Jozabad», núm. 9, ve posible que el levita que explicaba la Ley (Ne 8:7) sea el núm. 8.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约萨拔”第9条认为，讲解律法的利未人（尼8:7）可能是第8条。
 - type: same_as
   person: jozabad-levita-de-tiempos-de-nehemias
   certainty: possible
@@ -36,6 +43,8 @@ relations:
   reason: 'Perspicacia «Jozabad», núm. 10: el levita de Ne 11:16 quizá es el núm. 8.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约萨拔”第10条：尼11:16的利未人也许是第8条。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El levita de Esd 10:23, de los días de Esdras; no los demás Jozabad que registra Perspicacia.
@@ -46,3 +55,11 @@ distinct_from:
 - jozabad-descendiente-de-pasjur
 - jozabad-el-guederatita
 - jozabad-levita-de-josias
+
+zh:
+  name: 约萨拔
+  disambiguation: 拉10:23的利未人，以斯拉时代的人；不是《洞悉圣经》记载的其他约萨拔。
+  summary: 以斯拉时代的利未人。他娶了外邦女子，纠正这些婚姻的时候（公元前468–467年），他把她们和孩子都打发走了。《洞悉圣经》认为他可能就是那些年里其他的利未人约萨拔。
+  reason: 《洞悉圣经》“约萨拔”第8条；拉10:23、44。
+  checked_on: '2026-11-27'
+  status: pending

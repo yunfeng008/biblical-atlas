@@ -3,6 +3,8 @@ id: asurbanipal
 name: Asurbanipal
 names:
 - name: Asurbanipal
+  zh:
+    name: 亚述巴尼拔
 perspicacia: '1200000430'
 date:
   from: -715
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: contemporáneo de Manasés (716-662 a.e.c.)
+  zh:
+    text: 与玛拿西同时（公元前716-662年）
 summary: 'Rey de Asiria, hijo de Esar-Hadón y nieto de Senaquerib, contemporáneo de Manasés. Con él el imperio alcanzó su
   mayor extensión: sometió Egipto y saqueó Tebas. Reunió en Nínive una gran biblioteca.'
 reason: 'Perspicacia «Asnapar», párr. 2 a 4; «Asiria», apartado «Asurbanipal»; «No, No-amón», párr. 5; Na 3:8-10. La clave
@@ -29,9 +33,15 @@ links:
 - title: 'Perspicacia: «Asurbanipal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asurbanipal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚述巴尼拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%BF%B0%E5%B7%B4%E5%B0%BC%E6%8B%94/
 - title: 'Perspicacia: «Asnapar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asnapar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚斯那巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E9%82%A3%E5%B7%B4/
 relations:
 - type: kin
   person: senaquerib
@@ -42,6 +52,8 @@ relations:
   reason: Perspicacia «Asnapar», párr. 2, lo hace hijo de Esar-Hadón y nieto de Senaquerib.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚斯那巴”第2段说他是以撒哈顿的儿子、西拿基立的孙子。
 - type: lived_in
   place: ninive
   inferred: true
@@ -51,6 +63,8 @@ relations:
   reason: En Nínive estaban su palacio y su biblioteca (Perspicacia «Nínive», párr. 2, y «Asnapar», párr. 4).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 他的王宫和图书馆都在尼尼微（《洞悉圣经》“尼尼微”第2段和“亚斯那巴”第4段）。
 - type: kin
   person: esar-hadon
   word: father
@@ -62,5 +76,16 @@ relations:
     que este lo nombró heredero.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚斯那巴”第2段说他的父亲是以撒哈顿（拉4:2的王），“以撒哈顿”最后一节说以撒哈顿立他为继承人。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 亚述巴尼拔
+  not_claimed:
+  - 他无疑就是拉4:10的亚斯那巴：《洞悉圣经》认为很可能，没有定论。
+  reason: 《洞悉圣经》“亚斯那巴”第2至4段；“亚述”中“亚述巴尼拔”一节；“挪亚们”第5段；鸿3:8-10。关键是“亚述巴尼拔”条目，它指向“亚斯那巴”：那一条留给拉4:10的亚斯那巴。
+  summary: 亚述王，以撒哈顿的儿子、西拿基立的孙子，是玛拿西的同时代人。在他统治下帝国达到最大版图：他征服了埃及，洗劫了底比斯。他在尼尼微收集了一个大图书馆。
+  checked_on: '2026-11-27'
+  status: pending

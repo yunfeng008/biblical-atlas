@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 978-937 a.e.c.
+  zh:
+    text: '公元前978–937年'
 places:
 - jerusalen
 summary: Cuarenta y un años en Jerusalén; coincidió con ocho reyes de Israel.
@@ -24,6 +26,15 @@ history:
 - date: '2026-09-28'
   change: Perspicacia «Asá» daba 977-937 a.e.c.; la tabla A6-A, más reciente, empieza su reinado en 978.
   source: tnm-a6-a
+  zh:
+    change: '《洞悉圣经》“亚撒”条给出公元前977–937年；较新的附表A6-A从公元前978年开始算他登基。'
 search: Asá rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '亚撒在犹大作王'
+  summary: '在耶路撒冷作王四十一年；与以色列的八位王同时代。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。在位年数见王上15章。'
+  search: '亚撒 王'
+  checked_on: '2026-11-27'
+  status: pending

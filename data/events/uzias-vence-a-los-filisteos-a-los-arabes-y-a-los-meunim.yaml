@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 829 y 777 a.e.c. (tiempo narrativo: reinando Uzías, antes de que lo hiriera la lepra)'
+  zh:
+    text: '公元前829–777年之间（叙事时间：在乌西雅作王期间，在他长大麻风之前）'
 narrative_order:
   series: 2-cronicas
   order: 26006
@@ -40,8 +42,21 @@ links:
 - title: 2 Crónicas 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/26/
   type: bible
+  zh:
+    title: '历代志下 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/26/'
 - title: 'Perspicacia: «Uzías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“乌西雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%A5%BF%E9%9B%85/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '乌西雅打败非利士人、阿拉伯人和米乌尼人'
+  summary: '乌西雅攻破迦特、雅比聂和亚实突的城墙，在非利士人的地方建造城市。上帝使他战胜古拉巴的阿拉伯人和米乌尼人，亚扪人向他进贡。'
+  reason: '代下26:6-8；《洞悉圣经》“乌西雅”第3条第4段、“古拉巴”和“米乌尼人”。他的统治从829年（附录A6-A）到777年，那时约坦接续他作王（附录A6-B）。代下26:16把大麻风放在他强盛的时候。'
+  checked_on: '2026-11-25'
+  status: pending

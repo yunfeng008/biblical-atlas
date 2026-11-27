@@ -3,6 +3,8 @@ id: abdon-hijo-de-jeiel
 name: Abdón
 names:
 - name: Abdón
+  zh:
+    name: 押顿
 perspicacia: 1200000016#2
 disambiguation: Abdón hijo de Jeiel; no Abdón el juez, hijo de Hilel, ni Abdón hijo de Sasac ni el oficial de Josías.
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Abdón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abd%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“押顿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E9%A1%BF/
 relations:
 - type: kin
   person: jeiel-de-gabaon
@@ -30,5 +35,15 @@ relations:
   reason: 1Cr 8:30, 31 lo cuenta entre los hijos de Jeiel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:30、31把他列在耶耳的儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 耶耳的儿子押顿；不是士师押顿（希勒的儿子）、不是沙煞的儿子押顿，也不是约西亚的官员。
+  name: 押顿
+  reason: 《洞悉圣经》“押顿”第2条；代上8:29-31。
+  summary: 便雅悯人，基遍人耶耳的长子。《洞悉圣经》认为他是尼珥的兄弟、扫罗的祖父。
+  checked_on: '2026-11-27'
+  status: pending

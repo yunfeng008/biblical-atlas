@@ -2,6 +2,9 @@
 id: israel-saca-del-campamento-a-los-impuros
 title: Israel saca del campamento a los impuros
 date:
+  zh:
+    text: '公元前1512年西弗月（以珥月）'
+    note: '介于西弗月1日（民1:1）与西弗月20日（民10:11）之间，那时营离开西奈。《洞悉圣经》“民数记”只认为民7:1-88和9:1-15不在叙述次序里。'
   from: -1511
   to: -1511
   precision: month
@@ -34,8 +37,21 @@ links:
 - title: Números 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/5/
   type: bible
+  zh:
+    title: '民数记 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/5/'
 - title: 'Perspicacia: «Números, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%BAmeros-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“民数记”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B0%91%E6%95%B0%E8%AE%B0/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列人把不洁净的人带出营外'
+  summary: '耶和华吩咐，患麻风病、有漏症和摸过死尸的人，不论男女，都要住在营外，免得玷污营地。以色列人照做了。'
+  reason: '民5:1-4。《洞悉圣经》“民数记”把这种隔离看作游牧民族的规范。月份是按书卷的次序推断的。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: netanel-hijo-de-obed-edom
 name: Netanel
 names:
 - name: Netanel
+  zh:
+    name: 拿坦业
 perspicacia: 1200003236#5
 disambiguation: El hijo de Obed-Edom, portero (1Cr 26:4); no Netanel hijo de Zuar ni los demás Netanel de Perspicacia «Netanel».
 summary: Quinto hijo de Obed-Edom. Portero al sur del santuario, donde estaban los almacenes.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Netanel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Netanel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿坦业”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%9D%A6%E4%B8%9A/
 relations:
 - type: kin
   person: obed-edom-coreita
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 26:4: el quinto de los hijos de Obed-Edom.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:4：俄别以东众子中的第五个。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -37,3 +44,11 @@ distinct_from:
 - netanel-descendiente-de-pasjur
 - netanel-de-la-casa-de-jedaya
 - netanel-musico-de-la-procesion
+
+zh:
+  disambiguation: 俄别以东的儿子、守门人拿坦业（代上26:4）；不是琐珥的儿子拿坦业，也不是《洞悉圣经》“拿坦业”所记的其他人。
+  name: 拿坦业
+  reason: 《洞悉圣经》“拿坦业”第5条；代上26:4。
+  summary: 俄别以东的第五个儿子。在圣所南边作守门人，那里是仓库。
+  checked_on: '2026-11-27'
+  status: pending

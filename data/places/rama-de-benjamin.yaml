@@ -3,11 +3,19 @@ id: rama-de-benjamin
 name: Ramá
 names:
 - name: Ramá
+  zh:
+    name: '拉玛'
 - name: Ramá de Benjamín
   note: Así la distingue Perspicacia de las demás ciudades llamadas Ramá.
+  zh:
+    name: '便雅悯的拉玛'
+    note: '《洞悉圣经》以此将它与其他名为拉玛的城区分开。'
 - name: er-Ram
   modern: true
   note: Pueblo actual en el sitio de la Ramá de Benjamín, según Perspicacia «Ramá», núm. 1, unos 8 km al norte de Jerusalén.
+  zh:
+    name: '拉姆'
+    note: '现今位于便雅悯的拉玛遗址上的村庄，据《洞悉圣经》“拉玛”第1条，在耶路撒冷以北约8公里。'
 type: city
 lat: 31.85434
 lon: 35.23161
@@ -36,5 +44,14 @@ links:
 - title: 'Perspicacia: «Ramá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ram%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E7%8E%9B/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '拉玛'
+  summary: '便雅悯的一座城，建在山冈上，即今天的拉姆，在耶路撒冷以北约8公里处。看来公元前607年的俘虏先被聚集在那里，然后被掳到巴比伦。'
+  reason: '《洞悉圣经》“拉玛”第1条，以及太2:18的注释。OpenBible坐标：仅取该点。'
+  checked_on: '2026-11-27'
+  status: pending

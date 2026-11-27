@@ -3,6 +3,8 @@ id: pelet-hijo-de-azmavet
 name: Pélet
 names:
 - name: Pélet
+  zh:
+    name: 比勒
 perspicacia: 1200003422#2
 summary: Benjaminita ambidextro, hijo de Azmávet, que se unió a David en Ziclag.
 reason: Perspicacia «Pélet», núm. 2; 1Cr 12:3.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Pélet»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/P%C3%A9let/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%88%97/
 disambiguation: Pélet hijo de Azmávet, benjaminita con David (1Cr 12:3); no el hijo de Jahdái de la línea de Caleb.
 relations:
 - type: kin
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 12:3: Jeziel y Pélet, hijos de Azmávet.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:3：亚斯玛弗的儿子耶薛和比勒。
 - type: tie
   person: david
   word: master
@@ -33,7 +40,17 @@ relations:
   reason: '1Cr 12:3: se unió a David y lo apoyó en la guerra.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:3：他投奔大卫，在战争中支持他。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - pelet-hijo-de-jahdai
+
+zh:
+  disambiguation: 亚斯玛弗的儿子比勒，和大卫在一起的便雅悯人（代上12:3）；不是迦勒一脉雅代的儿子比勒。
+  name: 比勒
+  reason: 《洞悉圣经》“比勒”第2条；代上12:3。
+  summary: 便雅悯人，左右手都能用，是亚斯玛弗的儿子，在洗革拉投奔大卫。
+  checked_on: '2026-11-27'
+  status: pending

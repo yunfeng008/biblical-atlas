@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 4026 y 3896 a.e.c. (tiempo narrativo: el estudio 3 lo pone después de 4026 y antes de la muerte de Abel)'
+  zh:
+    text: '公元前4026至3896年（叙事时间：研究3把这事放在公元前4026年之后、亚伯死之前）'
 narrative_order:
   series: genesis
   order: 3008
@@ -35,5 +37,15 @@ links:
 - title: Génesis 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/3/
   type: bible
+  zh:
+    title: '创世记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/3/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '上帝审判亚当、夏娃和蛇'
+  summary: '亚当和夏娃躲藏起来，互相推卸责任。上帝审判他们和蛇，并宣告女人的后裔要打碎蛇的头。'
+  reason: '研究3的图表把伊甸之约和第一个预言（创3:15）放在公元前4026年之后。《洞悉圣经》“撒但”：对蛇的审判实际上是针对撒但的。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: ariel-enviado-a-casifia
 name: Ariel
 names:
 - name: Ariel
+  zh:
+    name: 亚利伊勒
 perspicacia: 1200000361#2
 disambiguation: El jefe que Esdras envió a Casifía (Esd 8:16); no el moabita cuyos hijos mató Benaya.
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Ariel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ariel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚利伊勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%88%A9%E4%BC%8A%E5%8B%92/
 relations:
 - type: accompanies
   person: esdras
@@ -28,6 +33,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: true
   sources:
   - esdras-8
@@ -36,5 +43,15 @@ relations:
     que iban con Esdras.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:15、16：他在亚哈瓦营地，以斯拉派他去找利未人；《洞悉圣经》把他列在和以斯拉一起去的人当中。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 以斯拉派往迦西菲雅的首领（拉8:16）；不是比拿雅所杀之子的摩押父亲。
+  name: 亚利伊勒
+  reason: 《洞悉圣经》“亚利伊勒”第2条；拉8:15-17、31。
+  summary: 九位首领之一；公元前468年春，以斯拉在亚哈瓦河边派他们去为上帝的殿找来事奉人员。
+  checked_on: '2026-11-27'
+  status: pending

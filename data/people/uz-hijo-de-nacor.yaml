@@ -3,6 +3,8 @@ id: uz-hijo-de-nacor
 name: Uz
 names:
 - name: Uz
+  zh:
+    name: 乌斯
 disambiguation: El hijo de Nacor; no Uz hijo de Aram ni Uz hijo de Disán.
 perspicacia: 1200004527#2
 summary: Primogénito de Nacor y Milcá, y por tanto sobrino de Abrahán.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Uz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E6%96%AF/
 - title: Génesis 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/22/
   type: bible
+  zh:
+    title: 创世记 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/22/
 relations:
 - type: kin
   person: nacor-hijo-de-tare
@@ -28,6 +36,8 @@ relations:
   reason: 'Gé 22:20-23: hijo de Nacor, el hermano de Abrahán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创22:20-23：拿鹤的儿子，亚伯拉罕的兄弟。
 - type: kin
   person: milca-hija-de-haran
   word: mother
@@ -38,6 +48,8 @@ relations:
   reason: 'Gé 22:20-23: uno de los ocho hijos que Milcá dio a Nacor.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创22:20-23：密迦给拿鹤生的八个儿子之一。
 - type: kin
   person: buz-hijo-de-nacor
   word: brother
@@ -47,8 +59,18 @@ relations:
   reason: 'Gé 22:21: Buz viene después de él y el texto lo llama su hermano.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创22:21：布斯排在他后面，经文称布斯为他的兄弟。
 checked_on: '2026-10-02'
 status: verified
 distinct_from:
 - uz-hijo-de-aram
 - uz-hijo-de-disan
+
+zh:
+  disambiguation: 拿鹤的儿子乌斯，不是亚兰的儿子乌斯，也不是底珊的儿子乌斯。
+  name: 乌斯
+  reason: 《洞悉圣经》“乌斯”第2条；创22:20、21。
+  summary: 拿鹤和密迦的长子，因此是亚伯拉罕的侄子。
+  checked_on: '2026-11-27'
+  status: pending

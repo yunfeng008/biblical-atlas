@@ -3,6 +3,8 @@ id: hananias-trompetista-de-la-inauguracion
 name: Hananías
 names:
 - name: Hananías
+  zh:
+    name: 哈拿尼雅
 perspicacia: 1200001853#13
 summary: Sacerdote trompetista en la fiesta con que Nehemías inauguró la muralla de Jerusalén.
 reason: Perspicacia «Hananías», núm. 13; Ne 12:31, 40, 41.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Hananías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hanan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拿尼雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E5%B0%BC%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -22,6 +27,8 @@ relations:
   reason: 'Ne 12:41: los sacerdotes que llevaban las trompetas.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:41：拿着号角的祭司。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -41,3 +48,11 @@ distinct_from:
 - sadrac
 disambiguation: 'Hananías núm. 13 de Perspicacia: el trompetista de Ne 12:41; no los demás Hananías que registra Perspicacia
   «Hananías».'
+
+zh:
+  disambiguation: 《洞悉圣经》“哈拿尼雅”第13条：尼12:41的吹号者；不是《洞悉圣经》“哈拿尼雅”条下记录的其他哈拿尼雅。
+  name: 哈拿尼雅
+  reason: 《洞悉圣经》“哈拿尼雅”第13条；尼12:31、40、41。
+  summary: 祭司吹号者，参加了尼希米为耶路撒冷城墙举行落成仪式的庆典。
+  checked_on: '2026-11-27'
+  status: pending

@@ -14,6 +14,7 @@ const VISTA_INICIAL = [30, 70];
 const T_INICIAL = 50.3;
 const ES_FILE = location.protocol === 'file:';
 const MESES = ['ene.', 'feb.', 'mar.', 'abr.', 'may.', 'jun.', 'jul.', 'ago.', 'sep.', 'oct.', 'nov.', 'dic.'];
+const MESES_EN = ['Jan.', 'Feb.', 'Mar.', 'Apr.', 'May', 'Jun.', 'Jul.', 'Aug.', 'Sep.', 'Oct.', 'Nov.', 'Dec.'];
 
 // Libros de este corte: número en wol.jw.org, nombre, abreviatura TNM y formas que aceptamos al buscar.
 let LIBRO_POR_FORMA = new Map();
@@ -47,15 +48,29 @@ function norm(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '
 function esc(s) { return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]); }
 const $ = (sel, raiz = document) => raiz.querySelector(sel);
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
-const fmtAnio = (y) => (y > 0 ? `${y} e.c.` : `${1 - y} a.e.c.`);
+/** El idioma de quien lee (language.js, BE.idioma.current): sin él, español, como siempre. Se lee en cada llamada,
+    no al cargar: base.js se ejecuta antes que language.js. */
+const esChino = () => BE.idioma?.current === 'zh';
+const esIngles = () => BE.idioma?.current === 'en';
+/** El mes corto en el idioma de quien lee: «abr.» en español, «Apr.» en inglés, en chino no se usa (va el número). */
+const mesCorto = (m) => (esIngles() ? MESES_EN[m] : MESES[m]);
+const fmtAnio = (y) => (esChino()
+  ? (y > 0 ? `公元${y}年` : `公元前${1 - y}年`)
+  : esIngles()
+  ? (y > 0 ? `${y} C.E.` : `${1 - y} B.C.E.`)
+  : (y > 0 ? `${y} e.c.` : `${1 - y} a.e.c.`));
 function fmtCursor(t, fino) {
   const y = Math.floor(t);
-  if (fino) return `${MESES[clamp(Math.floor((t - y) * 12), 0, 11)]} ${fmtAnio(y)}`;
+  if (fino) {
+    const m = clamp(Math.floor((t - y) * 12), 0, 11);
+    return esChino() ? `${fmtAnio(y)}${m + 1}月` : `${mesCorto(m)} ${fmtAnio(y)}`;
+  }
   return fmtAnio(y);
 }
 function fmtDia(iso) {
   const m = String(iso || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
-  return m ? `${+m[3]} ${MESES[+m[2] - 1]} ${m[1]}` : (iso || 'sin fecha');
+  if (!m) return iso || (esChino() ? '无日期' : 'sin fecha');
+  return esChino() ? `${+m[1]}年${+m[2]}月${+m[3]}日` : `${+m[3]} ${mesCorto(+m[2] - 1)} ${m[1]}`;
 }
 /** Tramo [inicio, fin) en años decimales de un objeto FECHA. */
 function tramo(f) {
@@ -66,8 +81,11 @@ function tramo(f) {
 function fechaCorta(f) {
   if (!f) return '';
   const a = f.desde ?? f.hasta, b = f.hasta ?? f.desde;
-  const c = f.aprox ? 'c. ' : '';
-  return a === b ? `${c}${fmtAnio(a)}` : `${c}${a > 0 && b > 0 ? `${a}-${b} e.c.` : `${fmtAnio(a)} - ${fmtAnio(b)}`}`;
+  // «c.» es «约» en chino, delante de la era (scripts/languages.py, fecha_zh): «c. 47-48 e.c.» → «约公元47-48年».
+  const c = f.aprox ? (esChino() ? '约' : 'c. ') : '';
+  if (a === b) return `${c}${fmtAnio(a)}`;
+  if (esChino() && a > 0 && b > 0) return `${c}公元${a}-${b}年`;
+  return `${c}${a > 0 && b > 0 ? `${a}-${b} ${esIngles() ? 'C.E.' : 'e.c.'}` : `${fmtAnio(a)} - ${fmtAnio(b)}`}`;
 }
 function libro(s) { return LIBRO_POR_FORMA.get(norm(s).replace(/[\s.]+/g, '')) || null; }
 /** "Hch 15:1-3; Gál 2:1-10" → [{ libro, cap, capFin, verso, versoFin, texto }]. verso es el primero (null si la cita
@@ -184,8 +202,8 @@ function seleccionar(sel, { mover = true, encuadrar = true } = {}) {
   const filtro = $('#filtro');
   if (sel) {
     filtro.hidden = false;
-    filtro.innerHTML = `<span>${esc(nombreSel(sel))} y su cronología</span><span class="filtro-x" aria-hidden="true">×</span>`;
-    filtro.setAttribute('aria-label', `Quitar el resaltado de ${nombreSel(sel)}`);
+    filtro.innerHTML = `<span>${esc(BE.t('{nombre} y su cronología', { nombre: nombreSel(sel) }))}</span><span class="filtro-x" aria-hidden="true">×</span>`;
+    filtro.setAttribute('aria-label', BE.t('Quitar el resaltado de {nombre}', { nombre: nombreSel(sel) }));
   } else {
     filtro.hidden = true;
   }
@@ -229,11 +247,12 @@ const span = () => E.vista[1] - E.vista[0];
 BE.velocidad = () => span() / 160;   // años por segundo: 1 año cada 4 s a escala de décadas
 BE.textoVelocidad = () => {
   const cada4 = span() / 40;
-  if (cada4 >= 0.95) { const n = Math.round(cada4); return `${n} ${n === 1 ? 'año' : 'años'} cada 4 s`; }
+  const zh = BE.idioma?.current === 'zh';
+  if (cada4 >= 0.95) { const n = Math.round(cada4); return zh ? `每4秒${n}年` : `${n} ${n === 1 ? 'año' : 'años'} cada 4 s`; }
   const meses = cada4 * 12;
-  if (meses >= 0.95) { const n = Math.round(meses); return `${n} ${n === 1 ? 'mes' : 'meses'} cada 4 s`; }
+  if (meses >= 0.95) { const n = Math.round(meses); return zh ? `每4秒${n}个月` : `${n} ${n === 1 ? 'mes' : 'meses'} cada 4 s`; }
   const dias = Math.max(1, Math.round(meses * 30));
-  return `${dias} ${dias === 1 ? 'día' : 'días'} cada 4 s`;
+  return zh ? `每4秒${dias}天` : `${dias} ${dias === 1 ? 'día' : 'días'} cada 4 s`;
 };
 function asegurarVisible(t, centrar) {
   const s = span();
@@ -248,7 +267,7 @@ let ultimoFrame = 0;
 function reproducir(on) {
   E.play = on;
   $('#reproducir').classList.toggle('en-marcha', on);
-  $('#reproducir').setAttribute('aria-label', on ? 'Pausar (barra espaciadora)' : 'Reproducir (barra espaciadora)');
+  $('#reproducir').setAttribute('aria-label', on ? BE.t('Pausar (barra espaciadora)') : BE.t('Reproducir (barra espaciadora)'));
   if (on) { ultimoFrame = performance.now(); requestAnimationFrame(paso); }
   sucio.panel = true; programar();
 }
@@ -476,8 +495,8 @@ function iniciarEventos() {
   $('#compartir').addEventListener('click', async () => {
     guardarHash();
     await new Promise((r) => setTimeout(r, 300));
-    try { await navigator.clipboard.writeText(location.href); avisar('Enlace copiado: abre esta misma vista.'); }
-    catch { avisar('Copia la dirección de la barra del navegador: guarda la fecha, la selección y el mapa.'); }
+    try { await navigator.clipboard.writeText(location.href); avisar(BE.t('Enlace copiado: abre esta misma vista.')); }
+    catch { avisar(BE.t('Copia la dirección de la barra del navegador: guarda la fecha, la selección y el mapa.')); }
   });
   $('#inicio').addEventListener('click', (e) => { e.preventDefault(); limpiarSeleccion(); setT(T_INICIAL); E.vista = [...VISTA_INICIAL]; sucio.linea = true; BE.mapa.volverAlInicio(); });
   $('#leyenda-boton').addEventListener('click', () => {
@@ -504,10 +523,10 @@ const altoLinea = () => $('#linea').offsetHeight || 250;
 const MARCOS = {
   panel: { var: '--panel-w', sep: '#sep-panel', medir: () => $('#panel').offsetWidth, min: () => 300,
     // El mapa conserva al menos 480 px de ancho en escritorio (360 en la tableta), para que se lea lo que flota encima.
-    max: () => Math.max(300, Math.min(760, innerWidth - (innerWidth > 900 ? 480 : 360))), texto: (v) => `Ficha de ${v} píxeles de ancho`,
+    max: () => Math.max(300, Math.min(760, innerWidth - (innerWidth > 900 ? 480 : 360))), texto: (v) => BE.t('Ficha de {v} píxeles de ancho', { v }),
     propio: () => document.documentElement.classList.contains('be-presentando') },
   linea: { var: '--timeline-h', sep: '#sep-linea', medir: altoLinea, min: () => 132,
-    max: () => Math.max(132, innerHeight - (estrechaMarco() ? 56 + 150 : 60 + 280)), texto: (v) => `Línea de tiempo de ${v} píxeles de alto`,
+    max: () => Math.max(132, innerHeight - (estrechaMarco() ? 56 + 150 : 60 + 280)), texto: (v) => BE.t('Línea de tiempo de {v} píxeles de alto', { v }),
     propio: () => /\b(linea-grande|con-sincronia)\b/.test($('#app').className) },
   hoja: { var: '--hoja-h', medir: () => $('#panel').offsetHeight, min: () => 96,
     max: () => Math.max(96, innerHeight - 56 - altoLinea() - 40), propio: () => false },
@@ -602,7 +621,7 @@ function iniciarMarcos() {
   for (const k of ['panel', 'linea']) {
     const m = MARCOS[k], sep = $(m.sep);
     arrastrarMarco(sep, k);
-    sep.addEventListener('dblclick', () => { ponerMarco(k, null); avisar(k === 'panel' ? 'La ficha vuelve a su ancho de siempre.' : 'La línea de tiempo vuelve a su alto de siempre.', 2000); });
+    sep.addEventListener('dblclick', () => { ponerMarco(k, null); avisar(BE.t(k === 'panel' ? 'La ficha vuelve a su ancho de siempre.' : 'La línea de tiempo vuelve a su alto de siempre.'), 2000); });
     sep.addEventListener('keydown', (e) => teclaMarco(e, k, true));
   }
   arrastrarMarco($('#hoja-asa'), 'hoja');
@@ -635,12 +654,12 @@ function iniciarReunion() {
   const pintarBoton = () => {
     const on = raiz.classList.contains('be-reunion');
     b.setAttribute('aria-pressed', String(on));
-    b.title = on ? 'Salir del modo reunión: vuelve el fondo claro' : 'Modo reunión: fondo oscuro, brillo bajo y sin animaciones';
+    b.title = on ? BE.t('Salir del modo reunión: vuelve el fondo claro') : BE.t('Modo reunión: fondo oscuro, brillo bajo y sin animaciones');
   };
   b.addEventListener('click', () => {
     const on = !raiz.classList.contains('be-reunion');
     ponerPreferencia('reunion', on);
-    avisar(on ? 'Modo reunión: fondo oscuro y sin animaciones.' : 'Fondo claro de nuevo.', 2000);
+    avisar(BE.t(on ? 'Modo reunión: fondo oscuro y sin animaciones.' : 'Fondo claro de nuevo.'), 2000);
   });
   new MutationObserver(pintarBoton).observe(raiz, { attributes: true, attributeFilter: ['class'] });
   pintarBoton();
@@ -657,7 +676,7 @@ async function iniciar() {
     [BE.D, BE.VIDEOS] = await Promise.all([BE.chunks.start(), cargarVideos()]);
     await BE.idioma?.apply(BE.D);   // language.js: los textos del idioma de quien lee, encima de los datos
   } catch (err) {
-    $('#panel-cuerpo').innerHTML = `<section class="be-card"><div class="be-card__pad"><h2 class="be-card__title">No se pudieron cargar los datos</h2><p class="be-card__body">${esc(err.message)} Mira site/README.md para abrir el sitio en local.</p></div></section>`;
+    $('#panel-cuerpo').innerHTML = `<section class="be-card"><div class="be-card__pad"><h2 class="be-card__title">${BE.t('No se pudieron cargar los datos')}</h2><p class="be-card__body">${esc(err.message)} ${BE.t('Mira site/README.md para abrir el sitio en local.')}</p></div></section>`;
     // La portada, si está puesta, lo dice en su sitio y ofrece volver a intentarlo (portada.js).
     BE.fallo = err;
     BE.alFallar?.(err);
@@ -754,14 +773,14 @@ function destinosParalelos(v) {
     paralelo. Lo dicen la ficha del viaje y la de cada uno de esos destinos. */
 function frasesParalelos(v) {
   const nombre = (p) => BE.L?.[p?.lugar]?.nombre || p?.lugar || '';
-  const lista = (xs) => (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} y ${xs.at(-1)}` : xs[0] || '');
+  const lista = (xs) => (BE.idioma?.current === 'zh' ? (xs.length > 1 ? `${xs.slice(0, -1).join('、')}和${xs.at(-1)}` : xs[0] || '') : (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} y ${xs.at(-1)}` : xs[0] || ''));
   return destinosParalelos(v).map(({ desde, destinos }) => ({ desde, destinos,
-    texto: `Desde ${nombre(desde)} se llega a la vez a ${lista(destinos.map(nombre))}: el grupo se reparte y el texto no da orden entre esos destinos.` }));
+    texto: BE.t('Desde {desde} se llega a la vez a {lista}: el grupo se reparte y el texto no da orden entre esos destinos.', { desde: nombre(desde), lista: lista(destinos.map(nombre)) }) }));
 }
 
 Object.assign(BE, {
   // utilidades
-  MESES, ES_FILE, T_INICIAL, VISTA_INICIAL, EXTERNO, ponerLibros, norm, esc, $, clamp, fmtAnio, fmtCursor, fmtDia, tramo, fechaCorta,
+  MESES, MESES_EN, ES_FILE, T_INICIAL, VISTA_INICIAL, EXTERNO, ponerLibros, norm, esc, $, clamp, fmtAnio, fmtCursor, fmtDia, tramo, fechaCorta,
   libro, citas, mercY, latDeY, interpolar, duenoViaje, esGrupo, nombreDueno, nombreDeDueno, acompanantes,
   conRamas, anterioresParada, destinosParalelos, frasesParalelos,
   // estado, registro y selección

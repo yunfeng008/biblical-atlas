@@ -3,6 +3,8 @@ id: ebed-padre-de-gaal
 name: Ébed
 names:
 - name: Ébed
+  zh:
+    name: 以伯
 perspicacia: 1200001246#1
 disambiguation: Padre de Gaal; no el Ébed hijo de Jonatán que volvió de Babilonia con Esdras.
 summary: Padre de Gaal, el que encabezó la revuelta de Siquem contra Abimélec. El relato solo lo nombra al presentar a su
@@ -15,10 +17,24 @@ links:
 - title: 'Perspicacia: «Ébed»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89bed/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以伯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E4%BC%AF/
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: 士师记 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - ebed-hijo-de-jonatan
+
+zh:
+  disambiguation: 迦勒的父亲；不是随以斯拉从巴比伦归回的约拿单的儿子以伯。
+  name: 以伯
+  reason: 《洞悉圣经》“以伯”第1条；士9:26—35。
+  summary: 迦勒的父亲；迦勒带头在示剑反抗亚比米勒。经文只在介绍他儿子时提到他。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: hammat
 name: Hammat
 names:
 - name: Hammat
+  zh:
+    name: 哈末
 perspicacia: 1200001836#1
 summary: Antepasado de ciertos quenitas, llamado «padre» de la casa de Recab. De él venían las familias de escribas que vivían
   en Jabez.
@@ -14,6 +16,16 @@ links:
 - title: 'Perspicacia: «Hammat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hammat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈末”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%9C%AB/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈末
+  reason: 《洞悉圣经》“哈末”第1条和“利甲人”；代上2:55。
+  summary: 某些基尼人的先祖，被称为利甲家的“父亲”。从他来的书记家族住在雅比斯。
+  checked_on: '2026-11-27'
+  status: pending

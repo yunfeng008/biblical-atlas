@@ -3,6 +3,8 @@ id: delaya-de-tiempos-de-david
 name: Delayá
 names:
 - name: Delayá
+  zh:
+    name: 第莱雅
 perspicacia: 1200001148#1
 disambiguation: El sacerdote de la división vigésimo tercera (1Cr 24:18); no los demás Delayá que numera Perspicacia, como
   el descendiente de David o el príncipe de días de Jeremías.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Delayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Delay%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“第莱雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%AC%AC%E8%8E%B1%E9%9B%85/
 relations:
 - type: kin
   person: aaron
@@ -26,6 +31,8 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:18 da a esta casa el vigésimo tercero.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:1开始列出亚伦后代分成的班次，24:18把第二十三班给了这个家族。
 - type: holds_office
   office: priest
   inferred: false
@@ -35,6 +42,8 @@ relations:
   reason: '1Cr 24:18: encabeza una de las casas sacerdotales de 24:4-6; Perspicacia «Delayá» lo trata como sacerdote.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:18：他是一家祭司班的班长（见24:4—6）；《洞悉圣经》“第莱雅”把他看作祭司。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -42,3 +51,11 @@ distinct_from:
 - delaya-hijo-de-semaya
 - delaya-sin-registro
 - delaya-hijo-de-mehetabel
+
+zh:
+  disambiguation: 第二十三班的祭司（代上24:18）；不是《洞悉圣经》编号的其他第莱雅，比如大卫的后代或耶利米时代的王侯。
+  name: 第莱雅
+  reason: 《洞悉圣经》“第莱雅”第1条；代上24:18。
+  summary: 大卫时代的祭司，抽签被指定为第二十三班的班长。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: zemaraim
 name: Zemaraim
 names:
 - name: Zemaraim
+  zh:
+    name: '洗玛连'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,10 @@ candidates:
   reason: Perspicacia dice que se ha sugerido un lugar al noreste de Betel; la lista la nombra junto a Betel.
   coord_source: calculation
   note: Centro nuestro, unos 4 km al NE del punto de Betel de OpenBible (Beitin). Radio nuestro.
+  zh:
+    name: '在伯特利东北'
+    reason: '《洞悉圣经》说有人提议在伯特利东北有个地方；名单把它和伯特利放在一起。'
+    note: '我们定的中心，在 OpenBible 的伯特利（伯特因）点东北偏东约4公里。半径是我们定的。'
 summary: Ciudad de Benjamín sin identificar, nombrada junto a Betel. Quizá estaba al noreste de Betel y dio nombre al monte
   Zemaraim, desde donde Abías habló a Jeroboán.
 reason: Perspicacia «Zemaraim», núm. 1 y 2; Jos 18:22; 2Cr 13:4.
@@ -35,8 +41,20 @@ links:
 - title: 'Perspicacia: «Zemaraim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zemaraim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“洗玛连”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E7%8E%9B%E8%BF%9E/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '洗玛连'
+  summary: '便雅悯的一座没有认定的城，和伯特利一起被提到。也许在伯特利东北，亚比雅在洗玛连山上向耶罗波安讲话，那座山就是因它得名。'
+  reason: '《洞悉圣经》“洗玛连”第1、2条；书18:22；代下13:4。'
+  checked_on: '2026-11-25'
+  status: pending

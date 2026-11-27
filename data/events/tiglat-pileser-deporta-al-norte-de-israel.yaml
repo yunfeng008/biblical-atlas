@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: tras el soborno de Acaz y antes de la muerte de Pécah)'
+  zh:
+    text: '公元前762–约公元前758年之间（叙事时间：在亚哈斯贿赂之后、比加去世之前）'
 narrative_order:
   series: 2-reyes
   order: 16010
@@ -49,8 +51,21 @@ links:
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: '列王纪下 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/'
 - title: 'Perspicacia: «Tiglat-piléser III»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tiglat-pil%C3%A9ser-III/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提革拉比列色三世”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E9%9D%A9%E6%8B%89%E6%AF%94%E5%88%97%E8%89%B2%E4%B8%89%E4%B8%96/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '提革拉比列色三世攻取以色列北部，把居民掳走'
+  summary: '在比加的日子，提革拉比列色三世征服基列、加利利和整个拿弗他利，包括以云、亚伯伯玛迦、亚挪、基低斯和夏琐，把居民掳到亚述。'
+  reason: '王下15:29。《洞悉圣经》“比加”看来把它放在亚哈斯贿赂之后的战役里，亚哈斯从762年开始作王（附录A6-B）；比加约在公元前758年去世。书中提前讲了这事；它排在攻取大马士革之后。没有人能定位。'
+  checked_on: '2026-11-25'
+  status: pending

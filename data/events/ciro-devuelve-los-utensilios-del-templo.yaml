@@ -2,6 +2,8 @@
 id: ciro-devuelve-los-utensilios-del-templo
 title: Ciro devuelve los utensilios del templo
 date:
+  zh:
+    text: '公元前538至537年之间（叙事时间：居鲁士诏书之后、被掳者出发之前）'
   from: -537
   to: -536
   precision: range
@@ -34,3 +36,10 @@ sources:
 - it-sesbazar
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '居鲁士归还圣殿器皿'
+  summary: '居鲁士下令取出尼布甲尼撒放在他神庙里的金银器皿。司库米特利达为设巴萨清点：共5,400件。'
+  reason: '拉1:7-11。位于诏书（公元前538年末或537年初）与537年出发之间（研究3）。地点为推断：器皿在巴比伦，设巴萨从那里取出（拉1:11）。居鲁士未被定位。'
+  checked_on: '2026-11-25'
+  status: pending

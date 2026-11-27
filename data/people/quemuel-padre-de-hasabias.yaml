@@ -3,6 +3,8 @@ id: quemuel-padre-de-hasabias
 name: Quemuel
 names:
 - name: Quemuel
+  zh:
+    name: '基母利'
 perspicacia: 1200002587#3
 disambiguation: Quemuel el levita, padre de Hasabías; no el hijo de Nacor ni el efraimita hijo de Siftán.
 distinct_from:
@@ -17,6 +19,16 @@ links:
 - title: 'Perspicacia: «Quemuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quemuel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基母利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%A9%86%E7%90%86/'
 relations: []
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基母利'
+  disambiguation: '利未人基母利，哈沙比雅的父亲；不是拿鹤的儿子，也不是西番的儿子以法莲人。'
+  summary: '利未人，哈沙比雅的父亲；哈沙比雅是大卫统治时期利未人的首领。'
+  reason: '《洞悉圣经》“基母利”第3条；代上27:17。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: zimran
 name: Zimrán
 names:
 - name: Zimrán
+  zh:
+    name: 心兰
 perspicacia: '1200004736'
 summary: Primero de los seis hijos que Abrahán tuvo con Queturá. Con sus hermanos recibió regalos y fue enviado a la tierra
   de Oriente.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Zimrán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zimr%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“辛兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BE%9B%E5%85%B0/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: abrahan
@@ -30,6 +38,8 @@ relations:
   reason: 'Gé 25:1, 2: hijo de Abrahán y Queturá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:1、2：亚伯拉罕和基土拉的儿子。
 - type: kin
   person: quetura
   word: mother
@@ -41,5 +51,14 @@ relations:
   reason: 'Gé 25:1, 2: hijo de Abrahán y Queturá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:1、2：亚伯拉罕和基土拉的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 心兰
+  reason: 《洞悉圣经》“心兰”；创25:2、6。
+  summary: 亚伯拉罕和基土拉六个儿子中排第一。他和兄弟们得了礼物，被打发到东边去。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: henadad
 name: Henadad
 names:
 - name: Henadad
+  zh:
+    name: 希拿达
 perspicacia: '1200001987'
 summary: Levita cuyos descendientes, con sus hijos y hermanos, al parecer ayudaron a supervisar las obras del templo de Zorobabel.
   Otros de su casa repararon el muro con Nehemías.
@@ -16,5 +18,15 @@ links:
 - title: 'Perspicacia: «Henadad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Henadad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希拿达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E6%8B%BF%E8%BE%BE/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 希拿达
+  reason: 《洞悉圣经》“希拿达”；拉3:9。
+  summary: 利未人，他的后裔带着儿子和弟兄，似乎帮助监督所罗巴伯圣殿的工程。他家中的其他人也和尼希米一起修补城墙。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 34-47 e.c. (de la conversión al primer viaje)
+  zh:
+    text: '约公元34–47年（从归信到第一次旅程）'
 companions:
 - bernabe
 summary: Tras convertirse cerca de Damasco va a Arabia, vuelve a Damasco y huye a Jerusalén hacia 36. De allí pasa
@@ -30,10 +32,14 @@ history:
   change: 'La referencia deja de abarcar Hch 8:3–12:25 de corrido: Pablo no sale en Hechos 10, y el tramo hacía que el viaje
     citara ese capítulo.'
   source: hechos-10
+  zh:
+    change: '出处不再连续涵盖徒8:3–12:25：保罗没有出现在使徒行传第10章，原来的范围会让这条旅程引用那一章。'
 - date: '2026-09-29'
   change: 'Paradas 1 y 6: llevaban una fecha narrativa de un solo año. Salen de años que dan las fuentes (34 y 36), así que
     pasan a ancladas.'
   source: hch-9
+  zh:
+    change: '第1站和第6站：原来是单年的叙事日期。年份是资料给出的（34年和36年），所以改为锚定日期。'
 checked_on: '2026-09-29'
 status: verified
 stops:
@@ -48,6 +54,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 34 e.c. (antes de la conversión)
+    zh:
+      text: '约公元34年（归信之前）'
   note: Sale como perseguidor.
   reason: Persigue a la congregación en Jerusalén y pide cartas al sumo sacerdote para ir a Damasco. Sale el año de su conversión,
     c. 34 (estudio 3, párr. 22).
@@ -58,6 +66,9 @@ stops:
   - si-3
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '他作为迫害者出发。'
+    reason: '他在耶路撒冷迫害会众，向大祭司要了文书去大马士革。他在他归信那年出发，约34年（研究3，第22段）。'
 - order: 2
   place: damasco
   reference: Hch 9:3-22
@@ -77,6 +88,9 @@ stops:
   - hch-9
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '归信；亚拿尼亚使他复明。'
+    reason: '研究3（第22段）把加1:18的三年算为34–36年，所以归信在34年。'
 - order: 3
   place: arabia
   reference: Gál 1:17
@@ -88,6 +102,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 34-36 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元34–36年之间（叙事时间：顺序确定，日期约略）'
   note: No se sabe si fue antes o después de sus primeros días de predicación en Damasco.
   reason: 'Gál 1:17: fue a Arabia y volvió a Damasco. Perspicacia «Arabia» no sabe a qué parte fue.'
   sources:
@@ -96,6 +112,9 @@ stops:
   - galatas-1
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '不知道这是在他头几天在大马士革传道之前还是之后。'
+    reason: '加1:17：他去了阿拉伯，又回到大马士革。《洞悉圣经》“阿拉伯”不知道他去了哪一部分。'
 - order: 4
   place: damasco
   reference: Hch 9:19-25; Gál 1:17
@@ -107,6 +126,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 34-36 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元34–36年之间（叙事时间：顺序确定，日期约略）'
   note: Huye de noche en una canasta.
   reason: Vuelve a Damasco y predica hasta el complot, tres años después de convertirse («Testimonio completo», cap. 8, párr.
     16).
@@ -116,6 +137,9 @@ stops:
   - hch-9
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '夜间从篮子里缒下去逃走。'
+    reason: '他回到大马士革传道，直到有人密谋害他，那是他归信三年之后（《为上帝的王国作彻底的见证》第8章第16段）。'
 - order: 5
   place: jerusalen
   reference: Hch 9:26-29; Gál 1:18, 19
@@ -136,6 +160,8 @@ stops:
   - galatas-1
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“保罗”（第8段）：可能在36年；他和彼得住了十五天。'
 - order: 6
   place: cesarea
   reference: Hch 9:30
@@ -155,6 +181,8 @@ stops:
   - hch-9
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '弟兄们把他送到该撒利亚，让他坐船去大数（徒9:30），那是在可能36年的耶路撒冷之行之后（《洞悉圣经》“保罗”第8段）。'
 - order: 7
   place: tarso
   reference: Hch 9:30; 11:25; Gál 1:21
@@ -166,6 +194,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 36-46 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元36–46年之间（叙事时间：顺序确定，日期约略）'
   note: Perspicacia fecha hacia 41 una visión suya (2Co 12:1-4), pero no dice dónde la tuvo.
   reason: 'Hch 9:30 y 11:25: se queda en Tarso hasta que Bernabé va a buscarlo. Gál 1:21 habla de Siria y Cilicia.'
   sources:
@@ -175,6 +205,9 @@ stops:
   - hechos-11
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    note: '《洞悉圣经》把他的一个异象定在41年左右（林后12:1-4），但没有说他在哪里见的异象。'
+    reason: '徒9:30和11:25：他留在大数，直到巴拿巴去找他。加1:21提到叙利亚和基利家。'
 - order: 8
   place: antioquia-de-siria
   reference: Hch 11:25, 26
@@ -186,6 +219,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'antes de c. 46 e.c.: un año en Antioquía'
+    zh:
+      text: '约公元46年之前：在安提阿一年'
   note: null
   reason: 'Hch 11:26: un año entero enseñando en Antioquía con Bernabé, antes del socorro de c. 46.'
   sources:
@@ -194,6 +229,8 @@ stops:
   - hechos-11
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒11:26：在约46年的救济之前，他和巴拿巴在安提阿教导了整整一年。'
 - order: 9
   place: jerusalen
   reference: Hch 11:29, 30; 12:25
@@ -214,6 +251,8 @@ stops:
   - hechos-12
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '研究3（第21段）把饥荒和送往耶路撒冷的救济定在46年左右。'
 - order: 10
   place: antioquia-de-siria
   reference: Hch 12:25; 13:1-3
@@ -225,6 +264,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'dentro de c. 46-47 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+    zh:
+      text: '约公元46–47年之间（叙事时间：顺序确定，日期约略）'
   note: null
   reason: Vuelve a Antioquía con Bernabé y Juan Marcos; de allí sale el primer viaje en la primavera de 47.
   sources:
@@ -234,3 +275,11 @@ stops:
   - hch-13
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他和巴拿巴、约翰·马可回到安提阿；第一次旅程在47年春天从那里出发。'
+zh:
+  name: '从大马士革到安提阿：保罗早期的岁月'
+  summary: '在大马士革附近归信后，他去阿拉伯，回到大马士革，约36年逃到耶路撒冷。从那里他去了大数；巴拿巴把他带到安提阿，两人一起送去了46年的救济。'
+  reason: '《洞悉圣经》“保罗”（第6–10段）和研究3（第21、22段）。36年到46年之间日期只是约数，只有顺序是确定的。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: akis
 name: Akís
 names:
 - name: Akís
+  zh:
+    name: 亚吉
 - name: Abimélec
   note: Así lo llama el encabezamiento del Salmo 34; Perspicacia lo ve como un título de los reyes filisteos, parecido a faraón.
+  zh:
+    name: 亚比米勒
+    note: 诗篇34篇的题注这样称呼他；《洞悉圣经》认为这是非利士王的称号，类似法老。
 perspicacia: '1200000078'
 summary: 'Rey filisteo de Gat en tiempos de David y de Salomón. David, huyendo de Saúl, se refugió dos veces en su tierra:
   primero se fingió loco y luego vivió en Ziclag. Akís llegó a hacerlo su guardaespaldas.'
@@ -24,17 +29,28 @@ links:
 - title: 'Perspicacia: «Akís»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ak%C3%ADs/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚吉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%90%89/
 - title: 'Perspicacia: «Abimélec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abim%C3%A9lec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比米勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E7%B1%B3%E5%8B%92/
 - title: Salmo 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/34/
   type: bible
+  zh:
+    title: 诗篇 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/34/
 history:
 - date: '2026-09-29'
   change: El resumen escribía Ziqlag, la grafía de Perspicacia; la TNM y el lugar del atlas dicen Ziclag. Se añade que Akís
     nombró a David su guardaespaldas (1Sa 28:2).
   source: 1-samuel-28
+  zh:
+    change: 摘要原来写的是 Ziqlag，《洞悉圣经》的拼法；新世界译本和地图上的地点作洗革拉。还加上亚吉任命大卫为护卫长（撒上28:2）。
 checked_on: '2026-10-02'
 status: verified
 distinct_from:
@@ -53,6 +69,8 @@ relations:
   reason: '1Sa 21:10 y 12: el rey Akís de Gat.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 撒上21:10、12：迦特王亚吉。
 - type: kin
   person: maoc
   word: father
@@ -64,6 +82,8 @@ relations:
   reason: '1Sa 27:2: Akís hijo de Maoc, rey de Gat.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上27:2：亚吉是玛俄的儿子，迦特王。
 - type: kin
   person: maaca-padre-de-akis
   word: father
@@ -77,6 +97,8 @@ relations:
     y «Maacá», núm. 8, solo ven posible que sean un mismo hombre.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上2:39：亚吉是玛迦的儿子。说他就是撒母耳记上的亚吉，是《洞悉圣经》“亚吉”（“玛俄或玛迦的儿子”）的说法；“玛俄”和“玛迦”第8条只认为两人可能是同一个人。
 - type: holds_office
   place: gat
   office: king
@@ -88,3 +110,13 @@ relations:
   reason: 1Re 2:39 lo llama rey de Gat en tiempos de Salomón; Perspicacia «Gat» cree que sería un príncipe vasallo.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上2:39称他为所罗门时代的迦特王；《洞悉圣经》“迦特”认为他可能是臣属的王子。
+
+zh:
+  disambiguation: 他不是创世记中任何一位名叫亚比米勒的基拉耳王：诗34中的亚比米勒是迦特王亚吉的称号。
+  name: 亚吉
+  reason: 《洞悉圣经》“亚吉”第1、2段和“亚比米勒”第3条；诗34的题注。
+  summary: 大卫和所罗门时代迦特的非利士王。大卫逃避扫罗时两次投奔他的领地：第一次装疯，后来住在洗革拉。亚吉甚至让他作自己的护卫长。
+  checked_on: '2026-11-27'
+  status: pending

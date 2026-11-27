@@ -3,10 +3,15 @@ id: colina-de-more
 name: Colina de Moré
 names:
 - name: Colina de Moré
+  zh:
+    name: 摩利山
 - name: Jebel Dahi (Givʽat Ha-More)
   modern: true
   note: Nombre actual del cerro con el que Perspicacia identifica por lo general la colina, unos 8 km al norte del pozo de
     Harod.
+  zh:
+    name: 杰贝勒达希（摩利山）
+    note: 今天这座山的名字，《洞悉圣经》一般把这座山定为那座山，在哈律泉以北约8公里。
 type: mountain
 lat: 32.61764
 lon: 35.34873
@@ -26,8 +31,22 @@ links:
 - title: 'Perspicacia: «Moré»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mor%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“摩利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E5%88%A9/
 - title: Jueces 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/7/
   type: bible
+  zh:
+    title: 士师记 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/7/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 摩利山
+  summary: 耶斯列平原上的一座山，基甸攻打米甸人时，他们就驻扎在山旁边，在哈律泉以北。不是示剑附近的摩利橡树林。
+  reason: 《洞悉圣经》“摩利”第2条；士7:1。人们通常把它定为杰贝勒达希（摩利山），在哈律泉以北约8公里。OpenBible：只取这个点。
+  coord_note: OpenBible 的吉瓦特哈摩利（杰贝勒达希）点，按《洞悉圣经》的说法是通常的定点。
+  checked_on: '2026-11-25'
+  status: pending

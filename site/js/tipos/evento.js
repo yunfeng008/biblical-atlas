@@ -27,7 +27,7 @@ function detalleTexto(f) {
     // El nombre de la época (Abib antes del exilio, Nisán después). Sebat, Adar y Veadar caen ya en el año siguiente al de su Nisán.
     const y = Number.isInteger(f.desde) ? f.desde - (mes.orden >= 11 ? 1 : 0) : null;
     const nombre = (y != null && BE.nombreMes ? BE.nombreMes(mes, y).nombre : mes.nombre).toLowerCase();
-    return d.dia ? `${d.dia} de ${nombre}` : `mes de ${nombre}`;
+    return d.dia ? BE.t('{dia} de {nombre}', { dia: d.dia, nombre }) : BE.t('mes de {nombre}', { nombre });
   }
   return d.estacion || '';
 }
@@ -53,20 +53,20 @@ function fechasHtml(o, momento) {
   for (const a of alts) {
     const ta = tramo(a.fecha);
     const dif = tr ? Math.round(ta[0] - tr[0]) : 0;
-    const cuanto = dif ? `${Math.abs(dif)} ${Math.abs(dif) === 1 ? 'año' : 'años'} ${dif > 0 ? 'después' : 'antes'}` : '';
+    const cuanto = dif ? BE.t('{n} {anios} {direccion}', { n: Math.abs(dif), anios: BE.t(Math.abs(dif) === 1 ? 'año' : 'años'), direccion: BE.t(dif > 0 ? 'después' : 'antes') }) : '';
     if (Math.abs(dif) <= 1) {
-      notas.push(`<p class="fecha-linea"><span class="be-chrono be-chrono--secular">secular: ${esc(a.fecha.texto || fechaCorta(a.fecha))}</span> ${esc(a.nota || '')}</p>`);
+      notas.push(`<p class="fecha-linea"><span class="be-chrono be-chrono--secular">${BE.t('secular:')} ${esc(a.fecha.texto || fechaCorta(a.fecha))}</span> ${esc(a.nota || '')}</p>`);
       continue;
     }
-    tarjetas.push(`<button type="button" class="fecha-tarjeta fecha-secular" data-ir-secular="${(ta[0] + ta[1]) / 2}" title="Ver esta fecha en la línea (solo como nota)">
-      <span class="fecha-eyebrow">Fecha secular · nota</span>
+    tarjetas.push(`<button type="button" class="fecha-tarjeta fecha-secular" data-ir-secular="${(ta[0] + ta[1]) / 2}" title="${esc(BE.t('Ver esta fecha en la línea (solo como nota)'))}">
+      <span class="fecha-eyebrow">${BE.t('Fecha secular · nota')}</span>
       <span class="fecha-grande${(a.fecha.texto || '').length > 16 ? ' fecha-grande--larga' : ''}">${esc(a.fecha.texto || fechaCorta(a.fecha))}</span>
       <span class="fecha-sub">${esc(cuanto)}</span>
       ${a.nota ? `<span class="fecha-nota">${esc(a.nota)}</span>` : ''}</button>`);
-    if (a.fuentes?.length) notas.push(`<p class="fecha-linea fecha-fuentes">Fuente de la nota secular: ${fuentesCortas(a.fuentes)}</p>`);
+    if (a.fuentes?.length) notas.push(`<p class="fecha-linea fecha-fuentes">${BE.t('Fuente de la nota secular: {fuentes}', { fuentes: fuentesCortas(a.fuentes) })}</p>`);
   }
   return `<div class="fechas${tarjetas.length > 1 ? ' fechas--dos' : ''}">${tarjetas.join('')}</div>${notas.join('')}
-    ${alts.length ? '<p class="fecha-regla">Usamos la fecha de la cronología de la Traducción del Nuevo Mundo. La otra se enseña como nota y no mueve el cursor.</p>' : ''}`;
+    ${alts.length ? `<p class="fecha-regla">${BE.t('Usamos la fecha de la cronología de la Traducción del Nuevo Mundo. La otra se enseña como nota y no mueve el cursor.')}</p>` : ''}`;
 }
 
 /** El plazo desde el suceso anterior del relato (orden_relato.elapsed): con su razón. Sin cifra, dice que el texto no la
@@ -75,7 +75,7 @@ function plazoHtml(e) {
   const el = e.orden_relato?.elapsed;
   if (!el) return '';
   const cifra = ['days', 'months', 'years'].some((k) => typeof el[k] === 'number');
-  return `<p class="fecha-linea plazo-relato">${cifra ? 'Plazo que da el texto' : 'El texto no da cuánto tiempo pasa desde el suceso anterior; en la línea va un día después, solo para que se vea el orden'}. ${esc(el.reason || '')}</p>`;
+  return `<p class="fecha-linea plazo-relato">${BE.t(cifra ? 'Plazo que da el texto' : 'El texto no da cuánto tiempo pasa desde el suceso anterior; en la línea va un día después, solo para que se vea el orden')}. ${esc(el.reason || '')}</p>`;
 }
 
 function fichaEvento(id) {
@@ -124,7 +124,7 @@ document.addEventListener('click', (ev) => {
   if (sec) {
     const t = +sec.dataset.irSecular;
     BE.setT(t); BE.asegurarVisible(t, true);
-    BE.avisar('Fecha secular, solo como nota: seguimos la cronología de la Traducción del Nuevo Mundo.');
+    BE.avisar(BE.t('Fecha secular, solo como nota: seguimos la cronología de la Traducción del Nuevo Mundo.'));
   }
 });
 

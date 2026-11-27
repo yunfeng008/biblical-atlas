@@ -10,6 +10,9 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1070 a.e.c. (tiempo narrativo: unos tres meses antes de que el Arca llegara a Jerusalén)'
+  zh:
+    text: '约公元前1070年（叙事时间：约柜到达耶路撒冷约三个月之前）'
+    note: '界限：约柜在1070年之后到达耶路撒冷（研究3），在第一次尝试约三个月之后（《洞悉圣经》“大卫”第23段）；耶路撒冷从1070年起是首都。'
   note: 'Límites: el Arca llega a Jerusalén después de 1070 (estudio 3) y unos tres meses después de este intento (Perspicacia
     «David», párr. 23); Jerusalén es la capital desde 1070.'
 narrative_order:
@@ -46,8 +49,21 @@ links:
 - title: 'Perspicacia: «Uzah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uzah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“乌撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E6%92%92/'
 - title: 2 Samuel 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/6/
   type: bible
+  zh:
+    title: '撒母耳记下 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/6/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '乌撒死在约柜旁边'
+  summary: '大卫带着30000人去巴拉犹大迎约柜，用一辆新车拉着。在拿艮的禾场上，乌撒扶住约柜，耶和华击杀了他。大卫害怕，把约柜在俄别以东家里放了三个月。'
+  reason: '研究3把约柜到达耶路撒冷放在1070年之后（撒下6:15）；《洞悉圣经》“大卫”第23段，和“约柜”说这次第一次尝试大约在三个月之前。'
+  checked_on: '2026-11-25'
+  status: pending

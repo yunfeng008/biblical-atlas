@@ -3,6 +3,8 @@ id: zebadias-hijo-de-miguel
 name: Zebadías
 names:
 - name: Zebadías
+  zh:
+    name: 西巴第雅
 perspicacia: 1200004670#8
 disambiguation: El hijo de Miguel que volvió con Esdras (Esd 8:8), núm. 8 de Perspicacia; no los otros Zebadías que numera.
 distinct_from:
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Zebadías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zebad%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西巴第雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%B7%B4%E7%AC%AC%E9%9B%85/
 relations:
 - type: kin
   person: miguel-padre-de-zebadias
@@ -34,6 +39,8 @@ relations:
   reason: 'Esd 8:8: Zebadías hijo de Miguel.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:8：米迦勒的儿子西巴第雅。
 - type: kin
   person: sefatias-cabeza-de-familia
   word: ancestor
@@ -44,6 +51,8 @@ relations:
   reason: 'Esd 8:8: de los hijos de Sefatías.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:8：属示法提雅的子孙。
 - type: accompanies
   person: esdras
   date:
@@ -54,6 +63,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: false
   sources:
   - esdras-8
@@ -61,5 +72,15 @@ relations:
   reason: 'Esd 8:1, 8: subió con Esdras con 80 varones.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:1、8：他和八十个男子一起随以斯拉上去。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 米迦勒的儿子西巴第雅，随以斯拉回来（拉8:8），《洞悉圣经》第8条，不是《洞悉圣经》列出的其他西巴第雅。
+  name: 西巴第雅
+  reason: 《洞悉圣经》“西巴第雅”第8条；拉8:1、8。
+  summary: 米迦勒的儿子。他带领示法提雅家族的八十个男子参加公元前468年以斯拉的旅程。
+  checked_on: '2026-11-27'
+  status: pending

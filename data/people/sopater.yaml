@@ -3,6 +3,8 @@ id: sopater
 name: Sópater
 names:
 - name: Sópater
+  zh:
+    name: '索帕特'
 date: &id001
   from: 56
   to: 56
@@ -11,6 +13,8 @@ date: &id001
   type: anchored
   chronology: tnm
   text: primavera de 56 e.c.
+  zh:
+    text: '公元56年春天'
 summary: Cristiano de Berea, hijo de Pirro, que acompañó a Pablo desde Grecia en la vuelta del tercer viaje. Quizás
   es el Sosípatro de Romanos 16:21.
 reason: Perspicacia «Sópater»; Hch 20:4. Pablo sale de Filipos tras la Pascua de 56 y para en Troas (estudio 3, párr. 26).
@@ -22,9 +26,15 @@ links:
 - title: 'Perspicacia: «Sópater»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%B3pater/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“索帕特”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B4%A2%E5%B8%95%E7%89%B9/'
 - title: Hechos 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/20/
   type: bible
+  zh:
+    title: '使徒行传 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/20/'
 perspicacia: '1200004184'
 checked_on: '2026-09-29'
 status: verified
@@ -38,6 +48,8 @@ relations:
   reason: Hch 20:4 lo llama de Berea.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒20:4称他为庇哩亚人。'
 - type: accompanies
   person: pablo
   date: *id001
@@ -49,6 +61,8 @@ relations:
   reason: Va con Pablo hasta Asia (Hch 20:4). Es el viaje de la primavera de 56 (estudio 3, párr. 26).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他和保罗同行到亚细亚（徒20:4）。这是56年春天的旅程（研究3，第26段）。'
 - type: kin
   person: pirro
   word: father
@@ -60,6 +74,8 @@ relations:
   reason: Hch 20:4 lo llama hijo de Pirro; Perspicacia «Sópater» y «Pirro» lo repiten.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒20:4称他为庇罗的儿子；《洞悉圣经》“索帕特”和“庇罗”都这样说。'
 - type: same_as
   person: sosipatro
   certainty: probable
@@ -73,3 +89,11 @@ relations:
     (Hch 20:4; Ro 16:21).'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“索西帕特”认为很可能，“索帕特”说可能是：两人都和保罗一起在希腊（徒20:4；罗16:21）。'
+zh:
+  name: '索帕特'
+  summary: '庇哩亚的基督徒，庇罗的儿子，在第三次旅程回程中从希腊陪伴保罗。也许他就是罗马书16:21的索西帕特。'
+  reason: '《洞悉圣经》“索帕特”；徒20:4。保罗在56年逾越节后离开腓立比，在特罗亚停留（研究3，第26段）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: izrahias-director-de-los-cantores
 name: Izrahías
 names:
 - name: Izrahías
+  zh:
+    name: 益斯拉希
 perspicacia: 1200002254#2
 summary: Dirigía a los cantores en la celebración del muro reconstruido de Jerusalén.
 reason: Perspicacia «Izrahías», núm. 2; Ne 12:42.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Izrahías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Izrah%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊斯拉雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%96%AF%E6%8B%89%E9%9B%85/
 relations: []
 checked_on: '2026-10-14'
 status: verified
@@ -20,3 +25,11 @@ distinct_from:
 - izrahias-de-isacar
 disambiguation: 'Izrahías núm. 2 de Perspicacia: el director de los cantores de Ne 12:42; no los demás Izrahías que registra
   Perspicacia «Izrahías».'
+
+zh:
+  disambiguation: 《洞悉圣经》“益斯拉希”第2条：尼12:42歌唱者的领唱；不是它记载的其他益斯拉希。
+  name: 益斯拉希
+  reason: 《洞悉圣经》“益斯拉希”第2条；尼12:42。
+  summary: 在耶路撒冷重建的城墙落成庆典上带领歌唱者。
+  checked_on: '2026-11-27'
+  status: pending

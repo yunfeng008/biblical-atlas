@@ -12,6 +12,8 @@ date:
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
     2 Samuel)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱期间，与大卫立约之后、撒母耳记下结束之前）'
 companions:
 - ahimaaz-hijo-de-sadoc
 summary: Jonatán y Ahimáaz esperan en En-Roguel el recado de Husai. Un joven los ve y se esconden en un pozo de Bahurim. Luego
@@ -41,6 +43,8 @@ stops:
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
       2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱期间，与大卫立约之后、撒母耳记下结束之前）'
   note: No entran en la ciudad para no ser vistos; una sierva les lleva el mensaje.
   reason: '2Sa 17:17: esperan en En-Roguel, adonde les llega el recado. Fecha: la del suceso jonatan-y-ahimaaz-se-esconden-en-un-pozo-de-bahurim.'
   sources:
@@ -50,6 +54,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们不进城，免得被人看见；一个使女把消息带给他们。'
+    reason: '撒下17:17：他们在隐·罗结等候，口信送到了那里。日期：“约拿单和亚希玛斯藏在巴户琳的井里”事件的日期。'
 - order: 2
   place: bahurim
   reference: 2Sa 17:18-20
@@ -62,6 +69,8 @@ stops:
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
       2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱期间，与大卫立约之后、撒母耳记下结束之前）'
   note: La mujer de la casa tapa el pozo con grano.
   reason: '2Sa 17:18: descubiertos, corren a Bahurim y se meten en un pozo. Fecha: la del suceso jonatan-y-ahimaaz-se-esconden-en-un-pozo-de-bahurim.'
   sources:
@@ -71,6 +80,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '那家的女主人用粮食盖住井口。'
+    reason: '撒下17:18：被人发现后，他们跑到巴户琳，躲进一口井里。日期：“约拿单和亚希玛斯藏在巴户琳的井里”事件的日期。'
 - order: 3
   place: rio-jordan
   reference: 2Sa 17:21, 22
@@ -83,6 +95,8 @@ stops:
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
       2 Samuel)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：押沙龙叛乱期间，与大卫立约之后、撒母耳记下结束之前）'
   note: David esperaba en los lugares de paso del desierto.
   reason: '2Sa 17:21 no dice dónde encuentran al rey; esperaba en los pasos del desierto (15:28; 17:16) y enseguida cruza
     el Jordán. Es deducción nuestra. Fecha: la del suceso david-cruza-el-jordan-y-llega-a-mahanaim.'
@@ -91,4 +105,13 @@ stops:
   - 2-samuel-17
   - si-3
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '大卫在旷野的渡口等候。'
+    reason: '撒下17:21没有说在哪里找到王；他在旷野的渡口等候（15:28；17:16），随即渡过约旦河。这是我们的推断。日期：“大卫渡过约旦河，到了玛哈念”事件的日期。'
+zh:
+  name: '约拿单和亚希玛斯向大卫报信'
+  summary: '约拿单和亚希玛斯在隐·罗结等候户筛的口信。一个少年看见了他们，他们就藏在巴户琳的一口井里。后来他们到了大卫那里，告诉他当夜就渡过约旦河。'
+  reason: '撒下15:27、36和17:15-22。《洞悉圣经》“亚希玛斯”条第2条和“约拿单”条第3条。没有年份：在公元前1070年到约1040年之间（研究3）。'
+  checked_on: '2026-11-27'
   status: pending

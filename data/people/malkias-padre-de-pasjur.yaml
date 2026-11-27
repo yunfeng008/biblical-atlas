@@ -3,9 +3,14 @@ id: malkias-padre-de-pasjur
 name: Malkías
 names:
 - name: Malkías
+  zh:
+    name: 玛基雅
 - name: Malkiya
   note: Grafía de Jer 38:1, 1Cr 9:12 y Ne 11:12, y título del artículo de Perspicacia; la entrada «Malkías» remite a su núm.
     3.
+  zh:
+    name: 玛基雅
+    note: 耶38:1、代上9:12和尼11:12的拼写，也是《洞悉圣经》这篇文章的标题；该条目指向第3条。
 perspicacia: 1200002866#3
 disambiguation: El sacerdote padre de Pasjur (Jer 21:1; 1Cr 9:12), Malkiya núm. 3 de Perspicacia. No el «hijo del rey» de
   la cisterna de Jer 38:6 ni los demás Malkiya que numera Perspicacia.
@@ -22,6 +27,9 @@ links:
 - title: 'Perspicacia: «Malkiya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Malkiya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%9F%BA%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -34,6 +42,8 @@ relations:
     en el linaje del sacerdote Adaya.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“玛基雅”第3条称他为祭司；耶21:1只说他是巴施户珥的父亲，代上9:12把他列在祭司亚大雅的谱系中。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -49,3 +59,11 @@ distinct_from:
 - malkiya-junto-a-esdras
 - malkiya-sacerdote-firmante
 - malkiya-sacerdote-de-la-inauguracion
+
+zh:
+  disambiguation: 祭司，巴施户珥的父亲（耶21:1；代上9:12），《洞悉圣经》“玛基雅”第3条。不是耶38:6水窖事件中“王的儿子”，也不是《洞悉圣经》所列的其他玛基雅。
+  name: 玛基雅
+  reason: 《洞悉圣经》“玛基雅”第3条和“玛基雅”；耶21:1；代上9:12。
+  summary: 祭司，是巴施户珥的父亲。《洞悉圣经》把耶利米书中的那位和历代志、尼希米记祭司名单中的那位合并为一个条目。
+  checked_on: '2026-11-27'
+  status: pending

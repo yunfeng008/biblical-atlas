@@ -3,6 +3,8 @@ id: amasai-padre-de-mahat
 name: Amasái
 names:
 - name: Amasái
+  zh:
+    name: 亚玛赛
 perspicacia: 1200000221#4
 summary: Levita de la familia de Cohat. Su hijo Máhat ayudó a purificar la casa de Jehová cuando Ezequías la reabrió.
 reason: Perspicacia «Amasai», núm. 4; 2Cr 29:12.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Amasai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amasai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛赛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E8%B5%9B/
 disambiguation: El padre del Máhat de los días de Ezequías (Perspicacia «Amasai», núm. 4); no el hijo de Elcaná (núm. 1),
   ni el jefe de los treinta, ni el sacerdote trompetista.
 distinct_from:
@@ -21,3 +26,11 @@ distinct_from:
 - amasai-trompetista
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 希西家时代玛哈的父亲（《洞悉圣经》“亚玛赛”第4条）；不是以利加拿的儿子（第1条），不是三十人的首领，也不是吹号的祭司。
+  name: 亚玛赛
+  reason: 《洞悉圣经》“亚玛赛”第4条；代下29:12。
+  summary: 哥辖家族的利未人。他的儿子玛哈帮助洁净耶和华的殿，希西家重新开放了圣殿。
+  checked_on: '2026-11-27'
+  status: pending

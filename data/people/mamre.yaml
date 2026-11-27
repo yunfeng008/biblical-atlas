@@ -3,6 +3,8 @@ id: mamre
 name: Mamré
 names:
 - name: Mamré
+  zh:
+    name: 幔利
 perspicacia: '1200002877'
 disambiguation: Mamré el amorreo, aliado de Abrán; no el lugar de Mamré, junto a Hebrón, cuyos árboles grandes llevaban su
   nombre.
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Mamré»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mamr%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“幔利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B9%94%E5%88%A9/
 relations:
 - type: kin
   person: escol
@@ -27,6 +32,8 @@ relations:
   reason: 'Gé 14:13: Mamré era hermano de Escol.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:13：幔利是以实各的兄弟。
 - type: kin
   person: aner
   word: brother
@@ -36,6 +43,8 @@ relations:
   reason: 'Gé 14:13: Mamré era hermano de Aner.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:13：幔利是亚乃的兄弟。
 - type: tie
   person: abrahan
   word: ally
@@ -45,5 +54,15 @@ relations:
   reason: 'Gé 14:13, 24: aliado de Abrán, fue con él a rescatar a Lot.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:13、24：他是亚伯兰的盟友，跟他去救罗得。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 亚摩利人幔利，亚伯兰的盟友；不是希伯仑附近的幔利地方，那里的大树以他的名字命名。
+  name: 幔利
+  reason: 《洞悉圣经》“幔利”第1条和“亚乃”第1条；创14:13、24。
+  summary: 亚摩利人，和兄弟以实各、亚乃一起，是亚伯兰的盟友。亚伯兰住在他的大树之间，三人一起跟他去救罗得。
+  checked_on: '2026-11-27'
+  status: pending

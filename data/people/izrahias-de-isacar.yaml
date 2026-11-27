@@ -3,6 +3,8 @@ id: izrahias-de-isacar
 name: Izrahías
 names:
 - name: Izrahías
+  zh:
+    name: 益斯拉希
 perspicacia: 1200002254#1
 disambiguation: Izrahías de Isacar, de la línea de Tolá; no el que dirigía a los cantores en días de Nehemías.
 summary: Isacarita de la línea de Tolá, descendiente de Uzí. Con sus cuatro hijos formaban cinco jefes de la tribu.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Izrahías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Izrah%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊斯拉雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%96%AF%E6%8B%89%E9%9B%85/
 relations:
 - type: kin
   person: uzi-de-isacar
@@ -25,7 +30,17 @@ relations:
   reason: 1Cr 7:3 lo da como descendiente de Uzí (la nota dice que el original pone «hijos»).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:3说他是乌西的后裔（注释说原文作“儿子”）。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - izrahias-director-de-los-cantores
+
+zh:
+  disambiguation: 以萨迦的益斯拉希，出自陀拉一系；不是尼希米时代带领歌唱者的人。
+  name: 益斯拉希
+  reason: 《洞悉圣经》“益斯拉希”第1条；代上7:1-5。
+  summary: 以萨迦人，出自陀拉一系，是乌西的后裔。他和四个儿子组成了本支派的五位首领。
+  checked_on: '2026-11-27'
+  status: pending

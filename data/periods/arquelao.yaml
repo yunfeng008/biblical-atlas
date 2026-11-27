@@ -11,6 +11,9 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1 a.e.c.-6 e.c.
+  zh:
+    text: '约公元前1年–公元6年'
+    note: '从他父亲去世开始算。结束年份出自《为上帝的王国作彻底的见证》第10章的附框，那里把犹太转归罗马巡抚定在公元6年；《洞悉圣经》说是他执政的第九或第十年。'
   note: Empieza con la muerte de su padre. El fin sale del recuadro de «Testimonio completo» cap. 10, que fecha en 6 e.c. el
     paso de Judea a procuradores romanos; Perspicacia habla de su noveno o décimo año.
 places:
@@ -30,3 +33,10 @@ sources:
 search: Arquelao etnarca de Judea
 checked_on: '2026-10-19'
 status: verified
+zh:
+  name: '亚基老，犹太的族长'
+  summary: '大希律死后，奥古斯都把犹太、撒马利亚和以土买交给他，头衔是族长，不是王。他严酷统治，直到罗马把他流放，在犹太设立巡抚。'
+  reason: '《洞悉圣经》“亚基老”给出头衔和流放，太2:22说他在犹太作王。《为上帝的王国作彻底的见证》（第10章附框）把罗马巡抚开始治理犹太定在公元6年。'
+  search: '亚基老 犹太的族长'
+  checked_on: '2026-11-25'
+  status: pending

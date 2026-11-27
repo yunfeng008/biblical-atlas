@@ -3,7 +3,11 @@ id: harif
 name: Harif
 names:
 - name: Harif
+  zh:
+    name: 哈立
 - name: Jorá
+  zh:
+    name: 约拉
 perspicacia: '1200001881'
 summary: Antepasado de una familia de Israel; 112 de sus varones dejaron el destierro en 537 a.e.c. Esd 2:18 lo llama Jorá.
 reason: Perspicacia «Harif»; Esd 2:18.
@@ -16,5 +20,15 @@ links:
 - title: 'Perspicacia: «Harif»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Harif/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈里弗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E9%87%8C%E5%BC%97/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 哈立
+  reason: 《洞悉圣经》“哈立”；拉2:18。
+  summary: 以色列一个家族的先祖；他家族中有112个男丁在公元前537年离开了流亡地。拉2:18称他为约拉。
+  checked_on: '2026-11-27'
+  status: pending

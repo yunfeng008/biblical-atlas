@@ -3,6 +3,8 @@ id: sadoc-hijo-de-ahitub
 name: Sadoc
 names:
 - name: Sadoc
+  zh:
+    name: '撒督'
 perspicacia: 1200004652#1
 disambiguation: El sacerdote de David, hijo de Ahitub y de la línea de Eleazar; no Sadoc hijo de Azor, antepasado de José,
   ni los demás Sadoc que numera Perspicacia.
@@ -40,18 +42,33 @@ links:
 - title: 'Perspicacia: «Sadoc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sadoc/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒督”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%9D%A3/'
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: '撒母耳记下 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/撒母耳记下/8/'
 - title: 2 Samuel 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/15/
   type: bible
+  zh:
+    title: '撒母耳记下 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/撒母耳记下/15/'
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: '撒母耳记下 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/撒母耳记下/17/'
 - title: 2 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/19/
   type: bible
+  zh:
+    title: '撒母耳记下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/撒母耳记下/19/'
 relations:
 - type: kin
   person: ahitub-hijo-de-amarias
@@ -65,6 +82,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '撒下8:17：亚希突之子撒督；《洞悉圣经》“亚希突”第2条。'
 - type: holds_office
   office: priest
   sources:
@@ -86,6 +105,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '撒下8:17：撒督和亚希米勒是大卫的祭司。'
 - type: succeeds
   person: abiatar
   office: high_priest
@@ -96,6 +117,8 @@ relations:
   reason: '1Re 2:35: Salomón pone a Sadoc en el puesto de Abiatar; Perspicacia «Sadoc», núm. 1, dice que lo hizo sumo sacerdote.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王上2:35：所罗门让撒督接替亚比亚他的职位；《洞悉圣经》“撒督”第1条说他被立为大祭司。'
 - type: kin
   person: eleazar-hijo-de-aaron
   word: ancestor
@@ -106,6 +129,8 @@ relations:
   reason: 1Cr 24:3 dice que Sadoc era de los hijos de Eleazar.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上24:3说撒督属于以利亚撒的子孙。'
 - type: holds_office
   office: leader
   inferred: false
@@ -114,5 +139,14 @@ relations:
   reason: '1Cr 27:16, 17: entre los jefes de las tribus de Israel, Sadoc está al frente de los de Aarón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上27:16、17：在以色列各支派的首领中，撒督管理亚伦的子孙。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '撒督'
+  disambiguation: '大卫的祭司，亚希突之子，出自以利亚撒世系；不是约瑟的祖先亚所之子撒督，也不是《洞悉圣经》所数的其他撒督。'
+  summary: '以利亚撒世系的祭司，又称先见，从大卫被立为王起就忠于他。他没有支持亚多尼雅；他膏立了所罗门，所罗门就立他代替亚比亚他作大祭司。'
+  reason: '《洞悉圣经》“撒督”第1条及“亚希突”第2条；撒下8:17；代上18:16。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jeroham-de-guedor
 name: Jeroham
 names:
 - name: Jeroham
+  zh:
+    name: 耶罗罕
 perspicacia: 1200002432#2
 disambiguation: Jeroham de Guedor, padre de Joelá y Zebadías (1Cr 12:7); no el abuelo de Samuel ni el padre del príncipe de
   Dan.
@@ -23,9 +25,15 @@ links:
 - title: 'Perspicacia: «Jeroham»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeroham/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶罗罕”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%BD%97%E7%BD%95/
 - title: 'Perspicacia: «Guedor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guedor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基突”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%AA%81/
 relations:
 - type: lived_in
   place: guedor-de-benjamin
@@ -36,5 +44,15 @@ relations:
   reason: '1Cr 12:7: Jeroham de Guedor; Perspicacia «Guedor», núm. 6, lo sitúa en Benjamín.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:7：基多的耶罗罕；《洞悉圣经》“基突”第6条把他放在便雅悯。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶罗罕
+  disambiguation: 基多的耶罗罕，约拉和西巴第雅的父亲（代上12:7）；不是撒母耳的祖父，也不是但的首领的父亲。
+  summary: 基多的便雅悯人，他的儿子约拉和西巴第雅在扫罗逼迫大卫的时候，在洗革拉帮助大卫。
+  reason: 《洞悉圣经》“耶罗罕”第2条和“基突”第6条；代上12:7。
+  checked_on: '2026-11-27'
+  status: pending

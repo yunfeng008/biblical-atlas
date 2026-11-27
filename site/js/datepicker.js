@@ -87,7 +87,7 @@ function choiceText(s) {
   const { t, precision } = landingOf(s);
   if (precision === 'year') return BE.fmtAnio(s.year);
   const h = BE.diaHebreo(t);
-  return `${precision === 'day' ? `${h.dia} de ` : ''}${h.nombre.toLowerCase()} de ${BE.fmtAnio(Math.floor(t))}`;
+  return precision === 'day' ? diaHebreo(h.dia, h.nombre.toLowerCase(), Math.floor(t)) : mesHebreo(h.nombre.toLowerCase(), Math.floor(t));
 }
 /** The panel opens on the date of the cursor, as precise as the date at the top: the year at the scale of years, the
     month at the scale of months, the day at the scale of days (the same cuts as linea.js, fechaCursor). */
@@ -112,6 +112,15 @@ function ourDate(t) {
   return { m, day: Math.min(DAYS_BEFORE[m + 1] - DAYS_BEFORE[m], Math.floor(d - DAYS_BEFORE[m]) + 1) };
 }
 const monthsMode = () => BE.lineaEstado?.meses || 'ambos';
+/** El idioma de quien lee (language.js, BE.idioma.current): sin él, español, como siempre. Se lee en cada llamada. */
+const esChino = () => BE.idioma?.current === 'zh';
+/** Una fecha con día y mes, en el orden de cada idioma: «14 de abril de 33 e.c.» / «公元33年4月14日». El mes hebreo
+    llega por su nombre (de los datos, en español hasta que la capa de datos lo traduzca) y lleva «月» detrás; el
+    nuestro, en número, como fmtCursor y fmtMes. */
+const diaNuestro = (d, m, y) => (esChino() ? `${BE.fmtAnio(y)}${m + 1}月${d}日` : `${d} de ${LONG_MONTHS[m]} de ${BE.fmtAnio(y)}`);
+const mesNuestro = (m, y) => (esChino() ? `${BE.fmtAnio(y)}${m + 1}月` : `${LONG_MONTHS[m]} de ${BE.fmtAnio(y)}`);
+const diaHebreo = (d, nombre, y) => (esChino() ? `${BE.fmtAnio(y)}${nombre}月${d}日` : `${d} de ${nombre} de ${BE.fmtAnio(y)}`);
+const mesHebreo = (nombre, y) => (esChino() ? `${BE.fmtAnio(y)}${nombre}月` : `${nombre} de ${BE.fmtAnio(y)}`);
 
 // ---------------------------------------------------------------------------
 // Parts of the panel
@@ -120,15 +129,16 @@ const monthsMode = () => BE.lineaEstado?.meses || 'ambos';
     the short one. The same choices as the chip: the calendar of the «Meses» selector, the day or the month by scale. */
 function longDate(t) {
   const span = BE.span(), y = Math.floor(t);
-  const c = /^c\.\s/.test($('#fecha-valor')?.textContent || '') ? 'c. ' : '';
+  const chip = $('#fecha-valor')?.textContent || '';
+  const c = esChino() ? (/^约/.test(chip) ? '约' : '') : (/^c\.\s/.test(chip) ? 'c. ' : '');
   if (!(span < 4) || !months().length) return esc(`${c}${BE.fmtAnio(y)}`);
   const days = span < 0.35;
   if (monthsMode() === 'nuestros') {
     const n = ourDate(t);
-    return esc(`${c}${days ? `${n.day} de ` : ''}${LONG_MONTHS[n.m]} de ${BE.fmtAnio(y)}`);
+    return esc(`${c}${days ? diaNuestro(n.day, n.m, y) : mesNuestro(n.m, y)}`);
   }
   const h = BE.diaHebreo(t);
-  const text = `${days ? `${h.dia} de ` : ''}${h.nombre.toLowerCase()} de ${BE.fmtAnio(y)}`;
+  const text = days ? diaHebreo(h.dia, h.nombre.toLowerCase(), y) : mesHebreo(h.nombre.toLowerCase(), y);
   return `${esc(c)}${h.anacronico ? `<i>${esc(text)}</i>` : esc(text)}`;
 }
 function partThisDate() {
@@ -138,37 +148,37 @@ function partThisDate() {
   const lines = [];
   const estimated = BE.dondeEsta?.(t)?.estimada;
   const h = span < 4 && months().length ? BE.diaHebreo(t) : null;
-  if (/^c\.\s/.test(chip)) {
+  if (/^c\.\s/.test(chip) || /^约/.test(chip)) {
     const why = [];
-    if (estimated) why.push('En este tramo el relato da el orden de los hechos, no el día.');
-    if (!h) why.push('A esta escala la línea marca solo el año.');
-    else if (ours) why.push('La fecha hebrea de al lado sale de un calendario lunar que calculamos con lunas medias; nuestro calendario aquí solo orienta.');
-    else why.push('El mes y el día salen de un calendario lunar que calculamos con lunas medias, no observadas.');
-    lines.push(`<li><span class="date-picker__term">c.</span><span>Quiere decir «hacia»: la fecha es aproximada. ${why.join(' ')}</span></li>`);
+    if (estimated) why.push(BE.t('En este tramo el relato da el orden de los hechos, no el día.'));
+    if (!h) why.push(BE.t('A esta escala la línea marca solo el año.'));
+    else if (ours) why.push(BE.t('La fecha hebrea de al lado sale de un calendario lunar que calculamos con lunas medias; nuestro calendario aquí solo orienta.'));
+    else why.push(BE.t('El mes y el día salen de un calendario lunar que calculamos con lunas medias, no observadas.'));
+    lines.push(`<li><span class="date-picker__term">${esChino() ? '约' : 'c.'}</span><span>${BE.t('Quiere decir «hacia»: la fecha es aproximada.')} ${why.join(' ')}</span></li>`);
   }
   if (h) {
     const name = h.nombre.toLowerCase();
-    const which = h.mes.orden <= 12 ? `el ${ORDINAL[h.mes.orden - 1]} mes del año hebreo` : 'el mes que se añadía algunos años después de adar';
-    const eq = typeof h.mes.equivale === 'string' && h.mes.equivale ? ` Cae más o menos en ${esc(h.mes.equivale)} de nuestro calendario.` : '';
-    const what = span < 0.35 ? `Día ${h.dia} de ${esc(name)}, ${which}.` : `${esc(h.nombre)} es ${which}.`;
-    const sunset = span < 0.35 ? ' El día hebreo empezaba al ponerse el sol.' : ' Cada mes empezaba con la luna nueva.';
-    const hebrew = `<li><span class="date-picker__term">${esc(name)}</span><span>${what}${eq}${sunset}${h.anacronico ? ` ${ANACHRONIC}` : ''}</span></li>`;
-    const n = ourDate(t), month = LONG_MONTHS[n.m];
-    const our = `<li><span class="date-picker__term">${esc(month)}</span><span>Cae en ${esc(`${span < 0.35 ? `${n.day} de ` : ''}${month} de ${BE.fmtAnio(Math.floor(t))}`)} en nuestro calendario, que aquí solo orienta: el gregoriano es de 1582.</span></li>`;
+    const which = h.mes.orden <= 12 ? (esChino() ? BE.t('el {n} mes del año hebreo', { n: h.mes.orden }) : `el ${ORDINAL[h.mes.orden - 1]} mes del año hebreo`) : BE.t('el mes que se añadía algunos años después de adar');
+    const eq = typeof h.mes.equivale === 'string' && h.mes.equivale ? ` ${BE.t('Cae más o menos en {equivale} de nuestro calendario.', { equivale: esc(h.mes.equivale) })}` : '';
+    const what = span < 0.35 ? BE.t('Día {dia} de {nombre}, {which}.', { dia: h.dia, nombre: esc(name), which }) : BE.t('{nombre} es {which}.', { nombre: esc(h.nombre), which });
+    const sunset = span < 0.35 ? ` ${BE.t('El día hebreo empezaba al ponerse el sol.')}` : ` ${BE.t('Cada mes empezaba con la luna nueva.')}`;
+    const hebrew = `<li><span class="date-picker__term">${esc(name)}</span><span>${what}${eq}${sunset}${h.anacronico ? ` ${BE.t(ANACHRONIC)}` : ''}</span></li>`;
+    const n = ourDate(t), month = esChino() ? `${n.m + 1}月` : LONG_MONTHS[n.m];
+    const our = `<li><span class="date-picker__term">${esc(month)}</span><span>${BE.t('Cae en {fecha} en nuestro calendario, que aquí solo orienta: el gregoriano es de 1582.', { fecha: esc(span < 0.35 ? diaNuestro(n.day, n.m, Math.floor(t)) : mesNuestro(n.m, Math.floor(t))) })}</span></li>`;
     // With «Meses: Nuestros» the date at the top is ours, so ours comes first.
     lines.push(...(ours ? [our, hebrew] : [hebrew, our]));
   } else if (months().length) {
-    lines.push('<li><span class="date-picker__term">mes</span><span>Con la escala «Meses» o más cerca, la fecha dice también el mes y el día del calendario hebreo.</span></li>');
+    lines.push(`<li><span class="date-picker__term">${BE.t('mes')}</span><span>${BE.t('Con la escala «Meses» o más cerca, la fecha dice también el mes y el día del calendario hebreo.')}</span></li>`);
   }
   lines.push(Math.floor(t) > 0
-    ? '<li><span class="date-picker__term">e.c.</span><span>Quiere decir «era común».</span></li>'
-    : '<li><span class="date-picker__term">a.e.c.</span><span>Quiere decir «antes de la era común».</span></li>');
-  const about = document.getElementById('fechas-boton') ? '<button type="button" class="date-picker__link" data-dp="about">Sobre las fechas</button>' : '';
+    ? `<li><span class="date-picker__term">${BE.t('e.c.')}</span><span>${BE.t('Quiere decir «era común».')}</span></li>`
+    : `<li><span class="date-picker__term">${BE.t('a.e.c.')}</span><span>${BE.t('Quiere decir «antes de la era común».')}</span></li>`);
+  const about = document.getElementById('fechas-boton') ? `<button type="button" class="date-picker__link" data-dp="about">${BE.t('Sobre las fechas')}</button>` : '';
   return `<section class="date-picker__part" aria-labelledby="date-picker-this">
-    <h3 class="date-picker__heading" id="date-picker-this" tabindex="-1">Esta fecha</h3>
+    <h3 class="date-picker__heading" id="date-picker-this" tabindex="-1">${BE.t('Esta fecha')}</h3>
     <p class="date-picker__date">${longDate(t)}</p>
     <ul class="date-picker__meaning">${lines.join('')}</ul>
-    <p class="date-picker__links">${about}<a class="date-picker__link" href="calendario.html" data-calendario="1">Cómo eran los meses hebreos</a></p>
+    <p class="date-picker__links">${about}<a class="date-picker__link" href="calendario.html" data-calendario="1">${BE.t('Cómo eran los meses hebreos')}</a></p>
   </section>`;
 }
 const item = (key, t, title, date) => `<li><button type="button" class="date-picker__moment" data-dp-go="${t}" data-dp-key="${esc(key)}"><span class="date-picker__moment-title">${esc(title)}</span><span class="date-picker__moment-date">${esc(date)}</span></button></li>`;
@@ -208,10 +218,10 @@ function partMoments() {
   const list = (xs) => xs.map((x) => item(`evento:${x.e.id}`, x.m, x.e.titulo, eventDate(x.e))).join('');
   const now = after.length && Math.abs(after[0].m - t) <= EPS;   // an event at the cursor's own moment
   // Each list of buttons is one stop of the Tab key; the arrow keys move inside it (data-dp-roving).
-  const near = before.length || after.length ? `<h4 class="date-picker__subheading">Cerca de esta fecha</h4>
+  const near = before.length || after.length ? `<h4 class="date-picker__subheading">${BE.t('Cerca de esta fecha')}</h4>
     <div class="date-picker__near" data-dp-roving>
-    ${before.length ? `<p class="date-picker__side" id="date-picker-before">Antes</p><ul class="date-picker__moments date-picker__moments--near" aria-labelledby="date-picker-before">${list(before)}</ul>` : ''}
-    ${after.length ? `<p class="date-picker__side" id="date-picker-after">${now ? 'Ahora y después' : 'Después'}</p><ul class="date-picker__moments date-picker__moments--near" aria-labelledby="date-picker-after">${list(after)}</ul>` : ''}
+    ${before.length ? `<p class="date-picker__side" id="date-picker-before">${BE.t('Antes')}</p><ul class="date-picker__moments date-picker__moments--near" aria-labelledby="date-picker-before">${list(before)}</ul>` : ''}
+    ${after.length ? `<p class="date-picker__side" id="date-picker-after">${now ? BE.t('Ahora y después') : BE.t('Después')}</p><ul class="date-picker__moments date-picker__moments--near" aria-labelledby="date-picker-after">${list(after)}</ul>` : ''}
     </div>` : '';
   const { groups } = milestones();
   const ages = groups.map((g, i) => `<div class="date-picker__age">
@@ -219,29 +229,30 @@ function partMoments() {
       <ul class="date-picker__moments date-picker__moments--milestones"${g.age ? ` aria-labelledby="date-picker-age-${i}"` : ''}>${g.items.map((x) => item(x.key, x.t, x.title, x.date)).join('')}</ul>
     </div>`).join('');
   return `<section class="date-picker__part" aria-labelledby="date-picker-moments">
-    <h3 class="date-picker__heading" id="date-picker-moments" tabindex="-1">Ir a un momento</h3>
+    <h3 class="date-picker__heading" id="date-picker-moments" tabindex="-1">${BE.t('Ir a un momento')}</h3>
     ${near}
-    ${ages ? `<h4 class="date-picker__subheading">Momentos clave, por épocas</h4><div class="date-picker__ages" data-dp-roving>${ages}</div>` : ''}
+    ${ages ? `<h4 class="date-picker__subheading">${BE.t('Momentos clave, por épocas')}</h4><div class="date-picker__ages" data-dp-roving>${ages}</div>` : ''}
   </section>`;
 }
 const radio = (on, attrs, body, extra = '') => `<button type="button" role="radio" aria-checked="${on}" tabindex="${on ? 0 : -1}" class="date-picker__option${extra}" ${attrs}>${body}</button>`;
 /** «El día 1 de sebat cae en 23 e.c.», «Los días 1 y 2…», «Los días del 24 al 29…». */
 function daysElsewhere(from, to, name, y) {
   const [lo, hi] = yearRange(), one = from === to, out = y < lo || y > hi;
-  const where = out ? `${one ? 'queda' : 'quedan'} fuera de las fechas del atlas` : `${one ? 'cae' : 'caen'} en ${BE.fmtAnio(y)}`;
-  if (one) return `El día ${from} de ${name} ${where}.`;
-  return `Los días ${to === from + 1 ? `${from} y ${to}` : `del ${from} al ${to}`} de ${name} ${where}.`;
+  const donde = out ? BE.t(one ? 'queda fuera de las fechas del atlas' : 'quedan fuera de las fechas del atlas') : BE.t(one ? 'cae en {anio}' : 'caen en {anio}', { anio: BE.fmtAnio(y) });
+  if (one) return BE.t('El día {dia} de {nombre} {donde}.', { dia: from, nombre: name, donde });
+  const dias = to === from + 1 ? BE.t('{a} y {b}', { a: from, b: to }) : BE.t('del {a} al {b}', { a: from, b: to });
+  return BE.t('Los días {dias} de {nombre} {donde}.', { dias, nombre: name, donde });
 }
 function partChoose() {
   const s = state, [lo, hi] = yearRange();
   const bce = s.year <= 0;
-  const era = `<div class="date-picker__era" role="radiogroup" aria-label="Era">
-      ${radio(bce, 'data-dp-era="bce" data-dp-key="era:bce" title="Antes de la era común"', 'a.e.c.')}
-      ${radio(!bce, `data-dp-era="ce" data-dp-key="era:ce" title="Era común"${hi < 1 ? ' disabled' : ''}`, 'e.c.')}
+  const era = `<div class="date-picker__era" role="radiogroup" aria-label="${esc(BE.t('Era'))}">
+      ${radio(bce, `data-dp-era="bce" data-dp-key="era:bce" title="${esc(BE.t('Antes de la era común'))}"`, BE.t('a.e.c.'))}
+      ${radio(!bce, `data-dp-era="ce" data-dp-key="era:ce" title="${esc(BE.t('Era común'))}"${hi < 1 ? ' disabled' : ''}`, BE.t('e.c.'))}
     </div>`;
   const step = (d) => {
     const n = Math.abs(d), to = clamp(s.year + d, lo, hi);
-    return `<button type="button" class="date-picker__step" data-dp-step="${d}" data-dp-key="step:${d}" aria-label="${n} ${n === 1 ? 'año' : 'años'} ${d < 0 ? 'antes' : 'después'}"${to === s.year ? ' disabled' : ''}>${d < 0 ? '−' : '+'}${n}</button>`;
+    return `<button type="button" class="date-picker__step" data-dp-step="${d}" data-dp-key="step:${d}" aria-label="${esc(BE.t('{n} {unidad} {direccion}', { n, unidad: BE.t(n === 1 ? 'año' : 'años'), direccion: BE.t(d < 0 ? 'antes' : 'después') }))}"${to === s.year ? ' disabled' : ''}>${d < 0 ? '−' : '+'}${n}</button>`;
   };
   const byMonth = months().length ? monthsIn(s.year) : new Map();
   const ms = months().filter((m) => byMonth.has(m.id)).map((m) => {
@@ -255,10 +266,10 @@ function partChoose() {
   if (chosen && s.day != null && !chosen.runs[s.run].days.some((x) => x.day === s.day)) s.day = null;
   const monthCells = ms.map((x) => radio(x.m.id === s.month, `data-dp-month="${esc(x.m.id)}" data-dp-key="month:${esc(x.m.id)}"`,
     `<span class="date-picker__option-name${x.anachronic ? ' date-picker__option-name--anachronic' : ''}">${esc(x.name)}</span><span class="date-picker__option-sub">${esc(typeof x.m.equivale === 'string' ? x.m.equivale : '')}</span>`));
-  const monthGrid = ms.length ? `<p class="date-picker__side" id="date-picker-month-label">Mes del calendario hebreo <span class="date-picker__hint">(opcional)</span></p>
+  const monthGrid = ms.length ? `<p class="date-picker__side" id="date-picker-month-label">${BE.t('Mes del calendario hebreo')} <span class="date-picker__hint">${BE.t('(opcional)')}</span></p>
     <div class="date-picker__grid date-picker__grid--months" role="radiogroup" aria-labelledby="date-picker-month-label">
-      ${radio(!s.month, 'data-dp-month="" data-dp-key="month:"', 'Todo el año', ' date-picker__option--whole')}${monthCells.join('')}
-    </div>${ms.some((x) => x.anachronic) ? '<p class="date-picker__note">En cursiva, los nombres de después del exilio: la Biblia de esa época no los usa.</p>' : ''}` : '';
+      ${radio(!s.month, 'data-dp-month="" data-dp-key="month:"', BE.t('Todo el año'), ' date-picker__option--whole')}${monthCells.join('')}
+    </div>${ms.some((x) => x.anachronic) ? `<p class="date-picker__note">${BE.t('En cursiva, los nombres de después del exilio: la Biblia de esa época no los usa.')}</p>` : ''}` : '';
   let dayGrid = '';
   if (chosen) {
     const name = chosen.name.toLowerCase();
@@ -268,29 +279,29 @@ function partChoose() {
       const first = r.days[0].day, last = r.days.at(-1).day;
       if (first > 1) notes.push(daysElsewhere(1, first - 1, name, s.year - 1));
       if (last < r.length) notes.push(daysElsewhere(last + 1, r.length, name, s.year + 1));
-      const label = two ? `<p class="date-picker__run" id="date-picker-run-${i}">En ${LONG_MONTHS[ourDate(r.days[0].t).m]}</p>` : '';
+      const label = two ? `<p class="date-picker__run" id="date-picker-run-${i}">${esChino() ? `在${ourDate(r.days[0].t).m + 1}月` : `En ${LONG_MONTHS[ourDate(r.days[0].t).m]}`}</p>` : '';
       const cells = r.days.map((x) => radio(s.run === i && s.day === x.day, `data-dp-day="${x.day}" data-dp-run="${i}" data-dp-key="day:${i}:${x.day}"`, String(x.day)));
       return `${label}<div class="date-picker__grid date-picker__grid--days"${two ? ` role="group" aria-labelledby="date-picker-run-${i}"` : ''}>${cells.join('')}</div>`;
     });
-    dayGrid = `<p class="date-picker__side" id="date-picker-day-label">Día de ${esc(name)} <span class="date-picker__hint">(opcional)</span></p>
+    dayGrid = `<p class="date-picker__side" id="date-picker-day-label">${BE.t('Día de {nombre}', { nombre: esc(name) })} <span class="date-picker__hint">${BE.t('(opcional)')}</span></p>
       <div class="date-picker__days" role="radiogroup" aria-labelledby="date-picker-day-label">
-        ${radio(s.day == null, 'data-dp-day="" data-dp-key="day:"', 'Todo el mes', ' date-picker__option--whole')}${runs.join('')}
+        ${radio(s.day == null, 'data-dp-day="" data-dp-key="day:"', BE.t('Todo el mes'), ' date-picker__option--whole')}${runs.join('')}
       </div>${notes.length ? `<p class="date-picker__note">${esc(notes.join(' '))}</p>` : ''}`;
   }
-  const limit = s.carry ? `<p class="date-picker__note">Las fechas del atlas van de ${esc(BE.fmtAnio(lo))} a ${esc(BE.fmtAnio(hi))}.</p>` : '';
-  return `<h3 class="date-picker__heading" id="date-picker-choose" tabindex="-1">Elegir una fecha</h3>
+  const limit = s.carry ? `<p class="date-picker__note">${BE.t('Las fechas del atlas van de {lo} a {hi}.', { lo: BE.fmtAnio(lo), hi: BE.fmtAnio(hi) })}</p>` : '';
+  return `<h3 class="date-picker__heading" id="date-picker-choose" tabindex="-1">${BE.t('Elegir una fecha')}</h3>
     <div class="date-picker__year">
       ${era}
       <p class="date-picker__year-value" id="date-picker-year">${esc(BE.fmtAnio(s.year))}</p>
     </div>${limit}
-    <div class="date-picker__steps" role="toolbar" aria-label="Cambiar el año" data-dp-roving>
+    <div class="date-picker__steps" role="toolbar" aria-label="${esc(BE.t('Cambiar el año'))}" data-dp-roving>
       <span class="date-picker__steps-side">${STEPS.map((n) => step(-n)).join('')}</span>
       <span class="date-picker__steps-side">${[...STEPS].reverse().map((n) => step(n)).join('')}</span>
     </div>
     ${monthGrid}${dayGrid}
     <div class="date-picker__go">
-      <p class="date-picker__choice" id="date-picker-choice">Elegido: <strong>${esc(choiceText(s))}</strong></p>
-      <button type="button" class="be-btn be-btn--primary date-picker__go-button" data-dp="go" data-dp-key="go" aria-describedby="date-picker-choice">Ir</button>
+      <p class="date-picker__choice" id="date-picker-choice">${BE.t('Elegido:')} <strong>${esc(choiceText(s))}</strong></p>
+      <button type="button" class="be-btn be-btn--primary date-picker__go-button" data-dp="go" data-dp-key="go" aria-describedby="date-picker-choice">${BE.t('Ir')}</button>
     </div>`;
 }
 /** One Tab stop per list of buttons: the one that had the focus last, or the first. */
@@ -308,7 +319,7 @@ function renderChoose(focusKey) {
   if (focusKey) (part.querySelector(`[data-dp-key="${CSS.escape(focusKey)}"]:not([disabled])`) || part.querySelector('[data-dp-key="go"]'))?.focus();
   // A screen reader hears the new choice from a live region that stays in the page (the part itself is drawn again).
   const status = dialog.querySelector('#date-picker-status');
-  if (status && focusKey) status.textContent = `Elegido: ${choiceText(state)}`;
+  if (status && focusKey) status.textContent = `${BE.t('Elegido:')} ${choiceText(state)}`;
 }
 
 // ---------------------------------------------------------------------------
@@ -361,10 +372,10 @@ function open() {
   dialog.innerHTML = `<div class="date-picker__inner">
     <div class="date-picker__top">
       <div class="date-picker__top-row">
-        <h2 class="date-picker__title" id="date-picker-title" tabindex="-1">La fecha del cursor</h2>
-        <button type="button" class="date-picker__close" data-dp="close" aria-label="Cerrar">×</button>
+        <h2 class="date-picker__title" id="date-picker-title" tabindex="-1">${BE.t('La fecha del cursor')}</h2>
+        <button type="button" class="date-picker__close" data-dp="close" aria-label="${esc(BE.t('Cerrar'))}">×</button>
       </div>
-      <nav class="date-picker__nav" aria-label="Partes del panel">${PARTS.map(([id, label]) => `<button type="button" class="date-picker__jump" data-dp-jump="${id}">${label}</button>`).join('')}</nav>
+      <nav class="date-picker__nav" aria-label="${esc(BE.t('Partes del panel'))}">${PARTS.map(([id, label]) => `<button type="button" class="date-picker__jump" data-dp-jump="${id}">${BE.t(label)}</button>`).join('')}</nav>
     </div>
     ${partThisDate()}
     ${partMoments()}

@@ -40,13 +40,28 @@ links:
 - title: 2 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/14/
   type: bible
+  zh:
+    title: '列王纪下 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/14/'
 - title: 'Perspicacia: «Amasías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amas%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚玛谢”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E8%B0%A2/'
 history:
 - date: '2026-10-13'
   change: El resumen ponía la conspiración quince años después de la muerte de Jehoás de Israel; 2Cr 25:27 la hace empezar
     cuando Amasías se apartó de Jehová.
   source: 2-cronicas-25
+  zh:
+    change: '概述原来把密谋放在以色列王约阿施死后十五年；代下25:27说密谋从亚玛谢离弃耶和华时就开始了。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '密谋者在拉吉杀死亚玛谢'
+  summary: '亚玛谢比以色列王约阿施多活了十五年。自从他离弃耶和华，耶路撒冷就有人密谋反对他；他逃到拉吉，在那里被杀。人们用马把他运回来，葬在大卫城。'
+  reason: '王下14:17-20；《洞悉圣经》“亚玛谢”第2条。研究3和附录A6-A的表格把他继承人乌西雅开始作王定在公元前829年；《洞悉圣经》“拉吉”说是约公元前830年。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: iyim-de-juda
 name: Iyim
 names:
 - name: Iyim
+  zh:
+    name: '以音'
 type: city
 lat: 31.36475
 lon: 34.92061
@@ -20,5 +22,14 @@ links:
 - title: 'Perspicacia: «Iyim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Iyim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以音”'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '以音'
+  summary: '犹大南部的一座城，名字的意思是“成堆的废墟”。不知道它在哪里。不是民33:45的那个以耶。'
+  reason: '《洞悉圣经》“以音”第2条；书15:29。OpenBible：只有一个点。'
+  coord_note: '代尔·加维，OpenBible 的首选认定；《洞悉圣经》没有给它定位。'
+  checked_on: '2026-11-25'
+  status: pending

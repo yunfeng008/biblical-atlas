@@ -3,6 +3,8 @@ id: alejandro-hijo-de-simon
 name: Alejandro
 names:
 - name: Alejandro
+  zh:
+    name: '亚历山大'
 perspicacia: 1200000192#2
 disambiguation: El hijo de Simón de Cirene; no es Alejandro Magno ni ninguno de los Alejandros de Hechos y de las cartas a
   Timoteo.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Alejandro»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Alejandro/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚历山大”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7/'
 - title: Marcos 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/marcos/15/
   type: bible
+  zh:
+    title: '马可福音 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%8F%AF%E7%A6%8F%E9%9F%B3/15/'
 relations:
 - type: kin
   person: simon-de-cirene
@@ -30,6 +38,8 @@ relations:
   reason: Mr 15:21 presenta a Simón de Cirene como padre de Alejandro y de Rufo.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '可15:21介绍古利奈人西门是亚历山大和鲁孚的父亲。'
 - type: kin
   person: rufo-hijo-de-simon
   word: brother
@@ -41,6 +51,8 @@ relations:
   reason: Mr 15:21 da a los dos el mismo padre; Perspicacia «Alejandro», núm. 2, y «Rufo», núm. 1, los llaman hermanos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '可15:21说两人是同一个父亲；《洞悉圣经》“亚历山大”第2条和“鲁孚”第1条称他们为兄弟。'
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -48,3 +60,10 @@ distinct_from:
 - alejandro-de-efeso
 - alejandro-expulsado
 - alejandro-calderero
+zh:
+  name: '亚历山大'
+  disambiguation: '古利奈人西门的儿子；他不是亚历山大大帝，也不是使徒行传和提摩太书信中的任何一个亚历山大。'
+  summary: '鲁孚的兄弟，他的父亲是古利奈人西门。只有马可提到他，目的是介绍他的父亲，就是那个被迫替耶稣背十字架的人。'
+  reason: '《洞悉圣经》“亚历山大”第2条；可15:21及学习注释，注释指出没有别的福音书提到这一点。'
+  checked_on: '2026-11-25'
+  status: pending

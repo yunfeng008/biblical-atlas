@@ -3,6 +3,8 @@ id: jael
 name: Jael
 names:
 - name: Jael
+  zh:
+    name: 雅亿
 perspicacia: '1200002286'
 summary: Esposa de Héber el quenita. Acogió en su tienda a Sísara, que huía de Barac, lo tapó y le dio leche; cuando se durmió
   le hundió una estaca de tienda en las sienes y luego se lo mostró a Barac.
@@ -15,12 +17,21 @@ links:
 - title: 'Perspicacia: «Jael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅亿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E4%BA%BF/
 - title: Jueces 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/4/
   type: bible
+  zh:
+    title: 士师记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/4/
 - title: Jueces 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/5/
   type: bible
+  zh:
+    title: 士师记 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/5/
 relations:
 - type: lived_in
   place: zaananim
@@ -33,5 +44,14 @@ relations:
     Zaananim.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“雅亿”：她和希百住在基低斯附近的帐篷里；士4:11说那地方在撒拿音大橡树旁边。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 雅亿
+  reason: 《洞悉圣经》“雅亿”；士4:17-22。
+  summary: 基尼人希百的妻子。她在帐篷里接待了逃避巴拉的西西拉，给他盖上被子，给他奶喝；他睡着后，她把帐篷橛子钉进他的太阳穴，然后把他指给巴拉看。
+  checked_on: '2026-11-27'
+  status: pending

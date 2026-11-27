@@ -3,6 +3,8 @@ id: ahimaaz-hijo-de-sadoc
 name: Ahimáaz
 names:
 - name: Ahimáaz
+  zh:
+    name: 亚希玛斯
 perspicacia: 1200000156#2
 disambiguation: Ahimáaz hijo del sacerdote Sadoc; no Ahimáaz el padre de Ahinoam, la esposa de Saúl.
 distinct_from:
@@ -21,15 +23,27 @@ links:
 - title: 'Perspicacia: «Ahimáaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahim%C3%A1az/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希玛斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E7%8E%9B%E6%96%AF/
 - title: 2 Samuel 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/15/
   type: bible
+  zh:
+    title: 撒母耳记下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/15/
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记下 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/17/
 - title: 2 Samuel 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/18/
   type: bible
+  zh:
+    title: 撒母耳记下 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/18/
 relations:
 - type: kin
   person: sadoc-hijo-de-ahitub
@@ -43,5 +57,15 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下15:27对撒督说“你的儿子亚希玛斯”，15:36称他为撒督的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 祭司撒督的儿子亚希玛斯；不是扫罗妻子亚希暖的父亲亚希玛斯。
+  name: 亚希玛斯
+  reason: 《洞悉圣经》“亚希玛斯”第2条；撒下15:27、36。
+  summary: 祭司撒督的儿子。押沙龙反叛期间，他和亚比亚他的儿子约拿单作联络人，把耶路撒冷的消息带给大卫。
+  checked_on: '2026-11-27'
+  status: pending

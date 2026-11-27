@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 14 de nisán de 1513 a.e.c.
+  zh:
+    text: '公元前1513年尼散月14日'
   detail:
     month: nisan
     day: 14
@@ -37,5 +39,15 @@ links:
 - title: Éxodo 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/12/
   type: bible
+  zh:
+    title: '出埃及记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/12/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '以色列在埃及庆祝第一个逾越节'
+  summary: '摩西向长老们说明怎样宰杀羊羔，把血涂在门上。那天晚上，每家在家里吃逾越节的筵席，不出门；全民都照吩咐做了。'
+  reason: '《洞悉圣经》“逾越节”第一段：第一个逾越节在公元前1513年亚笔月14日庆祝，那时是满月。研究3给出同一年。'
+  checked_on: '2026-11-25'
+  status: pending

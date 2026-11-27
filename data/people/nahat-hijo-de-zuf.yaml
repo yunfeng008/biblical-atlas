@@ -3,6 +3,8 @@ id: nahat-hijo-de-zuf
 name: Náhat
 names:
 - name: Náhat
+  zh:
+    name: 拿哈
 perspicacia: 1200003168#2
 disambiguation: Náhat hijo de Zofái (1Cr 6:26), probablemente Tohu; no Náhat el edomita, nieto de Esaú (Perspicacia «Náhat»,
   núm. 1).
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Náhat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%A1hat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%93%88/
 relations:
 - type: same_as
   person: tohu
@@ -30,6 +35,8 @@ relations:
   reason: 'Perspicacia «Náhat», núm. 2: parece que Tohu y Tóah son otros nombres suyos (1Cr 6:26, 34).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“拿哈”第2条：托户和多亚似乎是他的别名（代上6:26、34）。
 - type: same_as
   person: toah
   certainty: probable
@@ -41,6 +48,8 @@ relations:
   reason: 'Perspicacia «Tóah»: probablemente es el que 1Cr 6:26 llama Náhat.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“多亚”：很可能就是代上6:26所说的拿哈。
 - type: kin
   person: zuf
   word: father
@@ -50,5 +59,15 @@ relations:
   reason: '1Cr 6:26: «su hijo Náhat», tras Zofái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:26：“他的儿子拿哈”，在琐菲之后。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 琐菲的儿子拿哈（代上6:26），很可能是托户；不是以东人拿哈、以扫的孙子（《洞悉圣经》“拿哈”第1条）。
+  name: 拿哈
+  reason: 《洞悉圣经》“拿哈”第2条；代上6:26。
+  summary: 哥辖的利未人，是琐菲的儿子、撒母耳的祖先。《洞悉圣经》认为他就是托户和多亚。
+  checked_on: '2026-11-27'
+  status: pending

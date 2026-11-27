@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 61-64 e.c. (tiempo narrativo: tras salir libre de Roma y antes de escribir 1 Timoteo)'
+  zh:
+    text: '约公元61–64年（叙事时间：离开罗马获释之后、写提摩太前书之前）'
 narrative_order:
   series: hechos
   order: 2845
@@ -34,11 +36,25 @@ links:
 - title: 1 Timoteo 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-timoteo/1/
   type: bible
+  zh:
+    title: '提摩太前书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%89%8D%E4%B9%A6/1/'
 - title: 'Perspicacia: «Timoteo, Cartas a»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Timoteo-Cartas-a/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提摩太前书、后书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E6%91%A9%E5%A4%AA%E5%89%8D%E4%B9%A6%E5%90%8E%E4%B9%A6/'
 search: Pablo Timoteo Éfeso Macedonia
 note: 'Orden 2845 de la serie hechos: antes de pablo-escribe-1-timoteo (2850), porque la carta recuerda la despedida, y después
   de las cartas del primer encierro (hasta 2840).'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  title: '保罗把提摩太留在以弗所'
+  summary: '获释后，保罗与提摩太一起在以弗所。动身前往马其顿之前，他请提摩太留在那里，吩咐一些人不要再教导不同的道理。'
+  reason: '《洞悉圣经》“提摩太书信”：使徒行传没有记载这事，所以发生在约61年获释之后、写信之前，即约61-64年。《洞悉圣经》“提摩太”说提摩太在保罗的带领下留在以弗所。'
+  search: '保罗 提摩太 以弗所 马其顿'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '使徒行传系列第2845号：在《保罗写提摩太前书》（2850）之前，因为那封信提到了这次告别；在第一次坐监期间的书信（到2840）之后。'

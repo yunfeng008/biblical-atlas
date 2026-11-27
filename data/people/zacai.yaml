@@ -3,6 +3,8 @@ id: zacai
 name: Zacái
 names:
 - name: Zacái
+  zh:
+    name: 撒该
 perspicacia: '1200004649'
 summary: Fundador de una familia de Israel; 760 descendientes suyos regresaron del destierro en 537 a.e.c.
 reason: Perspicacia «Zacai»; Esd 2:9.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Zacai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“萨凯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%90%A8%E5%87%AF/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 撒该
+  reason: 《洞悉圣经》“撒该”；拉2:9。
+  summary: 一个以色列家族的创始人；公元前537年，他的七百六十个后代从被掳之地回来。
+  checked_on: '2026-11-27'
+  status: pending

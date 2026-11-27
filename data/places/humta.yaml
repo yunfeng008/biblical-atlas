@@ -3,6 +3,8 @@ id: humta
 name: Humtá
 names:
 - name: Humtá
+  zh:
+    name: '宏特'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,9 @@ candidates:
   reason: El texto la nombra con Hebrón en la montaña de Judá; OpenBible da este radio alrededor de Hebrón.
   coord_source: openbible:a5a846f
   coord_url: https://www.openbible.info/geo/ancient/a5a846f/humtah
+  zh:
+    name: '在希伯仑不到14公里处'
+    reason: '经文把它和希伯仑一起列在犹大山区；OpenBible 以希伯仑为中心给出这个半径。'
 summary: Ciudad de la montaña de Judá cuyo nombre significa «lugar de la lagartija». Hoy no se sabe dónde estaba.
 reason: Perspicacia «Humtá»; Jos 15:54. OpenBible solo la pone a menos de 14 km de Hebrón.
 sources:
@@ -34,5 +39,14 @@ links:
 - title: 'Perspicacia: «Humtá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Humt%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“宏特”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%8F%E7%89%B9/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '宏特'
+  summary: '犹大山区的一座城，名字的意思是“蜥蜴之地”。今天不知道它在哪里。'
+  reason: '《洞悉圣经》“宏特”；书15:54。OpenBible 只把它放在希伯仑不到14公里处。'
+  checked_on: '2026-11-25'
+  status: pending

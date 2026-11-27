@@ -3,6 +3,8 @@ id: vaheb
 name: Vaheb
 names:
 - name: Vaheb
+  zh:
+    name: '瓦希博'
 type: region
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   coord_source: openbible:adec54b
   coord_url: https://www.openbible.info/geo/ancient/adec54b/waheb
   note: Centro en el punto que OpenBible da a Sufá; el radio es el suyo.
+  zh:
+    name: '在苏法附近'
+    reason: '《洞悉圣经》把它放在亚嫩河边、在苏法。OpenBible 只说它在苏法不到50公里的地方。'
+    note: '中心在 OpenBible 给苏法的点；半径是它的。'
 summary: Lugar cercano al Arnón, en Sufá, que nombra la cita del Libro de las Guerras de Jehová. No se sabe dónde estaba.
 reason: Perspicacia «Vaheb»; Nú 21:14.
 sources:
@@ -36,8 +42,20 @@ links:
 - title: 'Perspicacia: «Vaheb»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Vaheb/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“瓦希伯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%93%A6%E5%B8%8C%E4%BC%AF/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '瓦希博'
+  summary: '靠近亚嫩河、在苏法的地方，《耶和华战记》引用的话提到它。不知道它在哪里。'
+  reason: '《洞悉圣经》“瓦希伯”；民21:14。'
+  checked_on: '2026-11-25'
+  status: pending

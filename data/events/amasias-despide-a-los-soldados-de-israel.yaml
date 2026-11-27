@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 858 y c. 844 a.e.c. (tiempo narrativo: reinando Amasías, antes de su campaña contra Edom)'
+  zh:
+    text: '公元前858至约公元前844年间（叙事时间：亚玛谢在位期间，出征以东之前）'
 narrative_order:
   series: 2-cronicas
   order: 25005
@@ -34,8 +36,21 @@ links:
 - title: 2 Crónicas 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/25/
   type: bible
+  zh:
+    title: '历代志下 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/25/'
 - title: 'Perspicacia: «Amasías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amas%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚玛谢”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E8%B0%A2/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '亚玛谢雇了以色列的兵，又打发他们回去'
+  summary: '亚玛谢数点犹大和便雅悯的三十万人，又花一百他连得银子雇了以色列的十万兵。一位神人警告他，耶和华不与以色列同在，王就打发他们回家。'
+  reason: '代下25:5-10；《洞悉圣经》“亚玛谢”第2条。在公元前858年他开始作王（附录A6-A）到与以色列王约阿施交战之间，约阿施死于约公元前844年。经文没有说他在哪里集合军队。'
+  checked_on: '2026-11-25'
+  status: pending

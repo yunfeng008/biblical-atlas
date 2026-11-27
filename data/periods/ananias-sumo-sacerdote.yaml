@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 48-58 e.c.
+  zh:
+    text: '约公元48–58年'
 places:
 - jerusalen
 summary: Ananías, hijo de Nebedeo, fue sumo sacerdote de Jerusalén de c. 48 a c. 58. Presidió el juicio de Pablo
@@ -22,3 +24,10 @@ sources:
 search: Ananías sumo sacerdote
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '亚拿尼亚，大祭司'
+  summary: '尼比达的儿子亚拿尼亚约在48年到58年间担任耶路撒冷的大祭司。他主持了公会对保罗的审讯。'
+  reason: '《洞悉圣经》“亚拿尼亚”第3条给出任职年份；徒23:2和24:1。'
+  search: '亚拿尼亚 大祭司'
+  checked_on: '2026-11-25'
+  status: pending

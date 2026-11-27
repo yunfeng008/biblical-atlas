@@ -2,6 +2,9 @@
 id: pascua-de-515
 title: Los repatriados celebran la Pascua en el templo reconstruido
 date:
+  zh:
+    text: '约公元前515年（叙事时间：圣殿完工后的正月）'
+    note: '界限：圣殿于公元前515年亚达月三日完工，那是当年的最后一个月（拉6:15；《洞悉圣经》「圣殿」）；逾越节在下一个月的十四日（拉6:19）。'
   from: -514
   to: -514
   precision: year
@@ -31,5 +34,15 @@ links:
 - title: 'Perspicacia: «Pascua»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pascua/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“逾越节”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%80%BE%E8%B6%8A%E8%8A%82/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '归回的人在重建的圣殿里守逾越节'
+  summary: '祭司和利未人洁净以后，那些从被掳之地归回的人，连同那些已经离弃列国污秽的人，一同守逾越节，又守了七天除酵节，因王的支持而欢喜。'
+  reason: '斯6:19给出正月十四日。《洞悉圣经》「圣殿」条目把它放在公元前515年圣殿完工之后，「逾越节」条目把它列在记载下来的逾越节之中。经文没有提到任何人的名字。'
+  checked_on: '2026-11-25'
+  status: pending

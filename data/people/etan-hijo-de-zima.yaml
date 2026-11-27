@@ -3,6 +3,8 @@ id: etan-hijo-de-zima
 name: Etán
 names:
 - name: Etán
+  zh:
+    name: 以坦
 perspicacia: 1200001434#2
 disambiguation: Etán hijo de Zimá (1Cr 6:42); no es ninguno de los otros Etán que numera Perspicacia «Etán».
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Etán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Et%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以探”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%8E%A2/
 relations:
 - type: kin
   person: zima-hijo-de-simei
@@ -27,5 +32,15 @@ relations:
   reason: '1Cr 6:42: Etán, «hijo de Zimá».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:42：以坦是“西玛的儿子”。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 西玛的儿子以坦（代上6:42）；不是《洞悉圣经》“以坦”条下编号的其他以坦。
+  name: 以坦
+  reason: 《洞悉圣经》“以坦”第2条；代上6:42。
+  summary: 革顺家族的利未人，西玛的儿子、亚大雅的父亲，在亚萨的家谱中。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y 998 a.e.c. (tiempo narrativo: después de que David venciera a Zobá, y enemigo de Salomón toda su vida)'
+  zh:
+    text: '公元前1070年到998年之间（叙事时间：大卫击败琐巴之后，所罗门一生都与他为敌）'
 companions: []
 summary: Rezón, que había huido de Hadadézer, rey de Zobá, junta una banda de saqueadores tras la victoria de David. Se instalan
   en Damasco, donde reina y se opone a Israel mientras vive Salomón.
@@ -34,6 +36,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y 998 a.e.c. (tiempo narrativo: después de que David venciera a Zobá, y enemigo de Salomón toda su vida)'
+    zh:
+      text: '公元前1070年到998年之间（叙事时间：大卫击败琐巴之后，所罗门一生都与他为敌）'
   note: Deja a su señor Hadadézer.
   reason: 1Re 11:23 lo presenta huido del rey de Zobá. Fecha del suceso rezon-se-hace-rey-en-damasco.
   sources:
@@ -42,6 +46,9 @@ stops:
   - it-zoba
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他离开主人哈大底谢。'
+    reason: '王上11:23说他从琐巴王那里逃出来。“利逊在大马士革作王”事件的日期。'
 - order: 2
   place: damasco
   reference: 1Re 11:24, 25
@@ -53,6 +60,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y 998 a.e.c. (tiempo narrativo: después de que David venciera a Zobá, y enemigo de Salomón toda su vida)'
+    zh:
+      text: '公元前1070年到998年之间（叙事时间：大卫击败琐巴之后，所罗门一生都与他为敌）'
   note: Reina allí sobre Siria.
   reason: '1Re 11:24: se van a Damasco y reinan allí. Fecha del suceso rezon-se-hace-rey-en-damasco.'
   sources:
@@ -61,3 +70,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在那里统治亚兰。'
+    reason: '王上11:24：他们去大马士革，在那里作王。“利逊在大马士革作王”事件的日期。'
+zh:
+  name: '利逊去大马士革'
+  summary: '利逊从琐巴王哈大底谢那里逃出来，在大卫胜利之后聚集了一伙强盗。他们住在大马士革，在那里作王，所罗门活着的时候一直与以色列为敌。'
+  reason: '王上11:23-25：他从琐巴的主人那里逃出来，最后在大马士革作王。“利逊在大马士革作王”事件的日期。'
+  checked_on: '2026-11-27'
+  status: pending

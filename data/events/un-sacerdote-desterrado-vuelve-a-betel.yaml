@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 740 y 661 a.e.c. (tiempo narrativo: desde la caída de Samaria hasta Esar-Hadón, que tuvo por vasallo a Manasés)'
+  zh:
+    text: '公元前740–661年之间（叙事时间：从撒玛利亚陷落到以撒哈顿，他让玛拿西做附庸）'
 narrative_order:
   series: 2-reyes
   order: 17025
@@ -34,5 +36,15 @@ links:
 - title: 2 Reyes 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/17/
   type: bible
+  zh:
+    title: '列王纪下 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/17/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '耶和华差狮子来，一个被掳的祭司回到伯特利'
+  summary: '新来的人不敬拜耶和华，狮子咬死了一些人。亚述王派一个被掳的祭司回来，他住在伯特利，教导他们。'
+  reason: '和重新定居同一个范围（王下17:24）：从740年到以撒哈顿（拉4:2；《洞悉圣经》“以撒哈顿”），他的儿子还在向作王到661年的玛拿西收贡（附录A6-B）。按《洞悉圣经》“撒玛利亚人”的说法，那祭司是耶罗波安的祭司。'
+  checked_on: '2026-11-25'
+  status: pending

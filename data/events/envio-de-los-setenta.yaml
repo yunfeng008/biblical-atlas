@@ -11,6 +11,8 @@ date:
   text: Otoño de 32 e.c., después de la Fiesta de los Tabernáculos
   detail:
     season: autumn
+  zh:
+    text: '公元32年秋天，住棚节之后'
 places:
 - judea
 people:
@@ -33,3 +35,11 @@ narrative_order:
 search: Envía a 70 discípulos a predicar
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '差遣七十个门徒去传道'
+  summary: '耶稣差遣七十个门徒，两个两个地去他将要去的各城。他们高兴地回来，因为连鬼也听从他们。'
+  reason: '附录A7-E的表格给出了时间和地点。表格说“可能在犹太”。路10:1的学习注释把这些事放在节期之后，32年秋天。'
+  search: '差遣七十人传道'
+  checked_on: '2026-11-25'
+  status: pending

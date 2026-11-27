@@ -3,6 +3,8 @@ id: zafon
 name: Zafón
 names:
 - name: Zafón
+  zh:
+    name: '撒梵'
 type: city
 lat: 32.26769
 lon: 35.577241
@@ -22,15 +24,32 @@ links:
 - title: 'Perspicacia: «Zafón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zaf%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒梵”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E6%A2%B5/'
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: '约书亚记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/'
 history:
 - date: '2026-09-29'
   change: 'Se añade Jue 12:1: la TNM de estudio lee «en dirección a Zafón», con «hacia el norte» solo en la nota al pie.'
   source: jueces-12
+  zh:
+    change: '补充了士12:1：精读本新世界译本作“往撒梵去”，“往北去”只在脚注里。'
 - date: '2026-09-29'
   change: La razón cita también Jue 12:1.
   source: jueces-12
+  zh:
+    change: '理由也引用了士12:1。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '撒梵'
+  summary: '约旦河谷中迦得的一座城，是西宏王国剩下的一部分。有人把它放在疏割北西北约10公里。以法莲人向那里渡河，去和耶弗他交战。'
+  reason: '《洞悉圣经》“撒梵”；书13:27；士12:1，那里的注释承认“往北去”。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 在特尔赛义迪耶的点，是《洞悉圣经》收录的一些人的认定。'
+  checked_on: '2026-11-25'
+  status: pending

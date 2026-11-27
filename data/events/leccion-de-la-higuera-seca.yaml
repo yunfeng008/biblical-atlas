@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 11
+  zh:
+    text: '公元33年尼散月11日'
 places:
 - betania
 - jerusalen
@@ -38,3 +40,11 @@ narrative_order:
 search: La lección de la higuera seca
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '枯干的无花果树的教训'
+  summary: '早上，门徒看见无花果树从根上枯干了。耶稣教导他们信心和祷告的能力。'
+  reason: '附录A7-G的表格给出了日期和地点。《洞悉圣经》“伯大尼”（第4段）说他们第二天再经过时看见了它。'
+  search: '枯干的无花果树的教训'
+  checked_on: '2026-11-25'
+  status: pending

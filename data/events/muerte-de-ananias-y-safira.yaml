@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 34 e.c. (tiempo narrativo: después de Pentecostés y antes de la conversión de Saulo)'
+  zh:
+    text: '公元33至34年之间（叙事时间：五旬节之后、扫罗归信之前）'
 narrative_order:
   series: hechos
   order: 501
@@ -38,3 +40,12 @@ note: 'Las fuentes no dan año: el tramo sale del orden del relato entre dos suc
 search: Ananías y Safira
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚拿尼亚和撒非拉之死'
+  summary: '亚拿尼亚和撒非拉卖了一块田，假装把全部的钱都交出来。彼得靠圣灵识破了谎言，两人相隔约三小时先后倒地死了。'
+  reason: '《洞悉圣经》“亚拿尼亚”（第2段）、“撒非拉”（第2至4段）和“彼得”（第18段）。'
+  search: '亚拿尼亚和撒非拉之死'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '资料没有给出年份：这个时间段是按叙事顺序推定的，夹在研究3定过年份的两件事之间（33年五旬节和34年扫罗归信）。'

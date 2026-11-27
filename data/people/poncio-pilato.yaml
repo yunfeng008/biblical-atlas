@@ -3,7 +3,11 @@ id: poncio-pilato
 name: Poncio Pilato
 names:
 - name: Poncio Pilato
+  zh:
+    name: '本丢彼拉多'
 - name: Pilato
+  zh:
+    name: '彼拉多'
 date:
   from: 26
   to: 36
@@ -12,6 +16,8 @@ date:
   type: anchored
   chronology: tnm
   text: De 26 a c. 36 e.c.
+  zh:
+    text: '公元26年到约公元36年'
 not_claimed:
 - 'Cómo y cuándo murió Pilato: la historia no da datos fiables de su final.'
 summary: Gobernador romano de Judea desde 26 e.c., nombrado por Tiberio. Vio que Jesús era inocente, pero cedió
@@ -31,13 +37,28 @@ links:
 - title: 'Perspicacia: «Pilato»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pilato/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“彼拉多”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BD%BC%E6%8B%89%E5%A4%9A/'
 - title: Mateo 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/27/
   type: bible
+  zh:
+    title: '马太福音 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/27/'
 search: Poncio Pilato
 perspicacia: '1200003485'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '本丢彼拉多'
+  search: '本丢彼拉多'
+  summary: '公元26年起任犹大总督，由提比略任命。他看出耶稣无罪，却屈服于群众，下令把耶稣处死，钉在刑柱上。'
+  reason: '《洞悉圣经》“彼拉多”（第1和8–11段）和太27:2的注释，给出26年上任和约十年的任期。'
+  not_claimed:
+  - '彼拉多是怎么死的、什么时候死的：历史没有关于他结局的可靠资料。'
+  checked_on: '2026-11-25'
+  status: pending
 relations:
 - type: lived_in
   place: cesarea
@@ -48,3 +69,5 @@ relations:
   reason: La nota de Mt 27:27 dice que residía habitualmente en Cesarea y subía a Jerusalén en las fiestas.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太27:27的注释说他平常住在该撒利亚，节期上耶路撒冷。'

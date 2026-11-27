@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras la victoria de David sobre Edom)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：大卫战胜以东之后）'
 narrative_order:
   series: 1-reyes-hadad
   order: 11017
@@ -36,8 +38,21 @@ links:
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: '列王纪上 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/11/'
 - title: 'Perspicacia: «Hadad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hadad/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈达德”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%BE%BE%E5%BE%B7/'
 checked_on: '2026-10-01'
 status: verified
+
+zh:
+  title: '以东人哈达逃往埃及'
+  summary: '哈达还是个孩子，是以东王室的人，跟着父亲的仆人逃了出来。经过米甸和巴兰，有一些人加入他们，到了埃及，法老给他房子、食物和土地。'
+  reason: '王上11:17、18；《洞悉圣经》“哈达德”第4条和“巴兰”：他逃避约押在以东的杀戮，那和大卫的胜利是同一时期（公元前1070年至约公元前1040年）。'
+  checked_on: '2026-11-25'
+  status: pending

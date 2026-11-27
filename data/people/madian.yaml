@@ -3,6 +3,8 @@ id: madian
 name: Madián
 names:
 - name: Madián
+  zh:
+    name: 米甸
 perspicacia: '1200003041'
 disambiguation: Madián hijo de Abrahán; la tierra de sus descendientes es el lugar madian.
 summary: Hijo de Abrahán y Queturá; tuvo cinco hijos, de Efá a Eldaá. De él vienen los madianitas, que dieron nombre a la
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Madián, madianitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Madi%C3%A1n-madianitas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米甸”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E7%94%B8/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: abrahan
@@ -31,6 +39,8 @@ relations:
   reason: 'Gé 25:1, 2: hijo de Abrahán y Queturá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:1、2：亚伯拉罕和基土拉的儿子。
 - type: kin
   person: quetura
   word: mother
@@ -42,5 +52,15 @@ relations:
   reason: 'Gé 25:1, 2: hijo de Abrahán y Queturá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:1、2：亚伯拉罕和基土拉的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚伯拉罕的儿子米甸；他的后代所住之地是米甸地（地点）。
+  name: 米甸
+  reason: 《洞悉圣经》“米甸、米甸人”第1、2条；创25:2、4。
+  summary: 亚伯拉罕和基土拉的儿子；他有五个儿子，从以法到以勒大。米甸人由他而来，米甸地也因他们得名。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jozabad-levita-que-explico-la-ley
 name: Jozabad
 names:
 - name: Jozabad
+  zh:
+    name: 约萨拔
 perspicacia: 1200002532#9
 disambiguation: El levita Jozabad que explicó la Ley (Ne 8:7); no los Jozabad de los días de David, Ezequías y Josías ni el
   sacerdote de los hijos de Pasjur.
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Jozabad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jozabad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约撒拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%92%92%E6%8B%94/
 relations:
 - type: accompanies
   person: esdras
@@ -34,6 +39,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   sources:
   - nehemias-8
   - it-jozabad
@@ -41,5 +48,15 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼8:7-9：他向百姓讲解以斯拉所读的律法，时间是公元前455年七月。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约萨拔
+  disambiguation: 讲解律法的利未人约萨拔（尼8:7）；不是大卫、希西家和约西亚时代的约萨拔，也不是巴施户子孙中的祭司。
+  summary: 利未人，和以斯拉、尼希米一起向百姓讲解所读的律法。《洞悉圣经》认为他可能是耶书亚的儿子，也可能是以斯拉时代的利未人约萨拔。
+  reason: 《洞悉圣经》“约萨拔”第9条；尼8:7。
+  checked_on: '2026-11-27'
+  status: pending

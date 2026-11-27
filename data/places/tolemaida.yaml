@@ -3,12 +3,20 @@ id: tolemaida
 name: Tolemaida
 names:
 - name: Tolemaida
+  zh:
+    name: '多利买'
 - name: Akkó
   note: Nombre anterior de la ciudad; Tolemaida es el que recibió después.
+  zh:
+    name: '亚柯'
+    note: '该城市以前的名字；托勒密是后来才有的名字。'
 - name: ʽAkko
   modern: true
   note: Ciudad actual que ocupa el puerto de Pablo, según Perspicacia «Akkó»; el montículo cananeo es Tell-el-Fujjar (Tel
     ʽAkko).
+  zh:
+    name: '阿科'
+    note: '据《洞悉圣经》“亚柯”，今天占据保罗所到港口的城市；迦南人的土丘是特尔-富贾尔（特尔·亚柯）。'
 type: port
 lat: 32.9214
 lon: 35.0692
@@ -29,18 +37,37 @@ links:
 - title: 'Perspicacia: «Tolemaida»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tolemaida/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“多利买”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%9A%E5%88%A9%E4%B9%B0/'
 - title: Hechos 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/21/
   type: bible
+  zh:
+    title: '使徒行传 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/21/'
 - title: 'Perspicacia: «Akkó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Akk%C3%B3/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚柯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%9F%AF/'
 history:
 - date: '2026-09-29'
   change: El resumen recoge su nombre antiguo, Akkó, y que Aser no echó a sus cananeos (Jue 1:31; Perspicacia «Akkó»).
   source: jueces-1
+  zh:
+    change: '摘要收录了它的古名亚柯，以及亚设没有赶出那里的迦南人（士1:31；《洞悉圣经》“亚柯”）。'
 - date: '2026-09-29'
   change: La razón cita Perspicacia «Akkó» y Jue 1:31.
   source: jueces-1
+  zh:
+    change: '理由引用《洞悉圣经》“亚柯”和士1:31。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '多利买'
+  summary: '港口，在迦密山环抱的海湾北端，在叫多利买之前叫亚柯。亚设没有赶出那里的迦南人。保罗约在公元56年去耶路撒冷途中在那里停留。'
+  reason: '《洞悉圣经》“多利买”和“亚柯”描述此地；士1:31和徒21:7。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

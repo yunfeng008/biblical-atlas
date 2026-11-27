@@ -34,6 +34,17 @@ function prepararLibros() {
   const ls = BE.D.libros;
   if (!Array.isArray(ls) || !ls.length) return;
   BE.ponerLibros(ls.map((l) => ({ ...l, formas: [...new Set([...(l.formas || []), norm(l.slug).replace(/-/g, '')])] })));
+  // En chino, el nombre y la abreviatura chinos también buscan el libro («使徒行传16章», «使徒行传»): se añaden
+  // como formas a los mismos objetos, que conservan su número, sus capítulos y sus formas en español.
+  const zh = BE.idioma?.libros?.();
+  if (zh && Object.keys(zh).length) {
+    BE.ponerLibros(BE.LIBROS.map((l) => {
+      const z = zh[l.slug];
+      if (!z) return l;
+      const formas = [...(l.formas || []), norm(z.nombre).replace(/\s+/g, ''), norm(z.abr).replace(/\s+/g, '')];
+      return { ...l, formas: [...new Set(formas)] };
+    }));
+  }
 }
 BE.inicios.push(prepararLibros);
 
@@ -61,14 +72,14 @@ function capitulosConDatos(lib) {
 
 /** Bloque «escritor, lugar, fecha, abarca» (F-10). El periodo que abarca lleva el cursor a su inicio y encuadra la línea. */
 function hechosLibroHtml(lib) {
-  if (!tieneHechos(lib)) return '<p class="be-muted">Escritor, lugar y fecha de este libro: pendientes de la Tabla de los libros.</p>';
+  if (!tieneHechos(lib)) return `<p class="be-muted">${BE.t('Escritor, lugar y fecha de este libro: pendientes de la Tabla de los libros.')}</p>`;
   const filas = [];
-  if (lib.escritor) filas.push(['Escritor', esc(lib.escritor)]);
-  if (lib.lugar) filas.push(['Lugar de escritura', esc(lib.lugar)]);
-  if (lib.fecha) filas.push(['Terminado', `<span class="be-chrono be-chrono--tnm">${esc(lib.fecha.texto || fechaCorta(lib.fecha))}</span>`]);
+  if (lib.escritor) filas.push([BE.t('Escritor'), esc(lib.escritor)]);
+  if (lib.lugar) filas.push([BE.t('Lugar de escritura'), esc(lib.lugar)]);
+  if (lib.fecha) filas.push([BE.t('Terminado'), `<span class="be-chrono be-chrono--tnm">${esc(lib.fecha.texto || fechaCorta(lib.fecha))}</span>`]);
   if (lib.abarca) {
     const tr = tramo(lib.abarca);
-    filas.push(['Abarca', tr ? `<button type="button" class="be-chip" data-abarca="${tr[0]},${tr[1]}" title="Marcar este periodo en la línea de tiempo">${esc(lib.abarca.texto || fechaCorta(lib.abarca))}</button>` : esc(lib.abarca.texto || '')]);
+    filas.push([BE.t('Abarca'), tr ? `<button type="button" class="be-chip" data-abarca="${tr[0]},${tr[1]}" title="${esc(BE.t('Marcar este periodo en la línea de tiempo'))}">${esc(lib.abarca.texto || fechaCorta(lib.abarca))}</button>` : esc(lib.abarca.texto || '')]);
   }
   return `<dl class="be-kv">${filas.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`;
 }
@@ -80,21 +91,21 @@ function fichaLibro(id) {
   const n = lib.capitulos || Math.max(0, ...Object.keys(conDatos).map(Number));
   const cartas = BE.D.cartas.filter((c) => citas(c.referencia)[0]?.libro.num === lib.num);
   const recorridos = (BE.D.recorridos || []).filter((rc) => (rc.paradas || []).some((p) => (p.pasajes || []).some((x) => citaDelLibro(x, lib))));
-  return `${BE.migas('Libros', lib.nombre)}${BE.cerrarHtml()}
+  return `${BE.migas(BE.t('Libros'), lib.nombre)}${BE.cerrarHtml()}
     <section class="be-card"><div class="be-card__pad">
       <div class="cabecera-carta"><span class="be-node be-node--texto be-node--lg" aria-hidden="true">${esc(lib.abr)}</span>
-      <div><div class="be-card__eyebrow">Libro de la Biblia</div><h2 class="be-card__title">${esc(lib.nombre)}</h2></div></div>
+      <div><div class="be-card__eyebrow">${BE.t('Libro de la Biblia')}</div><h2 class="be-card__title">${esc(lib.nombre)}</h2></div></div>
       ${hechosLibroHtml(lib)}
     </div><div class="be-card__foot">${tieneHechos(lib) ? BE.estadoHtml(lib.estado) : ''}<span class="be-spacer"></span>
-      <button type="button" class="be-btn be-btn--sm" data-leer="${esc(BE.idPasaje(lib, 1))}">Modo lectura</button></div></section>
-    ${n ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Capítulos <b class="cuenta">${n}</b></h3>
+      <button type="button" class="be-btn be-btn--sm" data-leer="${esc(BE.idPasaje(lib, 1))}">${BE.t('Modo lectura')}</button></div></section>
+    ${n ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Capítulos')} <b class="cuenta">${n}</b></h3>
       <div class="capitulos" role="list">${Array.from({ length: n }, (_, i) => i + 1).map((c) => {
         const d = conDatos[c] || 0, leido = leidos.has(`${lib.num}-${c}`);
-        return `<button type="button" role="listitem" class="cap${d ? ' cap--datos' : ''}${leido ? ' cap--leido' : ''}" data-leer="${esc(BE.idPasaje(lib, c))}" aria-label="${esc(lib.nombre)} ${c}${d ? `, ${d} ${d === 1 ? 'dato' : 'datos'} en el mapa` : ''}${leido ? ', leído' : ''}">${c}</button>`;
+        return `<button type="button" role="listitem" class="cap${d ? ' cap--datos' : ''}${leido ? ' cap--leido' : ''}" data-leer="${esc(BE.idPasaje(lib, c))}" aria-label="${esc(lib.nombre)} ${c}${d ? `, ${BE.t('{d} {datos} en el mapa', { d, datos: BE.t(d === 1 ? 'dato' : 'datos') })}` : ''}${leido ? BE.t(', leído') : ''}">${c}</button>`;
       }).join('')}</div>
-      <p class="be-muted leyenda-caps"><span class="cap cap--datos" aria-hidden="true"></span> con datos en el mapa <span class="cap cap--leido" aria-hidden="true"></span> leído en este navegador</p></div></section>` : ''}
-    ${cartas.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Carta</h3><div class="be-list">${cartas.map((c) => BE.botonSel(`carta:${c.id}`, c.libro, esc(fechaCorta(c.fecha)))).join('')}</div></div></section>` : ''}
-    ${recorridos.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Recorridos que lo usan</h3><div class="be-list">${recorridos.map((rc) => BE.botonSel(`recorrido:${rc.id}`, rc.titulo, `${rc.paradas.length} paradas`)).join('')}</div></div></section>` : ''}
+      <p class="be-muted leyenda-caps"><span class="cap cap--datos" aria-hidden="true"></span> ${BE.t('con datos en el mapa')} <span class="cap cap--leido" aria-hidden="true"></span> ${BE.t('leído en este navegador')}</p></div></section>` : ''}
+    ${cartas.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Carta')}</h3><div class="be-list">${cartas.map((c) => BE.botonSel(`carta:${c.id}`, c.libro, esc(fechaCorta(c.fecha)))).join('')}</div></div></section>` : ''}
+    ${recorridos.length ? `<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Recorridos que lo usan')}</h3><div class="be-list">${recorridos.map((rc) => BE.botonSel(`recorrido:${rc.id}`, rc.titulo, BE.t('{n} paradas', { n: rc.paradas.length }))).join('')}</div></div></section>` : ''}
     ${tieneHechos(lib) ? BE.porQueHtml(lib) : ''}`;
 }
 
@@ -124,9 +135,12 @@ BE.tipo('libro', {
     const out = [];
     for (const l of BE.LIBROS || []) {
       if (!l.slug) continue;
-      const pp = puntuar([l.nombre, l.abr]);
+      // En chino, el nombre y la abreviatura chinos también puntúan («使徒行传», «徒»): solo las formas chinas,
+      // para no cambiar lo que puntúa en español.
+      const formasZh = (l.formas || []).filter((f) => /[\u4e00-\u9fff]/.test(f));
+      const pp = puntuar([l.nombre, l.abr, ...formasZh]);
       // La fecha va aparte (fechaSel, con fechaLibro): la misma a la que lleva elegirlo.
-      if (pp >= 60) out.push({ grupo: 'Libros', sel: { tipo: 'libro', id: l.slug }, titulo: l.nombre, meta: [l.capitulos ? `${l.capitulos} capítulos` : '', l.escritor ? `escribió ${l.escritor}` : ''].filter(Boolean).join(' · '), puntos: pp });
+      if (pp >= 60) out.push({ grupo: 'Libros', sel: { tipo: 'libro', id: l.slug }, titulo: BE.idioma?.libros?.()?.[l.slug]?.nombre || l.nombre, meta: [l.capitulos ? BE.t('{n} capítulos', { n: l.capitulos }) : '', l.escritor ? BE.t('escribió {escritor}', { escritor: l.escritor }) : ''].filter(Boolean).join(' · '), puntos: pp });
     }
     return out;
   },

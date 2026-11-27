@@ -3,6 +3,8 @@ id: boaz
 name: Boaz
 names:
 - name: Boaz
+  zh:
+    name: 波阿斯
 perspicacia: '1200000779'
 disambiguation: El hombre de Belén; no la columna del templo de Salomón que también se llamaba Boaz.
 summary: Terrateniente rico de Belén, de la familia de Elimélec, que vivió hacia el siglo XIV a.e.c. Dejó espigar a Rut en
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Boaz, I»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Boaz-I/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“波阿斯1”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E9%98%BF%E6%96%AF1/
 relations:
 - type: kin
   person: elimelec
@@ -30,6 +35,8 @@ relations:
   checked_on: '2026-09-29'
   word: relative
   status: verified
+  zh:
+    reason: 得2:1、3：他是以利米勒家族的人；4:3称他为“我们的兄弟”。
 - type: lived_in
   place: belen
   inferred: false
@@ -38,6 +45,8 @@ relations:
   reason: 'Rut 2:4: llegaba de Belén a su campo; 4:11 le desean renombre en Belén.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得2:4：他从伯利恒来到自己的田里；4:11祝愿他在伯利恒得名声。
 - type: kin
   person: rut
   word: wife
@@ -47,6 +56,8 @@ relations:
   reason: 'Rut 4:10 y 13: la toma por esposa.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 得4:10、13：他娶她为妻。
 - type: kin
   person: salmon
   word: father
@@ -59,6 +70,8 @@ relations:
   reason: Rut 4:21.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 得4:21。
 - type: kin
   person: rahab
   word: mother
@@ -68,5 +81,15 @@ relations:
   reason: Mt 1:5.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 太1:5。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 伯利恒的那位波阿斯；不是所罗门圣殿也叫波阿斯的柱子。
+  name: 波阿斯
+  reason: 《洞悉圣经》“波阿斯一”第1、2段；得2:1—4:13。
+  summary: 伯利恒的富裕地主，以利米勒的亲属，生活在约公元前14世纪。他让路得在他的田里拾麦穗，做了买赎者，娶了她，生了俄备得。
+  checked_on: '2026-11-27'
+  status: pending

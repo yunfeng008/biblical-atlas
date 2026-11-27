@@ -3,6 +3,8 @@ id: teofilo
 name: Teófilo
 names:
 - name: Teófilo
+  zh:
+    name: '提阿非罗'
 perspicacia: '1200004377'
 summary: Hombre al que Lucas dedicó su Evangelio y el libro de Hechos. El trato de «excelentísimo» quizá indica un cargo importante
   o solo aprecio; parece que ya era cristiano y conocía de palabra lo que Lucas le pone por escrito.
@@ -15,8 +17,20 @@ links:
 - title: 'Perspicacia: «Teófilo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Te%C3%B3filo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提阿非罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E9%98%BF%E9%9D%9E%E7%BD%97/'
 - title: Lucas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/1/
   type: bible
+  zh:
+    title: '路加福音 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/1/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '提阿非罗'
+  summary: '路加把福音书和使徒行传献给他的人。“最尊贵的”这个称呼可能指他担任要职，也可能只是表示敬重；看来他已经是基督徒，口头上已经知道路加写给他的内容。'
+  reason: '《洞悉圣经》“提阿非罗”；路1:3、4和那里的学习注释；徒1:1。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: adaya-hijo-de-joiarib
 name: Adaya
 names:
 - name: Adaya
+  zh:
+    name: 亚大雅
 perspicacia: 1200000087#5
 summary: Judaíta, hijo de Joiarib, en el linaje del Maaseya que vivía en Jerusalén después del destierro.
 reason: Perspicacia «Adaya», núm. 5; Ne 11:5.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Adaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚大雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A4%A7%E9%9B%85/
 relations:
 - type: kin
   person: joiarib-hijo-de-zacarias
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 11:5: Adaya, hijo de Joiarib; Perspicacia «Adaya», núm. 5.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:5：亚大雅是约雅立的儿子；《洞悉圣经》“亚大雅”第5条。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -35,3 +42,11 @@ distinct_from:
 - adaya-padre-de-jedida
 - adaya-padre-de-maaseya
 disambiguation: Adaya, judaíta, hijo de Joiarib, en el linaje de Maaseya (Perspicacia «Adaya», núm. 5).
+
+zh:
+  disambiguation: 犹大人亚大雅，约雅立的儿子，属玛西雅一脉（《洞悉圣经》“亚大雅”第5条）。
+  name: 亚大雅
+  reason: 《洞悉圣经》“亚大雅”第5条；尼11:5。
+  summary: 犹大人，约雅立的儿子，属流亡后住在耶路撒冷的玛西雅一脉。
+  checked_on: '2026-11-27'
+  status: pending

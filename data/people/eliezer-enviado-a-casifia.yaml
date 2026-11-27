@@ -3,6 +3,8 @@ id: eliezer-enviado-a-casifia
 name: Eliezer
 names:
 - name: Eliezer
+  zh:
+    name: 以利以谢
 perspicacia: 1200001304#7
 disambiguation: Uno de los jefes que Esdras envió a Casifía (Esd 8:16), núm. 7 de Perspicacia; no los otros Eliezer que numera.
 distinct_from:
@@ -26,6 +28,9 @@ links:
 - title: 'Perspicacia: «Eliezer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliezer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BB%A5%E8%B0%A2/
 relations:
 - type: accompanies
   person: esdras
@@ -37,6 +42,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: true
   sources:
   - esdras-8
@@ -45,5 +52,15 @@ relations:
     que iban con Esdras.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:15、16：他在亚哈瓦河边的营地，以斯拉派他去找利未人；《洞悉圣经》把他算在随以斯拉同行的人当中。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 以斯拉派往迦西斐雅的首领之一（拉8:16），《洞悉圣经》第7条；不是《洞悉圣经》编号的其他以利以谢。
+  name: 以利以谢
+  reason: 《洞悉圣经》“以利以谢”第7条；拉8:16、17。
+  summary: 随以斯拉回来的流亡者首领之一。在亚哈瓦河边，以斯拉派他和其他人去迦西斐雅见易多，请他派利未人到圣殿供职。
+  checked_on: '2026-11-27'
+  status: pending

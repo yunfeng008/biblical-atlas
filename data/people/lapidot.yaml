@@ -3,6 +3,8 @@ id: lapidot
 name: Lapidot
 names:
 - name: Lapidot
+  zh:
+    name: 拉比多
 perspicacia: '1200002682'
 summary: Esposo de Débora, la profetisa que juzgaba a Israel cuando Barac venció a Sísara. La Biblia no cuenta nada más de
   él.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Lapidot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lapidot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉比多”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E6%AF%94%E5%A4%9A/
 - title: Jueces 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/4/
   type: bible
+  zh:
+    title: 士师记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/4/
 relations:
 - type: kin
   person: debora-profetisa
@@ -28,7 +36,18 @@ relations:
   reason: Jue 4:4 llama a Débora esposa de Lapidot.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 士4:4称底波拉为拉比多的妻子。
 not_claimed:
 - 'Que Lapidot y Barac fueran el mismo hombre, como algunos han propuesto: Perspicacia «Débora», núm. 2, dice que no hay pruebas.'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 拉比多
+  summary: 底波拉的丈夫；底波拉是女先知，在巴拉打败西西拉的时候作以色列的士师。圣经没有再讲他的事。
+  reason: 《洞悉圣经》“拉比多”；士4:4。
+  not_claimed:
+  - 拉比多和巴拉是同一个人，有人这样认为：《洞悉圣经》“底波拉”第2条说没有证据。
+  checked_on: '2026-11-27'
+  status: pending

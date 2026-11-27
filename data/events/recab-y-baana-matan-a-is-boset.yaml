@@ -11,6 +11,9 @@ date:
   text: 'c. 1077-1075 a.e.c. (tiempo narrativo: al final de los dos años de reinado de Is-Bóset)'
   note: «David», párr. 20, e «Is-bóset», párr. 3, ponen la muerte de Is-Bóset unos dos años después de 1077; «Hebrón», núm.
     3, párr. 5, pone el paso de Abner a David hacia el final del reinado en Hebrón (1070).
+  zh:
+    text: 约公元前1077–1075年（叙事时间：伊施波设在位两年的末期）
+    note: 《洞悉圣经》“大卫”第20段和“伊施波设”第3段说，伊施波设死于1077年之后约两年；“希伯仑”第3条第5段说，押尼珥投奔大卫是在大卫在希伯仑作王的末期（1070年）。
 narrative_order:
   series: 2-samuel
   order: 4001
@@ -48,5 +51,15 @@ links:
 - title: 2 Samuel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/4/
   type: bible
+  zh:
+    title: 撒母耳记下 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/4/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 利甲和巴拿杀死伊施波设
+  summary: 押尼珥死后，伊施波设胆战心惊。利甲和巴拿正午时分假装来取麦子，进了他的家，在床上刺死他，割下他的头，连夜穿过亚拉巴。
+  reason: 撒下4:1-3、5-7。按《洞悉圣经》“玛哈念”，事发地应是他的京城；“伊施波设”把这事放在押尼珥死后不久。年代：《洞悉圣经》“大卫”和“伊施波设”；“希伯仑”会把时间推迟到约1070年。
+  checked_on: '2026-11-25'
+  status: pending

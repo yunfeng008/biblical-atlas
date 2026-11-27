@@ -3,6 +3,8 @@ id: salum-padre-de-jehizquias
 name: Salum
 names:
 - name: Salum
+  zh:
+    name: 沙龙
 perspicacia: 1200003933#6
 disambiguation: Efraimita, padre de Jehizquías (2Cr 28:12); no el rey de Israel, ni Jehoacaz de Judá, ni el marido de Huldá,
   ni el tío de Jeremías, ni el padre de Maaseya.
@@ -29,8 +31,22 @@ links:
 - title: 'Perspicacia: «Salum»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salum/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙龙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E9%BE%99/
 - title: 2 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: 历代志下 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/28/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以法莲人，希西家的父亲（代下28:12）；不是以色列王，也不是犹大王约哈斯，也不是户勒大的丈夫，也不是耶利米的叔叔，也不是玛西雅的父亲。
+  name: 沙龙
+  reason: 《洞悉圣经》“沙龙”第6条；代下28:12。
+  summary: 以法莲人，希西家的父亲，希西家是反对把犹大俘虏当奴隶的支派首领之一。
+  checked_on: '2026-11-27'
+  status: pending

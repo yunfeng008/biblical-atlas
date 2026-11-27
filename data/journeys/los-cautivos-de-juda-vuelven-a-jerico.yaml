@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 760 a.e.c.
+  zh:
+    text: '约公元前760年'
 companions: []
 summary: Israel trae a Samaria 200.000 cautivos de Judá. Tras oír al profeta Oded, Azarías y otros tres jefes de Efraín rechazan
   quedárselos; los visten, les dan de comer, suben a los débiles en burros y los llevan a Jericó.
@@ -29,13 +31,19 @@ history:
   change: La fecha pasa de 762-c. 758 a.e.c., tiempo narrativo, a c. 760 a.e.c., el año que dan Perspicacia «Zicrí», núm.
     10, y «Jehohanán», núm. 4.
   source: it-zicri
+  zh:
+    change: '日期从公元前762–约758年（叙事时间）改为约公元前760年，这是《洞悉圣经》“撒迦利”条第10条和“约哈难”条第4条给出的年份。'
 - date: '2026-10-13'
   change: La razón ya no remite a la fecha de rezin-y-pecah-sitian-jerusalen.
   source: it-jehohanan
+  zh:
+    change: '理由不再提到“利汛和比加围攻耶路撒冷”事件的日期。'
 - date: '2026-10-13'
   change: Las paradas toman la fecha c. 760 a.e.c. y la nota de la primera deja de decir que Berekías, Jehizquías y Amasá
     no tienen ficha.
   source: 2-cronicas-28
+  zh:
+    change: '各站采用约公元前760年的日期，第1站的注释不再说比利家、耶希西家和亚玛撒没有档案。'
 checked_on: '2026-10-13'
 status: verified
 stops:
@@ -50,6 +58,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 760 a.e.c.
+    zh:
+      text: '约公元前760年'
   note: 'Oded sale al encuentro del ejército. Con Azarías están los otros tres jefes de Efraín: Berekías, Jehizquías y Amasá.'
   reason: '2Cr 28:9-12: Azarías y los otros jefes se enfrentan en Samaria a los que traen a los cautivos. Fecha c. 760 a.e.c.,
     de Perspicacia «Zicrí», núm. 10.'
@@ -59,6 +69,9 @@ stops:
   - it-zicri
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '俄德出来迎接军队。亚撒利雅身边还有以法莲的其他三位首领：比利家、耶希西家和亚玛撒。'
+    reason: '代下28:9-12：亚撒利雅和其他首领在撒玛利亚迎上带着俘虏回来的人。约公元前760年，见《洞悉圣经》“撒迦利”条第10条。'
 - order: 2
   place: jerico
   reference: 2Cr 28:15
@@ -70,6 +83,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 760 a.e.c.
+    zh:
+      text: '约公元前760年'
   note: La ciudad de las palmeras.
   reason: '2Cr 28:15: los hombres escogidos por nombre llevan a los cautivos a Jericó. Que Azarías fuera con ellos es probable,
     no seguro. Misma fecha que la parada 1.'
@@ -78,6 +93,9 @@ stops:
   - it-azarias
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '棕榈树城。'
+    reason: '代下28:15：指名挑选的人把俘虏带到耶利哥。亚撒利雅是不是和他们同去，只是很可能，不能肯定。和第1站日期相同。'
 - order: 3
   place: samaria
   reference: 2Cr 28:15
@@ -89,10 +107,20 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 760 a.e.c.
+    zh:
+      text: '约公元前760年'
   note: null
   reason: '2Cr 28:15: después vuelven a Samaria. Como en la parada anterior, que Azarías fuera con ellos no es seguro. Misma
     fecha que la parada 1.'
   sources:
   - 2-cronicas-28
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    reason: '代下28:15：之后他们回到撒玛利亚。和上一站一样，亚撒利雅是不是和他们同去，并不肯定。和第1站日期相同。'
+zh:
+  name: '犹大的俘虏回到耶利哥'
+  summary: '以色列把20万犹大俘虏带到撒玛利亚。听了先知俄德的话，亚撒利雅和以法莲的其他三位首领不肯留下他们；他们给俘虏穿衣、吃饭，让软弱的人骑上驴，把他们带到耶利哥。'
+  reason: '代下28:5-15；《洞悉圣经》“亚撒利雅”条第15条把他列在释放俘虏的人当中。日期：约公元前760年，见《洞悉圣经》“撒迦利”条第10条和“约哈难”条第4条。'
+  checked_on: '2026-11-27'
   status: pending

@@ -3,6 +3,8 @@ id: nebayot
 name: Nebayot
 names:
 - name: Nebayot
+  zh:
+    name: 尼拜约
 perspicacia: '1200003196'
 summary: Primogénito de Ismael y fundador de una gran tribu árabe, que seguramente vivía como nómada. Su hermana se casó con
   su primo Esaú.
@@ -17,15 +19,27 @@ links:
 - title: 'Perspicacia: «Nebayot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nebayot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼拜约”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E6%8B%9C%E7%BA%A6/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 - title: Génesis 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/28/
   type: bible
+  zh:
+    title: 创世记 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/28/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: ismael-hijo-de-abrahan
@@ -39,5 +53,14 @@ relations:
   reason: 'Gé 25:13-16: uno de los doce hijos de Ismael.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:13-16：以实玛利的十二个儿子之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 尼拜约
+  reason: 《洞悉圣经》“尼拜约”；创25:13。
+  summary: 以实玛利的长子，是一个大阿拉伯支派的创立者，那支派很可能过游牧生活。他的妹妹嫁给了表兄以扫。
+  checked_on: '2026-11-27'
+  status: pending

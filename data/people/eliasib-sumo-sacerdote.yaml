@@ -3,6 +3,8 @@ id: eliasib-sumo-sacerdote
 name: Eliasib
 names:
 - name: Eliasib
+  zh:
+    name: 以利亚实
 perspicacia: 1200001298#6
 disambiguation: El sumo sacerdote de los días de Nehemías (Ne 3:1), núm. 6 de Perspicacia «Eliasib»; no los otros Eliasib
   que numera.
@@ -27,6 +29,9 @@ links:
 - title: 'Perspicacia: «Eliasib»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliasib/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利雅实”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E9%9B%85%E5%AE%9E/
 relations:
 - type: holds_office
   office: high_priest
@@ -38,6 +43,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   inferred: false
   sources:
   - nehemias-3
@@ -45,6 +52,8 @@ relations:
   reason: Ne 3:1 lo llama el sumo sacerdote Eliasib cuando se reconstruye la muralla.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:1在重建城墙时称他为大祭司以利亚实。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -55,6 +64,8 @@ relations:
     su final.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:20、21：他的房子靠近耶路撒冷的城墙，米利末修补了从他家门口到尽头的那一段。
 - type: kin
   person: joiaquim
   word: father
@@ -65,6 +76,8 @@ relations:
   reason: 'Ne 12:10: Joiaquim fue padre de Eliasib.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:10：约雅金是以利亚实的父亲。
 - type: succeeds
   person: joiaquim
   office: high_priest
@@ -78,6 +91,8 @@ relations:
     Ne 13:28 lo llama sumo sacerdote.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约雅金”和“以利亚实”第6条：尼希米到任时，大祭司是以利亚实，约雅金的儿子；尼13:28称他为大祭司。
 - type: kin
   person: tobias-el-ammonita
   word: relative
@@ -89,5 +104,15 @@ relations:
   reason: Ne 13:4 dice que Eliasib era pariente de Tobías, sin decir el grado.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼13:4说以利亚实是多比雅的亲属，没有说明亲到什么程度。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 尼希米时代的大祭司（尼3:1），《洞悉圣经》“以利亚实”第6条；不是《洞悉圣经》编号的其他以利亚实。
+  name: 以利亚实
+  reason: 《洞悉圣经》“以利亚实”第6条；尼3:1、20、21；12:10；13:4-9。
+  summary: 尼希米时代的大祭司，耶书亚的孙子。公元前455年，他和其他祭司一起重建并分别为圣羊门。多年后，他在圣殿给多比雅腾出一间膳房。
+  checked_on: '2026-11-27'
+  status: pending

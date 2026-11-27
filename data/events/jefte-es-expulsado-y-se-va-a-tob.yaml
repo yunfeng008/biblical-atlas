@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1450 y 1173 a.e.c. (tiempo narrativo: antes de que los ancianos de Galaad lo buscaran en Tob)'
+  zh:
+    text: '公元前1450年至公元前1173年之间（叙事时间：基列的长老到陀伯去找他之前）'
 narrative_order:
   series: jueces
   order: 10016
@@ -32,5 +34,15 @@ links:
 - title: Jueces 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/11/
   type: bible
+  zh:
+    title: '士师记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/11/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '同父异母的兄弟赶走耶弗他，他去了陀伯'
+  summary: '耶弗他是基列的勇士，是基列和一个做过妓女的女子所生的。基列妻子的儿子们把他赶走，不给他产业；他去了陀伯，一些游手好闲的人聚集到他那里。'
+  reason: '10:17的背景：亚扪人在基列安营的时候，耶弗他已经住在陀伯（士11:5）。士师记从约公元前1450年起（书卷表）。耶弗他约从公元前1173年开始审判（《洞悉圣经》“耶弗他”第1段），这事发生在那之前。'
+  checked_on: '2026-11-25'
+  status: pending

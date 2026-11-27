@@ -9,6 +9,9 @@ date:
   type: anchored
   chronology: tnm
   text: 1 de nisán de 1512 a.e.c.
+  zh:
+    text: '公元前1512年尼散月1日'
+    note: '会幕竖立完成的那一天，出40:17把它定在正月初一日。标为约数是因为经文没有说是不是同一天，还是稍后几天。'
   detail:
     month: nisan
     day: 1
@@ -50,8 +53,21 @@ links:
 - title: Números 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/7/
   type: bible
+  zh:
+    title: '民数记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/7/'
 - title: 'Perspicacia: «Números, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%BAmeros-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“民数记”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B0%91%E6%95%B0%E8%AE%B0/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '众首领为会幕献上车和牛'
+  summary: '十二个首领献上六辆有篷车和十二头牛。耶和华吩咐收下：摩西把两辆车给革顺人，四辆给米拉利人；哥辖人用肩扛圣物。'
+  reason: '民7:1说这是会幕完工的那一天，按研究3，会幕于公元前1512年竖立。《洞悉圣经》“民数记”说民7:1-88发生在周围章节所记的事之前。'
+  checked_on: '2026-11-25'
+  status: pending

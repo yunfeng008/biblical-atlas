@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 55 e.c. (final del verano o principios del otoño)
+  zh:
+    text: '约公元55年（夏末或秋初）'
 narrative_order:
   series: hechos
   order: 2006
@@ -39,17 +41,36 @@ links:
 - title: 2 Corintios 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-corintios/8/
   type: bible
+  zh:
+    title: '哥林多后书 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%90%8E%E4%B9%A6/8/'
 - title: 'Perspicacia: «Tito»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tito/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提多”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%A4%9A/'
 - title: 'Perspicacia: «Corintios, Cartas a los»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Corintios-Cartas-a-los/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哥林多书信”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%A5%E6%9E%97%E5%A4%9A%E4%B9%A6%E4%BF%A1/'
 search: Tito Corinto colecta dos hermanos 2 Corintios 8
 history:
 - date: '2026-09-29'
   change: 'Pasa de la serie 2-corintios a hechos con el número 2006, tras Hch 20:1: build.py ordena por serie y lo ponía antes
     de que Pablo dejara Éfeso. Perspicacia pone Éfeso, Troas y luego Macedonia.'
   source: it-corintios
+  zh:
+    change: '从哥林多后书系列转到使徒行传系列，编号2006，在徒20:1之后：构建脚本按系列排序，原来把它排在保罗离开以弗所之前。《洞悉圣经》给出的顺序是以弗所、特罗亚，然后是马其顿。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '提多和两位弟兄回到哥林多'
+  summary: '保罗从马其顿鼓励提多完成在哥林多开始的捐款。提多欣然前往，和两位不具名的可靠弟兄同行，其中一位由各会众选派，他大概还带着第二封信。'
+  reason: '《洞悉圣经》“提多”第2段：他欣然出发前往哥林多。“哥林多前书、后书”把第二封信定在55年夏末或秋初，并认为很可能是提多带去的。'
+  search: '提多 哥林多 捐款 两位弟兄 林后8章'
+  checked_on: '2026-11-25'
+  status: pending

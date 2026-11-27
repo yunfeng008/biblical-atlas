@@ -3,8 +3,13 @@ id: jeremai
 name: Jeremái
 names:
 - name: Jeremái
+  zh:
+    name: 耶利买
 - name: Jeremai
   note: Grafía de Perspicacia.
+  zh:
+    name: 耶利买
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200002420'
 summary: Israelita de los hijos de Hasum. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Jeremai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeremai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利迈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E8%BF%88/
 relations:
 - type: kin
   person: hasum
@@ -27,5 +35,14 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:33把他列在哈顺的子孙中；《洞悉圣经》“耶利买”。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶利买
+  summary: 哈顺子孙中的以色列人。他娶了外族女子，以斯拉整顿这些婚姻时（公元前468至467年），他把妻子和儿女都遣走了。
+  reason: 《洞悉圣经》“耶利买”；拉10:33、44。
+  checked_on: '2026-11-27'
+  status: pending

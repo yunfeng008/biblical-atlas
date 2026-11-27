@@ -3,11 +3,19 @@ id: kesulot
 name: Kesulot
 names:
 - name: Kesulot
+  zh:
+    name: 基苏律
 - name: Kislot-Tabor
   note: Así la llama Jos 19:12 en la frontera de Zabulón; Perspicacia la trata como variante de Kesulot.
+  zh:
+    name: 吉斯罗他泊
+    note: 书19:12在西布伦的边界上这样叫它；《洞悉圣经》把它当作基苏律的另一种写法。
 - name: Iksal (Kislot Tavor)
   modern: true
   note: Lugar con el que Perspicacia suele identificar la población, al SE de Nazaret y al oeste del Tabor.
+  zh:
+    name: 伊克萨勒（吉斯罗他泊）
+    note: 《洞悉圣经》一般认为这个居民点就是伊克萨勒，在拿撒勒东南，在他泊山西边。
 type: city
 lat: 32.683367
 lon: 35.324193
@@ -27,11 +35,27 @@ links:
 - title: 'Perspicacia: «Kesulot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kesulot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基苏律”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E8%8B%8F%E5%BE%8B/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 - title: 'Perspicacia: «Kislot-tabor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Kislot-tabor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“吉斯罗他泊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%89%E6%96%AF%E7%BD%97%E4%BB%96%E6%B3%8A/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 在伊克萨勒（吉斯罗他泊）的点。
+  name: 基苏律
+  reason: 《洞悉圣经》“基苏律”和“吉斯罗他泊”；书19:12、18。OpenBible：只取这个点。
+  summary: 以萨迦边界上的地方，书19:12在西布伦的边界上叫它吉斯罗他泊。它在耶斯列平原，他泊山西边；一般认为就是伊克萨勒，在拿撒勒东南约3公里。
+  checked_on: '2026-11-25'
+  status: pending

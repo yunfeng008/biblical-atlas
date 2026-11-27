@@ -3,6 +3,8 @@ id: hasmona
 name: Hasmoná
 names:
 - name: Hasmoná
+  zh:
+    name: '哈摩拿'
 type: region
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: punto medio de las tres flechas con que el mapa B3 señala ese tramo, calculado ajustando la imagen a dieciséis
     lugares con punto de OpenBible. Radio nuestro.'
+  zh:
+    name: '在利萨到加低斯的路上，按地图B3'
+    reason: '地图B3把九个营地，从基希拉他到摩西录，标在利萨到加低斯的路上，都带问号。'
+    note: '中心：地图B3标这段路的三个箭头的中点，是对照十六个有 OpenBible 点的地方校准图像算出来的。我们划的半径。'
 - name: Uadi Hashim, cerca de Cadés
   geometry:
     type: point
@@ -38,6 +44,10 @@ candidates:
   coord_source: openbible:aaa8a88
   coord_url: https://www.openbible.info/geo/ancient/aaa8a88/hashmonah
   note: Punto del uadi Umm Hashim, la última resolución de la ficha «Hashmonah» de OpenBible.
+  zh:
+    name: '哈欣河谷，在加低斯附近'
+    reason: '《洞悉圣经》提到，有人把它和哈欣河谷联系起来，在据说加低斯·巴尼亚所在的地方附近。'
+    note: 'OpenBible“哈摩拿”条目里乌姆·哈欣河谷的点，是最后一个结果。'
 - name: El mismo sitio que Azmón
   geometry:
     type: point
@@ -52,6 +62,10 @@ candidates:
   coord_source: openbible:a8f6a28
   coord_url: https://www.openbible.info/geo/ancient/a8f6a28/azmon
   note: Punto de ʽAin Qoseimeh en la ficha «Azmon» de OpenBible, el sitio que Perspicacia propone para Azmón.
+  zh:
+    name: '和押门同一个地方'
+    reason: '《洞悉圣经》提到的另一个看法：它就是押门，在迦南南界上。'
+    note: 'OpenBible“押门”条目里科赛梅泉的点，就是《洞悉圣经》建议的押门位置。'
 summary: 'Campamento de Israel en el desierto, al parecer entre Mitcá y Moserot. No se sabe dónde estaba: se ha relacionado
   con el uadi Hashim, cerca de Cadés, o con Azmón.'
 reason: Perspicacia «Hasmoná»; Nú 33:29, 30.
@@ -65,8 +79,20 @@ links:
 - title: 'Perspicacia: «Hasmoná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hasmon%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈摩拿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%91%A9%E6%8B%BF/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈摩拿'
+  summary: '以色列人在旷野的营地，看来在密加和摩西录之间。不知道它在哪里：有人把它和加低斯附近的哈欣河谷联系起来，也有人把它和押门联系起来。'
+  reason: '《洞悉圣经》“哈摩拿”；民33:29、30。'
+  checked_on: '2026-11-25'
+  status: pending

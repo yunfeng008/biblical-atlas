@@ -3,9 +3,14 @@ id: pasjur-hijo-de-imer
 name: Pasjur
 names:
 - name: Pasjur
+  zh:
+    name: 巴施户珥
 - name: Terror por Todas Partes
   note: 'Nombre que Jehová le pone por boca de Jeremías al salir este del cepo: sería un terror para sí mismo y para sus amigos
     (Jer 20:3, 4).'
+  zh:
+    name: 玛歌珥米撒毕
+    note: 耶利米出枷锁后，耶和华借他给巴施户珥起的名字：他要成为自己和朋友的惊吓（耶20:3、4）。
 perspicacia: 1200003396#3
 disambiguation: El sacerdote hijo de Imer que puso a Jeremías en el cepo; Perspicacia distingue a otros Pasjur, como el príncipe
   hijo de Malkías de tiempos de Sedequías.
@@ -17,6 +22,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 647 y 607 a.e.c. (tiempo narrativo: cuando puso a Jeremías en el cepo)'
+  zh:
+    text: 公元前647到607年之间（叙事时间：他把耶利米关进枷锁的时候）
 summary: Sacerdote, hijo de Imer, a cargo del templo como su supervisor principal. Golpeó a Jeremías y lo tuvo una noche en
   el cepo; Jehová le cambió el nombre y le anunció que moriría desterrado en Babilonia.
 reason: Perspicacia «Pasjur», núm. 3; Jer 20:1-6. La fecha es la de su choque con Jeremías, que el texto no sitúa en ningún
@@ -29,9 +36,15 @@ links:
 - title: 'Perspicacia: «Pasjur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pasjur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴施户珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%96%BD%E6%88%B7%E7%8F%A5/
 - title: Jeremías 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/20/
   type: bible
+  zh:
+    title: 耶利米书 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/20/
 relations:
 - type: kin
   person: imer-padre-de-pasjur
@@ -44,6 +57,8 @@ relations:
     descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶20:1称他为音麦的儿子；《洞悉圣经》“音麦”第3条说音麦是他的父亲，不过也承认“儿子”可以指后代。
 - type: holds_office
   office: priest
   inferred: false
@@ -53,6 +68,8 @@ relations:
   reason: 'Jer 20:1: era sacerdote y además supervisor principal de la casa de Jehová, cargo que el vocabulario no tiene.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶20:1：他是祭司，又是耶和华殿里的总管，这个职位词表里没有收录。
 - type: tie
   person: jeremias-profeta
   word: enemy
@@ -64,6 +81,8 @@ relations:
     se opuso a sus profecías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶20:1、2：他听见耶利米说预言，就打耶利米，把他关进枷锁。《洞悉圣经》“巴施户珥”第3条说他反对耶利米的预言。
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -74,6 +93,8 @@ relations:
     2 lo pone a cargo del templo.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《上帝借耶利米向我们说话》第7章第7段称他为耶路撒冷的一位重要祭司；耶20:1、2说他负责管理圣殿。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -81,3 +102,11 @@ distinct_from:
 - pasjur-padre-de-guedalias
 - pasjur-familia-sacerdotal
 - pasjur-sacerdote-firmante
+
+zh:
+  disambiguation: 把耶利米关进枷锁的祭司音麦的儿子巴施户珥；《洞悉圣经》还区分了其他巴施户珥，比如西底家时代玛基雅的儿子、首领巴施户珥。
+  name: 巴施户珥
+  reason: 《洞悉圣经》“巴施户珥”第3条；耶20:1-6。日期是他和耶利米冲突的时间，经文没有把它放在任何一位王的统治时期。
+  summary: 祭司，音麦的儿子，圣殿的总管。他打了耶利米，把他关进枷锁过了一夜；耶和华给他改了名字，宣告他要死在被掳的巴比伦。
+  checked_on: '2026-11-27'
+  status: pending

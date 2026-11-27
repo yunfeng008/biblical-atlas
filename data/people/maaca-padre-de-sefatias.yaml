@@ -3,6 +3,8 @@ id: maaca-padre-de-sefatias
 name: Maacá
 names:
 - name: Maacá
+  zh:
+    name: 玛迦
 perspicacia: 1200002803#7
 disambiguation: Maacá, padre o antepasado de Sefatías el simeonita; no el hijo de Nacor, ni el padre de Akís, ni las mujeres
   de ese nombre.
@@ -24,6 +26,17 @@ links:
 - title: 'Perspicacia: «Maacá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maac%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%BF%A6/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛迦
+  disambiguation: 玛迦，西缅人示法提雅的父亲或先祖；不是拿鹤的儿子，也不是亚吉的父亲，也不是那些女人。
+  summary: 示法提雅的父亲或先祖；示法提雅是大卫时代西缅人的首领。
+  reason: 《洞悉圣经》“玛迦”第7条；代上27:16。
+  checked_on: '2026-11-27'
+  status: pending

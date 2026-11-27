@@ -3,6 +3,8 @@ id: zabad-hijo-de-natan
 name: Zabad
 names:
 - name: Zabad
+  zh:
+    name: 撒拔
 perspicacia: 1200004643#2
 summary: Judaíta de la casa de Jerahmeel. Su padre fue Natán y su hijo, Eflal; el egipcio Jarhá era su bisabuelo.
 reason: Perspicacia «Zabad», núm. 2; 1Cr 2:36, 37.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Zabad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zabad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E6%8B%94/
 relations:
 - type: kin
   person: natan-hijo-de-atai
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:36: Natán fue su padre.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:36：拿单是他的父亲。
 disambiguation: Zabad hijo de Natán, de la casa de Jerahmeel (1Cr 2:36); no Jozacar, también llamado Zabad, uno de los que
   mataron al rey Jehoás.
 distinct_from:
@@ -37,5 +44,15 @@ history:
   change: La nota citaba 2Cr 24:26, donde este Zabad no sale; ahora nombra a Jozacar sin esa cita, para que el capítulo no
     tenga que mencionarlo.
   source: 2-cronicas-24
+  zh:
+    change: 注释原来引用了代下24:26，那里没有这个撒拔；现在提到约撒甲时不再引用那处经文，免得那一章非提不可。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 拿单的儿子撒拔，属耶拉篾家族（代上2:36），不是约撒甲（也叫撒拔），杀害约阿施王的人之一。
+  name: 撒拔
+  reason: 《洞悉圣经》“撒拔”第2条；代上2:36、37。
+  summary: 耶拉篾家族的犹大人。他的父亲是拿单，儿子是以弗拉；埃及人耶哈是他的曾祖父。
+  checked_on: '2026-11-27'
+  status: pending

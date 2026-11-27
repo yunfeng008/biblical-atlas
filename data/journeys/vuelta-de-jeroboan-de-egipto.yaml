@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 997 a.e.c.
+  zh:
+    text: '公元前997年'
 narrative_order:
   series: jeroboan-i
   order: 2
@@ -41,6 +43,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 997 a.e.c.
+    zh:
+      text: '公元前997年'
   note: Allí le llega el aviso.
   reason: '1Re 12:2, 3: seguía en Egipto cuando lo mandaron llamar. Fecha del suceso division-del-reino.'
   sources:
@@ -49,6 +53,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '消息在那里传到他耳中。'
+    reason: '王上12:2、3：派人去叫他时，他还在埃及。“王国分裂”事件的日期。'
 - order: 2
   place: siquem
   reference: 1Re 12:3-20, 25; 2Cr 10:3-19
@@ -60,6 +67,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 997 a.e.c.
+    zh:
+      text: '公元前997年'
   note: Lo hacen rey de Israel y se queda a vivir allí.
   reason: 1Re 12:3, 20, 25 lo pone en Siquem. Fecha del suceso division-del-reino.
   sources:
@@ -69,6 +78,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们立他作以色列王，他住在那里。'
+    reason: '王上12:3、20、25说他在示剑。“王国分裂”事件的日期。'
 - order: 3
   place: penuel
   reference: 1Re 12:25
@@ -80,6 +92,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 997 a.e.c.
+    zh:
+      text: '公元前997年'
   note: Sale de Siquem para reconstruirla.
   reason: '1Re 12:25: sale de Siquem y reconstruye Penuel. Fecha del suceso jeroboan-fortifica-siquem-y-penuel.'
   sources:
@@ -88,6 +102,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他从示剑出来，去重建那城。'
+    reason: '王上12:25：他从示剑出来，重建毗努伊勒。“耶罗波安加固示剑和毗努伊勒”事件的日期。'
 - order: 4
   place: betel
   reference: 1Re 12:29-33
@@ -99,6 +116,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 15 de bul (hesván) de 997 a.e.c.
+    zh:
+      text: '公元前997年布勒月（西弯月）15日'
     detail:
       month: hesvan
       day: 15
@@ -110,3 +129,12 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '他在八月十五日上坛献祭。另一只牛犊在但，经文没有说他去过那里。'
+    reason: '王上12:32、33说他在伯特利的坛前。“耶罗波安在伯特利设立自己的节期”事件的日期。'
+zh:
+  name: '耶罗波安从埃及回来'
+  summary: '所罗门死后，人们派人去叫在埃及的耶罗波安。他在示剑替百姓向罗波安说话，被立为十个支派的王。他重建示剑和毗努伊勒，在伯特利设立自己的节期。'
+  reason: '王上12:2-33给出顺序：回来、示剑、毗努伊勒和伯特利。“王国分裂”、“耶罗波安加固示剑和毗努伊勒”和“耶罗波安在伯特利设立自己的节期”事件的日期。'
+  checked_on: '2026-11-27'
+  status: pending

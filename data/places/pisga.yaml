@@ -3,6 +3,8 @@ id: pisga
 name: Pisgá
 names:
 - name: Pisgá
+  zh:
+    name: '毗斯迦'
 type: mountain
 lat: 31.767778
 lon: 35.725556
@@ -29,11 +31,27 @@ links:
 - title: 'Perspicacia: «Pisgá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pisg%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比斯迦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%96%AF%E8%BF%A6/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 - title: Números 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/23/
   type: bible
+  zh:
+    title: '民数记 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/23/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '毗斯迦'
+  summary: '亚巴琳山脉北部的山顶，在死海以东，与尼波山相邻。以色列在山下的一条谷中安营；巴兰在那里祝福了以色列，摩西从这山顶看见了应许之地。'
+  reason: '《洞悉圣经》“毗斯迦”和“尼波”第3条：毗斯迦可能是尼波的一部分，或反之；民21:20；23:14。OpenBible：仅取该点。'
+  coord_note: 'OpenBible将其定位于鲁吉姆锡亚加。《洞悉圣经》说，圣经并不反对将其定位于尼波山西北的拉斯锡亚加，但确切地点不详。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 32 e.c., tras la Pascua
+  zh:
+    text: '公元32年，逾越节之后'
 narrative_order:
   series: a7
   order: 54
@@ -38,3 +40,10 @@ sources:
 - jy-cap-58
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '医治叙利腓尼基妇人的女儿，喂饱四千人'
+  summary: '耶稣去推罗和西顿一带，因着一位当地妇人的信心，医治了她的女儿。后来，他在低加坡医治了一个聋子，用七个饼喂饱了四千人。'
+  reason: '附录A7-D第13行：腓尼基和低加坡。《洞悉圣经》“低加坡”（第8段）把这两件事都定在32年逾越节之后；“腓尼基”（第10段）描述了他到海边的探访。'
+  checked_on: '2026-11-25'
+  status: pending

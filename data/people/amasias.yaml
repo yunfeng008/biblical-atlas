@@ -3,6 +3,8 @@ id: amasias
 name: Amasías
 names:
 - name: Amasías
+  zh:
+    name: 亚玛谢
 date:
   from: -857
   to: -828
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 858-829 a.e.c.
+  zh:
+    text: 公元前858-829年
 summary: Hijo de Jehoás. Venció a Edom en el valle de la Sal, pero adoró sus dioses. Retó a Jehoás de Israel, perdió en Bet-Semes
   y murió a manos de conspiradores en Lakís.
 reason: Perspicacia «Amasías», núm. 2; 2Re 14:1-20 y 2Cr 25.
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Amasías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amas%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E8%B0%A2/
 - title: 2 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/14/
   type: bible
+  zh:
+    title: 列王纪下 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/14/
 relations:
 - type: kin
   person: jehoas-de-juda
@@ -44,6 +54,8 @@ relations:
   reason: Hijo de Jehoás (2Re 14:1).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 约阿施的儿子（王下14:1）。
 - type: succeeds
   person: jehoas-de-juda
   inferred: false
@@ -55,6 +67,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 父亲被杀后他登基作王（王下12:21）。
 - type: died_in
   place: lakis
   inferred: false
@@ -65,6 +79,8 @@ relations:
   reason: Huyó a Lakís y allí lo mataron (2Re 14:19).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 他逃到拉吉，在那里被杀（王下14:19）。
 - type: kin
   person: jehoadin
   word: mother
@@ -77,6 +93,8 @@ relations:
   reason: '2Re 14:2: su madre se llamaba Jehoadín.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下14:2：他母亲名叫约耶但。
 - type: kin
   person: david
   word: ancestor
@@ -86,6 +104,8 @@ relations:
   reason: 2Re 14:3 llama a David su antepasado.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下14:3称大卫是他的先祖。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -95,6 +115,8 @@ relations:
   reason: '2Re 14:2: reinó veintinueve años en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下14:2：他在耶路撒冷作王二十九年。
 - type: tie
   person: jehoas-de-israel
   word: enemy
@@ -106,6 +128,8 @@ relations:
   reason: '2Re 14:8-13: Amasías reta a Jehoás de Israel, que lo vence y lo captura en Bet-Semes.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下14:8-13：亚玛谢挑战以色列王约阿施，约阿施打败他，在伯示麦俘虏了他。
 - type: kin
   person: ocozias-de-juda
   word: grandfather
@@ -116,6 +140,8 @@ relations:
   reason: 2Re 14:13 lo llama hijo de Jehoás, hijo de Ocozías.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下14:13称他为约阿施的儿子、约阿施是亚哈谢的儿子。
 - type: kin
   person: jecolias
   word: wife
@@ -127,15 +153,27 @@ relations:
   reason: Perspicacia «Jecolías» la llama esposa de Amasías; 2Re 15:1, 2 la da como madre de su hijo Azarías.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“耶可利雅”称她为亚玛谢的妻子；王下15:1、2说她是他的儿子亚撒利雅的母亲。
 perspicacia: 1200000224#2
 disambiguation: Rey de Judá, hijo de Jehoás; no es el sacerdote de Betel que se enfrentó al profeta Amós.
 history:
 - date: '2026-09-30'
   change: Bet-Semes con la grafía de la TNM (2Re 14:11, 13), la misma del nombre de su ficha.
   source: 2-reyes-14
+  zh:
+    change: 伯示麦按新世界译本的写法（王下14:11、13），和同名地点卡片一致。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - amasias-sacerdote-de-betel
 - amasias-padre-de-josa
 - amasias-hijo-de-hilquias
+
+zh:
+  disambiguation: 犹大王亚玛谢，约阿施的儿子；不是和先知阿摩司冲突的伯特利祭司。
+  name: 亚玛谢
+  reason: 《洞悉圣经》“亚玛谢”第2条；王下14:1-20和代下25。
+  summary: 约阿施的儿子。他在盐谷打败以东，却敬拜以东的神。他挑战以色列王约阿施，在伯示麦战败，后来死于拉吉的阴谋者之手。
+  checked_on: '2026-11-27'
+  status: pending

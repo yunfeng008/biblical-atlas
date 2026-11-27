@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y c. 1080 a.e.c. (tiempo narrativo: desde la victoria de Mizpá hasta su muerte)'
+  zh:
+    text: '约公元前1173年到约1080年之间（叙事时间：从米斯巴胜利到他去世）'
 repeats: yearly
 companions: []
 summary: Cada año Samuel sale de su casa en Ramá, juzga a Israel en Betel, Guilgal y Mizpá y vuelve a Ramá, donde también
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y c. 1080 a.e.c. (tiempo narrativo: desde la victoria de Mizpá hasta su muerte)'
+    zh:
+      text: '约公元前1173年到约1080年之间（叙事时间：从米斯巴胜利到他去世）'
   note: Salida. Su casa, donde también juzga y tiene un altar.
   reason: '1Sa 7:17 dice que después vuelve a Ramá porque allí está su casa. Suceso ancla: samuel-juzga-a-israel-en-su-recorrido-anual
     (tiempo narrativo, hasta su muerte antes de c. 1080).'
@@ -49,6 +53,9 @@ stops:
   - it-rama
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发。他的家，他在那里审判，也筑了一座坛。'
+    reason: '撒上7:17说他后来回到拉玛，因为他的家在那里。锚定事件：“撒母耳在每年巡回中审判以色列”（叙事时间，到他去世，在约1080年之前）。'
 - order: 2
   place: betel
   reference: 1Sa 7:16
@@ -60,6 +67,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y c. 1080 a.e.c. (tiempo narrativo: desde la victoria de Mizpá hasta su muerte)'
+    zh:
+      text: '约公元前1173年到约1080年之间（叙事时间：从米斯巴胜利到他去世）'
   note: null
   reason: '1Sa 7:16 nombra Betel en primer lugar de su recorrido anual. Suceso ancla: samuel-juzga-a-israel-en-su-recorrido-anual
     (tiempo narrativo, hasta su muerte antes de c. 1080).'
@@ -68,6 +77,8 @@ stops:
   - it-samuel
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒上7:16把伯特利列为他每年巡回的第一站。锚定事件：“撒母耳在每年巡回中审判以色列”（叙事时间，到他去世，在约1080年之前）。'
 - order: 3
   place: guilgal
   reference: 1Sa 7:16
@@ -79,6 +90,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y c. 1080 a.e.c. (tiempo narrativo: desde la victoria de Mizpá hasta su muerte)'
+    zh:
+      text: '约公元前1173年到约1080年之间（叙事时间：从米斯巴胜利到他去世）'
   note: Perspicacia «Guilgal» no sabe si es el del Jordán o otro del mismo nombre; la ficha es la del Jordán.
   reason: '1Sa 7:16 nombra Guilgal en segundo lugar. Perspicacia «Guilgal», núm. 1, deja abierta la identificación, y el suceso
     ancla no lo pone entre sus lugares. Suceso ancla: samuel-juzga-a-israel-en-su-recorrido-anual (tiempo narrativo, hasta
@@ -88,6 +101,9 @@ stops:
   - it-guilgal
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '《洞悉圣经》“吉甲”条不知道是约旦河边的吉甲还是另一个同名的地方；档案用的是约旦河边的那个。'
+    reason: '撒上7:16第二个提到吉甲。《洞悉圣经》“吉甲”条第1条没有定是哪一个，锚定事件也没有把它列在地点里。锚定事件：“撒母耳在每年巡回中审判以色列”（叙事时间，到他去世，在约1080年之前）。'
 - order: 4
   place: mizpa-de-benjamin
   reference: 1Sa 7:16
@@ -99,6 +115,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y c. 1080 a.e.c. (tiempo narrativo: desde la victoria de Mizpá hasta su muerte)'
+    zh:
+      text: '约公元前1173年到约1080年之间（叙事时间：从米斯巴胜利到他去世）'
   note: null
   reason: '1Sa 7:16 nombra Mizpá en tercer lugar. Suceso ancla: samuel-juzga-a-israel-en-su-recorrido-anual (tiempo narrativo,
     hasta su muerte antes de c. 1080).'
@@ -107,6 +125,8 @@ stops:
   - it-samuel
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒上7:16第三个提到米斯巴。锚定事件：“撒母耳在每年巡回中审判以色列”（叙事时间，到他去世，在约1080年之前）。'
 - order: 5
   place: ramataim-zofim
   reference: 1Sa 7:17
@@ -118,6 +138,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y c. 1080 a.e.c. (tiempo narrativo: desde la victoria de Mizpá hasta su muerte)'
+    zh:
+      text: '约公元前1173年到约1080年之间（叙事时间：从米斯巴胜利到他去世）'
   note: Llegada. El recorrido se repite cada año.
   reason: '1Sa 7:17: vuelve a Ramá al acabar la vuelta. Suceso ancla: samuel-juzga-a-israel-en-su-recorrido-anual (tiempo
     narrativo, hasta su muerte antes de c. 1080).'
@@ -127,3 +149,12 @@ stops:
   - it-rama
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达。巡回每年重复。'
+    reason: '撒上7:17：走完一圈，他回到拉玛。锚定事件：“撒母耳在每年巡回中审判以色列”（叙事时间，到他去世，在约1080年之前）。'
+zh:
+  name: '撒母耳每年的巡回'
+  summary: '撒母耳每年从拉玛的家出发，在伯特利、吉甲和米斯巴审判以色列，又回拉玛，在那里也审判。这条路线他一生都在重复。'
+  reason: '撒上7:15-17给出次序，7:16说他每年都走一遍。《洞悉圣经》“撒母耳”条第7段描述了同一条路线。jw.org 上没有年份：从米斯巴胜利到撒母耳去世，在约1080年之前。'
+  checked_on: '2026-11-27'
+  status: pending

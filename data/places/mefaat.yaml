@@ -3,6 +3,8 @@ id: mefaat
 name: Mefaat
 names:
 - name: Mefaat
+  zh:
+    name: 米法押
 type: city
 lat: 31.85747
 lon: 35.931608
@@ -24,11 +26,27 @@ links:
 - title: 'Perspicacia: «Mefaat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mefaat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米法押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%B3%95%E6%8A%BC/
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: 约书亚记 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: 约书亚记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  coord_note: OpenBible 先列出的是乌姆·拉萨斯；我们取特尔·贾瓦，在安曼以南，《洞悉圣经》引用的认定。
+  name: 米法押
+  reason: 《洞悉圣经》“米法押”；书13:18。OpenBible：只取这个点。
+  summary: 约旦河东流便的一座城，后来分给米拉利的子孙利未人。大约八个世纪后，耶利米时代，它受摩押统治。
+  checked_on: '2026-11-25'
+  status: pending

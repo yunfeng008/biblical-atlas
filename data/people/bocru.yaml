@@ -3,6 +3,8 @@ id: bocru
 name: Bocrú
 names:
 - name: Bocrú
+  zh:
+    name: 波基路
 perspicacia: '1200000781'
 summary: Benjamita, hijo de Azel, descendiente del rey Saúl y de Jonatán.
 reason: Perspicacia «Bocrú»; 1Cr 8:33-38.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Bocrú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bocr%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“波基路”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E5%9F%BA%E8%B7%AF/
 relations:
 - type: kin
   person: azel
@@ -25,5 +30,14 @@ relations:
   reason: 1Cr 8:38 lo cuenta entre los hijos de Azel.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:38把他算在亚色的儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 波基路
+  reason: 《洞悉圣经》“波基路”；代上8:33—38。
+  summary: 便雅悯人，亚色的儿子，扫罗王和约拿单的后代。
+  checked_on: '2026-11-27'
+  status: pending

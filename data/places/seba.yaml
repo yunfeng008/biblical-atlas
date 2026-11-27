@@ -3,6 +3,8 @@ id: seba
 name: Sebá
 names:
 - name: Sebá
+  zh:
+    name: '示巴'
 type: region
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
   note: 'Centro: punto que OpenBible da a Cus, la Etiopía antigua, al lado de Meroe. Radio nuestro.'
   coord_source: openbible:ac5a1ec
   coord_url: https://www.openbible.info/geo/ancient/ac5a1ec/cush-1
+  zh:
+    name: '古埃塞俄比亚旁边或境内，可能在麦罗埃一带'
+    reason: '《洞悉圣经》根据以赛亚书推断，西巴与埃塞俄比亚接壤或位于其境内；该书引用的约瑟夫则把它定在尼罗河畔的麦罗埃。'
+    note: '中心：OpenBible给古实（古埃塞俄比亚）的点，在麦罗埃旁边。半径是我们定的。'
 summary: Tierra del este de África cuyos habitantes se llamaban sabeos; Is 45:14 los describe como gente alta. Sl 72:10 la
   pone entre los lugares lejanos cuyos reyes traerán regalos. No es Saba, el reino de Arabia.
 reason: 'Perspicacia «Sebá», núm. 2; Sl 72:10. OpenBible no tiene ficha de Sebá: la zona se centra en su punto de Cus.'
@@ -42,13 +48,27 @@ links:
 - title: 'Perspicacia: «Sebá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Seb%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%B7%B4/'
 - title: Salmo 72 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/72/
   type: bible
+  zh:
+    title: '诗篇 72（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/72/'
 history:
 - date: '2026-09-30'
   change: Se añade que Is 45:14 describe a los sabeos como gente alta; Perspicacia «Sabeos», núm. 2, y «Sebá», núm. 2, los
     hacen habitantes de Sebá.
   source: isaias-45
+  zh:
+    change: '补上赛45:14把示巴人描述为身材高大的人；《洞悉圣经》“示巴人”第2条和“示巴”第2条认为他们是示巴的居民。'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '示巴'
+  summary: '东非的一片土地，居民称为示巴人；赛45:14把他们描述为身材高大的人。诗72:10把它列在遥远之地当中，那里的君王要带来礼物。它不是阿拉伯的示巴王国。'
+  reason: '《洞悉圣经》“示巴”，第2条；诗72:10。OpenBible没有示巴条目：该区域以其古实点为中心。'
+  checked_on: '2026-11-27'
+  status: pending

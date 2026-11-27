@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 a.e.c.-14 e.c.
+  zh:
+    text: '公元前31年–公元14年'
 person: augusto
 places:
 - roma
@@ -23,3 +25,10 @@ sources:
 search: César Augusto
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '奥古斯都，罗马皇帝'
+  summary: '屋大维从公元前31年起成为帝国的唯一统治者；四年后得到奥古斯都的头衔。他的人口登记令使约瑟和马利亚去了伯利恒。'
+  reason: '《洞悉圣经》“凯撒”条的附框给出公元前31年到公元14年；“奥古斯都”条定出头衔的日期（公元前27年1月16日）和他的死期（公元14年8月17日）。'
+  search: '凯撒·奥古斯都'
+  checked_on: '2026-11-25'
+  status: pending

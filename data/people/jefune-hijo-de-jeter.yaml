@@ -3,6 +3,8 @@ id: jefune-hijo-de-jeter
 name: Jefuné
 names:
 - name: Jefuné
+  zh:
+    name: 耶孚尼
 perspicacia: 1200002414#2
 disambiguation: Jefuné hijo de Jéter, aserita; no Jefuné el quenizita, padre del espía Caleb.
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Jefuné»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jefun%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶孚尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%AD%9A%E5%B0%BC/
 relations:
 - type: kin
   person: jeter-de-aser
@@ -26,5 +31,15 @@ relations:
   reason: 1Cr 7:38 lo cuenta entre los hijos de Jéter.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:38把他算在耶帖的儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶孚尼
+  disambiguation: 耶帖的儿子耶孚尼，亚设人；不是基尼洗人耶孚尼，探子迦勒的父亲。
+  summary: 亚设的显要人物，耶帖的儿子。
+  reason: 《洞悉圣经》“耶孚尼”第2条；代上7:38、40。
+  checked_on: '2026-11-27'
+  status: pending

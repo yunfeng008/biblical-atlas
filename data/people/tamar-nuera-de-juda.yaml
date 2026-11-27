@@ -3,6 +3,8 @@ id: tamar-nuera-de-juda
 name: Tamar
 names:
 - name: Tamar
+  zh:
+    name: 他玛
 perspicacia: 1200004313#1
 disambiguation: La nuera de Judá, madre de Pérez; no la hija de David ni la de Absalón.
 summary: Viuda de Er y después de Onán, hijos de Judá. Consiguió del propio Judá el heredero que se le negaba y dio a luz
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Tamar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tamar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“塔玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A1%94%E7%8E%9B/
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -31,6 +36,16 @@ relations:
   reason: 'Gé 38:11, 13, 24: Judá es su suegro y ella, su nuera.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创38:11、13、24：犹大是她的公公，她是犹大的儿媳。
 distinct_from:
 - tamar-hija-de-david
 - tamar-hija-de-absalon
+
+zh:
+  disambiguation: 犹大的儿媳他玛，法勒斯的母亲，不是大卫的女儿，也不是押沙龙的女儿。
+  name: 他玛
+  reason: 《洞悉圣经》“他玛”第1条（创38:6-30）；得4:12。
+  summary: 珥的遗孀，后来又作了俄南的遗孀，两人都是犹大的儿子。她从犹大本人那里得到了被拒绝的后嗣，生了双胞胎法勒斯和谢拉。
+  checked_on: '2026-11-27'
+  status: pending

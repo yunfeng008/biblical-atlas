@@ -3,14 +3,25 @@ id: guibea-de-benjamin
 name: Guibeá
 names:
 - name: Guibeá
+  zh:
+    name: '基比亚'
 - name: Guibeá de Saúl
   note: 1Sa 11:4 es la primera vez; también 2Sa 21:6.
+  zh:
+    name: '扫罗的基比亚'
+    note: '撒上11:4第一次出现这个名字；撒下21:6也有。'
 - name: Guibeah
   note: Otra grafía que da la nota de Jue 19:12 para todo el libro; es la que usa Perspicacia.
+  zh:
+    name: '基比亚'
+    note: '士19:12的注释给全书用的另一种拼法；《洞悉圣经》用的就是这个拼法。'
 - name: Tell el-Ful (Givʽat Shaʼul)
   modern: true
   note: Sitio con el que los eruditos suelen identificar la ciudad de Saúl, unos 5 km al norte del monte del Templo, según
     Perspicacia.
+  zh:
+    name: '富尔废丘（扫罗山）'
+    note: '学者们一般认为扫罗的城市就是这个遗址，在圣殿山以北约5公里，见《洞悉圣经》。'
 type: city
 lat: 31.823113
 lon: 35.230718
@@ -46,19 +57,37 @@ links:
 - title: 'Perspicacia: «Guibeah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guibeah/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基比亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E6%AF%94%E4%BA%9A/'
 - title: 1 Samuel 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/10/
   type: bible
+  zh:
+    title: '撒母耳记上 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/10/'
 history:
 - date: '2026-09-29'
   change: El resumen añade el crimen de Jue 19:22-28, lo que más la señala en tiempos de los jueces según Perspicacia «Guibeah»,
     núm. 2.
   source: jueces-19
+  zh:
+    change: '摘要加上士19:22-28的罪行，就是《洞悉圣经》“基比亚”第2条说的士师时代最能代表这座城的事。'
 - date: '2026-09-29'
   change: El resumen añade que Israel incendió la ciudad al vencer a Benjamín (Jue 20:37-40; Perspicacia «Guibeah», núm. 2).
   source: jueces-20
+  zh:
+    change: '摘要加上以色列人打败便雅悯后烧了这座城（士20:37-40；《洞悉圣经》“基比亚”第2条）。'
 - date: '2026-09-29'
   change: La nota de Guibeá de Saúl añade 1Sa 11:4, donde sale ese nombre por primera vez.
   source: 1-samuel-11
+  zh:
+    change: '“扫罗的基比亚”的注释加上撒上11:4，那个名字第一次出现的地方。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基比亚'
+  summary: '便雅悯在中央山脊高地上的城市，靠近耶路撒冷到拉玛的路。以色列人因为那里的人虐待一个利未人的妾而烧了这座城。这是扫罗的家乡，看来是他的都城。'
+  reason: '《洞悉圣经》“基比亚”第2条第2、5段：学者们把它放在富尔废丘，在耶路撒冷以北约5公里；撒上10:26。OpenBible：只有一个点。'
+  checked_on: '2026-11-25'
+  status: pending

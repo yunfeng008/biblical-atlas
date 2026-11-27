@@ -2,6 +2,9 @@
 id: los-judios-derrotan-a-sus-enemigos
 title: Los judíos derrotan a sus enemigos el 13 de adar
 date:
+  zh:
+    text: '公元前483年亚达月13日（我们推算）'
+    note: '《洞悉圣经》「普珥节」把哈曼的诏书定在第十二年尼散月13日，看来是公元前484年；亚达月，即同一年的第十二个月，落在公元前483年。'
   from: -482
   to: -482
   precision: day
@@ -74,9 +77,23 @@ links:
 - title: Ester 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/9/
   type: bible
+  zh:
+    title: '以斯帖记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/9/'
 - title: 'Perspicacia: «Purim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Purim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“普珥节”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%99%AE%E7%8F%A5%E8%8A%82/'
 search: trece de adar judíos se defienden hijos de Hamán
 checked_on: '2026-10-14'
 status: pending
+
+zh:
+  title: '犹太人在亚达月13日击败仇敌'
+  summary: '在他们被灭绝的指定日子，犹太人在各省自卫，得到惧怕末底改的官长支持。在书珊，他们杀了500人和哈曼的十个儿子。'
+  reason: '斯9:1-10、16、17：亚达月13日；在各省，75000个仇敌倒下，14日他们安息。《洞悉圣经》「普珥节」和「末底改」第2条。公元前483年是我们推算的。'
+  search: '亚达月十三日 犹太人自卫 哈曼众子'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,12 +3,20 @@ id: bet-horon-baja
 name: Bet-Horón Baja
 names:
 - name: Bet-Horón Baja
+  zh:
+    name: '下伯和仑'
 - name: Bet-Horón
   note: Nombre que Jos 10:10, 11 y 21:22 dan a la pareja de ciudades; Perspicacia cree que la ciudad levita quizá fue solo
     una de las dos.
+  zh:
+    name: '伯和仑'
+    note: '书10:10、11和21:22给这对城市的名称；《洞悉圣经》认为利未城可能只是两者之一。'
 - name: Beit ʽUr et Tahta (Bet Horon Tahton)
   modern: true
   note: Pueblo actual que ocupa el sitio de la ciudad baja, según Perspicacia «Bet-horón».
+  zh:
+    name: '贝特乌尔塔赫塔（下伯和仑）'
+    note: '据《洞悉圣经》“伯和仑”，现占据下城遗址的村庄。'
 type: city
 lat: 31.895
 lon: 35.083611
@@ -34,14 +42,33 @@ links:
 - title: 'Perspicacia: «Bet-horón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-hor%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯和仑”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E5%92%8C%E4%BB%91/'
 - title: Josué 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/10/
   type: bible
+  zh:
+    title: '约书亚记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/10/'
 - title: Josué 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/16/
   type: bible
+  zh:
+    title: '约书亚记 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/16/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '下伯和仑'
+  summary: '两个伯和仑中较低的那个，在上伯和仑西北西2.5公里、低约240米。它标志着约瑟和便雅悯的边界；冰雹从它的下坡处落在亚摩利人身上。'
+  reason: '《洞悉圣经》“伯和仑”第1至3段，以及“雅弗列人”；书10:11；16:3；18:13、14。18:14的山是18:13的山，在这城以南。OpenBible：仅取这些点。'
+  coord_note: '贝特乌尔塔赫塔，即《洞悉圣经》给出的下城所在地。'
+  checked_on: '2026-11-25'
+  status: pending

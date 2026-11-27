@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1729 y 1728 a.e.c. (tiempo narrativo: unos diez años después de morir Isaac y antes del traslado a Egipto)'
+  zh:
+    text: '公元前1729年到1728年之间（叙事时间：以撒死后约十年、搬到埃及之前）'
 companions:
 - levi-hijo-de-jacob
 - juda-hijo-de-jacob
@@ -47,6 +49,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1729 y 1728 a.e.c. (tiempo narrativo: unos diez años después de morir Isaac y antes del traslado a Egipto)'
+    zh:
+      text: '公元前1729年到1728年之间（叙事时间：以撒死后约十年、搬到埃及之前）'
   note: Casa de Jacob. Gé 42:5 solo dice Canaán.
   reason: 'Gé 42:5: el hambre llega a Canaán, de donde salen. Perspicacia «Jacob» lo pone en Hebrón desde antes de la venta
     de José, y «José» también. Deducción: pendiente.'
@@ -57,6 +61,9 @@ stops:
   - it-jose
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '雅各的家。创42:5只说迦南。'
+    reason: '创42:5：饥荒到了迦南，他们从那里出发。《洞悉圣经》“雅各”条说他在约瑟被卖之前就住在希伯仑，“约瑟”条也这样说。推断：待定。'
 - order: 2
   place: egipto
   reference: Gé 42:6-25
@@ -68,6 +75,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1729 y 1728 a.e.c. (tiempo narrativo: unos diez años después de morir Isaac y antes del traslado a Egipto)'
+    zh:
+      text: '公元前1729年到1728年之间（叙事时间：以撒死后约十年、搬到埃及之前）'
   note: José los acusa de espías y deja preso a Simeón hasta que traigan a Benjamín.
   reason: Gé 42:6-25 pone el encuentro con José en Egipto. Misma fecha narrativa.
   sources:
@@ -77,6 +86,9 @@ stops:
   - it-simeon
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '约瑟指控他们是奸细，扣下西缅，直到他们带便雅悯来。'
+    reason: '创42:6-25说他们在埃及遇见约瑟。叙事日期相同。'
 - order: 3
   place: hebron
   reference: Gé 42:26-38
@@ -88,6 +100,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1729 y 1728 a.e.c. (tiempo narrativo: unos diez años después de morir Isaac y antes del traslado a Egipto)'
+    zh:
+      text: '公元前1729年到1728年之间（叙事时间：以撒死后约十年、搬到埃及之前）'
   note: Vuelven a casa de Jacob; en el lugar donde se hospedan, sin nombre, uno encuentra su dinero en el costal.
   reason: 'Gé 42:29 los hace volver a Jacob, en Canaán; su casa estaba en Hebrón según Perspicacia «Jacob» y «José». Fecha
     narrativa del suceso «Los hermanos vuelven a Canaán sin Simeón». Deducción: pendiente.'
@@ -99,8 +113,19 @@ stops:
   - it-jose
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '他们回到雅各家里；在没有名字的住宿处，一个人发现钱在袋子里。'
+    reason: '创42:29说他们回到迦南的雅各那里；按《洞悉圣经》“雅各”条和“约瑟”条，他的家在希伯仑。“兄弟们没有西缅就回到迦南”事件的叙事日期。推断：待定。'
 history:
 - date: '2026-10-02'
   change: 'La salida y la vuelta pasan de Canaán, una zona con el punto en Galilea, a Hebrón, por deducción: allí dejan a Jacob
     los artículos «Jacob» y «José» en 1750.'
   source: it-jacob
+  zh:
+    change: '出发和返回从迦南（地图上的点在加利利）改为希伯仑，是推断的：1750年时，“雅各”条和“约瑟”条都把雅各放在希伯仑。'
+zh:
+  name: '约瑟的兄弟们下去买粮'
+  summary: '饥荒来了，雅各派十个儿子去埃及买粮，把便雅悯留在身边。约瑟认出他们，把他们当作奸细，又扣下西缅；回来时，他们发现钱在袋子里。'
+  reason: '创42章给出出发、停留和返回；流便（长子）替大家说话（创42:22、37）。《洞悉圣经》“雅各”条把这次行程放在以撒死后约十年。西缅留在埃及。'
+  checked_on: '2026-11-27'
+  status: pending

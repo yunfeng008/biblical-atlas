@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 16
+  zh:
+    text: '公元33年尼散月16日'
 places:
 - golgota
 - jerusalen
@@ -39,8 +41,20 @@ history:
   change: 'Pasa junto a la tumba (Jn 20:11), la del jardín del lugar de la ejecución: Gólgota va primero, como en entierro-de-jesus.
     Como su ubicación es incierta, el suceso ya no sitúa a nadie.'
   source: juan-20
+  zh:
+    change: '事发在坟墓旁边（约20:11），就是行刑地点园子里的坟墓：各各他排第一，和 entierro-de-jesus 一样。因为位置不确定，这件事不再定位任何人。'
 - date: '2026-09-29'
   change: La razón explica ahora por qué el primer lugar es el Gólgota.
   source: juan-20
+  zh:
+    change: '原因现在说明了为什么第一地点是各各他。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '向抹大拉的马利亚显现'
+  summary: '在坟墓旁边，抹大拉的马利亚起初把耶稣当成园丁，直到他叫出她的名字才认出他。耶稣派她去告诉他的弟兄。'
+  reason: '附录A7-H算出尼散月16日有五次显现，附录A7-G给出33年。事发在坟墓旁边（约20:11），就是埋葬他的园子里；《洞悉圣经》“马利亚”，第3节，第27段。'
+  search: '耶稣显现 抹大拉的马利亚'
+  checked_on: '2026-11-25'
+  status: pending

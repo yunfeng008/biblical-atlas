@@ -3,6 +3,8 @@ id: acub-hijo-de-elioenai
 name: Acub
 names:
 - name: Acub
+  zh:
+    name: 亚谷
 perspicacia: 1200000186#4
 summary: Cuarto de los siete hijos de Elioenái, entre los últimos descendientes de David que nombra la Biblia hebrea.
 reason: Perspicacia «Aqub»; 1Cr 3:24.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Aqub»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aqub/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“阿谷”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E8%B0%B7/
 relations:
 - type: kin
   person: elioenai-hijo-de-nearias
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 3:24: uno de los siete hijos de Elioenái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:24：以利约乃七个儿子之一。
 disambiguation: 'Acub núm. 4 de Perspicacia: descendiente de David, hijo de Elioenái. No el portero levita de después del
   destierro.'
 checked_on: '2026-10-14'
@@ -32,3 +39,11 @@ distinct_from:
 - acub-portero
 - acub-netineo
 - acub-levita-que-explico-la-ley
+
+zh:
+  disambiguation: 《洞悉圣经》第4条的亚谷：大卫的后代、以利约乃的儿子。不是流亡后守门的利未人。
+  name: 亚谷
+  reason: 《洞悉圣经》“亚谷”；代上3:24。
+  summary: 以利约乃七个儿子中的第四个，属希伯来语圣经提到的最后几位大卫后代。
+  checked_on: '2026-11-27'
+  status: pending

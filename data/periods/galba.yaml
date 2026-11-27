@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 68-69 e.c.
+  zh:
+    text: '公元68–69年'
 places:
 - roma
 summary: Primer emperador después de Nerón. Perspicacia no une ningún suceso bíblico a su reinado.
@@ -20,3 +22,10 @@ sources:
 search: Galba emperador
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '迦勒巴，罗马皇帝'
+  summary: '尼禄之后的第一位皇帝。《洞悉圣经》没有把任何圣经事件和他的统治联系起来。'
+  reason: '《洞悉圣经》“凯撒”条的附框（公元68–69年）和“罗马”条中公元1世纪皇帝的继位顺序。'
+  search: '迦勒巴 皇帝'
+  checked_on: '2026-11-25'
+  status: pending

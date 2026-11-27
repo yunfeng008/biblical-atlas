@@ -3,6 +3,8 @@ id: efron
 name: Efrón
 names:
 - name: Efrón
+  zh:
+    name: 以弗仑
 perspicacia: '1200001408'
 summary: Hitita, hijo de Zóhar, dueño de un campo con su cueva en Macpelá, junto a Hebrón. Se lo vendió a Abrahán por 400
   siclos de plata para sepultar a Sara.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Efrón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Efr%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以弗仑”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%BC%97%E4%BB%91/
 - title: Génesis 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/23/
   type: bible
+  zh:
+    title: 创世记 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/23/
 relations:
 - type: kin
   person: zohar-padre-de-efron
@@ -30,6 +38,8 @@ relations:
   reason: 'Gé 23:8: Efrón hijo de Zóhar.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创23:8：琐辖的儿子以弗仑。
 - type: lived_in
   place: hebron
   inferred: true
@@ -40,5 +50,14 @@ relations:
     de Hebrón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创23:2、10：他在城门口（基列亚巴，就是希伯仑）说话；《洞悉圣经》“赫”说这次买卖在希伯仑附近。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 以弗仑
+  reason: 《洞悉圣经》“以弗仑”第1条；创23:8—20。
+  summary: 赫人，琐辖的儿子，麦比拉田地连洞穴的主人，在希伯仑附近。他以400舍客勒银子卖给亚伯拉罕，埋葬撒拉。
+  checked_on: '2026-11-27'
+  status: pending

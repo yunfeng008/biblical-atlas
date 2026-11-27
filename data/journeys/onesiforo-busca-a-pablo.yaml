@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 65 e.c.
+  zh:
+    text: '约公元65年'
 companions: []
 summary: Cuando otros de Asia dejan solo a Pablo, Onesíforo lo busca por Roma hasta dar con él y lo anima sin avergonzarse
   de sus cadenas, igual que lo había servido en Éfeso.
@@ -34,6 +36,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 65 e.c.
+    zh:
+      text: '约公元65年'
   note: Su casa estaba con Timoteo, en Éfeso.
   reason: 2Ti 1:18 y 4:19 lo relacionan con Éfeso, pero el texto no dice de dónde partió; la nota de 2Ti 1:16 ni siquiera
     sabe si fue por Pablo. Salida deducida.
@@ -43,6 +47,9 @@ stops:
   - it-onesiforo
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他的家和提摩太在一起，在以弗所。'
+    reason: '提后1:18和4:19把他和以弗所联系起来，但经文没有说他从哪里出发；提后1:16的注释甚至不知道他是不是为保罗而来。出发地是推断。'
 - order: 2
   place: roma
   reference: 2Ti 1:16, 17
@@ -54,6 +61,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 65 e.c.
+    zh:
+      text: '约公元65年'
   note: null
   reason: '2Ti 1:17: estando en Roma, lo buscó con empeño y lo encontró. Suceso segundo-encierro-en-roma, c. 65.'
   sources:
@@ -61,3 +70,11 @@ stops:
   - it-onesiforo
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '提后1:17：他在罗马的时候，殷勤地找保罗，找到了他。见“第二次在罗马坐监”事件，约65年。'
+zh:
+  name: '阿尼色弗在罗马找保罗'
+  summary: '亚细亚的其他人离弃保罗时，阿尼色弗在罗马到处找他，找到了他，不以他的锁链为耻地鼓励他，就像从前在以弗所服事他一样。'
+  reason: '《洞悉圣经》“阿尼色弗”和提后1:17的学习注释把这次寻找定在保罗第二次坐监期间；见“第二次在罗马坐监”事件，约65年。'
+  checked_on: '2026-11-25'
+  status: pending

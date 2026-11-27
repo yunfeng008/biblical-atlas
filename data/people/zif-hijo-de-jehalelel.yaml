@@ -3,6 +3,8 @@ id: zif-hijo-de-jehalelel
 name: Zif
 names:
 - name: Zif
+  zh:
+    name: 细弗
 perspicacia: 1200004742#1
 disambiguation: Zif hijo de Jehalelel (núm. 1 de Perspicacia); no las ciudades de Judá llamadas Zif.
 summary: Judaíta, el primero de los cuatro hijos de Jehalelel.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Zif»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zif/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西弗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%BC%97/
 relations:
 - type: kin
   person: jehalelel-de-juda
@@ -25,5 +30,15 @@ relations:
   reason: '1Cr 4:16: uno de los hijos de Jehalelel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:16：耶哈利勒的儿子之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 耶哈利勒的儿子细弗（《洞悉圣经》第1条），不是犹大境内叫细弗的几座城。
+  name: 细弗
+  reason: 《洞悉圣经》“细弗”；代上4:16。
+  summary: 犹大人，耶哈利勒四个儿子中排第一。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: eliata
 name: Eliatá
 names:
 - name: Eliatá
+  zh:
+    name: 以利亚他
 perspicacia: '1200001299'
 summary: Hijo de Hemán. En días de David le tocó dirigir el grupo número 20 de los músicos del santuario.
 reason: Perspicacia «Eliatá»; 1Cr 25:4, 27.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Eliatá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliat%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利亚他”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A%E4%BB%96/
 relations:
 - type: kin
   person: heman-hijo-de-joel
@@ -24,5 +29,14 @@ relations:
   reason: 1Cr 25:4, 27 lo cuenta entre los hijos de Hemán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:4、27把他算在希幔的儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以利亚他
+  reason: 《洞悉圣经》“以利亚他”；代上25:4、27。
+  summary: 希幔的儿子。大卫时代，他负责指挥圣所乐师中的第二十组。
+  checked_on: '2026-11-27'
+  status: pending

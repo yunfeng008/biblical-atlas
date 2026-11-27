@@ -31,35 +31,55 @@ links:
 - title: 'Perspicacia: «Jehú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeh%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%88%B7/
 - title: 2 Reyes 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/10/
   type: bible
+  zh:
+    title: 列王纪下 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/10/
 search: Jehú Jezabel casa de Acab
 history:
 - date: '2026-09-30'
   change: 'El suceso juntaba muchas escenas de 2Re 9 y 10: la unción, las muertes de Jehoram, Ocozías y Jezabel, los hermanos
     de Ocozías y el templo de Baal. Cada una tiene su suceso; este se queda con 2Re 10:1-11.'
   source: 2-reyes-10
+  zh:
+    change: 这件事原来把王下9和10章的许多场景合在一起：受膏、约兰、亚哈谢和耶洗别之死、亚哈谢的兄弟和巴力庙。现在每个场景都有自己的事件；这件只保留王下10:1-11。
 - date: '2026-09-30'
   change: Jehoram, Ocozías, Jezabel y Eliseo pasan a sus propios sucesos de 2Re 9; en 2Re 10:1-11 solo actúa Jehú.
   source: 2-reyes-10
+  zh:
+    change: 约兰、亚哈谢、耶洗别和以利沙归到他们各自的王下9章事件里；在王下10:1-11中只有耶户在行动。
 - date: '2026-09-30'
   change: Las muertes de Jehoram, Ocozías y Jezabel pasan a sus sucesos de 2Re 9. Los 70 hijos de Acab no tienen nombre ni
     ficha.
   source: 2-reyes-10
+  zh:
+    change: 约兰、亚哈谢和耶洗别的死归到他们各自的王下9章事件里。亚哈的七十个儿子没有名字，也没有个人资料。
 - date: '2026-09-30'
   change: El resumen cuenta solo 2Re 10:1-11, que es lo que cita ahora el suceso.
   source: 2-reyes-10
+  zh:
+    change: 摘要只讲王下10:1-11，也就是这件事现在引用的经文。
 - date: '2026-09-30'
   change: La razón cita el párrafo de Perspicacia que cuenta esta escena y explica por qué no hay papeles.
   source: 2-reyes-10
+  zh:
+    change: 原因引用了《洞悉圣经》中讲述这个场景的那一段，并解释了为什么没有角色。
 - date: '2026-09-30'
   change: Salen 2 Reyes 9 y Perspicacia «Ocozías», que sostenían las escenas que ahora son otros sucesos; entran 2 Reyes 10
     y A6-A.
   source: 2-reyes-10
+  zh:
+    change: 王下9章和《洞悉圣经》“亚哈谢”去掉——它们支持的是现在属于其他事件的场景；王下10章和附表A6-A进来。
 - date: '2026-09-30'
   change: El enlace a la Biblia pasa de 2 Reyes 9 a 2 Reyes 10, el capítulo que cuenta ahora el suceso.
   source: 2-reyes-10
+  zh:
+    change: 圣经链接从列王纪下9章改成列王纪下10章，也就是现在讲述这件事的那一章。
 present:
 - jehu-de-israel
 narrative_order:
@@ -67,3 +87,11 @@ narrative_order:
   order: 10001
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 耶户除灭亚哈家
+  summary: 耶户写信挑战撒玛利亚的首领，叫他们立亚哈的一个儿子作王。他们害怕了，把七十个儿子的首级送到耶斯列，他又杀了留在那里的亚哈家的人。
+  reason: 研究3把耶户接替约兰定在约公元前905年，附表A6-A把他的统治从那一年开始算。《洞悉圣经》“耶户”第3条第9段。七十个儿子没有名字，所以不担任角色。
+  search: 耶户 耶洗别 亚哈家
+  checked_on: '2026-11-25'
+  status: pending

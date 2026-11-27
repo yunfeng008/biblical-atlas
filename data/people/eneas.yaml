@@ -3,6 +3,8 @@ id: eneas
 name: Eneas
 names:
 - name: Eneas
+  zh:
+    name: '以尼雅'
 summary: Hombre de Lida que llevaba ocho años paralítico en cama. Pedro lo curó, y muchos de Lida y de la llanura
   de Sarón se hicieron creyentes.
 reason: Perspicacia «Eneas» (párr. 2); Hch 9:32-35.
@@ -19,13 +21,21 @@ relations:
   reason: Hch 9:32, 33.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒9:32、33。'
 links:
 - title: 'Perspicacia: «Eneas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eneas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以尼雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%B0%BC%E9%9B%85/'
 - title: Hechos 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/9/
   type: bible
+  zh:
+    title: '使徒行传 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/9/'
 perspicacia: '1200000126'
 date:
   from: 36
@@ -35,5 +45,13 @@ date:
   type: anchored
   chronology: tnm
   text: 36 e.c.
+  zh:
+    text: '公元36年'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '以尼雅'
+  summary: '吕大的一个人，瘫痪在床已有八年。彼得治好了他，吕大和沙仑平原的许多人都成了信徒。'
+  reason: '《洞悉圣经》“以尼雅”（第2段）；徒9:32-35。'
+  checked_on: '2026-11-25'
+  status: pending

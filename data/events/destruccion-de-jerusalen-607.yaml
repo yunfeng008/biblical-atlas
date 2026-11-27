@@ -82,49 +82,85 @@ alternatives:
     type: anchored
     chronology: secular
     text: 587 o 586 a.e.c.
+    zh:
+      text: '公元前587或586年'
   sources:
   - w11-jerusalen-1
   - w11-jerusalen-2
   note: Muchos historiadores la fechan en 587 o 586, apoyados en historiadores clásicos, el Canon de Tolomeo y tablillas babilónicas.
     La Atalaya explica por qué los setenta años bíblicos llevan a 607.
+  zh:
+    note: '许多历史学家把它定在公元前587或586年，依据是古典历史学家、托勒密王表和巴比伦泥板。《守望台》解释了为什么圣经的七十年指向公元前607年。'
 links:
 - title: 'Perspicacia: «Jerusalén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerusal%C3%A9n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶路撒冷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E8%B7%AF%E6%92%92%E5%86%B7/'
 - title: 'Perspicacia: «Sedequías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sedequ%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西底家”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%BA%95%E5%AE%B6/'
 - title: 'Perspicacia: «Cronología»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cronolog%C3%ADa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“年代学”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B9%B4%E4%BB%A3%E5%AD%A6/'
 - title: 2 Reyes 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/25/
   type: bible
+  zh:
+    title: '列王纪下 25（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/25/'
 search: destrucción de Jerusalén 607
 history:
 - date: '2026-09-30'
   change: 'Riblá sale de los lugares: el juicio de Sedequías y la ejecución de los principales son sucesos aparte (2Re 25:6,
     7, 18-21).'
   source: 2-reyes-25
+  zh:
+    change: '利比拉从地点中去掉：对西底家的审判和处死首领是单独的事件（王下25:6、7、18-21）。'
 - date: '2026-09-30'
   change: Entra Nebuzaradán, que dirigió la destrucción (2Re 25:8-11); sale Sedequías, que ya estaba preso en Riblá o camino
     de Babilonia (2Re 25:6, 7).
   source: 2-reyes-25
+  zh:
+    change: '尼布撒拉旦进来，他指挥了毁灭（王下25:8-11）；西底家出去，他当时已经被囚在利比拉或在去巴比伦的路上（王下25:6、7）。'
 - date: '2026-09-30'
   change: 'Sedequías no estaba en Jerusalén cuando la quemaron: lo habían llevado a Riblá (2Re 25:6-8; Perspicacia «Nebuzaradán»).'
   source: 2-reyes-25
+  zh:
+    change: '西底家不在耶路撒冷被烧的时候：他们把他带到了利比拉（王下25:6-8；《洞悉圣经》“尼布撒拉旦”）。'
 - date: '2026-09-30'
   change: El suceso queda en la quema y el saqueo de ab; el asedio, la captura y el juicio de Sedequías y las ejecuciones
     de Riblá son sucesos aparte.
   source: 2-reyes-25
+  zh:
+    change: '这件事只限于阿布月的焚烧和抢掠；围城、抓捕、对西底家的审判和在利比拉的处决是单独的事件。'
 - date: '2026-09-30'
   change: El resumen cuenta solo la destrucción de ab; la brecha, la huida y el juicio de Sedequías pasan a sus propios sucesos.
   source: 2-reyes-25
+  zh:
+    change: '概述只讲阿布月的毁灭；攻破缺口、逃跑和对西底家的审判归入各自的事件。'
 - date: '2026-09-30'
   change: La razón cita a Perspicacia «Nebuzaradán», que explica los días 7 y 10 de ab.
   source: 2-reyes-25
+  zh:
+    change: '原因引用《洞悉圣经》“尼布撒拉旦”，解释阿布月7日和10日。'
 narrative_order:
   series: 2-reyes
   order: 25008
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '巴比伦毁灭耶路撒冷'
+  summary: '攻陷一个月后，尼布撒拉旦来到。他们烧了圣殿、王宫和房屋，拆了城墙，带走圣殿的铜和器皿，把剩下的人几乎都掳到巴比伦去。'
+  reason: '研究3第6段和图表（公元前607年，五月）；《洞悉圣经》“尼布撒拉旦”：他在阿布月7日来到，10日烧了圣殿（王下25:8；耶52:12、13）；“耶路撒冷”第35段。'
+  search: '耶路撒冷毁灭 607'
+  checked_on: '2026-11-25'
+  status: pending

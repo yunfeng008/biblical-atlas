@@ -3,6 +3,8 @@ id: abel-mehola
 name: Abel-Meholá
 names:
 - name: Abel-Meholá
+  zh:
+    name: '亚伯米何拉'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,9 @@ candidates:
     de OpenBible en esa zona.
   coord_source: openbible:a5a1bdd
   coord_url: https://www.openbible.info/geo/ancient/a5a1bdd/abel-meholah
+  zh:
+    name: '约旦河以西的特尔阿布苏斯'
+    reason: '《洞悉圣经》（第4、5段）倾向于约旦河以西，伯善以南约15公里。该点是OpenBible在该区域的首个认定。'
 - name: Tell el-Maqlub, al este del Jordán
   geometry:
     type: point
@@ -37,6 +42,9 @@ candidates:
   reason: Propuesta desde 1951 (párr. 3); Perspicacia da razones en contra (párr. 4-5). Punto de OpenBible.
   coord_source: openbible:a5a1bdd
   coord_url: https://www.openbible.info/geo/ancient/a5a1bdd/abel-meholah
+  zh:
+    name: '约旦河以东的特尔马格卢布'
+    reason: '1951年以来的提议（第3段）；《洞悉圣经》提出反对理由（第4、5段）。OpenBible的点。'
 summary: Hogar de Eliseo, donde Elías lo encontró arando; antes, hasta sus afueras huyeron los madianitas vencidos por Gedeón.
   No se sabe dónde estaba; Perspicacia se inclina por el oeste del Jordán, al sur de Bet-seán.
 reason: 'Perspicacia «Abel-meholá», párr. 1-5; Jue 7:22; 1Re 19:16-19. Sin identificación segura: dos candidatos.'
@@ -50,16 +58,32 @@ links:
 - title: 'Perspicacia: «Abel-meholá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abel-mehol%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚伯米何拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BC%AF%E7%B1%B3%E4%BD%95%E6%8B%89/'
 - title: 1 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/19/
   type: bible
+  zh:
+    title: '列王纪上 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/19/'
 history:
 - date: '2026-09-29'
   change: El resumen no nombraba la huida de Madián de Jue 7:22, la primera vez que sale la ciudad según Perspicacia «Abel-meholá»,
     párr. 2.
   source: jueces-7
+  zh:
+    change: '摘要未提及士7:22米甸人的逃亡，据《洞悉圣经》“亚伯米何拉”第2段，这是该城首次出现。'
 - date: '2026-09-29'
   change: Se añade Jue 7:22, que Perspicacia usa para situar la ciudad al oeste del Jordán.
   source: jueces-7
+  zh:
+    change: '增补士7:22，《洞悉圣经》用它将该城定位于约旦河以西。'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '亚伯米何拉'
+  summary: '以利沙的家乡，以利亚在那里遇见他耕地；此前，被基甸击败的米甸人逃到其郊外。地点不明；《洞悉圣经》倾向于约旦河以西、伯善以南。'
+  reason: '《洞悉圣经》“亚伯米何拉”第1至5段；士7:22；王上19:16-19。无确切认定：两个候选。'
+  checked_on: '2026-11-25'
+  status: pending

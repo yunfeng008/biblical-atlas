@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1919 a.e.c.
+  zh:
+    text: '公元前1919年'
 companions: []
 summary: Al amanecer, los ángeles sacan de Sodoma a Lot con su mujer y sus dos hijas. Lot pide quedarse en Zóar; su esposa
   mira atrás. Después, con miedo, sube con sus hijas a una cueva de las montañas.
@@ -39,6 +41,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1919 a.e.c.
+    zh:
+      text: '公元前1919年'
   note: 'Sodoma no tiene punto seguro: el mapa no la dibuja.'
   reason: Gé 19:15, 16 cuenta cómo los ángeles los sacan de la ciudad de la mano. Fecha del suceso «Lot sale de Sodoma y huye
     a Zóar».
@@ -49,6 +53,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '所多玛没有确定的地点，地图上没有标出。'
+    reason: '创19:15、16讲天使怎样拉着他们的手把他们带出城。日期见“罗得离开所多玛，逃往琐珥”事件。'
 - order: 2
   place: zoar
   reference: Gé 19:18-23, 30
@@ -60,6 +67,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1919 a.e.c.
+    zh:
+      text: '公元前1919年'
   note: Pequeña ciudad que se salva por su ruego. Zóar no tiene punto en el mapa.
   reason: Gé 19:22, 23 lo hace llegar a Zóar al salir el sol, y Gé 19:30 lo saca de allí por miedo. Fecha de los sucesos de
     la huida y de la destrucción.
@@ -69,10 +78,15 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '小城因他的恳求而得救。地图上没有标出琐珥。'
+    reason: '创19:22、23说他在日出时到达琐珥，创19:30说他因害怕离开那里。日期见逃亡和毁灭的事件。'
 - order: 3
   place: null
   unknown_area:
     words: la región montañosa
+    zh:
+      words: '山区'
     guesses:
     - name: montes junto a Zóar
       type: ellipse
@@ -87,6 +101,10 @@ stops:
         del mar Muerto, y llama cercana a la región de la cueva.
       checked_on: '2026-10-02'
       status: conjecture
+      zh:
+        name: '琐珥附近的山'
+        note: '我们画的椭圆，覆盖琐珥以东隆起的山区边缘，离它首选的候选地点不到20公里。没有资料给出轮廓。'
+        reason: '《洞悉圣经》“琐珥”条说，据推测，这座城在摩押或附近，靠近它的山区，在死海东南，并称洞所在的地区很近。'
   reference: Gé 19:30
   date:
     from: -1918
@@ -96,6 +114,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1919 a.e.c.
+    zh:
+      text: '公元前1919年'
   note: Con miedo de seguir en Zóar, sube con sus hijas a vivir en una cueva. La fuente no nombra esos montes.
   reason: Gé 19:30 lo saca de Zóar hacia la región montañosa. Perspicacia «Zóar» la llama cercana y no la sitúa. Fecha del
     viaje.
@@ -105,3 +125,12 @@ stops:
   - it-lot
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他害怕继续住在琐珥，带着女儿上山住进洞里。资料没有提到这些山的名字。'
+    reason: '创19:30说他从琐珥出来，往山区去。《洞悉圣经》“琐珥”条称那山区很近，但没有标出它的位置。日期见这次行程。'
+zh:
+  name: '罗得逃离所多玛，前往琐珥'
+  summary: '天亮时，天使把罗得和妻子、两个女儿带出所多玛。罗得请求留在琐珥；他的妻子回头看。之后，他因害怕，带着女儿上山住进洞里。'
+  reason: '创19:12-30给出出发地、在琐珥避难和上山。研究3把所多玛的审判定在公元前1919年。'
+  checked_on: '2026-11-25'
+  status: pending

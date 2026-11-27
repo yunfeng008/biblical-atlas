@@ -3,13 +3,24 @@ id: saalbim
 name: Saalbim
 names:
 - name: Saalbim
+  zh:
+    name: '沙拉宾'
 - name: Saalabín
   note: Así la llama Jos 19:42; por lo general se considera la misma ciudad.
+  zh:
+    name: '沙拉宾'
+    note: '书19:42这样称呼它；一般认为这是同一座城。'
 - name: Saalbón
   note: Quizá otro nombre de la ciudad (2Sa 23:32), según Perspicacia.
+  zh:
+    name: '沙本'
+    note: '据《洞悉圣经》，可能是该城的另一个名字（撒下23:32）。'
 - name: Selbit (Tel Shaʽalvim)
   modern: true
   note: Aldea abandonada con la que Perspicacia identifica la ciudad; al parecer su nombre conserva el bíblico.
+  zh:
+    name: '塞勒比特（特尔沙阿尔维姆）'
+    note: '被废弃的村庄，《洞悉圣经》用它来指认该城；其名称看来保留了圣经中的名字。'
 type: city
 lat: 31.86981
 lon: 34.98714
@@ -31,8 +42,21 @@ links:
 - title: 'Perspicacia: «Saalbim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Saalbim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“沙宾”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E5%AE%BE/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '沙拉宾'
+  summary: '但边界的一座城，约瑟家使那里的亚摩利人服劳役。后来这城供应所罗门的餐桌。它位于耶路撒冷西北偏西约25公里处。'
+  reason: '《洞悉圣经》“沙宾”和“沙利宾”；书19:42；士1:35；王上4:9。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在塞尔比特（特尔沙阿勒维姆）的地点。'
+  checked_on: '2026-11-27'
+  status: pending

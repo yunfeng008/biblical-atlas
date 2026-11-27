@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1070 a.e.c. (tiempo narrativo: cuando el Arca llegó a Jerusalén)'
+  zh:
+    text: 约公元前1070年（叙事时间：约柜运到耶路撒冷时）
 narrative_order:
   series: 1-cronicas
   order: 16039
@@ -39,5 +41,15 @@ links:
 - title: 1 Crónicas 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/16/
   type: bible
+  zh:
+    title: 历代志上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/16/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: 撒督和众祭司在基遍的会幕前事奉
+  summary: 约柜留在耶路撒冷期间，撒督和其他祭司每天早晚在基遍的会幕献燔祭，希幔和耶杜顿任乐师。
+  reason: 代上16:39-42，与约柜前的事奉同时进行。《洞悉圣经》“撒督”第1条和“基遍”：大卫在世时，会幕移到基遍，撒督在那里供职一段时间。研究3：1070年之后。
+  checked_on: '2026-11-25'
+  status: pending

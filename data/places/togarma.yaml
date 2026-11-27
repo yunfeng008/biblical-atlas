@@ -3,8 +3,13 @@ id: togarma
 name: Togarmá
 names:
 - name: Togarmá
+  zh:
+    name: '陀迦玛'
 - name: Casa de Togarmá
   note: Así la nombra Eze 27:14.
+  zh:
+    name: '陀迦玛家'
+    note: '结27:14这样称呼它。'
 type: region
 lat: 40.383333
 lon: 44.95
@@ -29,8 +34,23 @@ links:
 - title: 'Perspicacia: «Togarmá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Togarm%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“陀迦玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%99%80%E8%BF%A6%E7%8E%9B/'
 - title: Ezequiel 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/27/
   type: bible
+  zh:
+    title: '以西结书 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/27/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '陀迦玛'
+  summary: '陀迦玛子孙的地区，陀迦玛是挪亚的曾孙，在遥远的北方。它用马、战马和骡子换推罗的货物；几位注释者把它和亚美尼亚人联系起来。'
+  reason: '《洞悉圣经》“陀迦玛”第2条；结27:14。亚美尼亚的传统说他们来自陀迦玛的儿子海克。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 首先列出安纳托利亚的特加拉玛；我们取它的另一个认定，亚美尼亚，因为《洞悉圣经》收录了几位注释者把陀迦玛和亚美尼亚人联系起来的说法。'
+  not_claimed:
+  - '它就是亚美尼亚：《洞悉圣经》只说几位注释者把它和亚美尼亚人联系起来。'
+  checked_on: '2026-11-25'
+  status: pending

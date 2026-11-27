@@ -3,8 +3,13 @@ id: tarea
 name: Tarea
 names:
 - name: Tarea
+  zh:
+    name: 塔利亚
 - name: Tahrea
   note: Así lo llama 1Cr 9:41; Perspicacia «Tahrea» lo identifica con Tarea.
+  zh:
+    name: 塔利亚
+    note: 代上9:41这样称呼他；《洞悉圣经》“塔利亚”认为他就是塔利亚。
 perspicacia: '1200004324'
 summary: Descendiente de Saúl por la línea de Jonatán, hijo de Miqueas. También se le llama Tahrea.
 reason: Perspicacia «Tarea»; 1Cr 8:33-35.
@@ -17,6 +22,8 @@ links:
 - title: 'Perspicacia: «Tarea»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tarea/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“塔利亚”
 relations:
 - type: kin
   person: mica-hijo-de-mefiboset
@@ -29,5 +36,14 @@ relations:
   reason: 1Cr 8:35 lo cuenta entre los hijos de Micá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:35把他列在米迦的儿子们当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 塔利亚
+  reason: 《洞悉圣经》“塔利亚”；代上8:33-35。
+  summary: 扫罗经约拿单传下来的后代，米迦的儿子。也叫塔利亚。
+  checked_on: '2026-11-27'
+  status: pending

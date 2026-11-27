@@ -3,6 +3,8 @@ id: senaquerib
 name: Senaquerib
 names:
 - name: Senaquerib
+  zh:
+    name: 西拿基立
 summary: 'Rey de Asiria, hijo de Sargón II. En 732 tomó ciudades de Judá y sitió Lakís, pero no Jerusalén: un ángel mató a
   185.000 de sus soldados. Sus hijos lo asesinaron en Nínive.'
 reason: Perspicacia «Senaquerib», párr. 2-4, y «Ezequías», párr. 11 y 14-16; 2Re 18:13-19:37.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Senaquerib»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Senaquerib/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西拿基立”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E6%8B%BF%E5%9F%BA%E7%AB%8B/
 - title: 2 Reyes 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/18/
   type: bible
+  zh:
+    title: 列王纪下 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/18/
 relations:
 - type: died_in
   place: ninive
@@ -34,6 +42,8 @@ relations:
   reason: 'Is 37:37, 38 y 2Re 19:36, 37: ya de vuelta en Nínive, sus hijos lo matan mientras adora a Nisroc, su dios.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛37:37、38和王下19:36、37：回到尼尼微后，他的儿子们在他拜他的神尼斯洛时把他杀了。
 - type: holds_office
   place: asiria
   office: king
@@ -49,6 +59,8 @@ relations:
     hijo y heredero de Sargón II.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 赛36:1称他为亚述王，拉伯沙基称他为“大王”（赛36:4、13）。《洞悉圣经》“西拿基立”说他是撒珥根二世的儿子和继承人。
 - type: lived_in
   place: ninive
   sources:
@@ -59,6 +71,8 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛37:37：军队覆没后他回到尼尼微，住在那里。
 - type: kin
   person: sargon
   word: father
@@ -68,6 +82,8 @@ relations:
   reason: 'Perspicacia «Sargón», último párr.: al morir Sargón, el rey de Is 20:1, reinó su hijo Senaquerib.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒珥根”最后一段：撒珥根死后，他的儿子西拿基立作王，赛20:1提到的那位王就是撒珥根。
 - type: succeeds
   person: sargon
   office: king
@@ -79,6 +95,8 @@ relations:
     que Senaquerib.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒珥根”最后一段和《全部圣经》第23卷第15段：撒珥根（赛20:1）在西拿基立之前在亚述作王。
 - type: tie
   person: tirhaca
   word: enemy
@@ -90,6 +108,8 @@ relations:
     él.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛37:8、9：西拿基立攻打立拿的时候，有人告诉他古实王特哈加正前来和他作战。
 perspicacia: '1200003897'
 checked_on: '2026-10-13'
 status: verified
@@ -97,3 +117,12 @@ history:
 - date: '2026-09-30'
   change: 'La razón de died_in ninive se escribe con palabras propias: repetía nueve seguidas de Perspicacia «Adramélec».'
   source: isaias-37
+  zh:
+    change: died_in ninive的理由改用自己的话写：原来和《洞悉圣经》“亚得米勒”连续九个词相同。
+
+zh:
+  name: 西拿基立
+  reason: 《洞悉圣经》“西拿基立”第2–4段，和“希西家”第11、14–16段；王下18:13–19:37。
+  summary: 亚述王，撒珥根二世的儿子。公元前732年他夺取犹大的城市，围攻拉吉，却没有攻打耶路撒冷：一位天使杀了他185,000名士兵。他的儿子们在尼尼微把他刺杀了。
+  checked_on: '2026-11-27'
+  status: pending

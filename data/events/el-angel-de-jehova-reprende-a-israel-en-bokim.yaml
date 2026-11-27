@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1117 a.e.c. (tiempo narrativo: tras el reparto de la tierra y antes del primer rey)'
+  zh:
+    text: '公元前1467年至公元前1117年之间（叙事时间：分地之后、第一位王之前）'
 narrative_order:
   series: jueces
   order: 2001
@@ -32,8 +34,21 @@ links:
 - title: Jueces 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/2/
   type: bible
+  zh:
+    title: '士师记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/2/'
 - title: 'Perspicacia: «Bokim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bokim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“波金”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E9%87%91/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华的天使在波金责备以色列'
+  summary: '耶和华的天使从吉甲上到波金，提醒以色列人，他们不该跟那地的人民立约，也不该敬重他们的祭坛。他们没有听从，所以耶和华不会把那些人赶走。百姓哭了，并献上祭物。'
+  reason: '《洞悉圣经》“波金”和“吉甲”第1条：也许是同一位天使，就是在吉甲附近向约书亚显现的那位；士2:1-5。界限：分地在公元前1467年，公元前1117年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

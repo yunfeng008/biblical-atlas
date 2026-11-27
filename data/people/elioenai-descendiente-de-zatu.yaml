@@ -3,8 +3,13 @@ id: elioenai-descendiente-de-zatu
 name: Elioenái
 names:
 - name: Elioenái
+  zh:
+    name: 以利约乃
 - name: Elioenai
   note: Grafía de Perspicacia.
+  zh:
+    name: 以利约乃
+    note: 《洞悉圣经》的拼法。
 perspicacia: 1200001311#5
 summary: Israelita de los hijos de Zatú. Estaba casado con extranjeras y, cuando Esdras corrigió esos matrimonios (468-467
   a.e.c.), las despidió junto con sus hijos.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Elioenai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elioenai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利约奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E7%BA%A6%E5%A5%88/
 relations:
 - type: kin
   person: zatu
@@ -27,6 +35,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:27把他列在萨土的儿子当中；《洞悉圣经》“以利约乃”第5条。
 checked_on: '2026-10-14'
 status: verified
 disambiguation: El de los hijos de Zatú de Esd 10:27; no los demás Elioenái que registra Perspicacia.
@@ -36,3 +46,11 @@ distinct_from:
 - elioenai-hijo-de-nearias
 - elioenai-simeonita
 - elioenai-trompetista-de-la-inauguracion
+
+zh:
+  disambiguation: 拉10:27萨土后代中的以利约乃；不是《洞悉圣经》记录的其他以利约乃。
+  name: 以利约乃
+  reason: 《洞悉圣经》“以利约乃”第5条；拉10:27、44。
+  summary: 萨土后代中的以色列人。他娶了外邦女子，以斯拉纠正这些婚姻时（公元前468-467年），他和儿子们一起把妻子打发走了。
+  checked_on: '2026-11-27'
+  status: pending

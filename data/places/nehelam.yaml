@@ -3,6 +3,8 @@ id: nehelam
 name: Nehelam
 names:
 - name: Nehelam
+  zh:
+    name: 尼希兰
 type: city
 lat: null
 lon: null
@@ -20,8 +22,20 @@ links:
 - title: 'Perspicacia: «Nehelam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nehelam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼希兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%8C%E5%85%B0/
 - title: Jeremías 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/29/
   type: bible
+  zh:
+    title: 耶利米书 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/29/
 checked_on: '2026-10-12'
 status: pending
+zh:
+  name: 尼希兰
+  reason: 《洞悉圣经》“尼希兰”；耶29:24、31、32。没有点：jw.org 没有定位它，OpenBible 说它的位置不知道。
+  summary: 假先知示玛雅可能的老家。没有已知的地方叫这个名字：可能是一个家族的名字，或跟希伯来文“做梦”这个动词玩文字游戏。
+  checked_on: '2026-11-25'
+  status: pending

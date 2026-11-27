@@ -3,6 +3,8 @@ id: elihu-portero
 name: Elihú
 names:
 - name: Elihú
+  zh:
+    name: 以利户
 perspicacia: 1200001306#5
 disambiguation: El portero de la familia de Obed-Edom (1Cr 26:7); no Elihú el buzita amigo de Job, ni el antepasado de Samuel,
   ni el hermano de David (Perspicacia «Elihú»).
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Elihú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elih%C3%BA/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利户”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%88%B7/
 relations:
 - type: kin
   person: obed-edom-coreita
@@ -29,6 +34,8 @@ relations:
     a Semakías, nombrado con él.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:7、8：他是以利萨巴的兄弟，以利萨巴是示玛雅的儿子，属于俄别以东的儿子们。《洞悉圣经》“示玛迦”称和他一起被提到的示玛迦为俄别以东的孙子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -36,3 +43,11 @@ distinct_from:
 - elihu-hermano-de-david
 - elihu-hijo-de-barakel
 - elihu-hijo-de-tohu
+
+zh:
+  disambiguation: 俄别以东家族的守门人（代上26:7）；不是对约伯说话的布斯人以利户，也不是撒母耳的先祖或大卫的兄弟（《洞悉圣经》“以利户”）。
+  name: 以利户
+  reason: 《洞悉圣经》“以利户”第5条；代上26:7、8。
+  summary: 俄别以东家族的利未人、可拉后裔，以利萨巴的兄弟。他是能干的人，大卫时代做上帝殿宇的守门人。
+  checked_on: '2026-11-27'
+  status: pending

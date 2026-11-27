@@ -10,6 +10,9 @@ date:
   type: derived
   chronology: tnm
   text: 1474-c. 1450 a.e.c.
+  zh:
+    text: '公元前1474年–约公元前1450年'
+    note: '始于亚伦去世的公元前1474年（《洞悉圣经》“亚伦”条）。《洞悉圣经》“以利亚撒”条把他的去世放在约书亚去世前不久或之后不久，研究3把约书亚的去世定在约公元前1450年：这就是约略的结束时间。'
   note: 'Empieza al morir Aarón, en 1474 a.e.c. (Perspicacia «Aarón»). Perspicacia «Eleazar» pone su muerte poco antes o poco
     después de la de Josué, que el estudio 3 fecha hacia 1450: ese es el final aproximado.'
 places:
@@ -28,3 +31,10 @@ sources:
 search: Eleazar sumo sacerdote
 checked_on: '2026-09-29'
 status: pending
+zh:
+  name: '以利亚撒，大祭司'
+  summary: '以色列的第二位大祭司。亚伦去世时接任，随百姓进入应许之地，与约书亚一起分地。儿子非尼哈继任。'
+  reason: '《洞悉圣经》“以利亚撒”第1条：他是进入应许之地的第一位大祭司，去世时间接近约书亚去世；“亚伦”条：公元前1474年去世；书24:33。'
+  search: '以利亚撒 大祭司'
+  checked_on: '2026-11-27'
+  status: pending

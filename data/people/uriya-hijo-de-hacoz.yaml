@@ -3,6 +3,8 @@ id: uriya-hijo-de-hacoz
 name: Uriya
 names:
 - name: Uriya
+  zh:
+    name: 乌利亚
 perspicacia: 1200004523#3
 disambiguation: El padre del sacerdote Meremot (Esd 8:33), núm. 3 de Perspicacia; no los otros Uriya que numera.
 distinct_from:
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Uriya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uriya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E5%88%A9%E9%9B%85/
 relations:
 - type: kin
   person: hacoz
@@ -33,6 +38,8 @@ relations:
     un turno de David.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:4称他为哈哥斯的儿子；《洞悉圣经》“米利末”第2条说，这个家族出自大卫时代一个班次的首领哈哥斯。
 - type: holds_office
   office: priest
   inferred: true
@@ -42,5 +49,15 @@ relations:
   reason: Perspicacia «Uriya», núm. 3, lo llama sacerdote; Esd 8:33 da a su hijo como sacerdote.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“乌利亚”第3条称他为祭司；拉8:33说他的儿子是祭司。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 祭司米利末的父亲乌利亚（拉8:33），《洞悉圣经》第3条，不是《洞悉圣经》列出的其他乌利亚。
+  name: 乌利亚
+  reason: 《洞悉圣经》“乌利亚”第3条；拉8:33；尼3:4、21。
+  summary: 哈哥斯后代的祭司，米利末的父亲，米利末是接收以斯拉在公元前468年带回圣殿供物的祭司。
+  checked_on: '2026-11-27'
+  status: pending

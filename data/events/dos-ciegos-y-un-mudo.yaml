@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 o 32 e.c.
+  zh:
+    text: '公元31或32年'
 narrative_order:
   series: a7
   order: 46
@@ -28,3 +30,10 @@ sources:
 - jy-cap-48
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '医治两个瞎子和一个哑巴'
+  summary: '离开睚鲁家后，两个瞎子跟着他，喊他大卫的子孙，眼睛就看见了。后来他赶出一个鬼，哑巴就开口说话了。'
+  reason: '附录A7-D第5行：迦百农，表格里带问号。《耶稣》一书（第48章）把它放在小女孩复活的同一天。'
+  checked_on: '2026-11-25'
+  status: pending

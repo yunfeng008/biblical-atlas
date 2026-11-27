@@ -3,6 +3,8 @@ id: miqueas-profeta
 name: Miqueas
 names:
 - name: Miqueas
+  zh:
+    name: 弥迦
 disambiguation: El profeta de Moréset; Perspicacia registra otros seis hombres llamados Miqueas.
 date:
   from: -776
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 777-717 a.e.c.
+  zh:
+    text: 约公元前777-717年
 summary: Profeta de Moréset, en la Sefelá, durante Jotán, Acaz y Ezequías. Contemporáneo de Isaías y Oseas.
 reason: 'Perspicacia «Miqueas», núm. 7; Miq 1:1 y Jer 26:18. La Tabla de los libros: c. 777-717.'
 sources:
@@ -30,12 +34,21 @@ links:
 - title: 'Perspicacia: «Miqueas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Miqueas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米迦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%BF%A6/
 - title: Miqueas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/miqueas/1/
   type: bible
+  zh:
+    title: 弥迦书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BC%A5%E8%BF%A6%E4%B9%A6/1/
 - title: 'Perspicacia: «Miqueas, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Miqueas-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“弥迦书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BC%A5%E8%BF%A6%E4%B9%A6/
 perspicacia: 1200003032#7
 relations:
 - type: lived_in
@@ -47,6 +60,8 @@ relations:
   reason: Miq 1:1 lo llama Miqueas de Moréset, igual que Jer 26:18. Perspicacia lo tiene por natural de allí.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 弥1:1称他为摩利设人弥迦，耶26:18也这样称呼他。《洞悉圣经》认为他就是那里的人。
 - type: holds_office
   office: prophet
   date:
@@ -57,6 +72,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 777-717 a.e.c.
+    zh:
+      text: 约公元前777-717年
   sources:
   - jeremias-26
   - tnm-tabla
@@ -66,6 +83,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶26:18：他在希西家王时代说预言。书卷表和《洞悉圣经》“弥迦”第7条把他的工作延伸到约坦和亚哈斯时代，约公元前777—717年。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -76,3 +95,11 @@ distinct_from:
 - miqueas-hijo-de-simei
 - miqueas-uzielita
 - mica-hijo-de-zicri
+
+zh:
+  disambiguation: 摩利设的先知；《洞悉圣经》还记载了其他六位叫弥迦的人。
+  name: 弥迦
+  reason: 《洞悉圣经》“弥迦”第7条；弥1:1和耶26:18。书卷表：约公元前777—717年。
+  summary: 摩利设的先知，住在低地，活跃于约坦、亚哈斯和希西家时代。是以赛亚和何西阿的同时代人。
+  checked_on: '2026-11-27'
+  status: pending

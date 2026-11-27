@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+  zh:
+    text: 公元前1070–约公元前1040年之间（叙事时间：押沙龙叛乱时，大卫在耶路撒冷作王）
 narrative_order:
   series: 2-samuel
   order: 16001
@@ -38,8 +40,21 @@ links:
 - title: 'Perspicacia: «Zibá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zib%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“洗巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E5%B7%B4/
 - title: 2 Samuel 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/16/
   type: bible
+  zh:
+    title: 撒母耳记下 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/16/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 洗巴给大卫送补给，控告米非波设
+  summary: 过了山顶，洗巴带着两头驴等候大卫，驴上驮着饼、葡萄干、水果和酒。他说米非波设留下来等候扫罗的王国，大卫就把他主人的所有东西都给了他。
+  reason: 撒下16:1-4。《洞悉圣经》“洗巴”和“米非波设”第2条：那是诬告。年代：在与大卫立约之后（约1070年），撒母耳记下结束之前（约1040年，各卷书年表）；附表B7。
+  checked_on: '2026-11-25'
+  status: pending

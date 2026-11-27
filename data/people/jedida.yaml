@@ -3,6 +3,8 @@ id: jedida
 name: Jedidá
 names:
 - name: Jedidá
+  zh:
+    name: 耶底大
 perspicacia: '1200002358'
 summary: Hija de Adaya, de Bozcat. Casada con el rey Amón, fue madre de Josías, nacido en 667 a.e.c. según Perspicacia.
 reason: Perspicacia «Jedidá»; 2Re 22:1.
@@ -13,9 +15,15 @@ links:
 - title: 'Perspicacia: «Jedidá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jedid%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶迪大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E8%BF%AA%E5%A4%A7/
 - title: 2 Reyes 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/22/
   type: bible
+  zh:
+    title: 列王纪下 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/22/
 relations:
 - type: kin
   person: adaya-padre-de-jedida
@@ -27,5 +35,14 @@ relations:
   reason: 2Re 22:1 la llama Jedidá hija de Adaya.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下22:1称她为亚大雅的女儿耶底大。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 耶底大
+  summary: 布斯迦人亚大雅的女儿。她嫁给亚们王，生了约西亚；按《洞悉圣经》的说法，约西亚生于公元前667年。
+  reason: 《洞悉圣经》“耶底大”；王下22:1。
+  checked_on: '2026-11-27'
+  status: pending

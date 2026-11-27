@@ -3,6 +3,8 @@ id: andres
 name: Andrés
 names:
 - name: Andrés
+  zh:
+    name: '安得烈'
 summary: Apóstol, hijo de Jonás (o Juan) y hermano de Simón Pedro. Natural de Betsaida, vivía con Pedro en Capernaúm y pescaba
   en sociedad con Santiago y Juan. Antes fue discípulo de Juan el Bautista.
 reason: Perspicacia «Andrés» (párr. 2 y 3) da la familia, las ciudades, el negocio y cómo conoció a Jesús en el otoño de 29
@@ -36,6 +38,8 @@ relations:
   reason: 'Jn 1:40-42: Andrés es hermano de Simón Pedro y lo lleva a Jesús. Mt 4:18 y Mr 1:16 los encuentran pescando juntos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约1:40-42：安得烈是西门·彼得的兄弟，并把彼得带到耶稣那里。太4:18和可1:16说他们一起打鱼。'
 - type: born_in
   place: betsaida
   inferred: false
@@ -45,6 +49,8 @@ relations:
   reason: Jn 1:44 dice que era de Betsaida; Perspicacia la llama su ciudad natal.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约1:44说他原籍伯赛大；《洞悉圣经》称那里是他的家乡。'
 - type: lived_in
   place: capernaum
   inferred: false
@@ -54,6 +60,8 @@ relations:
   reason: Mr 1:29 habla de la casa de Simón y Andrés en Capernaúm.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '可1:29提到西门和安得烈在迦百农的家。'
 - type: disciple_of
   person: juan-el-bautista
   date:
@@ -64,6 +72,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 29 e.c.
+    zh:
+      text: '公元29年'
   inferred: false
   sources:
   - juan-1
@@ -71,6 +81,8 @@ relations:
   reason: 'Jn 1:35, 40: era uno de los discípulos de Juan.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '约1:35、40：他曾是约翰的门徒之一。'
 - type: disciple_of
   person: jesus
   inferred: false
@@ -87,6 +99,8 @@ relations:
   reason: Mt 10:2 lo nombra entre los doce apóstoles.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太10:2把他列在十二使徒当中。'
 - type: kin
   person: jonas-padre-de-pedro
   word: father
@@ -96,18 +110,34 @@ relations:
   reason: Perspicacia «Jonás», núm. 2, lo da como padre de los dos hermanos; Mt 16:17 solo nombra a Simón.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“约拿”第2条说他是两兄弟的父亲；太16:17只提到西门。'
 links:
 - title: 'Perspicacia: «Andrés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Andr%C3%A9s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“安得烈”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%AE%89%E5%BE%97%E7%83%88/'
 - title: Juan 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/1/
   type: bible
+  zh:
+    title: '约翰福音 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/1/'
 perspicacia: '1200000273'
 history:
 - date: '2026-09-29'
   change: Las relaciones con Jesús («apóstol de») y con Juan el Bautista («discípulo de») se leían al revés con la regla «Y
     es el R de X»; las dos pasan a «maestro».
   source: mateo-10
+  zh:
+    change: '他与耶稣（“……的使徒”）和与施洗者约翰（“……的门徒”）的关系，按“Y是X的R”规则读反了，两条都改成“老师”。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '安得烈'
+  summary: '使徒，约拿（又名约翰）的儿子，西门·彼得的兄弟。原籍伯赛大，和彼得一起住在迦百农，与雅各、约翰合伙打鱼。以前是施洗者约翰的门徒。'
+  reason: '《洞悉圣经》“安得烈”（第2和3段）讲了他的家庭、城市、生计，以及他在29年秋天怎样认识耶稣（约1:35-41）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jeter-hijo-de-jada
 name: Jéter
 names:
 - name: Jéter
+  zh:
+    name: 耶帖
 perspicacia: 1200002452#2
 summary: Hijo de Jadá, de la rama de Jerahmeel en Judá. Murió sin hijos.
 reason: Perspicacia «Jéter», núm. 2; 1Cr 2:32.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jéter»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/J%C3%A9ter/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“益帖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9B%8A%E5%B8%96/
 relations:
 - type: kin
   person: jada
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 2:32: hijo de Jadá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:32：雅大的儿子。
 - type: kin
   person: jonatan-hijo-de-jada
   word: brother
@@ -32,6 +39,8 @@ relations:
   reason: '1Cr 2:32: Jéter y Jonatán, los hijos de Jadá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:32：耶帖和约拿单，都是雅大的儿子。
 disambiguation: Jéter hijo de Jadá, de Judá; no Itrá, padre de Amasá, al que 1Cr 2:17 llama Jéter, ni el hijo de Gedeón ni
   Jetró.
 distinct_from:
@@ -42,3 +51,11 @@ distinct_from:
 - jeter-hijo-de-ezra
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶帖
+  disambiguation: 雅大的儿子耶帖，犹大人；不是以特拉（亚玛撒的父亲，代上2:17称他为耶帖），也不是基甸的儿子和叶忒罗。
+  summary: 雅大的儿子，犹大耶拉篾支系的人。他没有儿子就死了。
+  reason: 《洞悉圣经》“耶帖”第2条；代上2:32。
+  checked_on: '2026-11-27'
+  status: pending

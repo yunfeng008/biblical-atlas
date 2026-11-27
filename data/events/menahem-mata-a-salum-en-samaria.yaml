@@ -38,8 +38,21 @@ links:
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: '列王纪下 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/'
 - title: 'Perspicacia: «Menahem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Menahem/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“米拿现”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%8B%BF%E7%8E%B0/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '米拿现在撒玛利亚杀死沙龙'
+  summary: '沙龙作王一个月，迦底的儿子米拿现从得撒上到撒玛利亚，杀了他，夺了王位。'
+  reason: '王下15:13、14；《洞悉圣经》“米拿现”和“沙龙”第5条。附录A6-B给出沙龙的一个月和米拿现的开始，约公元前791年。'
+  checked_on: '2026-11-25'
+  status: pending

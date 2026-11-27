@@ -3,6 +3,8 @@ id: pelatias-hijo-de-isi
 name: Pelatías
 names:
 - name: Pelatías
+  zh:
+    name: 毗拉提
 perspicacia: 1200003420#1
 disambiguation: Pelatías hijo de Isí, simeonita del monte Seír; no Pelatías hijo de Benaya, al que Ezequiel ve en visión,
   ni los otros dos de Perspicacia.
@@ -14,6 +16,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 746 y 716 a.e.c. (tiempo narrativo: probablemente en el reinado de Ezequías)'
+  zh:
+    text: 公元前746到716年之间（叙事时间：可能在希西家在位期间）
 summary: Simeonita, hijo de Isí. Con sus hermanos Nearías, Refayá y Uziel guió a 500 hombres al monte Seír, donde acabaron
   con los amalequitas que quedaban y se asentaron.
 reason: Perspicacia «Pelatías», núm. 1, lo sitúa probablemente en el reinado de Ezequías; 1Cr 4:42, 43.
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Pelatías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pelat%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比拉提”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%89%E6%8F%90/
 - title: 1 Crónicas 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/4/
   type: bible
+  zh:
+    title: 历代志上 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/4/
 relations:
 - type: lived_in
   place: seir
@@ -39,6 +49,8 @@ relations:
   reason: '1Cr 4:42, 43: los simeonitas que él guiaba se quedaron a vivir en el monte Seír.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 代上4:42、43：他带领的西缅人住在了西珥山。
 - type: kin
   person: isi-simeonita
   word: father
@@ -49,9 +61,19 @@ relations:
   reason: '1Cr 4:42: Pelatías, uno de los hijos de Isí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:42：毗拉提是以示的儿子之一。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - pelatias-hijo-de-hananias
 - pelatias-hijo-de-benaya
 - pelatias-cabeza-del-pueblo
+
+zh:
+  disambiguation: 以示的儿子毗拉提，西珥山的西缅人；不是以西结在异象中看见的比拿雅的儿子毗拉提，也不是《洞悉圣经》提到的另外两位毗拉提。
+  name: 毗拉提
+  reason: 《洞悉圣经》“毗拉提”第1条把他放在希西家在位期间；代上4:42、43。
+  summary: 西缅人，以示的儿子。他和兄弟尼利雅、利法雅、乌薛带领五百人上了西珥山，消灭了剩下的亚玛力人，在那里定居。
+  checked_on: '2026-11-27'
+  status: pending

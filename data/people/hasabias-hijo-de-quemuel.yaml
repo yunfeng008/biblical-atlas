@@ -3,6 +3,8 @@ id: hasabias-hijo-de-quemuel
 name: Hasabías
 names:
 - name: Hasabías
+  zh:
+    name: 哈沙比雅
 perspicacia: 1200001900#4
 disambiguation: Hasabías hijo de Quemuel, príncipe de Leví con David; no los músicos, sacerdotes y levitas de ese nombre de
   otras listas.
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Hasabías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hasab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈沙比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%B2%99%E6%AF%94%E9%9B%85/
 relations:
 - type: kin
   person: quemuel-padre-de-hasabias
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 27:17: Hasabías hijo de Quemuel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:17：哈沙比雅是基母利的儿子。
 - type: holds_office
   office: leader
   inferred: false
@@ -34,6 +41,8 @@ relations:
   reason: '1Cr 27:17, 22: era el líder de Leví, uno de los príncipes de las tribus de Israel.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:17、22：他是利未支派的首领，是以色列各支派的首领之一。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -48,3 +57,11 @@ distinct_from:
 - hasabias-hijo-de-matanias
 - hasabias-de-la-casa-de-hilquias
 - hasabias-jefe-de-los-levitas
+
+zh:
+  disambiguation: 基母利的儿子哈沙比雅，大卫时代利未支派的首领；不是其他名单里同名的音乐家、祭司和利未人。
+  name: 哈沙比雅
+  reason: 《洞悉圣经》“哈沙比雅”第4条；代上27:17。
+  summary: 利未人，基母利的儿子。在大卫王时代，他是统领利未人的首领。《洞悉圣经》认为他有可能是管理约旦河西地的希伯仑人。
+  checked_on: '2026-11-27'
+  status: pending

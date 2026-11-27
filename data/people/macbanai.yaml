@@ -3,7 +3,11 @@ id: macbanai
 name: Macbanái
 names:
 - name: Macbanái
+  zh:
+    name: 抹巴奈
 - name: Macbanai
+  zh:
+    name: 抹巴奈
 perspicacia: '1200002816'
 summary: Gadita, el undécimo de los once guerreros de Gad que cruzaron el Jordán crecido para unirse a David en el desierto,
   cuando Saúl lo perseguía.
@@ -15,6 +19,9 @@ links:
 - title: 'Perspicacia: «Macbanai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Macbanai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“末巴奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%AB%E5%B7%B4%E5%A5%88/
 relations:
 - type: tie
   person: david
@@ -25,5 +32,14 @@ relations:
   reason: '1Cr 12:8, 13, 14: gadita que se pasó a David y llegó a ser jefe de su ejército.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:8、13、14：迦得人，投奔大卫，后来成为他军中的首领。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 抹巴奈
+  reason: 《洞悉圣经》“抹巴奈”；代上12:8-15。
+  summary: 迦得人，是十一名迦得勇士中的第十一位；他们在约旦河涨水时渡河，到旷野投奔大卫，当时扫罗正在追赶大卫。
+  checked_on: '2026-11-27'
+  status: pending

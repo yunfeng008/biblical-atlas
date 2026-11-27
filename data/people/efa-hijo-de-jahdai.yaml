@@ -3,6 +3,8 @@ id: efa-hijo-de-jahdai
 name: Efá
 names:
 - name: Efá
+  zh:
+    name: 以法
 perspicacia: 1200001382#3
 summary: Judaíta de la rama de Caleb; uno de los seis hijos de Jahdái.
 reason: Perspicacia «Efá, II», núm. 3; 1Cr 2:47.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Efá, II»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ef%C3%A1-II/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以法”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%B3%95/
 relations:
 - type: kin
   person: jahdai
@@ -23,9 +28,19 @@ relations:
   reason: '1Cr 2:47: uno de los hijos de Jahdái.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:47：雅代的儿子之一。
 disambiguation: Efá hijo de Jahdái; no Efá, la concubina de Caleb, ni Efá hijo de Madián.
 distinct_from:
 - efa-concubina-de-caleb
 - efa-hijo-de-madian
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 雅代的儿子以法；不是迦勒的妾以法，也不是米甸的儿子以法。
+  name: 以法
+  reason: 《洞悉圣经》“以法二”第3条；代上2:47。
+  summary: 迦勒一系的犹大人；雅代六个儿子之一。
+  checked_on: '2026-11-27'
+  status: pending

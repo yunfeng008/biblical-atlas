@@ -3,6 +3,8 @@ id: lo-ruhama
 name: Lo-Ruhamá
 names:
 - name: Lo-Ruhamá
+  zh:
+    name: 罗·路哈玛
 perspicacia: '1200002774'
 summary: Hija de Gómer, nacida después de Jezreel. Su nombre, «no se le mostró misericordia», anunciaba que Jehová dejaría
   de compadecerse de la casa de Israel.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Lo-ruhamá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lo-ruham%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“罗路哈玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E8%B7%AF%E5%93%88%E7%8E%9B/
 - title: Oseas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/1/
   type: bible
+  zh:
+    title: 何西阿书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/1/
 relations:
 - type: kin
   person: gomer-hija-de-diblaim
@@ -30,6 +38,8 @@ relations:
   reason: 'Os 1:6: la niña es el segundo parto de Gómer.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 何1:6：这女孩是歌篾生的第二个孩子。
 - type: kin
   person: lo-ammi
   word: brother
@@ -40,5 +50,16 @@ relations:
   reason: 'Os 1:8: Gómer lo dio a luz después de destetarla a ella.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 何1:8：歌篾生他，是在给她断奶之后。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 罗·路哈玛
+  summary: 歌篾的女儿，生在耶斯列之后。她的名字“不蒙怜悯”，预告耶和华不再怜悯以色列家。
+  reason: 《洞悉圣经》“罗路哈玛”；何1:6-8。
+  not_claimed:
+  - 我们不把她算作何西阿的女儿：经文没有这样说，《洞悉圣经》认为她是歌篾犯奸淫生的。
+  checked_on: '2026-11-27'
+  status: pending

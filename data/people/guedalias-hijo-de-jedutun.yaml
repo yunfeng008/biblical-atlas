@@ -3,6 +3,8 @@ id: guedalias-hijo-de-jedutun
 name: Guedalías
 names:
 - name: Guedalías
+  zh:
+    name: 基大利
 perspicacia: 1200001632#1
 disambiguation: El hijo de Jedutún del segundo grupo de músicos (1Cr 25:3, 9); no Guedalías el gobernador ni el abuelo de
   Sofonías (Perspicacia «Guedalías», núm. 1, 2 y 4).
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Guedalías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guedal%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基大利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%A4%A7%E5%88%A9/
 relations:
 - type: kin
   person: jedutun-musico
@@ -26,6 +31,8 @@ relations:
   reason: 1Cr 25:3, 9 lo cuenta entre los hijos de Jedutún.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:3、9把他算在耶杜顿的儿子当中。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -33,3 +40,11 @@ distinct_from:
 - guedalias-hijo-de-amarias
 - guedalias-hijo-de-pasjur
 - guedalias-de-la-casa-de-jesua
+
+zh:
+  disambiguation: 耶杜顿的儿子、第二组乐师中的基大利（代上25:3、9）；不是总督基大利，也不是西番雅的祖父（《洞悉圣经》“基大利”第1、2和4条）。
+  name: 基大利
+  reason: 《洞悉圣经》“基大利”第1条；代上25:3、9。
+  summary: 利未歌唱者，耶杜顿的儿子。抽签抽到第二，他带领第二组乐师，共十二人，包括他的儿子们和兄弟们。
+  checked_on: '2026-11-27'
+  status: pending

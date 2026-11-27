@@ -2,6 +2,8 @@
 id: jehova-promete-a-moises-liberar-a-israel
 title: Jehová promete a Moisés liberar a Israel
 date:
+  zh:
+    text: '公元前1514年至1513年之间（叙事时间：摩西回到埃及之后、逾越节之前）'
   from: -1513
   to: -1512
   precision: range
@@ -39,5 +41,15 @@ links:
 - title: Éxodo 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/6/
   type: bible
+  zh:
+    title: '出埃及记 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/6/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '耶和华应许摩西要解放以色列'
+  summary: '摩西向耶和华诉苦，耶和华应许要用大能的手领以色列出来，把应许给列祖的地赐给他们。百姓因愁苦而不听。耶和华立摩西在法老面前像上帝一样，亚伦作他的先知。'
+  reason: '研究3把荆棘丛定在约公元前1514年，把出埃及连同逾越节定在公元前1513年。《洞悉圣经》“摩西”第9、14段和“亚伦”第4段：摩西80岁，亚伦83岁。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: hebron-hijo-de-maresa
 name: Hebrón
 names:
 - name: Hebrón
+  zh:
+    name: 希伯仑
 perspicacia: 1200001956#2
 summary: Judaíta de la rama de Caleb. Su padre fue Maresá y sus hijos, Coré, Tapúah, Réquem y Sema.
 reason: Perspicacia «Hebrón», núm. 2; 1Cr 2:42, 43.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Hebrón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hebr%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希伯仑”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E4%BC%AF%E4%BB%91/
 relations:
 - type: kin
   person: maresa-padre-de-hebron
@@ -23,8 +28,18 @@ relations:
   reason: '1Cr 2:42: Maresá, el padre de Hebrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:42：玛利沙是希伯仑的父亲。
 disambiguation: Hebrón hijo de Maresá, de Judá; no Hebrón hijo de Cohat, el levita, ni la ciudad de Hebrón.
 distinct_from:
 - hebron-hijo-de-cohat
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 玛利沙的儿子希伯仑，属犹大；不是哥辖的儿子希伯仑（利未人），也不是希伯仑城。
+  name: 希伯仑
+  reason: 《洞悉圣经》“希伯仑”第2条；代上2:42、43。
+  summary: 迦勒一支的犹大人。他的父亲是玛利沙，他的儿子是可拉、他普亚、利金和示玛。
+  checked_on: '2026-11-27'
+  status: pending

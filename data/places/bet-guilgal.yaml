@@ -3,6 +3,8 @@ id: bet-guilgal
 name: Bet-Guilgal
 names:
 - name: Bet-Guilgal
+  zh:
+    name: '伯吉甲'
 type: city
 lat: null
 lon: null
@@ -24,6 +26,9 @@ candidates:
     guilgal, tomado de OpenBible.'
   coord_source: openbible:ab94aea
   coord_url: https://www.openbible.info/geo/ancient/ab94aea/gilgal-1
+  zh:
+    name: '耶利哥旁边的吉甲'
+    reason: '《洞悉圣经》“吉甲”第1条：被掳归来后的伯吉甲可能就是此吉甲。点取自OpenBible的吉甲条目。'
 - name: Guilgal, cerca de Betel
   geometry:
     type: point
@@ -38,6 +43,9 @@ candidates:
     guilgal-cerca-de-betel, tomado de OpenBible.'
   coord_source: openbible:a6399b3
   coord_url: https://www.openbible.info/geo/ancient/a6399b3/gilgal-2
+  zh:
+    name: '伯特利附近的吉甲'
+    reason: '《洞悉圣经》“吉甲”第1条：也可能是第2条中以利亚和以利沙的吉甲。点取自OpenBible的伯特利附近吉甲条目。'
 summary: Lugar cerca de Jerusalén donde los cantores levitas se habían hecho poblados después del destierro. Perspicacia duda
   entre el Guilgal de junto a Jericó y el de cerca de Betel.
 reason: Ne 12:28, 29; Perspicacia «Bet-guilgal» remite a «Guilgal», núm. 1, que deja abiertas las dos identificaciones.
@@ -49,5 +57,14 @@ links:
 - title: 'Perspicacia: «Guilgal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guilgal/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“吉甲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%89%E7%94%B2/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '伯吉甲'
+  summary: '耶路撒冷附近的一个地方，被掳归来后利未歌手居住于此。《洞悉圣经》在耶利哥旁的吉甲和伯特利附近的吉甲之间存疑。'
+  reason: '尼12:28、29；《洞悉圣经》“伯吉甲”指向“吉甲”第1条，该条保留了两个认定。'
+  checked_on: '2026-11-25'
+  status: pending

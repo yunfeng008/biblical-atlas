@@ -80,6 +80,15 @@ function fraseCifras({ sucesos = 0, lugares = 0, personas = 0, enlazadas = 0, ca
   const fuentes = [[enlazadas, 'fuentes'], [capitulos, 'capítulos de la Biblia']].filter(([k]) => k > 0).map(([k, w], i) => `${i ? 'a ' : ''}${k.toLocaleString('es')} ${w}`);
   return `${y(fichas)}${fuentes.length ? `, enlazados a ${y(fuentes)}` : ''}.`;
 }
+/** La frase de las cifras en chino: «1439个事件、934个地点和1312个人物，链接到2463个来源和834章圣经。» Lo que vale
+    cero no se nombra. No va en `reglas`: es solo la vista, y las reglas se prueban en español. */
+function fraseCifrasZh({ sucesos = 0, lugares = 0, personas = 0, enlazadas = 0, capitulos = 0 }) {
+  const y = (xs) => (xs.length > 1 ? `${xs.slice(0, -1).join('、')}和${xs[xs.length - 1]}` : xs[0] || '');
+  const fichas = [[sucesos, '个事件'], [lugares, '个地点'], [personas, '个人物']].filter(([k]) => k > 0).map(([k, w]) => `${k.toLocaleString('zh-CN')}${w}`);
+  if (!fichas.length) return '';
+  const fuentes = [[enlazadas, '个来源'], [capitulos, '章圣经']].filter(([k]) => k > 0).map(([k, w]) => `${k.toLocaleString('zh-CN')}${w}`);
+  return `${y(fichas)}${fuentes.length ? `，链接到${y(fuentes)}` : ''}。`;
+}
 const reglas = { ordenPortada, dirPeriodo, dirRecorrido, dirLineaCompleta, vueltaValida, debeGuardar, lineaEpoca, cifrasFuentes, fraseCifras };
 
 if (typeof document === 'undefined') { BE.portada = { reglas }; return; }
@@ -118,7 +127,7 @@ function abrir({ desdeHash = false } = {}) {
   // En el teléfono, volver a la caja sacaría el teclado: el foco va a su botón.
   if (vuelta.p === 'q') f = tactil() ? hoja.querySelector('[data-p="ir"]') : input;
   (f && !f.closest('[hidden]') ? f : $('#portada-titulo')).focus({ preventScroll: true });
-  anunciar('Portada.');
+  anunciar(BE.t('Portada.'));
 }
 /** Quita la hoja sin cambiar la vista de detrás. El foco pasa al primer control del sitio (nunca a la caja de arriba,
     que en el teléfono abriría el teclado). */
@@ -152,7 +161,7 @@ function entrarEn(href, desde) {
   esperando?.removeAttribute('aria-busy');
   esperando = desde?.closest?.('a, button') || null;
   esperando?.setAttribute('aria-busy', 'true');
-  aviso.textContent = 'Abriendo el mapa…';
+  aviso.textContent = BE.t('Abriendo el mapa…');
 }
 /** El control pulsado antes de los datos deja de esperar: al llegar los datos, al quitar la hoja o con Atrás. */
 function soltarEspera() {
@@ -164,7 +173,7 @@ function soltarEspera() {
 window.addEventListener('popstate', () => { if (!BE.D && esperando) soltarEspera(); });
 function avisarFallo() {
   esperando?.removeAttribute('aria-busy');
-  aviso.innerHTML = '<span>No se ha podido abrir el mapa.</span><button type="button" class="be-btn" data-p="reintentar">Volver a intentarlo</button>';
+  aviso.innerHTML = `<span>${BE.t('No se ha podido abrir el mapa.')}</span><button type="button" class="be-btn" data-p="reintentar">${BE.t('Volver a intentarlo')}</button>`;
 }
 BE.alFallar = () => { if (abierta) avisarFallo(); };
 
@@ -190,7 +199,7 @@ function filasDe(q) {
   if (BE.D) BE.chunks.ready(reactualizar);
   if (!BE.D) {
     const y = BE.anioPregunta(q);   // la misma regla que la búsqueda del sitio: «607» es a.e.c.
-    return y == null ? [] : [{ anio: y, titulo: `Ir a ${BE.fmtAnio(y)}`, forma: 'anio', tipo: 'fecha', meta: 'mueve el cursor de tiempo y enseña quién había' }];
+    return y == null ? [] : [{ anio: y, titulo: BE.t('Ir a {anio}', { anio: BE.fmtAnio(y) }), forma: 'anio', tipo: 'fecha', meta: BE.t('mueve el cursor de tiempo y enseña quién había') }];
   }
   const rs = ordenPortada(BE.buscar(q), normal(q).trim().replace(/\s+/g, ' '), BE.pesador());
   todas = rs.length;
@@ -211,13 +220,13 @@ function pintarLista() {
         <svg class="forma" aria-hidden="true"><use href="#f-${f.forma}"/></svg><span class="portada-op__texto"><span class="portada-op__tit">${BE.marcar(f.titulo, q)}</span><span class="portada-op__meta">${meta}</span></span>${fecha ? `<span class="portada-fecha">${esc(fecha)}</span>` : ''}</li>`;
     }).join('');
     if (BE.D && todas > filas.length && !estrecha()) {
-      html += `<li role="option" id="portada-op-todo" class="portada-op portada-op--todo${activa === filas.length ? ' portada-op--activa' : ''}" aria-selected="${activa === filas.length}" data-todo="1"><span class="portada-op__texto"><span class="portada-op__tit">Ver los ${todas} resultados en el mapa</span></span></li>`;
+      html += `<li role="option" id="portada-op-todo" class="portada-op portada-op--todo${activa === filas.length ? ' portada-op--activa' : ''}" aria-selected="${activa === filas.length}" data-todo="1"><span class="portada-op__texto"><span class="portada-op__tit">${BE.t('Ver los {n} resultados en el mapa', { n: todas })}</span></span></li>`;
     }
   } else if (!BE.D) {
-    html = `<li class="portada-op portada-op--vacia" role="presentation">${BE.fallo ? 'No se ha podido abrir el mapa.' : 'Cargando los nombres…'}</li>`;
+    html = `<li class="portada-op portada-op--vacia" role="presentation">${BE.fallo ? BE.t('No se ha podido abrir el mapa.') : BE.t('Cargando los nombres…')}</li>`;
   } else {
     const sug = BE.sugerencias(q);
-    html = `<li class="portada-op portada-op--vacia" role="presentation"><span>No encontramos «${esc(q.trim())}».</span>${sug.length ? `<span>¿Querías decir ${sug.map((s) => `<button type="button" class="portada-sugerencia" data-sugerencia="${esc(s.n)}">${esc(s.n)}</button>`).join(', ')}?</span>` : ''}<span>Prueba con una persona, un lugar, un capítulo o un año.</span></li>`;
+    html = `<li class="portada-op portada-op--vacia" role="presentation"><span>${BE.t('No encontramos «{q}».', { q: esc(q.trim()) })}</span>${sug.length ? `<span>${BE.t('¿Querías decir {sugerencias}?', { sugerencias: sug.map((s) => `<button type="button" class="portada-sugerencia" data-sugerencia="${esc(s.n)}">${esc(s.n)}</button>`).join(', ') })}</span>` : ''}<span>${BE.t('Prueba con una persona, un lugar, un capítulo o un año.')}</span></li>`;
   }
   lista.innerHTML = html;
   lista.hidden = false;
@@ -230,7 +239,7 @@ function pintarLista() {
   else input.removeAttribute('aria-activedescendant');
   // Lo que se anuncia es lo que se ofrece: en el teléfono, sin la fila «Ver los…», «4 de 14 sugerencias».
   const total = todas || filas.length, sinTodo = filas.length < total && n === filas.length;
-  const texto = filas.length ? `${sinTodo ? `${filas.length} de ${total}` : total} ${total === 1 ? 'sugerencia' : 'sugerencias'}` : (BE.D ? `No encontramos «${q.trim()}».` : 'Cargando los nombres…');
+  const texto = filas.length ? `${sinTodo ? BE.t('{a} de {b}', { a: filas.length, b: total }) : total} ${total === 1 ? BE.t('sugerencia') : BE.t('sugerencias')}` : (BE.D ? BE.t('No encontramos «{q}».', { q: q.trim() }) : BE.t('Cargando los nombres…'));
   if (texto !== estado.textContent) estado.textContent = texto;
 }
 function cerrarLista() {
@@ -329,7 +338,7 @@ function pintarSeguir() {
   const u = ultima(), caja = $('#portada-seguir');
   // Con los datos se comprueba también que lo guardado siga existiendo (una persona renombrada, un capítulo quitado).
   if (!vueltaValida(u) || (BE.D && !destinoExiste(u.hash))) { caja.hidden = true; caja.innerHTML = ''; raiz.classList.remove('be-vuelve'); return; }
-  caja.innerHTML = `<a class="portada-seguir__ir" href="${esc(u.hash)}" data-p="seguir"><span>Seguir donde lo dejaste</span><b>${esc(u.texto || 'tu última vista')}</b></a><button type="button" class="portada-seguir__olvidar" data-p="olvidar">Olvidar</button>`;
+  caja.innerHTML = `<a class="portada-seguir__ir" href="${esc(u.hash)}" data-p="seguir"><span>${BE.t('Seguir donde lo dejaste')}</span><b>${esc(u.texto || BE.t('tu última vista'))}</b></a><button type="button" class="portada-seguir__olvidar" data-p="olvidar">${BE.t('Olvidar')}</button>`;
   caja.hidden = false;
 }
 $('#portada-seguir').addEventListener('click', (e) => {
@@ -337,7 +346,7 @@ $('#portada-seguir').addEventListener('click', (e) => {
   try { localStorage.removeItem(CLAVE_ULTIMA); } catch { /* sin almacenamiento */ }
   pintarSeguir();
   (tactil() ? $('#portada-titulo') : input).focus();
-  anunciar('Olvidado.');
+  anunciar(BE.t('Olvidado.'));
 });
 pintarSeguir();
 // La vista se guarda un poco después de pintarla, con la dirección de ese momento (no con la que base.js escribe
@@ -356,6 +365,101 @@ BE.pintores.push(() => {
     try { localStorage.setItem(CLAVE_ULTIMA, JSON.stringify({ hash, texto })); } catch { /* sin almacenamiento */ }
   }, 400);
 });
+
+// ---------------------------------------------------------------------------
+// La portada en el idioma de quien lee (BE.t, js/language.js)
+// ---------------------------------------------------------------------------
+/** Los textos fijos de la portada, escritos en español en index.html, en el idioma de quien lee. La llama language.js
+    desde apply(), cuando ya están las cadenas; sin traducción, todo queda en español, como siempre. Los textos que se
+    pintan con los datos usan BE.t() al pintarse (pintarDatos, pintarLista). */
+function traducir() {
+  const t = BE.t, ponerTexto = BE.ponerTexto;
+  const poner = (sel, clave) => { const el = document.querySelector(sel); if (el) el.textContent = t(clave); };
+  const ponerTodos = (sel, clave) => document.querySelectorAll(sel).forEach((el) => { el.textContent = t(clave); });
+  const ponerAttr = (sel, attr, clave) => { const el = document.querySelector(sel); if (el) el.setAttribute(attr, t(clave)); };
+  poner('.portada-lema', 'La Biblia en el mapa y en el tiempo');
+  poner('#portada-titulo', '¿Dónde y cuándo pasó lo que estás leyendo?');
+  poner('.portada-sub', 'Un atlas para estudiar la Biblia en español: escribe una persona, un lugar, un capítulo o un año, y el mapa se pone en su sitio y en su fecha.');
+  ponerTexto(document.querySelector('.portada-abrir'), 'Abrir el mapa (c. 50 e.c.)');
+  poner('label[for="portada-q"]', 'Pregunta por una persona, un lugar, un capítulo o un año');
+  input.placeholder = BE.t('Pedro, Babilonia, Hechos 16, 607 a.e.c.');
+  poner('#portada-ayuda', 'Las sugerencias salen al escribir. Flechas para elegir, Intro para ir.');
+  poner('.portada-busca__largo', 'Ver en el mapa');
+  poner('.portada-busca__corto', 'Mapa');
+  poner('#portada-ejemplos-lema', 'Prueba con');
+  poner('.portada-chip[href="#sel=persona:pedro"] span', 'Pedro');
+  poner('.portada-chip[href="#sel=pasaje:hch-16"] span', 'Hechos 16');
+  poner('.portada-chip[href="#t=-605.5000"] span', '607 a.e.c.');
+  ponerAttr('.portada-chip[href="#sel=persona:pedro"]', 'aria-label', 'Pedro, una persona');
+  ponerAttr('.portada-chip[href="#sel=pasaje:hch-16"]', 'aria-label', 'Hechos 16, un capítulo');
+  ponerAttr('.portada-chip[href="#t=-605.5000"]', 'aria-label', '607 a.e.c., un año');
+  poner('#portada-preguntas-tit', 'Tres preguntas, tres maneras de mirar');
+  poner('.portada-preguntas__lema', 'Cada una abre el sitio en su respuesta: el mapa en una fecha, las relaciones entre personas o un capítulo con el mapa al lado.');
+  // Las tres tarjetas.
+  ponerTexto(document.querySelector('.portada-tarjetas > li:nth-child(1) .portada-mini__pin'), 'Jerusalén');
+  poner('.portada-tarjetas > li:nth-child(1) .portada-mini__fecha', 'c. 520 a.e.c.');
+  poner('.portada-tarjetas > li:nth-child(1) .portada-tarjeta__fila .portada-fecha', 'c. 520 a.e.c.');
+  poner('.portada-tarjetas > li:nth-child(1) .portada-tarjeta__vista', 'El mapa en una fecha');
+  poner('.portada-tarjetas > li:nth-child(1) .portada-tarjeta__q', '¿Quién había en Judá con los medos y persas?');
+  poner('#portada-linea-1', 'Jerusalén en 520 a.e.c.: Zorobabel gobierna, Josué es sumo sacerdote, Ageo y Zacarías viven allí y se reanuda el templo.');
+  poner('.portada-tarjetas > li:nth-child(2) .portada-tarjeta__fila .portada-fecha', 'c. 49-65 e.c.');
+  poner('.portada-tarjetas > li:nth-child(2) .portada-tarjeta__vista', 'Las relaciones');
+  poner('.portada-tarjetas > li:nth-child(2) .portada-tarjeta__q', '¿Qué une a Loida con Pablo?');
+  poner('#portada-linea-2', 'Dos pasos con su referencia: Loida es la abuela de Timoteo, y Timoteo viaja con Pablo.');
+  poner('.portada-tarjetas > li:nth-child(3) .portada-mini__pagina b', 'Hechos 16');
+  poner('.portada-tarjetas > li:nth-child(3) .portada-tarjeta__fila .portada-fecha', 'c. 49-50 e.c.');
+  poner('.portada-tarjetas > li:nth-child(3) .portada-tarjeta__vista', 'Un capítulo y su mapa');
+  poner('.portada-tarjetas > li:nth-child(3) .portada-tarjeta__q', '¿Por dónde pasó Pablo en Hechos 16?');
+  poner('#portada-linea-3', 'El capítulo pasaje a pasaje, de Derbe a Filipos, con cada parada numerada en el mapa.');
+  ponerTodos('.portada-tarjeta__ir', 'Ver la respuesta');
+  // La cadena del mini grafo, en el orden de la cadena: el nombre traducido y su inicial, la primera letra de ese nombre.
+  const cadena = ['Loida', 'Timoteo', 'Pablo'];
+  document.querySelectorAll('.portada-mini__nodo').forEach((nodo, i) => {
+    const peq = nodo.querySelector('small');
+    if (!peq || !cadena[i]) return;
+    const nombre = t(cadena[i]);
+    peq.textContent = nombre;
+    const inicial = [...nodo.childNodes].find((n) => n.nodeType === 3 && n.textContent.trim());
+    if (inicial) inicial.textContent = nombre.charAt(0);
+  });
+  // Más preguntas.
+  poner('.portada-mas summary', 'Más preguntas (2)');
+  poner('.portada-mas__item[href="#sel=lugar:babilonia&t=30.5000"] .portada-fecha', 'c. 30 e.c.');
+  poner('.portada-mas__item[href="#sel=lugar:babilonia&t=30.5000"] .portada-mas__q', '¿Qué pasaba en Babilonia en tiempos de Jesús?');
+  poner('.portada-mas__item[href="#sel=lugar:babilonia&t=30.5000"] .portada-mas__linea', 'Babilonia en 30 e.c.: allí vive una colonia judía, a unos 870 km de Jerusalén.');
+  poner('.portada-mas__item[href="#sel=carta:1-tesalonicenses&cartas=todas"] .portada-fecha', 'c. 50-65 e.c.');
+  poner('.portada-mas__item[href="#sel=carta:1-tesalonicenses&cartas=todas"] .portada-mas__q', '¿Desde dónde escribió Pablo cada carta?');
+  poner('.portada-mas__item[href="#sel=carta:1-tesalonicenses&cartas=todas"] .portada-mas__linea', 'Cada carta como un arco, de la ciudad donde se escribe a la que la recibe.');
+  // Épocas, recorridos y fuentes.
+  poner('#portada-epocas-tit', '¿En qué época pasó?');
+  poner('section[aria-labelledby="portada-epocas-tit"] .portada-zona__lema', 'Nueve épocas, de Adán a la congregación cristiana. Elige una y el mapa se pone en su principio.');
+  poner('#portada-linea-completa', 'Ver la línea de tiempo completa');
+  poner('#portada-recorridos-tit', '¿Prefieres que te lo cuenten paso a paso?');
+  poner('section[aria-labelledby="portada-recorridos-tit"] .portada-zona__lema', 'Recorridos guiados: cada parada mueve la fecha, el mapa y la ficha, y el relato se lee en jw.org.');
+  poner('#portada-fuentes-tit', '¿De dónde sale cada dato?');
+  poner('.portada-fuentes li:nth-child(1) span:last-child b', 'La Biblia y las publicaciones que la explican.');
+  ponerTexto(document.querySelector('.portada-fuentes li:nth-child(1) span:last-child'), 'Cada dato enlaza a la página que lo dice.');
+  poner('.portada-fuentes li:nth-child(2) span:last-child b', 'Arqueología e investigación');
+  ponerTexto(document.querySelector('.portada-fuentes li:nth-child(2) span:last-child'), ', que acompañan a las anteriores, cada una con su enlace.');
+  poner('.portada-fuentes li:nth-child(3) span:last-child b', 'Sin verificar:');
+  ponerTexto(document.querySelector('.portada-fuentes li:nth-child(3) span:last-child'), 'se ve marcado, nunca escondido.');
+  // El pie.
+  ponerTodos('a[href="acerca.html#gracias"]', 'Créditos');
+  document.querySelectorAll('.portada-credito, .portada-pie p:first-child').forEach((p) => {
+    const nodo = [...p.childNodes].find((n) => n.nodeType === 3 && n.textContent.includes('Relieve:'));
+    if (nodo) nodo.textContent = nodo.textContent.replace('Relieve:', t('Relieve:')).replace('Coordenadas:', t('Coordenadas:'));
+  });
+  const pie = [...document.querySelectorAll('.portada-pie p:last-child > span')].filter((s) => !s.id);
+  if (pie[0]) pie[0].textContent = t('En español');
+  if (pie[1]) pie[1].textContent = t('Sitio estático, sin cuentas');
+  poner('.portada-pie a[href="acerca.html#licencia"]', 'Código libre, GPL-3.0');
+  poner('.portada-pie a[href="calendario.html"]', 'El calendario de la Biblia');
+  poner('.portada-pie a[href="acerca.html"]', 'Qué es biblical-atlas');
+  // La fuente y la luna de la portada: fuera de la hoja, en la parte de arriba.
+  poner('.portada-zona--quieta a.portada-enlace', 'Cómo tratamos las fuentes');
+  ponerAttr('#portada-reunion', 'title', 'Modo reunión: fondo oscuro y sin movimiento');
+  poner('#portada-reunion .sr-only', 'Modo reunión: fondo oscuro y sin movimiento');
+}
 
 // ---------------------------------------------------------------------------
 // Con los datos: épocas, recorridos, cifras, la fecha de los datos y los destinos que existen
@@ -387,14 +491,15 @@ function pintarDatos() {
   $('#portada-recorridos').innerHTML = (D.recorridos || []).filter((r) => r.paradas?.length).map((r) => {
     const fecha = BE.fechaSel({ tipo: 'recorrido', id: r.id });
     return `<li><a class="portada-recorrido" href="#${dirRecorrido(r)}" data-p="rec-${esc(r.id)}">
-      <span class="portada-recorrido__caps"><svg class="forma" aria-hidden="true"><use href="#f-ruta"/></svg>Recorrido · ${r.paradas.length} paradas</span>
+      <span class="portada-recorrido__caps"><svg class="forma" aria-hidden="true"><use href="#f-ruta"/></svg>${BE.t('Recorrido · {n} paradas', { n: r.paradas.length })}</span>
       <span class="portada-recorrido__tit">${esc(r.titulo)}</span>${fecha ? `<span class="portada-fecha">${esc(fecha)}</span>` : ''}
       <span class="portada-recorrido__linea">${esc(r.resumen || primeras(r.paradas[0].texto))}</span>
-      <span class="portada-recorrido__ir" aria-hidden="true">Empezar</span></a></li>`;
+      <span class="portada-recorrido__ir" aria-hidden="true">${BE.t('Empezar')}</span></a></li>`;
   }).join('');
   const n = (x) => (Array.isArray(x) ? x.length : Object.keys(x || {}).length);
-  $('#portada-cifras').textContent = fraseCifras({ sucesos: n(D.eventos), lugares: n(D.lugares), personas: n(D.personas), ...cifrasFuentes(D) });
-  if (D.generado) $('#portada-generado').textContent = ` · Datos del ${BE.fmtDia(D.generado)}`;
+  const cifras = { sucesos: n(D.eventos), lugares: n(D.lugares), personas: n(D.personas), ...cifrasFuentes(D) };
+  $('#portada-cifras').textContent = BE.idioma?.current === 'zh' ? fraseCifrasZh(cifras) : fraseCifras(cifras);
+  if (D.generado) $('#portada-generado').textContent = ` · ${BE.t('Datos del {fecha}', { fecha: BE.fmtDia(D.generado) })}`;
   // Un destino escrito a mano, o guardado en «Seguir», que ya no está en los datos no se ofrece.
   pintarSeguir();
   for (const a of hoja.querySelectorAll('.portada-ejemplos a, .portada-tarjetas a, .portada-mas a')) {
@@ -423,5 +528,5 @@ if (abierta) {
   hoja.focus({ preventScroll: true });
 }
 
-BE.portada = { abrir, get abierta() { return abierta; }, reglas };
+BE.portada = { abrir, traducir, get abierta() { return abierta; }, reglas };
 })();

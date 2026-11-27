@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: principios de 33 e.c., hasta el 8 de nisán
+  zh:
+    text: '公元33年初，直到尼散月8日'
 narrative_order:
   series: jesus
   order: 15
@@ -55,6 +57,8 @@ stops:
     type: anchored
     chronology: tnm
     text: principios de 33 e.c.
+    zh:
+      text: '公元33年初'
   note: Enlace con el viaje anterior.
   reason: Jn 11:54 lo deja en Efraín con sus discípulos. Fecha del suceso complot-y-retiro-a-efrain.
   sources:
@@ -62,6 +66,9 @@ stops:
   - tnm-a7-f
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '和上一次旅程衔接。'
+    reason: '约11:54让他和门徒留在以法莲。日期见“密谋与退到以法莲”事件。'
 - order: 2
   place: region-de-samaria
   reference: Lu 17:11-37
@@ -73,6 +80,8 @@ stops:
     type: anchored
     chronology: tnm
     text: principios de 33 e.c.
+    zh:
+      text: '公元33年初'
   note: Pasa entre Samaria y Galilea; cura a diez leprosos.
   reason: 'Lu 17:11: camino de Jerusalén pasa entre Samaria y Galilea. Fecha del suceso cura-a-diez-leprosos.'
   sources:
@@ -80,6 +89,9 @@ stops:
   - tnm-a7-f
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他经过撒马利亚和加利利之间；治好十个麻风病人。'
+    reason: '路17:11：他去耶路撒冷的路上，经过撒马利亚和加利利之间。日期见“治好十个麻风病人”事件。'
 - order: 3
   place: galilea
   reference: Lu 17:11; Mt 19:1
@@ -91,6 +103,8 @@ stops:
     type: anchored
     chronology: tnm
     text: principios de 33 e.c.
+    zh:
+      text: '公元33年初'
   note: Última visita a Galilea antes de su muerte.
   reason: Lu 17:11 lo pone en el límite de Galilea, y Mt 19:1 dice que sale de allí. Fecha del suceso cura-a-diez-leprosos.
   sources:
@@ -99,6 +113,9 @@ stops:
   - tnm-a7-f
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在他死前最后一次去加利利。'
+    reason: '路17:11把他定在加利利的边界，太19:1说他离开那里。日期见“治好十个麻风病人”事件。'
 - order: 4
   place: perea
   reference: Mt 19:1–20:28; Mr 10:1-45
@@ -110,6 +127,8 @@ stops:
     type: anchored
     chronology: tnm
     text: principios de 33 e.c.
+    zh:
+      text: '公元33年初'
   note: Al otro lado del Jordán. Habla del divorcio y anuncia otra vez su muerte.
   reason: Mt 19:1 y Mr 10:1 lo llevan a la región de Judea al otro lado del Jordán; la tabla A7-F la llama Perea. Fechas de
     los sucesos matrimonio-y-divorcio y tercer-anuncio-de-su-muerte.
@@ -120,6 +139,9 @@ stops:
   - tnm-a7-f
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在约旦河对岸。他讲离婚的事，又一次预言自己的死。'
+    reason: '太19:1和可10:1带他到约旦河对岸的犹太地区；表A7-F称之为比利亚。日期见“婚姻与离婚”和“第三次预言自己的死”事件。'
 - order: 5
   place: jerico
   reference: Lu 18:35–19:28; Mr 10:46-52
@@ -131,6 +153,8 @@ stops:
     type: anchored
     chronology: tnm
     text: primavera de 33 e.c., antes del 8 de nisán
+    zh:
+      text: '公元33年春天，尼散月8日之前'
     detail:
       season: spring
   note: Cura a dos ciegos, se hospeda con Zaqueo y cuenta la parábola de las minas.
@@ -143,6 +167,9 @@ stops:
   - it-jerico
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他治好两个瞎子，住在撒该家里，讲了弥拿的比喻。'
+    reason: '路18:35和19:1让他到达耶利哥，穿过那座城。日期见“耶利哥的瞎子、撒该与弥拿的比喻”事件。'
 - order: 6
   place: betania
   reference: Jn 11:55–12:1
@@ -154,6 +181,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 8 de nisán de 33 e.c.
+    zh:
+      text: '公元33年尼散月8日'
     detail:
       month: nisan
       day: 8
@@ -165,3 +194,12 @@ stops:
   - jy-cap-101
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '逾越节前六天。'
+    reason: '约12:1：逾越节前六天，他到了伯大尼。日期见“尼散月8日到达伯大尼”事件。'
+zh:
+  name: '从以法莲经比利亚和耶利哥到伯大尼'
+  summary: '他从以法莲往北走，经过撒马利亚和加利利之间，渡到比利亚，沿约旦河下到耶利哥，在那里治好两个瞎子，住在撒该家里。逾越节前六天，他到了伯大尼。'
+  reason: '路17到19章、太19、20章和约11、12章给出各站。日期见“治好十个麻风病人”“婚姻与离婚”“第三次预言自己的死”“耶利哥的瞎子、撒该与弥拿的比喻”和“尼散月8日到达伯大尼”事件（表A7-F和A7-G）。'
+  checked_on: '2026-11-25'
+  status: pending

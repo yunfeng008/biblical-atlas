@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：押沙龙的叛乱，在大卫于耶路撒冷统治期间）'
 narrative_order:
   series: 2-samuel
   order: 15007
@@ -37,8 +39,21 @@ links:
 - title: 'Perspicacia: «Absalón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Absal%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“押沙龙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8A%BC%E6%B2%99%E9%BE%99/'
 - title: 2 Samuel 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/15/
   type: bible
+  zh:
+    title: '撒母耳记下 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/15/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '押沙龙在希伯仑被人拥立为王'
+  summary: '押沙龙借口在基述许过愿，前往希伯仑，派探子到各支派拥立他为王，又从基罗请来大卫的谋士亚希多弗。阴谋越闹越大。'
+  reason: '撒下15:7–12。新世界译本在15:7读作四年，注释承认也可以读作四十年；《洞悉圣经》“押沙龙”认为两种读法都有难处，并说现代译本选择四年。日期：在公元前1070年（图版B7）到约公元前1040年之间。'
+  checked_on: '2026-11-25'
+  status: 'pending'

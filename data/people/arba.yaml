@@ -3,6 +3,8 @@ id: arba
 name: Arbá
 names:
 - name: Arbá
+  zh:
+    name: 亚巴
 perspicacia: '1200000340'
 summary: El hombre más destacado de los anaquim, al que también se llama su padre. Al parecer fundó Quiryat-Arbá, la ciudad
   que después se llamó Hebrón.
@@ -17,12 +19,21 @@ links:
 - title: 'Perspicacia: «Arbá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arb%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚巴2”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B7%B42/
 - title: Josué 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/14/
   type: bible
+  zh:
+    title: 约书亚记 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/14/
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: 约书亚记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/
 relations:
 - type: lived_in
   place: hebron
@@ -37,5 +48,14 @@ relations:
     como su fundador.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书14:15：希伯仑以前叫基列亚巴，意思是“亚巴的城”；《洞悉圣经》“亚巴”和“希伯仑”认为他似乎是那城的建立者。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 亚巴
+  reason: 《洞悉圣经》“亚巴”和“希伯仑”第3条；书14:15。
+  summary: 亚衲人中最杰出的人，也被称为他们的父亲。他似乎建立了基列亚巴，就是后来称为希伯仑的城。
+  checked_on: '2026-11-27'
+  status: pending

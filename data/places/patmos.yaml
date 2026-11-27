@@ -3,6 +3,8 @@ id: patmos
 name: Patmos
 names:
 - name: Patmos
+  zh:
+    name: '拔摩岛'
 type: island
 lat: 37.325
 lon: 26.541667
@@ -23,8 +25,21 @@ links:
 - title: 'Perspicacia: «Patmos»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Patmos/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拔摩”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%94%E6%91%A9/'
 - title: Apocalipsis 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/apocalipsis/1/
   type: bible
+  zh:
+    title: '启示录 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%90%AF%E7%A4%BA%E5%BD%95/1/'
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '拔摩岛'
+  summary: '爱琴海中一座小岛，火山岛，多岩石，离小亚细亚约55公里。约翰因给耶稣作见证被流放到那里，约在96年领受了启示录。'
+  reason: '《洞悉圣经》“拔摩”（第2和第3段）；启1:9。第3课（第29段）给出约96年。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: 'OpenBible 给出这个岛的代表点。'
+  checked_on: '2026-11-25'
+  status: pending

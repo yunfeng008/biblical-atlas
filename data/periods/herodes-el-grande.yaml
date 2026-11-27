@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 37-1 a.e.c.
+  zh:
+    text: '约公元前37–前1年'
 places:
 - judea
 - jerusalen
@@ -27,3 +29,10 @@ sources:
 search: Herodes el Grande rey de Judea
 checked_on: '2026-10-18'
 status: verified
+zh:
+  name: '大希律，犹太王'
+  summary: '罗马立他为王，约在公元前37年攻取耶路撒冷。他一直统治到去世，大概在公元前1年，就在耶稣出生后不久。'
+  reason: '研究3的图表把攻取耶路撒冷定在约公元前37年。《洞悉圣经》“希律”讨论了任命和攻取，认为他死于公元前1年；路1:5和太2:1称他为王。'
+  search: '大希律 犹太王'
+  checked_on: '2026-11-25'
+  status: pending

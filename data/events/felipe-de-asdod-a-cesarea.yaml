@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 36 e.c. (tiempo narrativo: después de la muerte de Esteban y antes de la visita a Cornelio)'
+  zh:
+    text: '公元33至36年之间（叙事时间：司提反死后、探望哥尼流之前）'
 narrative_order:
   series: hechos
   order: 840
@@ -30,3 +32,11 @@ sources:
 search: Felipe en Asdod
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '腓利从亚实突传到该撒利亚'
+  summary: '施洗之后，腓利出现在亚实突，一路上传讲福音，经过各城，直到该撒利亚；多年后他还住在那里。'
+  reason: '《洞悉圣经》“腓利”（第8、9段）和“亚实突”（第10段）；徒8:40的学习注释解释说，1世纪那座城叫亚锁都。'
+  search: '腓利 亚实突'
+  checked_on: '2026-11-25'
+  status: pending

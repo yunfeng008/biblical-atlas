@@ -3,6 +3,8 @@ id: biziotias
 name: Biziotías
 names:
 - name: Biziotías
+  zh:
+    name: 比斯约他
 type: city
 lat: null
 lon: null
@@ -24,6 +26,10 @@ candidates:
   reason: La lista la nombra justo después de Beer-Seba, entre las ciudades del Négueb.
   coord_source: calculation
   note: 'Centro: punto de Beer-Seba en OpenBible, la ciudad que la precede en la lista. Radio nuestro.'
+  zh:
+    name: 靠近别是巴，在尼革夫
+    reason: 名单在别是巴之后马上提到它，在尼革夫的城市中间。
+    note: 中心：OpenBible 的别是巴点，就是名单中排在它前面的那座城。半径是我们定的。
 summary: Ciudad del Négueb de Judá que la lista nombra después de Beer-Seba. No se sabe dónde estaba; la Septuaginta lee aquí
   «sus pueblos» en vez de un nombre propio.
 reason: Perspicacia «Biziotías»; Jos 15:28. OpenBible no la toma por nombre propio.
@@ -35,5 +41,15 @@ links:
 - title: 'Perspicacia: «Biziotías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Biziot%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比斯约提亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%96%AF%E7%BA%A6%E6%8F%90%E4%BA%9A/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 比斯约他
+  summary: 犹大尼革夫的一座城，名单在别是巴之后提到它。不知道它在哪里；七十士译本在这里读作“它的村庄”，而不是一个专名。
+  reason: 《洞悉圣经》“比斯约提亚”；书15:28。OpenBible 不把它当作专名。
+  checked_on: '2026-11-25'
+  status: pending

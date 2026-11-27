@@ -3,6 +3,8 @@ id: merayot-hijo-de-zerahias
 name: Merayot
 names:
 - name: Merayot
+  zh:
+    name: 米拉约
 perspicacia: 1200002989#1
 disambiguation: Merayot hijo de Zerahías (1Cr 6:6, 7, 52); no es ninguno de los otros Merayot que numera Perspicacia «Merayot».
 distinct_from:
@@ -18,6 +20,9 @@ links:
 - title: 'Perspicacia: «Merayot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Merayot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米拉约”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%8B%89%E7%BA%A6/
 relations:
 - type: kin
   person: zerahias-hijo-de-uzi
@@ -29,5 +34,15 @@ relations:
   reason: 1Cr 6:6 lo da como hijo de Zerahías.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代上6:6说他是西拉希雅的儿子。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 西拉希雅的儿子米拉约（代上6:6、7、52）；不是《洞悉圣经》“米拉约”所列的其他米拉约。
+  name: 米拉约
+  reason: 《洞悉圣经》“米拉约”第1条；代上6:6、7、52。
+  summary: 以利亚撒一系的祭司，是西拉希雅的儿子、亚玛利雅的父亲。
+  checked_on: '2026-11-27'
+  status: pending

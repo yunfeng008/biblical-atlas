@@ -3,9 +3,14 @@ id: dotan
 name: Dotán
 names:
 - name: Dotán
+  zh:
+    name: 多坍
 - name: Tell Dothan (Tel Dotan)
   modern: true
   note: Montículo con el que Perspicacia asocia hoy la ciudad, sobre una colina unos 16 km al NNE de Samaria.
+  zh:
+    name: 特尔多坍（多坍丘）
+    note: 《洞悉圣经》今天把这座城和这个土丘联系起来，在一座山上，在撒玛利亚东北偏北约16公里。
 type: city
 lat: 32.413528
 lon: 35.239861
@@ -25,5 +30,15 @@ links:
 - title: 'Perspicacia: «Dotán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dot%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“多坦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%9A%E5%9D%A6/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 多坍
+  summary: 撒玛利亚以北的一座城，今天是特尔多坍，在商队路上。约瑟在那里找到他的哥哥们，他们把他卖了；几个世纪后，叙利亚人在那里围困以利沙。
+  reason: 《洞悉圣经》“多坦”第1至3段：特尔多坍，在撒玛利亚东北偏北16公里；创37:17。OpenBible 的坐标：我们只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

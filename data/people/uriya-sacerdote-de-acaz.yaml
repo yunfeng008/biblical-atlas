@@ -3,8 +3,13 @@ id: uriya-sacerdote-de-acaz
 name: Uriya
 names:
 - name: Uriya
+  zh:
+    name: 乌利亚
 - name: Urías
   note: Así lo escribe Is 8:2. Perspicacia «Urías», núm. 2, remite a «Uriya», núm. 1.
+  zh:
+    name: 乌利亚
+    note: 赛8:2这样写他。《洞悉圣经》“乌利亚”第2条指向“乌利亚”第1条。
 perspicacia: 1200004523#1
 disambiguation: Sacerdote en tiempos de Acaz; no el profeta hijo de Semaya ni el sacerdote padre de Meremot, y tampoco Urías
   el hitita.
@@ -21,6 +26,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y 746 a.e.c. (tiempo narrativo: sacerdote en el reinado de Acaz)'
+  zh:
+    text: 公元前762–746年间（叙事时间：亚哈斯统治时期的祭司）
 summary: Sacerdote en el reinado de Acaz. Fue testigo de lo que Isaías escribió en una tablilla grande, y construyó para el
   rey un altar copiado del que este vio en Damasco. Perspicacia supone que era el sumo sacerdote.
 reason: Perspicacia «Uriya», núm. 1, y «Urías», núm. 2; Is 8:2; 2Re 16:10-16. Años del reinado de Acaz según A6-B.
@@ -34,12 +41,21 @@ links:
 - title: 'Perspicacia: «Uriya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uriya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E5%88%A9%E9%9B%85/
 - title: 2 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/16/
   type: bible
+  zh:
+    title: 列王纪下 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/16/
 - title: Isaías 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/8/
   type: bible
+  zh:
+    title: 以赛亚书 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/8/
 not_claimed:
 - 'Que fuera sumo sacerdote: el texto no lo dice y Perspicacia solo lo supone.'
 relations:
@@ -53,6 +69,8 @@ relations:
   reason: Is 8:2 lo llama «el sacerdote Urías»; 2Re 16:10-16 lo muestra sirviendo en el templo a las órdenes de Acaz.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 赛8:2称他为“祭司乌利亚”；王下16:10-16说他在亚哈斯手下在圣殿供职。
 - type: lived_in
   place: jerusalen
   inferred: true
@@ -62,5 +80,17 @@ relations:
   reason: '2Re 16:11-16: sirve en el altar del templo de Jerusalén; el texto no dice dónde vivía.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下16:11-16：他在耶路撒冷圣殿的坛前供职；经文没有说他住在哪里。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 亚哈斯时代的祭司乌利亚，不是示玛雅的儿子先知乌利亚，也不是米利末的父亲祭司乌利亚，更不是赫人乌利亚。
+  name: 乌利亚
+  not_claimed:
+  - 他是不是大祭司：经文没有这么说，《洞悉圣经》只是这样推测。
+  reason: 《洞悉圣经》“乌利亚”第1条和“乌利亚”第2条；赛8:2；王下16:10-16。亚哈斯在位年份依据A6-B表。
+  summary: 亚哈斯统治时期的祭司。他是以赛亚写在大牌上的话的见证人，并为王照着王在大马士革看到的坛仿造了一座坛。《洞悉圣经》推测他是大祭司。
+  checked_on: '2026-11-27'
+  status: pending

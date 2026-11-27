@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: ziv (iyar) de 1512 a.e.c.
+  zh:
+    text: '公元前1512年西弗月（以珥月）'
   detail:
     month: iyar
 narrative_order:
@@ -34,8 +36,21 @@ links:
 - title: Números 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/10/
   type: bible
+  zh:
+    title: '民数记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/10/'
 - title: 'Perspicacia: «Hobab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hobab/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“何巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E5%B7%B4/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西请何巴与以色列同行'
+  summary: '起行时，摩西邀请流珥的儿子何巴与以色列同行，在旷野给他们带路，何巴熟悉旷野。何巴想回自己族人那里；摩西再三邀请，并应许与他分享耶和华的恩惠。'
+  reason: '《洞悉圣经》“何巴”和“基尼人”把这个请求放在以色列将要离开西奈地区时，是公元前1512年西弗月（民10:11）。他们补充说，何巴看来最后还是去了。'
+  checked_on: '2026-11-25'
+  status: pending

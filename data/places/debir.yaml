@@ -3,13 +3,24 @@ id: debir
 name: Debir
 names:
 - name: Debir
+  zh:
+    name: 底璧
 - name: Quiryat-Séfer
   note: Nombre anterior de la ciudad (Jos 15:15).
+  zh:
+    name: 基列西弗
+    note: 这座城以前的名字（书15:15）。
 - name: Quiryat-Saná
   note: Otro nombre de la ciudad (Jos 15:49).
+  zh:
+    name: 基列萨拿
+    note: 这座城的另一个名字（书15:49）。
 - name: Khirbet Rabud
   modern: true
   note: Sitio por el que hoy se opta, según Perspicacia, unos 13 km al suroeste de Hebrón; antes se pensaba en Tell Beit Mirsim.
+  zh:
+    name: 拉布德废墟
+    note: 按《洞悉圣经》的说法，今天人们选择这个地点，在希伯仑西南约13公里；以前人们想到的是特尔贝特米尔辛。
 type: city
 lat: 31.43209
 lon: 35.01485
@@ -36,14 +47,34 @@ links:
 - title: 'Perspicacia: «Debir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Debir/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“底比尔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%95%E6%AF%94%E5%B0%94/
 - title: Josué 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/10/
   type: bible
+  zh:
+    title: 约书亚记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/10/
 - title: Josué 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/11/
   type: bible
+  zh:
+    title: 约书亚记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/11/
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: 约书亚记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 底璧
+  summary: 犹大山区的一座迦南王城，约书亚攻取希伯仑后夺取了它。亚衲族人又占了它，俄陀聂重新夺了回来。它是哥辖人的利未城。
+  reason: 《洞悉圣经》“底比尔”第2条；书10:38、39；15:15-17；21:15。不是伊矶伦的底璧王（第1条），也不是迦得的底璧和犹大北边的底璧。OpenBible：只取这个点。
+  coord_note: 拉布德废墟，在希伯仑西南13公里，是《洞悉圣经》说今天更倾向的地点；以前提议的是特尔贝特米尔辛。
+  checked_on: '2026-11-25'
+  status: pending

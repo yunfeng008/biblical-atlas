@@ -3,13 +3,24 @@ id: baalat-beer
 name: Baalat-Beer
 names:
 - name: Baalat-Beer
+  zh:
+    name: '巴拉比珥'
 - name: Ramá del sur
   note: Así la llama Jos 19:8; la nota da también «del Négueb».
+  zh:
+    name: '南拉玛'
+    note: '书19:8这样称呼它；注释也给出“南地”。'
 - name: Baal
   note: Así la llama 1Cr 4:33.
+  zh:
+    name: '巴力'
+    note: '代上4:33这样称呼它。'
 - name: Ramot del Négueb
   note: Así la llama 1Sa 30:27 (la nota da «del sur»). Perspicacia «Ramot», núm. 2, la iguala con esta ciudad; «Baalat-beer»
     lo da como posible.
+  zh:
+    name: '南地的拉末'
+    note: '撒上30:27这样称呼它（注释给出“南方”）。《洞悉圣经》“拉末”，第2条，把它等同于这城；“巴拉比珥”将其列为可能。'
 type: city
 lat: 31.209188
 lon: 35.165672
@@ -33,16 +44,33 @@ links:
 - title: 'Perspicacia: «Baalat-beer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baalat-beer/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴拉比珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%8B%89%E7%89%B9%E6%AF%94%E7%8F%A5/'
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 history:
 - date: '2026-09-29'
   change: El nombre de 1Sa 30:27 pasa a la forma de la TNM de estudio, Ramot del Négueb, y su nota recoge que Perspicacia
     «Ramot», núm. 2, lo refiere a esta ciudad.
   source: 1-samuel-30
+  zh:
+    change: '撒上30:27的名称改为研究本新世界译本的译法“南地的拉末”，其注释收录《洞悉圣经》“拉末”，第2条将此名指为这城。'
 - date: '2026-09-29'
   change: El resumen usa el nombre de la TNM de estudio en 1Sa 30:27 y la identificación de Perspicacia «Ramot», núm. 2.
   source: it-ramot
+  zh:
+    change: '摘要使用研究本新世界译本撒上30:27的名称以及《洞悉圣经》“拉末”，第2条的认定。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '巴拉比珥'
+  summary: '西缅在南地的一处飞地，在别是巴以南，也叫南拉玛。它就是历代志中的巴拉，据《洞悉圣经》，也是大卫叫人送战利品去的南地的拉末。'
+  reason: '《洞悉圣经》“巴拉比珥”和“拉玛”，第2条；书19:8；代上4:33；撒上30:27。OpenBible：仅取该点。'
+  coord_note: 'OpenBible“拉玛6”条目中霍尔瓦特乌扎（基尔贝特加扎）的地点，《洞悉圣经》有所保留地提出的地点。'
+  checked_on: '2026-11-25'
+  status: pending

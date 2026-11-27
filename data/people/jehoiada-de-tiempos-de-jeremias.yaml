@@ -3,6 +3,8 @@ id: jehoiada-de-tiempos-de-jeremias
 name: Jehoiadá
 names:
 - name: Jehoiadá
+  zh:
+    name: 耶何耶大
 perspicacia: 1200002376#4
 disambiguation: El sacerdote al que sustituyó Sofonías hijo de Maaseya en días de Jeremías; no es el sumo sacerdote que derrocó
   a Atalía ni el padre de Benaya.
@@ -19,9 +21,15 @@ links:
 - title: 'Perspicacia: «Jehoiadá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehoiad%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶何耶大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E8%80%B6%E5%A4%A7/
 - title: Jeremías 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/29/
   type: bible
+  zh:
+    title: 耶利米书 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/29/
 relations:
 - type: holds_office
   place: jerusalen
@@ -33,5 +41,15 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶29:26称他为祭司耶何耶大，西番雅接替他在耶和华的殿里任职。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶何耶大
+  disambiguation: 耶利米时代被玛西雅的儿子西番雅取代的那位祭司；不是推翻亚他利雅的大祭司，也不是比拿雅的父亲。
+  summary: 耶利米时代的祭司。玛西雅的儿子西番雅接替他作耶和华殿的总管。
+  reason: 《洞悉圣经》“耶何耶大”第4条；耶29:26。
+  checked_on: '2026-11-27'
+  status: pending

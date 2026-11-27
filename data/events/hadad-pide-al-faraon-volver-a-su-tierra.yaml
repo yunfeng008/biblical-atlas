@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1037 y 998 a.e.c. (tiempo narrativo: muertos David y Joab, en el reinado de Salomón)'
+  zh:
+    text: '公元前1037年至公元前998年之间（叙事时间：大卫和约押死后，所罗门作王期间）'
 narrative_order:
   series: 1-reyes
   order: 11021
@@ -34,5 +36,15 @@ links:
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: '列王纪上 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/11/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '哈达请求法老让他回自己的地方'
+  summary: '哈达听说大卫和约押死了，就坚持请法老让他离开，虽然他什么也不缺。按《洞悉圣经》的说法，他回到以东，反对所罗门。'
+  reason: '王上11:21、22、25；《洞悉圣经》“哈达德”第4条。大卫死于约公元前1037年（研究3第4段），约押死于所罗门作王初期，所罗门作王到公元前998年结束。'
+  checked_on: '2026-11-25'
+  status: pending

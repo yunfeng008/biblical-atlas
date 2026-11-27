@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: tras el pacto con David y antes de acabarse 2 Samuel)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：与大卫立约之后、撒母耳记下写成之前）'
 narrative_order:
   series: 2-samuel
   order: 8001
@@ -35,5 +37,15 @@ links:
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: '撒母耳记下 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫制服非利士人，夺取米特亚玛'
+  summary: '大卫打败非利士人，制服他们，夺取米特亚玛。历代志的记载说，他夺取了迦特和属迦特的城镇。'
+  reason: '撒下8:1；代上18:1；《洞悉圣经》“米特亚玛”。在立约（约公元前1070年，图版B7；《洞悉圣经》“大卫”第25段）之后，撒母耳记下写成（约公元前1040年，研究3）之前。'
+  checked_on: '2026-11-25'
+  status: 'pending'

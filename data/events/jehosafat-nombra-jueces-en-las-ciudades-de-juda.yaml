@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 920 y c. 917 a.e.c. (tiempo narrativo: tras Ramot-Galaad y antes de la alianza con Ocozías de Israel)'
+  zh:
+    text: 约公元前920–约公元前917年（叙事时间：拉末·基列之后，在与以色列王亚哈谢结盟之前）
 narrative_order:
   series: 2-cronicas
   order: 19004
@@ -33,5 +35,15 @@ links:
 - title: 2 Crónicas 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/19/
   type: bible
+  zh:
+    title: 历代志下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/19/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 约沙法走遍犹大，在各城设立审判官
+  summary: 约沙法又一次走遍全国，从别是巴到以法莲山区，叫百姓归向耶和华。他在坚固城设立审判官，吩咐他们审判不可偏袒、不可受贿。
+  reason: 在从拉末·基列回来（亚哈之死，约公元前920年）之后，在与亚哈谢结盟造船之前（约沙法的船在以旬迦别失事），《洞悉圣经》“亚哈谢”第1条把结盟放在亚哈谢在位期间；附表A6-A把时间定在约公元前917年左右。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: meremot-sacerdote-firmante
 name: Meremot
 names:
 - name: Meremot
+  zh:
+    name: 米利末
 perspicacia: 1200002996#3
 summary: Sacerdote, o su antepasado, entre los que respaldaron con su sello la promesa solemne hecha en Jerusalén en 455 a.e.c.
 reason: Perspicacia «Meremot», núm. 3; Ne 10:5.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Meremot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Meremot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米利末”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E5%88%A9%E6%9C%AB/
 relations:
 - type: holds_office
   office: priest
@@ -22,6 +27,8 @@ relations:
   reason: 'Ne 10:8 cierra la lista: «esos son los sacerdotes».'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼10:8结束这份名单：“这些是祭司。”
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -29,3 +36,11 @@ distinct_from:
 - meremot-hijo-de-uriya
 - meremot-sacerdote-de-zorobabel
 disambiguation: Meremot, sacerdote que, él o un antepasado, selló la promesa de Ne 10 (Perspicacia «Meremot», núm. 3).
+
+zh:
+  disambiguation: 祭司米利末，他本人或一位先祖，在尼10所记的约上盖了印（《洞悉圣经》“米利末”第3条）。
+  name: 米利末
+  reason: 《洞悉圣经》“米利末”第3条；尼10:5。
+  summary: 祭司，或是他的先祖，在公元前455年在耶路撒冷所立的严肃的约上盖了印。
+  checked_on: '2026-11-27'
+  status: pending

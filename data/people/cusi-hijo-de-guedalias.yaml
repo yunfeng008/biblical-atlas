@@ -3,6 +3,8 @@ id: cusi-hijo-de-guedalias
 name: Cusí
 names:
 - name: Cusí
+  zh:
+    name: 古示
 perspicacia: 1200001092#1
 disambiguation: El padre de Sofonías; Perspicacia registra otro Cusí, antepasado de Jehudí, el de la corte de Jehoiaquim.
 summary: Padre del profeta Sofonías e hijo de Guedalías. Su nombre quiere decir «cusita» o «etíope». La Biblia solo lo nombra
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Cusí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cus%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“古示”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%A4%E7%A4%BA/
 - title: Sofonías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Sofon%C3%ADas/1/
   type: bible
+  zh:
+    title: 西番雅书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%A5%BF%E7%95%AA%E9%9B%85%E4%B9%A6/1/
 relations:
 - type: kin
   person: guedalias-hijo-de-amarias
@@ -28,7 +36,17 @@ relations:
   reason: Sof 1:1 lo presenta como hijo de Guedalías.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 番1:1说他是基大利的儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - cusi-antepasado-de-jehudi
+
+zh:
+  disambiguation: 西番雅的父亲；《洞悉圣经》另外记录了另一位古示，约雅敬朝中犹底的祖先。
+  name: 古示
+  reason: 《洞悉圣经》“古示”第1条；番1:1。
+  summary: 先知西番雅的父亲，基大利的儿子。他的名字意思是“古实人”或“埃塞俄比亚人”。圣经只在西番雅书的标题提到他。
+  checked_on: '2026-11-27'
+  status: pending

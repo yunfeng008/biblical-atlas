@@ -3,6 +3,8 @@ id: zebadias-descendiente-de-elpaal
 name: Zebadías
 names:
 - name: Zebadías
+  zh:
+    name: 西巴第雅
 perspicacia: 1200004670#2
 disambiguation: Zebadías de la casa de Elpaal; no el de la casa de Berías, el sobrino de Joab ni los demás Zebadías.
 distinct_from:
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Zebadías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zebad%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西巴第雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%B7%B4%E7%AC%AC%E9%9B%85/
 relations:
 - type: kin
   person: elpaal
@@ -34,6 +39,8 @@ relations:
   reason: 1Cr 8:18 lo pone entre los hijos de Elpaal; Perspicacia «Zebadías» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:18把他列在伊利巴力的儿子们当中；《洞悉圣经》“西巴第雅”没有说明他是儿子还是后代。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -42,5 +49,15 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单中的族长都住在耶路撒冷。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 伊利巴力家族的西巴第雅，不是比利亚家族的西巴第雅、约押的侄子西巴第雅，也不是其他西巴第雅。
+  name: 西巴第雅
+  reason: 《洞悉圣经》“西巴第雅”第2条；代上8:17、18、28。
+  summary: 便雅悯人，伊利巴力的儿子或后代，是耶路撒冷的家族首领。
+  checked_on: '2026-11-27'
+  status: pending

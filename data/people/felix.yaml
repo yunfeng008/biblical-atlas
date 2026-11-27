@@ -3,7 +3,11 @@ id: felix
 name: Félix
 names:
 - name: Félix
+  zh:
+    name: '腓力斯'
 - name: Antonio Félix
+  zh:
+    name: '安东尼·腓力斯'
 date:
   from: 52
   to: 58
@@ -12,6 +16,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 52-58 e.c. (gobernador)
+  zh:
+    text: '约公元52–58年（任总督）'
 summary: Gobernador romano de Judea, antes esclavo liberado por Claudio. Tuvo a Pablo preso dos años en Cesarea
   esperando un soborno y lo dejó en cadenas al marcharse.
 reason: Perspicacia «Félix» (párr. 1, 2 y 4) y el recuadro del cap. 24 de «Testimonio completo»; Hch 24.
@@ -23,9 +29,15 @@ links:
 - title: 'Perspicacia: «Félix»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/F%C3%A9lix/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“腓力斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%85%93%E5%8A%9B%E6%96%AF/'
 - title: Hechos 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/24/
   type: bible
+  zh:
+    title: '使徒行传 24（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/24/'
 perspicacia: '1200001502'
 checked_on: '2026-09-29'
 status: verified
@@ -40,6 +52,8 @@ relations:
   reason: Hch 24:24 la llama su esposa.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒24:24称土西拉为他的妻子。'
 - type: lived_in
   place: cesarea
   date:
@@ -50,6 +64,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 56-58 e.c.
+    zh:
+      text: '约公元56–58年'
   inferred: false
   sources:
   - it-felix
@@ -57,3 +73,11 @@ relations:
   reason: Tiene a Pablo preso en el palacio de Herodes, en Cesarea (Hch 23:35).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他把保罗囚在该撒利亚的希律宫里（徒23:35）。'
+zh:
+  name: '腓力斯'
+  summary: '犹太的罗马总督，以前是革老丢释放的奴隶。他把保罗囚在该撒利亚两年，等着受贿，离任时仍把保罗留在狱中。'
+  reason: '《洞悉圣经》“腓力斯”（第1、2、4段）和《作彻底的见证》第24章专框；徒24章。'
+  checked_on: '2026-11-25'
+  status: pending

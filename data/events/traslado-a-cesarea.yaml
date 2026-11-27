@@ -37,26 +37,48 @@ history:
 - date: '2026-09-29'
   change: El complot de Hch 23:12-22 es otra escena y pasa al suceso complot-de-los-cuarenta; este queda para el viaje.
   source: hch-23
+  zh:
+    change: '徒23:12-22的阴谋是另一个场景，分到 complot-de-los-cuarenta 事件；这件事只保留旅程。'
 - date: '2026-09-29'
   change: 'Pasajes del viaje solo: el complot (vv. 12-22) va aparte y la custodia en el palacio (v. 35) está en pablo-preso-en-cesarea.'
   source: hch-23
+  zh:
+    change: '只保留旅程的经文：阴谋（第12-22节）分出去了，在宫殿里的拘禁（第35节）在 pablo-preso-en-cesarea 事件里。'
 - date: '2026-09-29'
   change: El suceso empieza ahora en Hch 23:23.
   source: hch-23
+  zh:
+    change: '事件现在从徒23:23开始。'
 - date: '2026-09-29'
   change: El complot pasa a su propio suceso. Además, el sobrino avisó primero a Pablo, no al comandante (Hch 23:16, 17).
   source: hch-23
+  zh:
+    change: '阴谋分到它自己的事件。另外，侄子先告诉的是保罗，不是长官（徒23:16、17）。'
 - date: '2026-09-29'
   change: La razón sigue a los nuevos pasajes y cita el año del estudio 3.
   source: hch-23
+  zh:
+    change: '理由跟随新的经文，引用研究3的年份。'
 - date: '2026-09-29'
   change: 'Fecha anclada: el estudio 3 (párr. 27) da el año 56 para el traslado a Cesarea (Hch 23:23-35).'
   source: si-3
+  zh:
+    change: '日期有锚定：研究3（第27段）把转送到该撒利亚的年份定为56年（徒23:23-35）。'
 - date: '2026-09-29'
   change: La búsqueda del sobrino pasa a complot-de-los-cuarenta.
   source: hch-23
+  zh:
+    change: '找侄子的内容转到 complot-de-los-cuarenta 事件。'
 present:
 - pablo
 - claudio-lisias
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '夜间转送到该撒利亚'
+  summary: '吕西亚吩咐在夜间派470名士兵、骑兵和长枪兵护送保罗，并带一封信给腓力斯。他们经过安提帕底，骑兵把保罗交给该撒利亚的总督。'
+  reason: '《洞悉圣经》“克劳狄·吕西亚”（第6段）和“腓力斯”（第3段）；徒23:23-34。研究3（第27段）把56年的被捕和转送到该撒利亚放在一起；470人见于《为上帝的王国作彻底的见证》第24章第7段。'
+  search: '保罗 护送 安提帕底 该撒利亚'
+  checked_on: '2026-11-25'
+  status: pending

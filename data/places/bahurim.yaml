@@ -3,9 +3,14 @@ id: bahurim
 name: Bahurim
 names:
 - name: Bahurim
+  zh:
+    name: '巴户琳'
 - name: Ras et-Tmim
   modern: true
   note: Sitio con el que Perspicacia identifica de ordinario el pueblo, a 2 km al nordeste del monte del Templo.
+  zh:
+    name: '拉斯特米姆'
+    note: '《洞悉圣经》通常用来认定该村的地点，在圣殿山东北约2公里。'
 type: city
 lat: 31.7912
 lon: 35.25694
@@ -31,17 +36,39 @@ links:
 - title: 'Perspicacia: «Bahurim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bahurim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴户琳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%88%B7%E7%90%B3/'
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: '撒母耳记下 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/3/'
 - title: 2 Samuel 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/16/
   type: bible
+  zh:
+    title: '撒母耳记下 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/16/'
 - title: 2 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/17/
   type: bible
+  zh:
+    title: '撒母耳记下 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/17/'
 - title: 2 Samuel 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/19/
   type: bible
+  zh:
+    title: '撒母耳记下 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/19/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '巴户琳'
+  summary: '橄榄山旁的一个村庄，在通往耶利哥旧路以北。帕铁哭着跟米甲一直到那里；后来示每在那里咒骂逃避押沙龙的大卫。'
+  reason: '《洞悉圣经》“巴户琳”：通常认定为圣殿山东北约2公里的拉斯特米姆；撒下3:16。OpenBible：仅取该点。'
+  coord_note: '拉斯图梅姆，OpenBible的第一个认定；就是《洞悉圣经》用来认定该村的拉斯特米姆。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1167 a.e.c. (tiempo narrativo: en los seis años en que juzgó Jefté)'
+  zh:
+    text: '约公元前1173年至公元前1167年之间（叙事时间：耶弗他审判以色列的六年期间）'
 narrative_order:
   series: jueces
   order: 12004
@@ -31,8 +33,21 @@ links:
 - title: Jueces 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/12/
   type: bible
+  zh:
+    title: '士师记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/12/'
 - title: 'Perspicacia: «Jefté»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeft%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶弗他”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%BC%97%E4%BB%96/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '基列人在约旦河渡口击败以法莲人'
+  summary: '耶弗他和基列人打败了以法莲人，占领了约旦河的渡口。他们让每个逃跑的人说“示播列”；说成“西播列”的人就当场被杀。倒下了四万二千以法莲人。'
+  reason: '士12:4-6；《洞悉圣经》“耶弗他”：以法莲人不会发“示”的音。具体是哪个渡口没有点名，所以这件事没有指明地点。'
+  checked_on: '2026-11-25'
+  status: pending

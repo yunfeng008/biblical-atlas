@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1843 y 1781 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Jacob huya a Harán)'
+  zh:
+    text: '公元前1843年到1781年之间（叙事时间：亚伯拉罕去世后、雅各逃往哈兰之前）'
 companions:
 - rebeca
 summary: Por otra hambre, Isaac va a Guerar en vez de bajar a Egipto. La envidia de los filisteos lo aparta al valle, donde
@@ -43,6 +45,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1843 y 1781 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Jacob huya a Harán)'
+    zh:
+      text: '公元前1843年到1781年之间（叙事时间：亚伯拉罕去世后、雅各逃往哈兰之前）'
   note: Vive allí tras la muerte de Abrahán. Sin punto en el mapa.
   reason: 'Gé 25:11 dice que, muerto su padre, Isaac vivía cerca de Beer-Lahái-Roí. Sin suceso propio: va antes de los de
     Guerar.'
@@ -52,6 +56,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '亚伯拉罕去世后，他住在那里。地图上没有标出。'
+    reason: '创25:11说父亲去世后，以撒住在庇耳拉海莱附近。没有专属事件：在基拉耳的事件之前。'
 - order: 2
   place: guerar
   reference: Gé 26:1-16
@@ -63,6 +70,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1843 y 1781 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Jacob huya a Harán)'
+    zh:
+      text: '公元前1843年到1781年之间（叙事时间：亚伯拉罕去世后、雅各逃往哈兰之前）'
   note: Dice que Rebeca es su hermana y Abimélec lo descubre. Siembra y se hace muy rico. Sin punto en el mapa.
   reason: Gé 26:1, 6 lo lleva a Guerar por el hambre. Fecha narrativa de los sucesos de la promesa confirmada y de Abimélec
     con Rebeca.
@@ -73,6 +82,9 @@ stops:
   - it-isaac
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他说利百加是他的妹妹，亚比米勒发现了。他种地，变得非常富有。地图上没有标出。'
+    reason: '创26:1、6说饥荒使他来到基拉耳。叙事日期见应许得确认和亚比米勒与利百加的事。'
 - order: 3
   place: valle-de-guerar
   reference: Gé 26:17-19
@@ -84,6 +96,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1843 y 1781 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Jacob huya a Harán)'
+    zh:
+      text: '公元前1843年到1781年之间（叙事时间：亚伯拉罕去世后、雅各逃往哈兰之前）'
   note: Reabre los pozos que había cavado Abrahán y les devuelve sus nombres.
   reason: Gé 26:16, 17 dice que Abimélec lo alejó y que acampó en el valle de Guerar. Fecha narrativa del suceso «Isaac reabre
     los pozos de Abrahán».
@@ -92,6 +106,9 @@ stops:
   - it-isaac
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他重新挖开亚伯拉罕挖过的井，恢复原来的名字。'
+    reason: '创26:16、17说亚比米勒打发他走，他在基拉耳谷安营。叙事日期见“以撒重新挖开亚伯拉罕的井”事件。'
 - order: 4
   place: esec
   reference: Gé 26:20
@@ -103,6 +120,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1843 y 1781 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Jacob huya a Harán)'
+    zh:
+      text: '公元前1843年到1781年之间（叙事时间：亚伯拉罕去世后、雅各逃往哈兰之前）'
   note: Pozo disputado por los pastores de Guerar. Sin punto en el mapa.
   reason: Gé 26:20 da nombre al pozo por la pelea. Misma fecha narrativa.
   sources:
@@ -110,6 +129,9 @@ stops:
   - it-esec
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '基拉耳的牧人与他争这口井。地图上没有标出。'
+    reason: '创26:20因争吵给这口井起名。同一叙事日期。'
 - order: 5
   place: sitna
   reference: Gé 26:21
@@ -121,6 +143,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1843 y 1781 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Jacob huya a Harán)'
+    zh:
+      text: '公元前1843年到1781年之间（叙事时间：亚伯拉罕去世后、雅各逃往哈兰之前）'
   note: Segundo pozo disputado. Sin punto en el mapa.
   reason: Gé 26:21 da nombre al segundo pozo. Misma fecha narrativa.
   sources:
@@ -128,6 +152,9 @@ stops:
   - it-sitna
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '第二口有争议的井。地图上没有标出。'
+    reason: '创26:21给第二口井起名。同一叙事日期。'
 - order: 6
   place: rehobot-pozo-de-isaac
   reference: Gé 26:22
@@ -139,6 +166,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1843 y 1781 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Jacob huya a Harán)'
+    zh:
+      text: '公元前1843年到1781年之间（叙事时间：亚伯拉罕去世后、雅各逃往哈兰之前）'
   note: Ya nadie pelea por él. Sin punto en el mapa.
   reason: Gé 26:22 dice que se apartó de allí, cavó otro pozo y lo llamó Rehobot. Misma fecha narrativa.
   sources:
@@ -146,6 +175,9 @@ stops:
   - it-rehobot
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '再没有人为它争吵。地图上没有标出。'
+    reason: '创26:22说他离开那里，另挖一口井，起名叫利河伯。同一叙事日期。'
 - order: 7
   place: beer-seba
   reference: Gé 26:23-33
@@ -157,6 +189,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1843 y 1781 a.e.c. (tiempo narrativo: después de la muerte de Abrahán y antes de que Jacob huya a Harán)'
+    zh:
+      text: '公元前1843年到1781年之间（叙事时间：亚伯拉罕去世后、雅各逃往哈兰之前）'
   note: Jehová se le aparece de noche; después hace un pacto de paz con Abimélec.
   reason: Gé 26:23 dice que subió de allí a Beer-Seba. Fecha narrativa de los sucesos de la aparición y del pacto con Abimélec.
   sources:
@@ -165,3 +199,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '耶和华夜间向他显现；之后他与亚比米勒立了和平的约。'
+    reason: '创26:23说他从那里上别是巴去。叙事日期见显现和与亚比米勒立约的事。'
+zh:
+  name: '以撒在非利士人的地方'
+  summary: '又遇饥荒，以撒去基拉耳，没有下埃及。非利士人的嫉妒使他离开到谷里，在那里重新挖开父亲的井，挖了以色、西提拿和利河伯；后来他上别是巴去。'
+  reason: '创25:11和26:1-33按次序给出各站。他所有的事件都在亚伯拉罕去世（公元前1843年）到雅各逃往哈兰（公元前1781年）之间，没有确切年份。'
+  checked_on: '2026-11-25'
+  status: pending

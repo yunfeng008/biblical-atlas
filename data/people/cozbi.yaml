@@ -3,6 +3,8 @@ id: cozbi
 name: Cozbí
 names:
 - name: Cozbí
+  zh:
+    name: 哥斯比
 perspicacia: '1200001057'
 summary: Madianita, hija de Zur, un jefe de Madián. Zimrí la llevó a su tienda en el campamento de Israel y Finehás atravesó
   a los dos con una lanza.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Cozbí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cozb%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“歌斯比”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E6%96%AF%E6%AF%94/
 - title: Números 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/25/
   type: bible
+  zh:
+    title: 民数记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/25/
 relations:
 - type: kin
   person: zur-rey-de-madian
@@ -28,6 +36,8 @@ relations:
   reason: Nú 25:15 la llama hija de Zur.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民25:15称她为苏珥的女儿。
 - type: died_in
   place: sitim
   inferred: false
@@ -37,5 +47,14 @@ relations:
   reason: 'Nú 25:1, 8: la mataron en el campamento, cuando Israel vivía en Sitim.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民25:1、8：她死在营中，当时以色列住在什亭。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 哥斯比
+  reason: 《洞悉圣经》“哥斯比”；民25:6—8、15、18。
+  summary: 米甸人，米甸首领苏珥的女儿。心利把她带到以色列营中的帐棚里，非尼哈用枪刺透了两个人。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: adaya-padre-de-jedida
 name: Adaya
 names:
 - name: Adaya
+  zh:
+    name: 亚大雅
 perspicacia: 1200000087#4
 disambiguation: Adaya de Bozcat, abuelo materno de Josías; Perspicacia registra otros siete hombres con este nombre.
 summary: Hombre de Bozcat, ciudad de la Sefelá de Judá. Su hija Jedidá fue la madre del rey Josías.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Adaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚大雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A4%A7%E9%9B%85/
 - title: 2 Reyes 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/22/
   type: bible
+  zh:
+    title: 列王纪下 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/22/
 relations:
 - type: lived_in
   place: bozcat
@@ -27,6 +35,8 @@ relations:
   reason: 2Re 22:1 lo llama Adaya de Bozcat.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下22:1称他为波斯加的亚大雅。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -37,3 +47,11 @@ distinct_from:
 - adaya-descendiente-de-bani
 - adaya-descendiente-de-binui
 - adaya-hijo-de-joiarib
+
+zh:
+  disambiguation: 波斯加的亚大雅，约西亚的外祖父；《洞悉圣经》还记载了另外七位同名男子。
+  name: 亚大雅
+  reason: 《洞悉圣经》“亚大雅”第4条；王下22:1。
+  summary: 波斯加人，波斯加是犹大低地的一座城。他的女儿耶底大是约西亚王的母亲。
+  checked_on: '2026-11-27'
+  status: pending

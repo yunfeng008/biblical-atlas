@@ -3,8 +3,13 @@ id: jose-de-arimatea
 name: José de Arimatea
 names:
 - name: José
+  zh:
+    name: '约瑟'
 - name: José de Arimatea
   note: Arimatea era una ciudad de Judea (Lu 23:51).
+  zh:
+    name: '亚利马太的约瑟'
+    note: '亚利马太是犹太的一座城（路23:51）。'
 disambiguation: El de Arimatea, miembro del Sanedrín; no es José, el padre adoptivo de Jesús, ni José hijo de Jacob, ni Bernabé,
   ni los demás José que numera Perspicacia.
 distinct_from:
@@ -33,9 +38,15 @@ links:
 - title: 'Perspicacia: «José»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jos%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约瑟”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%91%9F/'
 - title: Mateo 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/27/
   type: bible
+  zh:
+    title: '马太福音 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/27/'
 search: José de Arimatea
 perspicacia: 1200002515#10
 checked_on: '2026-10-14'
@@ -53,6 +64,8 @@ relations:
   reason: 'Mt 27:57: un hombre rico de Arimatea.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太27:57：一位来自亚利马太的富人。'
 - type: disciple_of
   person: jesus
   inferred: false
@@ -62,3 +75,13 @@ relations:
   reason: Mt 27:57 dice que se había hecho discípulo de Jesús.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太27:57说他已经作了耶稣的门徒。'
+zh:
+  name: '约瑟'
+  disambiguation: '亚利马太的约瑟，犹太公会成员；不是耶稣的养父约瑟，也不是雅各的儿子约瑟、巴拿巴，或《洞悉圣经》编号的其他约瑟。'
+  summary: '富人，犹太公会成员，暗中作耶稣的门徒。他没有支持针对耶稣的决定，向彼拉多求耶稣的身体，把耶稣安放在自己新的坟墓里。'
+  reason: '《洞悉圣经》“约瑟”第10部分和太27:57的学习注释；约19:38-42。'
+  search: '亚利马太的约瑟'
+  checked_on: '2026-11-25'
+  status: pending

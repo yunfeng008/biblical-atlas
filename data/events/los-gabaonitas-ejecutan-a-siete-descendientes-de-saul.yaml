@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: últimos sucesos del reinado de David)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：大卫统治的最后几件事）'
 narrative_order:
   series: 2-samuel
   order: 21007
@@ -46,5 +48,15 @@ links:
 - title: 2 Samuel 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/21/
   type: bible
+  zh:
+    title: '撒母耳记下 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/21/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '基遍人在基比亚处死扫罗的七个后代'
+  summary: '大卫因所起的誓，饶了约拿单的儿子米非波设，把利斯巴的两个儿子和亚得列的五个儿子交给基遍人。基遍人在山上一起杀了他们，那时正开始收大麦。'
+  reason: '撒下21:7-9；《洞悉圣经》“米非波设”和“米拉”。亚得列的儿子们没有名字。日期：统治的最后几件事，已经在耶路撒冷（1070年），根据《洞悉圣经》“撒母耳记”；撒母耳记下大约写到公元前1040年。'
+  checked_on: '2026-11-25'
+  status: pending

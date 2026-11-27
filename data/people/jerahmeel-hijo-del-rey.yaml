@@ -3,6 +3,8 @@ id: jerahmeel-hijo-del-rey
 name: Jerahmeel
 names:
 - name: Jerahmeel
+  zh:
+    name: 耶拉篾
 perspicacia: 1200002416#3
 summary: Uno de los tres hombres a los que Jehoiaquim mandó prender a Jeremías y a Baruc. El texto lo llama hijo del rey;
   Perspicacia cree que era un oficial de la casa real.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Jerahmeel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerahmeel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶拉篾”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%8B%89%E7%AF%BE/
 - title: Jeremías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/36/
   type: bible
+  zh:
+    title: 耶利米书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/36/
 relations:
 - type: tie
   person: jehoiaquim
@@ -30,6 +38,8 @@ relations:
     de Jehoiaquim.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶36:26：王差他去捉拿巴录和耶利米；《洞悉圣经》“耶拉篾”第3条把他列为约雅敬所差的人之一。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
@@ -37,3 +47,11 @@ distinct_from:
 - jerahmeel-hijo-de-quis
 disambiguation: El oficial de la casa real enviado por Jehoiaquim contra Baruc y Jeremías (Jer 36:26); no el hijo de Hezrón
   ni el hijo de Quis de 1 Crónicas.
+
+zh:
+  name: 耶拉篾
+  disambiguation: 奉约雅敬之命去捉拿巴录和耶利米的王室官员（耶36:26）；不是希斯伦的儿子，也不是历代志上中基士的儿子。
+  summary: 约雅敬差去捉拿耶利米和巴录的三个人之一。经文称他为王的儿子；《洞悉圣经》认为他是王室的一名官员。
+  reason: 《洞悉圣经》“耶拉篾”第3条：约雅斤只有大约十二岁，所以这个称号不会使他成为约雅敬的儿子；耶36:26。
+  checked_on: '2026-11-27'
+  status: pending

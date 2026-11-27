@@ -10,6 +10,9 @@ date:
   type: anchored
   chronology: tnm
   text: 53-66 e.c.
+  zh:
+    text: '公元53–66年'
+    note: '约在50年，他已经是加基斯的王。《新世界译本》词汇表以犹太人反叛结束他的统治；《为上帝的王国作彻底的见证》补充说，后来韦斯帕先又给了他更多土地。'
   note: Hacia 50 ya era rey de Calcis. El glosario de la TNM cierra su gobierno con la revuelta judía; «Testimonio completo»
     añade que luego Vespasiano le dio más tierras.
 places:
@@ -30,3 +33,10 @@ sources:
 search: Herodes Agripa II rey
 checked_on: '2026-10-19'
 status: verified
+zh:
+  name: '希律·亚基帕二世，王'
+  summary: '亚基帕一世的儿子。革老丢约在50年立他为加基斯的王，53年立他为腓力和吕撒聂故地的王；尼禄又把加利利和比利亚的一部分加给他。约在58年，他在该撒利亚听保罗申辩。'
+  reason: '《为上帝的王国作彻底的见证》第25章的附框给出50年、53年和66年的反叛；《新世界译本》词汇表说他一直统治到那次反叛。徒25:13称他为王。'
+  search: '希律·亚基帕二世 王'
+  checked_on: '2026-11-25'
+  status: pending

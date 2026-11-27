@@ -3,6 +3,8 @@ id: obed-edom-hijo-de-jedutun
 name: Obed-Edom
 names:
 - name: Obed-Edom
+  zh:
+    name: 俄别以东
 perspicacia: null
 disambiguation: El hijo de Jedutún de 1Cr 16:38, al que el versículo nombra aparte del Obed-Edom de los 68 hermanos (Perspicacia
   «Obed-edom», núm. 2).
@@ -21,9 +23,15 @@ links:
 - title: 'Perspicacia: «Obed-edom»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Obed-edom/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄别以东”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E5%88%AB%E4%BB%A5%E4%B8%9C/
 - title: 'Perspicacia: «Jedutún»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jedut%C3%BAn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶杜顿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%9D%9C%E9%A1%BF/
 relations:
 - type: kin
   person: jedutun-padre-de-obed-edom
@@ -35,6 +43,8 @@ relations:
   reason: 1Cr 16:38 lo llama hijo de Jedutún; Perspicacia «Jedutún», núm. 2, admite que fuera hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上16:38称他为耶杜顿的儿子；《洞悉圣经》“耶杜顿”第2条承认他可能是儿子或后代。
 - type: same_as
   person: obed-edom-portero
   certainty: possible
@@ -46,5 +56,15 @@ relations:
     16:38).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“俄别以东”第3条：抬约柜游行队伍中的守门人可能也是这位耶杜顿的儿子（代上16:38）。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 代上16:38提到的耶杜顿的儿子，那节经文把他和68个弟兄中的俄别以东分开列出（《洞悉圣经》“俄别以东”第2条）。
+  name: 俄别以东
+  reason: 《洞悉圣经》“俄别以东”第3条和“耶杜顿”第2条；代上16:38。《洞悉圣经》没有给他单独的条目。
+  summary: 守门人，一位名叫耶杜顿的利未人的儿子，在大卫安排的、约柜在耶路撒冷面前的侍奉中供职。《洞悉圣经》认为他可能就是抬约柜游行队伍中的守门人。
+  checked_on: '2026-11-27'
+  status: pending

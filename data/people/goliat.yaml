@@ -3,6 +3,8 @@ id: goliat
 name: Goliat
 names:
 - name: Goliat
+  zh:
+    name: 歌利亚
 perspicacia: '1200001739'
 summary: Gigante de Gat, de unos 2,9 m, campeón del ejército filisteo. Durante 40 días retó a Israel en el valle de Elá, hasta
   que David lo derribó con su honda y le cortó la cabeza.
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Goliat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Goliat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“歌利亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E5%88%A9%E4%BA%9A/
 - title: 1 Samuel 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/17/
   type: bible
+  zh:
+    title: 撒母耳记上 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/17/
 not_claimed:
 - 'Que el Goliat de 2Sa 21:19 sea otro hombre: Perspicacia recoge varias explicaciones de ese pasaje y no se queda con ninguna.'
 relations:
@@ -31,6 +39,8 @@ relations:
   reason: 1Sa 17:4, 23 lo llama el filisteo de Gat; Perspicacia «Gat», párr. 1, dice que nació allí.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上17:4、23称他为迦特的非利士人；《洞悉圣经》“迦特”第1段说他生在那里。
 - type: died_in
   place: valle-de-ela
   inferred: false
@@ -41,5 +51,16 @@ relations:
   reason: '1Sa 17:2, 49-51: David lo mata en el combate del valle de Elá; Perspicacia «Elah», núm. 6.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上17:2、49-51：大卫在以拉谷的战斗中杀了他；《洞悉圣经》“以拉”第6条。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 歌利亚
+  not_claimed:
+  - 撒下21:19的歌利亚是另一个人：《洞悉圣经》收录了对这节经文的几种解释，没有采纳其中任何一种。
+  reason: 《洞悉圣经》“歌利亚”第1到3段；撒上17:4-11、16、49-51。《洞悉圣经》把他算在利乏音人当中（代上20:5、8）。
+  summary: 迦特的巨人，约2.9米高，是非利士军队的斗将。他在以拉谷向以色列叫阵四十天，直到大卫用投石器打倒他、割下他的头。
+  checked_on: '2026-11-27'
+  status: pending

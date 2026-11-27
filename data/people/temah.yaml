@@ -3,6 +3,8 @@ id: temah
 name: Témah
 names:
 - name: Témah
+  zh:
+    name: 提玛
 perspicacia: '1200004355'
 summary: Sus descendientes, siervos del templo o netineos, se cuentan entre los que volvieron de Babilonia en 537 a.e.c.
 reason: Perspicacia «Témah»; Esd 2:53.
@@ -14,5 +16,15 @@ links:
 - title: 'Perspicacia: «Témah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/T%C3%A9mah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“提马”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E9%A9%AC/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 提玛
+  reason: 《洞悉圣经》“提玛”；拉2:53。
+  summary: 他的后代是圣殿仆人，就是尼提宁人，属于从巴比伦回来的人。
+  checked_on: '2026-11-27'
+  status: pending

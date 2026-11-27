@@ -3,6 +3,8 @@ id: hori-hijo-de-lotan
 name: Horí
 names:
 - name: Horí
+  zh:
+    name: 何利
 perspicacia: 1200002077#1
 disambiguation: Horí hijo de Lotán; no el simeonita padre del espía Safat.
 summary: Descendiente de Seír el horeo por medio de su padre, Lotán.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Horí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hor%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E5%88%A9/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: lotan
@@ -30,7 +38,17 @@ relations:
   reason: 'Gé 36:22: hijo de Lotán.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创36:22：他是罗坍的儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - hori-padre-de-safat
+
+zh:
+  disambiguation: 罗坍的儿子何利；不是西缅人、探子沙法的父亲。
+  name: 何利
+  reason: 《洞悉圣经》“何利”第1条；创36:22。
+  summary: 西珥的何利人的后裔，是他父亲罗坍所生。
+  checked_on: '2026-11-27'
+  status: pending

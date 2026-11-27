@@ -37,16 +37,33 @@ links:
 - title: Nahúm 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nah%C3%BAm/3/
   type: bible
+  zh:
+    title: '那鸿书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%82%A3%E9%B8%BF%E4%B9%A6/3/'
 - title: 'Perspicacia: «No, No-amón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/No-No-am%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“挪城挪阿蒙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8C%AA%E5%9F%8E%E6%8C%AA%E9%98%BF%E8%92%99/'
 history:
 - date: '2026-09-30'
   change: La fecha pasa de un tramo narrativo en el siglo VII a c. 684 a.e.c., el año que da Perspicacia «Cus», núm. 2, apartado
     «Historia posterior».
   source: it-cus
+  zh:
+    change: '日期从公元前七世纪的一段叙事时间改为约公元前684年，就是《洞悉圣经》“古实”第2条“后来的历史”一节给出的年份。'
 - date: '2026-09-30'
   change: La razón cita ahora el año que da Perspicacia «Cus» para la toma de Tebas.
   source: it-cus
+  zh:
+    change: '原因现在引用《洞悉圣经》“古实”给出的攻取底比斯的年份。'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '亚述巴尼拔洗劫挪亚们（底比斯）'
+  summary: '亚述在亚述巴尼拔率领下征服埃及，来到挪亚们，就是尼罗河上游富庶的底比斯，掳掠它，把它的人掳走。古实人对河谷的统治就此结束。那鸿把它作为对尼尼微的警告。'
+  reason: '《洞悉圣经》“古实”第2条“后来的历史”一节把攻取底比斯定在约公元前684年；“挪城挪阿蒙”第5段定在公元前七世纪。那鸿后来提到这事，在公元前632年之前。'
+  checked_on: '2026-11-25'
+  status: pending

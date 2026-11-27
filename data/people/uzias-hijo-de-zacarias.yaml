@@ -3,6 +3,8 @@ id: uzias-hijo-de-zacarias
 name: Uzías
 names:
 - name: Uzías
+  zh:
+    name: 乌西雅
 perspicacia: 1200004535#5
 summary: Judaíta de la línea de Pérez. Ne 11:4 lo da como padre de Ataya, uno de los que vivían en Jerusalén en tiempos de
   Nehemías.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Uzías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uz%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%A5%BF%E9%9B%85/
 relations:
 - type: kin
   person: zacarias-hijo-de-amarias
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 11:4: Uzías, hijo de Zacarías.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:4：撒迦利亚的儿子乌西雅。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -32,3 +39,11 @@ distinct_from:
 - uzias-hijo-de-uriel
 - uzias-padre-de-jonatan
 disambiguation: Uzías, judaíta de la línea de Pérez, padre o antepasado de Ataya (Perspicacia «Uzías», núm. 5).
+
+zh:
+  disambiguation: 乌西雅，法勒斯一系的犹大人，是亚他雅的父亲或先祖（《洞悉圣经》“乌西雅”第5条）。
+  name: 乌西雅
+  reason: 《洞悉圣经》“乌西雅”第5条；尼11:4。
+  summary: 法勒斯一系的犹大人。尼11:4说他是亚他雅的父亲，亚他雅是尼希米时代住在耶路撒冷的人之一。
+  checked_on: '2026-11-27'
+  status: pending

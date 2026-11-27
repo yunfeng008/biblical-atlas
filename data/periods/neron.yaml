@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 54-68 e.c.
+  zh:
+    text: '公元54–68年'
 places:
 - roma
 summary: El César ante quien apeló Pablo en Cesarea. Tras el incendio de Roma de 64 persiguió a los cristianos;
@@ -24,3 +26,10 @@ search: Nerón
 person: neron
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '尼禄，罗马皇帝'
+  summary: '保罗在该撒利亚向他上诉的那位凯撒。64年罗马大火后，他迫害基督徒；保罗大概是奉他的命令被处死的。'
+  reason: '《洞悉圣经》“尼禄”条指向“凯撒”条，那里说尼禄统治了公元54年到68年。'
+  search: '尼禄'
+  checked_on: '2026-11-25'
+  status: pending

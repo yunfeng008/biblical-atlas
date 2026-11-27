@@ -3,12 +3,20 @@ id: babilonia
 name: Babilonia
 names:
 - name: Babilonia
+  zh:
+    name: '巴比伦'
 - name: Babel
   note: Nombre de la ciudad original de Génesis 10:10 y 11:9.
+  zh:
+    name: '巴别'
+    note: '创10:10和11:9中原初之城的名字。'
 parts:
 - name: Foso de los leones
   note: Sitio de ejecución con una boca que se tapaba con una piedra, donde echaron a Daniel bajo Darío el medo (Da 6:7-24).
     Perspicacia «Darío» dice que inscripciones antiguas confirman que Babilonia tenía uno.
+  zh:
+    name: '狮子坑'
+    note: '处决的地方，有一个用石头封住的入口，大利乌王统治时期，但以理被扔进那里（但6:7-24）。《洞悉圣经》“大流士”说，古代铭文证实巴比伦有这样的坑。'
 type: city
 lat: 32.543333
 lon: 44.422222
@@ -69,6 +77,17 @@ links:
 - title: 'Perspicacia: «Babilonia»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Babilonia/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“巴比伦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%AF%94%E4%BC%A6/'
 search: Babilonia
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '巴比伦'
+  summary: '幼发拉底河畔的城市，在耶路撒冷以东约870公里。宁录建立了它，它是第三个世界强权的首都，公元前539年被居鲁士攻取，最后成了废墟。'
+  reason: '《洞悉圣经》“巴比伦”（第1条）：位置、宁录的建立、公元前539年（10月5日）的陷落和公元4世纪的废墟。坐标来自 OpenBible：我们只取这个点。'
+  note: '《洞悉圣经》认为彼得写信时所在的巴比伦（彼前5:13）就是幼发拉底河畔的这座城，不是罗马。'
+  search: '巴比伦'
+  checked_on: '2026-11-25'
+  status: pending

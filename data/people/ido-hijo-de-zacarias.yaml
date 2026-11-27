@@ -3,6 +3,8 @@ id: ido-hijo-de-zacarias
 name: Idó
 names:
 - name: Idó
+  zh:
+    name: 易多
 perspicacia: 1200002135#6
 disambiguation: Idó hijo de Zacarías, príncipe de Manasés en Galaad; no el padre de Ahinadab ni el abuelo del profeta Zacarías.
 distinct_from:
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Idó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Id%C3%B3/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊多”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%A4%9A/
 relations:
 - type: kin
   person: zacarias-padre-de-ido
@@ -31,6 +36,8 @@ relations:
   reason: '1Cr 27:21: Idó hijo de Zacarías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:21：易多是撒迦利亚的儿子。
 - type: holds_office
   place: galaad
   office: leader
@@ -40,5 +47,15 @@ relations:
   reason: '1Cr 27:21, 22: encabezaba a los manasitas que vivían en Galaad; la lista lo cuenta entre los príncipes de las tribus.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:21、22：他统领住在基列的玛拿西人；名单把他算在各支派的首领之中。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 撒迦利亚的儿子易多，是基列的玛拿西首领；不是亚希拿达的父亲，也不是先知撒迦利亚的祖父。
+  name: 易多
+  reason: 《洞悉圣经》“易多”第6条；代上27:21。
+  summary: 撒迦利亚的儿子，是住在基列的半个玛拿西支派的首领，大卫时代。
+  checked_on: '2026-11-27'
+  status: pending

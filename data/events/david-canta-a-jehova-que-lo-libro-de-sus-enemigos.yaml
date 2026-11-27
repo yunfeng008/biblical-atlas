@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: después de librarse de Saúl y de sus enemigos)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：脱离扫罗和仇敌之后）'
 narrative_order:
   series: 2-samuel
   order: 22001
@@ -34,8 +36,21 @@ links:
 - title: 2 Samuel 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/22/
   type: bible
+  zh:
+    title: '撒母耳记下 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/22/'
 - title: Salmo 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/18/
   type: bible
+  zh:
+    title: '诗篇 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/18/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫歌颂耶和华救他脱离仇敌'
+  summary: '大卫用一首歌赞美耶和华救他脱离扫罗和一切仇敌：称他为磐石和避难所，讲述他如何在暴风雨中下来搭救他，感谢他的忠贞之爱。'
+  reason: '撒下22:1；诗篇18篇。没有地点。日期：统治末期的事件，那时已在耶路撒冷（公元前1070年），根据《洞悉圣经》“撒母耳记”上下；撒母耳记下约写成于公元前1040年。'
+  checked_on: '2026-11-25'
+  status: 'pending'

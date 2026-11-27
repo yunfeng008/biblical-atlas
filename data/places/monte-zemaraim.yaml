@@ -3,6 +3,8 @@ id: monte-zemaraim
 name: Monte Zemaraim
 names:
 - name: Monte Zemaraim
+  zh:
+    name: 洗玛连山
 type: mountain
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
     de Efraín y 13:19 cuenta la toma de Betel.
   coord_source: calculation
   note: Centro nuestro en el punto de Betel de OpenBible (Beitin). Radio nuestro.
+  zh:
+    name: 在伯特利附近，在以法莲山区
+    note: 我们以 OpenBible 的伯特利（贝廷）的点为中心。半径是我们定的。
+    reason: 《洞悉圣经》“洗玛连”第2条说，伯特利看来就在附近；代下13:4把它放在以法莲山区，13:19讲了攻取伯特利的事。
 coord_note: Sin punto. OpenBible lo pone a menos de 5 km de la ciudad de Zemaraim, que jw.org tampoco sitúa.
 summary: Cumbre de la región montañosa de Efraín desde la que el rey Abías de Judá habló a Jeroboán y a su ejército antes
   de la batalla. No se sabe dónde está; parece que Betel quedaba cerca.
@@ -39,8 +45,21 @@ links:
 - title: 'Perspicacia: «Zemaraim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zemaraim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“洗玛连”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E7%8E%9B%E8%BF%9E/
 - title: 2 Crónicas 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/13/
   type: bible
+  zh:
+    title: 历代志下 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/13/
 checked_on: '2026-09-30'
 status: verified
+zh:
+  coord_note: 没有点。OpenBible 把它放在洗玛连城不到5公里的地方，jw.org 也没有定位那座城。
+  name: 洗玛连山
+  reason: 《洞悉圣经》“洗玛连”第2条；代下13:4、19。没有点：jw.org 说它的确切位置仍然没有确定。另一个条目洗玛连是便雅悯的城，第1条。
+  summary: 以法莲山区的一座山峰，犹大王亚比雅在开战前站在那里对耶罗波安和他的军队讲话。不知道在哪里；看来伯特利就在附近。
+  checked_on: '2026-11-25'
+  status: pending

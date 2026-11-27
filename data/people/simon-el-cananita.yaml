@@ -3,9 +3,14 @@ id: simon-el-cananita
 name: Simón el Cananita
 names:
 - name: Simón el Cananita
+  zh:
+    name: '奋锐党的西门'
 - name: el Entusiasta
   note: 'Así lo llaman Lu 6:15 y Hch 1:13. La nota de estudio de Mr 3:18 explica que cananita y el griego zēlōtḗs quieren
     decir lo mismo: celoso.'
+  zh:
+    name: '奋锐党人'
+    note: '路6:15和徒1:13这样称呼他。可3:18的学习注释解释，“迦南人”和希腊语zēlōtḗs意思一样，都是热心的人。'
 disambiguation: El apóstol Simón al que se llama «el cananita»; no es Simón Pedro.
 distinct_from:
 - pedro
@@ -31,24 +36,45 @@ relations:
   reason: Mt 10:4.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太10:4。'
 links:
 - title: 'Perspicacia: «Simón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sim%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E9%97%A8/'
 - title: Mateo 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/10/
   type: bible
+  zh:
+    title: '马太福音 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/10/'
 perspicacia: 1200004131#3
 history:
 - date: '2026-09-29'
   change: El nombre se escribe como en la TNM de estudio, «Simón el Cananita», con mayúscula (Mt 10:4).
   source: mateo-10
+  zh:
+    change: '名字按学习版新世界译本的写法，是“奋锐党的西门”（太10:4）。'
 - date: '2026-09-29'
   change: La grafía del nombre sigue a Mt 10:4 en la TNM de estudio.
   source: mateo-10
+  zh:
+    change: '名字的写法跟太10:4的学习版新世界译本。'
 - date: '2026-09-29'
   change: La relación con Jesús decía «apóstol de», que con la regla «Y es el R de X» se lee al revés; pasa a «maestro», como
     pide la tabla de relaciones (Mt 10:2-4).
   source: mateo-10
+  zh:
+    change: '和耶稣的关系原来写的是“使徒”，按“甲是乙的某某”这个读法会读反；改成“老师”，按关系表的要求（太10:2–4）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '奋锐党的西门'
+  disambiguation: '使徒西门，人称“迦南人”；不是西门彼得。'
+  summary: '使徒，用“迦南人”这个称号和西门彼得区分开。这个称号可能指他曾是奋锐党人，也可能只指他在宗教上热心。'
+  reason: '《洞悉圣经》“西门”（第3条）；太10:4和路6:15。'
+  checked_on: '2026-11-25'
+  status: pending

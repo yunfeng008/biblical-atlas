@@ -3,6 +3,8 @@ id: lucio-pariente-de-pablo
 name: Lucio, pariente de Pablo
 names:
 - name: Lucio
+  zh:
+    name: '路求'
 perspicacia: 1200002785#2
 date:
   from: 56
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 56 e.c. (fecha de Romanos)
+  zh:
+    text: '约公元56年（罗马书成书年份）'
 disambiguation: El de Ro 16:21. Perspicacia lo separa de Lucio de Cirene, maestro en Antioquía.
 distinct_from:
 - lucio-de-cirene
@@ -29,9 +33,15 @@ links:
 - title: 'Perspicacia: «Lucio»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lucio/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“路求”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B7%AF%E6%B1%82/'
 - title: Romanos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/romanos/16/
   type: bible
+  zh:
+    title: '罗马书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/罗马书/16/'
 relations:
 - type: kin
   person: pablo
@@ -43,6 +53,8 @@ relations:
   reason: Ro 16:21 lo cuenta entre los parientes de Pablo que mandan saludos.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '罗16:21把他列在向罗马人问候的保罗亲属当中。'
 - type: accompanies
   person: pablo
   word: companion
@@ -63,5 +75,14 @@ relations:
     de los libros.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“路求”第2条：保罗写罗马书时，他和保罗一起在哥林多（罗16:21），按圣经卷目约在56年。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '保罗的亲属路求'
+  disambiguation: '罗16:21的那一位。《洞悉圣经》把他和安提阿的教师古利奈人路求区分开。'
+  summary: '保罗称为亲属的基督徒。第三次旅程结束时，他和保罗一起在哥林多，向罗马人问候。'
+  reason: '《洞悉圣经》“路求”；罗16:21。他是第2条。《洞悉圣经》“路加”认为没有根据说他就是路加。日期是罗马书的成书年份，按圣经卷目约在56年。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -2,6 +2,9 @@
 id: decreto-de-mardoqueo
 title: Mardoqueo escribe un decreto que permite a los judíos defenderse
 date:
+  zh:
+    text: '公元前484年西弯月二十三日（我们推算）'
+    note: '斯8:9给出西弯月二十三日，没有年份。西弯月是从尼散月开始的年度的第三个月，而《洞悉圣经》「普珥节」把第十二年的尼散月定在看来是公元前484年。'
   from: -483
   to: -483
   precision: day
@@ -46,5 +49,15 @@ links:
 - title: 'Perspicacia: «Mardoqueo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mardoqueo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“末底改”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%9C%AB%E5%BA%95%E6%94%B9/'
 checked_on: '2026-10-14'
 status: pending
+
+zh:
+  title: '末底改写诏书准许犹太人自卫'
+  summary: '以斯帖求王阻止哈曼的计谋。因为盖了印的律法不能废除，亚哈随鲁让末底改另写一道：亚达月十三日，犹太人可以自卫。诏书传到从印度到埃塞俄比亚的127个省。'
+  reason: '斯8:3-17；《洞悉圣经》「以斯帖」、「末底改」第2条和「普珥节」：末底改在西弯月二十三日起草第二道诏令。没有来源给出年份：是我们的计算。'
+  checked_on: '2026-11-25'
+  status: pending

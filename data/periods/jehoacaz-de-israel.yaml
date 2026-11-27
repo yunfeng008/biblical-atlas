@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 876-c. 859 a.e.c.
+  zh:
+    text: '公元前876年–约公元前859年'
 places:
 - samaria
 summary: Diecisiete años en Samaria; los tres últimos compartidos con su hijo Jehoás.
@@ -23,6 +25,15 @@ history:
 - date: '2026-09-28'
   change: Perspicacia «Jehoacaz» cerraba su reinado hacia 860 a.e.c.; A6-A, más reciente, da c. 859.
   source: tnm-a6-a
+  zh:
+    change: '《洞悉圣经》“约哈斯”条把他的统治结束在约公元前860年；较新的附表A6-A给出约公元前859年。'
 search: Jehoacaz rey
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '约哈斯在以色列作王'
+  summary: '在撒玛利亚作王十七年；最后三年与儿子约阿施共治。'
+  reason: '附表A6-A：自公元前876年起；“约哈斯与约阿施：三年”自约公元前862年起，约阿施独自作王自约公元前859年起。王下13:1给他十七年。'
+  search: '约哈斯 王'
+  checked_on: '2026-11-27'
+  status: pending

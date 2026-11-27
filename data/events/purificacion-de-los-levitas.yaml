@@ -9,6 +9,9 @@ date:
   type: anchored
   chronology: tnm
   text: ziv (iyar) de 1512 a.e.c.
+  zh:
+    text: '公元前1512年西弗月（以珥月）'
+    note: '最可能的月份。民8章按全书的次序，介于西弗月1日（民1:1）和西弗月20日离开西奈（民10:11）之间；《洞悉圣经》只把民7:1-88和9:1-15提前了。'
   detail:
     month: iyar
   note: Mes más probable. Nú 8 va en el orden del libro, entre el 1 de ziv (Nú 1:1) y la partida del Sinaí el 20 de ziv (Nú
@@ -35,8 +38,21 @@ links:
 - title: Números 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/8/
   type: bible
+  zh:
+    title: '民数记 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/8/'
 - title: 'Perspicacia: «Levitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Levitas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利未人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%9C%AA%E4%BA%BA/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '利未人洁净自己，作为摇祭献上'
+  summary: '摩西向利未人洒洁净的水；他们剃去毛发，洗净衣服。百姓按手在他们身上，亚伦把他们献在耶和华面前，他们开始代替长子供职。'
+  reason: '民8:5-22。《洞悉圣经》“民数记”说营地留在西奈山脚；“利未人”解释耶和华取了利未人代替长子。月份是从全书的次序推断的。'
+  checked_on: '2026-11-25'
+  status: pending

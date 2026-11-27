@@ -3,6 +3,8 @@ id: hanani-vidente
 name: Hananí
 names:
 - name: Hananí
+  zh:
+    name: 哈拿尼
 perspicacia: 1200001852#2
 disambiguation: El vidente de tiempos de Asá; no el hijo de Hemán, el sacerdote de Esdras, el hermano de Nehemías ni el músico
   de Ne 12.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Hananí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hanan%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拿尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF%E5%B0%BC/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -39,6 +47,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 962 a.e.c.
+    zh:
+      text: 约公元前962年
   sources:
   - 2-cronicas-16
   - it-hanani
@@ -46,3 +56,13 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下16:10：亚撒因他的责备大怒，把他关进枷里；《洞悉圣经》“哈拿尼”第2条。
+
+zh:
+  disambiguation: 亚撒时代的先见；不是希幔的儿子，也不是以斯拉时代的祭司、尼希米的兄弟或尼12章的乐师。
+  name: 哈拿尼
+  reason: 《洞悉圣经》“哈拿尼”第2条；王上16:1、7；代下16:7-10。
+  summary: 先见，他责备亚撒寻求叙利亚的帮助而不依靠耶和华；王把他关进枷里。他看来是先知耶户的父亲。
+  checked_on: '2026-11-27'
+  status: pending

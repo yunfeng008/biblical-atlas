@@ -3,8 +3,13 @@ id: gosen
 name: Gosén
 names:
 - name: Gosén
+  zh:
+    name: '歌珊'
 - name: Tierra de Ramesés
   note: Quizá otro nombre de Gosén o un distrito dentro de ella (Gé 47:6, 11).
+  zh:
+    name: '兰塞地'
+    note: '可能是歌珊的另一个名字，或是其中的一个地区（创47:6、11）。'
 type: region
 lat: null
 lon: null
@@ -29,6 +34,10 @@ candidates:
   note: 'Centro: punto representativo de Gosén en OpenBible. Radio nuestro.'
   coord_source: openbible:a60f092
   coord_url: https://www.openbible.info/geo/ancient/a60f092/goshen-1
+  zh:
+    name: '尼罗河三角洲东部'
+    reason: '《洞悉圣经》把它放在三角洲东部、靠近边界的地方，但不确定，因为约瑟到那里去迎接雅各（第3段；创46:28-29）。'
+    note: '中心：OpenBible 的歌珊代表点。我们划的半径。'
 - name: Uadi Tumilat
   geometry:
     type: zone
@@ -44,6 +53,10 @@ candidates:
   note: 'Centro: punto de Tell el-Maskhuta en OpenBible, dentro del uadi; Perspicacia no nombra ese sitio.'
   coord_source: openbible:aa28709
   coord_url: https://www.openbible.info/geo/ancient/aa28709/succoth-2
+  zh:
+    name: '图米拉特河谷'
+    reason: '据《洞悉圣经》，七十士译本把歌珊放在这条河谷附近，它也在三角洲东部（第3段）。'
+    note: '中心：OpenBible 的特尔·马斯库塔点，在河谷里；《洞悉圣经》没有提到这个遗址。'
 summary: Región de Egipto donde vivió Israel entre 1728 y 1513 a.e.c., 215 años. Era la mejor tierra de pastos, y desde la
   cuarta plaga quedó libre de los castigos. Su sitio exacto es incierto.
 reason: Perspicacia «Gosén» (párr. 3-4), Gé 45:10 y 47:27, Éx 8:22. El mapa B3 y «El mundo de los patriarcas» la dibujan en
@@ -62,8 +75,20 @@ links:
 - title: 'Perspicacia: «Gosén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gos%C3%A9n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“歌珊”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E7%8F%8A/'
 - title: Génesis 45 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/45/
   type: bible
+  zh:
+    title: '创世记 45（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/45/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '歌珊'
+  summary: '以色列人在埃及住的地区，从公元前1728年到公元前1513年，共215年。那是最好的牧场，从第四灾起就免受灾祸。它的确切位置不确定。'
+  reason: '《洞悉圣经》“歌珊”（第3、4段），创45:10和47:27，出8:22。地图B3和《族长世界》把它画在三角洲东部。'
+  checked_on: '2026-11-25'
+  status: pending

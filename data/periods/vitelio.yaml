@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 69 e.c.
+  zh:
+    text: '公元69年'
 places:
 - roma
 summary: Emperador del año 69, después de Otón y antes de Vespasiano. Perspicacia no une ningún suceso bíblico a su reinado.
@@ -20,3 +22,10 @@ sources:
 search: Vitelio emperador
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '维特里乌斯，罗马皇帝'
+  summary: '69年的皇帝，在奥托之后、韦斯帕先之前。《洞悉圣经》没有把任何圣经事件和他的统治联系起来。'
+  reason: '《洞悉圣经》“凯撒”条的附框和“罗马”条的名单只给他公元69年这一年。'
+  search: '维特里乌斯 皇帝'
+  checked_on: '2026-11-25'
+  status: pending

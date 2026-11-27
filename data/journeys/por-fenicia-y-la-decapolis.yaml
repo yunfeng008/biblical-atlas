@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 32 e.c., tras la Pascua
+  zh:
+    text: '公元32年，逾越节之后'
 narrative_order:
   series: jesus
   order: 10
@@ -48,6 +50,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 32 e.c., tras la Pascua
+    zh:
+      text: '公元32年，逾越节之后'
   note: Denuncia las tradiciones humanas.
   reason: Mr 7:1-23 no nombra el lugar; la tabla A7-D pone «probablemente Capernaúm». Fecha del suceso tradiciones-humanas.
   sources:
@@ -56,6 +60,9 @@ stops:
   - tnm-a7-d
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他谴责人的传统。'
+    reason: '可7:1-23没有写明地点；表A7-D写“可能是迦百农”。日期见“人的传统”事件。'
 - order: 2
   place: tiro
   reference: Mr 7:24-30; Mt 15:21-28
@@ -67,6 +74,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 32 e.c., tras la Pascua
+    zh:
+      text: '公元32年，逾越节之后'
   note: La región de Tiro y Sidón, en Fenicia; cura a la hija de una mujer sirofenicia.
   reason: Mr 7:24 lo lleva a la región de Tiro y Sidón, y Mr 7:31 dice que vuelve desde la de Tiro. Fecha del suceso sirofenicia-y-4000.
   sources:
@@ -76,6 +85,9 @@ stops:
   - it-tiro
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '腓尼基的推罗和西顿一带；他治好一位叙利腓尼基妇人的女儿。'
+    reason: '可7:24带他到推罗和西顿一带，可7:31说他从推罗一带回来。日期见“叙利腓尼基妇人与四千人吃饱”事件。'
 - order: 3
   place: sidon
   reference: Mr 7:31
@@ -87,6 +99,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 32 e.c., tras la Pascua
+    zh:
+      text: '公元32年，逾越节之后'
   note: null
   reason: 'Mr 7:31: regresa al mar de Galilea pasando por Sidón. Fecha del suceso sirofenicia-y-4000.'
   sources:
@@ -95,6 +109,8 @@ stops:
   - it-sidon
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '可7:31：他经过西顿回到加利利海。日期见“叙利腓尼基妇人与四千人吃饱”事件。'
 - order: 4
   place: decapolis
   reference: Mr 7:31–8:9; Mt 15:29-38
@@ -106,6 +122,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 32 e.c., tras la Pascua
+    zh:
+      text: '公元32年，逾越节之后'
   note: Cura a un sordo y da de comer a 4.000 hombres.
   reason: Mr 7:31 lo hace cruzar la región de la Decápolis camino del lago. Fecha del suceso sirofenicia-y-4000.
   sources:
@@ -116,6 +134,9 @@ stops:
   - it-decapolis
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他治好一个聋子，让四千个男人吃饱。'
+    reason: '可7:31让他穿过低加波利地区往湖边去。日期见“叙利腓尼基妇人与四千人吃饱”事件。'
 - order: 5
   place: magadan
   reference: Mt 15:39–16:4; Mr 8:10-12
@@ -127,6 +148,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 32 e.c., tras la Pascua
+    zh:
+      text: '公元32年，逾越节之后'
   note: Marcos dice Dalmanuta, un nombre de la misma ficha. Le piden una señal.
   reason: Mt 15:39 lo lleva en barca a la región de Magadán, y Mr 8:10 a la de Dalmanuta. Fecha del suceso senal-de-jonas-en-magadan.
   sources:
@@ -137,3 +160,12 @@ stops:
   - it-dalmanuta
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '马可说达玛努他，是同一地点的另一个名字。有人向他求一个神迹。'
+    reason: '太15:39让他坐船到马加丹一带，可8:10说到达玛努他。日期见“在马加丹求约拿的神迹”事件。'
+zh:
+  name: '经腓尼基和低加波利'
+  summary: '他离开加利利去推罗一带，治好一位叙利腓尼基妇人的女儿。他经西顿和低加波利回到湖边，让四千个男人吃饱，又坐船到马加丹。'
+  reason: '可7、8章按顺序给出各段。日期见“人的传统”“叙利腓尼基妇人与四千人吃饱”和“在马加丹求约拿的神迹”事件（表A7-D）。'
+  checked_on: '2026-11-25'
+  status: pending

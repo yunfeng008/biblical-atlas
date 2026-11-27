@@ -4,9 +4,15 @@ name: Guilgal
 names:
 - name: Guilgal
   note: El nombre significa «rodadura». No es la Guilgal del valle del Jordán, junto a Jericó.
+  zh:
+    name: '吉甲'
+    note: '这个名字的意思是“滚动”。不是约旦河谷里、耶利哥旁边的那个吉甲。'
 - name: Jil Jiliya
   modern: true
   note: Pueblo grande en una colina, unos 11 km al norte de Betel, con el que Perspicacia suele relacionar esta Guilgal.
+  zh:
+    name: '吉尔吉利亚'
+    note: '山丘上的一座大村子，在伯特利以北约11公里，《洞悉圣经》一般认为这个吉甲就是它。'
 type: city
 lat: 32.030556
 lon: 35.225
@@ -36,19 +42,42 @@ links:
 - title: 'Perspicacia: «Guilgal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guilgal/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“吉甲”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%89%E7%94%B2/'
 - title: Oseas 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/4/
   type: bible
+  zh:
+    title: '何西阿书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/4/'
 - title: Oseas 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/9/
   type: bible
+  zh:
+    title: '何西阿书 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/9/'
 - title: Oseas 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/oseas/12/
   type: bible
+  zh:
+    title: '何西阿书 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%95%E8%A5%BF%E9%98%BF%E4%B9%A6/12/'
 history:
 - date: '2026-09-29'
   change: 'La duda se extiende a Am 4:4 y 5:5: Perspicacia «Guilgal», núm. 2, los cita en el mismo párrafo que la duda sobre
     qué Guilgal fue centro de culto falso.'
   source: amos-4
+  zh:
+    change: '怀疑也扩大到摩4:4和5:5：《洞悉圣经》“吉甲”第2条在同一段里引用它们，讲哪个吉甲是拜假神的中心还不确定。'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '吉甲'
+  summary: '伯特利附近山区的一座城。以利亚和以利沙从那里下到伯特利，以利沙在那里除去一锅汤里的毒。后来它看来成了何西阿和阿摩司谴责的拜假神的中心。'
+  reason: '《洞悉圣经》“吉甲”第2条：王下2:1-5；4:38-41；何4:15；9:15；12:11；摩4:4；5:5。坐标来自 OpenBible：我们只取这个点。'
+  coord_note: '吉尔吉利亚，山丘上的村子，在伯特利以北约11公里，《洞悉圣经》说一般认为就是它。'
+  not_claimed:
+  - '何4:15、9:15、12:11和摩4:4、5:5说的吉甲肯定就是这个：《洞悉圣经》承认，拜假神的中心可能是耶利哥旁边的那个吉甲。'
+  checked_on: '2026-11-25'
+  status: pending

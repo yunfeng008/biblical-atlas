@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 716 y 661 a.e.c. (tiempo narrativo: después de volver de Babilonia y antes de morir Manasés)'
+  zh:
+    text: '公元前716–661年之间（叙事时间：在从巴比伦回来之后、玛拿西去世之前）'
 narrative_order:
   series: 2-cronicas
   order: 33014
@@ -34,8 +36,21 @@ links:
 - title: 'Perspicacia: «Manasés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Manas%C3%A9s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“玛拿西”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8B%BF%E8%A5%BF/'
 - title: 'Perspicacia: «Guihón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guih%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基训”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E8%AE%AD/'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '玛拿西为大卫城修筑外墙'
+  summary: '恢复王位后，玛拿西为大卫城修筑一道又高又大的外墙，从基训西边到鱼门，环绕俄斐勒，又派军长驻守犹大各坚固城。'
+  reason: '代下33:14；《洞悉圣经》“玛拿西”第4条第3段，以及“基训”，后者推断那泉源在那道墙外面。日期：在他从巴比伦回来之后、去世之前，在他统治期间（附录A6-B表）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: jaazias
 name: Jaazías
 names:
 - name: Jaazías
+  zh:
+    name: 雅西雅
 perspicacia: '1200002265'
 summary: Levita de la familia de Merarí. Cuatro hijos o descendientes suyos, Beno, Soham, Zacur e Ibrí, sirvieron en el reinado
   de David.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jaazías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jaaz%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E8%A5%BF%E9%9B%85/
 relations:
 - type: kin
   person: merari
@@ -25,5 +30,14 @@ relations:
   reason: 1Cr 24:26, 27 lo cuenta entre los hijos de Merarí; Perspicacia «Jaazías» lo hace de la familia de Merarí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:26、27把他算在米拉利的儿子之中；《洞悉圣经》“雅西雅”说他属米拉利家族。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅西雅
+  reason: 《洞悉圣经》“雅西雅”；代上24:26、27。
+  summary: 米拉利家族的利未人。他的四个儿子（或后裔）比挪、朔含、撒刻和以比利在大卫统治时期服侍。
+  checked_on: '2026-11-27'
+  status: pending

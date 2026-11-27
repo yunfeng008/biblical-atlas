@@ -3,10 +3,18 @@ id: abarim
 name: Abarim
 names:
 - name: Abarim
+  zh:
+    name: '亚巴琳'
 - name: Montaña de Abarim
   note: Así la llama Números 27; en otros pasajes, montañas de Abarim.
+  zh:
+    name: '亚巴琳山'
+    note: '民数记27章如此称呼；其他经文称亚巴琳群山。'
 - name: Montañas de Abarim
   note: Así las llama la lista de etapas de Nú 33.
+  zh:
+    name: '亚巴琳群山'
+    note: '民33章的行程表如此称呼。'
 type: mountain
 lat: 31.7539
 lon: 35.7152
@@ -28,19 +36,39 @@ links:
 - title: 'Perspicacia: «Abarim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abarim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚巴琳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B7%B4%E7%90%B3/'
 - title: Números 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/27/
   type: bible
+  zh:
+    title: '民数记 27（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/27/'
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: '民数记 33（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/'
 history:
 - date: '2026-10-12'
   change: El resumen solo daba la cordillera; Perspicacia «Abarim», párr. 1, dice que en Jer 22:20 el nombre designa probablemente
     una región al este del mar Muerto.
   source: jeremias-22
+  zh:
+    change: '摘要原只提到山脉；《洞悉圣经》“亚巴琳”第1段说，在耶22:20中该名可能指死海以东的一个地区。'
 - date: '2026-10-12'
   change: La razón cita ahora el párrafo 1 de Perspicacia «Abarim» y Jer 22:20.
   source: jeremias-22
+  zh:
+    change: '理由现引用《洞悉圣经》“亚巴琳”第1段和耶22:20。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '亚巴琳'
+  summary: '死海以东的山脉；在耶22:20中，可能指该海岸地区。其北部与耶利哥相对，与以色列最后的营地接壤；摩西要从尼波山眺望应许之地。'
+  reason: '《洞悉圣经》“亚巴琳”，第1至5段；民27:12和耶22:20。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible为该山脉选取的代表点。尼波山是其中一座山峰，另有条目。'
+  checked_on: '2026-11-25'
+  status: pending

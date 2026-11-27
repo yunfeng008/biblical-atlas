@@ -3,6 +3,8 @@ id: estefanas
 name: Estéfanas
 names:
 - name: Estéfanas
+  zh:
+    name: '司提反'
 date:
   from: 50
   to: 55
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 50-55 e.c.
+  zh:
+    text: '约公元50–55年'
 summary: Hermano de Corinto cuya familia bautizó Pablo, los primeros creyentes de Acaya. Hacia 55 visitó a Pablo
   en Éfeso con otros dos corintios.
 reason: 'Perspicacia «Estéfanas»: su familia se bautizó unos cinco años antes de su visita a Éfeso de c. 55; 1Co 1:16; 16:15,
@@ -23,18 +27,28 @@ links:
 - title: 'Perspicacia: «Estéfanas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Est%C3%A9fanas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“司提反”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%B8%E6%8F%90%E5%8F%8D/'
 - title: 1 Corintios 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-corintios/16/
   type: bible
+  zh:
+    title: '哥林多前书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E4%B9%A6/16/'
 perspicacia: '1200004229'
 history:
 - date: '2026-09-29'
   change: La fecha solo tenía su visita a Éfeso. Perspicacia «Estéfanas» pone el bautismo de su familia unos cinco años antes,
     hacia 50.
   source: it-estefanas
+  zh:
+    change: '日期原来只有他去以弗所的探访。《洞悉圣经》“司提反”把他一家的受浸定在大约五年前，约在50年。'
 - date: '2026-09-29'
   change: La razón explica de dónde sale el comienzo de la fecha.
   source: it-estefanas
+  zh:
+    change: 'reason 解释了日期起点的由来。'
 checked_on: '2026-09-29'
 status: verified
 relations:
@@ -48,6 +62,8 @@ relations:
   reason: Perspicacia lo sitúa en la congregación de Corinto.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》把他定在哥林多会众。'
 - type: accompanies
   person: pablo
   date:
@@ -58,6 +74,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 55 e.c.
+    zh:
+      text: '约公元55年'
   inferred: false
   sources:
   - it-estefanas
@@ -65,3 +83,11 @@ relations:
   reason: Llega a Éfeso con otros dos hermanos y está con Pablo (1Co 16:17).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他和另外两位弟兄到达以弗所，和保罗在一起（林前16:17）。'
+zh:
+  name: '司提反'
+  summary: '哥林多的弟兄，保罗为他一家施浸，他们是亚该亚最初的信徒。约在55年，他和另外两位哥林多人去以弗所看望保罗。'
+  reason: '《洞悉圣经》“司提反”：他一家受浸比约55年去以弗所探访早大约五年；林前1:16；16:15、17。'
+  checked_on: '2026-11-25'
+  status: pending

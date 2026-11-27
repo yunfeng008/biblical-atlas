@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 611 y 609 a.e.c. (tiempo narrativo: después del mensaje de la espada y antes de empezar el sitio)'
+  zh:
+    text: '公元前611至609年间（叙事时间：刀剑的信息之后、围城开始之前）'
 narrative_order:
   series: ezequiel
   order: 22001
@@ -33,5 +35,15 @@ links:
 - title: Ezequiel 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/22/
   type: bible
+  zh:
+    title: '以西结书 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/22/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '以西结指控耶路撒冷流人血'
+  summary: '耶和华列举耶路撒冷的罪：流人血、拜偶像、淫乱、受贿、放高利贷、欺压弱者。他要把以色列家在城里像渣滓一样熔化，因为先知、祭司、首领和百姓都败坏了。'
+  reason: '《全部圣经都是受上帝感示而有益的》第26册第19段把包含这段的章节从公元前611年开始；书中下一条信息带有围城开始那天的日期，在公元前609年（研究3）。经文没有说他在哪里讲。'
+  checked_on: '2026-11-25'
+  status: pending

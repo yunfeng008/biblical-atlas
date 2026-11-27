@@ -3,6 +3,8 @@ id: oded-profeta-de-samaria
 name: Oded
 names:
 - name: Oded
+  zh:
+    name: 俄德
 perspicacia: 1200003297#2
 disambiguation: El profeta de Samaria de los días de Pécah y Acaz; no Oded, el padre del profeta Azarías, de los días de Asá.
 distinct_from:
@@ -15,6 +17,8 @@ date:
   type: anchored
   chronology: tnm
   text: 762-c. 759 a.e.c.
+  zh:
+    text: 公元前762年–约公元前759年
 summary: Profeta de Jehová en Samaria. Salió al encuentro del ejército de Israel, que volvía con 200.000 cautivos de Judá,
   y le advirtió de la ira de Dios si los hacía esclavos.
 reason: Perspicacia «Oded», núm. 2, lo pone en los años en que reinaban a la vez Pécah y Acaz, 762-c. 759 a.e.c.; 2Cr 28:9-11.
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Oded»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Oded/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄德”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E5%BE%B7/
 - title: 2 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: 历代志下 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/28/
 relations:
 - type: holds_office
   place: samaria
@@ -39,6 +49,8 @@ relations:
   reason: 2Cr 28:9 lo llama profeta de Jehová y lo pone en Samaria, adonde volvía el ejército.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:9称他为耶和华的先知，把他放在撒马利亚，就是大军回来的地方。
 - type: lived_in
   place: samaria
   inferred: true
@@ -48,5 +60,15 @@ relations:
   reason: Perspicacia «Oded», núm. 2, lo llama profeta de Samaria; 2Cr 28:9 lo sitúa allí.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“俄德”第2条称他为撒马利亚的先知；代下28:9把他放在那里。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 比加和亚哈斯时代的撒马利亚先知；不是亚撒时代亚撒利雅先知的父亲俄德。
+  name: 俄德
+  reason: 《洞悉圣经》“俄德”第2条把他放在比加和亚哈斯同时在位的年份，公元前762—约公元前759年；代下28:9-11。
+  summary: 耶和华在撒马利亚的先知。他出来迎接从犹大掳回二十万俘虏的以色列大军，警告他们如果把俘虏当奴隶，就会招来上帝的怒气。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: jeriot
 name: Jeriot
 names:
 - name: Jeriot
+  zh:
+    name: 耶略
 perspicacia: '1200002430'
 summary: Mujer con la que Caleb hijo de Hezrón tuvo hijos. Perspicacia cree que era concubina o sierva suya y que dio a luz
   a parte de los hijos contados como de Azubá.
@@ -14,6 +16,16 @@ links:
 - title: 'Perspicacia: «Jeriot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeriot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶略”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E7%95%A5/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 耶略
+  summary: 希斯仑的儿子迦勒娶为妻的女子。《洞悉圣经》认为她是他的妾或婢女，生了部分算在亚苏巴名下的儿子。
+  reason: 《洞悉圣经》“耶略”；代上2:18。
+  checked_on: '2026-11-27'
+  status: pending

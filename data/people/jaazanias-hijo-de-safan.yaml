@@ -3,6 +3,8 @@ id: jaazanias-hijo-de-safan
 name: Jaazanías
 names:
 - name: Jaazanías
+  zh:
+    name: 雅撒尼亚
 perspicacia: 1200002264#2
 disambiguation: 'El hijo de Safán, núm. 2 de Perspicacia «Jaazanías»: el único anciano con nombre de la visión del templo.
   No es el jefe recabita, ni el hijo de Azur, ni el jefe militar de 607.'
@@ -18,6 +20,8 @@ date:
   type: anchored
   chronology: tnm
   text: 612 a.e.c.
+  zh:
+    text: 公元前612年
 summary: Hijo de Safán, el secretario de Josías. En la visión de 612 a.e.c., Ezequiel lo ve en el templo entre 70 ancianos
   que quemaban incienso ante imágenes grabadas. Al parecer, a diferencia de sus hermanos, no apoyaba la adoración verdadera.
 reason: Perspicacia «Jaazanías», núm. 2, y «Safán», párr. 2; La Atalaya del 15 de diciembre de 2002; Eze 8:1, 10-12.
@@ -31,6 +35,9 @@ links:
 - title: 'Perspicacia: «Jaazanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jaazan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅撒尼亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%92%92%E5%B0%BC%E4%BA%9A/
 relations:
 - type: kin
   person: safan
@@ -44,5 +51,15 @@ relations:
     secretario de Josías.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 结8:11称他为沙番的儿子；《洞悉圣经》“沙番”和2002年的《守望台》把他算在约西亚的书记沙番的四个儿子之中。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 沙番的儿子，《洞悉圣经》“雅撒尼亚”第2条：圣殿异象里唯一有名字的长老。不是利甲人的首领，也不是亚述的儿子，也不是公元前607年的军长。
+  name: 雅撒尼亚
+  reason: 《洞悉圣经》“雅撒尼亚”第2条和“沙番”第2段；2002年12月15日的《守望台》；结8:1、10-12。
+  summary: 沙番的儿子；沙番是约西亚的书记。在公元前612年的异象里，以西结看见他在圣殿里和七十位长老一起，在雕刻的偶像面前烧香。看来他和弟兄们不同，不支持真敬拜。
+  checked_on: '2026-11-27'
+  status: pending

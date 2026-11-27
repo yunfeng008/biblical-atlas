@@ -2,6 +2,8 @@
 id: daniel-lee-la-escritura-en-la-pared
 title: Daniel lee la escritura en la pared en el banquete de Belsasar
 date:
+  zh:
+    text: '公元前539年，提斯利月16日夜间（公历10月5日）'
   from: -538
   to: -538
   precision: day
@@ -40,5 +42,15 @@ links:
 - title: 'Perspicacia: «Belsasar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Belsasar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯沙撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E6%B2%99%E6%92%92/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '但以理在伯沙撒的宴会上解读墙上的字'
+  summary: '伯沙撒与一千名大臣用耶路撒冷圣殿的器皿饮酒，赞美自己的神。一只手在墙上写字；智慧人失败，太后举荐但以理，他宣告王国终结。'
+  reason: '《洞悉圣经》「伯沙撒」将宴会定于巴比伦陷落之夜（公历539年10月5日），「居鲁士」条则定于提斯利月16日。在本系列中位于伯沙撒元年和三年异象之后。'
+  checked_on: '2026-11-25'
+  status: pending

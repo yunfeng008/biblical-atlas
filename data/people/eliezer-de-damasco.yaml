@@ -3,6 +3,8 @@ id: eliezer-de-damasco
 name: Eliezer
 names:
 - name: Eliezer
+  zh:
+    name: 以利以谢
 perspicacia: 1200001304#1
 disambiguation: Eliezer de Damasco, siervo de Abrán; no Eliezer hijo de Moisés ni los demás del mismo nombre.
 summary: Hombre de Damasco de la casa de Abrán, que iba a heredarlo mientras Abrán no tuviera hijos. Jehová le dijo a Abrán
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Eliezer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliezer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BB%A5%E8%B0%A2/
 - title: Génesis 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/24/
   type: bible
+  zh:
+    title: 创世记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/24/
 not_claimed:
 - 'Que Eliezer fuera el siervo que buscó esposa para Isaac: Perspicacia «Eliezer» lo da solo como probable.'
 relations:
@@ -32,6 +40,8 @@ relations:
   reason: Gé 15:2 lo llama hombre de Damasco.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创15:2称他为大马士革人。
 - type: tie
   person: abrahan
   word: master
@@ -42,6 +52,8 @@ relations:
   reason: 'Gé 15:2, 3: siervo de la casa de Abrán y su heredero mientras no tuviera hijos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创15:2、3：他是亚伯兰家里的仆人，在亚伯兰没有儿子的时候做他的继承人。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -55,3 +67,13 @@ distinct_from:
 - eliezer-de-la-casa-de-jesua
 - eliezer-descendiente-de-harim
 - eliezer-levita-de-tiempos-de-esdras
+
+zh:
+  disambiguation: 大马士革人以利以谢，亚伯兰的仆人；不是摩西的儿子以利以谢，也不是其他同名的人。
+  name: 以利以谢
+  not_claimed:
+  - 以利以谢就是为以撒找妻子的那个仆人：《洞悉圣经》“以利以谢”只认为这很可能。
+  reason: 《洞悉圣经》“以利以谢”第1条和“亚伯拉罕”第12段；创15:2-4。《洞悉圣经》认为他很可能就是去给以撒找妻子的那位仆人。
+  summary: 亚伯兰家中的大马士革人，在亚伯兰没有儿子的时候要继承他。耶和华告诉亚伯兰，他的继承人将是自己的儿子。
+  checked_on: '2026-11-27'
+  status: pending

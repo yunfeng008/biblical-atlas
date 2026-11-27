@@ -2,6 +2,8 @@
 id: esau-se-traslada-a-seir
 title: Esaú se traslada a la región montañosa de Seír
 date:
+  zh:
+    text: '公元前1738年至1728年之间（叙事时间：以撒去世之后、雅各下埃及之前）'
   from: -1737
   to: -1727
   precision: range
@@ -41,5 +43,15 @@ links:
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: '创世记 36（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以扫搬到西珥山区'
+  summary: '以扫带着妻子、儿女和一切财物离开迦南，因为那地容不下两个兄弟的牲畜，就住在西珥山区。'
+  reason: '《洞悉圣经》“以东”第2段：他在以撒去世（公元前1738年）后彻底搬走了。雅各一直住在迦南，直到公元前1728年下埃及（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

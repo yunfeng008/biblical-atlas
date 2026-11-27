@@ -3,6 +3,8 @@ id: jozabad-levita-de-tiempos-de-nehemias
 name: Jozabad
 names:
 - name: Jozabad
+  zh:
+    name: 约萨拔
 perspicacia: 1200002532#10
 summary: Levita que con Sabetái dirigía los servicios externos del templo reconstruido y vivía en Jerusalén. Perspicacia ve
   posible que sea el de Esd 8:33, el de Esd 10:23 o el de Ne 8:7.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jozabad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jozabad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约撒拔”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%92%92%E6%8B%94/
 relations:
 - type: same_as
   person: jozabad-levita-que-explico-la-ley
@@ -25,6 +30,8 @@ relations:
   reason: 'Perspicacia «Jozabad», núm. 10: el levita de Ne 11:16 quizá es el núm. 9.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“约萨拔”第10条：尼11:16的利未人也许是第9条。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -33,6 +40,8 @@ relations:
   reason: 'Ne 11:15, 16: de los jefes levitas que vivían en Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:15、16：住在耶路撒冷的利未首领之一。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -43,3 +52,11 @@ distinct_from:
 - jozabad-el-guederatita
 - jozabad-levita-de-josias
 disambiguation: Jozabad, levita, jefe de los servicios externos del templo (Ne 11:16) (Perspicacia «Jozabad», núm. 10).
+
+zh:
+  name: 约萨拔
+  disambiguation: 约萨拔，利未人，圣殿外事的负责人（尼11:16）（《洞悉圣经》“约萨拔”第10条）。
+  summary: 利未人，和沙比太一起管理重建的圣殿的外事，住在耶路撒冷。《洞悉圣经》认为他可能是拉8:33、拉10:23或尼8:7的那位。
+  reason: 《洞悉圣经》“约萨拔”第10条；尼11:16。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: salun
 name: Salún
 names:
 - name: Salún
+  zh:
+    name: 沙龙
 perspicacia: '1200003934'
 summary: Hijo de Colhozé y príncipe del distrito de Mizpá. Reconstruyó y techó la Puerta de la Fuente y reparó la muralla
   del Estanque del Canal hasta la Escalera de la Ciudad de David.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Salún»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sal%C3%BAn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙伦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E4%BC%A6/
 relations:
 - type: kin
   person: colhoze-padre-de-salun
@@ -25,5 +30,14 @@ relations:
   reason: 'Ne 3:15: Salún hijo de Colhozé.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:15：哥何西的儿子沙龙。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 沙龙
+  reason: 《洞悉圣经》“沙龙”；尼3:15。
+  summary: 哥何西的儿子，米斯巴地区的首领。他重修并盖上泉门，又修造西罗亚池的城墙，直到大卫城的台阶。
+  checked_on: '2026-11-27'
+  status: pending

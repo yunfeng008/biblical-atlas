@@ -3,6 +3,8 @@ id: pelalias
 name: Pelalías
 names:
 - name: Pelalías
+  zh:
+    name: 比拉利
 perspicacia: '1200003419'
 summary: Sacerdote; su descendiente Adaya servía en el templo después del regreso del destierro.
 reason: Perspicacia «Pelalías»; Ne 11:12.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Pelalías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pelal%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比拉利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%89%E5%88%A9/
 relations:
 - type: kin
   person: amzi-hijo-de-zacarias
@@ -23,5 +28,14 @@ relations:
   reason: 'Ne 11:12: Pelalías, hijo de Amzí.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼11:12：安谢的儿子比拉利。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 比拉利
+  reason: 《洞悉圣经》“比拉利”；尼11:12。
+  summary: 祭司；他的后代亚大雅在被掳归回后在圣殿里供职。
+  checked_on: '2026-11-27'
+  status: pending

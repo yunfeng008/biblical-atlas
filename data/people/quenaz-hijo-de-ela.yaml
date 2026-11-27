@@ -3,6 +3,8 @@ id: quenaz-hijo-de-ela
 name: Quenaz
 names:
 - name: Quenaz
+  zh:
+    name: '基纳斯'
 perspicacia: 1200002590#3
 disambiguation: Quenaz nieto de Caleb (núm. 3 de Perspicacia); no Quenaz padre de Otniel ni el jeque edomita.
 summary: Descendiente de Caleb, el hijo de Jefuné, por su hijo Elá.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Quenaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quenaz/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基纳斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E7%BA%B3%E6%96%AF/'
 relations:
 - type: kin
   person: ela-hijo-de-caleb
@@ -25,8 +30,17 @@ relations:
   reason: '1Cr 4:15: el hijo de Elá fue Quenaz (la nota dice «los hijos»).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上4:15：以拉的儿子是基纳斯（注文作“众子”）。'
 distinct_from:
 - quenaz-padre-de-otniel
 - quenaz-hijo-de-elifaz
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '基纳斯'
+  disambiguation: '迦勒的孙子基纳斯（《洞悉圣经》第3条）；不是俄陀聂的父亲基纳斯，也不是以东的族长。'
+  summary: '耶孚尼的儿子迦勒的后代，出自他的儿子以拉。'
+  reason: '《洞悉圣经》“基纳斯”；代上4:15。'
+  checked_on: '2026-11-27'
+  status: pending

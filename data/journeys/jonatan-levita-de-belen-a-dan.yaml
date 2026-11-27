@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: poco antes de que los danitas tomaran Lais, en vida de Josué)'
+  zh:
+    text: '公元前1467年到约1450年之间（叙事时间：但人攻取拉亿之前不久，约书亚在世时）'
 companions: []
 summary: Un joven levita deja Belén para buscar dónde vivir y se hace sacerdote de Miqueas en Efraín. Los danitas se lo llevan
   con los ídolos a Lais, que pasan a llamar Dan. Jue 18:30 lo llama Jonatán.
@@ -39,6 +41,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: poco antes de que los danitas tomaran Lais, en vida de Josué)'
+    zh:
+      text: '公元前1467年到约1450年之间（叙事时间：但人攻取拉亿之前不久，约书亚在世时）'
   note: Salida. Es un joven levita que había vivido en Belén de Judá.
   reason: 'Jue 17:7, 8: sale de Belén buscando dónde vivir. Suceso ancla: miqueas-toma-a-un-levita-como-sacerdote (entre el
     fin de la conquista, 1467, y c. 1450).'
@@ -48,6 +52,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发。他是一个年轻的利未人，住在犹大的伯利恒。'
+    reason: '士17:7、8：他离开伯利恒去找住处。锚定事件：“米迦立一个利未人为祭司”（征服结束的1467年到约1450年之间）。'
 - order: 2
   place: region-montanosa-de-efrain
   reference: Jue 17:8-13; 18:15-20
@@ -59,6 +66,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: poco antes de que los danitas tomaran Lais, en vida de Josué)'
+    zh:
+      text: '公元前1467年到约1450年之间（叙事时间：但人攻取拉亿之前不久，约书亚在世时）'
   note: Casa de Miqueas. Es su sacerdote hasta que los danitas se lo llevan con los ídolos.
   reason: 'Jue 17:8 lo lleva a la casa de Miqueas en la región montañosa de Efraín; 18:19, 20 cuenta cómo se va con los danitas.
     Suceso ancla: los-danitas-roban-los-idolos-de-miqueas (entre el fin de la conquista, 1467, y c. 1450).'
@@ -70,6 +79,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '米迦的家。他作他的祭司，直到但人把他和神像一起带走。'
+    reason: '士17:8说他到了以法莲山区米迦的家；18:19、20记述他怎样跟但人走了。锚定事件：“但人偷走米迦的神像”（征服结束的1467年到约1450年之间）。'
 - order: 3
   place: dan
   reference: Jue 18:27-31
@@ -81,6 +93,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: poco antes de que los danitas tomaran Lais, en vida de Josué)'
+    zh:
+      text: '公元前1467年到约1450年之间（叙事时间：但人攻取拉亿之前不久，约书亚在世时）'
   note: Llegada. Los danitas toman Lais y la llaman Dan; él y sus hijos son sus sacerdotes.
   reason: 'Jue 18:27-30: llegan a Lais, la reconstruyen con el nombre de Dan y ponen allí la imagen, con Jonatán de sacerdote.
     Suceso ancla: los-danitas-colocan-en-dan-la-imagen-de-miqueas (entre el fin de la conquista, 1467, y c. 1450).'
@@ -92,3 +106,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达。但人攻取拉亿，改名叫但；他和他的子孙作那里的祭司。'
+    reason: '士18:27-30：他们到了拉亿，重建那城，改名叫但，在那里立起神像，约拿单作祭司。锚定事件：“但人在但立起米迦的神像”（征服结束的1467年到约1450年之间）。'
+zh:
+  name: '利未人约拿单从伯利恒到但'
+  summary: '一个年轻的利未人离开伯利恒去找住处，在以法莲作了米迦的祭司。但人把他和神像一起带到拉亿，改名叫但。士18:30称他为约拿单。'
+  reason: '士师记17章和18章给出各站。《洞悉圣经》“士师记”条“本书的次序”一节把攻取拉亿放在约书亚去世之前；大体的征服在1467年结束（研究3）。'
+  checked_on: '2026-11-27'
+  status: pending

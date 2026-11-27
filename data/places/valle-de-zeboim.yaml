@@ -3,6 +3,8 @@ id: valle-de-zeboim
 name: Valle de Zeboím
 names:
 - name: Valle de Zeboím
+  zh:
+    name: '洗波音谷'
 type: valley
 lat: 31.83498
 lon: 35.37942
@@ -22,8 +24,21 @@ links:
 - title: 'Perspicacia: «Zeboím»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zebo%C3%ADm/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“洗波音”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E6%B3%A2%E9%9F%B3/'
 - title: 1 Samuel 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/13/
   type: bible
+  zh:
+    title: '撒母耳记上 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/13/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '洗波音谷'
+  summary: '便雅悯境内的一片山谷，靠近密抹，朝着旷野。一队非利士掠夺者走了俯瞰这片山谷的边界路。不是和所多玛一起被毁的洗扁城。'
+  reason: '《洞悉圣经》“洗波音”第1条；撒上13:18。OpenBible：只取这个点。'
+  coord_note: '阿布迪巴干河谷，OpenBible 的第一个认定。《洞悉圣经》只把它作为可能提出：阿布达巴干河谷，在密抹东南偏东约10公里。'
+  checked_on: '2026-11-25'
+  status: pending

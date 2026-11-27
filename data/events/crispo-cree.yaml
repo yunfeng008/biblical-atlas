@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: c. 50-52 e.c. (los 18 meses en Corinto)
+  zh:
+    text: '约公元50–52年（在哥林多十八个月）'
 narrative_order:
   series: hechos
   order: 1805
@@ -42,23 +44,43 @@ history:
 - date: '2026-09-29'
   change: La visión de Hch 18:9-11 pasa a su propio suceso.
   source: hch-18
+  zh:
+    change: '徒18:9-11的异象归到自己的事件。'
 - date: '2026-09-29'
   change: La visión de Hch 18:9-11 es otra escena, de noche, y pasa a su propio suceso.
   source: hch-18
+  zh:
+    change: '徒18:9-11的异象是另一个场景，发生在夜里，归到自己的事件。'
 - date: '2026-09-29'
   change: El resumen contaba también la visión, que pasa a su propio suceso.
   source: hch-18
+  zh:
+    change: '摘要原来还讲了异象，改归自己的事件。'
 - date: '2026-09-29'
   change: Decía que el párr. 13 de «Testimonio completo», cap. 19, pone la visión tras un año en Corinto; ese párrafo es el
     tribunal, y la visión está en el párr. 12.
   source: bt-19
+  zh:
+    change: '原来写《为上帝的王国作彻底的见证》第19章第13段说异象发生在一年的哥林多生活之后；那一段讲的是法庭，异象在第12段。'
 - date: '2026-09-29'
   change: 'Silas y Timoteo no llegaban con las manos vacías: «Testimonio completo», cap. 19, párr. 8, dice que traían de Macedonia
     la ayuda de 2Co 11:9.'
   source: bt-19
+  zh:
+    change: '西拉和提摩太不是空手来的：《为上帝的王国作彻底的见证》第19章第8段说，他们带来了马其顿的帮助，见林后11:9。'
 - date: '2026-09-29'
   change: La razón cita ahora el párr. 8 de «Testimonio completo», cap. 19, que une la llegada de Silas y Timoteo con 2Co
     11:9.
   source: bt-19
+  zh:
+    change: '原因现在引用《为上帝的王国作彻底的见证》第19章第8段，把西拉和提摩太的到来与林后11:9联系起来。'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '基利司布和全家都信了'
+  summary: '西拉和提摩太带着帮助从马其顿来。面对犹太人的反对，保罗在会堂旁边的提多·犹士都家里教导。主持会堂的基利司布和全家都信了，许多哥林多人也受了洗。'
+  reason: '《洞悉圣经》“基利司布”；《为上帝的王国作彻底的见证》第19章第8至10段：从马其顿来的帮助（林后11:9）、提多·犹士都的家和基利司布的信心。'
+  search: '基利司布 会堂的主持人'
+  checked_on: '2026-11-25'
+  status: pending

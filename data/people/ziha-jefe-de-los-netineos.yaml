@@ -3,8 +3,13 @@ id: ziha-jefe-de-los-netineos
 name: Ziha
 names:
 - name: Ziha
+  zh:
+    name: 西哈
 - name: Zihá
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 西哈
+    note: 《洞悉圣经》标题的拼写。
 perspicacia: 1200004730#2
 summary: Uno de los dos jefes de los siervos del templo, que tras el destierro tenían su barrio en Ofel.
 reason: Perspicacia «Zihá», núm. 2; Ne 11:21.
@@ -15,8 +20,19 @@ links:
 - title: 'Perspicacia: «Zihá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zih%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%93%88/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - ziha-netineo
 disambiguation: Ziha, uno de los dos jefes de los siervos del templo (Ne 11:21) (Perspicacia «Zihá», núm. 2).
+
+zh:
+  disambiguation: 西哈，圣殿仆人的两位首领之一（尼11:21）（《洞悉圣经》“西哈”第2条）。
+  name: 西哈
+  reason: 《洞悉圣经》“西哈”第2条；尼11:21。
+  summary: 圣殿仆人的两位首领之一，被掳归回后他们住在俄斐勒的街区。
+  checked_on: '2026-11-27'
+  status: pending

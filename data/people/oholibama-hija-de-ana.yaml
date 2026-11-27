@@ -3,6 +3,8 @@ id: oholibama-hija-de-ana
 name: Oholibamá
 names:
 - name: Oholibamá
+  zh:
+    name: 阿何利巴玛
 perspicacia: 1200003312#1
 disambiguation: Oholibamá la esposa de Esaú; no el jeque Oholibamá de Gé 36:41.
 distinct_from:
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Oholibamá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Oholibam%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“奥何利巴玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A5%A5%E4%BD%95%E5%88%A9%E5%B7%B4%E7%8E%9B/
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: 创世记 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/36/
 relations:
 - type: kin
   person: ana-hijo-de-zibeon
@@ -31,6 +39,8 @@ relations:
   reason: 'Gé 36:2, 25: hija de Aná.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:2、25：亚拿的女儿。
 - type: kin
   person: zibeon
   word: grandfather
@@ -41,5 +51,15 @@ relations:
   reason: 'Gé 36:2, 14: nieta de Zibeón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创36:2、14：洗扁的孙女。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 以扫的妻子阿何利巴玛；不是创36:41提到的族长阿何利巴玛。
+  name: 阿何利巴玛
+  reason: 《洞悉圣经》“阿何利巴玛”第1条和“亚拿”；创36:2、5、14、18、25。
+  summary: 以扫的妻子之一，迦南人。她父亲是亚拿，祖父是希未人洗扁。她的儿子耶乌施、雅兰和可拉后来都在以东作了族长。
+  checked_on: '2026-11-27'
+  status: pending

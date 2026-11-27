@@ -16,6 +16,8 @@ object_date:
   type: anchored
   chronology: tnm
   text: primera mitad de 52 e.c. (probablemente)
+  zh:
+    text: '公元52年上半年（可能）'
 summary: Fragmentos de una carta del emperador Claudio a Delfos que nombran a Galión como procónsul. Con ella se
   fecha su mandato en Acaya del verano de 51 al de 52.
 reason: 'Perspicacia «Galión» (párr. 3), «Acaya» (párr. 4) y el estudio 3 (párr. 25). Delfos no está en el mapa:
@@ -27,3 +29,10 @@ sources:
 - si-3
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: '德尔斐的迦流铭文'
+  summary: '革老丢皇帝给德尔斐的一封信的残片，信中提到迦流是总督。根据这封信，他的亚该亚任期定在公元51年夏天到52年夏天。'
+  reason: '《洞悉圣经》“迦流”（第3段）、“亚该亚”（第4段）和研究3（第25段）。德尔斐不在地图上：我们把它定在迦流治理的亚该亚行省。'
+  checked_on: '2026-11-27'
+  status: pending

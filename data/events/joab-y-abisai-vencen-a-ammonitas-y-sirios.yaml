@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: David ya reina en Jerusalén)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：大卫已经在耶路撒冷作王）'
 narrative_order:
   series: 2-samuel
   order: 10006
@@ -47,5 +49,15 @@ links:
 - title: 2 Samuel 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/10/
   type: bible
+  zh:
+    title: '撒母耳记下 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/10/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '约押和亚比筛战胜亚扪人和叙利亚人'
+  summary: '亚扪人出钱雇了伯利合、琐巴、玛迦和以施托比的叙利亚人。约押分兵：他自己迎战叙利亚人，弟弟亚比筛迎战亚扪人。敌人都逃跑了，约押回到耶路撒冷。'
+  reason: '撒母耳记下没有点出战场：代上19:7和《洞悉圣经》“米底巴”把叙利亚人放在米底巴前面，约押就在那里作战。亚比筛攻打那座城，很可能就是拉巴（《洞悉圣经》“拉巴”第1条第3段）。日期：公元前1070年至约公元前1040年之间（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

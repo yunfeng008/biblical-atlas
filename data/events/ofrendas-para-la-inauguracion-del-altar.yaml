@@ -9,6 +9,9 @@ date:
   type: anchored
   chronology: tnm
   text: 1 de abib (nisán) de 1512 a.e.c. (empieza; las ofrendas duran doce días)
+  zh:
+    text: '公元前1512年亚笔月（尼散月）1日（开始；供物持续十二天）'
+    note: '从膏抹祭坛那天起连续十二天，就是竖立会幕那一天（民7:1、10、11；出40:17）：尼散月1日至12日。'
   detail:
     month: nisan
     day: 1
@@ -50,10 +53,22 @@ links:
 - title: Números 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/7/
   type: bible
+  zh:
+    title: '民数记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/7/'
 history:
 - date: '2026-09-29'
   change: La fecha pasa de «nisán» a «1 de nisán», el día en que se montó el tabernáculo y se ungió el altar; desde ahí
     siguen los doce días de ofrendas.
+  zh:
+    change: '日期从“尼散月”改为“尼散月1日”，就是竖立会幕、膏抹祭坛的那一天；从那天起是十二天的供物。'
   source: numeros-7
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '十二个首领为祭坛落成献上供物'
+  summary: '每天一位首领，从犹大支派的拿顺开始，献上同样的供物：一个银盘和一个盛满调油细面的银碗、一个盛满香的金杯，以及献祭用的牲畜。'
+  reason: '民7:10、11：从膏抹祭坛的那天开始，持续十二天。《洞悉圣经》“亚比但”把落成定在公元前1512年；“民数记”说这事比全书上下文所记的早。'
+  checked_on: '2026-11-25'
+  status: pending

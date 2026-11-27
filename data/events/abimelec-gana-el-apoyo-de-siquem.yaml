@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras morir Gedeón y antes de que Jefté empezara a juzgar)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：基甸死后、耶弗他开始作士师之前）'
 narrative_order:
   series: jueces
   order: 9001
@@ -33,5 +35,15 @@ links:
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: '士师记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚比米勒赢得示剑首领的支持'
+  summary: '亚比米勒请母亲的亲族说服示剑的首领，宁可拥护他，也不要耶路巴力的七十个儿子。他们从巴力比利土庙里给他银子，他雇了些不择手段的人。'
+  reason: '《洞悉圣经》“亚比米勒”第4条，把这事放在基甸死后。从俄陀聂起，士师记按次序记载（《洞悉圣经》“士师记”一书）：约书亚死后，约公元前1450年（研究3），耶弗他之前，约公元前1173年（《洞悉圣经》“耶弗他”）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

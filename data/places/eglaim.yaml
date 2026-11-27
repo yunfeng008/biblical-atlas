@@ -3,6 +3,8 @@ id: eglaim
 name: Eglaim
 names:
 - name: Eglaim
+  zh:
+    name: 以基莲
 type: city
 lat: null
 lon: null
@@ -23,6 +25,9 @@ candidates:
   reason: Perspicacia ve posible que el nombre sobreviva aquí, en la zona donde Eusebio ponía Agallim, al sur de Rabat-Moab.
   coord_source: openbible:aacbcf0
   coord_url: https://www.openbible.info/geo/ancient/aacbcf0/eglaim
+  zh:
+    name: 鲁吉姆吉莱梅
+    reason: 《洞悉圣经》认为这个名字可能在这里留下来，在优西比乌放亚加琳的地区，在拉巴摩押以南。
 - name: Khirbet Jeljul
   geometry:
     type: point
@@ -36,6 +41,9 @@ candidates:
   reason: Otra posibilidad que recoge Perspicacia, unos 7 km más al sur; el sitio es de época nabatea y romana.
   coord_source: openbible:aacbcf0
   coord_url: https://www.openbible.info/geo/ancient/aacbcf0/eglaim
+  zh:
+    name: 杰勒朱勒废墟
+    reason: 《洞悉圣经》收录的另一个可能，往南约7公里；那个地点是纳巴泰和罗马时代的。
 - name: Mazraʽ
   geometry:
     type: point
@@ -49,6 +57,9 @@ candidates:
   reason: Yohanan Aharoni la pone en este oasis al nordeste de la península de El-Lisan (Perspicacia «Eglaim»).
   coord_source: openbible:aacbcf0
   coord_url: https://www.openbible.info/geo/ancient/aacbcf0/eglaim
+  zh:
+    name: 马兹拉
+    reason: 约哈南·亚哈罗尼把它放在这处绿洲，在利桑半岛东北（《洞悉圣经》“以革莲”）。
 summary: Lugar de Moab, quizá en uno de sus límites, hasta donde llega el llanto por la ruina del país (Is 15:8). No se sabe
   dónde estaba.
 reason: 'Perspicacia «Eglaim»; Is 15:8. OpenBible: solo los puntos.'
@@ -60,8 +71,21 @@ links:
 - title: 'Perspicacia: «Eglaim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eglaim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以革莲”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E9%9D%A9%E8%8E%B2/
 - title: Isaías 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/15/
   type: bible
+  zh:
+    title: 以赛亚书 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/15/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 以基莲
+  summary: 摩押的一个地方，可能在它的一处边界上，哀声为国家的倾覆一直传到那里（赛15:8）。不知道它在哪里。
+  reason: 《洞悉圣经》“以革莲”；赛15:8。OpenBible：只有这些点。
+  checked_on: '2026-11-25'
+  status: pending

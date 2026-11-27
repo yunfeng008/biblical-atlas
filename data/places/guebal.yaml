@@ -3,11 +3,19 @@ id: guebal
 name: Guebal
 names:
 - name: Guebal
+  zh:
+    name: '迦巴勒'
 - name: Biblos
   note: Nombre griego de la ciudad, según Perspicacia.
+  zh:
+    name: '比布鲁斯'
+    note: '希腊人对这座城的称呼，见《洞悉圣经》。'
 - name: Jebeil
   modern: true
   note: Nombre actual de la ciudad, al nornordeste de Beirut, según Perspicacia «Guebal, guebalitas», núm. 1.
+  zh:
+    name: '杰拜勒'
+    note: '这座城现在的名字，在贝鲁特东北偏北，见《洞悉圣经》“迦巴勒，迦巴勒人”第1条。'
 type: city
 lat: 34.119167
 lon: 35.645833
@@ -29,16 +37,33 @@ links:
 - title: 'Perspicacia: «Guebal, guebalitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guebal-guebalitas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦巴勒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%B7%B4%E5%8B%92/'
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: '约书亚记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/'
 history:
 - date: '2026-09-30'
   change: Se añade que los guebalitas trabajaron en los materiales del templo de Salomón (1Re 5:18; Perspicacia «Guebal»,
     núm. 1).
   source: 1-reyes-5
+  zh:
+    change: '加上迦巴勒人为所罗门的圣殿预备建材的事（王上5:18；《洞悉圣经》“迦巴勒”第1条）。'
 - date: '2026-09-30'
   change: La razón cita también 1Re 5:18.
   source: 1-reyes-5
+  zh:
+    change: '理由中也引用王上5:18。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '迦巴勒'
+  summary: '海岸上的腓尼基城市，就是希腊人说的比布鲁斯，在贝鲁特以北约28公里。以色列因不顺服，从来没有攻取它；公元前11世纪，那里的人帮助预备了建殿用的木料和石头。'
+  reason: '《洞悉圣经》“迦巴勒，迦巴勒人”第1条；书13:5；王上5:18。这是另一个迦巴勒，不是南方的那个（第2条）。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 在比布鲁斯（杰拜勒）的点，《洞悉圣经》把它放在那里。'
+  checked_on: '2026-11-25'
+  status: pending

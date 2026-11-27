@@ -11,6 +11,9 @@ date:
   text: 'entre 1077 y c. 1040 a.e.c. (cálculo nuestro: en el reinado de David)'
   note: 'Cuenta nuestra: 1Cr 11:10 los presenta como quienes apoyaron a David en su reinado, y 2Sa 23:9, 11 muestran al ejército
     de Israel en campaña. Desde 1077, David rey (estudio 3), hasta el fin de 2 Samuel (c. 1040).'
+  zh:
+    text: '公元前1077年至约公元前1040年之间（我们的推算：在大卫统治期间）'
+    note: '我们的推算：代上11:10说他们是拥护大卫作王的人，撒下23:9、11显示以色列的军队正在出征。从公元前1077年大卫作王（研究3）起，到撒母耳记下结束（约公元前1040年）。'
 narrative_order:
   series: 2-samuel
   order: 23020
@@ -36,5 +39,15 @@ links:
 - title: 2 Samuel 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/23/
   type: bible
+  zh:
+    title: '撒母耳记下 23（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/23/'
 checked_on: '2026-09-29'
 status: pending
+
+zh:
+  title: '比拿雅在蓄水池里杀死狮子'
+  summary: '一个下雪的日子，比拿雅下到蓄水池里，在那里杀了一头狮子。'
+  reason: '撒下23:20；“比拿雅”第1条。甲薛：新世界译本这样读，但《洞悉圣经》“甲薛”承认还有其他读法；没有把任何人定位。没有年份：在大卫统治期间，根据代上11:10；推算见日期的注释。'
+  checked_on: '2026-11-25'
+  status: 'pending'

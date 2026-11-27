@@ -3,12 +3,23 @@ id: cades
 name: Cadés
 names:
 - name: Cadés
+  zh:
+    name: 加低斯
 - name: Cadés-Barnea
   note: Nombre completo (Nú 32:8; 34:4).
+  zh:
+    name: 加低斯巴尼亚
+    note: 全名（民32:8；34:4）。
 - name: Qadés
   note: Grafía de Perspicacia y de «Veamos la buena tierra».
+  zh:
+    name: 加低斯
+    note: 《洞悉圣经》和《看看美地》的拼法。
 - name: En-Mispat
   note: Otro nombre del lugar en tiempos de Abrahán (Gé 14:7).
+  zh:
+    name: 隐密帕
+    note: 亚伯拉罕时代这个地方的另一个名字（创14:7）。
 type: city
 lat: null
 lon: null
@@ -30,6 +41,9 @@ candidates:
     de Nú 34:3-5 (párr. 5).
   coord_source: openbible:ac2cef0
   coord_url: https://www.openbible.info/geo/ancient/ac2cef0/kadesh-barnea
+  zh:
+    name: 因盖代斯
+    reason: 《洞悉圣经》倾向于这处泉水，是三处泉水里最东边的一处，因为它符合民34:3-5的南部边界顺序（第5段）。
 - name: ʽAin el-Qudeirat
   geometry:
     type: point
@@ -43,6 +57,9 @@ candidates:
     (párr. 5).
   coord_source: openbible:ac2cef0
   coord_url: https://www.openbible.info/geo/ancient/ac2cef0/kadesh-barnea
+  zh:
+    name: 因奎代拉特
+    reason: 它是今天三处泉水里最大的一处，所以有些人更喜欢它。《洞悉圣经》把它更多地和哈萨亚达联系起来（第5段）。
 - name: Zona de los tres manantiales
   geometry:
     type: zone
@@ -58,6 +75,10 @@ candidates:
     las distancias de Perspicacia.'
   coord_source: openbible:ac2cef0
   coord_url: https://www.openbible.info/geo/ancient/ac2cef0/kadesh-barnea
+  zh:
+    name: 三处泉水的地区
+    reason: 这么大的一群人可能用了三处泉水，这个名字可能涵盖了整个地区（第6段）。
+    note: 中心：因盖代斯。在15公里半径内有因奎代拉特（约9公里）和因盖塞默（约14公里），距离见《洞悉圣经》。
 summary: Campamento de Israel en el desierto, en el borde del territorio de Edom. De allí salieron los doce espías, y allí
   murió Míriam. Estaba entre los desiertos de Zin y Parán.
 reason: Perspicacia «Qadés» (párr. 3-9); Nú 13:26 y 20:1. La Traducción del Nuevo Mundo de hoy escribe «Cadés». El mapa B3 y «De Egipto a la Tierra
@@ -84,8 +105,21 @@ links:
 - title: 'Perspicacia: «Qadés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Qad%C3%A9s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“加低斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E4%BD%8E%E6%96%AF/
 - title: Números 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/20/
   type: bible
+  zh:
+    title: 民数记 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/20/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 加低斯
+  summary: 以色列在旷野的营地，在以东领土的边缘。十二个探子从那里出发，米利暗死在那里。它在寻和巴兰旷野之间。
+  reason: 《洞悉圣经》“加低斯”（第3-9段）；民13:26和20:1。今天的新世界译本写作“加低斯”。地图B3和《从埃及到应许之地》把它画了出来。
+  checked_on: '2026-11-25'
+  status: pending

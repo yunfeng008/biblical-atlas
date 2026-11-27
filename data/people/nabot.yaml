@@ -3,6 +3,8 @@ id: nabot
 name: Nabot
 names:
 - name: Nabot
+  zh:
+    name: 拿伯
 perspicacia: '1200003157'
 summary: Jezreelita dueño de una viña pegada al palacio de Acab. No quiso vendérsela porque era herencia de su familia; Jezabel
   lo hizo acusar con testigos falsos y lo mataron a pedradas.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Nabot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nabot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿伯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E4%BC%AF/
 relations:
 - type: lived_in
   place: jezreel
@@ -25,6 +30,8 @@ relations:
   reason: '1Re 21:1, 8: su viña estaba en Jezreel, su ciudad, y lo llaman el jezreelita.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上21:1、8：他的葡萄园在耶斯列、他的城里，人们称他为耶斯列人。
 - type: died_in
   place: jezreel
   inferred: false
@@ -34,5 +41,14 @@ relations:
   reason: '1Re 21:13: lo apedrearon a las afueras de su ciudad, Jezreel.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上21:13：他们在他的城耶斯列之外用石头打死他。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 拿伯
+  reason: 《洞悉圣经》“拿伯”；王上21:1-16。按王下9:26，他的儿子们也被杀了。
+  summary: 耶斯列人，拥有一座紧挨着亚哈王宫的葡萄园。他不肯卖，因为那是家族的产业；耶洗别用假见证人诬告他，人们用石头打死了他。
+  checked_on: '2026-11-27'
+  status: pending

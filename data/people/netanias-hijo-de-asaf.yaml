@@ -3,6 +3,8 @@ id: netanias-hijo-de-asaf
 name: Netanías
 names:
 - name: Netanías
+  zh:
+    name: 尼探雅
 perspicacia: 1200003237#1
 disambiguation: El hijo de Asaf del quinto grupo de músicos (1Cr 25:2, 12); no Netanías hijo de Elisamá, padre de Ismael (Perspicacia
   «Netanías», núm. 1 y 4).
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Netanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Netan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼探雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E6%8E%A2%E9%9B%85/
 relations:
 - type: kin
   person: asaf-hijo-de-berekias
@@ -27,9 +32,19 @@ relations:
   reason: 1Cr 25:2, 12 lo cuenta entre los hijos de Asaf.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:2、12把他列在亚萨的儿子之中。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - netanias-hijo-de-elisama
 - netanias-hijo-de-selemias
 - netanias-levita-de-jehosafat
+
+zh:
+  disambiguation: 亚萨的儿子、第五组乐师（代上25:2、12）；不是以利沙玛的儿子尼探雅、以实玛利的父亲（《洞悉圣经》“尼探雅”第1、4条）。
+  name: 尼探雅
+  reason: 《洞悉圣经》“尼探雅”第1条；代上25:2、12。
+  summary: 利未人，是亚萨的儿子，大卫选他负责圣所的音乐。第五签让他带领一组十二人。
+  checked_on: '2026-11-27'
+  status: pending

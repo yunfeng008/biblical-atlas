@@ -3,6 +3,8 @@ id: joela
 name: Joelá
 names:
 - name: Joelá
+  zh:
+    name: 约拉
 perspicacia: '1200002483'
 summary: Hijo de Jeroham de Guedor; fue al encuentro de David en Ziclag.
 reason: Perspicacia «Joelá»; 1Cr 12:7.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Joelá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joel%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“犹拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8A%B9%E6%8B%89/
 relations:
 - type: kin
   person: jeroham-de-guedor
@@ -23,6 +28,8 @@ relations:
   reason: '1Cr 12:7: Joelá y Zebadías, hijos de Jeroham de Guedor.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:7：约拉和西巴第雅，都是基多的耶罗罕的儿子。
 - type: kin
   person: zebadias-hijo-de-jeroham
   word: brother
@@ -32,6 +39,8 @@ relations:
   reason: '1Cr 12:7: los dos eran hijos de Jeroham.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:7：他们两个都是耶罗罕的儿子。
 - type: tie
   person: david
   word: master
@@ -41,5 +50,14 @@ relations:
   reason: '1Cr 12:7: se unió a David y lo apoyó en la guerra.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:7：他归顺大卫，在战争中支持大卫。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 约拉
+  summary: 基多的耶罗罕的儿子；他在洗革拉迎接大卫。
+  reason: 《洞悉圣经》“约拉”；代上12:7。
+  checked_on: '2026-11-27'
+  status: pending

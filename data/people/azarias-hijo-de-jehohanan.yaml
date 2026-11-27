@@ -3,6 +3,8 @@ id: azarias-hijo-de-jehohanan
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#15
 disambiguation: Azarías hijo de Jehohanán, jefe de Efraín en días de Acaz y Pécah; no el rey Azarías (Uzías) ni los demás
   Azarías de Perspicacia.
@@ -42,6 +44,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 760 a.e.c.
+  zh:
+    text: 约公元前760年
 summary: Uno de los jefes de Efraín que, tras oír al profeta Oded, se negaron a quedarse con los cautivos que Israel había
   traído de Judá y los mandaron de vuelta con ropa, comida y burros.
 reason: Perspicacia «Azarías», núm. 15, y «Jehohanán», núm. 4, que lo pone como jefe de Efraín hacia 760 a.e.c.; 2Cr 28:12-15.
@@ -54,17 +58,27 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 - title: 2 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: 历代志下 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/28/
 history:
 - date: '2026-10-13'
   change: 'La fecha pasa de 762-c. 758 a.e.c., tiempo narrativo, a c. 760 a.e.c.: Perspicacia «Jehohanán», núm. 4, pone allí
     su jefatura.'
   source: it-jehohanan
+  zh:
+    change: 日期由公元前762—约758年（叙事时间）改为约公元前760年：《洞悉圣经》“约哈难”第4条把他的首领任期定在那里。
 - date: '2026-10-13'
   change: La razón cita la fecha de Perspicacia «Jehohanán», núm. 4.
   source: it-jehohanan
+  zh:
+    change: 原因引用了《洞悉圣经》“约哈难”第4条的日期。
 checked_on: '2026-10-14'
 status: verified
 relations:
@@ -78,6 +92,8 @@ relations:
   reason: '2Cr 28:12: Azarías hijo de Jehohanán.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:12：约哈难的儿子亚撒利雅。
 - type: holds_office
   office: leader
   inferred: false
@@ -87,3 +103,13 @@ relations:
   reason: 2Cr 28:12 lo cuenta entre los jefes de los efraimitas que se enfrentaron al ejército.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下28:12把他算在起来对抗军队的以法莲人首领当中。
+
+zh:
+  disambiguation: 约哈难的儿子亚撒利雅，亚哈斯和比加时代以法莲的首领；不是亚撒利雅王（乌西雅），也不是《洞悉圣经》的其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第15条和“约哈难”第4条，后者把他定为约公元前760年以法莲的首领；代下28:12—15。
+  summary: 以法莲的首领之一；听了先知俄德的话后，他们拒绝留下从犹大掳来的俘虏，给他们穿上衣服、供他们吃喝、让他们骑上驴，把他们送了回去。
+  checked_on: '2026-11-27'
+  status: pending

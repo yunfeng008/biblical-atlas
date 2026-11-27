@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: tras la victoria sobre Goliat, en vida de Saúl, Jonatán y Samuel)'
+  zh:
+    text: '公元前1107年至公元前1078年之间（叙事时间：战胜歌利亚之后，扫罗、约拿单和撒母耳还在世时）'
 narrative_order:
   series: 1-samuel
   order: 18006
@@ -34,8 +36,21 @@ links:
 - title: 1 Samuel 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/18/
   type: bible
+  zh:
+    title: '撒母耳记上 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/18/'
 - title: 'Perspicacia: «David»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/David/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“大卫”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E5%8D%AB/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以色列的妇女歌唱大卫的胜利，扫罗嫉妒他'
+  summary: '打败非利士人回来的时候，以色列各城的妇女出来迎接扫罗，歌唱大卫杀了成千上万的人。扫罗大怒，从此用怀疑的眼光看他。'
+  reason: '撒上18:6-9；《洞悉圣经》“大卫”和“扫罗”。jw.org没有给出年份：在大卫出生（1107年，研究3）之后、约拿单去世（1078年，《洞悉圣经》“约拿单”第2条）之前。'
+  checked_on: '2026-11-25'
+  status: pending

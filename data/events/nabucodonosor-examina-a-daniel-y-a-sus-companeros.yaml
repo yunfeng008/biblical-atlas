@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: c. 614 a.e.c.
   note: 617 a.e.c., año en que llegan a Babilonia (estudio 3), más los tres años de formación que fija el rey (Da 1:5, 18).
+  zh:
+    note: '公元前617年，他们到达巴比伦的那一年（研究3），加上王规定的三年培训（但1:5、18）。'
 narrative_order:
   series: daniel
   order: 1017
@@ -39,8 +41,21 @@ links:
 - title: Daniel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/1/
   type: bible
+  zh:
+    title: '但以理书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/1/'
 - title: 'Perspicacia: «Daniel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Daniel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“但以理”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%86%E4%BB%A5%E7%90%86/'
 checked_on: '2026-10-28'
 status: pending
+
+zh:
+  title: '尼布甲尼撒考问但以理和他的同伴'
+  summary: '上帝赐给四个年轻人知识和智慧，又赐给但以理明白异象和梦的能力。培训结束，王考问他们，发现他们比术士聪明十倍，就留他们在身边侍奉。'
+  reason: '但1:5、17-20。《洞悉圣经》“但以理”第2条和“亚伯尼歌”：考试在三年培训结束时到来。没有来源给出年份：年份出自我们的推算，见日期注释。'
+  checked_on: '2026-11-25'
+  status: pending

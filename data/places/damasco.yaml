@@ -3,6 +3,8 @@ id: damasco
 name: Damasco
 names:
 - name: Damasco
+  zh:
+    name: '大马士革'
 type: city
 lat: 33.511112
 lon: 36.30639
@@ -46,20 +48,38 @@ links:
 - title: 'Perspicacia: «Damasco»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Damasco/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“大马士革”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E9%A9%AC%E5%A3%AB%E9%9D%A9/'
 - title: Hechos 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/9/
   type: bible
+  zh:
+    title: '使徒行传 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/9/'
 history:
 - date: '2026-09-30'
   change: El resumen solo hablaba de Pablo; añade que fue la capital de los reyes sirios y que Asiria la tomó (2Re 16:9; Perspicacia
     «Damasco»).
   source: 2-reyes-16
+  zh:
+    change: '摘要原来只讲保罗；补充它曾是叙利亚诸王的都城、被亚述攻取（王下16:9；《洞悉圣经》“大马士革”）。'
 - date: '2026-09-30'
   change: El resumen, solo del siglo I, añade que fue la sede de Rezín hasta que Asiria la tomó (Perspicacia «Damasco»; Is
     10:9).
   source: isaias-10
+  zh:
+    change: '摘要原来只讲公元1世纪；补充它是利汛的都城，直到亚述攻取它（《洞悉圣经》“大马士革”；赛10:9）。'
 - date: '2026-09-30'
   change: La razón cita la caída ante Asiria (2Re 16:9; Is 10:9).
   source: isaias-10
+  zh:
+    change: '理由引用它在亚述面前的倾覆（王下16:9；赛10:9）。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '大马士革'
+  summary: '叙利亚古城，在安提黎巴嫩山麓，亚述攻取它之前是利汛王的都城。保罗在去那里的路上归信，开始在那里传道。'
+  reason: '《洞悉圣经》“大马士革”描述此地，并在“耶和华对大马士革的审判”中讲它在亚述面前倾覆（王下16:9；赛10:9）。徒9:1-19。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date: &id001
   type: narrative
   chronology: tnm
   text: 'entre 519 y 518 a.e.c. (tiempo narrativo: tras las visiones del 24 de sebat de 519)'
+  zh:
+    text: '公元前519年到518年之间（叙事时间：公元前519年细罢特月24日的异象之后）'
 companions:
 - tobiya-de-la-corona
 - jedaya-de-la-corona
@@ -42,6 +44,8 @@ stops:
   - si-zacarias
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '亚6:10：他们带来被掳之民献上的东西，从巴比伦来。日期见“撒迦利亚为大祭司约书亚加冕”事件（叙事时间）。'
 - order: 2
   place: jerusalen
   reference: Zac 6:10, 11
@@ -55,3 +59,12 @@ stops:
   - w17-cuatro-carros-y-una-corona
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们进入西番雅的儿子约西亚的家。亚6:14称黑玳为希连。'
+    reason: '亚6:10、11：撒迦利亚收下他们的捐献，为在耶路撒冷圣殿供职的约书亚加冕。“撒迦利亚为大祭司约书亚加冕”事件发生在那里。'
+zh:
+  name: '黑玳、多比雅和耶大雅带着被掳之人的捐献来'
+  summary: '三个犹太人从巴比伦来，带着被掳之人送来的金银。撒迦利亚用这份捐献，在西番雅的儿子约西亚家里为大祭司约书亚做了一顶冠冕。'
+  reason: '亚6:10说他们从巴比伦来。日期见“撒迦利亚为大祭司约书亚加冕”事件：在公元前519年细罢特月24日的异象之后、亚7（公元前518年）之前。'
+  checked_on: '2026-11-25'
+  status: pending

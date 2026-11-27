@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 876 y 858 a.e.c. (tiempo narrativo: poco después del año 23 de Jehoás y antes de su muerte)'
+  zh:
+    text: '公元前876年到858年之间（叙事时间：约阿施第23年之后不久、他去世之前）'
 companions: []
 summary: Hazael, rey de Siria, conquista Gat y se dispone a subir contra Jerusalén. Jehoás de Judá le envía las ofrendas santas
   y el oro del templo y del palacio, y el sirio se retira.
@@ -36,6 +38,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 876 y 858 a.e.c. (tiempo narrativo: poco después del año 23 de Jehoás y antes de su muerte)'
+    zh:
+      text: '公元前876年到858年之间（叙事时间：约阿施第23年之后不久、他去世之前）'
   note: null
   reason: '2Re 12:17: sube, pelea contra Gat y la toma. Suceso hazael-toma-gat-y-jehoas-le-entrega-el-oro-del-templo.'
   sources:
@@ -44,6 +48,8 @@ stops:
   - it-hazael
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王下12:17：他上来，攻打迦特，把它攻取。事件见“哈薛攻取迦特，约阿施把圣殿的金子交给他”。'
 - order: 2
   place: jerusalen
   reference: 2Re 12:17, 18; 2Cr 24:23, 24
@@ -55,6 +61,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 876 y 858 a.e.c. (tiempo narrativo: poco después del año 23 de Jehoás y antes de su muerte)'
+    zh:
+      text: '公元前876年到858年之间（叙事时间：约阿施第23年之后不久、他去世之前）'
   note: 2Cr 24:23 dice que el botín fue enviado al rey en Damasco.
   reason: '2Re 12:17, 18: decide atacar Jerusalén y se retira de ella al recibir el tesoro. Mismo suceso ancla.'
   sources:
@@ -63,3 +71,12 @@ stops:
   - it-jehoas
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '代下24:23说战利品被送到大马士革的王那里。'
+    reason: '王下12:17、18：他决定攻打耶路撒冷，收到财宝后从那里退去。同一锚点事件。'
+zh:
+  name: '哈薛攻打迦特和耶路撒冷'
+  summary: '叙利亚王哈薛攻取迦特，准备上耶路撒冷去。犹大王约阿施把圣物和圣殿、王宫里的金子送给他，叙利亚人就退去了。'
+  reason: '王下12:17、18记载迦特，然后是耶路撒冷；代下24:23、24记载入侵犹大。日期见“哈薛攻取迦特，约阿施把圣殿的金子交给他”事件。'
+  checked_on: '2026-11-25'
+  status: pending

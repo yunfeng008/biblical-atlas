@@ -3,6 +3,8 @@ id: ezem
 name: Ézem
 names:
 - name: Ézem
+  zh:
+    name: 以森
 type: city
 lat: 31.080567
 lon: 34.940812
@@ -23,8 +25,22 @@ links:
 - title: 'Perspicacia: «Ézem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89zem/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以森”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%A3%AE/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以森
+  summary: 犹大南部的一座城，作为飞地给了西缅。有人把它和乌姆阿泽姆联系起来，在别是巴东南偏南约25公里。
+  reason: 《洞悉圣经》“以森”；书15:29；19:3；代上4:29。OpenBible：只取这个点。
+  coord_note: 乌姆阿泽姆，OpenBible 的第二个定点：就是《洞悉圣经》提到的那个。第一个是阿珊废墟。
+  checked_on: '2026-11-25'
+  status: pending

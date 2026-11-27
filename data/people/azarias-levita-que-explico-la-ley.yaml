@@ -3,6 +3,8 @@ id: azarias-levita-que-explico-la-ley
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#26
 disambiguation: El levita Azarías que explicó la Ley (Ne 8:7); no el rey Uzías, Abednego ni los demás Azarías que numera Perspicacia.
 distinct_from:
@@ -42,6 +44,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: accompanies
   person: esdras
@@ -53,6 +58,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   sources:
   - nehemias-8
   - it-azarias
@@ -60,5 +67,15 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼8:7—9：在公元前455年七月，他向百姓讲解以斯拉宣读的律法。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 讲解律法的利未人亚撒利雅（尼8:7）；不是乌西雅王、亚伯尼歌，也不是《洞悉圣经》编号的其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第26条；尼8:7。
+  summary: 利未人，与另外十二人一起，在以斯拉于耶路撒冷宣读律法时向百姓讲解律法。
+  checked_on: '2026-11-27'
+  status: pending

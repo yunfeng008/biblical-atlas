@@ -3,6 +3,8 @@ id: amarias-sacerdote-firmante
 name: Amarías
 names:
 - name: Amarías
+  zh:
+    name: 亚玛利雅
 perspicacia: 1200000219#9
 summary: 'Sacerdote de tiempos de Nehemías, o un antepasado suyo, nombrado entre los que sellaron la promesa de 455 a.e.c.
   No puede ser el Amarías que volvió en 537: tendría más de 112 años.'
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Amarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E5%88%A9%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 10:8 cierra la lista: «esos son los sacerdotes».'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼10:8结束名单时说：“这些都是祭司。”
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -36,3 +43,11 @@ distinct_from:
 - amarias-sacerdote-de-zorobabel
 - amarias-sacerdote-principal
 disambiguation: Amarías, sacerdote que, él o un descendiente, selló la promesa de Ne 10 (Perspicacia «Amarías», núm. 9).
+
+zh:
+  disambiguation: 亚玛利雅，祭司，他本人或某位后代签署了尼10的承诺（《洞悉圣经》“亚玛利雅”第9条）。
+  name: 亚玛利雅
+  reason: 《洞悉圣经》“亚玛利雅”第9条；尼10:3。
+  summary: 尼希米时代的祭司，或他的某位先祖，列在签署公元前455年承诺的人当中。他不可能是537年回来的亚玛利雅：那时他会超过112岁。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,10 +3,15 @@ id: carmelo-de-juda
 name: Carmelo
 names:
 - name: Carmelo
+  zh:
+    name: 迦密
 - name: Khirbet el-Kirmil (Horvat Karmel)
   modern: true
   note: Sitio con el que la mayoría de los geógrafos identifican la ciudad, según Perspicacia, unos 11 km al sursureste de
     Hebrón.
+  zh:
+    name: 基尔米勒废墟（霍尔瓦特迦密）
+    note: 大多数地理学家按《洞悉圣经》的说法把这座城定在这里，在希伯仑东南偏南约11公里。
 type: city
 lat: 31.422876
 lon: 35.132952
@@ -28,5 +33,15 @@ links:
 - title: 'Perspicacia: «Carmelo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Carmelo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦密”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%AF%86/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 迦密
+  summary: 犹大山区的一座城，在基尔米勒废墟，在希伯仑东南偏南约11公里。扫罗在那里立了纪念碑，拿八的羊群也在那里。不是迦密山。
+  reason: 《洞悉圣经》“迦密”第2条；书15:55；撒上15:12；25:2。OpenBible：只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

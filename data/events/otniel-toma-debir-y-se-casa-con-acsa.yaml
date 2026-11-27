@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: después del reparto de 1467 y antes de que se acabara el libro de Josué)'
+  zh:
+    text: 公元前1467–1450年之间（叙事时间：1467年分地之后，约书亚记写完之前）
 narrative_order:
   series: josue
   order: 15015
@@ -39,8 +41,21 @@ links:
 - title: Josué 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/15/
   type: bible
+  zh:
+    title: 约书亚记 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/15/
 - title: 'Perspicacia: «Otniel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Otniel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄陀聂”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E9%99%80%E8%81%82/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 俄陀聂攻取底璧，娶押撒为妻
+  summary: 迦勒攻打底璧（从前叫基列西弗），许诺谁攻下这城，就把女儿押撒嫁给他。俄陀聂（基纳斯的儿子，迦勒的侄子）攻下了城，娶了押撒为妻。
+  reason: 《洞悉圣经》“底璧”第2条：这是约书亚攻取之后的第二次征服，具体时间不详；有人认为是在约书亚死后。起止：公元前1467年（研究3）和约公元前1450年（各卷书年表）。
+  checked_on: '2026-11-25'
+  status: pending

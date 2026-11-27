@@ -31,8 +31,21 @@ links:
 - title: Deuteronomio 31 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/31/
   type: bible
+  zh:
+    title: '申命记 31（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/31/'
 - title: 'Perspicacia: «Deuteronomio, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Deuteronomio-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“申命记”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%94%B3%E5%91%BD%E8%AE%B0/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西写下律法，交给祭司'
+  summary: '摩西把律法写下来，交给利未祭司和长老。吩咐每七年一次，在住棚节的时候，在百姓面前宣读律法，把书放在约柜旁边保管。'
+  reason: '研究3把申命记的写成放在公元前1473年。《洞悉圣经》“申命记”引用了每七年宣读一次的命令（申31:10-13）。排在民数记之后。'
+  checked_on: '2026-11-25'
+  status: pending

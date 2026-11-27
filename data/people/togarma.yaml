@@ -3,6 +3,8 @@ id: togarma
 name: Togarmá
 names:
 - name: Togarmá
+  zh:
+    name: 陀迦玛
 perspicacia: '1200004441'
 disambiguation: El hijo de Gómer; no la región de Togarmá que nombra Ezequiel.
 summary: Hijo de Gómer y bisnieto de Noé. Su nombre pasó a sus descendientes y a su región, que según Ezequiel vendía caballos
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Togarmá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Togarm%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“陀迦玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%99%80%E8%BF%A6%E7%8E%9B/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: gomer-hijo-de-jafet
@@ -30,5 +38,15 @@ relations:
   reason: Gé 10:3 lo nombra entre los hijos de Gómer.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:3把他列在歌篾的儿子们当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 歌篾的儿子陀迦玛，不是结书中提到的陀迦玛地区。
+  name: 陀迦玛
+  reason: 《洞悉圣经》“陀迦玛”第1和第2条；创10:3。
+  summary: 歌篾的儿子、挪亚的曾孙。他的名字传给了他的后代和他所在的地区，据以西结说，那里向推罗出售马匹和骡子；好几位注释者把它和亚美尼亚联系起来。
+  checked_on: '2026-11-27'
+  status: pending

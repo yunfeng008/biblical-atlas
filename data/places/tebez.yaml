@@ -3,6 +3,8 @@ id: tebez
 name: Tebez
 names:
 - name: Tebez
+  zh:
+    name: '提备斯'
 type: city
 lat: 32.322222
 lon: 35.368611
@@ -22,8 +24,21 @@ links:
 - title: 'Perspicacia: «Tebez»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tebez/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提备斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%A4%87%E6%96%AF/'
 - title: Jueces 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/9/
   type: bible
+  zh:
+    title: '士师记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/9/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '提备斯'
+  summary: '一座有坚固塔楼的城，如果是图巴斯，在示剑以北约15公里。亚比米勒死在那里：一个妇人从塔上扔下一块磨石，他的拿兵器的人把他杀死。'
+  reason: '《洞悉圣经》“提备斯”；士9:50-54。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 的第一个认定，图巴斯，《洞悉圣经》暂定地把它联系起来；没有遗迹可以证实。'
+  checked_on: '2026-11-25'
+  status: pending

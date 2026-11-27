@@ -3,6 +3,8 @@ id: hapizez
 name: Hapizez
 names:
 - name: Hapizez
+  zh:
+    name: 哈辟悉
 perspicacia: '1200001869'
 summary: Sacerdote de la línea de Aarón al que la suerte dio el decimoctavo turno en tiempos de David.
 reason: Perspicacia «Hapizez»; 1Cr 24:15.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Hapizez»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hapizez/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈比悉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%AF%94%E6%82%89/
 relations:
 - type: kin
   person: aaron
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:15 da a esta casa el decimoctavo.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:1列出亚伦的子孙分班次，24:15把第十八班次给了这个家族。
 - type: holds_office
   office: priest
   inferred: false
@@ -33,5 +40,14 @@ relations:
   reason: '1Cr 24:15: encabeza una de las casas sacerdotales de 24:4-6; Perspicacia «Hapizez» lo trata como sacerdote.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:15：他是一个祭司家族的首领，见24:4-6；《洞悉圣经》“哈辟悉”把他当作祭司。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 哈辟悉
+  reason: 《洞悉圣经》“哈辟悉”；代上24:15。
+  summary: 亚伦后裔的祭司，大卫在位时抽签得了第十八班次。
+  checked_on: '2026-11-27'
+  status: pending

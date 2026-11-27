@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: Después de la Dedicación de 32 e.c. y antes de la Pascua de 33
+  zh:
+    text: '公元32年修殿节之后、公元33年逾越节之前'
 places:
 - perea
 people:
@@ -31,3 +33,11 @@ narrative_order:
 search: Calcular el costo de ser discípulo
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '计算做门徒的代价'
+  summary: '他向跟随他的众人说明，做他的门徒之前要先计算代价，就像要盖一座楼的人先计算花费。'
+  reason: '附录A7-F的表格给出了时间和地点。表格说“可能在比利亚”；《耶稣》第84章。'
+  search: '计算代价 做门徒'
+  checked_on: '2026-11-25'
+  status: pending

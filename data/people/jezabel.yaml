@@ -3,6 +3,8 @@ id: jezabel
 name: Jezabel
 names:
 - name: Jezabel
+  zh:
+    name: 耶洗别
 summary: Hija de Etbaal, rey de Sidón, y esposa de Acab. Promovió el culto a Baal, mandó matar a los profetas de Jehová, amenazó
   a Elías y tramó la muerte de Nabot. Jehú la hizo arrojar por una ventana en Jezreel.
 reason: Perspicacia «Jezabel», núm. 1, párr. 1-3; 1Re 16:31, 18:4, 19:2 y 2Re 9:30-37.
@@ -17,9 +19,15 @@ links:
 - title: 'Perspicacia: «Jezabel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jezabel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶洗别”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%B4%97%E5%88%AB/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 relations:
 - type: died_in
   place: jezreel
@@ -30,6 +38,8 @@ relations:
   reason: Murió al ser arrojada desde una ventana en Jezreel (2Re 9:30-33).
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: 王下9:30-33记载她被人从耶斯列的窗户扔下去死了。
 - type: kin
   person: etbaal
   word: father
@@ -41,6 +51,8 @@ relations:
   reason: '1Re 16:31: Jezabel hija de Etbaal.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:31：谒巴力的女儿耶洗别。
 - type: tie
   person: elias-profeta
   word: enemy
@@ -52,10 +64,21 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上19:1、2：她指着自己的神起誓要杀以利亚，以利亚逃命；《洞悉圣经》“耶洗别”第1条，第3段。
 perspicacia: 1200002463#1
 history:
 - date: '2026-09-30'
   change: El resumen no decía que tramó la muerte de Nabot con cartas en nombre de Acab (1Re 21:5-15).
   source: 1-reyes-21
+  zh:
+    change: 摘要原来没有提到她用亚哈的名义写信谋害拿伯（王上21:5-15）。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 耶洗别
+  summary: 西顿王谒巴力的女儿，亚哈的妻子。她推广巴力崇拜，下令杀耶和华的先知，威胁以利亚，谋害拿伯。耶户叫人把她从耶斯列的窗户扔下去。
+  reason: 《洞悉圣经》“耶洗别”第1条，第1至3段；王上16:31，18:4，19:2和王下9:30-37。
+  checked_on: '2026-11-27'
+  status: pending

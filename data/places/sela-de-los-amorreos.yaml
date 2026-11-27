@@ -5,6 +5,9 @@ names:
 - name: Sela
   note: La de Jue 1:36 (Perspicacia «Sela», núm. 1); no la ciudad edomita de 2Re 14:7, la núm. 2, ni la de Is
     16:1, la núm. 3.
+  zh:
+    name: '西拉'
+    note: '士1:36的那座（《洞悉圣经》“西拉”第1条）；不是王下14:7的以东城，即第2条，也不是赛16:1的那座，即第3条。'
 type: region
 lat: null
 lon: null
@@ -27,6 +30,9 @@ candidates:
   reason: Jue 1:36 la nombra con la subida de Acrabim al trazar el límite amorreo. OpenBible da este radio alrededor de Acrabim.
   coord_source: openbible:a98b02e
   coord_url: https://www.openbible.info/geo/ancient/a98b02e/sela-1
+  zh:
+    name: '距亚克拉滨坡不到30公里'
+    reason: '士1:36在划定亚摩利人的边界时提到亚克拉滨坡。OpenBible给出的是亚克拉滨周围的这一半径范围。'
 - name: La Sela de Edom (es-Selaʽ)
   geometry:
     type: point
@@ -41,6 +47,9 @@ candidates:
     tan al sur.
   coord_source: openbible:af8ce6a
   coord_url: https://www.openbible.info/geo/ancient/af8ce6a/sela-2
+  zh:
+    name: '以东的西拉（塞拉）'
+    reason: '有人把它等同于以东的西拉，但《洞悉圣经》认为没有证据表明亚摩利人的领地延伸到那么南。'
 summary: Lugar en el límite del territorio de los amorreos, nombrado junto a la subida de Acrabim, después de la conquista.
   No se sabe dónde estaba.
 reason: 'Perspicacia «Sela», núm. 1; Jue 1:36. Perspicacia no ve pruebas de que sea la Sela de Edom. Sin punto: dos candidatos.'
@@ -52,13 +61,27 @@ links:
 - title: 'Perspicacia: «Sela»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sela/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“昔拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%98%94%E6%8B%89/'
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: '士师记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/'
 history:
 - date: '2026-09-30'
   change: La nota del nombre la separa también de la Sela de Is 16:1, que Perspicacia «Sela» trata aparte como núm. 3 y que
     ahora tiene su propia ficha.
   source: isaias-16
+  zh:
+    change: '该名称的注释也把它与以赛亚书16:1的西拉区分开；《洞悉圣经》“西拉”把后者另作第3条处理，如今它有自己的条目。'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '西拉'
+  summary: '位于亚摩利人疆界的一个地方，与亚克拉滨坡并列，是在征服之后提到的。不知道它位于何处。'
+  reason: '《洞悉圣经》“西拉”，第1条；士1:36。《洞悉圣经》认为没有证据表明这是以东的西拉。无点：两个候选地点。'
+  checked_on: '2026-11-27'
+  status: pending

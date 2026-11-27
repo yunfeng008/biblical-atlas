@@ -3,9 +3,14 @@ id: jotba
 name: Jotbá
 names:
 - name: Jotbá
+  zh:
+    name: 约提巴
 - name: Khirbet Jefat (Horvat Yodefat)
   modern: true
   note: Sitio con el que Perspicacia suele identificar el pueblo de Haruz, al norte de Nazaret.
+  zh:
+    name: 基尔贝特·耶法特（霍尔瓦特·约德法特）
+    note: 《洞悉圣经》一般认为哈鲁斯的村子就是这个地方，在拿撒勒以北。
 type: city
 lat: 32.831944
 lon: 35.278139
@@ -25,8 +30,21 @@ links:
 - title: 'Perspicacia: «Jotbá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jotb%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约提巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8F%90%E5%B7%B4/
 - title: 2 Reyes 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/21/
   type: bible
+  zh:
+    title: 列王纪下 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/21/
 checked_on: '2026-09-30'
 status: verified
+zh:
+  coord_note: 基尔贝特·希法特，OpenBible 的第一个定点：就是《洞悉圣经》一般认为的基尔贝特·耶法特（霍尔瓦特·约德法特）。
+  name: 约提巴
+  reason: 《洞悉圣经》“约提巴”；王下21:19。OpenBible：只取这个点。
+  summary: 哈鲁斯的村子，哈鲁斯是亚们王的外祖父。把它定在加利利的基尔贝特·耶法特，在拿撒勒以北。不是旷野的营地约巴他。
+  checked_on: '2026-11-25'
+  status: pending

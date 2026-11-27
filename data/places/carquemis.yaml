@@ -3,9 +3,14 @@ id: carquemis
 name: Carquemis
 names:
 - name: Carquemis
+  zh:
+    name: 迦基米施
 - name: Karkamış
   modern: true
   note: Pueblo turco junto al montículo de la antigua Carquemis, según Perspicacia; el sitio linda con Yarábulus, ya en Siria.
+  zh:
+    name: 卡尔卡米什
+    note: 土耳其的村子，按《洞悉圣经》的说法在古迦基米施的土丘旁边；那个地方和叙利亚的杰拉布卢斯接壤。
 type: city
 lat: 36.829722
 lon: 38.015
@@ -25,16 +30,33 @@ links:
 - title: 'Perspicacia: «Carquemis»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Carquemis/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦基米施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%9F%BA%E7%B1%B3%E6%96%BD/
 - title: Jeremías 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/46/
   type: bible
+  zh:
+    title: 耶利米书 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/46/
 history:
 - date: '2026-09-30'
   change: El resumen añade la jactancia asiria de Is 10:9, que Perspicacia «Carquemis», párr. 3, refiere a la conquista de
     Sargón II.
   source: isaias-10
+  zh:
+    change: 摘要加上了赛10:9的亚述夸口，《洞悉圣经》“迦基米施”第3段认为那是指撒珥根二世的征服。
 - date: '2026-09-30'
   change: La razón cita Is 10:9 y el párrafo 3 de Perspicacia «Carquemis».
   source: isaias-10
+  zh:
+    change: 理由引用了赛10:9和《洞悉圣经》“迦基米施”第3段。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 迦基米施
+  summary: 上幼发拉底河渡口旁边的一座商业城市。赛10:9的亚述人夸耀自己征服了它，《洞悉圣经》认为那是指撒珥根二世。尼布甲尼撒在那里打败了法老尼哥，在公元前625年。
+  reason: 《洞悉圣经》“迦基米施”第1、3和4段；赛10:9；耶46:2。OpenBible：只取这个点。
+  checked_on: '2026-11-25'
+  status: pending

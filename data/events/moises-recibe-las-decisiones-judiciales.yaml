@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: tercer mes de 1513 a.e.c.
+  zh:
+    text: '公元前1513年三月'
   detail:
     month: sivan
 narrative_order:
@@ -41,8 +43,21 @@ links:
 - title: 'Perspicacia: «Ley»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ley/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“律法法律”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BE%8B%E6%B3%95%E6%B3%95%E5%BE%8B/'
 - title: Éxodo 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/20/
   type: bible
+  zh:
+    title: '出埃及记 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/20/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华把约书的司法裁决交给摩西'
+  summary: '摩西走近密云，上帝把约书的律法交给他：祭坛、奴仆、伤害、财产、公义、安息年、三个节期和一位天使的应许。'
+  reason: '出24:3、4、7：摩西把这些裁决告诉百姓，写下来，并向百姓宣读约书。《洞悉圣经》“律法法律”把律法定在公元前1513年；第三个月出自出19:1、16。'
+  checked_on: '2026-11-25'
+  status: pending

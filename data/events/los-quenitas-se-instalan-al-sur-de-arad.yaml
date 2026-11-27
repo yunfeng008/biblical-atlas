@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1117 a.e.c. (tiempo narrativo: tras el reparto de la tierra y antes del primer rey)'
+  zh:
+    text: '公元前1467年至公元前1117年之间（叙事时间：分地之后、第一位王之前）'
 narrative_order:
   series: jueces
   order: 1016
@@ -34,8 +36,21 @@ links:
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: '士师记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/'
 - title: 'Perspicacia: «Quenita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quenita/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基尼人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%B0%BC%E4%BA%BA/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '基尼人住在亚拉得以南的犹大旷野'
+  summary: '摩西岳父基尼人的后代和犹大人一起从耶利哥，就是棕树城，上去，住在犹大旷野，和他们在一起，在亚拉得以南的地区。'
+  reason: '士1:16及其注释。《洞悉圣经》“叶忒罗”：他就是摩西的岳父基尼人；“何巴”和“基尼人”：何巴的家就安顿在那里。界限：公元前1467年和公元前1117年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

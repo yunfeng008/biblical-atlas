@@ -42,11 +42,24 @@ links:
 - title: 'Perspicacia: «Pacto»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pacto/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6/'
 search: pacto abrahámico 1943
 history:
 - date: '2026-09-29'
   change: La aparición de Jehová en Siquem (Gé 12:6, 7) es otra escena y otro lugar; pasa al suceso abran-llega-a-siquem.
     Aquí quedan la llamada y la salida de Harán.
+  zh:
+    change: '耶和华在示剑显现（创12:6、7）是另一个场景、另一个地点；移到abran-llega-a-siquem事件。这里只留下呼召和离开哈兰。'
   source: genesis-12
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '与亚伯拉罕的约开始生效'
+  summary: '亚伯拉罕75岁时离开哈兰，过幼发拉底河，前往迦南。上帝的应许从此开始生效，到律法颁布共430年。'
+  reason: '《洞悉圣经》“约”把过河定在公元前1943年尼散月14日；研究3（第9段）以出12:40、41和加3:17为依据。'
+  search: '亚伯拉罕之约 1943'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,8 +3,13 @@ id: ben-hadad-hijo-de-hazael
 name: Ben-Hadad
 names:
 - name: Ben-Hadad
+  zh:
+    name: 便哈达
 - name: Ben-Hadad III
   note: Número que le da Perspicacia para distinguirlo de otros dos reyes sirios así llamados.
+  zh:
+    name: 便哈达三世
+    note: 《洞悉圣经》给他的编号，用来和另外两位同名的叙利亚王区分。
 perspicacia: 1200000636#3
 disambiguation: Tercer rey sirio de ese nombre, hijo de Hazael; no es el Ben-Hadad de los días de Asá ni el de los de Acab,
   al que mató Hazael.
@@ -16,6 +21,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 876 y 844 a.e.c. (tiempo narrativo: hostigó a Israel reinando Jehoacaz y Jehoás lo venció tres veces)'
+  zh:
+    text: 在公元前876年到公元前844年之间（叙事时间：在约哈斯在位时骚扰以色列，约阿施三次打败他）
 summary: Rey de Siria, hijo y sucesor de Hazael. Junto con su padre hostigó a Israel en días de Jehoacaz, pero Jehoás lo derrotó
   tres veces y recobró las ciudades perdidas.
 reason: Perspicacia «Ben-hadad», núm. 3; 2Re 13:3, 24, 25. Actuó entre el comienzo de Jehoacaz (876) y el final de Jehoás
@@ -29,9 +36,15 @@ links:
 - title: 'Perspicacia: «Ben-hadad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ben-hadad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“便哈达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BE%BF%E5%93%88%E8%BE%BE/
 - title: Amós 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/1/
   type: bible
+  zh:
+    title: 阿摩司书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/1/
 relations:
 - type: kin
   person: hazael
@@ -43,6 +56,8 @@ relations:
   reason: 2Re 13:3, 24 lo llama hijo de Hazael.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 王下13:3、24称他为哈薛的儿子。
 - type: succeeds
   person: hazael
   inferred: false
@@ -53,6 +68,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 他父亲死后在叙利亚作王（王下13:24）。
 - type: lived_in
   place: damasco
   inferred: true
@@ -62,6 +79,8 @@ relations:
   reason: Perspicacia «Ben-hadad», núm. 3, lee sus torres de Am 1:4 como los palacios reales de Damasco.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“便哈达”第3条把摩1:4他的城楼理解为大马士革的王宫。
 - type: holds_office
   place: siria
   office: king
@@ -72,8 +91,18 @@ relations:
   reason: '2Re 13:24: al morir Hazael, rey de Siria, su hijo Ben-Hadad reinó en su lugar.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下13:24：哈薛，就是叙利亚王，死了，他儿子便哈达接续他作王。
 checked_on: '2026-09-30'
 status: verified
 distinct_from:
 - ben-hadad-hijo-de-tabrimon
 - ben-hadad-ii
+
+zh:
+  disambiguation: 第三位同名的叙利亚王，哈薛的儿子；不是亚撒时代的便哈达，也不是亚哈时代、被哈薛所杀的那位。
+  name: 便哈达
+  reason: 《洞悉圣经》“便哈达”第3条；王下13:3、24、25。他在约哈斯登基（876年）到约阿施末年（约844年）之间活动，按 A6-A。亚摩斯把大马士革的宫殿称为便哈达的城楼（摩1:4）。
+  summary: 叙利亚王，哈薛的儿子和继承人。他和父亲一起在约哈斯时代骚扰以色列，但约阿施三次打败他，夺回失去的城。
+  checked_on: '2026-11-27'
+  status: pending

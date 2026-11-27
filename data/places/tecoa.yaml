@@ -3,16 +3,27 @@ id: tecoa
 name: Tecoa
 names:
 - name: Tecoa
+  zh:
+    name: '提哥亚'
 - name: Teqoa
   note: Grafía que usa Perspicacia.
+  zh:
+    name: '提哥亚'
+    note: '《洞悉圣经》用的写法。'
 - name: Khirbet ʼet-Tuquʽ
   modern: true
   note: Ruinas con las que Perspicacia identifica normalmente la ciudad, al sur de Jerusalén y junto al desierto de Judá.
+  zh:
+    name: '图库废墟'
+    note: '《洞悉圣经》通常认定这座城的废墟，在耶路撒冷以南、犹大旷野边。'
 parts:
 - name: Desierto de Tecoa
   near: true
   note: Nombre de 2Cr 20:20 para el desierto al este de la ciudad, que Perspicacia «Teqoa» cuenta, al parecer, dentro del
     desierto de Judá. Allí salió Jehosafat contra Ammón y Moab.
+  zh:
+    name: '提哥亚旷野'
+    note: '代下20:20给城东旷野的名字，《洞悉圣经》“提哥亚”看来把它算在犹大旷野里。约沙法在那里出兵攻打亚扪和摩押。'
 type: city
 lat: 31.63247
 lon: 35.21048
@@ -40,15 +51,32 @@ links:
 - title: 'Perspicacia: «Teqoa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Teqoa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提哥亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%93%A5%E4%BA%9A/'
 - title: 'Perspicacia: «Amós»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Am%C3%B3s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“阿摩司”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E6%91%A9%E5%8F%B8/'
 - title: Amós 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/1/
   type: bible
+  zh:
+    title: '阿摩司书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/1/'
 history:
 - date: '2026-09-29'
   change: El resumen añade a la mujer de Tecoa que Joab mandó ante David (2Sa 14:2-20).
   source: 2-samuel-14
+  zh:
+    change: '摘要补充了约押派来见大卫的提哥亚妇人（撒下14:2-20）。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '提哥亚'
+  summary: '犹大的一座城，在耶路撒冷以南16公里，靠近旷野。约押从那里带来聪明的妇人，求大卫让押沙龙回来。阿摩司住在那里，作先知之前是牧人。'
+  reason: '《洞悉圣经》“提哥亚”（古写法）第1段：认定为图库废墟；“阿摩司”第1条第2段；摩1:1。代下20:20，提哥亚旷野。OpenBible：只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

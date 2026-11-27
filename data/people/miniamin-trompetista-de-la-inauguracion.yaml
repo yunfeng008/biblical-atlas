@@ -3,6 +3,8 @@ id: miniamin-trompetista-de-la-inauguracion
 name: Miniamín
 names:
 - name: Miniamín
+  zh:
+    name: 米尼雅明
 perspicacia: 1200003067#3
 summary: Sacerdote trompetista en la inauguración del muro reconstruido. Perspicacia ve posible que sea el sacerdote llamado
   Mijamín en Ne 10:7.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Miniamín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Miniam%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“敏雅敏”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%95%8F%E9%9B%85%E6%95%8F/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 12:41: los sacerdotes que llevaban las trompetas.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:41：拿号的祭司们。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -30,3 +37,11 @@ distinct_from:
 - miniamin-familia-sacerdotal
 disambiguation: 'Miniamín núm. 3 de Perspicacia: el trompetista de Ne 12:41; no los demás Miniamín que registra Perspicacia
   «Miniamín».'
+
+zh:
+  disambiguation: 《洞悉圣经》第3条的米尼雅明：尼12:41的吹号者；不是《洞悉圣经》“米尼雅明”所记载的其他米尼雅明。
+  name: 米尼雅明
+  reason: 《洞悉圣经》“米尼雅明”第3条；尼12:40、41。
+  summary: 在重建的城墙奉献时吹号的祭司。《洞悉圣经》认为他可能是尼10:7称为米雅民的那位祭司。
+  checked_on: '2026-11-27'
+  status: pending

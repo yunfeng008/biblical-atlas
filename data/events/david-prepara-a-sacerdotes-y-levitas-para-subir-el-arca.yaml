@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 1070 a.e.c. (tiempo narrativo: poco antes de que el Arca llegara a Jerusalén)'
+  zh:
+    text: '约公元前1070年（叙事时间：约柜运到耶路撒冷之前不久）'
 narrative_order:
   series: 1-cronicas
   order: 15001
@@ -110,5 +112,15 @@ links:
 - title: 1 Crónicas 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-Cr%C3%B3nicas/15/
   type: bible
+  zh:
+    title: '历代志上 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8A/15/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '大卫预备祭司和利未人抬约柜上来'
+  summary: '大卫为约柜搭起帐幕，在耶路撒冷召集以色列人，决定只有利未人可以抬约柜。祭司和首领洁净自己，指派歌唱的人、乐师、守门的人和吹号的人。'
+  reason: '代上15:1–24，在乌撒死后、约柜约三个月后到达之间，经过仔细的预备（《洞悉圣经》“大卫”）；研究3把约柜到达定在公元前1070年之后。'
+  checked_on: '2026-11-25'
+  status: 'pending'

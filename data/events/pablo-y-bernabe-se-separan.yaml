@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: finales del verano de 49 e.c.
+  zh:
+    text: '公元49年夏末'
 narrative_order:
   series: hechos
   order: 1536
@@ -37,5 +39,15 @@ history:
 - date: '2026-09-29'
   change: 'Era narrativa de un solo año, pero el estudio 3 (párr. 24), que ya citaba, da el año: es anclada.'
   source: si-3
+  zh:
+    change: '原来是单年的叙事日期，但研究3（第24段）已经引用过，给出了年份：这是有锚定的日期。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗和巴拿巴分开'
+  summary: '他们为要不要带约翰·马可去起了争论。巴拿巴带着马可去了塞浦路斯，保罗带着西拉出发，经过叙利亚和基利家。'
+  reason: '《洞悉圣经》“马可”（第3段）和“保罗”（第15段）；研究3（第24段）把出发定在49年夏末。'
+  search: '保罗 巴拿巴 争论 马可'
+  checked_on: '2026-11-25'
+  status: pending

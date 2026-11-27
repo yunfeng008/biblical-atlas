@@ -3,6 +3,8 @@ id: quedar
 name: Quedar
 names:
 - name: Quedar
+  zh:
+    name: '基达'
 type: region
 lat: 29.811417
 lon: 39.868306
@@ -29,12 +31,27 @@ links:
 - title: 'Perspicacia: «Quedar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quedar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基达”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E8%BE%BE/'
 - title: Salmo 120 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/salmos/120/
   type: bible
+  zh:
+    title: '诗篇 120（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%AF%97%E7%AF%87/120/'
 history:
 - date: '2026-09-29'
   change: La razón cita Can 1:5, el versículo del que Perspicacia saca las tiendas de pelo negro de cabra.
   source: cantar-de-los-cantares-1
+  zh:
+    change: '理由引用了雅歌1:5，就是《洞悉圣经》从中得出黑山羊毛帐篷的那节经文。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '基达'
+  summary: '阿拉伯部族的地区，该部族是伊斯玛仪之子基达的后裔：他们是牧养绵羊、山羊和骆驼的游牧民族，住在帐篷里，可能住在巴勒斯坦以东的旷野。'
+  reason: '《洞悉圣经》“基达”第2条第1、2段：其地也称基达，其帐棚可能用黑山羊毛制成。诗120:5；歌1:5。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在阿拉伯西北部的代表性点；该部落是游牧的，没有固定地点。'
+  checked_on: '2026-11-27'
+  status: pending

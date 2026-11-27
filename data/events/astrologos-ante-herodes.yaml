@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: entre 1 a.e.c. y 1 e.c.
+  zh:
+    text: '公元前1年至公元1年之间'
 narrative_order:
   series: a7
   order: 7
@@ -34,5 +36,15 @@ links:
 - title: Mateo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/2/
   type: bible
+  zh:
+    title: '马太福音 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/2/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '东方的占星家在耶路撒冷打听新生的王'
+  summary: '几个看见犹太人的王那颗星的占星家来到耶路撒冷。希律王很不安，向祭司长和文士打听到基督要生在伯利恒，就秘密打发他们去那里。'
+  reason: '附表A7-A第7行：公元前1年至公元1年之间。《洞悉圣经》“希律”第1条说，这次拜访是在耶稣出生后一段时间，那时他已经住在房子里（太2:11）；随后的屠杀发生在希律王死前不久。'
+  checked_on: '2026-11-25'
+  status: pending

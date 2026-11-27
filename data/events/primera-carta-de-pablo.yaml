@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. otoño de 50 e.c.
+  zh:
+    text: '约公元50年秋天'
 places:
 - corinto
 - tesalonica
@@ -43,16 +45,30 @@ history:
   change: 'El título ya no da por seguro que sea su primera carta: la nota de estudio de 1Te 2:13, la publicación más reciente,
     lo da como probable.'
   source: 1-tesalonicenses-2
+  zh:
+    change: '标题不再断定这就是他的第一封信：帖前2:13的学习注释是最近的出版物，认为这只是可能。'
 - date: '2026-10-12'
   change: 'Se matiza que sea la primera carta: la nota de estudio de 1Te 2:13 lo da como probable y Perspicacia «Tesalonicenses»,
     como posible.'
   source: 1-tesalonicenses-2
+  zh:
+    change: '关于是不是第一封信的说法有所保留：帖前2:13的学习注释认为可能，《洞悉圣经》“帖撒罗尼迦前书、后书”认为也许。'
 - date: '2026-10-12'
   change: Sin orden del relato quedaba suelta en la serie de Hechos. 1Te 3:6 y Perspicacia «Timoteo» la ponen justo tras la
     vuelta de Timoteo a Corinto, que está en crispo-cree (1805).
   source: 1-tesalonicenses-3
+  zh:
+    change: '没有叙事顺序，这封信在使徒行传系列里就没了位置。帖前3:6和《洞悉圣经》“提摩太”把它放在提摩太回到哥林多之后，就在 crispo-cree（1805）之后。'
 narrative_order:
   series: hechos
   order: 1806
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '保罗写帖撒罗尼迦前书，可能是他的第一封信'
+  summary: '保罗在哥林多和西拉、提摩太一起写信给帖撒罗尼迦会众。这可能是圣经中他写的第一封信。'
+  reason: '研究3的图表和圣经卷目给出哥林多和约50年；《洞悉圣经》“帖撒罗尼迦前书、后书”把它定在约50年秋天，《洞悉圣经》“保罗”称之为他第一封正典书信。'
+  search: '第一封帖撒罗尼迦书信'
+  checked_on: '2026-11-25'
+  status: pending

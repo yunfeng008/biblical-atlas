@@ -3,6 +3,8 @@ id: jaflet
 name: Jaflet
 names:
 - name: Jaflet
+  zh:
+    name: 雅弗勒
 perspicacia: '1200002325'
 summary: Aserita, hijo de Héber y nieto de Berías. La genealogía nombra a tres hijos suyos.
 reason: Perspicacia «Jaflet»; 1Cr 7:30-33.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jaflet»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jaflet/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅弗勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%BC%97%E5%8B%92/
 relations:
 - type: kin
   person: heber-hijo-de-berias
@@ -23,6 +28,8 @@ relations:
   reason: 1Cr 7:32 lo cuenta entre los hijos de Héber.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:32把他算在希百的儿子之中。
 - type: kin
   person: somer-hijo-de-heber
   word: brother
@@ -32,6 +39,8 @@ relations:
   reason: '1Cr 7:32: Jaflet, Somer y Hotam eran hijos de Héber.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:32：雅弗勒、朔默和何坦都是希百的儿子。
 - type: kin
   person: hotam-hijo-de-heber
   word: brother
@@ -41,6 +50,8 @@ relations:
   reason: '1Cr 7:32: Jaflet, Somer y Hotam eran hijos de Héber.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:32：雅弗勒、朔默和何坦都是希百的儿子。
 - type: kin
   person: sua-hija-de-heber
   word: sister
@@ -50,5 +61,14 @@ relations:
   reason: '1Cr 7:32: Súa era la hermana de los hijos de Héber.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:32：书亚是希百众子的姐妹。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅弗勒
+  reason: 《洞悉圣经》“雅弗勒”；代上7:30-33。
+  summary: 亚设人，是希百的儿子、比利亚的孙子。家谱提到他的三个儿子。
+  checked_on: '2026-11-27'
+  status: pending

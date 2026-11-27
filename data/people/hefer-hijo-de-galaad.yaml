@@ -3,6 +3,8 @@ id: hefer-hijo-de-galaad
 name: Héfer
 names:
 - name: Héfer
+  zh:
+    name: 希弗
 perspicacia: 1200001989#1
 disambiguation: Héfer hijo de Galaad, manasita; no el judaíta hijo de Asjur, ni el guerrero de David, ni la ciudad cananea.
 summary: Hijo de Galaad, de Manasés, y cabeza de los heferitas. Fue padre de Zelofehad, que murió sin hijos varones y dejó
@@ -17,12 +19,21 @@ links:
 - title: 'Perspicacia: «Héfer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/H%C3%A9fer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希弗”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%BC%97/
 - title: Números 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/26/
   type: bible
+  zh:
+    title: 民数记 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/26/
 - title: Números 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/27/
   type: bible
+  zh:
+    title: 民数记 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/27/
 relations:
 - type: kin
   person: galaad-hijo-de-makir
@@ -36,6 +47,8 @@ relations:
   reason: Nú 26:30-32 lo cuenta entre los hijos de Galaad.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民26:30-32把他算在基列的儿子之中。
 - type: kin
   person: manases-hijo-de-jose
   word: ancestor
@@ -45,6 +58,8 @@ relations:
   reason: 'Jos 17:2, 3: Héfer, hijo de Galaad, hijo de Makir, desciende de Manasés.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书17:2、3：希弗是基列的儿子，基列是玛吉的儿子，出自玛拿西。
 - type: kin
   person: makir-hijo-de-manases
   word: grandfather
@@ -54,8 +69,18 @@ relations:
   reason: 'Jos 17:3: Héfer era hijo de Galaad, y Galaad hijo de Makir.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 书17:3：希弗是基列的儿子，基列是玛吉的儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - hefer-hijo-de-asjur
 - hefer-el-mekeratita
+
+zh:
+  disambiguation: 基列的儿子希弗，玛拿西人；不是犹大人亚施户的儿子，也不是大卫的勇士，也不是迦南城。
+  name: 希弗
+  reason: 《洞悉圣经》“希弗”第1条；民26:32、33。
+  summary: 基列的儿子，属玛拿西，是希弗人的首领。他是西罗非哈的父亲，西罗非哈死时没有儿子，只留下五个女儿。
+  checked_on: '2026-11-27'
+  status: pending

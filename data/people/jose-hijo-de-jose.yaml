@@ -3,6 +3,8 @@ id: jose-hijo-de-jose
 name: José
 names:
 - name: José
+  zh:
+    name: '约瑟'
 perspicacia: 1200002515#9
 disambiguation: Medio hermano de Jesús, hijo de José y María. No es José, el esposo de María, ni José de Arimatea, ni José
   hijo de Jacob, ni Bernabé, ni los demás José de Perspicacia.
@@ -36,6 +38,9 @@ links:
 - title: 'Perspicacia: «José»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jos%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约瑟”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%91%9F/'
 relations:
 - type: kin
   person: jose-esposo-de-maria
@@ -49,6 +54,8 @@ relations:
     entre ellos.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:55的学习注释称耶稣的兄弟为约瑟和马利亚的小儿子。《洞悉圣经》“约瑟”第8条把他算在其中。'
 - type: kin
   person: maria-madre-de-jesus
   word: mother
@@ -59,6 +66,8 @@ relations:
   reason: Mt 13:55 da a María como madre de Jesús y a José entre sus hermanos; la nota los hace hijos de María.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:55说马利亚是耶稣的母亲，约瑟是耶稣的兄弟之一；学习注释说他们都是马利亚的儿子。'
 - type: lived_in
   place: nazaret
   inferred: true
@@ -67,10 +76,21 @@ relations:
   reason: La nota de Mt 13:54 dice que de Nazaret era la familia cercana de Jesús; 13:56 pone allí a sus hermanas.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太13:54的学习注释说，耶稣的近亲住在拿撒勒；13:56提到他的姊妹也在那里。'
 history:
 - date: '2026-09-29'
   change: 'El resumen daba como muy posible, con Perspicacia «José», núm. 9, que estuviera en Jerusalén en 33.
     «Testimonio completo», más reciente, dice que María vio allí a cuatro de sus hijos.'
   source: bt-2
+  zh:
+    change: '摘要原来按《洞悉圣经》“约瑟”第9条，说他很可能在33年到了耶路撒冷。较新的《作彻底的见证》说，马利亚在那里见到了她的四个儿子。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '约瑟'
+  disambiguation: '耶稣的异母兄弟，约瑟和马利亚的儿子。不是马利亚的丈夫约瑟，也不是亚利马太的约瑟、雅各的儿子约瑟、巴拿巴，或《洞悉圣经》中的其他约瑟。'
+  summary: '在拿撒勒提到的耶稣的四位异母兄弟之一。起初他不相信耶稣，后来改变了，33年时和聚集在耶路撒冷的门徒在一起。'
+  reason: '《洞悉圣经》“约瑟”第9条；太13:55和可6:3。《作彻底的见证》第2章第17段说，马利亚的四个儿子都在徒1:14的聚会里。'
+  checked_on: '2026-11-25'
+  status: pending

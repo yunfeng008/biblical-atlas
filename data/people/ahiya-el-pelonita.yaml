@@ -3,6 +3,8 @@ id: ahiya-el-pelonita
 name: Ahíya
 names:
 - name: Ahíya
+  zh:
+    name: 亚希雅
 perspicacia: 1200000153#4
 disambiguation: Ahíya el pelonita, guerrero de David en 1Cr 11:36; no el sacerdote, el profeta de Siló ni otros de ese nombre.
 distinct_from:
@@ -25,9 +27,15 @@ links:
 - title: 'Perspicacia: «Ahíya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ah%C3%ADya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E9%9B%85/
 - title: 'Perspicacia: «Pelonita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pelonita/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比伦人”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E4%BC%A6%E4%BA%BA/
 relations:
 - type: tie
   person: david
@@ -38,5 +46,15 @@ relations:
   reason: '1Cr 11:36: figura entre los valientes de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上11:36：他是大卫勇士中的一员。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 帕伦人亚希雅，大卫的勇士，见代上11:36；不是祭司、不是示罗的先知，也不是其他同名的人。
+  name: 亚希雅
+  reason: 《洞悉圣经》“亚希雅”第4条和“帕伦人”；代上11:36。
+  summary: 帕伦人，大卫手下大能的勇士之一。至少在撒下23的名单上没有以这个形式出现他的名字。
+  checked_on: '2026-11-27'
+  status: pending

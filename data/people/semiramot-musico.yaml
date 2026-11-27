@@ -3,6 +3,8 @@ id: semiramot-musico
 name: Semiramot
 names:
 - name: Semiramot
+  zh:
+    name: 示米拉末
 perspicacia: 1200004008#1
 disambiguation: El músico de David; no el levita que Jehosafat mandó a instruir en la Ley (Perspicacia «Semiramot», núm. 2).
 summary: Músico levita que tocó instrumento de cuerda cuando el Arca subió a Jerusalén y después quedó tocando delante de
@@ -16,11 +18,24 @@ links:
 - title: 'Perspicacia: «Semiramot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semiramot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示米拉末”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%B1%B3%E6%8B%89%E6%9C%AB/
 history:
 - date: '2026-10-13'
   change: Redacción propia, alejada de la de Perspicacia «Tobiya» y «Semiramot».
   source: 2-cronicas-17
+  zh:
+    change: 措辞是自己的，没有沿用《洞悉圣经》“多比雅”和“示米拉末”的写法。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - semiramot-levita-de-jehosafat
+
+zh:
+  disambiguation: 大卫的乐师；不是约沙法派去教导律法的利未人（《洞悉圣经》“示米拉末”第2条）。
+  name: 示米拉末
+  reason: 《洞悉圣经》“示米拉末”第1条；代上15:18、20；16:5。
+  summary: 利未乐师，约柜上耶路撒冷时他弹弦乐器，之后留在安放约柜的帐幕前继续弹奏。
+  checked_on: '2026-11-27'
+  status: pending

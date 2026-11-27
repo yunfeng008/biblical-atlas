@@ -2,6 +2,8 @@
 id: esdras-confia-las-ofrendas-a-los-sacerdotes
 title: Esdras confía las ofrendas a doce jefes de los sacerdotes
 date:
+  zh:
+    text: '公元前468年尼散月'
   from: -467
   to: -467
   precision: month
@@ -36,8 +38,21 @@ links:
 - title: 'Perspicacia: «Esdras»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Esdras/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以斯拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%AF%E6%8B%89/'
 - title: Esdras 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/8/
   type: bible
+  zh:
+    title: '以斯拉记 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/8/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '以斯拉把供物托付给十二个祭司长'
+  summary: '以斯拉称了银子、金子和为圣殿捐献的器皿，交给十二个祭司长，其中有示利比和哈沙比雅，并嘱咐他们看守，直到耶路撒冷。'
+  reason: '拉8:24-30；《洞悉圣经》“以斯拉”第1条、“示利比”第2条和“哈沙比雅”第7条。经文没有说地点，但这群人到12日仍在亚哈瓦（拉8:31）。'
+  checked_on: '2026-11-25'
+  status: pending

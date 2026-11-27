@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 30 e.c.
+  zh:
+    text: '公元30年'
 narrative_order:
   series: jesus
   order: 3
@@ -44,6 +46,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 30 e.c.
+    zh:
+      text: '公元30年'
   note: Sale cuando encarcelan a Juan, según la tabla A7-B.
   reason: 'Jn 4:1-3: al saber lo que oyen los fariseos, sale de Judea hacia Galilea. Fecha del suceso encarcelamiento-de-juan,
     que incluye esos versículos.'
@@ -52,6 +56,9 @@ stops:
   - tnm-a7-b
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '约翰被囚时他出发，见表A7-B。'
+    reason: '约4:1-3：他听说有法利赛人注意他，就离开犹太往加利利去。日期见“约翰被囚”事件，也包括这几节经文。'
 - order: 2
   place: sicar
   reference: Jn 4:4-42
@@ -63,6 +70,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. kislev de 30 e.c.
+    zh:
+      text: '约公元30年基斯流月'
     detail:
       month: kislev
   note: Habla con una samaritana junto al pozo de Jacob y se queda dos días.
@@ -73,6 +82,9 @@ stops:
   - it-sicar
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在雅各井边和一位撒马利亚妇人谈话，住了两天。'
+    reason: '约4:4、5说他必须经过撒马利亚，到了叙加。日期见“耶稣在叙加”事件。'
 - order: 3
   place: cana
   reference: Jn 4:43-54
@@ -84,6 +96,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 30 e.c.
+    zh:
+      text: '公元30年'
   note: Llega a Galilea y cura a distancia al hijo de un funcionario de Capernaúm.
   reason: 'Jn 4:43-46: tras dos días sale hacia Galilea y va otra vez a Caná. Fecha del suceso hijo-del-funcionario-y-sinagoga-de-nazaret.'
   sources:
@@ -91,6 +105,9 @@ stops:
   - tnm-a7-c
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他到了加利利，远远治好迦百农一位大臣的儿子。'
+    reason: '约4:43-46：过了两天，他动身往加利利去，又到了迦拿。日期见“大臣的儿子与拿撒勒会堂”事件。'
 - order: 4
   place: nazaret
   reference: Lu 4:16-30
@@ -102,6 +119,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 30 e.c.
+    zh:
+      text: '公元30年'
   note: Lee Isaías en la sinagoga y quieren despeñarlo.
   reason: Lu 4:16 lo lleva a Nazaret, donde se había criado. Fecha del suceso hijo-del-funcionario-y-sinagoga-de-nazaret.
   sources:
@@ -109,6 +128,9 @@ stops:
   - tnm-a7-c
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在会堂里读以赛亚书，人们想把他推下山崖。'
+    reason: '路4:16带他到拿撒勒，他从小在那里长大。日期见“大臣的儿子与拿撒勒会堂”事件。'
 - order: 5
   place: capernaum
   reference: Lu 4:31; Mt 4:13
@@ -120,6 +142,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 30 e.c.
+    zh:
+      text: '公元30年'
   note: Se establece allí.
   reason: Lu 4:31 lo hace bajar a Capernaúm, y Mt 4:13 dice que deja Nazaret para vivir allí. Fecha del suceso hijo-del-funcionario-y-sinagoga-de-nazaret.
   sources:
@@ -128,3 +152,12 @@ stops:
   - tnm-a7-c
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在那里定居。'
+    reason: '路4:31让他下到迦百农，太4:13说他离开拿撒勒住在那里。日期见“大臣的儿子与拿撒勒会堂”事件。'
+zh:
+  name: '从犹太经撒马利亚到加利利'
+  summary: '听说有法利赛人监视他，他离开犹太，穿过撒马利亚，在叙加住了两天。到了加利利，他从迦拿远远治好一位大臣的儿子，在拿撒勒被人拒绝，后来定居迦百农。'
+  reason: '约4章和路4章按顺序给出各站。日期见“约翰被囚”“耶稣在叙加”“在加利利宣告王国”和“大臣的儿子与拿撒勒会堂”事件（表A7-B和A7-C）。'
+  checked_on: '2026-11-25'
+  status: pending

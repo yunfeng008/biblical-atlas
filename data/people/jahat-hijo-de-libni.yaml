@@ -3,6 +3,8 @@ id: jahat-hijo-de-libni
 name: Jáhat
 names:
 - name: Jáhat
+  zh:
+    name: 雅哈
 perspicacia: 1200002289#2
 disambiguation: Jáhat hijo de Libní (1Cr 6:20, 42, 43); no es ninguno de los otros Jáhat que numera Perspicacia «Jáhat».
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Jáhat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/J%C3%A1hat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%93%88/
 relations:
 - type: kin
   person: libni-hijo-de-guerson
@@ -29,6 +34,8 @@ relations:
   reason: '1Cr 6:20: «su hijo Jáhat», tras Libní.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:20：在立尼之后说“他的儿子雅哈”。
 - type: kin
   person: guerson
   word: grandfather
@@ -38,5 +45,15 @@ relations:
   reason: '1Cr 6:17, 20, 43: hijo de Libní, hijo de Guersom.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:17、20、43：他是立尼的儿子，立尼是革顺的儿子。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 立尼的儿子雅哈（代上6:20、42、43）；不是《洞悉圣经》“雅哈”编号的其他雅哈。
+  name: 雅哈
+  reason: 《洞悉圣经》“雅哈”第2条；代上6:20、42、43。
+  summary: 革顺的利未人，是立尼的儿子、革顺的孙子。他是音乐家亚萨的先祖。
+  checked_on: '2026-11-27'
+  status: pending

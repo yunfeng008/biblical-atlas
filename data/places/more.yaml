@@ -3,8 +3,13 @@ id: more
 name: Moré
 names:
 - name: Moré
+  zh:
+    name: 摩利
 - name: Árboles grandes de Moré
   note: Así lo nombra Gé 12:6.
+  zh:
+    name: 摩利大树
+    note: 创12:6这样叫它。
 type: region
 lat: 32.213611
 lon: 35.281944
@@ -25,9 +30,21 @@ links:
 - title: 'Perspicacia: «Moré»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mor%C3%A9/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“摩利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E5%88%A9/
 history:
 - date: '2026-09-29'
   change: Se añade Dt 11:30, que Perspicacia «Moré», núm. 1, cita para la misma arboleda siglos después de Abrán.
   source: deuteronomio-11
+  zh:
+    change: 加上申11:30，《洞悉圣经》“摩利”第1条引用它，讲的是亚伯兰之后几个世纪的同一片树林。
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 给它和示剑同一个点：这片树林就在示剑附近。
+  name: 摩利
+  reason: 《洞悉圣经》“摩利”第1条；创12:6、7；申11:30把它放在基利心山和以巴路山旁边。摩利可能是那块地的第一个主人。OpenBible 的坐标：我们只取这个点。
+  summary: 亚伯兰时代示剑附近出名的树林。耶和华在他到达迦南时向他显现，应许把那地给他，亚伯兰在那里筑了一座坛。
+  checked_on: '2026-11-25'
+  status: pending

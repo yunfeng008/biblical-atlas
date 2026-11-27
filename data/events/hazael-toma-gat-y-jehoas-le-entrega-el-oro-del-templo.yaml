@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 876 y 858 a.e.c. (tiempo narrativo: poco después del año 23 de Jehoás y antes de su muerte)'
+  zh:
+    text: 公元前876–858年（叙事时间：约阿施第23年之后不久，在他去世之前）
 narrative_order:
   series: 2-reyes
   order: 12017
@@ -38,16 +40,33 @@ links:
 - title: 2 Reyes 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/12/
   type: bible
+  zh:
+    title: 列王纪下 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/12/
 - title: 'Perspicacia: «Hazael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hazael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%96%9B/
 history:
 - date: '2026-10-13'
   change: 'El resumen solo contaba 2 Reyes; añade lo que dice 2Cr 24:23, 24: la derrota del ejército de Judá ante unos pocos
     sirios y la muerte de los príncipes.'
   source: 2-cronicas-24
+  zh:
+    change: 摘要原来只讲列王纪下；补上代下24:23、24的内容：犹大的军队败在人数不多的亚兰人手下，众首领被杀。
 - date: '2026-10-13'
   change: La razón añade 2 Crónicas 24 y Perspicacia «Jehoás», que unen las dos narraciones de la invasión siria.
   source: 2-cronicas-24
+  zh:
+    change: 原因中补上历代志下24章和《洞悉圣经》“约阿施”，把亚兰人入侵的两个记载联系起来。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 哈薛攻取迦特，约阿施把圣殿的金子交给他
+  summary: 亚兰王哈薛攻取迦特，又转头对付耶路撒冷。他人数不多的小军队打败了犹大的大军队，杀了众首领；约阿施把圣殿和王宫的金子交给他，哈薛就退兵了。
+  reason: 王下12:17、18；代下24:23、24；《洞悉圣经》“哈薛”和“约阿施”第1条，认为哈薛率领亚兰人。“迦特”把攻取迦特的时间放在约阿施第23年（公元前876年）之后不久。约阿施死于公元前858年（附表A6-A）。
+  checked_on: '2026-11-25'
+  status: pending

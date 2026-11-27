@@ -3,9 +3,14 @@ id: valle-del-libano
 name: Valle del Líbano
 names:
 - name: Valle del Líbano
+  zh:
+    name: '黎巴嫩谷'
 - name: Bekaa
   modern: true
   note: Nombre de hoy del valle entre el Líbano y el Antilíbano; Perspicacia «Líbano», párr. 1, lo llama Celesiria o la Bekaa.
+  zh:
+    name: '贝卡'
+    note: '黎巴嫩和安提黎巴嫩之间这片山谷今天的名字；《洞悉圣经》“黎巴嫩山”第1段称它为低叙利亚或贝卡。'
 type: valley
 lat: 34.008889
 lon: 36.145278
@@ -26,6 +31,9 @@ shape:
   reason: 'Perspicacia «Líbano», párr. 1: las cordilleras van paralelas unos 100 km, de NNE a SSO, con un valle de 10 a 16 km entre ellas. «Baal-gad»: ciudad de ese valle, al oeste del Hermón, a su pie.'
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '我们画的椭圆，长100公里、宽13公里，取《洞悉圣经》说的中间值，朝北北东，和两条山脉同向。南端到黑门山西麓，巴力迦得就在那里；椭圆的中轴线经过贝卡的那个点。'
+    reason: '《洞悉圣经》“黎巴嫩山”，第1段：两条山脉平行延伸约100公里，从北北东到南南西，中间隔着一条宽10到16公里的山谷。“巴力迦得”：这山谷里的一座城，在黑门山西边、山脚下。'
 summary: Valle largo y fértil, de 10 a 16 km de ancho, entre las cordilleras del Líbano y del Antilíbano. En él estaba Baal-Gad,
   el límite norte de la conquista.
 reason: 'Perspicacia «Líbano», párr. 1: la Becá o Celesiria, con Jos 11:17 y 12:7. OpenBible: solo el punto.'
@@ -38,8 +46,21 @@ links:
 - title: 'Perspicacia: «Líbano»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/L%C3%ADbano/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“黎巴嫩山”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%BB%8E%E5%B7%B4%E5%AB%A9%E5%B1%B1/'
 - title: Josué 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/11/
   type: bible
+  zh:
+    title: '约书亚记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/11/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '黎巴嫩谷'
+  summary: '又长又肥沃的山谷，宽10到16公里，在黎巴嫩山脉和安提黎巴嫩山脉之间。巴力迦得在那里，是征服的北界。'
+  reason: '《洞悉圣经》“黎巴嫩山”第1段：贝卡或低叙利亚，带书11:17和12:7。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 给贝卡的代表点，就是《洞悉圣经》放在两条山脉之间的山谷。'
+  checked_on: '2026-11-25'
+  status: pending

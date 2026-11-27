@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, tras el pacto con David y antes de acabarse
     2 Samuel)'
+  zh:
+    text: '公元前1070年至约公元前1040年之间（叙事时间：押沙龙的叛乱，在与大卫立约之后、撒母耳记下写成之前）'
 narrative_order:
   series: 2-samuel
   order: 18019
@@ -40,5 +42,15 @@ links:
 - title: 2 Samuel 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/18/
   type: bible
+  zh:
+    title: '撒母耳记下 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/18/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '亚希玛斯和一个古示人把战报带给大卫'
+  summary: '约押派一个古示人去向王报告。亚希玛斯坚持也要跑，抄平原的路超过他，只报胜利，没有提押沙龙。古示人随后赶到，暗示押沙龙已经死了。'
+  reason: '撒下18:19–32；《洞悉圣经》“亚希玛斯”第2条、“古示人”和“押沙龙”：大卫在玛哈念等候。日期：在与大卫立约之后（公元前1070年之后），在迦得和拿单写完撒母耳记下之前，约公元前1040年（研究3）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

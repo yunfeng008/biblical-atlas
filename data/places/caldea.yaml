@@ -3,8 +3,13 @@ id: caldea
 name: Caldea
 names:
 - name: Caldea
+  zh:
+    name: 迦勒底
 - name: Tierra de los caldeos
   note: Con el tiempo el nombre abarcó toda Babilonia, cuando los caldeos extendieron su poder hacia el norte.
+  zh:
+    name: 迦勒底人之地
+    note: 随着时间推移，迦勒底人向北扩展势力，这个名字涵盖了整个巴比伦。
 type: region
 lat: 30.962222
 lon: 46.104444
@@ -33,8 +38,22 @@ links:
 - title: 'Perspicacia: «Caldea, caldeo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Caldea-caldeo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦勒底”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%8B%92%E5%BA%95/
 - title: Job 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/1/
   type: bible
+  zh:
+    title: 约伯记 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/1/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 迦勒底
+  summary: 迦勒底人的土地，在巴比伦平原南部，靠近底格里斯河和幼发拉底河的三角洲。它的主要城市是吾珥。几伙迦勒底人抢走了约伯的骆驼。
+  reason: 《洞悉圣经》“迦勒底”第1、2段；伯1:17。OpenBible：只取这个点。
+  coord_note: OpenBible 给这个地区的代表点；和吾珥的点一致，吾珥是它的主要城市。
+  checked_on: '2026-11-25'
+  status: pending

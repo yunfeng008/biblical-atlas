@@ -4,6 +4,9 @@ name: Rehobot
 names:
 - name: Rehobot
   note: Significa «lugares anchos».
+  zh:
+    name: '利河伯'
+    note: '意思是“宽阔之地”。'
 type: well
 lat: null
 lon: null
@@ -24,6 +27,9 @@ candidates:
   - it-rehobot
   - openbible-geo
   reason: 'Perspicacia «Rehobot», núm. 1: algunos eruditos lo identifican con este sitio, unos 35 km al suroeste de Beer-Seba.'
+  zh:
+    name: '鲁海贝（霍尔瓦特内盖夫利河伯）'
+    reason: '《洞悉圣经》“利河伯”第1条：一些学者将其认定为该地点，在别示巴西南约35公里处。'
 summary: Pozo que cavó Isaac después de Ésec y Sitná. Como ya nadie lo disputó, lo llamó Rehobot, porque Dios les había dado
   espacio.
 reason: Perspicacia «Rehobot», núm. 1; Gé 26:22. Unos lo identifican con Ruheibeh, sin seguridad.
@@ -35,8 +41,20 @@ links:
 - title: 'Perspicacia: «Rehobot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rehobot/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利荷博”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E8%8D%B7%E5%8D%9A/'
 - title: Génesis 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/26/
   type: bible
+  zh:
+    title: '创世记 26（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/26/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '利河伯'
+  summary: '以撒在埃色和西提拿之后挖的一口井。因为再没有人争这井，他就给它起名叫利河伯，因为上帝给了他们宽阔之地。'
+  reason: '《洞悉圣经》“利河伯”第1条；创26:22。有人将其认定为鲁海贝，但不确定。'
+  checked_on: '2026-11-27'
+  status: pending

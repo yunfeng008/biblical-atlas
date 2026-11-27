@@ -3,6 +3,8 @@ id: ahiya-profeta
 name: Ahíya
 names:
 - name: Ahíya
+  zh:
+    name: 亚希雅
 perspicacia: 1200000153#7
 disambiguation: Ahíya el silonita, profeta que vivía en Siló (núm. 7 de Perspicacia); no el sacerdote Ahíya hijo de Ahitub
   ni los demás Ahíya.
@@ -29,15 +31,27 @@ links:
 - title: 'Perspicacia: «Ahíya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ah%C3%ADya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E9%9B%85/
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: 列王纪上 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/11/
 - title: 1 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/14/
   type: bible
+  zh:
+    title: 列王纪上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/14/
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: 列王纪上 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/
 relations:
 - type: holds_office
   office: prophet
@@ -50,6 +64,8 @@ relations:
   reason: 1Re 11:29 lo llama el profeta Ahíya.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上11:29称他为先知亚希雅。
 - type: lived_in
   place: silo
   inferred: false
@@ -63,10 +79,22 @@ relations:
   reason: 1Re 11:29 lo llama el silonita; Perspicacia «Ahíya», núm. 7, dice que residía en Siló.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上11:29称他为示罗人；《洞悉圣经》“亚希雅”第7条说他住在示罗。
 history:
 - date: '2026-10-13'
   change: 'Se añade su escrito: 2Cr 9:29 cita la profecía de Ahíya entre los registros de Salomón, como recoge Perspicacia
     «Ahíya», núm. 7.'
   source: 2-cronicas-9
+  zh:
+    change: 加上他的著作：代下9:29在所罗门的记录中引用了亚希雅的预言，《洞悉圣经》“亚希雅”第7条也是这样记载的。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 示罗人亚希雅，住在示罗的先知（《洞悉圣经》第7条）；不是亚希突的儿子祭司亚希雅，也不是其他亚希雅。
+  name: 亚希雅
+  reason: 《洞悉圣经》“亚希雅”第7条；王上11:29-39和14:2-18；代下9:29。
+  summary: 示罗的先知。他把一件新外衣撕成十二片，给了耶罗波安十片，预示耶罗波安要统治十个支派；他年老眼瞎时，预告了耶罗波安家的败亡。他写下的预言是所罗门统治的记录之一。
+  checked_on: '2026-11-27'
+  status: pending

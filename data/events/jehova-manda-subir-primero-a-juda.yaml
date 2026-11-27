@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: poco después de la muerte de Josué)'
+  zh:
+    text: '约公元前1450年至约公元前1400年之间（叙事时间：约书亚死后不久）'
 narrative_order:
   series: jueces
   order: 1001
@@ -31,14 +33,28 @@ links:
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: '士师记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/'
 history:
 - date: '2026-09-29'
   change: 'El límite final pasa de 1117 a c. 1400 a.e.c.: Perspicacia «Adoni-bézeq» pone la campaña poco después de la muerte
     de Josué, y el suceso debe ir antes de los jueces, como Jue 19-21 («Jueces, Libro de»).'
   source: it-adoni-bezeq
+  zh:
+    change: '最后的界限从公元前1117年改到约公元前1400年：《洞悉圣经》“亚多尼比色”说，战役就在约书亚死后不久，这件事应该排在士师之前，像士19-21章一样（“士师记”）。'
 - date: '2026-09-29'
   change: 'Va después de la muerte de Josué (after: muerte-de-josue), como dice Jue 1:1; sin ese enlace la línea de tiempo
     podía empezarlo antes de que Josué muriera, dentro del mismo año.'
   source: jueces-1
+  zh:
+    change: '排在约书亚去世之后（after: 约书亚去世），正如士1:1所说；没有这个联系，时间线可能在同一年、约书亚去世之前就开始这件事。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '耶和华吩咐犹大先上去攻打迦南人'
+  summary: '约书亚死后，以色列人问耶和华，哪个支派先上去攻打迦南人。耶和华选了犹大；犹大请西缅在自己的地业里一起作战，并应许以后也帮助西缅。'
+  reason: '士1:1-3。《洞悉圣经》“亚多尼比色”说，接下来的战役就在约书亚死后不久，约公元前1450年（研究3）。最后的界限是一代人的时间，约公元前1400年，与这卷书最后几章相同（“士师记”）。'
+  checked_on: '2026-11-25'
+  status: pending

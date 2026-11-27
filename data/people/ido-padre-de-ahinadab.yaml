@@ -3,6 +3,8 @@ id: ido-padre-de-ahinadab
 name: Idó
 names:
 - name: Idó
+  zh:
+    name: 易多
 perspicacia: 1200002135#2
 disambiguation: Idó, padre de Ahinadab; no el hombre de visiones cuyos escritos consultó Crónicas, ni el abuelo del profeta
   Zacarías, ni los demás Idó de Perspicacia.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Idó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Id%C3%B3/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊多”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%A4%9A/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -24,3 +29,11 @@ distinct_from:
 - ido-hombre-de-visiones
 - ido-de-casifia
 - ido-sacerdote-de-zorobabel
+
+zh:
+  disambiguation: 亚希拿达的父亲易多；不是历代志编者查阅其著作的先见，也不是先知撒迦利亚的祖父，也不是《洞悉圣经》的其他易多。
+  name: 易多
+  reason: 《洞悉圣经》“易多”第2条；王上4:14。
+  summary: 亚希拿达的父亲；亚希拿达是所罗门在玛哈念的官员。
+  checked_on: '2026-11-27'
+  status: pending

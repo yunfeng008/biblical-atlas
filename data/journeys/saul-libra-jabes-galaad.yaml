@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1116 a.e.c. (tiempo narrativo: un mes después de que Saúl fuera elegido rey)'
+  zh:
+    text: '公元前1117年到1116年之间（叙事时间：扫罗被选为王一个月后）'
 companions: []
 summary: Al saber que Nahás el ammonita amenaza Jabés, Saúl convoca a Israel desde Guibeá, cuenta a sus tropas en Bézec, derrota
   de madrugada a los ammonitas y va a Guilgal, donde el pueblo confirma su reinado.
@@ -41,6 +43,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1116 a.e.c. (tiempo narrativo: un mes después de que Saúl fuera elegido rey)'
+    zh:
+      text: '公元前1117年到1116年之间（叙事时间：扫罗被选为王一个月后）'
   note: Salida. Vuelve del campo con el ganado cuando llegan los mensajeros de Jabés.
   reason: '1Sa 11:4-7: la noticia llega a Guibeá de Saúl y él convoca a Israel. Suceso ancla: saul-reune-a-israel-contra-nahas
     (un mes después de la elección, según Perspicacia «Saúl»; unción en 1117).'
@@ -50,6 +54,9 @@ stops:
   - it-guibeah
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发。他从田里赶着牛回来，雅比的使者正好到了。'
+    reason: '撒上11:4-7：消息传到扫罗的基比亚，他召集以色列人。锚定事件：“扫罗集合以色列人对抗拿哈施”（按《洞悉圣经》“扫罗”条，被选一个月后；受膏在1117年）。'
 - order: 2
   place: bezec-cerca-de-siquem
   reference: 1Sa 11:8
@@ -61,6 +68,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1116 a.e.c. (tiempo narrativo: un mes después de que Saúl fuera elegido rey)'
+    zh:
+      text: '公元前1117年到1116年之间（叙事时间：扫罗被选为王一个月后）'
   note: Cuenta 300.000 hombres de Israel y 30.000 de Judá.
   reason: '1Sa 11:8 dice que pasa revista al ejército en Bézec. Suceso ancla: saul-pasa-revista-al-ejercito-en-bezec (un mes
     después de la elección, según Perspicacia «Saúl»; unción en 1117).'
@@ -70,6 +79,9 @@ stops:
   - it-saul
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他数点以色列人三十万，犹大人三万。'
+    reason: '撒上11:8说他在比色检阅军队。锚定事件：“扫罗在比色检阅军队”（按《洞悉圣经》“扫罗”条，被选一个月后；受膏在1117年）。'
 - order: 3
   place: jabes-galaad
   reference: 1Sa 11:9-11
@@ -81,6 +93,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1116 a.e.c. (tiempo narrativo: un mes después de que Saúl fuera elegido rey)'
+    zh:
+      text: '公元前1117年到1116年之间（叙事时间：扫罗被选为王一个月后）'
   note: En tres grupos, cae de madrugada sobre el campamento de Nahás.
   reason: '1Sa 11:11 cuenta el ataque al campamento ammonita que sitiaba Jabés. Suceso ancla: saul-derrota-a-los-ammonitas-en-jabes-galaad
     (un mes después de la elección, según Perspicacia «Saúl»; unción en 1117).'
@@ -91,6 +105,9 @@ stops:
   - it-saul
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他分三队，黎明时攻打拿哈施的营地。'
+    reason: '撒上11:11记述攻打围困雅比的亚扪营地。锚定事件：“扫罗在基列·雅比击败亚扪人”（按《洞悉圣经》“扫罗”条，被选一个月后；受膏在1117年）。'
 - order: 4
   place: guilgal
   reference: 1Sa 11:14, 15
@@ -102,6 +119,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1116 a.e.c. (tiempo narrativo: un mes después de que Saúl fuera elegido rey)'
+    zh:
+      text: '公元前1117年到1116年之间（叙事时间：扫罗被选为王一个月后）'
   note: Llegada. Samuel propone ir allí, y el pueblo confirma a Saúl como rey.
   reason: '1Sa 11:14, 15: el pueblo va a Guilgal y hace rey a Saúl ante Jehová. Samuel está allí; el texto no dice que fuera a Jabés. Suceso ancla: saul-confirmado-rey-en-guilgal (un mes tras la elección, según Perspicacia «Saúl»).'
   sources:
@@ -110,3 +129,12 @@ stops:
   - it-saul
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达。撒母耳提议去那里，百姓确认扫罗为王。'
+    reason: '撒上11:14、15：百姓去吉甲，在耶和华面前立扫罗为王。撒母耳在那里；经文没有说他去了雅比。锚定事件：“扫罗在吉甲被确认为王”（按《洞悉圣经》“扫罗”条，被选一个月后）。'
+zh:
+  name: '扫罗解救基列·雅比'
+  summary: '听说亚扪人拿哈施威胁雅比，扫罗从基比亚召集以色列人，在比色数点军队，黎明时击败亚扪人，又去吉甲，百姓在那里确认他为王。'
+  reason: '撒上11章按次序给出各站。《洞悉圣经》“扫罗”条“他早期的胜利”一节说，拿哈施的进攻在被选一个月后；研究3把受膏定在1117年。'
+  checked_on: '2026-11-27'
+  status: pending

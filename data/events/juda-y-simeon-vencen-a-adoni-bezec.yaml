@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: poco después de la muerte de Josué)'
+  zh:
+    text: '约公元前1450年至约公元前1400年之间（叙事时间：约书亚去世后不久）'
 narrative_order:
   series: jueces
   order: 1004
@@ -35,13 +37,28 @@ links:
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: '士师记 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/'
 - title: 'Perspicacia: «Adoni-bézeq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adoni-b%C3%A9zeq/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚多尼比色”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A4%9A%E5%B0%BC%E6%AF%94%E8%89%B2/'
 history:
 - date: '2026-09-29'
   change: 'El límite final pasa de 1117 a c. 1400 a.e.c.: Perspicacia «Adoni-bézeq» pone la campaña poco después de la muerte
     de Josué, y el suceso debe ir antes de los jueces, como Jue 19-21 («Jueces, Libro de»).'
   source: it-adoni-bezeq
+  zh:
+    change: '最后的界限从公元前1117年改为约公元前1400年：《洞悉圣经》“亚多尼比色”把这次战役放在约书亚去世后不久，这件事应该排在士师之前，像士19-21章一样（《洞悉圣经》“士师记”）。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '犹大和西缅在比色打败亚多尼比色'
+  summary: '犹大和西缅在比色打败了10000名迦南人和比利洗人。他们抓住亚多尼比色，砍掉他的大拇指和大脚趾，正如他对70个王所做的那样。他们把他带到耶路撒冷，他死在那里。'
+  reason: '《洞悉圣经》“亚多尼比色”和“比色”第1条；士1:4-7。发生在约书亚去世后不久，约公元前1450年（研究3）。最后的界限，即一代人的时间，约公元前1400年，与这本书最后几章的界限相同。'
+  checked_on: '2026-11-25'
+  status: pending

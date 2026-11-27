@@ -3,12 +3,20 @@ id: valle-de-sorec
 name: Valle de Sorec
 names:
 - name: Valle de Sorec
+  zh:
+    name: '梭烈谷'
 - name: Soreq
   note: Grafía del título de Perspicacia, que lo llama valle torrencial; la nota de Jue 16:4 da «wadi» como otra lectura.
+  zh:
+    name: '梭烈'
+    note: '《洞悉圣经》标题的写法，称它为干河谷；士16:4的注释给出“干河谷”作为另一种读法。'
 - name: Wadi es-Sarar (Nahal Soreq)
   modern: true
   note: Cauce con el que Perspicacia identifica el valle; a su lado, frente a Bet-semes, Khirbet Suriq parece conservar el
     nombre.
+  zh:
+    name: '萨拉尔干河谷（纳哈尔梭烈）'
+    note: '《洞悉圣经》认定这片山谷的河道；在它旁边，伯示麦对面，苏里克废墟似乎保留了这个名字。'
 type: valley
 lat: 31.755833
 lon: 35.05
@@ -27,5 +35,15 @@ links:
 - title: 'Perspicacia: «Soreq, Valle torrencial de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Soreq-Valle-torrencial-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“梭烈溪谷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A2%AD%E7%83%88%E6%BA%AA%E8%B0%B7/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '梭烈谷'
+  summary: '横贯示非拉通往地中海的山谷，是葡萄产地。大利拉住在那里，她出卖了参孙。它的名字也许保留在苏里克废墟，在耶路撒冷以西约25公里、伯示麦对面。'
+  reason: '《洞悉圣经》“梭烈溪谷”；士16:4。OpenBible：只取这个点。'
+  coord_note: 'OpenBible 给纳哈尔梭烈（萨拉尔干河谷）的代表点，《洞悉圣经》把它认定为这片山谷。'
+  checked_on: '2026-11-25'
+  status: pending

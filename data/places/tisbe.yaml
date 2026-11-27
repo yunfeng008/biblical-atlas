@@ -4,6 +4,9 @@ name: Tisbe
 names:
 - name: Tisbe
   note: La Biblia solo lo nombra por su gentilicio, tisbita, que las seis veces se dice de Elías (Perspicacia «Tisbita»).
+  zh:
+    name: '提斯比'
+    note: '圣经只用它的族名提斯比人称呼它，六次都是说以利亚（《洞悉圣经》“提斯比人”）。'
 type: city
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: el punto representativo de Galaad en OpenBible (ficha galaad). El radio de 30 km es nuestro.'
   checked_on: '2026-09-30'
+  zh:
+    name: '基列地，在约旦河东'
+    reason: '《洞悉圣经》“提斯比人”看来把它当作约旦河东基列的一个村庄；“以利亚”第1条第1段把它归于某些学者。'
+    note: '中心：OpenBible 给基列的代表点（基列条目）。30公里半径是我们定的。'
 summary: Pueblo del que era, según parece, el profeta Elías, al que la Biblia llama el tisbita. Se cree que estaba en Galaad,
   al este del Jordán; su sitio no se conoce.
 reason: Perspicacia «Tisbita» y «Elías», núm. 1, párr. 1; 1Re 17:1. La primera identificación de OpenBible no tiene punto;
@@ -40,8 +47,20 @@ links:
 - title: 'Perspicacia: «Tisbita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tisbita/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提斯比人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E6%96%AF%E6%AF%94%E4%BA%BA/'
 - title: 'Perspicacia: «Elías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/El%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '提斯比'
+  summary: '先知以利亚的家乡，看来是这样，圣经称他为提斯比人。人们认为它在约旦河东的基列；位置不明。'
+  reason: '《洞悉圣经》“提斯比人”和“以利亚”第1条第1段；王上17:1。OpenBible 的第一个认定没有点；其他的，像里斯提卜，jw.org没有提到。我们只给一个区域。'
+  checked_on: '2026-11-25'
+  status: pending

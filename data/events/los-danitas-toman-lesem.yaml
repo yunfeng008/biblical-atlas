@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: tras la conquista general y antes de la muerte de Josué)'
+  zh:
+    text: '公元前1467年至约公元前1450年之间（叙事时间：全面征服之后、约书亚去世之前）'
 places:
 - dan
 - bet-rehob
@@ -34,8 +36,18 @@ links:
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: '约书亚记 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/'
 narrative_order:
   series: josue
   order: 19047
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '但人攻取利善，改名但'
+  summary: '他们的领土不够大，但支派的一部分人向北上去，征服了利善，又叫拉亿，住在那里，按先祖但的名字给它起名。'
+  reason: '《洞悉圣经》“士师记”，“本书的次序”一节，认为他们在约书亚去世之前，约公元前1450年（研究3），攻取拉亿是合理的；那是在示罗抽签之后。书19:47。'
+  checked_on: '2026-11-25'
+  status: pending

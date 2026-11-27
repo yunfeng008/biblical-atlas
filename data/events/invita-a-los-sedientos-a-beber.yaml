@@ -12,6 +12,8 @@ date:
   detail:
     month: tisri
     day: 21
+  zh:
+    text: '公元32年提斯利月21日'
 narrative_order:
   series: a7
   order: 64
@@ -35,5 +37,15 @@ links:
 - title: Juan 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/7/
   type: bible
+  zh:
+    title: '约翰福音 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/7/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '节期的最后一天，邀请口渴的人来喝水'
+  summary: '在节期最后的大日子，耶稣呼吁口渴的人到他这里来喝水，并讲到跟从他的人要领受的圣灵。众人对他是不是基督起了分歧。'
+  reason: '约7:37和7:2的学习注释给出32年提斯利月21日。耶稣在圣殿里教导（约7:28），《耶稣》第68章说最后那天他也在那里。次序64，按 id 排在 fiesta-de-los-tabernaculos-32 之后。'
+  checked_on: '2026-11-25'
+  status: pending

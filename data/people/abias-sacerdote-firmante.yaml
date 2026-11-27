@@ -3,6 +3,8 @@ id: abias-sacerdote-firmante
 name: Abías
 names:
 - name: Abías
+  zh:
+    name: 亚比雅
 perspicacia: 1200000041#9
 summary: Sacerdote, o antepasado de uno, que participó en sellar la promesa de 455 a.e.c. Si fuera el Abías que volvió con
   Zorobabel, habría pasado de los cien años.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Abías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 10:8 cierra la lista: «esos son los sacerdotes».'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼10:8结束名单时说：“这些都是祭司。”
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -35,3 +42,11 @@ distinct_from:
 - abias-hijo-de-samuel
 - abias-sacerdote-de-zorobabel
 disambiguation: Abías, sacerdote que, él o un antepasado, selló la promesa de Ne 10 (Perspicacia «Abías», núm. 9).
+
+zh:
+  disambiguation: 亚比雅，祭司，他本人或某位先祖签署了尼10的承诺（《洞悉圣经》“亚比雅”第9条）。
+  name: 亚比雅
+  reason: 《洞悉圣经》“亚比雅”第9条；尼10:7。
+  summary: 祭司，或某位祭司的先祖，参与签署了公元前455年的承诺。如果他就是随所罗巴伯回来的亚比雅，年龄会超过一百岁。
+  checked_on: '2026-11-27'
+  status: pending

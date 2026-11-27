@@ -11,6 +11,8 @@ date:
   chronology: tnm
   text: 'entre 609 y 608 a.e.c. (tiempo narrativo: en el sitio, antes de que Jeremías esté preso en el Patio de la Guardia
     en el año décimo de Sedequías)'
+  zh:
+    text: '公元前609–608年之间（叙事时间：在围城期间，西底家第十年耶利米被囚在护卫院之前）'
 narrative_order:
   series: jeremias
   order: 737003
@@ -42,13 +44,28 @@ links:
 - title: Jeremías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/37/
   type: bible
+  zh:
+    title: '耶利米书 37（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/37/'
 - title: 'Perspicacia: «Sedequías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sedequ%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西底家”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%BA%95%E5%AE%B6/'
 history:
 - date: '2026-10-13'
   change: 'El orden del relato pasa de 37003 a 737003: la serie sigue las fechas de los sucesos, porque el libro va por temas
     y no en el orden en que pasaron.'
   source: it-jeremias-libro
+  zh:
+    change: '叙事顺序从37003改为737003：系列按事件日期排序，因为这卷书是按主题编排的，不是按发生顺序。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '西底家请耶利米为百姓祷告'
+  summary: '迦勒底人已经撤退，西底家派犹甲和祭司西番雅去请耶利米祷告。回答是：埃及军队要回国，迦勒底人会回来烧毁这城。'
+  reason: '耶37:3-10；《洞悉圣经》“西底家”第4条，“反抗尼布甲尼撒”一节第4段。在围城开始（609年，研究3）和买哈拿蔑的田（608年）之间，那时耶利米已经囚在护卫院。按日期排序。'
+  checked_on: '2026-11-25'
+  status: pending

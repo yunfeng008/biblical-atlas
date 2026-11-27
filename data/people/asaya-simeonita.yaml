@@ -3,6 +3,8 @@ id: asaya-simeonita
 name: Asaya
 names:
 - name: Asaya
+  zh:
+    name: 亚帅雅
 perspicacia: 1200000399#2
 disambiguation: Asaya simeonita (núm. 2 de Perspicacia); no el siervo del rey Josías que fue a consultar a Huldá.
 summary: Jefe de Simeón en días de Ezequías. Con otros jefes ocupó el valle fértil cerca de Guedor, donde vivían camitas y
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Asaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92%E9%9B%85/
 relations:
 - type: lived_in
   place: guedor-de-simeon
@@ -24,9 +29,19 @@ relations:
   reason: '1Cr 4:41: los jefes de la lista se establecieron en los pastos de Guedor.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:41：名单上的首领们定居在基多的牧场上。
 distinct_from:
 - asaya-siervo-del-rey
 - asaya-hijo-de-haguias
 - asaya-silonita
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 西缅人亚帅雅（《洞悉圣经》第2条）；不是去求问户勒大的约西亚王的仆人。
+  name: 亚帅雅
+  reason: 《洞悉圣经》“亚帅雅”；代上4:34-41。
+  summary: 希西家时代西缅的首领。他和其他首领占领了基多附近肥沃的山谷，那里住着含族人和米乌尼人。
+  checked_on: '2026-11-27'
+  status: pending

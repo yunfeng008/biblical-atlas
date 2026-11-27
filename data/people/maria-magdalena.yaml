@@ -4,6 +4,9 @@ name: María Magdalena
 names:
 - name: María Magdalena
   note: Probablemente por Magdala, a orillas del mar de Galilea.
+  zh:
+    name: '抹大拉的马利亚'
+    note: '可能是因为抹大拉——加利利海边的一个地方。'
 disambiguation: La discípula de Galilea; no es María de Betania ni la madre de Jesús.
 distinct_from:
 - maria-de-betania
@@ -27,6 +30,8 @@ relations:
   reason: Lu 8:1-3 la cuenta entre las mujeres que iban con Jesús y le servían con sus bienes.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路8:1–3把她算在跟随耶稣、用自己的财物服侍他的妇女当中。'
 summary: Discípula de la que Jesús había expulsado siete demonios. Lo atendió con sus bienes, estuvo junto al madero
   y, el 16 de nisán, lo vio resucitado junto a la tumba.
 reason: Perspicacia «María», apartado 3 (párr. 24-27); Lu 8:2, 3; Jn 19:25 y 20:11-18.
@@ -45,9 +50,15 @@ links:
 - title: 'Perspicacia: «María»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mar%C3%ADa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“马利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%A9%AC%E5%88%A9%E4%BA%9A/'
 - title: Juan 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/20/
   type: bible
+  zh:
+    title: '约翰福音 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/20/'
 search: María Magdalena
 perspicacia: 1200002918#3
 history:
@@ -55,5 +66,17 @@ history:
   change: 'La frase decía lo contrario de lo que no afirmamos: Perspicacia y la nota de Mt 27:56 no saben si Magdala era su
     pueblo natal o su residencia.'
   source: mateo-27
+  zh:
+    change: '原句和我们不肯定的说法正好相反：《洞悉圣经》和太27:56的注释不知道抹大拉是她的家乡还是她的住处。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '抹大拉的马利亚'
+  search: '抹大拉的马利亚'
+  disambiguation: '加利利的女门徒；不是伯大尼的马利亚，也不是耶稣的母亲。'
+  summary: '耶稣曾从她身上赶出七个邪灵的女门徒。她用自己的财物供给耶稣，站在刑柱旁，尼散月16日在坟墓旁看见了复活的耶稣。'
+  reason: '《洞悉圣经》“马利亚”第3部分（第24–27段）；路8:2、3；约19:25和20:11–18。'
+  not_claimed:
+  - '抹大拉是她的家乡，还是她只是住在那里：《洞悉圣经》说不能肯定。'
+  checked_on: '2026-11-25'
+  status: pending

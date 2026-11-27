@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1553 y 1514 a.e.c. (tiempo narrativo: en Madián, antes de que Moisés vuelva a Egipto con sus hijos)'
+  zh:
+    text: '公元前1553至1514年（叙事时间：在米甸，摩西带着儿子们回埃及之前）'
 narrative_order:
   series: exodo
   order: 2022
@@ -35,5 +37,15 @@ links:
 - title: Éxodo 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/2/
   type: bible
+  zh:
+    title: '出埃及记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/2/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '革舜出生，摩西的儿子'
+  summary: '西坡拉在米甸给摩西生了一个儿子。摩西给他起名叫革舜，因为自己在那地是寄居的。'
+  reason: '《洞悉圣经》“革舜”第2条：摩西和西坡拉的第一个儿子生在米甸。摩西于公元前1553年到达那里，约公元前1514年看见荆棘丛（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

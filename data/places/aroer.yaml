@@ -3,9 +3,14 @@ id: aroer
 name: Aroer
 names:
 - name: Aroer
+  zh:
+    name: '亚罗珥'
 - name: Khirbet ʽAraʽir
   modern: true
   note: Ruinas donde Perspicacia cree que estaba la ciudad, unos 6 km al sureste de Dibón, junto al Arnón.
+  zh:
+    name: '基尔贝特阿拉伊尔'
+    note: '《洞悉圣经》认为该城所在的废墟，在底本东南约6公里，亚嫩河旁。'
 type: city
 lat: 31.4708
 lon: 35.819389
@@ -32,8 +37,20 @@ links:
 - title: 'Perspicacia: «Aroer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aroer/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚罗珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%BD%97%E7%8F%A5/'
 - title: Números 32 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/32/
   type: bible
+  zh:
+    title: '民数记 32（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/32/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '亚罗珥'
+  summary: '亚嫩峡谷北缘的城，亚摩利王国最南端的城。迦得重建，后归流便；是约旦河东以色列的南界。'
+  reason: '《洞悉圣经》“亚罗珥”第1条：基尔贝特阿拉伊尔，在底本东南约6公里；民32:34。OpenBible：仅取该点。'
+  checked_on: '2026-11-25'
+  status: pending

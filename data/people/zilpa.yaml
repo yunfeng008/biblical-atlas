@@ -3,6 +3,8 @@ id: zilpa
 name: Zilpá
 names:
 - name: Zilpá
+  zh:
+    name: 悉帕
 perspicacia: '1200004734'
 summary: Sierva de Labán que este dio a su hija Lea en su boda con Jacob, en 1774 a.e.c. Lea se la entregó a Jacob como esposa
   secundaria, y de ella nacieron Gad y Aser.
@@ -18,15 +20,27 @@ links:
 - title: 'Perspicacia: «Zilpá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zilp%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“悉帕”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%82%89%E5%B8%95/
 - title: Génesis 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/29/
   type: bible
+  zh:
+    title: 创世记 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/29/
 - title: Génesis 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/35/
   type: bible
+  zh:
+    title: 创世记 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/35/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: lived_in
   place: haran
@@ -37,6 +51,8 @@ relations:
   reason: 'Gé 29:24: era sierva de Labán, que vivía en Harán (Gé 29:4, 5).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创29:24：她是拉班的使女，拉班住在哈兰（创29:4、5）。
 - type: tie
   person: lea
   word: mistress
@@ -48,5 +64,14 @@ relations:
   reason: 'Gé 35:26: Zilpá era la sierva de Lea.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创35:26：悉帕是利亚的使女。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 悉帕
+  reason: 《洞悉圣经》“悉帕”第2段；创29:24和30:9-13。
+  summary: 拉班的使女，利亚嫁给雅各时（公元前1774年），拉班把她给了女儿利亚。利亚把她给雅各作妾，她生了迦得和亚设。
+  checked_on: '2026-11-27'
+  status: pending

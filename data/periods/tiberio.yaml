@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 14-37 e.c.
+  zh:
+    text: '公元14–37年'
 person: tiberio
 places:
 - roma
@@ -23,3 +25,10 @@ sources:
 search: Tiberio César
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '提比略，罗马皇帝'
+  summary: '他在施浸者约翰和耶稣传道期间执政。他在位的第15年定出约翰开始传道的年份（路3:1）。'
+  reason: '《洞悉圣经》“提比略”：元老院在公元14年任命他，9月15日，他在37年3月去世。“凯撒”条的附框给出公元14–37年。'
+  search: '提比略·凯撒'
+  checked_on: '2026-11-25'
+  status: pending

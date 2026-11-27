@@ -3,8 +3,13 @@ id: bigvai-cabeza-del-pueblo
 name: Bigvái
 names:
 - name: Bigvái
+  zh:
+    name: 比革瓦伊
 - name: Bigvai
   note: Grafía del título de Perspicacia.
+  zh:
+    name: 比革瓦伊
+    note: 《洞悉圣经》标题的拼写。
 perspicacia: 1200000731#3
 summary: Alguien llamado así, o un representante de la familia de Bigvái que volvió con Zorobabel, que selló la promesa de
   455 a.e.c.
@@ -16,9 +21,20 @@ links:
 - title: 'Perspicacia: «Bigvai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bigvai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比革瓦伊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E9%9D%A9%E7%93%A6%E4%BC%8A/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - bigvai-cabeza-de-familia
 - bigvai-repatriado
 disambiguation: Bigvái, Bigvái, o representante de su familia, en Ne 10:16 (Perspicacia «Bigvai», núm. 3).
+
+zh:
+  disambiguation: 尼10:16的比革瓦伊，或他家族的代表（《洞悉圣经》“比革瓦伊”第3条）。
+  name: 比革瓦伊
+  reason: 《洞悉圣经》“比革瓦伊”第3条；尼10:16。
+  summary: 一个叫这名字的人，或和所罗巴伯一起归回的比革瓦伊家族的代表，签了公元前455年的约。
+  checked_on: '2026-11-27'
+  status: pending

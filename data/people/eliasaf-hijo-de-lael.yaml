@@ -3,6 +3,8 @@ id: eliasaf-hijo-de-lael
 name: Eliasaf
 names:
 - name: Eliasaf
+  zh:
+    name: 以利撒反
 perspicacia: 1200001297#2
 date:
   from: -1511
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1512 a.e.c.
+  zh:
+    text: 公元前1512年
 disambiguation: Eliasaf hijo de Lael, levita guersonita; no Eliasaf hijo de Deuel, el principal de la tribu de Gad.
 summary: Levita, hijo de Lael, que en el desierto encabezaba la casa paterna de los guersonitas. Su gente cuidaba y cargaba
   las telas y cubiertas del tabernáculo y las cortinas del patio y de las entradas.
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Eliasaf»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliasaf/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利雅萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E9%9B%85%E8%90%A8/
 - title: Números 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/3/
   type: bible
+  zh:
+    title: 民数记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/3/
 relations:
 - type: kin
   person: lael
@@ -41,6 +51,8 @@ relations:
   reason: Nú 3:24 lo llama hijo de Lael.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民3:24说他是拉伊勒的儿子。
 - type: kin
   person: guerson
   word: ancestor
@@ -53,6 +65,8 @@ relations:
     (Nú 3:21, 24).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以利撒反”第2条：他率领革顺人的父家，革顺人是革顺的后代（民3:21、24）。
 - type: lived_in
   place: desierto-de-sinai
   inferred: false
@@ -63,7 +77,17 @@ relations:
     de Sinaí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民3:14、23、24：在西奈旷野登记利未人时，他的父家在会幕西边扎营。
 checked_on: '2026-09-29'
 status: verified
 distinct_from:
 - eliasaf-hijo-de-deuel
+
+zh:
+  disambiguation: 拉伊勒的儿子以利撒反，革顺人的利未人；不是丢珥的儿子、迦得首领以利撒反。
+  name: 以利撒反
+  reason: 《洞悉圣经》“以利撒反”第2条；民3:24-26。他的日期就是登记利未人的时间，在出埃及后一年（公元前1512年，《洞悉圣经》“民数记”）。
+  summary: 利未人，拉伊勒的儿子，在旷野率领革顺人的父家。他的人负责看管和搬运会幕的布料、罩棚，以及院子和入口的帘子。
+  checked_on: '2026-11-27'
+  status: pending

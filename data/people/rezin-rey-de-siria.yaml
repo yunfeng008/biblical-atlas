@@ -3,6 +3,8 @@ id: rezin-rey-de-siria
 name: Rezín
 names:
 - name: Rezín
+  zh:
+    name: '利汛'
 perspicacia: 1200003721#1
 disambiguation: Rey de Siria en tiempos de Jotán y Acaz; no el antepasado de una familia de netineos que volvió de Babilonia.
 date:
@@ -13,6 +15,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 777 y c. 758 a.e.c. (tiempo narrativo: reinaba en días de Jotán y de Acaz)'
+  zh:
+    text: '公元前777年至约公元前758年（叙事时间：在约坦和亚哈斯的日子统治）'
 summary: Rey de Siria que gobernaba desde Damasco. Aliado de Pécah de Israel, hostigó a Judá y sitió Jerusalén para poner
   en el trono al hijo de Tabeel, sin lograrlo. Tiglat-Piléser III tomó Damasco y lo mató.
 reason: Perspicacia «Rezín», núm. 1; Is 7:1-9 y 8:6; 2Re 15:37 y 16:5-9. Los años van del reinado de Jotán (desde 777) a la
@@ -29,18 +33,33 @@ links:
 - title: 'Perspicacia: «Rezín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rez%C3%ADn/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利汛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E8%BF%85/'
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: '列王纪下 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/列王纪下/15/'
 - title: 2 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/16/
   type: bible
+  zh:
+    title: '列王纪下 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/列王纪下/16/'
 - title: Isaías 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/7/
   type: bible
+  zh:
+    title: '以赛亚书 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/以赛亚书/7/'
 - title: Isaías 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/9/
   type: bible
+  zh:
+    title: '以赛亚书 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/以赛亚书/9/'
 relations:
 - type: holds_office
   place: siria
@@ -54,6 +73,8 @@ relations:
   reason: Is 7:1 lo llama «el rey Rezín de Siria».
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '赛7:1称他为“叙利亚王利汛”。'
 - type: tie
   person: pecah
   word: ally
@@ -67,6 +88,8 @@ relations:
   reason: 'Is 7:1, 2, 5: Siria se unió a Efraín, y Rezín subió con Pécah contra Jerusalén.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '赛7:1、2、5：叙利亚与以法莲联合，利汛与比加一同上来攻击耶路撒冷。'
 - type: lived_in
   place: damasco
   inferred: true
@@ -78,6 +101,8 @@ relations:
   reason: Is 7:8 lo pone a la cabeza de Damasco, capital de Siria; Perspicacia «Rezín» dice que reinó allí.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '赛7:8把他置于叙利亚首都大马士革之首；《洞悉圣经》“利汛”说他曾在那里统治。'
 - type: died_in
   place: damasco
   inferred: true
@@ -88,7 +113,16 @@ relations:
   reason: '2Re 16:9: el rey de Asiria tomó Damasco y dio muerte a Rezín. Perspicacia «Rezín» lo cuenta igual.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王下16:9：亚述王攻取大马士革，杀死利汛。《洞悉圣经》“利汛”的记载相同。'
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - rezin-netineo
+zh:
+  name: '利汛'
+  disambiguation: '约坦和亚哈斯时期的叙利亚王；不是从巴比伦归来的一个尼提宁家族的祖先。'
+  summary: '在大马士革统治的叙利亚王。他与以色列的比加结盟，侵扰犹大，围困耶路撒冷，想把塔比勒的儿子扶上王位，却没有成功。提革拉毗列色三世攻取大马士革，将他杀死。'
+  reason: '《洞悉圣经》“利汛”第1项；赛7:1-9和8:6；王下15:37和16:5-9。年份从约坦统治时期（自公元前777年）到比加死亡，约公元前758年（A6-B）。'
+  checked_on: '2026-11-27'
+  status: pending

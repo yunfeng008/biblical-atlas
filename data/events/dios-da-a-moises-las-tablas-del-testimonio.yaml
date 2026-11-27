@@ -35,8 +35,21 @@ links:
 - title: Éxodo 31 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/31/
   type: bible
+  zh:
+    title: '出埃及记 31（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/31/'
 - title: 'Perspicacia: «Moisés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mois%C3%A9s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“摩西”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E8%A5%BF/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '上帝把两块法版交给摩西'
+  summary: '上帝在西奈对摩西说完话，就把两块石版交给他，是上帝亲手写的，上面有约的基本律法。'
+  reason: '《洞悉圣经》“摩西”中“一位合适的中间人”一节：这是他在山上两个四十天逗留中的第一次，在公元前1513年第三个月立约之后（研究3；“摩西”第20段）。'
+  checked_on: '2026-11-25'
+  status: pending

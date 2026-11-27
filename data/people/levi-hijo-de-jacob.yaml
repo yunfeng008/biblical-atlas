@@ -3,6 +3,8 @@ id: levi-hijo-de-jacob
 name: Leví
 names:
 - name: Leví
+  zh:
+    name: 利未
 disambiguation: Leví hijo de Jacob, padre de la tribu sacerdotal; no Leví el recaudador, que es el apóstol Mateo.
 distinct_from:
 - mateo
@@ -28,9 +30,15 @@ links:
 - title: 'Perspicacia: «Leví»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lev%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“利未”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%9C%AA/
 - title: Génesis 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/29/
   type: bible
+  zh:
+    title: 创世记 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/29/
 relations:
 - type: kin
   person: jacob
@@ -47,6 +55,8 @@ relations:
   reason: 'Perspicacia «Leví», párr. 2: tercer hijo de Jacob con Lea (Gé 29:34).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“利未”第2段：雅各和利亚的第三个儿子（创29:34）。
 - type: kin
   person: lea
   word: mother
@@ -59,6 +69,8 @@ relations:
   reason: 'Perspicacia «Leví», párr. 2: tercer hijo de Jacob con Lea (Gé 29:34).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“利未”第2段：雅各和利亚的第三个儿子（创29:34）。
 - type: born_in
   place: haran
   inferred: true
@@ -69,6 +81,8 @@ relations:
   reason: 'Perspicacia «Leví», párr. 2: nació en Padán-aram, donde Jacob vivía junto a Harán (Gé 29:34; 35:26).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“利未”第2段：他生在巴旦·亚兰，雅各住在哈兰旁边（创29:34；35:26）。
 - type: died_in
   place: egipto
   inferred: false
@@ -79,6 +93,8 @@ relations:
   reason: 'Perspicacia «Leví», párr. 3: fue a Egipto con Jacob y murió allí a los 137 años (Éx 6:16).'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“利未”第3段：他跟着雅各去埃及，在那里去世，享年137岁（出6:16）。
 - type: kin
   person: dina
   word: sister
@@ -88,6 +104,8 @@ relations:
   reason: 'Gé 34:25: Simeón y Leví eran hermanos de Dina.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创34:25：西缅和利未是底拿的兄弟。
 - type: lived_in
   place: egipto
   inferred: false
@@ -96,6 +114,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: entra en Egipto con la casa de Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他和雅各一家一起进埃及。
 - type: lived_in
   place: gosen
   inferred: false
@@ -106,6 +126,8 @@ relations:
     con su padre.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创47:4-6、11：法老让约瑟的兄弟住在歌珊（兰塞地），约瑟把他们和父亲安置在那里。
 - type: kin
   person: abrahan
   word: great_grandfather
@@ -116,13 +138,27 @@ relations:
     y Jacob.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 来7:9、10：利未还没有出生，是他先祖亚伯拉罕的后代；第9节的注释按以撒和雅各称他为曾孙。
 perspicacia: 1200002727#1
 history:
 - date: '2026-09-29'
   change: 'Grafía: Gé 46:11 en la TNM escribe Cohat; Qohat es la grafía de Perspicacia.'
   source: genesis-46
+  zh:
+    change: 拼法：新世界译本创46:11写作哥辖；《洞悉圣经》用的是另一种拼法。
 - date: '2026-09-29'
   change: La razón de dónde nació cita Gé 29:34, donde nace, en lugar de Gé 29:4 y 31:41, que no lo nombran.
   source: genesis-29
+  zh:
+    change: 出生地的理由引用创29:34（他在那里出生），不用创29:4和31:41，那两处没有提到他。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 利未
+  disambiguation: 雅各的儿子利未，祭司支派的父亲；不是税吏利未，也就是使徒马太。
+  summary: 雅各和利亚的第三个儿子，生在巴旦·亚兰。革舜、哥辖和米拉利的父亲，利未人从他们而来。他跟着雅各去埃及，在那里去世，享年一百三十七岁。
+  reason: 《洞悉圣经》“利未”第1条，第2和3段；创29:34、46:11和出6:16。
+  checked_on: '2026-11-27'
+  status: pending

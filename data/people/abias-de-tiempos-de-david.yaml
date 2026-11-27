@@ -3,6 +3,8 @@ id: abias-de-tiempos-de-david
 name: Abías
 names:
 - name: Abías
+  zh:
+    name: 亚比雅
 perspicacia: 1200000041#4
 disambiguation: Sacerdote de los días de David que dio nombre a la octava división sacerdotal; no es Abías, el rey de Judá.
 distinct_from:
@@ -33,6 +35,8 @@ relations:
     descendientes de Aarón (1Cr 24:1, 10).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚比雅”第4条：亚伦后裔的祭司；他的家族领了亚伦子孙班次中的第八班（代上24:1、10）。
 - type: holds_office
   office: priest
   inferred: false
@@ -42,17 +46,35 @@ relations:
   reason: '1Cr 24:10: encabeza la octava de las casas sacerdotales de 24:4-6; Perspicacia «Abías», núm. 4, lo llama sacerdote.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:10：他领了代上24:4-6所列24个祭司家族中的第八个；《洞悉圣经》“亚比雅”第4条称他为祭司。
 links:
 - title: 'Perspicacia: «Abías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E9%9B%85/
 - title: Lucas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/1/
   type: bible
+  zh:
+    title: 路加福音 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/1/
 history:
 - date: '2026-10-12'
   change: 'La relación con Aarón pasa a inferred: false, porque 1Cr 24:1, 10 cuenta su casa entre las de los descendientes
     de Aarón.'
   source: 1-cronicas-24
+  zh:
+    change: '亚伦的关系改为 inferred: false，因为代上24:1、10把他的家族列在亚伦的子孙当中。'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 大卫时代的祭司，给第八个祭司班次命名；不是犹大王亚比雅。
+  name: 亚比雅
+  reason: 《洞悉圣经》“亚比雅”第4条，以及路1:5的注释，该注释指向代上24:3-10。
+  summary: 亚伦一脉的祭司，大卫把祭司分成24个班次时，他是一个父系家族的首领。抽签后他的家族得了第八班，从此称为亚比雅班。
+  checked_on: '2026-11-27'
+  status: pending

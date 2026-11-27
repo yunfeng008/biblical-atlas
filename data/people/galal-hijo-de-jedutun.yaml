@@ -3,6 +3,8 @@ id: galal-hijo-de-jedutun
 name: Galal
 names:
 - name: Galal
+  zh:
+    name: 迦拉
 perspicacia: 1200001593#2
 summary: Levita, hijo de Jedutún, el músico de David, y antepasado de Abdías, que vivió en Jerusalén tras el destierro.
 reason: Perspicacia «Galal», núm. 2; 1Cr 9:16.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Galal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Galal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E6%8B%89/
 relations:
 - type: kin
   person: jedutun-musico
@@ -26,8 +31,18 @@ relations:
   reason: '1Cr 9:16: Galal, hijo de Jedutún. Perspicacia «Jedutún», núm. 1, cita este versículo entre sus descendientes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 代上9:16：迦拉是耶杜顿的儿子。《洞悉圣经》“耶杜顿”第1条在他的后代中引用这节经文。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - galal-levita-repatriado
 disambiguation: 'Galal núm. 2 de Perspicacia: levita, hijo de Jedutún. No el otro levita Galal de la misma lista.'
+
+zh:
+  disambiguation: 《洞悉圣经》“迦拉”第2条：利未人，耶杜顿的儿子。不是同一名单上的另一位利未人迦拉。
+  name: 迦拉
+  reason: 《洞悉圣经》“迦拉”第2条；代上9:16。
+  summary: 利未人，大卫的乐师耶杜顿的儿子，是俄巴底的先祖；俄巴底在流亡后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

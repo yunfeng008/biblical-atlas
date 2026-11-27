@@ -3,6 +3,8 @@ id: asir-hijo-de-ebiasaf
 name: Asir
 names:
 - name: Asir
+  zh:
+    name: 亚惜
 perspicacia: 1200000444#2
 disambiguation: Asir hijo de Ebiasaf (1Cr 6:23, 37); no es ninguno de los otros Asir que numera Perspicacia «Asir».
 distinct_from:
@@ -16,6 +18,9 @@ links:
 - title: 'Perspicacia: «Asir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asir/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚惜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%83%9C/
 relations:
 - type: kin
   person: ebiasaf
@@ -27,5 +32,15 @@ relations:
   reason: '1Cr 6:23, 37; Perspicacia «Asir», núm. 2: hijo o descendiente de Ebiasaf.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:23、37；《洞悉圣经》“亚惜”第2条：亚比雅撒的儿子或后代。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚比雅撒的儿子亚惜（代上6:23、37）；不是《洞悉圣经》“亚惜”编号的其他亚惜。
+  name: 亚惜
+  reason: 《洞悉圣经》“亚惜”第2条；代上6:23、37。
+  summary: 哥辖的利未人，是亚比雅撒的儿子或后代、他哈的父亲，属于撒母耳和希幔的世系。
+  checked_on: '2026-11-27'
+  status: pending

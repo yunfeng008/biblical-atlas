@@ -3,6 +3,8 @@ id: provincia-de-babilonia
 name: Provincia de Babilonia
 names:
 - name: Provincia de Babilonia
+  zh:
+    name: '巴比伦省'
 type: province
 lat: 32.543333
 lon: 44.422222
@@ -24,5 +26,15 @@ links:
 - title: 'Perspicacia: «Distrito jurisdiccional»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Distrito-jurisdiccional/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“省”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%9C%81/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '巴比伦省'
+  summary: '巴比伦王国的一个行政区，可能是主要行政区，首都位于其内。尼布甲尼撒派但以理治理它，并派他的三个同伴管理它；杜拉平原就在那里。'
+  reason: '《洞悉圣经》“辖区”；但2:48,49；3:1,12,30。与巴比伦城共享同一地点，视为以其首都为中心的一个地区。'
+  coord_note: '巴比伦城的点，该城位于区内；其边界不详，OpenBible没有另给它立点。'
+  checked_on: '2026-11-27'
+  status: pending

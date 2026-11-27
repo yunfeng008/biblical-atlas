@@ -3,6 +3,8 @@ id: pokeret-hazebaim
 name: Pokéret-Hazebaim
 names:
 - name: Pokéret-Hazebaim
+  zh:
+    name: '波基利哈洗拜音'
 perspicacia: '1200003515'
 summary: Antepasado de una de las familias descendientes de siervos de Salomón; esa familia volvió del destierro con el grupo
   de Zorobabel.
@@ -15,5 +17,14 @@ links:
 - title: 'Perspicacia: «Pokéret-hazebaim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pok%C3%A9ret-hazebaim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“波基利哈洗拜音”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%BB%E9%BB%91%E5%88%97%E5%93%88%E6%96%AF%E5%B7%B4%E9%9F%B3/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '波基利哈洗拜音'
+  summary: '所罗门仆人的后裔中一个家族的祖先；那个家族随所罗巴伯的队伍从被掳之地回来。'
+  reason: '《洞悉圣经》“波基利哈洗拜音”；拉2:57。'
+  checked_on: '2026-11-27'
+  status: pending

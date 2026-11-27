@@ -3,6 +3,8 @@ id: eleazar-hijo-de-abinadab
 name: Eleazar
 names:
 - name: Eleazar
+  zh:
+    name: 以利亚撒
 perspicacia: 1200001287#2
 disambiguation: El hijo de Abinadab que guardó el Arca en Quiryat-Jearim; no Eleazar hijo de Aarón ni los demás Eleazar que
   numera Perspicacia.
@@ -24,9 +26,15 @@ links:
 - title: 'Perspicacia: «Eleazar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eleazar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利亚撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A%E6%92%92/
 - title: 1 Samuel 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/7/
   type: bible
+  zh:
+    title: 撒母耳记上 7（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/7/
 relations:
 - type: kin
   person: abinadab-de-quiryat-jearim
@@ -37,6 +45,8 @@ relations:
   reason: 1Sa 7:1 lo llama hijo de Abinadab.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上7:1说他是亚比拿达的儿子。
 - type: lived_in
   place: quiryat-jearim
   inferred: false
@@ -46,6 +56,8 @@ relations:
   reason: '1Sa 7:1: cuidaba el Arca en Quiryat-Jearim, en casa de Abinadab.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上7:1：他在基列耶琳、在亚比拿达家里看守约柜。
 - type: kin
   person: uza-hijo-de-abinadab
   word: brother
@@ -55,5 +67,15 @@ relations:
   reason: 'Perspicacia «Abinadab», núm. 1: Uzá, muerto en 2Sa 6:7, era otro de los hijos de Abinadab.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚比拿达”第1条：乌撒（死于撒下6:7）是亚比拿达的另一个儿子。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 亚比拿达的儿子，在基列耶琳看守约柜的以利亚撒；不是亚伦的儿子以利亚撒，也不是《洞悉圣经》编号的其他以利亚撒。
+  name: 以利亚撒
+  reason: 《洞悉圣经》“以利亚撒”第2条；撒上7:1。
+  summary: 亚比拿达的儿子。非利士人归还约柜后，基列耶琳人把他分别为圣，让他在父亲家里看守约柜。
+  checked_on: '2026-11-27'
+  status: pending

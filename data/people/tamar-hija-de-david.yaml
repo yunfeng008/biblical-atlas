@@ -3,6 +3,8 @@ id: tamar-hija-de-david
 name: Tamar
 names:
 - name: Tamar
+  zh:
+    name: 他玛
 perspicacia: 1200004313#2
 disambiguation: La hija de David, hermana de Absalón; no la nuera de Judá ni su sobrina, la hija de Absalón.
 distinct_from:
@@ -19,9 +21,15 @@ links:
 - title: 'Perspicacia: «Tamar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tamar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“塔玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A1%94%E7%8E%9B/
 - title: 2 Samuel 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/13/
   type: bible
+  zh:
+    title: 撒母耳记下 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/13/
 relations:
 - type: kin
   person: david
@@ -35,6 +43,8 @@ relations:
     núm. 2, la llama hija de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下13:1、18：押沙龙的姐妹、大卫的儿子，穿着王女儿所穿的彩衣。《洞悉圣经》“他玛”第2条称她为大卫的女儿。
 - type: kin
   person: amnon-hijo-de-david
   word: half_brother
@@ -46,6 +56,8 @@ relations:
   reason: '2Sa 13:1, 2, 11, 12: Amnón, otro hijo de David, la llama hermana. Perspicacia lo da por su medio hermano.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下13:1、2、11、12：暗嫩是大卫的另一个儿子，称她为姐妹。《洞悉圣经》认为他是她同父异母的兄弟。
 - type: kin
   person: maaca-hija-de-talmai
   word: mother
@@ -58,5 +70,15 @@ relations:
     así que la madre de los dos es la misma.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下13:1、4、20说她是押沙龙的姐妹；《洞悉圣经》“约拿达”第1条指出，约拿达是押沙龙同胞兄弟，所以两人的母亲是同一个。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 大卫的女儿他玛，押沙龙的姐妹，不是犹大的儿媳他玛，也不是她的侄女（押沙龙的女儿）。
+  name: 他玛
+  reason: 《洞悉圣经》“他玛”第2条；撒下13:1-22、32。
+  summary: 大卫的女儿，非常美丽，是押沙龙同父同母的姐妹。异母兄弟暗嫩用诡计强奸了她，又把她赶走。押沙龙收留她在家，两年后为她报了仇。
+  checked_on: '2026-11-27'
+  status: pending

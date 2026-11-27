@@ -3,6 +3,8 @@ id: ela-de-israel
 name: Elá
 names:
 - name: Elá
+  zh:
+    name: 以拉
 disambiguation: Cuarto rey de Israel; no es Elá, el padre del rey Hosea.
 date:
   from: -951
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 952-951 a.e.c.
+  zh:
+    text: 约公元前952-951年
 summary: Hijo de Baasá. Gobernó en Tirzá menos de dos años; estaba borracho cuando lo mató Zimrí, jefe de la mitad de sus
   carros.
 reason: Perspicacia «Elah», núm. 3; 1Re 16:8-14.
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Elah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%8B%89/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 relations:
 - type: kin
   person: baasa
@@ -37,6 +47,8 @@ relations:
   reason: Hijo de Baasá (1Re 16:8).
   checked_on: '2026-09-28'
   status: verified
+  zh:
+    reason: 巴沙的儿子（王上16:8）。
 - type: succeeds
   person: baasa
   inferred: false
@@ -47,6 +59,8 @@ relations:
   checked_on: '2026-09-29'
   office: king
   status: verified
+  zh:
+    reason: 父亲死后他登基（王上16:6）。
 - type: lived_in
   place: tirza
   inferred: false
@@ -56,6 +70,8 @@ relations:
   reason: '1Re 16:8, 9: reinó en Tirzá y allí estaba cuando lo mataron.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:8、9：他在得撒作王，被杀时也在那里。
 - type: died_in
   place: tirza
   inferred: false
@@ -65,6 +81,8 @@ relations:
   reason: '1Re 16:9, 10: Zimrí lo mató en Tirzá, en casa de Arzá.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:9、10：心利在得撒的亚杂家里杀了他。
 perspicacia: 1200001273#3
 checked_on: '2026-10-12'
 status: verified
@@ -74,3 +92,11 @@ distinct_from:
 - ela-padre-de-hosea
 - ela-hijo-de-caleb
 - ela-hijo-de-uzi
+
+zh:
+  disambiguation: 以色列的第四位王；不是何细亚王的父亲以拉。
+  name: 以拉
+  reason: 《洞悉圣经》“以拉”第3条；王上16:8—14。
+  summary: 巴沙的儿子。在得撒作王不到两年；他喝醉时被掌管一半战车的心利杀死。
+  checked_on: '2026-11-27'
+  status: pending

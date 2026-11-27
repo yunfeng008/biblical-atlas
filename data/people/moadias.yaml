@@ -3,6 +3,8 @@ id: moadias
 name: Moadías
 names:
 - name: Moadías
+  zh:
+    name: 摩阿底雅
 perspicacia: '1200003098'
 summary: Casa paterna sacerdotal que encabezaba Piltái en días de Joiaquim. Se ha propuesto que el nombre sea otra forma de
   Maadías.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Moadías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Moad%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“摩第雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E7%AC%AC%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -23,5 +28,14 @@ relations:
   reason: 'Ne 12:12: su casa paterna era de sacerdotes; quien la encabezaba en días de Joiaquim era sacerdote.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:12：他的父家是祭司家族；在约雅金时代主持这个家族的是祭司。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 摩阿底雅
+  reason: 《洞悉圣经》“摩阿底雅”；尼12:12、17。
+  summary: 祭司父家，在约雅金时代由毗勒太主持。有人提出，这个名字是玛阿底雅的另一种形式。
+  checked_on: '2026-11-27'
+  status: pending

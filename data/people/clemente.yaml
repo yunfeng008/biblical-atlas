@@ -3,6 +3,8 @@ id: clemente
 name: Clemente
 names:
 - name: Clemente
+  zh:
+    name: '革利免'
 perspicacia: '1200000991'
 date:
   from: 60
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 60-61 e.c. (fecha de Filipenses)
+  zh:
+    text: '约公元60–61年（腓立比书的写作日期）'
 not_claimed:
 - 'Que sea Clemente de Roma: Perspicacia dice que el nombre era corriente y que no hay motivo para unirlos, como hizo Orígenes.'
 summary: Cristiano que luchó junto a Pablo por las buenas noticias, probablemente en Filipos. Pablo lo nombra con Evodia,
@@ -25,9 +29,15 @@ links:
 - title: 'Perspicacia: «Clemente»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Clemente/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“革利免”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%A9%E5%88%A9%E5%85%8D/'
 - title: Filipenses 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/filipenses/4/
   type: bible
+  zh:
+    title: '腓立比书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%85%93%E7%AB%8B%E6%AF%94%E4%B9%A6/4/'
 relations:
 - type: accompanies
   person: pablo
@@ -40,5 +50,15 @@ relations:
     Filipos. No dice cuándo.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '腓4:3把他算在和保罗一起为好消息奋斗的人当中；《洞悉圣经》“革利免”认为那是在腓立比。没有说什么时候。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '革利免'
+  summary: '和保罗一起为好消息奋斗的基督徒，可能在腓立比。保罗提到他时，也提到了友阿爹、循都基和其他同工，他们的名字都记在生命册上。'
+  reason: '《洞悉圣经》“革利免”；腓4:3。日期是腓立比书的写作日期，按书卷表约在60–61年。'
+  not_claimed:
+  - '他就是罗马的革利免：《洞悉圣经》说这个名字很常见，没有理由把两人看作同一个人，正如俄利根所做的那样。'
+  checked_on: '2026-11-25'
+  status: pending

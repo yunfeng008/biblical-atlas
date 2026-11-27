@@ -3,6 +3,8 @@ id: icabod
 name: Icabod
 names:
 - name: Icabod
+  zh:
+    name: 以迦博
 perspicacia: '1200002131'
 summary: Nieto de Elí e hijo póstumo de Finehás. Su madre, al morir, le dio un nombre que quiere decir «¿dónde está la gloria?»,
   por la pérdida del Arca.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Icabod»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Icabod/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以迦博”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%BF%A6%E5%8D%9A/
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: 撒母耳记上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/
 relations:
 - type: kin
   person: finehas-hijo-de-eli
@@ -30,6 +38,8 @@ relations:
   reason: '1Sa 4:19-21: lo da a luz la esposa de Finehás después de morir él.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上4:19-21：非尼哈死后，他的妻子生了他。
 - type: kin
   person: eli
   word: grandfather
@@ -40,5 +50,14 @@ relations:
   reason: '1Sa 4:19-21: Elí era el suegro de su madre; Perspicacia «Icabod» lo llama su nieto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上4:19-21：以利是他母亲的公公；《洞悉圣经》“以迦博”称他为以利的孙子。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 以迦博
+  reason: 《洞悉圣经》“以迦博”；撒上4:19-22及第21节的脚注。
+  summary: 以利的孙子，是非尼哈的遗腹子。他的母亲临死时给他起名，意思是“荣耀在哪里呢？”，因为约柜被夺去了。
+  checked_on: '2026-11-27'
+  status: pending

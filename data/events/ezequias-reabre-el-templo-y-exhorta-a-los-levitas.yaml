@@ -12,6 +12,8 @@ date:
   text: nisán de 745 a.e.c.
   detail:
     month: nisan
+  zh:
+    text: '公元前745年尼散月'
 narrative_order:
   series: 2-cronicas
   order: 29003
@@ -37,3 +39,10 @@ sources:
 - it-semaya
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '希西家重开圣殿，劝祭司和利未人分别为圣'
+  summary: '在他作王的第一个月，希西家打开并修理耶和华殿宇的门。在东面的广场上，他要求祭司和利未人分别为圣，洁净圣所，支持他与耶和华所立的约。'
+  reason: '代下29:3：第一年第一个月。《洞悉圣经》“希西家”把那年从公元前745年尼散月算起，称这是他作王后的第一个行动；“示玛雅”第8条把洁净定在公元前745年。'
+  checked_on: '2026-11-25'
+  status: pending

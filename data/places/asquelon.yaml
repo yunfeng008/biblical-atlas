@@ -3,9 +3,14 @@ id: asquelon
 name: Asquelón
 names:
 - name: Asquelón
+  zh:
+    name: '亚实基伦'
 - name: Tel Ashqelon
   modern: true
   note: Sitio con que la identifica Perspicacia, 19 km al norte-noreste de Gaza.
+  zh:
+    name: '特尔亚实基伦'
+    note: '《洞悉圣经》认定该城所用的遗址，在迦萨东北偏北19公里。'
 type: port
 lat: 31.663889
 lon: 34.545833
@@ -30,16 +35,34 @@ links:
 - title: 'Perspicacia: «Asquelón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asquel%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚实基伦”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%AE%9E%E5%9F%BA%E4%BC%A6/'
 - title: Josué 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/13/
   type: bible
+  zh:
+    title: '约书亚记 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/13/'
 - title: Amós 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/1/
   type: bible
+  zh:
+    title: '阿摩司书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/1/'
 history:
 - date: '2026-09-29'
   change: La razón repetía dos frases al juntar Josué y Amós; se dejan en una y se añade Sof 2:4-7, que Perspicacia cita en
     el párr. 3.
   source: sofonias-2
+  zh:
+    change: '理由中将约书亚和阿摩司合并时重复了两句话；保留为一句，并加入《洞悉圣经》第3段引用的番2:4-7。'
 checked_on: '2026-10-15'
 status: verified
+zh:
+  name: '亚实基伦'
+  summary: '非利士的地中海港口，非利士五大城之一，位于迦萨以北约19公里。约书亚结束战役时仍未征服。'
+  reason: '《洞悉圣经》“亚实基伦”第1、3段；书13:3、摩1:8和番2:4-7。OpenBible：仅取这些点。'
+  coord_note: 'OpenBible的点在特尔亚实基伦，《洞悉圣经》将其定位于此。'
+  checked_on: '2026-11-25'
+  status: pending

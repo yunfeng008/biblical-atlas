@@ -3,6 +3,8 @@ id: segub-hijo-de-hiel
 name: Segub
 names:
 - name: Segub
+  zh:
+    name: 西割
 perspicacia: 1200003883#2
 disambiguation: El hijo menor de Hiel; no Segub hijo de Hezrón, el padre de Jaír.
 summary: Hijo menor de Hiel de Betel. Murió cuando su padre colocó las puertas de Jericó, en cumplimiento de la maldición
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Segub»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Segub/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西割”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E5%89%B2/
 - title: 1 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/16/
   type: bible
+  zh:
+    title: 列王纪上 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/16/
 relations:
 - type: kin
   person: hiel
@@ -29,7 +37,17 @@ relations:
   reason: '1Re 16:34: Segub era el hijo menor de Hiel.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上16:34：西割是希伊勒最小的儿子。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - segub-hijo-de-hezron
+
+zh:
+  disambiguation: 希伊勒最小的儿子；不是希斯伦的儿子、睚珥的父亲西割。
+  name: 西割
+  reason: 《洞悉圣经》“西割”第2条；王上16:34。
+  summary: 伯特利人希伊勒最小的儿子。他父亲安放耶利哥城门时他死了，应验了约书亚的咒诅。
+  checked_on: '2026-11-27'
+  status: pending

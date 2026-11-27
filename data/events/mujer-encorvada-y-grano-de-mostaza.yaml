@@ -11,6 +11,8 @@ date:
   text: Otoño de 32 e.c., después de la Fiesta de los Tabernáculos
   detail:
     season: autumn
+  zh:
+    text: '公元32年秋天，住棚节之后'
 places:
 - judea
 people:
@@ -35,5 +37,15 @@ history:
   change: 'El resumen solo contaba Lu 13:10-21, aunque el suceso abarca Lu 13:1-21: se añaden el aviso por los galileos y
     la comparación de la higuera.'
   source: lucas-13
+  zh:
+    change: '概述原来只讲路13:10-21，可是这件事包括路13:1-21：补上因加利利人被杀而发出的警告和无花果树的比喻。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '医治驼背的女人；芥菜种和酵母'
+  summary: '针对彼拉多杀害加利利人的事，耶稣呼吁人悔改，讲了不结果子的无花果树。一个安息日，他在会堂里医治了一个驼背18年的女人。他把王国比作芥菜种和酵母。'
+  reason: '附录A7-E的表格给出了时间和地点。表格说“可能在犹太”；《耶稣》第79章。'
+  search: '医治驼背的女人'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: azel
 name: Azel
 names:
 - name: Azel
+  zh:
+    name: '亚色'
 type: valley
 lat: null
 lon: null
@@ -27,6 +29,10 @@ candidates:
   coord_source: openbible:ad041dd
   coord_url: https://www.openbible.info/geo/ancient/ad041dd/azal
   note: Punto de Nahal Azal (Wadi Yasol), primera identificación de OpenBible.
+  zh:
+    name: '亚索勒干河（亚萨溪）'
+    reason: '《洞悉圣经》“亚色”第2条：置于耶路撒冷附近，并认为其名与该谷名有某种相似，但未等同。'
+    note: '亚萨溪（亚索勒干河）的点，OpenBible的第一个认定。'
 summary: Lugar cercano a Jerusalén hasta donde llegaría el valle abierto al partirse el monte de los Olivos. Su nombre suena
   parecido al de un valle que nace en ese monte y baja al Cedrón.
 reason: 'Perspicacia «Azel», núm. 2; Zac 14:5. Sin punto seguro: el valle que recuerda el nombre va como candidato, con el punto de OpenBible.'
@@ -40,8 +46,23 @@ links:
 - title: 'Perspicacia: «Azel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚色”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%82%89/'
 - title: Zacarías 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Zacar%C3%ADas/14/
   type: bible
+  zh:
+    title: '撒迦利亚书 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/14/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '亚色'
+  summary: '耶路撒冷附近的一处地方，橄榄山裂开时形成的谷将延伸到那里。其名与发源于该山、下到汲沦溪的一条谷名相似。'
+  reason: '《洞悉圣经》“亚色”，第2条；亚14:5。无确定点：名称相近的谷作为候选，附OpenBible点。'
+  coord_note: '无本地点。“谷”这一类型来自候选的谷：原文未说亚色是哪类地方，而模式里没有中性类型。'
+  not_claimed:
+  - '亚色就是亚索勒干河：《洞悉圣经》仅指出两名有某种相似。'
+  checked_on: '2026-11-25'
+  status: pending

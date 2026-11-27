@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 858 y c. 844 a.e.c. (tiempo narrativo: tras la victoria sobre Edom y antes de la muerte de Jehoás)'
+  zh:
+    text: '公元前858年到约844年之间（叙事时间：战胜以东之后、约阿施去世之前）'
 companions:
 - person: amasias
   from: 1
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 858 y c. 844 a.e.c. (tiempo narrativo: tras la victoria sobre Edom y antes de la muerte de Jehoás)'
+    zh:
+      text: '公元前858年到约844年之间（叙事时间：战胜以东之后、约阿施去世之前）'
   note: Ciudad de Judá; allí captura a Amasías.
   reason: '2Re 14:11-13: la batalla es en Bet-Semes. Suceso jehoas-vence-a-amasias-en-bet-semes.'
   sources:
@@ -48,6 +52,9 @@ stops:
   - it-bet-semes
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '犹大的城市；他在那里捉住亚玛谢。'
+    reason: '王下14:11-13：战斗发生在伯示麦。事件见“以色列王约阿施在伯示麦打败亚玛谢”。'
 - order: 2
   place: jerusalen
   reference: 2Re 14:13, 14; 2Cr 25:23, 24
@@ -59,6 +66,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 858 y c. 844 a.e.c. (tiempo narrativo: después de la batalla de Bet-Semes)'
+    zh:
+      text: '公元前858年到约844年之间（叙事时间：伯示麦之战后）'
   note: Abre la brecha entre la Puerta de Efraín y la de la Esquina.
   reason: '2Re 14:13, 14: viene a Jerusalén y derriba parte de la muralla. Suceso jehoas-abre-brecha-en-la-muralla-de-jerusalen.'
   sources:
@@ -67,6 +76,9 @@ stops:
   - it-jehoas
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在以法莲门和角门之间打开缺口。'
+    reason: '王下14:13、14：他来到耶路撒冷，拆毁一部分城墙。事件见“以色列王约阿施在耶路撒冷城墙上打开缺口，洗劫圣殿”。'
 - order: 3
   place: samaria
   reference: 2Re 14:14; 2Cr 25:24
@@ -78,6 +90,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 858 y c. 844 a.e.c. (tiempo narrativo: después de la batalla de Bet-Semes)'
+    zh:
+      text: '公元前858年到约844年之间（叙事时间：伯示麦之战后）'
   note: null
   reason: '2Re 14:14 y 2Cr 25:24: vuelve a Samaria con el botín. Mismo suceso ancla, que ya la incluye.'
   sources:
@@ -85,3 +99,11 @@ stops:
   - 2-cronicas-25
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王下14:14和代下25:24：他带着战利品回到撒玛利亚。同一锚点事件，已包括这一站。'
+zh:
+  name: '以色列王约阿施攻打亚玛谢'
+  summary: '亚玛谢挑战他，以色列王约阿施上去，在伯示麦打败他。他把亚玛谢押到耶路撒冷，拆毁四百肘城墙，带着人质和圣殿、王宫的财宝回到撒玛利亚。'
+  reason: '王下14:8-14和代下25:17-24按次序给出三个站点。日期见“以色列王约阿施在伯示麦打败亚玛谢”和“以色列王约阿施在耶路撒冷城墙上打开缺口，洗劫圣殿”事件。'
+  checked_on: '2026-11-25'
+  status: pending

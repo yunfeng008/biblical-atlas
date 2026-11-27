@@ -3,6 +3,8 @@ id: rehob-levita-firmante
 name: Rehob
 names:
 - name: Rehob
+  zh:
+    name: '利合'
 perspicacia: 1200003679#2
 summary: Levita, o antepasado de un levita, que figura en la lista de los que sellaron la promesa de 455 a.e.c.
 reason: Perspicacia «Rehob», núm. 2; Ne 10:11.
@@ -13,8 +15,18 @@ links:
 - title: 'Perspicacia: «Rehob»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rehob/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利合”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E5%90%88/'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - rehob-padre-de-hadadezer
 disambiguation: Rehob, levita que, él o un antepasado, selló la promesa de Ne 10 (Perspicacia «Rehob», núm. 2).
+zh:
+  name: '利合'
+  disambiguation: '利合，即本人或其祖先在尼10盖章确认誓约的利未人（《洞悉圣经》“利合”第2项）。'
+  summary: '利未人，或某利未人的祖先，列在公元前455年盖章确认誓约者的名单中。'
+  reason: '《洞悉圣经》“利合”第2项；尼10:11。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1107 y 1078 a.e.c. (tiempo narrativo: David huye de Saúl, que muere en 1078)'
+  zh:
+    text: '公元前1107年至1078年之间（叙事时间：大卫逃避扫罗，扫罗死于公元前1078年）'
 narrative_order:
   series: 1-samuel
   order: 22001
@@ -35,5 +37,15 @@ links:
 - title: 1 Samuel 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/22/
   type: bible
+  zh:
+    title: '撒母耳记上 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/22/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '大卫逃到亚杜兰洞避难'
+  summary: '从迦特逃出来，大卫藏在亚杜兰洞里。他的兄弟和父亲全家下来看他，约四百个欠债或不满的人投奔他，拥他为首领。'
+  reason: '撒上22:1、2；《洞悉圣经》“亚杜兰”第3段和“洞穴”。在公元前1107年（大卫出生，研究3）到公元前1078年（扫罗去世，《洞悉圣经》“约拿单”第2条）之间。'
+  checked_on: '2026-11-25'
+  status: 'pending'

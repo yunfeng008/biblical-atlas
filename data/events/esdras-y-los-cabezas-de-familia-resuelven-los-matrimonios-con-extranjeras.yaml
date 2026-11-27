@@ -2,6 +2,9 @@
 id: esdras-y-los-cabezas-de-familia-resuelven-los-matrimonios-con-extranjeras
 title: Esdras y los cabezas de familia resuelven los matrimonios con extranjeras
 date:
+  zh:
+    text: '公元前468年提别月1日至公元前467年尼散月1日'
+    note: '以斯拉记10:16、17：从十月一日到一月一日。我们采用以斯拉到达的公元前468年的提别月；下一个尼散月已进入公元前467年。《洞悉圣经》“以斯拉”给出约三个月。'
   from: -467
   to: -466
   precision: range
@@ -142,3 +145,10 @@ sources:
 - si-3
 checked_on: '2026-10-13'
 status: pending
+
+zh:
+  title: '以斯拉和族长们处理与外国女子的婚姻'
+  summary: '以斯拉和族长们用约三个月的时间，逐一审查与外国女子结婚的人。名单列出了祭司、利未人、歌手、守门人和以色列人；他们都遣散了这些妻子和她们的子女。'
+  reason: '以斯拉记10:16、17给出了开始和结束的日期；《洞悉圣经》“以斯拉”提到约三个月。年份来自以斯拉于公元前468年到达（研究3）以及《洞悉圣经》“押底”，第3条。'
+  checked_on: '2026-11-25'
+  status: pending

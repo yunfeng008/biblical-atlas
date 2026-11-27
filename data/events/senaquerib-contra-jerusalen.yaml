@@ -43,12 +43,21 @@ links:
 - title: 'Perspicacia: «Ezequías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequ%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希西家”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E8%A5%BF%E5%AE%B6/'
 - title: 'Perspicacia: «Lakís»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lak%C3%ADs/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拉吉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E5%90%89/'
 - title: 2 Reyes 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/18/
   type: bible
+  zh:
+    title: '列王纪下 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/18/'
 search: Senaquerib Ezequías Rabsaqué
 present:
 - senaquerib
@@ -57,12 +66,24 @@ history:
   change: Sin present, el sitio ponía a Ezequías e Isaías en Lakís, el primer lugar. Is 36:2 deja a Ezequías en Jerusalén;
     en Lakís solo estaba Senaquerib.
   source: isaias-36
+  zh:
+    change: '没有在场人物，围攻就把希西家和以赛亚放在拉吉——第一个地点。赛36:2把希西家留在耶路撒冷；只有西拿基立在拉吉。'
 - date: '2026-09-30'
   change: 'Salen 2Re 19:37 e Is 37:38: el asesinato de Senaquerib ocurrió años después de 732 (Perspicacia «Senaquerib»; «Las
     profecías de Isaías I», cap. 29, párr. 22) y es otro suceso, de Reyes.'
   source: isaias-37
+  zh:
+    change: '去掉王下19:37和赛37:38：西拿基立被杀发生在732年之后多年（《洞悉圣经》“西拿基立”；《以赛亚的预言》第一册第29章第22段），是列王纪的另一件事。'
 narrative_order:
   series: 2-reyes
   order: 18013
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '西拿基立入侵犹大，在耶路撒冷前失败'
+  summary: '希西家第十四年，西拿基立攻取犹大的城市，从拉吉要求耶路撒冷投降。以赛亚鼓励王；一位天使杀了十八万五千亚述人。'
+  reason: '研究3把入侵定在732年；《洞悉圣经》“希西家”第11、14和16段，以及“拉吉”第5段。'
+  search: '西拿基立 希西家 拉伯沙基'
+  checked_on: '2026-11-25'
+  status: pending

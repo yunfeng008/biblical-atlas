@@ -11,6 +11,8 @@ date:
   text: sivan de 963 a.e.c.
   detail:
     month: sivan
+  zh:
+    text: 公元前963年西弯月
 narrative_order:
   series: 2-cronicas
   order: 15008
@@ -35,3 +37,10 @@ sources:
 - it-azarias
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 犹大在耶路撒冷起誓寻求耶和华
+  summary: 听了预言之后，亚撒除掉犹大、便雅悯和从以法莲夺取的城里的偶像，修好祭坛。犹大人和许多从以色列来的人献祭，欢欢喜喜地起誓寻求耶和华。
+  reason: 代下15:10给出亚撒第十五年第三个月；《洞悉圣经》“亚撒”第1条和“亚撒利雅”第6条把立约放在公元前963年。第三个月就是西弯月。
+  checked_on: '2026-11-25'
+  status: pending

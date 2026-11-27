@@ -4,8 +4,14 @@ name: Monte Heres
 names:
 - name: Monte Heres
   note: El de Jue 1:35 (Perspicacia «Heres», núm. 1); no el paso de Heres de Jue 8:13, que es el núm. 2.
+  zh:
+    name: 希烈山
+    note: 士1:35的那座（《洞悉圣经》“希烈”第1条）；不是士8:13的希烈隘口，那是第2条。
 - name: Heres
   note: Significa «sol», según Perspicacia.
+  zh:
+    name: 希烈
+    note: 按《洞悉圣经》，意思是“太阳”。
 type: mountain
 lat: 31.750621
 lon: 34.974744
@@ -27,8 +33,21 @@ links:
 - title: 'Perspicacia: «Heres»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Heres/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希烈山，希烈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E7%83%88%E5%B1%B1%E5%B8%8C%E7%83%88/
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: 士师记 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 把它当作以珥·示麦，给了特尔·贝特·示麦的点，就是伯示麦的点。《洞悉圣经》说大多数研究者就是这样认定的。
+  name: 希烈山
+  reason: 《洞悉圣经》“希烈”第1条，和“伯示麦”第1条；士1:34、35。因为《洞悉圣经》只收录了别人的看法，所以它跟伯示麦分开立条目。OpenBible：只取这个点。
+  summary: 亚摩利人征服之后还住在那里的山，看来在但的领土上，直到约瑟家让他们服苦役。许多人认为它就是以珥·示麦，也就是伯示麦。
+  checked_on: '2026-11-25'
+  status: pending

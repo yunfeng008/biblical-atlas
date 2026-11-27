@@ -3,6 +3,8 @@ id: asuero-padre-de-dario-el-medo
 name: Asuero
 names:
 - name: Asuero
+  zh:
+    name: 亚哈随鲁
 perspicacia: 1200000142#1
 disambiguation: Padre de Darío el medo (Da 9:1); no el Asuero de Ester, que se cree Jerjes I, ni el de Esdras, que pudo ser
   Cambises.
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Asuero»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asuero/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚哈随鲁”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88%E9%9A%8F%E9%B2%81/
 not_claimed:
 - 'Quién fue en la historia: Perspicacia dice que no se le puede identificar con certeza con nadie fuera de la Biblia.'
 checked_on: '2026-10-14'
@@ -33,3 +38,15 @@ relations:
   reason: 'Da 9:1: de la descendencia de los medos; Perspicacia «Darío», núm. 1, aplica ese linaje también al padre.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但9:1：玛代人的后裔；《洞悉圣经》“大流士”第1条把这个血统也用在父亲身上。
+
+zh:
+  disambiguation: 玛代人大利乌的父亲（但9:1）；不是以斯帖记的亚哈随鲁，人们认为那是薛西斯一世，也不是以斯拉记的亚哈随鲁，那位可能是冈比西斯。
+  name: 亚哈随鲁
+  not_claimed:
+  - 他在历史上的身份：《洞悉圣经》说无法确定他就是圣经之外的任何人。
+  reason: 《洞悉圣经》“亚哈随鲁”第1条和“大流士”第1条；后者也把玛代人的血统用在父亲身上；但9:1。
+  summary: 玛代人大利乌的父亲；巴比伦倾覆后，大利乌得了迦勒底人的国。他和儿子一样是玛代人的后裔。
+  checked_on: '2026-11-27'
+  status: pending

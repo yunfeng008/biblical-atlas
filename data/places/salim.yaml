@@ -3,6 +3,8 @@ id: salim
 name: Salim
 names:
 - name: Salim
+  zh:
+    name: '撒冷'
 type: city
 lat: null
 lon: null
@@ -25,6 +27,9 @@ candidates:
   - openbible-geo
   reason: Perspicacia «Salim» lo da como propuesta, sin seguridad, y «Enón» dice que ese sitio se suele identificar
     con Salim. Punto de OpenBible para Tel Shalem.
+  zh:
+    name: '特尔里德加（特尔沙龙），在约旦河谷'
+    reason: '《洞悉圣经》“撒琳”把它作为一个提议，没有把握，“艾嫩”说那个地方一般被认为是撒冷。OpenBible 给出的特尔沙龙的点。'
 summary: Lugar junto al cual estaba Enón, donde bautizaba Juan el Bautista. El evangelio lo usa para orientar al lector, así
   que debía de ser conocido. Su ubicación es incierta.
 reason: 'Perspicacia «Salim» y la nota de estudio de Jn 3:23, el único versículo que lo nombra: no se sabe con certeza dónde
@@ -37,8 +42,20 @@ links:
 - title: 'Perspicacia: «Salim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒琳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%90%B3/'
 - title: Juan 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/3/
   type: bible
+  zh:
+    title: '约翰福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/3/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '撒冷'
+  summary: '艾嫩就在它旁边，约翰在那里施洗。福音书用它来给读者定位，所以它一定很有名。它的位置不确定。'
+  reason: '《洞悉圣经》“撒琳”和约3:23的学习注释，那是唯一提到它的经文：不知道它确切在哪里。'
+  checked_on: '2026-11-25'
+  status: pending

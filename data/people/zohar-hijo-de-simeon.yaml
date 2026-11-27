@@ -3,8 +3,13 @@ id: zohar-hijo-de-simeon
 name: Zóhar
 names:
 - name: Zóhar
+  zh:
+    name: 琐辖
 - name: Zérah
   note: Nombre que le dan Números 26 y 1 Crónicas 4; Perspicacia lo trata también en «Zérah», núm. 4.
+  zh:
+    name: 谢拉
+    note: 民数记26章和代上4章给他起的名字；《洞悉圣经》也在“谢拉”第4条里论述他。
 perspicacia: 1200004759#2
 disambiguation: Zóhar hijo de Simeón, llamado también Zérah; no el hitita padre de Efrón ni los Zérah de Judá y de Edom.
 summary: Quinto hijo de Simeón en la lista, y fundador de una familia de la tribu. Estaba entre las setenta personas de la
@@ -21,9 +26,15 @@ links:
 - title: 'Perspicacia: «Zóhar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Z%C3%B3har/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“琐辖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%90%90%E8%BE%96/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 relations:
 - type: kin
   person: simeon-hijo-de-jacob
@@ -38,6 +49,8 @@ relations:
   reason: 'Gé 46:10: aparece entre los hijos de Simeón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创46:10：他列在西缅的儿子们当中。
 - type: lived_in
   place: egipto
   inferred: false
@@ -46,6 +59,8 @@ relations:
   reason: 'Gé 46:8, 26, 27: figura en la lista de la casa de Jacob que se instaló en Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:8、26、27：他列在雅各一家下埃及定居的名单中。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -56,3 +71,11 @@ distinct_from:
 - zerah-hijo-de-adaya
 - zerah-hijo-de-ido
 - zerah-el-etiope
+
+zh:
+  disambiguation: 西缅的儿子琐辖，也叫谢拉，不是赫人以弗仑的父亲琐辖，也不是犹大和以东的谢拉。
+  name: 琐辖
+  reason: 《洞悉圣经》“琐辖”第2条和“谢拉”第4条；创46:10。
+  summary: 名单中西缅的第五个儿子，是本支派一个家族的创始人。他是雅各一家下埃及的七十人之一。
+  checked_on: '2026-11-27'
+  status: pending

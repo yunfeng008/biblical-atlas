@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: tras la vuelta de Moisés a Egipto y antes de la Pascua)'
+  zh:
+    text: '公元前1514至1513年（叙事时间：摩西回到埃及之后、逾越节之前）'
 narrative_order:
   series: exodo
   order: 10021
@@ -31,5 +33,15 @@ links:
 - title: Éxodo 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/10/
   type: bible
+  zh:
+    title: '出埃及记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/10/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '第九灾：三天黑暗'
+  summary: '浓重的黑暗笼罩埃及三天，以色列人住的地方却有光。法老放百姓走，但不许带走牲畜；摩西不接受，法老禁止他再来见自己，否则处死。'
+  reason: '研究3把荆棘丛定在约公元前1514年，把出埃及和逾越节定在公元前1513年。《洞悉圣经》“摩西”第15段：这灾之后，他警告他们不要再见他的面。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: sadoc-hijo-de-baana
 name: Sadoc
 names:
 - name: Sadoc
+  zh:
+    name: '撒督'
 perspicacia: 1200004652#4
 disambiguation: El hijo de Baaná que reparó la muralla (Ne 3:4), núm. 4 de Perspicacia «Sadoc»; no los otros Sadoc que numera.
 distinct_from:
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Sadoc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sadoc/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒督”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%9D%A3/'
 relations:
 - type: kin
   person: baana-padre-de-sadoc
@@ -34,5 +39,14 @@ relations:
   reason: 'Ne 3:4: Sadoc hijo de Baaná.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '尼3:4：巴拿之子撒督。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '撒督'
+  disambiguation: '修墙的巴拿之子（尼3:4），《洞悉圣经》“撒督”第4条；不是他所数的其他撒督。'
+  summary: '巴拿的儿子。被掳后修复耶路撒冷城墙的一段。他或一位同名的亲属不久后为民众的约盖了印。'
+  reason: '《洞悉圣经》“撒督”第4条；尼3:4；10:21。'
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: salum-padre-de-maaseya
 name: Salum
 names:
 - name: Salum
+  zh:
+    name: 沙龙
 perspicacia: null
 disambiguation: El portero padre de Maaseya (Jer 35:4); no el marido de Huldá, ni el tío de Jeremías, ni Salum rey de Israel,
   ni Jehoacaz de Judá, también llamado Salum.
@@ -30,8 +32,22 @@ links:
 - title: 'Perspicacia: «Salum»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salum/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“沙龙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B2%99%E9%BE%99/
 - title: Jeremías 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/35/
   type: bible
+  zh:
+    title: 耶利米书 35（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/35/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 玛西雅的父亲、守门人沙龙（耶35:4）；不是户勒大的丈夫，也不是耶利米的叔叔，也不是以色列王沙龙，也不是又名沙龙的犹大王约哈斯。
+  name: 沙龙
+  reason: 耶35:4；《洞悉圣经》“沙龙”第4条评述了这节经文，但没有给他单独的条目。
+  summary: 耶利米时代的圣殿守门人，玛西雅的父亲。《洞悉圣经》引用他时没有给他单独编号：回归名单里的守门人家族也许是从一位早期的沙龙传下来的。
+  checked_on: '2026-11-27'
+  status: pending

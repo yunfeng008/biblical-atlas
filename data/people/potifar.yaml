@@ -3,6 +3,8 @@ id: potifar
 name: Potifar
 names:
 - name: Potifar
+  zh:
+    name: '波提乏'
 perspicacia: '1200003534'
 disambiguation: El amo de José; no Potifera, el sacerdote de On que fue su suegro.
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Potifar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Potifar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“波提乏”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B3%A2%E6%8F%90%E4%B9%8F/'
 relations:
 - type: lived_in
   place: egipto
@@ -29,5 +34,14 @@ relations:
   reason: 'Gé 37:36: servía en la corte del faraón, en Egipto.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创37:36：他在埃及法老的朝廷中任职。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '波提乏'
+  disambiguation: '约瑟的主人；不是安城的祭司波提非拉，即约瑟的岳父。'
+  summary: '埃及人，法老的护卫长，朝廷高官。他买了约瑟，把全家的家务交给他；后来听信妻子的话，把约瑟送进监牢。'
+  reason: '《洞悉圣经》“波提乏”；创37:36；39:1-20；40:3、4。'
+  checked_on: '2026-11-27'
+  status: pending

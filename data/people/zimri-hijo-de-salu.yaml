@@ -3,6 +3,8 @@ id: zimri-hijo-de-salu
 name: Zimrí
 names:
 - name: Zimrí
+  zh:
+    name: 心利
 perspicacia: 1200004737#2
 disambiguation: Zimrí hijo de Salu, el simeonita que murió en Sitim; no el nieto de Judá ni el quinto rey de Israel.
 distinct_from:
@@ -19,9 +21,15 @@ links:
 - title: 'Perspicacia: «Zimrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zimr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“心利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BF%83%E5%88%A9/
 - title: Números 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/25/
   type: bible
+  zh:
+    title: 民数记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/25/
 relations:
 - type: kin
   person: salu
@@ -33,6 +41,8 @@ relations:
   reason: Nú 25:14 lo llama hijo de Salu.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民25:14称他为撒路的儿子。
 - type: kin
   person: simeon-hijo-de-jacob
   word: ancestor
@@ -43,6 +53,8 @@ relations:
   reason: 'Nú 25:14: jefe de una casa paterna de los simeonitas.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民25:14：西缅一个族长的首领。
 - type: died_in
   place: sitim
   inferred: false
@@ -52,5 +64,15 @@ relations:
   reason: 'Nú 25:1, 8: Israel vivía en Sitim cuando Finehás lo mató en su tienda.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 民25:1、8：以色列人住在什亭时，非尼哈在他的帐篷里杀了他。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 撒路的儿子心利，在什亭被杀的西缅人，不是犹大的孙子心利，也不是统治七天的以色列王心利。
+  name: 心利
+  reason: 《洞悉圣经》“心利”第2条；民25:6-8、14。
+  summary: 西缅一个族长的首领。他把米甸女子哥斯比带进帐篷，当着摩西和百姓的面，非尼哈用枪刺死了他们两人。
+  checked_on: '2026-11-27'
+  status: pending

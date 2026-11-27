@@ -3,8 +3,13 @@ id: jehoadin
 name: Jehoadín
 names:
 - name: Jehoadín
+  zh:
+    name: 约耶但
 - name: Jehoadán
   note: Así la llama 2Cr 25:1; Perspicacia dice que una nota marginal del texto hebreo pide leerlo así también en Reyes.
+  zh:
+    name: 约耶但
+    note: 代下25:1这样称呼她；《洞悉圣经》说，希伯来文边注要求在列王纪也这样读。
 perspicacia: '1200002371'
 summary: Mujer de Jerusalén, esposa del rey Jehoás de Judá y madre de su hijo y sucesor, el rey Amasías.
 reason: Perspicacia «Jehoadín»; 2Re 14:1, 2.
@@ -16,9 +21,15 @@ links:
 - title: 'Perspicacia: «Jehoadín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehoad%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约耶但”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E8%80%B6%E4%BD%86/
 - title: 2 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/14/
   type: bible
+  zh:
+    title: 列王纪下 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/14/
 relations:
 - type: lived_in
   place: jerusalen
@@ -30,5 +41,14 @@ relations:
   reason: 2Re 14:2 la llama Jehoadín de Jerusalén.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下14:2称她为耶路撒冷的约耶但。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 约耶但
+  summary: 耶路撒冷女子，犹大王约阿施的妻子，是他儿子和继承人亚玛谢王的母亲。
+  reason: 《洞悉圣经》“约耶但”；王下14:1、2。
+  checked_on: '2026-11-27'
+  status: pending

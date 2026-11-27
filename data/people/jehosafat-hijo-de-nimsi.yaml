@@ -3,6 +3,8 @@ id: jehosafat-hijo-de-nimsi
 name: Jehosafat
 names:
 - name: Jehosafat
+  zh:
+    name: 约沙法
 perspicacia: 1200002383#4
 disambiguation: Padre del rey Jehú de Israel e hijo de Nimsí; no es el rey Jehosafat de Judá.
 distinct_from:
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Jehosafat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehosafat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约沙法”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%B2%99%E6%B3%95/
 - title: 2 Reyes 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/9/
   type: bible
+  zh:
+    title: 列王纪下 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/9/
 relations:
 - type: kin
   person: nimsi
@@ -34,5 +42,15 @@ relations:
   reason: '2Re 9:2, 14: Jehú es hijo de Jehosafat, hijo de Nimsí; Perspicacia «Nimsí» lo da como padre de Jehosafat.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下9:2、14：耶户是约沙法的儿子、宁示的孙子；《洞悉圣经》“宁示”认为宁示是约沙法的父亲。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 约沙法
+  disambiguation: 以色列王耶户的父亲，宁示的儿子；不是犹大王约沙法。
+  summary: 宁示的儿子，耶户的父亲；耶户是以利沙奉命膏立为以色列王的军长。经文只在儿子的家谱里提到他。
+  reason: 《洞悉圣经》“约沙法”第4条和“宁示”；王下9:2、14。
+  checked_on: '2026-11-27'
+  status: pending

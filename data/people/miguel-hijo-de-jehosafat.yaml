@@ -3,6 +3,8 @@ id: miguel-hijo-de-jehosafat
 name: Miguel
 names:
 - name: Miguel
+  zh:
+    name: 米迦勒
 perspicacia: 1200003035#7
 disambiguation: Hijo del rey Jehosafat, muerto a manos de su hermano Jehoram (2Cr 21:2-4); no es el arcángel, ni el padre
   de Setur, ni los demás Miguel.
@@ -27,6 +29,9 @@ links:
 - title: 'Perspicacia: «Miguel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Miguel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米迦勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E8%BF%A6%E5%8B%92/
 relations:
 - type: kin
   person: jehosafat
@@ -38,6 +43,8 @@ relations:
   reason: '2Cr 21:2: uno de los hijos del rey Jehosafat.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：约沙法王的儿子之一。
 - type: kin
   person: sefatias-hijo-de-jehosafat
   word: brother
@@ -47,5 +54,15 @@ relations:
   reason: '2Cr 21:2: los dos están entre los hijos de Jehosafat, hermanos de Jehoram.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下21:2：两人都在约沙法的儿子中，是约兰的兄弟。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 约沙法王的儿子，被兄弟约兰杀死（代下21:2-4）；不是天使长，也不是西帖的父亲，也不是其他的米迦勒。
+  name: 米迦勒
+  reason: 《洞悉圣经》“米迦勒”第7条；代下21:1-4。
+  summary: 犹大王约沙法的儿子。他和兄弟们一样得了礼物和坚固城；长子约兰登基后把他杀了。
+  checked_on: '2026-11-27'
+  status: pending

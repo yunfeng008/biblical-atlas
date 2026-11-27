@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 980-978 a.e.c.
+  zh:
+    text: '公元前980–978年'
 places:
 - jerusalen
 summary: Tres años de reinado en Jerusalén.
@@ -23,3 +25,10 @@ sources:
 search: Abías rey
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '亚比雅在犹大作王'
+  summary: '在耶路撒冷作王三年。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。在位年数见代下13章。'
+  search: '亚比雅 王'
+  checked_on: '2026-11-27'
+  status: pending

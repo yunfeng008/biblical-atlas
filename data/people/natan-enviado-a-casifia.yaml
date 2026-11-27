@@ -3,6 +3,8 @@ id: natan-enviado-a-casifia
 name: Natán
 names:
 - name: Natán
+  zh:
+    name: 拿单
 perspicacia: 1200003184#5
 disambiguation: El jefe que Esdras envió a Casifía (Esd 8:16), núm. 5 de Perspicacia; no el profeta ni los otros Natán que
   numera.
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Natán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%8D%95/
 relations:
 - type: accompanies
   person: esdras
@@ -34,6 +39,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: true
   sources:
   - esdras-8
@@ -42,5 +49,15 @@ relations:
     que iban con Esdras.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:15、16：他在亚哈瓦的营地，以斯拉派他去找利未人；《洞悉圣经》把他列在和以斯拉同去的人中。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以斯拉派往迦西斐雅的首领（拉8:16），《洞悉圣经》第5条；不是先知，也不是所数的其他拿单。
+  name: 拿单
+  reason: 《洞悉圣经》“拿单”第5条；拉8:15-17。
+  summary: 被掳之民的首领。从亚哈瓦出发，以斯拉派他和另外十个人到迦西斐雅，到易多那里，要请利未人在圣殿供职（拉8:16、17）。
+  checked_on: '2026-11-27'
+  status: pending

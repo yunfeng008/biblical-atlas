@@ -4,6 +4,9 @@ name: Casifía
 names:
 - name: Casifía
   note: Quizá significa «lugar de plateros» (Perspicacia).
+  zh:
+    name: 迦西斐雅
+    note: 可能意思是“银匠的地方”（《洞悉圣经》）。
 type: region
 lat: null
 lon: null
@@ -27,6 +30,10 @@ candidates:
     el sitio ni si era ciudad o distrito.'
   coord_source: calculation
   note: 'Centro: el de la zona del río Ahavá, 190 km al noroeste del punto de OpenBible de Babilonia. Radio nuestro.'
+  zh:
+    name: 在巴比伦，靠近亚哈瓦河
+    reason: 《洞悉圣经》“迦西斐雅”：可能在巴比伦，似乎靠近以斯拉一行人扎营的地方；没有说清地点，也没有说它是城市还是地区。
+    note: 中心：亚哈瓦河地区的中心，在 OpenBible 的巴比伦点西北190公里。半径是我们定的。
 summary: Lugar, ciudad o distrito, probablemente de Babilonia y cercano al río Ahavá. Allí vivían Idó y los siervos del templo
   a quienes Esdras pidió levitas en 468 a.e.c.
 reason: Perspicacia «Casifía»; Esd 8:17-20.
@@ -39,5 +46,15 @@ links:
 - title: 'Perspicacia: «Casifía»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Casif%C3%ADa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“迦西斐雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E8%A5%BF%E6%96%90%E9%9B%85/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 迦西斐雅
+  summary: 一个地方、城市或地区，可能在巴比伦，靠近亚哈瓦河。易多和圣殿的仆人在那里住着，以斯拉在公元前468年向他们要利未人。
+  reason: 《洞悉圣经》“迦西斐雅”；拉8:17-20。
+  checked_on: '2026-11-25'
+  status: pending

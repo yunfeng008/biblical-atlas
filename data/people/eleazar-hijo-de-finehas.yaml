@@ -3,6 +3,8 @@ id: eleazar-hijo-de-finehas
 name: Eleazar
 names:
 - name: Eleazar
+  zh:
+    name: 以利亚撒
 perspicacia: 1200001287#5
 disambiguation: El hijo de Finehás de Esd 8:33, núm. 5 de Perspicacia; no el hijo de Aarón ni los otros Eleazar que numera.
 distinct_from:
@@ -23,6 +25,9 @@ links:
 - title: 'Perspicacia: «Eleazar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eleazar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利亚撒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BA%9A%E6%92%92/
 relations:
 - type: kin
   person: finehas-levita
@@ -34,5 +39,15 @@ relations:
   reason: 'Esd 8:33: Eleazar hijo de Finehás.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉8:33：以利亚撒是非尼哈的儿子。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 拉8:33非尼哈的儿子以利亚撒，《洞悉圣经》第5条；不是亚伦的儿子，也不是《洞悉圣经》编号的其他以利亚撒。
+  name: 以利亚撒
+  reason: 《洞悉圣经》“以利亚撒”第5条；拉8:33。
+  summary: 一位非尼哈的儿子（拉8:33）。以斯拉一行人到达后第四天（公元前468年），在圣殿交出银子、金子和器皿时，他和米利末在一起。
+  checked_on: '2026-11-27'
+  status: pending

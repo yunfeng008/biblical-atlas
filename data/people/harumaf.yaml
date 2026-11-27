@@ -3,6 +3,8 @@ id: harumaf
 name: Harumaf
 names:
 - name: Harumaf
+  zh:
+    name: 哈路抹
 perspicacia: '1200001896'
 summary: Padre, o antepasado, del Jedayá que reparó la muralla de Jerusalén enfrente de su casa.
 reason: Perspicacia «Harumaf»; Ne 3:10.
@@ -13,5 +15,15 @@ links:
 - title: 'Perspicacia: «Harumaf»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Harumaf/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈路抹”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%B7%AF%E6%8A%B9/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 哈路抹
+  reason: 《洞悉圣经》“哈路抹”；尼3:10。
+  summary: 耶大雅的父亲（或先祖），耶大雅在他自己房屋对面修补耶路撒冷的城墙。
+  checked_on: '2026-11-27'
+  status: pending

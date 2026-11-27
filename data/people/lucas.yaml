@@ -3,6 +3,8 @@ id: lucas
 name: Lucas
 names:
 - name: Lucas
+  zh:
+    name: '路加'
 disambiguation: El médico compañero de Pablo, que escribió el tercer Evangelio y Hechos. Perspicacia no ve base para identificarlo
   con Lucio de Cirene ni con Lucio, el pariente de Pablo.
 distinct_from:
@@ -23,19 +25,29 @@ links:
 - title: 'Perspicacia: «Lucas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lucas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“路加”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B7%AF%E5%8A%A0/'
 - title: Hechos 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/16/
   type: bible
+  zh:
+    title: '使徒行传 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/16/'
 perspicacia: '1200002790'
 history:
 - date: '2026-09-29'
   change: La relación con Pablo de 56-61 cita ahora Col 4:14, donde Lucas manda saludos desde Roma (Perspicacia «Lucas», c.
     60-61); el resto de la lista no cambia.
   source: colosenses-4
+  zh:
+    change: '与保罗56–61年的关系现在引用西4:14，路加在那里从罗马问候（《洞悉圣经》“路加”，约60–61年）；其余不变。'
 - date: '2026-10-14'
   change: La relación con Pablo de 56-61 pasa a decir colaborador, como lo llama Flm 24 (Perspicacia «Lucas»); el resto de
     la lista no cambia.
   source: filemon-1
+  zh:
+    change: '与保罗56–61年的关系改为同工，如门24所称（《洞悉圣经》“路加”）；其余不变。'
 checked_on: '2026-10-14'
 status: verified
 relations:
@@ -49,6 +61,8 @@ relations:
     type: anchored
     chronology: tnm
     text: primavera de 50 e.c.
+    zh:
+      text: '公元50年春天'
   inferred: false
   sources:
   - it-lucas
@@ -58,6 +72,8 @@ relations:
     de 50 (estudio 3, párr. 24).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '“我们”段落从特罗亚开始，一直写到腓立比（徒16:10-17）。他们在50年春天渡海到欧洲（研究3，第24段）。'
 - type: accompanies
   person: pablo
   word: fellow_worker
@@ -81,6 +97,8 @@ relations:
     a los colosenses (Col 4:14) y Pablo lo llama colaborador (Flm 24).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '“我们”在腓立比重现，一直写到耶路撒冷；后来他和保罗一起去罗马（从徒20:5和27:1开始），在那里问候歌罗西人（西4:14），保罗称他为同工（门24）。'
 - type: accompanies
   person: pablo
   date:
@@ -100,6 +118,8 @@ relations:
     hacia 65.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '“只有路加在我这里”（提后4:11）：保罗去世前不久，路加仍在他身边。圣经卷目把提摩太后书定在约65年。'
 - type: lived_in
   place: filipos
   date:
@@ -120,3 +140,12 @@ relations:
     a la vuelta en la Pascua de 56 (estudio 3, párr. 24 y 26).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》认为他可能在第二次和第三次旅程之间留在腓立比。从50年经过腓立比到56年逾越节回来（研究3，第24、26段）。'
+zh:
+  name: '路加'
+  disambiguation: '保罗的同伴医生，写了第三卷福音书和使徒行传。《洞悉圣经》认为没有根据把他认定为古利奈人路求或保罗的亲属路求。'
+  summary: '陪伴保罗的医生；写了第三卷福音书和使徒行传。“我们”段落显示他何时和保罗同行。'
+  reason: '《洞悉圣经》“路加”认定他为使徒行传的作者，并指出书中三处第一人称复数叙述（从徒16:10、20:5和27:1开始）。'
+  checked_on: '2026-11-25'
+  status: pending

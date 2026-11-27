@@ -3,8 +3,13 @@ id: abias-de-juda
 name: Abías
 names:
 - name: Abías
+  zh:
+    name: 亚比雅
 - name: Abiyam
   note: Así lo llaman 1Re 14:31 y 15:1-8; la nota de 14:31 dice que también se llamaba Abías.
+  zh:
+    name: 亚比央
+    note: 王上14:31和15:1-8这样称呼他；14:31的注释说，他也叫亚比雅。
 disambiguation: Segundo rey de Judá; no es el hijo de Jeroboán que murió joven ni el sacerdote de tiempos de David que dio
   nombre a una división.
 date:
@@ -15,6 +20,8 @@ date:
   type: anchored
   chronology: tnm
   text: 980-978 a.e.c.
+  zh:
+    text: 公元前980-978年
 summary: Hijo de Rehoboam y Maacá. Venció a Jeroboán, que le doblaba en soldados, y le quitó Betel, Jesaná y Efrén, pero no
   quitó la idolatría del país. Tuvo 14 esposas, 22 hijos y 16 hijas.
 reason: Perspicacia «Abías», núm. 5; 2Cr 13:1-20 y 1Re 15:1-8.
@@ -32,9 +39,15 @@ links:
 - title: 'Perspicacia: «Abías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ab%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E9%9B%85/
 - title: 2 Crónicas 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/13/
   type: bible
+  zh:
+    title: 历代志下 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/13/
 relations:
 - type: kin
   person: rehoboam
@@ -51,6 +64,8 @@ relations:
   reason: Rehoboam lo prefirió entre sus hijos para sucederle (2Cr 11:20-22).
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 罗波安在儿子当中最看重他，立他为继承人（代下11:20-22）。
 - type: succeeds
   person: rehoboam
   inferred: false
@@ -62,6 +77,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: 父亲死后他登基作王（王上14:31）。
 - type: kin
   person: maaca-hija-de-uriel
   word: mother
@@ -74,6 +91,8 @@ relations:
   reason: 1Re 15:2 da a Maacá, nieta de Abisalom, como su madre.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:2说玛迦是他的母亲，她是押沙龙的孙女。
 - type: kin
   person: david
   word: ancestor
@@ -83,6 +102,8 @@ relations:
   reason: 1Re 15:3 llama a David su antepasado.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上15:3称大卫是他的先祖。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -92,6 +113,8 @@ relations:
   reason: '1Re 15:2: reinó tres años en Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:2：他在耶路撒冷作王三年。
 - type: tie
   person: jeroboan-i
   word: enemy
@@ -103,6 +126,8 @@ relations:
   reason: '1Re 15:7: hubo guerra entre Abiyam y Jeroboán; 2Cr 13 cuenta la batalla.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:7：亚比央和耶罗波安之间有战争；代下13记载了这场战役。
 - type: died_in
   place: jerusalen
   inferred: true
@@ -113,6 +138,8 @@ relations:
     reinaba.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:8记载他葬在大卫城，没有说他死在哪里；我们采用安葬地，也就是他作王的城市。
 - type: tie
   person: tabrimon
   word: ally
@@ -123,6 +150,8 @@ relations:
   reason: '1Re 15:19: Asá habla del pacto que hubo entre su padre, Abiyam, y Tabrimón, el padre de Ben-Hadad.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上15:19：亚撒提到他的父亲亚比央和他伯利们的父亲便哈达之间有约。
 - type: kin
   person: atai-hijo-de-rehoboam
   word: brother
@@ -132,6 +161,8 @@ relations:
   reason: 2Cr 11:20 nombra a los cuatro hijos de Maacá, y 11:22 pone a Abías al frente de sus hermanos.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:20列出玛迦的四个儿子，11:22让亚比雅领导他的兄弟们。
 - type: kin
   person: ziza-hijo-de-rehoboam
   word: brother
@@ -141,6 +172,8 @@ relations:
   reason: 2Cr 11:20 nombra a los cuatro hijos de Maacá, y 11:22 pone a Abías al frente de sus hermanos.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:20列出玛迦的四个儿子，11:22让亚比雅领导他的兄弟们。
 - type: kin
   person: selomit-hijo-de-rehoboam
   word: brother
@@ -150,17 +183,25 @@ relations:
   reason: 2Cr 11:20 nombra a los cuatro hijos de Maacá, y 11:22 pone a Abías al frente de sus hermanos.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下11:20列出玛迦的四个儿子，11:22让亚比雅领导他的兄弟们。
 perspicacia: 1200000041#5
 history:
 - date: '2026-09-29'
   change: Se añade el sacerdote Abías de Lu 1:5 (Perspicacia «Abías», núm. 4) entre sus homónimos.
   source: lucas-1
+  zh:
+    change: 把路1:5的祭司亚比雅（《洞悉圣经》“亚比雅”第4条）加进他的同名人物中。
 - date: '2026-09-30'
   change: 1Re 14:31 ya lo llama Abiyam; la nota solo citaba el capítulo 15.
   source: 1-reyes-14
+  zh:
+    change: 王上14:31已经称他为亚比央；注释只引用了第15章。
 - date: '2026-10-13'
   change: El resumen nombra las tres ciudades que tomó y su familia, que da 2Cr 13:19, 21.
   source: 2-cronicas-13
+  zh:
+    change: 摘要提到了他夺取的三座城和他的家庭，见代下13:19、21。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -172,3 +213,11 @@ distinct_from:
 - abias-hijo-de-beker
 - abias-sacerdote-firmante
 - abias-sacerdote-de-zorobabel
+
+zh:
+  disambiguation: 犹大第二位王；不是年幼夭折的耶罗波安之子，也不是大卫时代给一个祭司班次命名的祭司。
+  name: 亚比雅
+  reason: 《洞悉圣经》“亚比雅”第5条；代下13:1-20和王上15:1-8。
+  summary: 罗波安和玛迦的儿子。他打败了兵力比他多一倍的耶罗波安，夺取伯特利、耶沙拿和以法莲，却没有除掉国内的偶像崇拜。他有14个妻子、22个儿子和16个女儿。
+  checked_on: '2026-11-27'
+  status: pending

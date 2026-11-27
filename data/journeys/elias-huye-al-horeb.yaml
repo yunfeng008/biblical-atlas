@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 940 y 921 a.e.c. (tiempo narrativo: después del Carmelo y antes de la viña de Nabot)'
+  zh:
+    text: '公元前940年到921年之间（叙事时间：迦密山之后、拿伯的葡萄园之前）'
 narrative_order:
   series: elias-profeta
   order: 3
@@ -41,6 +43,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 940 y 921 a.e.c. (tiempo narrativo: después del Carmelo y antes de la viña de Nabot)'
+    zh:
+      text: '公元前940年到921年之间（叙事时间：迦密山之后、拿伯的葡萄园之前）'
   note: Recibe la amenaza de Jezabel.
   reason: 1Re 19:1, 2 sigue a 18:46, que lo deja en Jezreel. Fecha del suceso jezabel-jura-matar-a-elias.
   sources:
@@ -49,6 +53,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他收到耶洗别的威胁。'
+    reason: '王上19:1、2接续18:46，那里说他留在耶斯列。日期见“耶洗别发誓要杀以利亚”事件。'
 - order: 2
   place: beer-seba
   reference: 1Re 19:3-7
@@ -60,6 +67,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 940 y 921 a.e.c. (tiempo narrativo: después del Carmelo y antes de la viña de Nabot)'
+    zh:
+      text: '公元前940年到921年之间（叙事时间：迦密山之后、拿伯的葡萄园之前）'
   note: Deja allí a su ayudante. La retama donde lo alimenta el ángel está a un día de camino, en el desierto.
   reason: 1Re 19:3 dice que llegó a Beer-Seba, en Judá. Fecha del suceso un-angel-alimenta-a-elias-en-el-desierto.
   sources:
@@ -68,6 +77,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他把仆人留在那里。天使喂养他的那棵罗腾树在旷野里，离那里有一天的路程。'
+    reason: '王上19:3说他到了犹大的别是巴。日期见“以利亚逃到旷野，一位天使给他吃的”事件。'
 - order: 3
   place: monte-sinai
   reference: 1Re 19:8-18
@@ -79,6 +91,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 940 y 921 a.e.c. (tiempo narrativo: después del Carmelo y antes de la viña de Nabot)'
+    zh:
+      text: '公元前940年到921年之间（叙事时间：迦密山之后、拿伯的葡萄园之前）'
   note: Horeb, nombre que ya tiene la ficha. Pasa la noche en una cueva y oye la voz de Jehová.
   reason: 1Re 19:8 lo lleva en cuarenta días al Horeb. Fecha del suceso jehova-habla-a-elias-en-el-horeb.
   sources:
@@ -87,6 +101,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '何烈山，档案里已经有这个名字。他在洞里过夜，听见耶和华的声音。'
+    reason: '王上19:8说他走了四十天来到何烈山。日期见“耶和华在何烈山向以利亚说话”事件。'
 - order: 4
   place: abel-mehola
   reference: 1Re 19:19-21
@@ -98,6 +115,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 940 y 921 a.e.c. (tiempo narrativo: después del Carmelo y antes de la viña de Nabot)'
+    zh:
+      text: '公元前940年到921年之间（叙事时间：迦密山之后、拿伯的葡萄园之前）'
   note: Encuentra a Eliseo arando. Jehová lo había mandado al desierto de Damasco, pero el texto no dice que llegara.
   reason: 'El texto no nombra el lugar: Abel-Meholá sale de 1Re 19:16 y de Perspicacia «Elías», núm. 1. Fecha del suceso elias-llama-a-eliseo.'
   sources:
@@ -106,4 +125,13 @@ stops:
   - it-abel-mehola
   - tnm-a6-a
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '他遇见正在耕地的以利沙。耶和华曾叫他往大马士革的旷野去，但经文没有说他到了那里。'
+    reason: '经文没有提到这个地方：亚伯米何拉出自王上19:16和《洞悉圣经》“以利亚”第1条。日期见“以利亚呼召以利沙，以利沙丢下犁跟随他”事件。'
+zh:
+  name: '以利亚逃往何烈山'
+  summary: '耶洗别发誓要杀他，以利亚逃往别是巴。再往旷野走一天，天使给他的饼使他有力气，走了四十天来到何烈山。回来时，他呼召以利沙作继承人。'
+  reason: '王上19:1-21按次序给出各站。日期见“耶洗别发誓要杀以利亚”“以利亚逃到旷野，一位天使给他吃的”“耶和华在何烈山向以利亚说话”和“以利亚呼召以利沙，以利沙丢下犁跟随他”事件。'
+  checked_on: '2026-11-25'
   status: pending

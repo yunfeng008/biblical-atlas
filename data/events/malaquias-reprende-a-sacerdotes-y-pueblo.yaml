@@ -2,6 +2,8 @@
 id: malaquias-reprende-a-sacerdotes-y-pueblo
 title: Malaquías reprende a los sacerdotes y al pueblo
 date:
+  zh:
+    text: '公元前443年之后'
   from: -442
   to: -442
   precision: year
@@ -47,22 +49,46 @@ links:
 - title: Malaquías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Malaqu%C3%ADas/1/
   type: bible
+  zh:
+    title: '玛拉基书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%8E%9B%E6%8B%89%E5%9F%BA%E4%B9%A6/1/'
 - title: Malaquías 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Malaqu%C3%ADas/2/
   type: bible
+  zh:
+    title: '玛拉基书 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%8E%9B%E6%8B%89%E5%9F%BA%E4%B9%A6/2/'
 - title: Malaquías 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Malaqu%C3%ADas/3/
   type: bible
+  zh:
+    title: '玛拉基书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%8E%9B%E6%8B%89%E5%9F%BA%E4%B9%A6/3/'
 - title: Malaquías 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Malaqu%C3%ADas/4/
   type: bible
+  zh:
+    title: '玛拉基书 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%8E%9B%E6%8B%89%E5%9F%BA%E4%B9%A6/4/'
 - title: 'Perspicacia: «Malaquías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Malaqu%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“玛拉基书”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%8B%89%E5%9F%BA%E4%B9%A6/'
 history:
 - date: '2026-10-14'
   change: Nehemías separa su regreso a Jerusalén (Ne 13:6, 7) en un suceso propio; Malaquías, posterior a ese regreso, pasa
     a colgar de él.
   source: nehemias-13
+  zh:
+    change: '尼希米把他返回耶路撒冷（尼13:6、7）分作一个独立事件；玛拉基书晚于那次返回，就挂靠在它之下。'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '玛拉基斥责祭司和人民'
+  summary: '圣殿重建之后，玛拉基谴责献上残缺牲畜的祭司，以及离婚和不纳十分之一的人民。他宣告使者要来、耶和华要来到他的圣殿，以及他的大日子。'
+  reason: '《洞悉圣经》「玛拉基书」「写于何时」，以及《圣经全部是受上帝感示的，都是有益的》第39卷第3段：在公元前443年之后，尼希米已回来。《圣经全部是受上帝感示的，都是有益的》和表格：写于耶路撒冷；经文没有说他在哪里讲话，也没有提到任何人。'
+  checked_on: '2026-11-25'
+  status: pending

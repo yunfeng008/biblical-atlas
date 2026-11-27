@@ -40,11 +40,26 @@ links:
 - title: 2 Pedro 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-pedro/1/
   type: bible
+  zh:
+    title: '彼得后书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%BD%BC%E5%BE%97%E5%90%8E%E4%B9%A6/1/'
 - title: 'Perspicacia: «Pedro, Cartas de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pedro-Cartas-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“彼得书信”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BD%BC%E5%BE%97%E4%B9%A6%E4%BF%A1/'
 search: segunda carta de Pedro
 note: 'Orden 2854 en hechos, compartido con la primera carta, como Efesios y Epafras comparten el 2831: el estudio 3 la pone
   en 64, antes del segundo encierro de Pablo (2855, c. 65); el 2856 la dejaría detrás.'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '彼得写第二封信'
+  summary: '彼得知道自己很快就要去世，再次写信给基督徒：要坚定蒙召，信赖预言，提防假教师，不要忘记耶和华的日子就要来到。'
+  reason: '圣经卷目和研究3：约64年，第一封信之后不久。《洞悉圣经》“彼得”说这封信写于巴比伦；圣经卷目（“巴比伦（？）”）、“彼得书信”和《圣经全部是受上帝感示的，都是有益的》对此存疑，所以在场者一栏是空的。看来写信时西拉不在。'
+  search: '彼得第二封信'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '使徒行传系列第2854号，与第一封信共用，如同“保罗在罗马坐监时写以弗所书”和“以巴弗向在罗马坐牢的保罗报告歌罗西的情况”共用2831号：研究3把它定在64年，在保罗第二次坐监（2855，约65年）之前；排2856号就落在后面了。'

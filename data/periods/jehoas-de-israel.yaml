@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 862-844 a.e.c.
+  zh:
+    text: '约公元前862–844年'
 places:
 - samaria
 summary: Tres años con su padre y dieciséis en solitario, en Samaria.
@@ -22,3 +24,10 @@ sources:
 search: Jehoás rey
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '约阿施在以色列作王'
+  summary: '与父亲共治三年，独自作王十六年，都在撒玛利亚。'
+  reason: '附表A6-A：“约哈斯与约阿施：三年”自约公元前862年起，“约阿施独自：十六年”自约公元前859年起（王下13:10）。'
+  search: '约阿施 王'
+  checked_on: '2026-11-27'
+  status: pending

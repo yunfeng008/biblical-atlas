@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'dentro de c. 47-48 e.c. (tiempo narrativo: orden cierto, fecha aproximada)'
+  zh:
+    text: '约公元47–48年之间（叙事时间：次序确定，日期是约数）'
 narrative_order:
   series: hechos
   order: 1420
@@ -31,6 +33,17 @@ links:
 - title: Hechos 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/14/
   type: bible
+  zh:
+    title: '使徒行传 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/14/'
 search: Derbe Pablo Bernabé discípulos
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '保罗和巴拿巴在特庇使人做门徒'
+  summary: '被石头打的第二天，保罗和巴拿巴动身前往吕卡尼的特庇。在那里他们传扬好消息，赢得不少门徒；记载中没有提到反对。'
+  reason: '徒14:20、21；《洞悉圣经》“特庇”第2段认为可能在47-48年冬天之前，属于研究3（第21段）47-48年的巡回。'
+  search: '特庇 保罗 巴拿巴 门徒'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: ismerai
 name: Ismerái
 names:
 - name: Ismerái
+  zh:
+    name: 益米莱
 perspicacia: '1200002218'
 summary: Benjamita, hijo o descendiente de Elpaal, jefe que vivió en Jerusalén.
 reason: Perspicacia «Ismerai»; 1Cr 8:18, 28.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Ismerai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ismerai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊施米莱”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E6%96%BD%E7%B1%B3%E8%8E%B1/
 relations:
 - type: kin
   person: elpaal
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 8:18 lo pone entre los hijos de Elpaal; Perspicacia «Ismerai» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:18把他列在以利巴力的儿子之中；《洞悉圣经》“益米莱”没有说明他是儿子还是后裔。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单里的父家首领都住在耶路撒冷。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 益米莱
+  reason: 《洞悉圣经》“益米莱”；代上8:18、28。
+  summary: 便雅悯人，是以利巴力的儿子或后裔，是住在耶路撒冷的首领。
+  checked_on: '2026-11-27'
+  status: pending

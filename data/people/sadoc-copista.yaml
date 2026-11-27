@@ -3,6 +3,8 @@ id: sadoc-copista
 name: Sadoc
 names:
 - name: Sadoc
+  zh:
+    name: '撒督'
 perspicacia: 1200004652#6
 summary: Copista que Nehemías puso al cargo de los almacenes de los levitas con Selemías y Pedaya. Perspicacia ve posible
   que sea el Sadoc que reparó el muro (Ne 3:29).
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Sadoc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sadoc/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒督”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E7%9D%A3/'
 relations:
 - type: accompanies
   person: selemias-encargado-de-los-almacenes
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 13:13: Nehemías los puso juntos al cargo de los almacenes.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '尼13:13：尼希米派他们一同管理库房。'
 - type: same_as
   person: sadoc-hijo-de-imer
   certainty: possible
@@ -34,6 +41,8 @@ relations:
   reason: 'Perspicacia «Sadoc», núm. 6: quizá el copista y el núm. 5, que reparó el muro, son un solo hombre.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“撒督”第6条：文士与修墙的第5条可能同属一人。'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -43,3 +52,10 @@ distinct_from:
 - sadoc-hijo-de-baana
 - sadoc-hijo-de-merayot
 disambiguation: 'Sadoc núm. 6 de Perspicacia: el copista de Ne 13:13; no los demás Sadoc que registra Perspicacia «Sadoc».'
+zh:
+  name: '撒督'
+  disambiguation: '《洞悉圣经》第6条撒督：尼13:13中的文士；不是《洞悉圣经》“撒督”所记的其他撒督。'
+  summary: '尼希米与示利米雅、毗大雅一同派他管理利未人库房的文士。《洞悉圣经》认为他可能是修墙的撒督（尼3:29）。'
+  reason: '《洞悉圣经》“撒督”第6条；尼13:13。'
+  checked_on: '2026-11-27'
+  status: pending

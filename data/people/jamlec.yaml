@@ -3,6 +3,8 @@ id: jamlec
 name: Jamlec
 names:
 - name: Jamlec
+  zh:
+    name: 雅勒
 perspicacia: '1200002317'
 summary: Jefe de Simeón. En días del rey Ezequías, con otros jefes, extendió el territorio de su tribu hasta el valle de Guedor.
 reason: Perspicacia «Jamlec»; 1Cr 4:34-41.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jamlec»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jamlec/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅米勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E7%B1%B3%E5%8B%92/
 relations:
 - type: lived_in
   place: guedor-de-simeon
@@ -22,5 +27,14 @@ relations:
   reason: '1Cr 4:41: los jefes de la lista se establecieron en los pastos de Guedor.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:41：名单里的首领们定居在基多的牧场。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅勒
+  reason: 《洞悉圣经》“雅勒”；代上4:34-41。
+  summary: 西缅的首领。在希西家王时代，他和其他首领一起把本支派的领土扩展到基多谷。
+  checked_on: '2026-11-27'
+  status: pending

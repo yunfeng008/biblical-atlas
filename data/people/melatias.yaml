@@ -3,6 +3,8 @@ id: melatias
 name: Melatías
 names:
 - name: Melatías
+  zh:
+    name: 米拉提雅
 perspicacia: '1200002968'
 summary: Gabaonita que en 455 a.e.c. reparó con Jadón un tramo de la muralla de Jerusalén. Los de Gabaón y Mizpá estaban bajo
   el gobernador persa de la región al oeste del Éufrates.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Melatías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Melat%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米拉提亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%8B%89%E6%8F%90%E4%BA%9A/
 relations:
 - type: lived_in
   place: gabaon
@@ -24,6 +29,8 @@ relations:
   reason: 'Ne 3:7: Melatías el gabaonita; eran hombres de Gabaón y de Mizpá.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:7：基遍人米拉提雅；他们是基遍人和米斯巴人。
 - type: accompanies
   person: jadon
   word: fellow_worker
@@ -35,11 +42,22 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   inferred: false
   sources:
   - nehemias-3
   reason: 'Ne 3:7: Melatías y Jadón repararon juntos el mismo tramo.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:7：米拉提雅和雅顿一起修了同一段城墙。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 米拉提雅
+  reason: 《洞悉圣经》“米拉提雅”；尼3:7。
+  summary: 基遍人，公元前455年和雅顿一起修了耶路撒冷城墙的一段。基遍人和米斯巴人受波斯河西省长的管辖。
+  checked_on: '2026-11-27'
+  status: pending

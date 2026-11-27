@@ -3,6 +3,8 @@ id: azarias-hijo-de-jeroham
 name: Azarías
 names:
 - name: Azarías
+  zh:
+    name: 亚撒利雅
 perspicacia: 1200000486#11
 disambiguation: Azarías hijo de Jeroham, jefe de cien en la coronación de Jehoás; no Azarías hijo de Obed, que pactó con él,
   ni los demás Azarías que numera Perspicacia.
@@ -42,6 +44,8 @@ date:
   type: anchored
   chronology: tnm
   text: 898 a.e.c.
+  zh:
+    text: 公元前898年
 summary: Hijo de Jeroham. Fue uno de los cinco jefes de cien con los que el sacerdote Jehoiadá pactó en 898 a.e.c. para quitar
   el trono a Atalía y coronar a Jehoás.
 reason: Perspicacia «Azarías», núm. 11, que da el año; 2Cr 23:1-15.
@@ -52,6 +56,9 @@ links:
 - title: 'Perspicacia: «Azarías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Azar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒利雅”
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/书籍/洞悉圣经/亚撒利雅/
 relations:
 - type: kin
   person: jeroham-padre-de-azarias
@@ -63,5 +70,15 @@ relations:
   reason: 2Cr 23:1 lo llama Azarías hijo de Jeroham.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下23:1称他为耶罗罕的儿子亚撒利雅。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 耶罗罕的儿子亚撒利雅，约阿施加冕时的百夫长；不是俄备得的儿子亚撒利雅（他和他一起立约），也不是《洞悉圣经》编号的其他亚撒利雅。
+  name: 亚撒利雅
+  reason: 《洞悉圣经》“亚撒利雅”第11条，给出了年份；代下23:1—15。
+  summary: 耶罗罕的儿子。公元前898年，他是与祭司耶何耶大立约的五个百夫长之一，目的是废黜亚他利雅、拥立约阿施为王。
+  checked_on: '2026-11-27'
+  status: pending

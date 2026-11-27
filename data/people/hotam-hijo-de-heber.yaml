@@ -3,6 +3,8 @@ id: hotam-hijo-de-heber
 name: Hotam
 names:
 - name: Hotam
+  zh:
+    name: 何坦
 perspicacia: 1200002092#1
 disambiguation: Hotam hijo de Héber, aserita; no el Hotam aroerita cuyos hijos estuvieron entre los guerreros de David.
 summary: Aserita, hijo de Héber. Perspicacia cree que probablemente es el Hélem del versículo 35.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Hotam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hotam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何坦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E5%9D%A6/
 relations:
 - type: kin
   person: heber-hijo-de-berias
@@ -24,7 +29,17 @@ relations:
   reason: 1Cr 7:32 lo cuenta entre los hijos de Héber.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:32把他算在希伯的儿子之中。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - hotam-el-aroerita
+
+zh:
+  disambiguation: 希伯的儿子何坦，亚设人；不是亚罗珥人何坦，他的儿子们在大卫的勇士之中。
+  name: 何坦
+  reason: 《洞悉圣经》“何坦”第1条；代上7:30-32。
+  summary: 亚设人，希伯的儿子。《洞悉圣经》认为他很可能就是第35节的希连。
+  checked_on: '2026-11-27'
+  status: pending

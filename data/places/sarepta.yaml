@@ -3,10 +3,15 @@ id: sarepta
 name: Sarepta
 names:
 - name: Sarepta
+  zh:
+    name: '撒勒法'
 - name: Sarafand
   modern: true
   note: Pueblo libanés que conserva el nombre, según Perspicacia y la nota de Lu 4:26; la ciudad antigua pudo quedar algo
     más allá en la costa.
+  zh:
+    name: '萨拉凡德'
+    note: '据《洞悉圣经》和路4:26的注释，这个黎巴嫩村庄保留了该名；古城可能位于海岸稍远处。'
 type: city
 lat: 33.464227
 lon: 35.295136
@@ -29,5 +34,15 @@ links:
 - title: 'Perspicacia: «Sarepta»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sarepta/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“撒勒法”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E5%8B%92%E6%B3%95/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '撒勒法'
+  summary: '沿海的一座腓尼基城镇，位于西顿和推罗之间，在以利亚的日子隶属西顿。那里有一个寡妇在饥荒中接待了先知，先知使她的儿子复活。'
+  reason: '《洞悉圣经》“撒勒法”及路4:26的研究注释，其中将其定在约当今黎巴嫩境内西顿南偏西南约13公里处（王上17:8-24）。OpenBible坐标：仅取该点。'
+  coord_note: 'OpenBible在萨拉凡德附近的点，据jw.org该地保留了这个名字；古城可能稍远一些，在同一海岸上。'
+  checked_on: '2026-11-27'
+  status: pending

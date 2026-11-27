@@ -3,6 +3,8 @@ id: ezer-hijo-de-jesua
 name: Ézer
 names:
 - name: Ézer
+  zh:
+    name: 以谢
 perspicacia: 1200001472#5
 disambiguation: El hijo de Jesúa, príncipe de Mizpá (Ne 3:19), núm. 5 de Perspicacia «Ézer»; no los otros Ézer que numera.
 distinct_from:
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Ézer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/%C3%89zer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%B0%A2/
 relations:
 - type: kin
   person: jesua-padre-de-ezer
@@ -32,5 +37,15 @@ relations:
   reason: 'Ne 3:19: Ézer hijo de Jesúa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:19：以谢是耶书亚的儿子。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 耶书亚的儿子、米斯巴的首领以谢（尼3:19），《洞悉圣经》“以谢”第5条；不是《洞悉圣经》编号的其他以谢。
+  name: 以谢
+  reason: 《洞悉圣经》“以谢”第5条；尼3:19。
+  summary: 耶书亚的儿子，米斯巴的首领。公元前455年，他在武库的上坡对面、城墙转弯之处修造了一段耶路撒冷的城墙。
+  checked_on: '2026-11-27'
+  status: pending

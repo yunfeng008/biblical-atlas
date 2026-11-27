@@ -3,6 +3,8 @@ id: suah
 name: Súah
 names:
 - name: Súah
+  zh:
+    name: 束亚
 perspicacia: '1200004088'
 summary: Sexto hijo de Abrahán y Queturá. Abrahán le dio regalos y lo mandó hacia el este. De él vienen los suhitas; el único
   que la Biblia nombra es Bildad, compañero de Job.
@@ -16,12 +18,21 @@ links:
 - title: 'Perspicacia: «Súah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%BAah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“书亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%A6%E4%BA%9A/
 - title: Job 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/job/2/
   type: bible
+  zh:
+    title: 约伯记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%BC%AF%E8%AE%B0/2/
 - title: Génesis 25 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/25/
   type: bible
+  zh:
+    title: 创世记 25（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/25/
 relations:
 - type: kin
   person: abrahan
@@ -34,6 +45,8 @@ relations:
   reason: 'Perspicacia «Súah»: hijo de Abrahán y de Queturá, su segunda esposa.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“束亚”：亚伯拉罕和基土拉（他的第二个妻子）的儿子。
 - type: kin
   person: quetura
   word: mother
@@ -45,5 +58,14 @@ relations:
   reason: 'Gé 25:1, 2: hijo de Abrahán y Queturá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创25:1、2：亚伯拉罕和基土拉的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 束亚
+  reason: 《洞悉圣经》“束亚”；伯2:11称比勒达为束亚人。
+  summary: 亚伯拉罕和基土拉的第六个儿子。亚伯拉罕给了他礼物，打发他往东边去。束亚人出自他；圣经提到的唯一一个束亚人是约伯的朋友比勒达。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: rehoboam
 name: Rehoboam
 names:
 - name: Rehoboam
+  zh:
+    name: '罗波安'
 date:
   from: -996
   to: -979
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 997-980 a.e.c.
+  zh:
+    text: '公元前997-980年'
 summary: Hijo de Salomón y de la ammonita Naamá. Lo coronaron en Siquem, pero su dureza hizo que diez tribus se fueran con
   Jeroboán. En su quinto año Sisac saqueó el templo.
 reason: Perspicacia «Rehoboam», párr. 1, 2 y 6; 1Re 12:1-20 y 14:21-26.
@@ -31,9 +35,15 @@ links:
 - title: 'Perspicacia: «Rehoboam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rehoboam/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“罗波安”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BD%97%E6%B3%A2%E5%AE%89/'
 - title: 1 Reyes 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/12/
   type: bible
+  zh:
+    title: '列王纪上 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/列王纪上/12/'
 relations:
 - type: kin
   person: salomon
@@ -52,6 +62,8 @@ relations:
   reason: 1Re 11:43 lo presenta como hijo y sucesor de Salomón.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '王上11:43把他列为所罗门的儿子和继承人。'
 - type: succeeds
   person: salomon
   inferred: false
@@ -64,6 +76,8 @@ relations:
   checked_on: '2026-10-13'
   office: king
   status: verified
+  zh:
+    reason: '父亲死后他登基（王上11:43）。'
 - type: kin
   person: naama-esposa-de-salomon
   word: mother
@@ -76,6 +90,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '王上14:21、31：他母亲名叫亚扪人拿玛。'
 - type: lived_in
   place: jerusalen
   sources:
@@ -87,6 +103,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '王上14:21：他在耶路撒冷作王十七年。'
 - type: died_in
   place: jerusalen
   sources:
@@ -97,6 +115,8 @@ relations:
   inferred: true
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '王上14:31记载他葬于大卫城，而非他死的地点；我们采用埋葬之地，即他作王的城。'
 - type: tie
   person: jeroboan-i
   word: enemy
@@ -108,6 +128,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 997-980 a.e.c.
+    zh:
+      text: '公元前997-980年'
   sources:
   - 1-reyes-14
   - it-rehoboam
@@ -118,6 +140,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '王上14:30：罗波安与耶罗波安在他整个统治期间常有争战；日期为A6-A。'
 - type: kin
   person: maaca-hija-de-uriel
   word: wife
@@ -131,6 +155,8 @@ relations:
     núm. 9. 1Re 15:2 la da como madre de Abiyam.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '代下11:20、21：他娶了押沙龙的孙女玛迦，爱她过于其他妻妾；《洞悉圣经》“玛迦”第9项。王上15:2称她为亚比雅的母亲。'
 - type: kin
   person: mahalat-hija-de-jerimot
   word: wife
@@ -142,6 +168,8 @@ relations:
   reason: '2Cr 11:18: Rehoboam se casó con Mahalat, nieta de David.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '代下11:18：罗波安娶了大卫的孙女玛哈拉。'
 - type: tie
   person: sisaq
   word: enemy
@@ -153,6 +181,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 993 a.e.c.
+    zh:
+      text: '公元前993年'
   inferred: false
   sources:
   - 2-cronicas-12
@@ -161,13 +191,25 @@ relations:
   reason: '2Cr 12:2-9: en el quinto año de Rehoboam, Sisac sube contra Jerusalén y se lleva sus tesoros.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: '代下12:2-9：罗波安第五年，示撒上来攻击耶路撒冷，夺去其中的宝物。'
 perspicacia: '1200003680'
 history:
 - date: '2026-09-30'
   change: La TNM escribe Sisac (1Re 11:40; 14:25); Sisaq es la forma de Perspicacia.
   source: 1-reyes-14
+  zh:
+    change: '《新世界译本》写作Sisac（王上11:40；14:25）；Sisaq是《洞悉圣经》的写法。'
 - date: '2026-10-13'
   change: 'La boda con Maacá pasa a inferred: false: 2Cr 11:20, 21 la cuenta, y antes solo se deducía de 1 Reyes y de Perspicacia.'
   source: 2-cronicas-11
+  zh:
+    change: '与玛迦的婚事改为inferred: false：代下11:20、21有记载，此前只从列王纪和《洞悉圣经》推断。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '罗波安'
+  summary: '所罗门与亚扪人拿玛的儿子。他在示剑被立为王，但因苛刻，十个支派随耶罗波安离去。他在位第五年，示撒掠夺了圣殿。'
+  reason: '《洞悉圣经》“罗波安”第1、2、6段；王上12:1-20和14:21-26。'
+  checked_on: '2026-11-27'
+  status: pending

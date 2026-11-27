@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：约书亚死后、耶弗他开始作士师之前）'
 narrative_order:
   series: jueces
   order: 4012
@@ -48,8 +50,21 @@ links:
 - title: Jueces 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/4/
   type: bible
+  zh:
+    title: '士师记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/4/'
 - title: Jueces 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/5/
   type: bible
+  zh:
+    title: '士师记 5（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/5/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '巴拉在基顺河边打败西西拉的军队'
+  summary: '西西拉带着九百辆战车来到基顺河。在底波拉的鼓励下，巴拉带着一万人从他泊山下来；耶和华使迦南人混乱，西西拉徒步逃跑，巴拉追赶军队直到夏罗设，一个不留。'
+  reason: '《洞悉圣经》“巴拉”、“西西拉”第1条和“隐多珥”：涨水的基顺河拖住了战车，逃亡的人倒在隐多珥一带（诗83:9、10），结束了士4:3的压迫。界限：约公元前1450年（研究3）和约公元前1173年（“耶弗他”）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c. (desde el mes de tisri)
+  zh:
+    text: '公元前607年（从提斯利月起）'
 companions:
 - jaazanias-jefe-militar
 - seraya-hijo-de-tanhumet
@@ -44,6 +46,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: '公元前607年'
     detail:
       month: tisri
   note: Rescatan a la gente que Ismael se había llevado de Mizpá y salen de aquí con ella.
@@ -55,6 +59,9 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '他们救出以实玛利从米斯巴掳走的人，带着他们从这里出发。'
+    reason: '耶41:12、16：他们在基遍的水边追上以实玛利，把获救的人从那里带走。日期见“以实玛利在米斯巴暗杀基大利”事件，在提斯利月：救援紧接着暗杀（耶41:4、11）。'
 - order: 2
   place: lugar-de-hospedaje-de-kimham
   reference: Jer 41:17–43:3
@@ -66,6 +73,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: '公元前607年'
   note: Aquí consultan a Jeremías, que va con ellos (Jer 42:2), y esperan diez días la respuesta de Jehová.
   reason: 'Jer 41:17: se detienen en el lugar de hospedaje de Kimham, junto a Belén, con la idea de seguir a Egipto. Fecha
     del suceso el-resto-de-juda-huye-a-egipto.'
@@ -77,6 +86,9 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '他们在这里求问耶利米，耶利米和他们在一起（耶42:2），等候耶和华的答复十天。'
+    reason: '耶41:17：他们停在伯利恒附近的基罕寓所，打算继续前往埃及。日期见“犹大剩下的人逃往埃及”事件。'
 - order: 3
   place: tahpanhes
   reference: Jer 43:5-13
@@ -88,6 +100,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: '公元前607年'
   note: Con ellos van Jeremías y Baruc (Jer 43:6). Como señal, Jeremías esconde piedras grandes junto al edificio del faraón.
     Jer 44:1 los sitúa después en Migdol, Nof y Patrós.
   reason: 'Jer 43:7: entran en Egipto y llegan hasta Tahpanhés. Fecha del suceso el-resto-de-juda-huye-a-egipto, 607 a.e.c.'
@@ -99,3 +113,12 @@ stops:
   - si-3
   checked_on: '2026-10-01'
   status: verified
+  zh:
+    note: '耶利米和巴录和他们在一起（耶43:6）。作为记号，耶利米在法老官邸旁边藏了几块大石头。耶44:1说他们后来到了密夺、挪弗和巴忒罗。'
+    reason: '耶43:7：他们进入埃及，一直来到答比匿。日期见“犹大剩下的人逃往埃及”事件，公元前607年。'
+zh:
+  name: '犹大剩下的人逃往埃及'
+  summary: '从以实玛利手中救出俘虏后，约哈难和其他首领在伯利恒附近等候耶和华的答复。虽然耶利米叫他们留下来，他们还是逃往埃及，把耶利米和巴录一起带到答比匿。'
+  reason: '研究3把暗杀基大利和逃往埃及定在公元前607年（事件见“以实玛利在米斯巴暗杀基大利”和“犹大剩下的人逃往埃及”）。《洞悉圣经》“约哈难”第5条记载这次行程。'
+  checked_on: '2026-11-25'
+  status: pending

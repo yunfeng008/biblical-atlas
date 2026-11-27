@@ -3,6 +3,8 @@ id: decapolis
 name: Decápolis
 names:
 - name: Decápolis
+  zh:
+    name: '低加波利'
 type: region
 lat: 32.716667
 lon: 35.8
@@ -26,8 +28,21 @@ links:
 - title: 'Perspicacia: «Decápolis»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dec%C3%A1polis/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“德卡波利斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BE%B7%E5%8D%A1%E6%B3%A2%E5%88%A9%E6%96%AF/'
 - title: Marcos 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/marcos/7/
   type: bible
+  zh:
+    title: '马可福音 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%8F%AF%E7%A6%8F%E9%9F%B3/7/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '低加波利'
+  summary: '希腊文化城市的联盟，大多在约旦河东，也是这些城市所在的地区。耶稣经过那里：在那里赶出鬼、治好一个聋子、喂饱四千男人。'
+  reason: '《洞悉圣经》“德卡波利斯”（第2、6、7、8段）解释这个联盟、它不明确的边界和耶稣的经过。图版B10标出它的城市。'
+  coord_note: '该地区的代表点，它没有明确的边界。'
+  checked_on: '2026-11-25'
+  status: pending

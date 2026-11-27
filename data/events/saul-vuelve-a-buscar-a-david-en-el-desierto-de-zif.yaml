@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1090 y c. 1080 a.e.c. (tiempo narrativo: tras la muerte de Samuel y antes de que David se refugie en Gat)'
+  zh:
+    text: 约公元前1090–约公元前1080年之间（叙事时间：撒母耳死后，大卫逃往迦特之前）
 narrative_order:
   series: 1-samuel
   order: 26001
@@ -37,10 +39,22 @@ links:
 - title: 1 Samuel 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/26/
   type: bible
+  zh:
+    title: 撒母耳记上 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/26/
 history:
 - date: '2026-09-29'
   change: 'Iba de 1107 a 1078 y se ordenaba antes de la muerte de Samuel y de Nabal. Ahora va de c. 1090 a c. 1080: 1Sa 26
     sigue a 1Sa 25 y precede a la huida a Gat.'
   source: 1-samuel-26
+  zh:
+    change: 原来从1107年到1078年，排在撒母耳和拿八去世之前。现在从约公元前1090年到约公元前1080年：撒上26跟在撒上25之后，在逃往迦特之前。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 扫罗再次到西弗旷野寻找大卫
+  summary: 西弗人再次向在基比亚的扫罗告密，说大卫藏在哈基拉山。王率三千精兵下去，在那里安营；大卫的探子证实了这一点。
+  reason: 《洞悉圣经》“西弗”第3条：第二次告密。年代：撒母耳死后（约公元前1090年或之后），大卫去迦特之前（约公元前1080年）。
+  checked_on: '2026-11-25'
+  status: pending

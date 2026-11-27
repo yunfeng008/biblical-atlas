@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1090 y c. 1080 a.e.c. (tiempo narrativo: tras la muerte de Samuel y antes de que David se refugie en Gat)'
+  zh:
+    text: '约公元前1090年到约1080年之间（叙事时间：撒母耳死后、大卫逃到迦特之前）'
 companions:
 - abner
 summary: Avisado otra vez por los de Zif, Saúl baja con 3.000 hombres y acampa en la colina de Hakilá. De noche David le quita
@@ -44,6 +46,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1090 y c. 1080 a.e.c. (tiempo narrativo: tras la muerte de Samuel y antes de que David se refugie en Gat)'
+    zh:
+      text: '约公元前1090年到约1080年之间（叙事时间：撒母耳死后、大卫逃到迦特之前）'
   note: null
   reason: '1Sa 26:1: los de Zif vuelven a Guibeá para decirle a Saúl dónde está David. Fecha: la del suceso saul-vuelve-a-buscar-a-david-en-el-desierto-de-zif.'
   sources:
@@ -53,6 +57,8 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒上26:1：西弗人再到基比亚，告诉扫罗大卫在哪里。日期：“扫罗再去西弗旷野找大卫”事件的日期。'
 - order: 2
   place: hakila
   reference: 1Sa 26:2-25
@@ -64,6 +70,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1090 y c. 1080 a.e.c. (tiempo narrativo: tras la muerte de Samuel y antes de que David se refugie en Gat)'
+    zh:
+      text: '约公元前1090年到约1080年之间（叙事时间：撒母耳死后、大卫逃到迦特之前）'
   note: Acampa junto al camino, frente a Jesimón, en el desierto de Zif.
   reason: '1Sa 26:2-12: Saúl baja al desierto de Zif y acampa en la colina de Hakilá, donde David entra de noche en el campamento.
     Fecha: la del suceso david-perdona-otra-vez-la-vida-a-saul.'
@@ -75,6 +83,9 @@ stops:
   - it-jonatan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在路边的哈基拉山安营，正对着耶是门，在西弗旷野。'
+    reason: '撒上26:2-12：扫罗下到西弗旷野，在哈基拉山安营，大卫夜间进入营地。日期：“大卫再次饶扫罗一命”事件的日期。'
 - order: 3
   place: guibea-de-benjamin
   reference: 1Sa 26:25
@@ -86,6 +97,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1090 y c. 1080 a.e.c. (tiempo narrativo: tras la muerte de Samuel y antes de que David se refugie en Gat)'
+    zh:
+      text: '约公元前1090年到约1080年之间（叙事时间：撒母耳死后、大卫逃到迦特之前）'
   note: El texto dice que regresó a su casa.
   reason: '1Sa 26:25: Saúl regresa a su casa, que estaba en Guibeá (1Sa 26:1; 15:34). Es deducción nuestra. Fecha: la del
     suceso david-perdona-otra-vez-la-vida-a-saul.'
@@ -95,4 +108,13 @@ stops:
   - tnm-tabla
   - it-jonatan
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '经文说他回自己的家去了。'
+    reason: '撒上26:25：扫罗回自己的家，家在基比亚（撒上26:1；15:34）。这是我们的推断。日期：“大卫再次饶扫罗一命”事件的日期。'
+zh:
+  name: '扫罗在哈基拉追赶大卫'
+  summary: '西弗人又来告密，扫罗带着3000人下去，在哈基拉山安营。夜间大卫拿走他的枪和水瓶，饶他一命，扫罗回家去了。'
+  reason: '撒上26:1-25记述出发、安营和返回；军长押尼珥睡在王旁边（26:5、7、14）。《洞悉圣经》“西弗”条第3条：第二次告密。哈基拉诸事件的日期。'
+  checked_on: '2026-11-27'
   status: pending

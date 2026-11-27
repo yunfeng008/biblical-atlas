@@ -2,6 +2,9 @@
 id: los-judios-de-susa-luchan-un-segundo-dia
 title: Los judíos de Susa luchan un segundo día
 date:
+  zh:
+    text: '公元前483年亚达月14日（我们推算）'
+    note: '《洞悉圣经》「普珥节」把哈曼的诏书定在第十二年尼散月13日，看来是公元前484年；亚达月，即同一年的第十二个月，落在公元前483年。'
   from: -482
   to: -482
   precision: day
@@ -37,5 +40,15 @@ links:
 - title: Ester 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/9/
   type: bible
+  zh:
+    title: '以斯帖记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/9/'
 checked_on: '2026-10-14'
 status: pending
+
+zh:
+  title: '书珊的犹太人在第二天作战'
+  summary: '以斯帖获得准许，书珊的犹太人在亚达月14日再次聚集，杀了300人，却没有动他们的财物。他们把哈曼众子的尸体挂起来；15日他们安息。'
+  reason: '斯9:15、18。《圣经全部是受上帝感示的，都是有益的》第17卷第15段：在书珊，战斗在14日继续，哈曼众子在第二天被挂起。没有具名人物行动。年份是我们推算的。'
+  checked_on: '2026-11-25'
+  status: pending

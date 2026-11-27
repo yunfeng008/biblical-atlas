@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 55 e.c.
+  zh:
+    text: '约公元55年'
 companions:
 - fortunato
 - acaico
@@ -37,6 +39,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 55 e.c.
+    zh:
+      text: '约公元55年'
   note: La casa de Estéfanas fue la primera de Acaya en creer.
   reason: 'El texto no dice de dónde salieron: 1Co 16:15, 17 los hace miembros de la congregación de Corinto. Salida deducida
     (regla 2b), año del suceso de la visita.'
@@ -45,6 +49,9 @@ stops:
   - it-estefanas
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '司提反那一家是亚该亚最先相信的。'
+    reason: '经文没有说他们从哪里出发：林前16:15、17说他们是哥林多会众的成员。出发地是推断（规则2b），年份见这次探访的事件。'
 - order: 2
   place: efeso
   reference: 1Co 16:8, 17, 18
@@ -56,6 +63,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 55 e.c.
+    zh:
+      text: '约公元55年'
   note: Perspicacia cree posible que llevaran de vuelta 1 Corintios.
   reason: '1Co 16:8, 17: Pablo, que está en Éfeso, se alegra de tenerlos allí. Suceso estefanas-fortunato-y-acaico-visitan-a-pablo,
     c. 55.'
@@ -64,3 +73,12 @@ stops:
   - it-estefanas
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '《洞悉圣经》认为他们可能把哥林多前书带了回去。'
+    reason: '林前16:8、17：保罗在以弗所，很高兴他们在那里。见“司提反那、福徒拿都和亚该古拜访保罗”事件，约55年。'
+zh:
+  name: '司提反那、福徒拿都和亚该古拜访保罗'
+  summary: '哥林多的三位弟兄，以司提反那为首，去以弗所看望保罗。他说他们的来访让他精神振奋，补上了会众不在身边的缺憾。'
+  reason: '《洞悉圣经》“司提反那”把这次探访定在以弗所，约55年；见“司提反那、福徒拿都和亚该古拜访保罗”事件。保罗在以弗所写信（林前16:8）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 976-975 a.e.c.
+  zh:
+    text: '约公元前976–975年'
 places:
 - tirza
 summary: Menos de dos años.
@@ -22,3 +24,10 @@ sources:
 search: Nadab rey
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '拿答在以色列作王'
+  summary: '不到两年。'
+  reason: '日期出自附表A6-A；本王在位到继任者登基为止。在位年数见王上15章。'
+  search: '拿答 王'
+  checked_on: '2026-11-27'
+  status: pending

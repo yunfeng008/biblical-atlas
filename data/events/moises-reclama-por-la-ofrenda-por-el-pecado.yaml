@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 8 de abib (nisán) de 1512 a.e.c.
+  zh:
+    text: '公元前1512年亚笔月（尼散月）8日'
   detail:
     month: nisan
     day: 8
@@ -37,8 +39,21 @@ links:
 - title: Levítico 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Lev%C3%ADtico/10/
   type: bible
+  zh:
+    title: '利未记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%A9%E6%9C%AA%E8%AE%B0/10/'
 - title: 'Perspicacia: «Itamar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Itamar/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以泰玛”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%B3%B0%E7%8E%9B/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '摩西追问赎罪祭的事，接受亚伦的回答'
+  summary: '摩西告诉亚伦和他两个还活着的儿子在哪里吃自己的一份。看见百姓的公山羊赎罪祭被烧了，他向以利亚撒和以他玛发怒；亚伦解释自己为什么没有吃，摩西接受了。'
+  reason: '利10:19说这事与首次献祭是同一天，按《洞悉圣经》“祭司”是公元前1512年尼散月8日。《洞悉圣经》“以他玛”记载了这件事。'
+  checked_on: '2026-11-25'
+  status: pending

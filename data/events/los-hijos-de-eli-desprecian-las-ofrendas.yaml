@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1180 y 1117 a.e.c. (tiempo narrativo: en la vejez de Elí, con Samuel niño en Siló)'
+  zh:
+    text: '约公元前1180年至公元前1117年之间（叙事时间：以利年老时，撒母耳还是孩子，在示罗）'
 narrative_order:
   series: 1-samuel
   order: 2012
@@ -36,5 +38,15 @@ links:
 - title: 1 Samuel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/2/
   type: bible
+  zh:
+    title: '撒母耳记上 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/2/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '以利的儿子们轻视祭物'
+  summary: '何弗尼和非尼哈在示罗作祭司，在烧脂油之前就向献祭的人索要肉，又与在门口伺候的妇女同寝。以利年纪很大，责备他们，却没有效果。'
+  reason: '撒母耳还是孩子，在示罗：他出生之后，约公元前1180年（诸书年表），在扫罗于1117年受膏之前（研究3）。《洞悉圣经》“以利1”第3段。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: enoc-hijo-de-jared
 name: Enoc
 names:
 - name: Enoc
+  zh:
+    name: 以诺
 date:
   from: -3403
   to: -3038
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: 3404-3039 a.e.c.
+  zh:
+    text: 公元前3404-3039年
 disambiguation: Enoc hijo de Jared, el que anduvo con Dios; no Enoc hijo de Caín ni la ciudad que Caín llamó así.
 summary: Séptimo en la línea desde Adán y padre de Matusalén. Anduvo con Dios y anunció su juicio contra los impíos. Dios
   le quitó la vida a los 365 años, antes de que sus opositores lo mataran.
@@ -28,9 +32,15 @@ links:
 - title: 'Perspicacia: «Enoc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Enoc/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以诺”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%AF%BA/
 - title: Génesis 5 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/5/
   type: bible
+  zh:
+    title: 创世记 5（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/5/
 not_claimed:
 - 'Que Dios se llevara a Enoc al cielo: Perspicacia lo descarta por Juan 3:13.'
 - 'Que Enoc escribiera el «Libro de Enoc»: es un apócrifo de siglos después.'
@@ -52,6 +62,8 @@ relations:
   reason: 'Gé 5:18: Jared tuvo a Enoc cuando contaba 162 años.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创5:18：雅列162岁时生了以诺。
 - type: kin
   person: adan
   word: ancestor
@@ -62,6 +74,8 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 犹14：他是从亚当算起的第七代人，《洞悉圣经》“以诺”第2条也这样说。
 - type: holds_office
   office: prophet
   sources:
@@ -71,3 +85,16 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 犹14：以诺针对不敬虔的人说预言；《洞悉圣经》“以诺”第2条称他为耶和华的先知。
+
+zh:
+  disambiguation: 雅列的儿子以诺，与上帝同行的那位；不是该隐的儿子以诺，也不是该隐用他命名的城。
+  name: 以诺
+  not_claimed:
+  - 上帝把以诺接到天上去了：《洞悉圣经》根据约3:13排除了这种说法。
+  - 以诺写了《以诺书》：那是几个世纪之后出现的伪经。
+  reason: 《洞悉圣经》“以诺”第2条（第3、4段）。研究3把他的出生定在公元前3404年、被接去定在公元前3039年。创5:18-24；犹14。
+  summary: 从亚当算起的第七代人，玛土撒拉的父亲。他与上帝同行，宣布上帝对不敬虔之人的审判。上帝在他365岁时取了他的性命，免得反对他的人杀害他。
+  checked_on: '2026-11-27'
+  status: pending

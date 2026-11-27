@@ -3,6 +3,8 @@ id: ahara
 name: Ahará
 names:
 - name: Ahará
+  zh:
+    name: 亚哈拉
 perspicacia: '1200000139'
 summary: Tercer hijo de Benjamín en 1Cr 8:1. Perspicacia cree que probablemente es el Ehí de Génesis 46 y el Ahiram de Números
   26.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Ahará»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahar%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚哈拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88%E6%8B%89/
 relations:
 - type: kin
   person: benjamin-hijo-de-jacob
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 8:1: Ahará fue el tercer hijo de Benjamín.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:1：亚哈拉是便雅悯的第三个儿子。
 - type: same_as
   person: ahiram
   certainty: probable
@@ -34,6 +41,8 @@ relations:
   reason: Perspicacia «Ahará» lo cree probablemente el Ahiram de la lista de Números (1Cr 8:1).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚哈拉”认为他很可能是民数记名单中的亚希兰（代上8:1）。
 - type: same_as
   person: ehi
   certainty: probable
@@ -44,6 +53,8 @@ relations:
   reason: Perspicacia «Ahará» lo cree probablemente el Ehí de la lista de Génesis (1Cr 8:1).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚哈拉”认为他很可能是创世记名单中的以希（代上8:1）。
 - type: same_as
   person: aher
   certainty: probable
@@ -54,5 +65,14 @@ relations:
   reason: Perspicacia «Aher» cree probable que Aher sea Ahiram o Ahará (1Cr 8:1).
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚辖”认为亚辖可能是亚希兰或亚哈拉（代上8:1）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚哈拉
+  reason: 《洞悉圣经》“亚哈拉”；代上8:1。
+  summary: 代上8:1中便雅悯的第三个儿子。《洞悉圣经》认为他很可能就是创世记46章的以希和民数记26章的亚希兰。
+  checked_on: '2026-11-27'
+  status: pending

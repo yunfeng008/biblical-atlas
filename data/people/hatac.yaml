@@ -3,6 +3,8 @@ id: hatac
 name: Hatac
 names:
 - name: Hatac
+  zh:
+    name: 哈他革
 perspicacia: '1200001913'
 summary: Eunuco del rey Asuero puesto al servicio de la reina Ester. Llevó los mensajes entre ella y Mardoqueo cuando se publicó
   la orden contra los judíos.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Hatac»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hatac/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈他革”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E4%BB%96%E9%9D%A9/
 relations:
 - type: tie
   person: jerjes-i
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯4:5：王的太监，王派他服侍以斯帖。
 - type: tie
   person: ester
   word: mistress
@@ -35,6 +42,8 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯4:5-10：王派他服侍王后，王后派他去和末底改说话。
 - type: lived_in
   place: susa
   inferred: true
@@ -44,5 +53,14 @@ relations:
   reason: 'Est 4:6, 8: sirve en el palacio y sale a la plaza de la ciudad donde se publicó la ley, Susa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯4:6、8：他在王宫里服侍，又走到城里的广场，律法就是在那里公布的，即书珊。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 哈他革
+  reason: 《洞悉圣经》“哈他革”；斯4:5-10。
+  summary: 亚哈随鲁王的太监，被派服侍以斯帖王后。当灭绝犹太人的命令公布后，他在王后和末底改之间传递消息。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: helon
 name: Helón
 names:
 - name: Helón
+  zh:
+    name: 希伦
 perspicacia: '1200001980'
 summary: Zabulonita, padre de Eliab, que fue jefe de Zabulón mientras Israel cruzaba el desierto.
 reason: Perspicacia «Helón»; Nú 1:9; 2:7.
@@ -16,5 +18,15 @@ links:
 - title: 'Perspicacia: «Helón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hel%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希伦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E4%BC%A6/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 希伦
+  reason: 《洞悉圣经》“希伦”；民1:9；2:7。
+  summary: 西布伦人，以利押的父亲；以色列人在旷野行进时，以利押是西布伦的首领。
+  checked_on: '2026-11-27'
+  status: pending

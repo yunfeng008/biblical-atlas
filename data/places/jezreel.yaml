@@ -3,9 +3,14 @@ id: jezreel
 name: Jezreel
 names:
 - name: Jezreel
+  zh:
+    name: '耶斯列'
 - name: Zerʽin (Tel Yizreʽel)
   modern: true
   note: Sitio con el que Perspicacia identifica hoy la ciudad, al NNE de Jenin.
+  zh:
+    name: '泽林（特尔耶斯列）'
+    note: '《洞悉圣经》如今用来指认该城的地点，在杰宁北面偏东。'
 type: city
 lat: 32.557853
 lon: 35.327953
@@ -32,8 +37,20 @@ links:
 - title: 'Perspicacia: «Jezreel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jezreel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶斯列”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E6%96%AF%E5%88%97/'
 - title: 1 Reyes 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/21/
   type: bible
+  zh:
+    title: '列王纪上 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/21/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '耶斯列'
+  summary: '以萨迦的一座城，俯瞰耶斯列谷。亚哈和约兰在那里有居所；拿伯的葡萄园在那里，耶户也在那里结果了耶洗别。'
+  reason: '《洞悉圣经》“耶斯列”，第4条，第4、5、10段：泽尔因（特尔伊兹雷尔），在杰宁东北偏北约11公里处；王上21和王的9。OpenBible：仅取该点。'
+  checked_on: '2026-11-27'
+  status: pending

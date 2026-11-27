@@ -3,6 +3,8 @@ id: eliezer-hijo-de-moises
 name: Eliezer
 names:
 - name: Eliezer
+  zh:
+    name: 以利以谢
 perspicacia: 1200001304#2
 disambiguation: Eliezer, hijo menor de Moisés; no Eliezer de Damasco, el siervo de Abrán, ni los demás del mismo nombre.
 distinct_from:
@@ -30,12 +32,21 @@ links:
 - title: 'Perspicacia: «Eliezer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliezer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利以谢”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BB%A5%E8%B0%A2/
 - title: Éxodo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/4/
   type: bible
+  zh:
+    title: 出埃及记 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/4/
 - title: Éxodo 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/18/
   type: bible
+  zh:
+    title: 出埃及记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/18/
 relations:
 - type: kin
   person: moises
@@ -49,6 +60,8 @@ relations:
   reason: 'Perspicacia «Eliezer», núm. 2: el menor de los dos hijos de Moisés, que Éx 4:20 lleva a Egipto.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以利以谢”第2条：他是摩西两个儿子中较小的一个，出4:20把他带去埃及。
 - type: kin
   person: zipora
   word: mother
@@ -60,6 +73,8 @@ relations:
   reason: 'Perspicacia «Ziporá»: ella dio a Moisés sus dos hijos, Guersom y Eliezer.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“西坡拉”：她给摩西生了两个儿子，革舜和以利以谢。
 - type: lived_in
   place: madian
   inferred: false
@@ -69,5 +84,15 @@ relations:
   reason: 'Éx 4:19, 20: sale de Madián con sus padres; Perspicacia «Ziporá».'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出4:19、20：他和父母一起离开米甸；《洞悉圣经》“西坡拉”。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 摩西的小儿子以利以谢；不是大马士革的以利以谢、亚伯兰的仆人，也不是其他同名的人。
+  name: 以利以谢
+  reason: 《洞悉圣经》“以利以谢”第2条和“西坡拉”；出4:20没有提儿子的名字，只说到儿子们；出18:4-6。
+  summary: 摩西和西坡拉的小儿子。父亲给他起这个名字，是因为上帝救他脱离了法老的刀剑。他和家人一起离开米甸，出埃及后，叶忒罗把他带到营地。
+  checked_on: '2026-11-27'
+  status: pending

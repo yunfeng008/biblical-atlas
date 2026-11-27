@@ -3,8 +3,13 @@ id: sara
 name: Sara
 names:
 - name: Sara
+  zh:
+    name: 撒拉
 - name: Sarái
   note: Nombre anterior (Gé 17:15); Perspicacia escribe Sarai.
+  zh:
+    name: 撒莱
+    note: 以前的名字（创17:15）；《洞悉圣经》写作Sarai。
 date:
   from: -1942
   to: -1880
@@ -13,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1943-1881 a.e.c. (de la entrada en Canaán a su muerte)
+  zh:
+    text: 公元前1943—1881年（从进入迦南到她去世）
 summary: Esposa y media hermana de Abrahán, diez años menor que él. Fue estéril hasta que Dios le permitió dar a luz a Isaac
   a los 90 años. Murió en Hebrón a los 127.
 reason: 'Perspicacia «Sara», párr. 1, 2, 9 y 10, y «Abrahán», párr. 16; Gé 12:5 y 21:1-7. Años: el estudio 3 pone la
@@ -40,9 +47,15 @@ links:
 - title: 'Perspicacia: «Sara»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sara/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E6%8B%89/
 - title: Génesis 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/21/
   type: bible
+  zh:
+    title: 创世记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/21/
 relations:
 - type: lived_in
   place: ur
@@ -53,6 +66,8 @@ relations:
   reason: 'Perspicacia «Sara», párr. 2 y 3: vivía en Ur cuando se casó y de allí salió con Abrahán hacia Harán.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“撒拉”第2、3段：她结婚时住在吾珥，后来从那里和亚伯拉罕一起往哈兰去。
 - type: died_in
   place: hebron
   date:
@@ -63,6 +78,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 1881 a.e.c.
+    zh:
+      text: 公元前1881年
   inferred: false
   sources:
   - it-abrahan
@@ -71,6 +88,8 @@ relations:
   reason: 'Perspicacia «Abrahán», párr. 16: Sara falleció en Hebrón, en 1881 a.e.c., con 127 años.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伯拉罕”第16段：撒拉在公元前1881年死在希伯仑，享年127岁。
 - type: kin
   person: tare
   word: father
@@ -82,6 +101,8 @@ relations:
   reason: Gé 11:31 la llama nuera de Taré; por Gé 20:12 era además hija de Taré, aunque de otra madre.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创11:31称她为他拉的儿媳；按创20:12，她还是他拉的女儿，只是母亲不同。
 - type: lived_in
   place: haran
   inferred: false
@@ -92,6 +113,8 @@ relations:
   reason: 'Gé 11:31: al llegar a Harán comenzaron a vivir allí.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创11:31：他们到了哈兰，就住在那里。
 - type: lived_in
   place: egipto
   inferred: false
@@ -101,6 +124,8 @@ relations:
   reason: 'Gé 12:10-20: estuvo con Abrán en Egipto durante el hambre, y el faraón se la llevó a su casa.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创12:10-20：饥荒期间，她和亚伯兰一起在埃及，法老把她带进王宫。
 - type: lived_in
   place: canaan
   inferred: false
@@ -110,6 +135,8 @@ relations:
   reason: 'Gé 12:5; 16:3: llegó a Canaán con Abrán y seguía allí diez años después.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创12:5；16:3：她和亚伯兰一起到了迦南，十年后还住在那里。
 - type: lived_in
   place: mamre
   inferred: false
@@ -118,6 +145,8 @@ relations:
   reason: 'Gé 18:1, 9, 10: estaba en la tienda de Abrahán, junto a los árboles de Mamré, cuando le anunciaron el hijo.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创18:1、9、10：有人向她宣告要生儿子时，她在亚伯拉罕的帐篷里，靠近幔利的橡树。
 - type: lived_in
   place: guerar
   inferred: false
@@ -126,6 +155,15 @@ relations:
   reason: 'Gé 20:1, 2: estaba con Abrahán en Guerar cuando el rey mandó llevársela.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创20:1、2：她和亚伯拉罕在基拉尔时，王派人把她带走。
 perspicacia: '1200003837'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 撒拉
+  reason: 《洞悉圣经》“撒拉”第1、2、9、10段和“亚伯拉罕”第16段；创12:5和21:1-7。年份：研究3把进入迦南定在公元前1943年，把她在希伯仑去世定在公元前1881年。
+  summary: 亚伯拉罕的妻子，也是他同父异母的妹妹，比他小十岁。她一直不生育，直到上帝让她在九十岁时生下以撒。她127岁死在希伯仑。
+  checked_on: '2026-11-27'
+  status: pending

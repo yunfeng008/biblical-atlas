@@ -4,8 +4,14 @@ name: Bézec
 names:
 - name: Bézec
   note: La de Jue 1:4, 5 (Perspicacia «Bézeq», núm. 1); no la de 1Sa 11:8, que es la núm. 2.
+  zh:
+    name: 比色
+    note: 士1:4、5的那个（《洞悉圣经》“比色”第1条）；不是撒上11:8的那个，那是第2条。
 - name: Bézeq
   note: Grafía de Perspicacia.
+  zh:
+    name: 比色
+    note: 《洞悉圣经》的拼法。
 type: city
 lat: 31.880322
 lon: 34.964918
@@ -26,8 +32,22 @@ links:
 - title: 'Perspicacia: «Bézeq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/B%C3%A9zeq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比色”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E8%89%B2/
 - title: Jueces 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/1/
   type: bible
+  zh:
+    title: 士师记 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/1/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 比色
+  summary: 犹大和西缅在这里打败了一万迦南人和比利洗人，俘虏了亚多尼比色。记载似乎把它放在耶路撒冷附近；有人提议把它定在贝兹卡废墟，在示非拉，基色东北。
+  reason: 《洞悉圣经》“比色”第1条；士1:4、5。不是撒上11:8的比色，在示剑东北（第2条）。OpenBible：只取这个点。
+  coord_note: 特尔贝兹卡，OpenBible 的第二个定点：就是《洞悉圣经》带着保留提议的贝兹卡废墟。第一个定点把它等同于撒上11:8的比色。
+  checked_on: '2026-11-25'
+  status: pending

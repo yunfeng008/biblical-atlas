@@ -3,6 +3,8 @@ id: cusan
 name: Cusán
 names:
 - name: Cusán
+  zh:
+    name: 古珊
 type: region
 lat: null
 lon: null
@@ -26,6 +28,10 @@ candidates:
     de 100 km es nuestro.'
   coord_source: openbible:a567e0e
   coord_url: https://www.openbible.info/geo/ancient/a567e0e/cushan
+  zh:
+    name: 米甸，如果古珊是它的另一个名字
+    reason: 《洞悉圣经》说，因为它和米甸地平行出现，古珊可能是米甸的另一个名字。
+    note: 中心：OpenBible 给古珊的第一个定点的第一个解析，就是米甸的点。100公里的半径是我们定的。
 - name: Tierra vecina de Madián, en Arabia
   geometry:
     type: zone
@@ -43,6 +49,10 @@ candidates:
   note: 'Centro: el punto de Madián en OpenBible. El radio de 250 km, que abarca las tierras vecinas, es nuestro.'
   coord_source: openbible:acc6d8e
   coord_url: https://www.openbible.info/geo/ancient/acc6d8e/midian
+  zh:
+    name: 米甸的邻国，在阿拉伯
+    reason: 《洞悉圣经》也把它看作米甸旁边的一个国家：有些古实人住在阿拉伯，库西这个名字指阿拉伯的民族。
+    note: 中心：OpenBible 的米甸点。250公里的半径涵盖了邻近的地方，是我们定的。
 summary: 'Tierra que Hab 3:7 nombra junto a Madián: sus tiendas se estremecen ante Jehová. Quizá sea otro nombre de Madián
   o un país vecino, en Arabia.'
 reason: 'Perspicacia «Cusán» y «Cus», núm. 2; Hab 3:7. Su sitio no se sabe: los dos candidatos son de Perspicacia y el punto,
@@ -58,8 +68,23 @@ links:
 - title: 'Perspicacia: «Cusán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cus%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“古珊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%A4%E7%8F%8A/
 - title: Habacuc 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/habacuc/3/
   type: bible
+  zh:
+    title: 哈巴谷书 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%88%E5%B7%B4%E8%B0%B7%E4%B9%A6/3/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 古珊
+  summary: 哈3:7和米甸一起提到的地方：它的帐篷在耶和华面前战兢。它可能是米甸的另一个名字，也可能是阿拉伯的一个邻国。
+  reason: 《洞悉圣经》“古珊”和“古实”第2条；哈3:7。它的地点不知道：两个候选地点都出自《洞悉圣经》，点出自 OpenBible。
+  not_claimed:
+  - 肯定古珊就是米甸那片地：《洞悉圣经》也留下了邻国的可能。
+  checked_on: '2026-11-25'
+  status: pending

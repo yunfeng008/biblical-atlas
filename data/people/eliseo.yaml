@@ -3,6 +3,8 @@ id: eliseo
 name: Eliseo
 names:
 - name: Eliseo
+  zh:
+    name: 以利沙
 date:
   from: -939
   to: -843
@@ -11,6 +13,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 940-844 a.e.c. (desde el reinado de Acab hasta el de Jehoás de Israel)
+  zh:
+    text: 约公元前940-844年（从亚哈作王到以色列王约阿施在位）
 summary: Hijo de Safat, de Abel-Meholá. Sirvió a Elías y lo sucedió hacia 917 con una doble porción de su espíritu. Profetizó
   unos sesenta años y murió en tiempos de Jehoás de Israel.
 reason: Perspicacia «Eliseo», párr. 1, 3, 5 y 26. Siguió a Elías en días de Acab (1Re 19:19-21), cuyo reinado empieza c. 940
@@ -32,9 +36,15 @@ links:
 - title: 'Perspicacia: «Eliseo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliseo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利沙”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%B2%99/
 - title: 2 Reyes 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/2/
   type: bible
+  zh:
+    title: 列王纪下 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/2/
 relations:
 - type: lived_in
   place: abel-mehola
@@ -45,6 +55,8 @@ relations:
   reason: Perspicacia «Abel-meholá» la llama su hogar; allí lo encontró Elías (1Re 19:16-19).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚伯米何拉”称那里是他的家乡；以利亚在那里找到他（王上19:16-19）。
 - type: succeeds
   person: elias-profeta
   inferred: false
@@ -56,6 +68,8 @@ relations:
   checked_on: '2026-09-29'
   office: prophet
   status: verified
+  zh:
+    reason: 以利亚在旋风中被接去时，他拾起以利亚掉下的外衣（王下2:11-14）。
 - type: tie
   person: elias-profeta
   word: master
@@ -70,6 +84,8 @@ relations:
     llaman a Elías su señor.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上19:19-21：以利沙离开犁，跟随以利亚并开始服侍他。王下2:3、5，先知门徒称以利亚为他的主人。
 - type: holds_office
   office: prophet
   inferred: false
@@ -81,6 +97,8 @@ relations:
     como profeta.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 耶和华吩咐以利亚膏他做先知（王上19:16）；《洞悉圣经》“以利沙”说他做先知约六十年。
 - type: kin
   person: safat-padre-de-eliseo
   word: father
@@ -94,6 +112,8 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上19:16、19：以利沙是沙法的儿子。
 - type: disciple_of
   person: elias-profeta
   inferred: false
@@ -102,6 +122,8 @@ relations:
   reason: '2Re 2:3, 5: los hijos de los profetas le avisan de que Jehová le va a quitar a su maestro.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下2:3、5：先知门徒告诉他，耶和华要把他的老师接去。
 - type: lived_in
   place: samaria
   inferred: false
@@ -115,14 +137,27 @@ relations:
     (5:3, 9); en 6:32 está sentado en ella durante el sitio.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下2:25：他回到撒马利亚。他在那里有房子：小女孩说到撒马利亚的先知，乃缦来到他门口（王下5:3、9）；被围困时他正坐在家里（王下6:32）。
 perspicacia: '1200001316'
 history:
 - date: '2026-09-30'
   change: La fecha empezaba en c. 917, cuando sucedió a Elías, pero Eliseo ya lo seguía y servía en días de Acab (1Re 19:19-21;
     Perspicacia «Eliseo», párr. 3).
   source: 1-reyes-19
+  zh:
+    change: 日期原来从约公元前917年（他接续以利亚时）算起，但以利沙在亚哈时代就已经跟随并服侍以利亚（王上19:19-21；《洞悉圣经》“以利沙”第3段）。
 - date: '2026-09-30'
   change: 'La razón explica el nuevo comienzo de la fecha: el reinado de Acab, cuando Eliseo empezó a seguir a Elías.'
   source: 1-reyes-19
+  zh:
+    change: 理由解释日期新的起点：亚哈作王的时候，以利沙开始跟随以利亚。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 以利沙
+  reason: 《洞悉圣经》“以利沙”第1、3、5和26段。他在亚哈时代跟随以利亚（王上19:19-21），亚哈开始作王约在公元前940年（A6-A）；他死时是以色列王约阿施在位，约阿施的统治约在公元前844年结束（A6-A）。
+  summary: 沙法的儿子，亚伯米何拉人。他服侍以利亚，并在约公元前917年接续他，得了加倍的感动。做了约六十年先知，在以色列王约阿施时代去世。
+  checked_on: '2026-11-27'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 917 y 844 a.e.c. (tiempo narrativo: después de que Eliseo sucediera a Elías y antes de su muerte)'
+  zh:
+    text: '公元前917至844年间（叙事时间：以利沙接续以利亚之后、去世之前）'
 narrative_order:
   series: 2-reyes
   order: 6001
@@ -33,5 +35,15 @@ links:
 - title: 2 Reyes 6 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/6/
   type: bible
+  zh:
+    title: '列王纪下 6（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/6/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '以利沙让斧头浮起来'
+  summary: '先知的门徒和以利沙一起到约旦河边砍木头，要盖一间更大的房子。一个人的斧头是借来的，铁头掉进水里，以利沙让它浮上来。'
+  reason: '《洞悉圣经》“以利沙”把它放在医治乃缦之后来讲，但提醒说这卷书是按以利沙工作的类别来编排的。落在他接续以利亚（约公元前917年）到去世（约公元前844年，以利沙的档案；附录A6-A）之间。'
+  checked_on: '2026-11-25'
+  status: pending

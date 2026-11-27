@@ -3,6 +3,8 @@ id: zenan
 name: Zenán
 names:
 - name: Zenán
+  zh:
+    name: '洗楠'
 type: city
 lat: 31.599435
 lon: 34.803939
@@ -22,11 +24,25 @@ links:
 - title: 'Perspicacia: «Zenán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zen%C3%A1n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“洗楠”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E6%A5%A0/'
 not_claimed:
 - No afirmamos que Zenán (Jos 15:37) sea la Zaanán de Miq 1:11. Perspicacia solo recoge que muchos las igualan.
 history:
 - date: '2026-09-29'
   change: Se anota que no se afirma su identidad con la ciudad homónima de Miqueas 1, como hace la ficha de esa ciudad.
   source: it-zenan
+  zh:
+    change: '补充说明：不肯定它和弥迦书1章同名城市是同一个，像那座城的条目那样。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '洗楠'
+  summary: '犹大示非拉的一个地方。许多人认为它就是弥1:11的撒南，带着疑问把它放在阿拉克卡巴，在拉吉西北约6公里。'
+  reason: '《洞悉圣经》“洗楠”；书15:37；弥1:11。OpenBible：只取这个点。'
+  coord_note: '阿拉克卡巴，OpenBible 的第二个认定：就是《洞悉圣经》提到的那个。第一个只把它放在拉吉不到12公里的地方。'
+  not_claimed:
+  - '我们不肯定洗楠（书15:37）就是弥1:11的撒南。《洞悉圣经》只收录了许多人把它们等同起来的说法。'
+  checked_on: '2026-11-25'
+  status: pending

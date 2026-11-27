@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 65 e.c.
+  zh:
+    text: '约公元65年'
 companions: []
 summary: En su segunda carta a Timoteo, escrita desde la prisión de Roma, Pablo cuenta que Crescente se ha marchado a Galacia.
 reason: Perspicacia «Crescente»; 2Ti 4:10. Suceso segundo-encierro-en-roma, c. 65.
@@ -31,6 +33,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 65 e.c.
+    zh:
+      text: '约公元65年'
   note: null
   reason: 'El texto no dice de dónde salió: se va de donde está Pablo, que escribe desde Roma (regla 2b). Suceso segundo-encierro-en-roma.'
   sources:
@@ -38,6 +42,8 @@ stops:
   - it-crescente
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    reason: '经文没有说他从哪里出发：他离开保罗所在的地方，保罗在罗马写信（规则2b）。见“第二次在罗马坐监”事件。'
 - order: 2
   place: galacia
   reference: 2Ti 4:10
@@ -49,6 +55,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 65 e.c.
+    zh:
+      text: '约公元65年'
   note: null
   reason: 2Ti 4:10 dice que se fue a Galacia. Suceso segundo-encierro-en-roma, c. 65.
   sources:
@@ -56,3 +64,11 @@ stops:
   - it-crescente
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '提后4:10说他去了加拉太。见“第二次在罗马坐监”事件，约65年。'
+zh:
+  name: '革勒士去加拉太'
+  summary: '保罗在罗马坐监时写给提摩太的第二封信里说，革勒士已经动身去了加拉太。'
+  reason: '《洞悉圣经》“革勒士”；提后4:10。见“第二次在罗马坐监”事件，约65年。'
+  checked_on: '2026-11-25'
+  status: pending

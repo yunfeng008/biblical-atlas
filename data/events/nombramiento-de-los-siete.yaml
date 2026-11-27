@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 34 e.c. (tiempo narrativo: después de Pentecostés y antes de la conversión de Saulo)'
+  zh:
+    text: '公元33至34年之间（叙事时间：五旬节之后、扫罗归信之前）'
 narrative_order:
   series: hechos
   order: 601
@@ -38,3 +40,12 @@ note: 'Las fuentes no dan año: el tramo sale del orden del relato entre dos suc
 search: los siete varones Hechos 6
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '选出七人负责分发食物'
+  summary: '说希腊话的门徒抱怨，他们的寡妇在每天分食物时被忽略了。使徒选出七个充满圣灵的人，包括司提反和腓利，负责这项服事。'
+  reason: '《洞悉圣经》“司提反”（第3、4段）和“腓利”（第6段）；徒6:5的学习注释评述了七个希腊名字。'
+  search: '七人 徒6'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '资料没有给出年份：这个时间段是按叙事顺序推定的，夹在研究3定过年份的两件事之间（33年五旬节和34年扫罗归信）。'

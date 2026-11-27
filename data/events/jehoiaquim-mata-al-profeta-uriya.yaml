@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 628 a.e.c. (al principio del reinado de Jehoiaquim)
+  zh:
+    text: 约公元前628年（约雅敬登基之初）
 narrative_order:
   series: jeremias
   order: 26000
@@ -38,8 +40,21 @@ links:
 - title: Jeremías 26 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/26/
   type: bible
+  zh:
+    title: 耶利米书 26（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/26/
 - title: 'Perspicacia: «Uriya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uriya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E5%88%A9%E9%9B%85/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: 约雅敬派人从埃及把先知乌利亚捉回来杀掉
+  summary: 基列耶琳人乌利亚宣告耶路撒冷要遭灾，和耶利米说的一样。王要杀他，他就逃到埃及，但亚革波的儿子以利拿单和其他人把他带回来，约雅敬用刀杀了他。
+  reason: 《洞悉圣经》“约雅敬”第3段：这件事发生在约雅敬登基之初、耶利米受威胁之前（公元前628年，附表A6-B）；所以在这个系列里排在审判之前。经文没有说他死在哪里：没有把任何人定位到具体地点。
+  checked_on: '2026-11-25'
+  status: pending

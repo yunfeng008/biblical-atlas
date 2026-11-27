@@ -4,10 +4,19 @@ name: Sela
 names:
 - name: Sela
   note: La de 2Re 14:7 (Perspicacia «Sela», núm. 2); no la Sela del límite amorreo de Jue 1:36.
+  zh:
+    name: '西拉'
+    note: '王下14:7的那座（《洞悉圣经》“西拉”第2条）；不是士1:36亚摩利人边界上的西拉。'
 - name: Jocteel
   note: Nombre que le puso Amasías al conquistarla (2Re 14:7). No es la Jocteel de la Sefelá de Judá (Jos 15:38).
+  zh:
+    name: '约帖'
+    note: '亚玛谢攻取该城后所起的名称（王下14:7）。不是犹大低地的约克帖耳（书15:38）。'
 - name: Joqteel
   note: Grafía de Perspicacia.
+  zh:
+    name: '约帖'
+    note: '《洞悉圣经》的拼写。'
 type: city
 lat: null
 lon: null
@@ -29,6 +38,9 @@ candidates:
   coord_source: openbible:af8ce6a
   coord_url: https://www.openbible.info/geo/ancient/af8ce6a/sela-2
   checked_on: '2026-09-30'
+  zh:
+    name: '波斯拉以北的塞拉'
+    reason: '《洞悉圣经》“西拉”，第2条：这是学者们近来偏好的地点，位于波斯拉北偏西北约4公里处。OpenBible的第一个认定。'
 - name: Umm el-Biyara, junto a Petra
   geometry:
     type: point
@@ -43,6 +55,9 @@ candidates:
   coord_source: openbible:af8ce6a
   coord_url: https://www.openbible.info/geo/ancient/af8ce6a/sela-2
   checked_on: '2026-09-30'
+  zh:
+    name: '佩特拉附近的乌姆比亚拉'
+    reason: '《洞悉圣经》“西拉”，第2条，记载有人将其定在佩特拉平原上方的这片岩石高原。OpenBible的第二个认定。'
 summary: Ciudad importante de Edom. El rey Amasías de Judá la tomó en su guerra contra los edomitas y le cambió el nombre
   por Jocteel. No se sabe con certeza dónde estaba.
 reason: 'Perspicacia «Sela», núm. 2, y «Joqteel», núm. 2; 2Re 14:7. Perspicacia recoge dos sitios sin elegir: dos candidatos
@@ -58,8 +73,22 @@ links:
 - title: 'Perspicacia: «Sela»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sela/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“昔拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%98%94%E6%8B%89/'
 - title: 2 Reyes 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/14/
   type: bible
+  zh:
+    title: '列王纪下 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/14/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '西拉'
+  summary: '以东的一座重要城邑。犹大王亚玛谢在与以东人作战时攻取了它，并将它改名为约帖。其确切位置不详。'
+  reason: '《洞悉圣经》“西拉”，第2条，及“约提尔”，第2条；王下14:7。《洞悉圣经》列出两个地点而未作选择：OpenBible的两个候选地点。'
+  not_claimed:
+  - '若是《洞悉圣经》“西拉”第3条中以赛亚责备摩押的预言所说的西拉，《洞悉圣经》不能确定。'
+  checked_on: '2026-11-27'
+  status: pending

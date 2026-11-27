@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: otoño de 29 e.c.
+  zh:
+    text: '公元29年秋天'
   detail: &id002
     season: autumn
 narrative_order:
@@ -54,6 +56,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. octubre de 29 e.c.
+    zh:
+      text: '约公元29年10月'
     detail: &id001
       month: tisri
   note: null
@@ -63,6 +67,8 @@ stops:
   - tnm-a7-b
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '可1:9：耶稣从加利利的拿撒勒来，让约翰给他施浸。日期见“耶稣受浸”事件。'
 - order: 2
   place: rio-jordan
   reference: Mt 3:13-17; Mr 1:9-11
@@ -74,6 +80,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. octubre de 29 e.c.
+    zh:
+      text: '约公元29年10月'
     detail: *id001
   note: La tabla A7-B lo pone en el río, tal vez en la Betania del lado este o en sus cercanías.
   reason: Mt 3:13 y Mr 1:9 ponen el bautismo en el Jordán. Fecha del suceso bautismo-de-jesus.
@@ -83,6 +91,9 @@ stops:
   - tnm-a7-b
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '表A7-B把地点定在河边，可能在约旦河东边的伯大尼或附近。'
+    reason: '太3:13和可1:9把施浸地点定在约旦河。日期见“耶稣受浸”事件。'
 - order: 3
   place: desierto-de-juda
   reference: Mt 4:1-11; Mr 1:12, 13
@@ -94,6 +105,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 29 e.c.
+    zh:
+      text: '公元29年秋天'
     detail: *id002
   note: 'Cuarenta días. El templo de Mt 4:5 no cuenta como parada: es parte de la prueba.'
   reason: Mr 1:12, 13 y Mt 4:1 lo llevan al desierto nada más bautizarse. Lugar y fecha del suceso tentacion-en-el-desierto.
@@ -103,6 +116,9 @@ stops:
   - tnm-a7-b
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '四十天。太4:5的圣殿不算一个站点：那是试探的一部分。'
+    reason: '可1:12、13和太4:1：他刚受浸就被带到旷野。地点和日期见“旷野受试探”事件。'
 - order: 4
   place: betania-del-otro-lado-del-jordan
   reference: Jn 1:28-51
@@ -114,6 +130,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 29 e.c.
+    zh:
+      text: '公元29年秋天'
     detail: *id002
   note: Allí lo siguen Andrés, Pedro, Felipe y Natanael, que desde aquí van con él a Caná; no hacen el viaje entero.
   reason: Jn 1:28-42 lo sitúa donde Juan bautizaba, la Betania del lado este del río, y allí se le unen sus primeros discípulos.
@@ -123,6 +141,9 @@ stops:
   - tnm-a7-b
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '安得烈、彼得、腓力和拿但业在那里跟随他，从这里和他一起去迦拿；他们没有走完全程。'
+    reason: '约1:28-42把地点定在约翰施浸的地方，约旦河东边的伯大尼，第一批门徒在那里加入他。日期见“第一批门徒”事件。'
 - order: 5
   place: cana
   reference: Jn 1:43; 2:1-11
@@ -134,6 +155,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 29 e.c.
+    zh:
+      text: '公元29年秋天'
     detail: *id002
   note: Primer milagro, en una boda.
   reason: Jn 1:43 dice que decide ir a Galilea, y Jn 2:1-11 lo pone en una boda en Caná. Fecha del suceso boda-en-cana.
@@ -144,6 +167,9 @@ stops:
   - jy-cap-15
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '第一个奇迹，在一个婚宴上。'
+    reason: '约1:43说他决定去加利利，约2:1-11说他在迦拿参加婚宴。日期见“迦拿婚宴”事件。'
 - order: 6
   place: capernaum
   reference: Jn 2:12
@@ -155,6 +181,8 @@ stops:
     type: anchored
     chronology: tnm
     text: otoño de 29 e.c.
+    zh:
+      text: '公元29年秋天'
     detail: *id002
   note: Baja con María, con los hermanos de Jesús y con los discípulos; se quedan pocos días.
   reason: 'Jn 2:12: baja a Capernaúm y no se queda mucho. Fecha del suceso boda-en-cana, que incluye ese versículo.'
@@ -163,3 +191,12 @@ stops:
   - tnm-a7-b
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他和马利亚、耶稣的弟兄们和门徒一起下去；住了没有几天。'
+    reason: '约2:12：他下到迦百农，没有住很久。日期见“迦拿婚宴”事件，也包括这一节经文。'
+zh:
+  name: '从受浸到迦拿'
+  summary: '耶稣从拿撒勒下到约旦河，约翰给他施浸。他在旷野四十天，回到约翰施浸的地方，召集第一批门徒，去迦拿参加婚宴，又下到迦百农。'
+  reason: '头三本福音书记了受浸和旷野；约1、2章记了其余部分。日期见“耶稣受浸”“旷野受试探”“第一批门徒”和“迦拿婚宴”事件（表A7-B）。安得烈、彼得、腓力和拿但业从伯大尼开始跟随他（约1:35-51；2:2、12）。'
+  checked_on: '2026-11-25'
+  status: pending

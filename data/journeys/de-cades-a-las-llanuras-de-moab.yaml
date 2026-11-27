@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1474-1473 a.e.c. (de la vuelta a Cadés a las llanuras de Moab)
+  zh:
+    text: '公元前1474–1473年（从回到加低斯到摩押平原）'
 companions:
 - eleazar-hijo-de-aaron
 - josue-hijo-de-nun
@@ -50,6 +52,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 1474 a.e.c. (año cuarenta, antes del quinto mes)
+    zh:
+      text: '公元前1474年（第四十年，五月之前）'
   note: Muere Míriam y Jehová da agua en Meribá. Edom les niega el paso por el Camino del Rey.
   reason: Nú 20:1-21 cuenta en Cadés la muerte de Míriam, el agua de Meribá y la negativa de Edom. Fecha de los sucesos «Moisés
     saca agua del peñasco en Meribá» y «Edom niega el paso a Israel».
@@ -60,6 +64,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '米利暗死在那里，耶和华在米利巴给水。以东不许他们走王道通过。'
+    reason: '民20:1-21记述在加低斯米利暗之死、米利巴的水和以东的拒绝。日期见“摩西在米利巴从磐石取水”和“以东不许以色列人通过”事件。'
 - order: 2
   place: monte-hor
   reference: Nú 20:22-29; 33:37-40; Dt 10:6
@@ -74,6 +81,8 @@ stops:
     detail:
       month: ab
       day: 1
+    zh:
+      text: '公元前1474年阿布月1日'
   note: Eleazar recibe las ropas de Aarón y el pueblo lo llora 30 días. Dt 10:6 llama Moserá al lugar; Nú 33:40 recuerda aquí
     al rey de Arad.
   reason: Nú 33:37, 38 lleva al pueblo de Cadés al monte Hor, en la frontera de Edom, y fecha la muerte de Aarón el día 1
@@ -85,6 +94,9 @@ stops:
   - it-aaron
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '以利亚撒接过亚伦的衣服，百姓为他哀悼三十天。申10:6称之为摩西拉；民33:40在这里记起亚拉得王。'
+    reason: '民33:37、38说百姓从加低斯到何珥山，在以东边界，亚伦死在第四十年五月初一。“亚伦死在何珥山上”事件。'
 - order: 3
   place: hor-haguidgad
   reference: Dt 10:7
@@ -97,6 +109,8 @@ stops:
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: después de morir Aarón en Moserá y antes de llegar a las llanuras de
       Moab)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死在摩西拉之后、到达摩押平原之前）'
   note: Dt 10:7 la llama Gudgoda. Nú 33:32 ya la nombra en los 38 años.
   reason: 'Dt 10:6, 7 lleva al pueblo de Moserá a Gudgoda, que Perspicacia identifica con Hor-Haguidgad. Sin año propio: fecha
     del suceso «Israel acampa en Gudgoda y en Jotbatá», tras la muerte de Aarón.'
@@ -105,6 +119,9 @@ stops:
   - it-gudgoda
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '申10:7称之为谷歌大。民33:32在那三十八年里已经提到它。'
+    reason: '申10:6、7说百姓从摩西拉去谷歌大，《洞悉圣经》认为那就是曷哈及甲。没有具体年份：日期见“以色列人在谷歌大和约巴他安营”事件，在亚伦死后。'
 - order: 4
   place: jotbata
   reference: Dt 10:7
@@ -117,6 +134,8 @@ stops:
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: después de morir Aarón en Moserá y antes de llegar a las llanuras de
       Moab)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死在摩西拉之后、到达摩押平原之前）'
   note: Dt 10:7 la describe como tierra de arroyos. Nú 33:33 ya la nombra en los 38 años.
   reason: 'Dt 10:7: de Gudgoda pasan a Jotbatá. Sin año propio: fecha del suceso «Israel acampa en Gudgoda y en Jotbatá».'
   sources:
@@ -124,6 +143,9 @@ stops:
   - it-jotbata
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '申10:7说那里是多溪流之地。民33:33在那三十八年里已经提到它。'
+    reason: '申10:7：他们从谷歌大去约巴他。没有具体年份：日期见“以色列人在谷歌大和约巴他安营”事件。'
 - order: 5
   place: zalmona
   reference: Nú 21:4-9; 33:41, 42
@@ -135,6 +157,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: después de la muerte de Aarón y antes de llegar a las llanuras de Moab)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死后、到达摩押平原之前）'
   note: Las serpientes venenosas y la de cobre caen en este tramo; el texto no dice en qué campamento.
   reason: Nú 33:41 da Zalmoná como primera etapa tras el monte Hor, y Nú 21:4 dice que salieron de allí para rodear Edom.
     Fecha del suceso «Israel acampa en Zalmoná y en Punón».
@@ -144,6 +168,9 @@ stops:
   - it-zalmona
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '毒蛇和铜蛇的事发生在这一段；经文没有说在哪个营地。'
+    reason: '民33:41说撒摩拿是何珥山后的第一站，民21:4说他们从那里出发绕过以东。日期见“以色列人在撒摩拿和普嫩安营”事件。'
 - order: 6
   place: punon
   reference: Nú 33:42, 43
@@ -155,6 +182,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: después de la muerte de Aarón y antes de llegar a las llanuras de Moab)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死后、到达摩押平原之前）'
   note: null
   reason: 'Nú 33:42 pone Punón tras Zalmoná. Sin año propio: fecha del suceso «Israel acampa en Zalmoná y en Punón», entre
     la muerte de Aarón y la llegada a Moab.'
@@ -163,6 +192,8 @@ stops:
   - it-punon
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '民33:42说普嫩在撒摩拿之后。没有具体年份：日期见“以色列人在撒摩拿和普嫩安营”事件，在亚伦死后、到达摩押之前。'
 - order: 7
   place: obot
   reference: Nú 21:10; 33:43, 44
@@ -174,6 +205,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: tras la muerte de Aarón y antes de vencer a Sehón)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死后、击败西宏之前）'
   note: null
   reason: Nú 21:10 y 33:43 nombran Obot tras Punón. Fecha del suceso «Israel acampa de Obot al Arnón».
   sources:
@@ -182,6 +215,8 @@ stops:
   - it-obot
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '民21:10和33:43提到普嫩之后的阿伯。日期见“以色列人从阿伯安营到亚嫩河”事件。'
 - order: 8
   place: iye-abarim
   reference: Nú 21:11; 33:44, 45
@@ -193,6 +228,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: tras la muerte de Aarón y antes de vencer a Sehón)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死后、击败西宏之前）'
   note: En el límite oriental de Moab. Nú 33:45 la llama Iyim.
   reason: Nú 21:11 y 33:44 la ponen después de Obot, en la frontera de Moab. Fecha del suceso «Israel acampa de Obot al Arnón».
   sources:
@@ -201,6 +238,9 @@ stops:
   - it-iye-abarim
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在摩押东边的边界。民33:45称之为以因。'
+    reason: '民21:11和33:44说它在阿伯之后，在摩押边界。日期见“以色列人从阿伯安营到亚嫩河”事件。'
 - order: 9
   place: valle-de-zered
   reference: Nú 21:12; Dt 2:13, 14
@@ -212,6 +252,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: tras la muerte de Aarón y antes de vencer a Sehón)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死后、击败西宏之前）'
   note: Al cruzarlo se cumplen 38 años desde Cadés-Barnea y ya ha muerto la generación de guerreros.
   reason: Nú 21:12 acampan junto al Zered y Dt 2:13 cuenta que lo cruzaron. Fecha del suceso «Israel acampa de Obot al Arnón».
   sources:
@@ -220,6 +262,9 @@ stops:
   - it-zered
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '渡过谢列河，从加低斯巴尼亚起算的三十八年满了，那一代战士已经死去。'
+    reason: '民21:12说他们在谢列河旁安营，申2:13说他们渡过了谢列河。日期见“以色列人从阿伯安营到亚嫩河”事件。'
 - order: 10
   place: arnon
   reference: Nú 21:13-15; Dt 2:18-24
@@ -231,6 +276,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: tras la muerte de Aarón y antes de vencer a Sehón)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死后、击败西宏之前）'
   note: Frontera entre Moab y los amorreos. Jehová les manda no atacar a Moab ni tocar Ar.
   reason: Nú 21:13 acampan en la región del Arnón y Dt 2:24 manda cruzarlo. Fecha del suceso «Israel acampa de Obot al Arnón».
   sources:
@@ -239,6 +286,9 @@ stops:
   - it-arnon
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '摩押和亚摩利人之间的边界。耶和华吩咐他们不要攻打摩押，不要碰触亚珥。'
+    reason: '民21:13说他们在亚嫩河一带安营，申2:24吩咐渡过亚嫩河。日期见“以色列人从阿伯安营到亚嫩河”事件。'
 - order: 11
   place: dibon
   reference: Nú 33:45, 46
@@ -250,6 +300,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: año cuarenta del éxodo, entre Iyé-Abarim y las llanuras de Moab)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：出埃及第四十年，在以耶亚巴琳和摩押平原之间）'
   note: Dibón-Gad en la lista de Números.
   reason: 'Nú 33:45 lleva al pueblo de Iyim a Dibón-Gad. Nú 21 no la nombra: el orden entre las dos listas es nuestro. Fecha
     del suceso «Israel acampa en Dibón-Gad, Almón-Diblataim y las montañas de Abarim».'
@@ -258,6 +310,9 @@ stops:
   - it-dibon
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '民数记的清单里叫底本迦得。'
+    reason: '民33:45说百姓从以因去底本迦得。民21章没有提到它：两个清单之间的次序是我们定的。日期见“以色列人在底本迦得、亚门低比拉太因和亚巴琳山地安营”事件。'
 - order: 12
   place: almon-diblataim
   reference: Nú 33:46, 47
@@ -269,6 +324,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: año cuarenta del éxodo, entre Iyé-Abarim y las llanuras de Moab)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：出埃及第四十年，在以耶亚巴琳和摩押平原之间）'
   note: null
   reason: 'Nú 33:46 pone Almón-Diblataim tras Dibón-Gad. Nú 21 no la nombra: el orden entre las dos listas es nuestro. Fecha
     del suceso «Israel acampa en Dibón-Gad, Almón-Diblataim y las montañas de Abarim».'
@@ -277,6 +334,8 @@ stops:
   - it-almon-diblataim
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    reason: '民33:46说亚门低比拉太因在底本迦得之后。民21章没有提到它：两个清单之间的次序是我们定的。日期见“以色列人在底本迦得、亚门低比拉太因和亚巴琳山地安营”事件。'
 - order: 13
   place: beer
   reference: Nú 21:16-18
@@ -288,6 +347,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: tras la muerte de Aarón y antes de vencer a Sehón)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死后、击败西宏之前）'
   note: Jehová les da agua de un pozo y el pueblo le canta.
   reason: Nú 21:16 dice que desde el Arnón fueron a Beer. Fecha del suceso «Jehová da agua a Israel en Beer».
   sources:
@@ -295,6 +356,9 @@ stops:
   - it-beer
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '耶和华给他们井水，百姓向他歌唱。'
+    reason: '民21:16说他们从亚嫩河去比珥。日期见“耶和华在比珥赐水给以色列人”事件。'
 - order: 14
   place: matana
   reference: Nú 21:18, 19
@@ -306,6 +370,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: tras la muerte de Aarón y antes de vencer a Sehón)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死后、击败西宏之前）'
   note: null
   reason: Nú 21:18 los lleva del desierto a Mataná. Fecha del suceso «Israel avanza de Mataná a Pisgá».
   sources:
@@ -313,6 +379,8 @@ stops:
   - it-matana
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '民21:18说他们从旷野去玛他拿。日期见“以色列人从玛他拿前进到毗斯迦”事件。'
 - order: 15
   place: nahaliel
   reference: Nú 21:19
@@ -324,6 +392,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: tras la muerte de Aarón y antes de vencer a Sehón)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死后、击败西宏之前）'
   note: null
   reason: 'Nú 21:19: de Mataná van a Nahaliel. Fecha del suceso «Israel avanza de Mataná a Pisgá».'
   sources:
@@ -331,6 +401,8 @@ stops:
   - it-nahaliel
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '民21:19：他们从玛他拿去拿哈列。日期见“以色列人从玛他拿前进到毗斯迦”事件。'
 - order: 16
   place: bamot-baal
   reference: Nú 21:19, 20
@@ -342,6 +414,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: tras la muerte de Aarón y antes de vencer a Sehón)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死后、击败西宏之前）'
   note: Nú 21:19 la llama Bamot.
   reason: 'Nú 21:19: de Nahaliel siguen a Bamot, que Perspicacia identifica con Bamot-Baal. Fecha del suceso «Israel avanza
     de Mataná a Pisgá».'
@@ -350,6 +424,9 @@ stops:
   - it-bamot
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '民21:19称之为巴末。'
+    reason: '民21:19：他们从拿哈列继续去巴末，《洞悉圣经》认为那就是巴末巴力。日期见“以色列人从玛他拿前进到毗斯迦”事件。'
 - order: 17
   place: pisga
   reference: Nú 21:20; 33:47
@@ -361,6 +438,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1474 y 1473 a.e.c. (tiempo narrativo: tras la muerte de Aarón y antes de vencer a Sehón)'
+    zh:
+      text: '公元前1474年到1473年之间（叙事时间：亚伦死后、击败西宏之前）'
   note: Desde el desierto de Quedemot mandan mensajeros a Sehón (Dt 2:26).
   reason: Nú 21:20 llega al valle de Moab, en lo alto del Pisgá, y Nú 33:47 a las montañas de Abarim frente a Nebo. Fecha
     del suceso «Israel avanza de Mataná a Pisgá».
@@ -371,6 +450,9 @@ stops:
   - it-pisga
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们从基底莫的旷野派使者去见西宏（申2:26）。'
+    reason: '民21:20说到了摩押谷，在毗斯迦的高处，民33:47说到了尼波对面的亚巴琳山。日期见“以色列人从玛他拿前进到毗斯迦”事件。'
 - order: 18
   place: jahaz
   reference: Nú 21:21-24; Dt 2:26-33
@@ -391,6 +473,9 @@ stops:
   - it-jahaz
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '亚摩利王西宏不许他们通过，出来交战，战死。'
+    reason: '民21:23和申2:32说与西宏的战斗在雅杂。日期见“以色列人在雅杂击败西宏”事件。'
 - order: 19
   place: hesbon
   reference: Nú 21:25-31; Dt 2:34-36
@@ -411,6 +496,9 @@ stops:
   - it-hesbon
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们攻取西宏的城希实本和从亚嫩河到雅博河的亚摩利城市。'
+    reason: '民21:25说以色列人住在希实本和亚摩利人的城市。日期见“以色列人在雅杂击败西宏”事件。'
 - order: 20
   place: jazer
   reference: Nú 21:32
@@ -430,6 +518,9 @@ stops:
   - it-jazer
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '探子没有名字。'
+    reason: '民21:32：摩西派人去侦察雅谢，攻取了所属的村庄。没有记载摩西去过：我们把它算作行军的一站。日期见“以色列人攻取雅谢”事件。'
 - order: 21
   place: edrei
   reference: Nú 21:33-35; Dt 3:1-11
@@ -450,6 +541,9 @@ stops:
   - it-edrei
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们沿巴珊的路上去，击败巴珊王噩。'
+    reason: '民21:33和申3:1说与噩的战斗在以得来。日期见“以色列人在以得来击败噩”事件。'
 - order: 22
   place: llanuras-deserticas-de-moab
   reference: Nú 22:1; 33:48, 49; Dt 3:29
@@ -461,6 +555,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'c. 1473 a.e.c. (tiempo narrativo: en las llanuras de Moab, tras vencer a Sehón y a Og)'
+    zh:
+      text: '约公元前1473年（叙事时间：在摩押平原，击败西宏和噩之后）'
   note: Frente a Jericó; el campamento va de Bet-Jesimot a Abel-Sitim.
   reason: 'Nú 22:1 y 33:48, 49 dan el último campamento: las llanuras desérticas de Moab, a orillas del Jordán. Fecha del
     suceso «Israel acampa en las llanuras desérticas de Moab».'
@@ -471,3 +567,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在耶利哥对面；营地从伯耶西末到亚伯什亭。'
+    reason: '民22:1和33:48、49给出最后一个营地：约旦河边摩押的旷野平原。日期见“以色列人在摩押的旷野平原安营”事件。'
+zh:
+  name: '从加低斯到摩押平原'
+  summary: '以东不许以色列人通过，亚伦死在何珥山上。百姓绕过以东和摩押，击败亚摩利王西宏和噩，在耶利哥对面的摩押平原安营。'
+  reason: '民20–22章和33:37-49给出各站；申2、3章和10:6、7补充了其他站点。民33:38把亚伦之死定在第四十年，摩押的事件约在公元前1473年。'
+  checked_on: '2026-11-25'
+  status: pending

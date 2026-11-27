@@ -3,6 +3,8 @@ id: pirro
 name: Pirro
 names:
 - name: Pirro
+  zh:
+    name: '庇哩'
 perspicacia: '1200003596'
 summary: Hombre de Berea, padre de Sópater, el compañero que fue con Pablo por Macedonia en la vuelta del tercer viaje.
 reason: Perspicacia «Pirro»; Hch 20:4.
@@ -13,9 +15,15 @@ links:
 - title: 'Perspicacia: «Pirro»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pirro/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“庇罗”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%BA%87%E7%BD%97/'
 - title: Hechos 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/20/
   type: bible
+  zh:
+    title: '使徒行传 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/20/'
 relations:
 - type: lived_in
   place: berea
@@ -26,5 +34,13 @@ relations:
   reason: Hch 20:4 lo nombra con Berea y Perspicacia lo llama bereano.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒20:4把他和庇哩亚连在一起，《洞悉圣经》称他为庇哩亚人。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '庇哩'
+  summary: '庇哩亚人，索巴特的父亲；索巴特是保罗第三次旅程归途中穿越马其顿的同伴。'
+  reason: '《洞悉圣经》“庇罗”；徒20:4。'
+  checked_on: '2026-11-25'
+  status: pending

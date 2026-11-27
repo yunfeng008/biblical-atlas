@@ -4,6 +4,9 @@ name: Ben-Abinadab
 names:
 - name: Ben-Abinadab
   note: Nombre que le da Perspicacia; la TNM dice «el hijo de Abinadab» (1Re 4:11).
+  zh:
+    name: 便亚比拿达
+    note: 《洞悉圣经》给他的名字；新世界译本说“亚比拿达的儿子”（王上4:11）。
 perspicacia: null
 summary: Comisario de Salomón en todas las laderas de Dor, uno de los doce que por turnos mensuales daban alimento a la casa
   real. Se casó con Tafat, hija de Salomón.
@@ -15,6 +18,9 @@ links:
 - title: 'Perspicacia: «Abinadab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abinadab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚比拿达”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E6%8B%BF%E8%BE%BE/
 relations:
 - type: kin
   person: abinadab-padre-de-ben-abinadab
@@ -26,6 +32,8 @@ relations:
   reason: '1Re 4:11: el hijo de Abinadab.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:11：亚比拿达的儿子。
 - type: kin
   person: tafat
   word: wife
@@ -36,6 +44,8 @@ relations:
   reason: '1Re 4:11: se casó con Tafat, una hija de Salomón.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:11：他娶了所罗门的一个女儿他法。
 - type: tie
   person: salomon
   word: master
@@ -45,5 +55,14 @@ relations:
   reason: '1Re 4:7, 11: uno de los doce comisarios del rey Salomón.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:7、11：所罗门王的十二个督办官之一。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 便亚比拿达
+  reason: 《洞悉圣经》“亚比拿达”第4条，称他为便亚比拿达；王上4:7、11。
+  summary: 所罗门在多珥全境的督办官，十二个按月轮流供应王室的人之一。他娶了所罗门的女儿他法。
+  checked_on: '2026-11-27'
+  status: pending

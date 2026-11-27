@@ -3,6 +3,8 @@ id: jeuel-zerahita
 name: Jeuel
 names:
 - name: Jeuel
+  zh:
+    name: 耶乌
 perspicacia: 1200002456#2
 summary: Cabeza de la casa de Zérah, de Judá, que vivió en Jerusalén después del destierro con 690 de sus hermanos.
 reason: Perspicacia «Jeuel», núm. 2; 1Cr 9:3, 6.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Jeuel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeuel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶乌利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%8C%E5%88%A9/
 relations:
 - type: kin
   person: zerah-hijo-de-juda
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 9:6 lo cuenta entre los hijos de Zérah, sus descendientes.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:6把他算在谢拉的子孙当中。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -33,9 +40,19 @@ relations:
   reason: '1Cr 9:3, 6: vivía en Jerusalén con 690 de sus hermanos.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上9:3、6：他和六百九十个弟兄住在耶路撒冷。
 disambiguation: El cabeza zerahita de Judá que vivió en Jerusalén tras el destierro (Perspicacia «Jeuel», núm. 2); no el levita
   de Elizafán de los días de Ezequías.
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - jeuel-levita-de-ezequias
+
+zh:
+  name: 耶乌
+  disambiguation: 被掳归回后住在耶路撒冷的犹大洗拉家首领（《洞悉圣经》“耶乌”第2条）；不是希西家时代以利撒反的利未人。
+  summary: 犹大谢拉家的首领，被掳归回后和六百九十个弟兄一起住在耶路撒冷。
+  reason: 《洞悉圣经》“耶乌”第2条；代上9:3、6。
+  checked_on: '2026-11-27'
+  status: pending

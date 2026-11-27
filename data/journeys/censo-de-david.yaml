@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
 companions: []
 summary: Por orden de David, Joab y los jefes del ejército cruzan el Jordán, empiezan en Aroer, suben por Gad y Galaad hasta
   Dan-Jaán, giran hacia Sidón y Tiro, bajan a Beer-Seba y vuelven a Jerusalén.
@@ -41,6 +43,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: Joab se opone, pero el rey insiste.
   reason: '2Sa 24:2-4: Joab y los jefes salen de delante del rey. Fecha: la del suceso david-manda-censar-a-israel-y-a-juda.'
   sources:
@@ -50,6 +54,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '约押反对，但王坚持。'
+    reason: '撒下24:2-4：约押和军长从王面前出去。日期见“大卫下令数点以色列和犹大的人口”事件。'
 - order: 2
   place: rio-jordan
   reference: 2Sa 24:5
@@ -61,6 +68,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: null
   reason: '2Sa 24:5: cruzan el Jordán. Fecha: la del suceso david-manda-censar-a-israel-y-a-juda.'
   sources: &id001
@@ -68,6 +77,8 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒下24:5：他们渡过约旦河。日期见“大卫下令数点以色列和犹大的人口”事件。'
 - order: 3
   place: aroer
   reference: 2Sa 24:5
@@ -79,6 +90,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: El campamento queda al lado de una ciudad del valle que no se nombra.
   reason: '2Sa 24:5: acampan en Aroer; Perspicacia «Aroer», núm. 1, pone allí el comienzo del censo. Fecha: la del suceso
     david-manda-censar-a-israel-y-a-juda.'
@@ -88,6 +101,9 @@ stops:
   - it-aroer
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '营地在一座谷中没有提名的城旁边。'
+    reason: '撒下24:5：他们在亚罗珥安营；《洞悉圣经》“亚罗珥”条第1条说数点从那里开始。日期见“大卫下令数点以色列和犹大的人口”事件。'
 - order: 4
   place: gad
   reference: 2Sa 24:5
@@ -99,11 +115,16 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: La tierra de los gaditas.
   reason: '2Sa 24:5: de allí van hacia el territorio de Gad. Fecha: la del suceso david-manda-censar-a-israel-y-a-juda.'
   sources: *id001
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '迦得人的土地。'
+    reason: '撒下24:5：他们从那里去迦得人的领土。日期见“大卫下令数点以色列和犹大的人口”事件。'
 - order: 5
   place: jazer
   reference: 2Sa 24:5
@@ -115,11 +136,15 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: null
   reason: '2Sa 24:5: luego llegan a Jazer. Fecha: la del suceso david-manda-censar-a-israel-y-a-juda.'
   sources: *id001
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒下24:5：然后他们到了雅谢。日期见“大卫下令数点以色列和犹大的人口”事件。'
 - order: 6
   place: galaad
   reference: 2Sa 24:6
@@ -131,11 +156,15 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: null
   reason: '2Sa 24:6: después van a Galaad. Fecha: la del suceso david-manda-censar-a-israel-y-a-juda.'
   sources: *id001
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒下24:6：之后他们去基列。日期见“大卫下令数点以色列和犹大的人口”事件。'
 - order: 7
   place: tahtim-hodsi
   reference: 2Sa 24:6
@@ -147,11 +176,16 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: Territorio sin ubicación segura.
   reason: '2Sa 24:6: pasan por la tierra de Tahtim-Hodsí. Fecha: la del suceso david-manda-censar-a-israel-y-a-juda.'
   sources: *id001
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '位置没有把握的领土。'
+    reason: '撒下24:6：他们经过他停合示地。日期见“大卫下令数点以色列和犹大的人口”事件。'
 - order: 8
   place: dan-jaan
   reference: 2Sa 24:6
@@ -163,11 +197,15 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: null
   reason: '2Sa 24:6: siguen hasta Dan-Jaán. Fecha: la del suceso david-manda-censar-a-israel-y-a-juda.'
   sources: *id001
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒下24:6：他们继续去但雅安。日期见“大卫下令数点以色列和犹大的人口”事件。'
 - order: 9
   place: sidon
   reference: 2Sa 24:6
@@ -179,6 +217,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: El texto dice que giran hacia Sidón.
   reason: '2Sa 24:6 dice que giran hacia Sidón; Perspicacia «Aroer», núm. 1, cuenta Sidón en el recorrido del censo. Fecha:
     la del suceso david-manda-censar-a-israel-y-a-juda.'
@@ -188,6 +228,9 @@ stops:
   - it-aroer
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文说他们转向西顿。'
+    reason: '撒下24:6说他们转向西顿；《洞悉圣经》“亚罗珥”条第1条把西顿算在数点的行程里。日期见“大卫下令数点以色列和犹大的人口”事件。'
 - order: 10
   place: tiro
   reference: 2Sa 24:7
@@ -199,11 +242,16 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: La fortaleza de Tiro y las ciudades de heveos y cananeos.
   reason: '2Sa 24:7: van a la fortaleza de Tiro. Fecha: la del suceso david-manda-censar-a-israel-y-a-juda.'
   sources: *id001
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '推罗的保障和希未人、迦南人的城市。'
+    reason: '撒下24:7：他们到了推罗的保障。日期见“大卫下令数点以色列和犹大的人口”事件。'
 - order: 11
   place: negueb
   reference: 2Sa 24:7
@@ -215,11 +263,16 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: El Négueb de Judá.
   reason: '2Sa 24:7: terminan en el Négueb de Judá. Fecha: la del suceso david-manda-censar-a-israel-y-a-juda.'
   sources: *id001
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '犹大的南地。'
+    reason: '撒下24:7：他们最后到了犹大的南地。日期见“大卫下令数点以色列和犹大的人口”事件。'
 - order: 12
   place: beer-seba
   reference: 2Sa 24:7
@@ -231,11 +284,15 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: null
   reason: '2Sa 24:7: el último lugar del recorrido es Beer-Seba. Fecha: la del suceso david-manda-censar-a-israel-y-a-juda.'
   sources: *id001
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '撒下24:7：行程的最后一处是别是巴。日期见“大卫下令数点以色列和犹大的人口”事件。'
 - order: 13
   place: jerusalen
   reference: 2Sa 24:8, 9
@@ -247,6 +304,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: hacia el final del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位末期）'
   note: Tras 9 meses y 20 días. Leví y Benjamín quedan sin contar (1Cr 21:6).
   reason: '2Sa 24:8, 9 y 1Cr 21:4: recorren todo el país y regresan a Jerusalén, donde Joab da las cifras al rey. Fecha: la
     del suceso david-manda-censar-a-israel-y-a-juda.'
@@ -257,3 +316,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '九个月零二十天后。利未和便雅悯没有数点（代上21:6）。'
+    reason: '撒下24:8、9和代上21:4：他们走遍全国，回到耶路撒冷，约押把数字报给王。日期见“大卫下令数点以色列和犹大的人口”事件。'
+zh:
+  name: '约押数点以色列的人口'
+  summary: '大卫下令后，约押和军长渡过约旦河，从亚罗珥开始，经迦得和基列上到但雅安，转向西顿和推罗，下到别是巴，回到耶路撒冷。'
+  reason: '撒下24:2-9和代上21:2-5给出路线。《洞悉圣经》“亚罗珥”条第1条：数点似乎从那里开始；“铭文”条：王在位末期。没有年份：约公元前1070–1040年（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

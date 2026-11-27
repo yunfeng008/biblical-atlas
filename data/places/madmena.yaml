@@ -3,6 +3,8 @@ id: madmena
 name: Madmená
 names:
 - name: Madmená
+  zh:
+    name: 玛得米那
 type: city
 lat: 31.82014
 lon: 35.22322
@@ -23,8 +25,23 @@ links:
 - title: 'Perspicacia: «Madmená»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Madmen%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛得米那”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%BE%97%E7%B1%B3%E9%82%A3/
 - title: Isaías 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/10/
   type: bible
+  zh:
+    title: 以赛亚书 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/10/
 checked_on: '2026-09-30'
 status: verified
+zh:
+  coord_note: 舒法特，OpenBible 的第一个定点；《洞悉圣经》说有人带保留地提议它，不知道它在哪里。
+  name: 玛得米那
+  not_claimed:
+  - 它是麦玛拿，犹大南部的城（书15:31）：《洞悉圣经》把两者分开处理。
+  reason: 《洞悉圣经》“玛得米那”；赛10:31。OpenBible：只取这个点。
+  summary: 耶路撒冷以北的地方，亚述军队会从那里经过；居民在他们面前逃跑。
+  checked_on: '2026-11-25'
+  status: pending

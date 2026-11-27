@@ -3,11 +3,19 @@ id: monte-guerizim
 name: Monte Guerizim
 names:
 - name: Monte Guerizim
+  zh:
+    name: 基利心山
 - name: Garizim
   note: Otra grafía que Perspicacia pone entre paréntesis al hablar del templo samaritano.
+  zh:
+    name: 加利心
+    note: 《洞悉圣经》在讲撒马利亚人的圣殿时，括号里给出的另一种拼法。
 - name: Jebel et Tur (Har Gerizim)
   modern: true
   note: Nombre actual del monte, según Perspicacia «Guerizim, Monte»; Nablus queda en el valle entre él y el Ebal.
+  zh:
+    name: 杰贝勒·图尔（哈·基利心）
+    note: 按《洞悉圣经》“基利心山”，这座山今天的名字；拿布卢斯在它和以巴路之间的谷里。
 type: mountain
 lat: 32.199444
 lon: 35.272778
@@ -31,14 +39,33 @@ links:
 - title: 'Perspicacia: «Guerizim, Monte»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Guerizim-Monte/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“基利心山”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%88%A9%E5%BF%83%E5%B1%B1/
 - title: Deuteronomio 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/11/
   type: bible
+  zh:
+    title: 申命记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/11/
 - title: Deuteronomio 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/deuteronomio/27/
   type: bible
+  zh:
+    title: 申命记 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%94%B3%E5%91%BD%E8%AE%B0/27/
 - title: Juan 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/4/
   type: bible
+  zh:
+    title: 约翰福音 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/4/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 在杰贝勒·图尔（哈·基利心）的点，《洞悉圣经》认为基利心就是这座山。
+  name: 基利心山
+  reason: 《洞悉圣经》“基利心山”第1、2、4和第6段；申11:29、30；约4:20的学习注释把撒马利亚妇人说的“这座山”认定为它。OpenBible 的坐标：我们只取这个点。
+  summary: 撒马利亚约850米高的山，面对以巴路，示剑谷在两座山之间。进入那地时，应该在那里宣告祝福；几个世纪后，撒马利亚人在那里敬拜。
+  checked_on: '2026-11-25'
+  status: pending

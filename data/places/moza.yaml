@@ -3,8 +3,13 @@ id: moza
 name: Mozá
 names:
 - name: Mozá
+  zh:
+    name: 摩萨
 - name: Mozah
   note: Otra grafía, en la nota de Jos 18:26 y en Perspicacia.
+  zh:
+    name: 摩萨
+    note: 书18:26注释和《洞悉圣经》的另一种拼法。
 type: city
 lat: 31.79289
 lon: 35.16419
@@ -23,8 +28,21 @@ links:
 - title: 'Perspicacia: «Mozah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mozah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“摩萨”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%91%A9%E8%90%A8/
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: 约书亚记 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: OpenBible 在卡卢尼亚（米瓦塞雷特·锡安）的点。
+  name: 摩萨
+  reason: 《洞悉圣经》“摩萨”；书18:26。OpenBible：只取这个点。
+  summary: 便雅悯的一座城，认为在卡卢尼亚附近，在圣殿山西北偏西7公里。在耶利哥和特尔·纳斯贝发现了带有它名字的陶器把手。
+  checked_on: '2026-11-25'
+  status: pending

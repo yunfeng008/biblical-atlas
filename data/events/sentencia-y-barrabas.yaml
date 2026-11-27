@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元33年尼散月14日'
 places:
 - empedrado
 - jerusalen
@@ -51,8 +53,20 @@ history:
   change: 'El Empedrado va primero: Mt 27:19 pone a Pilato en el tribunal durante la elección de Barrabás y Jn 19:13 sitúa
     ese tribunal allí. Como su ubicación es incierta, el suceso ya no sitúa a nadie.'
   source: juan-19
+  zh:
+    change: '铺石地排第一：太27:19说彼拉多在拣选巴拉巴的时候坐在审判席上，约19:13把那个审判席定在铺石地。因为位置不确定，这件事不再定位任何人。'
 - date: '2026-09-29'
   change: La razón explica por qué el primer lugar es el Empedrado.
   source: juan-19
+  zh:
+    change: '原因解释为什么第一地点是铺石地。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '众人宁要巴拉巴；耶稣被判死刑'
+  summary: '彼拉多提出释放耶稣，众人却要求释放巴拉巴。彼拉多叫人鞭打耶稣后，把他交给人钉在十字架上处死。'
+  reason: '附录A7-H的表格给出了日期和地点。《洞悉圣经》“彼拉多”（第9-10段）和“巴拉巴”。彼拉多已经坐在审判席上（太27:19），约19:13和《洞悉圣经》“铺石地”把它定在铺石地。'
+  search: '宁要巴拉巴'
+  checked_on: '2026-11-25'
+  status: pending

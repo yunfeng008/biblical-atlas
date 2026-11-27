@@ -3,6 +3,8 @@ id: josibias
 name: Josibías
 names:
 - name: Josibías
+  zh:
+    name: 约西比雅
 perspicacia: '1200002522'
 summary: Simeonita, padre de Jehú, uno de los jefes que en días de Ezequías ensancharon el territorio de la tribu.
 reason: Perspicacia «Josibías»; 1Cr 4:34-37.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Josibías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Josib%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约示比亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%A4%BA%E6%AF%94%E4%BA%9A/
 relations:
 - type: kin
   person: seraya-hijo-de-asiel
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 4:35: Josibías hijo de Seraya.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:35：约西比雅是西莱雅的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 约西比雅
+  summary: 西缅人，西莱雅的儿子，耶户的父亲；耶户是希西家时代为支派开拓疆土的首领之一。
+  reason: 《洞悉圣经》“约示比亚”；代上4:34-37。
+  checked_on: '2026-11-27'
+  status: pending

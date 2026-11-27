@@ -2,6 +2,8 @@
 id: expulsion-del-eden
 title: Dios expulsa a Adán y Eva del Edén
 date:
+  zh:
+    text: '公元前4026年至3896年之间（叙事时间：亚当受造之后、该隐杀亚伯之前）'
   from: -4025
   to: -3895
   precision: range
@@ -32,5 +34,15 @@ links:
 - title: Génesis 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/3/
   type: bible
+  zh:
+    title: '创世记 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/3/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '上帝把亚当和夏娃赶出伊甸'
+  summary: '亚当给妻子起名叫夏娃。上帝用皮子给他们做衣服，把他们赶出园子；在东边安放基路伯和火焰的剑，封住通往生命树的路。'
+  reason: '《洞悉圣经》“夏娃”第6段和“伊甸”第1条。没有年份：介于亚当受造（公元前4026年）与亚伯之死（公元前3896年之前，研究3）之间。'
+  checked_on: '2026-11-25'
+  status: pending

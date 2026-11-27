@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1473 y 1301 a.e.c. (tiempo narrativo: en tiempos de los jueces y en vida de Boaz)'
+  zh:
+    text: '公元前1473年到1301年之间（叙事时间：士师时代，波阿斯在世时）'
 companions:
 - rut
 summary: Viuda y sin hijos, Noemí deja Moab al oír que Jehová ha dado pan a su pueblo. Orpá se vuelve, pero Rut sigue con
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1301 a.e.c. (tiempo narrativo: en tiempos de los jueces y en vida de Boaz)'
+    zh:
+      text: '公元前1473年到1301年之间（叙事时间：士师时代，波阿斯在世时）'
   note: Salida. En el camino Orpá se vuelve; el texto no nombra el sitio.
   reason: 'Rut 1:6, 7: Noemí sale de donde vivía, en Moab, al saber que hay alimento en Judá. Suceso ancla: orpa-vuelve-y-rut-se-queda
     (tras la entrada en Canaán, 1473, y en vida de Boaz, siglo XIV).'
@@ -51,6 +55,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发。在路上俄珥巴回去了；经文没有提到那个地方。'
+    reason: '得1:6、7：拿俄米听说犹大有粮食，就离开她在摩押住的地方。锚定事件：“俄珥巴回去，路得留下”（进入迦南之后，1473年，在波阿斯在世时，公元前14世纪）。'
 - order: 2
   place: belen
   reference: Rut 1:19-22
@@ -62,6 +69,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1301 a.e.c. (tiempo narrativo: en tiempos de los jueces y en vida de Boaz)'
+    zh:
+      text: '公元前1473年到1301年之间（叙事时间：士师时代，波阿斯在世时）'
   note: Llegada, al empezar la siega de la cebada.
   reason: 'Rut 1:19, 22: las dos llegan a Belén y la ciudad se alborota. La cebada se siega hacia nisán (tabla B15). Suceso
     ancla: noemi-y-rut-llegan-a-belen (tras la entrada en Canaán, 1473, y en vida de Boaz, siglo XIV).'
@@ -74,3 +83,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达，正开始收割大麦。'
+    reason: '得1:19、22：她们两个到了伯利恒，全城都因她们骚动。大麦在尼散月前后收割（表B15）。锚定事件：“拿俄米和路得到了伯利恒”（进入迦南之后，1473年，在波阿斯在世时，公元前14世纪）。'
+zh:
+  name: '拿俄米和路得回伯利恒'
+  summary: '拿俄米丧夫丧子，听说耶和华赐粮食给他的百姓，就离开摩押。俄珥巴回去了，路得却跟她同去；她们到伯利恒时，正开始收割大麦。'
+  reason: '得1:6-22给出出发和到达。jw.org 上没有年份：在进入迦南之后（1473年，研究3），在波阿斯在世时，即公元前14世纪（《洞悉圣经》“波阿斯”条第1条）。'
+  checked_on: '2026-11-27'
+  status: pending

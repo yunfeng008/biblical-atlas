@@ -15,6 +15,9 @@ date:
     day: 7
   note: 'Eze 30:20: año 11 del destierro de Joaquín, mes primero, día 7. Con el año 5 en 613 y el 27 en 591 (estudio 3), el
     año 11 empieza en nisán de 607.'
+  zh:
+    text: '公元前607年尼散月7日'
+    note: '结30:20：约雅斤被掳第11年，第一个月，第七天。第五年在公元前613年，第27年在公元前591年（研究3），第11年从公元前607年尼散月开始。'
 narrative_order:
   series: ezequiel
   order: 30020
@@ -45,5 +48,15 @@ links:
 - title: Ezequiel 30 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/30/
   type: bible
+  zh:
+    title: '以西结书 30（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/30/'
 checked_on: '2026-10-28'
 status: pending
+
+zh:
+  title: '以西结宣布耶和华打断法老的膀臂'
+  summary: '耶和华说，他已经打断了法老的一条膀臂，还要打断他的两条膀臂，同时把自己的刀和力量赐给巴比伦王。埃及人要分散在列国中。'
+  reason: '结30:20给出日期；年份是我们自己推算的，在耶路撒冷陷落前几个月。以西结在巴比伦被掳的人中间说预言（《洞悉圣经》“以西结”）。巴比伦王就是结30:10的尼布甲尼撒。'
+  checked_on: '2026-11-25'
+  status: pending

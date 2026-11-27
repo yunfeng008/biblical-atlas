@@ -3,6 +3,8 @@ id: lasaron
 name: Lasarón
 names:
 - name: Lasarón
+  zh:
+    name: 拉沙仑
 type: city
 lat: 32.71309
 lon: 35.47464
@@ -22,8 +24,21 @@ links:
 - title: 'Perspicacia: «Lasarón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lasar%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拉沙仑”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%89%E6%B2%99%E4%BB%91/
 - title: Josué 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/12/
   type: bible
+  zh:
+    title: 约书亚记 12（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/12/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  coord_note: 基尔贝特·萨罗纳的点，靠近《洞悉圣经》提议的萨罗纳。OpenBible 先列出的是沙仑平原。
+  name: 拉沙仑
+  reason: 《洞悉圣经》“拉沙仑”：可能是今天的萨罗纳，在提比哩亚西南约10公里；书12:18。OpenBible：只取这个点。
+  summary: 约书亚打败的迦南王的城。可能在萨罗纳地区，在分隔他泊山和加利利湖的地带。
+  checked_on: '2026-11-25'
+  status: pending

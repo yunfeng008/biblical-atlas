@@ -3,6 +3,8 @@ id: anas
 name: Anás
 names:
 - name: Anás
+  zh:
+    name: '亚那'
 date:
   from: 6
   to: 33
@@ -12,6 +14,9 @@ date:
   chronology: tnm
   text: c. 6-33 e.c.
   note: Sumo sacerdote de c. 6 a c. 15; en 33 aún manda entre los sacerdotes (Jn 18:13; Hch 4:6).
+  zh:
+    text: '约公元6-33年'
+    note: '约公元6至约公元15年任大祭司；33年时仍在祭司中掌权（约18:13；徒4:6）。'
 relations: []
 summary: 'Sumo sacerdote de c. 6 a c. 15 e.c.; destituido por Roma, conservó mucho poder: cinco hijos y su yerno Caifás tuvieron
   el cargo. Interrogó a Jesús y encabezó a quienes juzgaron a Pedro y a Juan.'
@@ -25,9 +30,15 @@ links:
 - title: 'Perspicacia: «Anás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/An%C3%A1s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚那”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E9%82%A3/'
 - title: Juan 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/18/
   type: bible
+  zh:
+    title: '约翰福音 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/18/'
 search: Anás
 perspicacia: '1200000284'
 history:
@@ -35,11 +46,24 @@ history:
   change: 'Sale la relación con Caifás como yerno: repetía al revés la de la ficha de Caifás (suegro), y entre generaciones
     la relación va solo en la del más joven.'
   source: juan-18
+  zh:
+    change: '删去他和该亚法的翁婿关系：那条关系和该亚法档案里的（岳父）重复反了，跨代关系只记在较年轻一方的档案里。'
 - date: '2026-09-29'
   change: La actividad llegaba solo a 15, fin de su sumo sacerdocio; Jn 18 y Hch 4:6 lo muestran activo en 33.
   source: hechos-4
+  zh:
+    change: '他的活动原来只到15年，即大祭司任期结束；约18章和徒4:6显示他在33年仍很活跃。'
 - date: '2026-09-29'
   change: Se añade su papel al frente de los que juzgaron a los apóstoles (Hch 4:6; Perspicacia «Anás»).
   source: hechos-4
+  zh:
+    change: '加上他在审判使徒的人当中所起的带头作用（徒4:6；《洞悉圣经》“亚那”）。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚那'
+  summary: '约公元6至约公元15年的大祭司；被罗马罢免后仍大权在握：他的五个儿子和女婿该亚法都担任过这个职位。他审问过耶稣，并带头审判彼得和约翰。'
+  reason: '《洞悉圣经》“亚那”（第2段）给出日期和他的影响力；约18:13、24讲述审问经过。'
+  search: '亚那'
+  checked_on: '2026-11-25'
+  status: pending

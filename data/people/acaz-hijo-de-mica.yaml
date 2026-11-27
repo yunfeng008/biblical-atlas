@@ -3,6 +3,8 @@ id: acaz-hijo-de-mica
 name: Acaz
 names:
 - name: Acaz
+  zh:
+    name: 亚哈斯
 perspicacia: 1200000144#2
 disambiguation: Acaz hijo de Miqueas, descendiente de Saúl; no Acaz, el rey de Judá hijo de Jotán.
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Acaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acaz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚哈斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88%E6%96%AF/
 relations:
 - type: kin
   person: mica-hijo-de-mefiboset
@@ -28,5 +33,15 @@ relations:
   reason: 1Cr 8:35 lo cuenta entre los hijos de Micá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:35把他列在米迦的儿子当中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 米迦的儿子亚哈斯，扫罗的后代；不是犹大王亚哈斯，约坦的儿子。
+  name: 亚哈斯
+  reason: 《洞悉圣经》“亚哈斯”第2条；代上8:33-35。
+  summary: 便雅悯人，米迦的儿子、耶何阿大的父亲；扫罗的儿子约拿单是他的曾祖父。
+  checked_on: '2026-11-27'
+  status: pending

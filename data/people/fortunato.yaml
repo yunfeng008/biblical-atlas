@@ -3,6 +3,8 @@ id: fortunato
 name: Fortunato
 names:
 - name: Fortunato
+  zh:
+    name: '福徒拿都'
 perspicacia: '1200001557'
 date:
   from: 55
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 55 e.c.
+  zh:
+    text: '约公元55年'
 summary: Hermano de la congregación de Corinto. Hacia 55 fue a ver a Pablo a Éfeso con Estéfanas y Acaico; quizá le dieron
   noticias de Corinto y después llevaron la primera carta.
 reason: Perspicacia «Fortunato»; 1Co 16:17, 18. El año, hacia 55, lo da Perspicacia «Estéfanas» para la visita de los tres.
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Fortunato»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Fortunato/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“福徒拿都”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A6%8F%E5%BE%92%E6%8B%BF%E9%83%BD/'
 - title: 1 Corintios 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-corintios/16/
   type: bible
+  zh:
+    title: '哥林多前书 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%A5%E6%9E%97%E5%A4%9A%E5%89%8D%E4%B9%A6/16/'
 relations:
 - type: lived_in
   place: corinto
@@ -37,6 +47,8 @@ relations:
     corintios.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '《洞悉圣经》把他算在哥林多会众里；林前16:17只说他的探访弥补了哥林多人不在场的缺憾。'
 - type: accompanies
   person: pablo
   date:
@@ -47,6 +59,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 55 e.c.
+    zh:
+      text: '约公元55年'
   inferred: false
   sources:
   - it-fortunato
@@ -55,6 +69,8 @@ relations:
   reason: Está con Pablo en Éfeso y le da ánimo (1Co 16:17, 18). Perspicacia «Estéfanas» fecha la visita hacia 55.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '他在以弗所和保罗在一起，给保罗鼓励（林前16:17、18）。《洞悉圣经》“司提反”把这次探访定在约55年。'
 - type: accompanies
   person: estefanas
   word: companion
@@ -66,6 +82,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 55 e.c.
+    zh:
+      text: '约公元55年'
   inferred: false
   sources:
   - it-fortunato
@@ -75,5 +93,13 @@ relations:
     Pablo con los otros dos, y en «Estéfanas» fecha la visita hacia 55.
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '林前16:17把司提反、福徒拿都和亚该亚并列，他们同时到达；《洞悉圣经》说他和另外两人一起去看保罗，“司提反”条把探访定在约55年。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '福徒拿都'
+  summary: '哥林多会众的弟兄。约在55年，他和司提反、亚该亚一起去以弗所看望保罗；也许他们带去了哥林多的消息，后来又把第一封信带回去。'
+  reason: '《洞悉圣经》“福徒拿都”；林前16:17、18。年份约55年，是《洞悉圣经》“司提反”给出的三人探访时间。'
+  checked_on: '2026-11-25'
+  status: pending

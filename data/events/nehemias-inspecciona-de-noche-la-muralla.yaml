@@ -35,11 +35,27 @@ links:
 - title: 'Perspicacia: «Nehemías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nehem%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼希米”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%8C%E7%B1%B3/'
 - title: 'Perspicacia: «Puerta, paso de entrada»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Puerta-paso-de-entrada/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%97%A8/'
 - title: Nehemías 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/2/
   type: bible
+  zh:
+    title: '尼希米记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/2/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '尼希米夜间视察耶路撒冷城墙'
+  summary: '到达三天后，尼希米带着少数几个人夜间从谷门出去，沿南边巡视废墟城墙，上到谷中，又回来，没有告诉任何人他的计划。'
+  reason: '《洞悉圣经》「尼希米」第3条（尼2:11-16）和「门」：他从谷门出去，向东经欣嫩谷，再上汲沦溪。在公元前455年阿布月4日之前。'
+  checked_on: '2026-11-25'
+  status: pending

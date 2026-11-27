@@ -2,6 +2,8 @@
 id: enoc-anuncia-el-juicio-de-jehova
 title: Enoc anuncia que Jehová vendrá a juzgar a los irreverentes
 date:
+  zh:
+    text: '公元前3404年至3039年之间（叙事时间：以诺在世时、上帝接走他之前）'
   from: -3403
   to: -3038
   precision: range
@@ -34,10 +36,25 @@ links:
 - title: Judas 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/judas/1/
   type: bible
+  zh:
+    title: '犹大书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%8A%B9%E5%A4%A7%E4%B9%A6/1/'
 - title: 'Perspicacia: «Enoc»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Enoc/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以诺”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%AF%BA/'
 search: profecía de Enoc
 note: 'Orden 5020 en genesis, nuestro: antes de que Dios se lo llevara (dios-toma-a-enoc, 5021).'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '以诺预告耶和华要来审判不敬虔的人'
+  summary: '以诺预告耶和华要带着千万圣者来审判众人，证明不敬虔的人因所行的事和向他说的狂妄话而有罪。'
+  reason: '犹14、15；只有犹大书讲这事。《洞悉圣经》“以诺”第2条：他作为先知预告了这个审判，也许这就是他遭迫害的原因。研究3把他的生平定在公元前3404年至3039年；经文没有说在哪里。'
+  search: '以诺的预言'
+  note: '在《创世记》中的顺序是5020，我们的顺序是：在上帝接走以诺（dios-toma-a-enoc，5021）之前。'
+  checked_on: '2026-11-25'
+  status: pending

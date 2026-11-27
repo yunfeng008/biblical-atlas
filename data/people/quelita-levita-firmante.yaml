@@ -3,6 +3,8 @@ id: quelita-levita-firmante
 name: Quelitá
 names:
 - name: Quelitá
+  zh:
+    name: '基利他'
 perspicacia: 1200002586#3
 summary: Levita cuyo descendiente, o él mismo, selló la promesa de 455 a.e.c. Si fue él, Perspicacia lo ve posible como el
   de Esd 10:23 o el de Ne 8:7.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Quelitá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Quelit%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基利他”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%88%A9%E4%BB%96/'
 relations:
 - type: same_as
   person: quelita-levita-que-explico-la-ley
@@ -25,5 +30,13 @@ relations:
   reason: 'Perspicacia «Quelitá», núm. 3: si selló él mismo en Ne 10:10, podría ser el núm. 2.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '《洞悉圣经》“基利他”第3条：如果尼10:10中是他本人盖章，那可能就是第2条。'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '基利他'
+  summary: '利未人，其子孙或他本人盖了公元前455年的誓约。若是他本人，《洞悉圣经》认为可能是拉10:23或尼8:7中的那位。'
+  reason: '《洞悉圣经》“基利他”第3条；尼10:10。'
+  checked_on: '2026-11-27'
+  status: pending

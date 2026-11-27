@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 746 y 716 a.e.c. (tiempo narrativo: probablemente en el reinado de Ezequías)'
+  zh:
+    text: '公元前746年到716年之间（叙事时间：很可能在希西家在位期间）'
 companions:
 - nearias-hijo-de-isi
 - refaya-hijo-de-isi
@@ -28,9 +30,13 @@ history:
 - date: '2026-10-12'
   change: Los compañeros que nombra el texto ya tienen ficha y van con él.
   source: 1-cronicas-4
+  zh:
+    change: '经文提到的一同去的人已经有档案了，和他一起去。'
 - date: '2026-10-12'
   change: Ya hay suceso para este viaje; se quita «sin suceso».
   source: 1-cronicas-4
+  zh:
+    change: '这次行程已经有事件了，去掉“没有事件”。'
 checked_on: '2026-10-12'
 status: pending
 stops:
@@ -45,12 +51,17 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 746 y 716 a.e.c. (tiempo narrativo: probablemente en el reinado de Ezequías)'
+    zh:
+      text: '公元前746年到716年之间（叙事时间：很可能在希西家在位期间）'
   note: 'Salida deducida: el texto solo dice que eran simeonitas.'
   reason: 1Cr 4:42 no nombra de dónde salen; el territorio de Simeón es deducción nuestra. Fecha por el reinado de Ezequías.
   sources:
   - 1-cronicas-4
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '推断的出发点：经文只说他们是西缅人。'
+    reason: '代上4:42没有说他们从哪里出发；西缅的地界是我们的推断。按希西家在位时期定日期。'
 - order: 2
   place: seir
   reference: 1Cr 4:42, 43
@@ -62,10 +73,21 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 746 y 716 a.e.c. (tiempo narrativo: probablemente en el reinado de Ezequías)'
+    zh:
+      text: '公元前746年到716年之间（叙事时间：很可能在希西家在位期间）'
   note: Viven allí aún cuando se escribe Crónicas.
   reason: '1Cr 4:42, 43: van al monte Seír y se quedan. Perspicacia «Pelatías», núm. 1. Fecha por el reinado de Ezequías.'
   sources:
   - 1-cronicas-4
   - it-pelatias
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '写历代志的时候，他们还住在那里。'
+    reason: '代上4:42、43：他们去西珥山，住在那里。《洞悉圣经》“毗拉提”条第1条。按希西家在位时期定日期。'
+zh:
+  name: '西缅人去西珥山'
+  summary: '毗拉提和他的兄弟尼雅利、利法雅、乌薛（以示的儿子）率领500个西缅人上西珥山。他们在那里灭了剩下的亚玛力人，住在他们的地方。'
+  reason: '代上4:42、43；《洞悉圣经》“毗拉提”条第1条认为很可能在希西家在位期间。按那个在位时期定日期（附表A6-B）。'
+  checked_on: '2026-11-27'
   status: pending

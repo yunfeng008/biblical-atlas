@@ -3,6 +3,8 @@ id: hotir
 name: Hotir
 names:
 - name: Hotir
+  zh:
+    name: 何提
 perspicacia: '1200002093'
 summary: Hijo de Hemán que, con sus hijos y hermanos, formó el grupo 21 de músicos del santuario.
 reason: Perspicacia «Hotir»; 1Cr 25:4, 28.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Hotir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hotir/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何提”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E6%8F%90/
 relations:
 - type: kin
   person: heman-hijo-de-joel
@@ -24,5 +29,14 @@ relations:
   reason: 1Cr 25:4, 28 lo cuenta entre los hijos de Hemán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上25:4、28把他算在希幔的儿子之中。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 何提
+  reason: 《洞悉圣经》“何提”；代上25:4、28。
+  summary: 希幔的儿子，他和儿子、弟兄们组成圣所音乐家的第21组。
+  checked_on: '2026-11-27'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 1473 a.e.c. (la vuelta a Guilgal, antes de 1467 a.e.c.)
+  zh:
+    text: '公元前1473年（回到吉甲，公元前1467年之前）'
 companions: []
 summary: Israel sale de Sitim, cruza el Jordán en seco y acampa en Guilgal. Desde allí toma Jericó y, tras la derrota causada
   por Acán, Hai. Josué lee la Ley entre el Ebal y el Guerizim.
@@ -56,6 +58,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们清早出发，在河边过夜。'
+    reason: '书3:1：约书亚和百姓离开什亭，来到约旦河边。日期见“以色列人离开什亭，在约旦河边安营”事件。'
 - order: 2
   place: rio-jordan
   reference: Jos 3:1-17; 4:1-18
@@ -70,6 +75,8 @@ stops:
     detail:
       month: nisan
       day: 10
+    zh:
+      text: '公元前1473年尼散月10日'
   note: Las aguas se detienen a la altura de Adán y el pueblo pasa en seco frente a Jericó.
   reason: Jos 3:16, 17 cuenta el paso y Jos 4:19 lo fecha el día 10 del primer mes. Fecha del suceso «Israel entra en Canaán».
   sources:
@@ -79,6 +86,9 @@ stops:
   - it-jordan
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '河水在亚当附近停住，百姓在耶利哥对面走干地过去。'
+    reason: '书3:16、17记述过河，书4:19把过河定在正月十日。日期见“以色列人进入迦南”事件。'
 - order: 3
   place: guilgal
   reference: Jos 4:19–5:12
@@ -92,6 +102,8 @@ stops:
     text: nisán de 1473 a.e.c.
     detail:
       month: nisan
+    zh:
+      text: '公元前1473年尼散月'
   note: 'Primer campamento al oeste del Jordán: las doce piedras, la circuncisión y la Pascua del día 14.'
   reason: Jos 4:19 pone el campamento en Guilgal, al este de Jericó, y Jos 5:10 celebra allí la Pascua. Fecha de los sucesos
     «Josué levanta en Guilgal las doce piedras del Jordán» y «Israel celebra la Pascua en Guilgal».
@@ -102,6 +114,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '约旦河西边的第一个营地：十二块石头、割礼和十四日的逾越节。'
+    reason: '书4:19说营地在耶利哥东边的吉甲，书5:10说他们在那里守逾越节。日期见“约书亚在吉甲立起从约旦河取来的十二块石头”和“以色列人在吉甲守逾越节”事件。'
 - order: 4
   place: jerico
   reference: Jos 5:13–6:27
@@ -120,6 +135,9 @@ stops:
   - it-jerico
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们绕城七天；第七天，城墙倒塌。'
+    reason: '书6章记述从营地出发围攻、攻取耶利哥。日期见“耶利哥城墙倒塌”事件。'
 - order: 5
   place: hai
   reference: Jos 7:2–8:29
@@ -140,6 +158,9 @@ stops:
   - it-hai
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '两次进攻；其间亚干死在亚割谷。'
+    reason: '书7:2-5记述在艾城的失败，书8:1-29记述攻取。日期见“以色列人在艾城被击败”和“以色列人用伏兵攻取艾城”事件。'
 - order: 6
   place: monte-ebal
   reference: Jos 8:30-35
@@ -151,6 +172,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1473 a.e.c. (poco después de la toma de Hai)
+    zh:
+      text: '约公元前1473年（攻取艾城后不久）'
   note: Media nación mira al Guerizim y media al Ebal.
   reason: Jos 8:30 pone el altar de Josué en el monte Ebal, y 8:33-35 la lectura de la Ley. Fecha del suceso «En el Ebal,
     Josué levanta un altar y lee la Ley».
@@ -160,6 +183,9 @@ stops:
   - it-guerizim
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '一半人面向基利心山，一半人面向以巴路山。'
+    reason: '书8:30说约书亚在以巴路山上筑坛，书8:33-35说宣读律法。日期见“约书亚在以巴路山筑坛，宣读律法”事件。'
 - order: 7
   place: guilgal
   reference: Jos 9:6
@@ -171,6 +197,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1473 y 1467 a.e.c. (tiempo narrativo: tras la toma de Hai y antes del final de la conquista general)'
+    zh:
+      text: '公元前1473年到1467年之间（叙事时间：攻取艾城之后、全面征服结束之前）'
   note: Allí lo encuentran los gabaonitas.
   reason: 'Jos 9:6 vuelve a situar a Josué en el campamento de Guilgal; el regreso desde el Ebal no se cuenta. Sin año propio:
     fecha del suceso «Los gabaonitas engañan a Josué y logran un pacto».'
@@ -179,4 +207,13 @@ stops:
   - it-guilgal
   - si-3
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '基遍人在那里找到他。'
+    reason: '书9:6又说约书亚在吉甲的营地；没有记述从以巴路山回来。没有具体年份：日期见“基遍人欺骗约书亚，达成盟约”事件。'
+zh:
+  name: '约书亚从约旦河到艾城的战役'
+  summary: '以色列人离开什亭，走干地渡过约旦河，在吉甲安营。从那里攻取耶利哥，又因亚干的缘故败了一次，才攻取艾城。约书亚在以巴路山和基利心山之间宣读律法。'
+  reason: '书3–9章按顺序给出各站。研究3把进入迦南定在公元前1473年，书4:19说过河是正月初十。'
+  checked_on: '2026-11-25'
   status: pending

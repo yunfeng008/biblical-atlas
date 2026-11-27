@@ -4,6 +4,9 @@ name: Neftalí
 names:
 - name: Neftalí
   note: Territorio de la tribu que descendía de Neftalí, hijo de Jacob.
+  zh:
+    name: '拿弗他利'
+    note: '拿弗他利支派的领土，拿弗他利是雅各的儿子。'
 type: region
 lat: null
 lon: null
@@ -28,6 +31,10 @@ candidates:
   note: 'Centro calculado por nosotros: punto medio entre el mar de Galilea (32,8189 N; 35,5900 E) y Quedes (Kedesh 1: 33,1116
     N; 35,5295 E) de OpenBible. El radio de 25 km también es nuestro.'
   coord_source: calculation
+  zh:
+    name: '加利利北部，在湖和高地约旦河以西'
+    reason: '《洞悉圣经》以加利利海和约旦河为它的东界；太4:13的学习注释说它占据湖的整个西岸。基低斯是它的城市之一。'
+    note: '我们计算的中心：加利利海（北纬32.8189度；东经35.5900度）和基低斯（基低斯一号：北纬33.1116度；东经35.5295度）的中点，取自 OpenBible。半径25公里也是我们定的。'
 summary: Territorio de la tribu de Neftalí, en el norte de la Tierra Prometida, montañoso pero fértil, con el mar de Galilea
   y el Jordán al este. Capernaúm, la ciudad donde se instaló Jesús, estaba en él.
 reason: Perspicacia «Neftalí», núm. 2, apartados «Herencia de la tierra» y «Profecía de Isaías»; nota de estudio de Mt 4:13.
@@ -50,8 +57,20 @@ links:
 - title: 'Perspicacia: «Neftalí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Neftal%C3%AD/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拿弗他利”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E5%BC%97%E4%BB%96%E5%88%A9/'
 - title: Mateo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/4/
   type: bible
+  zh:
+    title: '马太福音 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/4/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '拿弗他利'
+  summary: '拿弗他利支派的领土，在应许之地的北部，多山但肥沃，东面是加利利海和约旦河。迦百农是耶稣定居的城市，就在其中。'
+  reason: '《洞悉圣经》“拿弗他利”第2条“分得土地”和“以赛亚的预言”两节；太4:13的学习注释。区域是我们计算的。'
+  checked_on: '2026-11-25'
+  status: pending

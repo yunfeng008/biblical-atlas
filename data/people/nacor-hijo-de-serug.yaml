@@ -3,6 +3,8 @@ id: nacor-hijo-de-serug
 name: Nacor
 names:
 - name: Nacor
+  zh:
+    name: 拿鹤
 perspicacia: 1200003170#1
 disambiguation: Nacor el abuelo de Abrahán; no su nieto Nacor, hermano de Abrahán.
 distinct_from:
@@ -15,6 +17,8 @@ date:
   type: anchored
   chronology: tnm
   text: 2177-2029 a.e.c.
+  zh:
+    text: 公元前2177-2029年
 summary: Hijo de Serug, padre de Taré y abuelo de Abrahán. Tuvo a Taré a los 29 años y vivió 148.
 reason: Perspicacia «Nacor», núm. 1; Gé 11:22-25.
 sources:
@@ -26,9 +30,15 @@ links:
 - title: 'Perspicacia: «Nacor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nacor/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“拿鹤”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E9%B9%A4/
 - title: Génesis 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/11/
   type: bible
+  zh:
+    title: 创世记 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/11/
 relations:
 - type: kin
   person: serug
@@ -41,5 +51,15 @@ relations:
   reason: 'Gé 11:22: Serug fue padre de Nacor a los 30 años.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创11:22：西鹿三十岁生拿鹤。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 亚伯拉罕的祖父拿鹤；不是他的孙子拿鹤、亚伯拉罕的兄弟。
+  name: 拿鹤
+  reason: 《洞悉圣经》“拿鹤”第1条；创11:22-25。
+  summary: 西鹿的儿子，是他拉的父亲、亚伯拉罕的祖父。他二十九岁生他拉，活了一百四十八岁。
+  checked_on: '2026-11-27'
+  status: pending

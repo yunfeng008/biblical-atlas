@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 777 y 762 a.e.c. (tiempo narrativo: durante el reinado de Jotán)'
+  zh:
+    text: 公元前777–762年（叙事时间：约坦在位期间）
 narrative_order:
   series: 2-cronicas
   order: 27005
@@ -31,8 +33,21 @@ links:
 - title: 'Perspicacia: «Jotán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jot%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约坦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E5%9D%A6/
 - title: 2 Crónicas 27 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/27/
   type: bible
+  zh:
+    title: 历代志下 27（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/27/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 约坦打败亚扪人
+  summary: 约坦与亚扪王交战，打败了他。亚扪那一年交给他一百他连得银子、一万歌珥小麦和同样多的大麦，接下来的两年也是这样。
+  reason: 代下27:5、6；《洞悉圣经》“约坦”第3条：贡物持续了三年。没有年份；发生在他的统治期间（公元前777–762年，附表A6-B）。经文没有说在哪里打仗，所以没有把任何人定位到具体地点。
+  checked_on: '2026-11-25'
+  status: pending

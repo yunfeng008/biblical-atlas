@@ -3,6 +3,8 @@ id: ehi
 name: Ehí
 names:
 - name: Ehí
+  zh:
+    name: 以希
 perspicacia: '1200001267'
 summary: Hijo de Benjamín en la lista de Gé 46:21. Perspicacia lo identifica, al parecer, con el Ahiram de Números 26 y el
   Ahará de 1 Crónicas 8.
@@ -17,12 +19,21 @@ links:
 - title: 'Perspicacia: «Ehí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eh%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以希”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%B8%8C/
 - title: Génesis 46 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/46/
   type: bible
+  zh:
+    title: 创世记 46（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/46/
 - title: 'Perspicacia: «Ahiram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahiram/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E5%85%B0/
 relations:
 - type: kin
   person: benjamin-hijo-de-jacob
@@ -34,6 +45,8 @@ relations:
   reason: 'Gé 46:21: aparece entre los hijos de Benjamín.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:21：他列在便雅悯的儿子当中。
 - type: lived_in
   place: egipto
   inferred: false
@@ -43,5 +56,14 @@ relations:
     allí antes de morir Jacob.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创46:21、26：他列在埃及雅各家的名单里。《洞悉圣经》“便雅悯”第1条承认他可能在雅各死前生在那里。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 以希
+  reason: 《洞悉圣经》“以希”指向“亚希兰”；创46:21。
+  summary: 创46:21名单中便雅悯的儿子。《洞悉圣经》看来把他认定为民26章的亚希兰和代上8章的亚哈拉。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: buni-padre-de-hasabias
 name: Buní
 names:
 - name: Buní
+  zh:
+    name: 布尼
 perspicacia: 1200000840#1
 summary: Levita; un descendiente suyo, Semaya, fue elegido por suertes para vivir en Jerusalén cuando se terminó el muro.
 reason: Perspicacia «Buní», núm. 1; Ne 11:15.
@@ -13,9 +15,20 @@ links:
 - title: 'Perspicacia: «Buní»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bun%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“布尼”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%83%E5%B0%BC/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - buni-cabeza-del-pueblo
 - buni-levita-de-la-confesion
 disambiguation: Buní, levita, antepasado de Semaya (Ne 11:15) (Perspicacia «Buní», núm. 1).
+
+zh:
+  disambiguation: 利未人布尼，示玛雅的祖先（尼11:15）（《洞悉圣经》“布尼”第1条）。
+  name: 布尼
+  reason: 《洞悉圣经》“布尼”第1条；尼11:15。
+  summary: 利未人；他的一个后代示玛雅在城墙竣工后抽签住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

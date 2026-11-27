@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en vida de Sansón, después de Jefté)'
+  zh:
+    text: '约公元前1173年到1117年之间（叙事时间：参孙在世时，耶弗他之后）'
 companions: []
 summary: Al saber que su esposa de Timná es de otro, Sansón quema los campos filisteos y se esconde en el peñasco de Etam.
   Los de Judá lo entregan atado en Lehí, y allí mata a mil hombres.
@@ -42,6 +44,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en vida de Sansón, después de Jefté)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：参孙在世时，耶弗他之后）'
   note: Salida. En la siega del trigo va a ver a su esposa y halla que la han dado a otro; quema los campos con zorros atados.
   reason: 'Jue 15:1-8: el suegro es el hombre de Timná (15:6). Allí empieza la venganza y la matanza. Suceso ancla: sanson-quema-los-campos-de-los-filisteos
     (tras Jefté, c. 1173, y antes de Saúl, 1117).'
@@ -52,6 +56,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发。收割小麦的时候，他去看妻子，发现她给了别人；他用绑在一起的狐狸烧了田地。'
+    reason: '士15:1-8：岳父是亭拿人（15:6）。报复和杀戮从那里开始。锚定事件：“参孙烧了非利士人的田地”（耶弗他之后，约1173年，到扫罗之前，1117年）。'
 - order: 2
   place: penasco-de-etam
   reference: Jue 15:8-13
@@ -63,6 +70,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en vida de Sansón, después de Jefté)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：参孙在世时，耶弗他之后）'
   note: Se queda en una cueva del peñasco hasta que 3.000 hombres de Judá lo atan.
   reason: 'Jue 15:8, 11-13 lo ponen en el peñasco de Etam. Suceso ancla: los-hombres-de-juda-entregan-a-sanson (tras Jefté,
     c. 1173, y antes de Saúl, 1117).'
@@ -73,6 +82,9 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他住在磐石的一个洞里，直到犹大的3000人把他绑起来。'
+    reason: '士15:8、11-13说他在以坦磐石。锚定事件：“犹大人把参孙交出来”（耶弗他之后，约1173年，到扫罗之前，1117年）。'
 - order: 3
   place: lehi
   reference: Jue 15:14-19
@@ -84,6 +96,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: en vida de Sansón, después de Jefté)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：参孙在世时，耶弗他之后）'
   note: Llegada. Rompe las sogas, mata a mil con una quijada y Jehová le da agua en En-Hacore.
   reason: 'Jue 15:14-19: lo llevan atado a Lehí, donde lo esperan los filisteos. Suceso ancla: sanson-mata-a-mil-filisteos-con-una-quijada
     (tras Jefté, c. 1173, y antes de Saúl, 1117).'
@@ -94,3 +108,12 @@ stops:
   - it-jefte
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达。他挣断绳索，用一块驴腮骨杀了一千人，耶和华在隐·哈歌利给他水喝。'
+    reason: '士15:14-19：他们把捆绑的他带到利希，非利士人在那里等他。锚定事件：“参孙用一块驴腮骨杀了一千个非利士人”（耶弗他之后，约1173年，到扫罗之前，1117年）。'
+zh:
+  name: '参孙向非利士人报仇'
+  summary: '听说亭拿的妻子给了别人，参孙烧了非利士人的田地，躲在以坦磐石。犹大人把捆绑的他交给非利士人，他在利希杀了一千人。'
+  reason: '士师记15章按次序给出各站。jw.org 上没有年份：耶弗他之后（约1173年，《洞悉圣经》“耶弗他”条）、扫罗之前（1117年，研究3）。'
+  checked_on: '2026-11-27'
+  status: pending

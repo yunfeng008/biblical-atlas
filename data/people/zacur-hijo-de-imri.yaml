@@ -3,6 +3,8 @@ id: zacur-hijo-de-imri
 name: Zacur
 names:
 - name: Zacur
+  zh:
+    name: 撒刻
 perspicacia: 1200004651#5
 disambiguation: El hijo de Imrí que reparó la muralla (Ne 3:2), núm. 5 de Perspicacia «Zacur»; no los otros Zacur que numera.
 distinct_from:
@@ -22,6 +24,9 @@ links:
 - title: 'Perspicacia: «Zacur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zacur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒刻”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E5%88%BB/
 relations:
 - type: kin
   person: imri-padre-de-zacur
@@ -33,5 +38,15 @@ relations:
   reason: 'Ne 3:2: Zacur hijo de Imrí.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:2：音利的儿子撒刻。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 音利的儿子撒刻，修城墙的人（尼3:2），《洞悉圣经》“撒刻”第5条，不是《洞悉圣经》列出的其他撒刻。
+  name: 撒刻
+  reason: 《洞悉圣经》“撒刻”第5条；尼3:2。
+  summary: 音利的儿子。尼希米时代重建耶路撒冷城墙时（公元前455年），他修了耶利哥人那一段之后的一段。
+  checked_on: '2026-11-27'
+  status: pending

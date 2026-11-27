@@ -3,6 +3,8 @@ id: parua
 name: Parúah
 names:
 - name: Parúah
+  zh:
+    name: 巴路亚
 perspicacia: '1200003392'
 summary: Padre de Jehosafat, el comisario de Salomón en Isacar.
 reason: Perspicacia «Parúah»; 1Re 4:17.
@@ -13,5 +15,15 @@ links:
 - title: 'Perspicacia: «Parúah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Par%C3%BAah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“帕路亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%95%E8%B7%AF%E4%BA%9A/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 巴路亚
+  reason: 《洞悉圣经》“巴路亚”；王上4:17。
+  summary: 约沙法的父亲，约沙法是所罗门派驻以萨迦的官员。
+  checked_on: '2026-11-27'
+  status: pending

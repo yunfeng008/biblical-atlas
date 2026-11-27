@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'c. 60-61 e.c. (tiempo narrativo: entre las cartas a los Filipenses y a los Hebreos)'
+  zh:
+    text: '约公元60–61年（叙事时间：在腓立比书和希伯来书之间）'
 narrative_order:
   series: hechos
   order: 2841
@@ -33,11 +35,26 @@ links:
 - title: Hebreos 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hebreos/13/
   type: bible
+  zh:
+    title: '希伯来书 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B8%8C%E4%BC%AF%E6%9D%A5%E4%B9%A6/13/'
 - title: 'Perspicacia: «Timoteo»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Timoteo/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提摩太”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E6%91%A9%E5%A4%AA/'
 note: 'Orden 2841 de la serie hechos, compartido con pablo-escribe-hebreos, como el 2831 de dos sucesos de Roma: la fecha
   sola no lo separa de Filipenses (2839, 2840) y Perspicacia «Timoteo» pone el encierro entre las dos cartas.'
 search: Timoteo liberado Roma
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '提摩太获释'
+  summary: '提摩太在腓立比书写成之后，似乎在罗马坐过监，现在获释了。保罗把这事告诉希伯来人，如果他很快能去，还想和提摩太一起去探望他们。'
+  reason: '《洞悉圣经》“提摩太”第5段：他似乎在腓立比书（约60-61年）和希伯来书（约61年，来13:23）之间在罗马坐过监。《洞悉圣经》“希伯来书”按这次获释给那封信定年份。'
+  search: '提摩太获释 罗马'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '使徒行传系列第2841号，与“保罗在意大利写希伯来书”共用，如同罗马的两个事件共用2831号：单凭日期分不开它和腓立比书（2839、2840），《洞悉圣经》“提摩太”把他的坐监放在两封信之间。'

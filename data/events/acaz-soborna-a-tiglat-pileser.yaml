@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y c. 758 a.e.c. (tiempo narrativo: entre el sitio de Jerusalén y la toma de Damasco)'
+  zh:
+    text: '公元前762至约公元前758年间（叙事时间：耶路撒冷被围之后、大马士革被攻陷之前）'
 narrative_order:
   series: 2-reyes
   order: 16007
@@ -36,13 +38,28 @@ links:
 - title: 2 Reyes 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/16/
   type: bible
+  zh:
+    title: '列王纪下 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/16/'
 - title: 'Perspicacia: «Tiglat-piléser III»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tiglat-pil%C3%A9ser-III/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提革拉比列色三世”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E9%9D%A9%E6%8B%89%E6%AF%94%E5%88%97%E8%89%B2%E4%B8%89%E4%B8%96/'
 history:
 - date: '2026-10-13'
   change: 2Cr 28:20, 21 añade que vació también las casas de los príncipes y que el rey de Asiria, en vez de ayudarlo, lo
     atacó.
   source: 2-cronicas-28
+  zh:
+    change: '代下28:20、21补充说，他也掏空了众首领的家，亚述王不但没有帮助他，反而攻击他。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '亚哈斯买通提格拉·毗列色三世求援'
+  summary: '亚哈斯自称亚述王的仆人，求他救自己脱离叙利亚和以色列。他用圣殿、王宫和众首领的金银付给亚述王，但亚述王最后反而使他受困扰。'
+  reason: '王下16:7、8；《洞悉圣经》“亚哈斯”第1条和“提革拉比列色三世”。在耶路撒冷被围之后，那次围城在公元前762年之后，又在大马士革被攻陷之前，那在比加死前，约公元前758年（附录A6-B）。'
+  checked_on: '2026-11-25'
+  status: pending

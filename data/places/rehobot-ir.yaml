@@ -3,6 +3,8 @@ id: rehobot-ir
 name: Rehobot-Ir
 names:
 - name: Rehobot-Ir
+  zh:
+    name: '利河伯伊尔'
 type: city
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   note: 'Centro: OpenBible le da el punto de Nínive. Radio nuestro.'
   coord_source: openbible:a260ff1
   coord_url: https://www.openbible.info/geo/ancient/a260ff1/rehoboth-ir
+  zh:
+    name: '在尼尼微城内或附近'
+    reason: '《洞悉圣经》认为它可能是古尼尼微的一个城区，地点不详。'
+    note: '中心：OpenBible给出尼尼微点。半径是我们定的。'
 summary: Lugar de Asiria que edificó Nemrod, quizá un barrio de la antigua Nínive. Su nombre habla de las plazas de la ciudad;
   hoy no se sabe dónde estaba.
 reason: Perspicacia «Rehobot-Ir» y «Cálah», párr. 1; Gé 10:11.
@@ -37,8 +43,20 @@ links:
 - title: 'Perspicacia: «Rehobot-Ir»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rehobot-Ir/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利荷博伊珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E8%8D%B7%E5%8D%9A%E4%BC%8A%E7%8F%A5/'
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: '创世记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '利河伯伊尔'
+  summary: '宁录所建的亚述地方，也许是古尼尼微的一个城区。其名称与城的广场有关；今天不知其所在。'
+  reason: '《洞悉圣经》“利河伯城”和“迦拉”第1段；创10:11。'
+  checked_on: '2026-11-27'
+  status: pending

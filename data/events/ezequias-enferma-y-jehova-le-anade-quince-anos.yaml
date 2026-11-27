@@ -41,16 +41,34 @@ links:
 - title: Isaías 38 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/38/
   type: bible
+  zh:
+    title: '以赛亚书 38（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/38/'
 - title: 'Perspicacia: «Ezequías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequ%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“希西家”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E8%A5%BF%E5%AE%B6/'
 - title: 2 Reyes 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/20/
   type: bible
+  zh:
+    title: '列王纪下 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/20/'
 history:
 - date: '2026-09-30'
   change: 'Se funde con el suceso de 2 Reyes, dueño del relato: toma su título y su resumen y suma 2Cr 32:24. Pasa a la serie
     de 2 Reyes tras el tributo y antes del rabsaqué, donde Isaías lo ponía.'
   source: 2-reyes-20
+  zh:
+    change: '与列王纪下那件事合并，由列王纪下那件主导叙述：采用它的标题和概述，并加上代下32:24。归入列王纪下系列，在进贡之后、拉伯沙基之前，以赛亚就是这样安排的。'
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '耶和华医治希西家，再给他十五年寿命'
+  summary: '希西家病得要死，在耶和华面前哭泣，耶和华借以赛亚应许医治他，再给他十五年寿命。他们敷上一块无花果饼，作为记号，日影在亚哈斯的日晷上后退了十度。'
+  reason: '在他作王第14年（公元前732年）西拿基立攻打犹大前后生病（《洞悉圣经》“希西家”；《以赛亚的预言》第一册第29章第23段）。排在得救之前，因为赛38:6还在应许得救。赛38:21、22和王下20:7、8放在一起。'
+  checked_on: '2026-11-25'
+  status: pending

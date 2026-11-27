@@ -3,6 +3,8 @@ id: libna-del-desierto
 name: Libná
 names:
 - name: Libná
+  zh:
+    name: 立拿
 type: region
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: sitio de Libná en el mapa B3, calculado ajustando la imagen a dieciséis lugares del mapa con punto de OpenBible.
     Radio nuestro.'
+  zh:
+    name: 在临门帕烈和利撒之间，按地图 B3
+    note: 中心：地图 B3 上立拿的位置，用 OpenBible 有点的十六个地点校准图像算出。半径是我们定的。
+    reason: 《洞悉圣经》不知道它在哪里；地图 B3 用疑问标记把它标在临门帕烈和利撒之间。
 summary: Campamento de Israel en el desierto, entre Rimón-Pérez y Risá. No se sabe dónde estaba. No es la ciudad real cananea
   de Libná que luego fue de Judá.
 reason: Perspicacia «Libná», núm. 1; Nú 33:20, 21.
@@ -36,8 +42,20 @@ links:
 - title: 'Perspicacia: «Libná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Libn%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“立拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%AB%8B%E6%8B%BF/
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: 民数记 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 立拿
+  reason: 《洞悉圣经》“立拿”第1条；民33:20、21。
+  summary: 以色列在旷野的营地，在临门帕烈和利撒之间。不知道在哪里。不是后来属犹大的迦南王城立拿。
+  checked_on: '2026-11-25'
+  status: pending

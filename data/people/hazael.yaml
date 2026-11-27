@@ -3,6 +3,8 @@ id: hazael
 name: Hazael
 names:
 - name: Hazael
+  zh:
+    name: 哈薛
 perspicacia: '1200001923'
 date:
   from: -916
@@ -12,6 +14,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 917 y 844 a.e.c. (tiempo narrativo: subió al trono reinando Jehoram de Israel y murió reinando Jehoás)'
+  zh:
+    text: 公元前917至844年之间（叙事时间：他在以色列王约兰在位时登基，在约阿施在位时去世）
 summary: Alto oficial del rey sirio Ben-Hadad II. Lo asfixió y reinó en su lugar; quitó a Israel Galaad y Basán, tomó Gat
   y se apartó de Jerusalén a cambio de un soborno.
 reason: Perspicacia «Hazael», párr. 1, 3, 6 y 7; 2Re 8:7-15; 10:32, 33; 12:17, 18. Reinó entre Jehoram de Israel (desde c. 917)
@@ -32,9 +36,15 @@ links:
 - title: 'Perspicacia: «Hazael»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hazael/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%96%9B/
 - title: Amós 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Am%C3%B3s/1/
   type: bible
+  zh:
+    title: 阿摩司书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%98%BF%E6%91%A9%E5%8F%B8%E4%B9%A6/1/
 relations:
 - type: lived_in
   place: damasco
@@ -46,6 +56,8 @@ relations:
   reason: Reinó en Siria con su corte en Damasco (2Re 8:7-15; Perspicacia «Hazael»); Am 1:3, 4 une su casa a esa ciudad.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 他在叙利亚作王，朝廷设在大马士革（王下8:7-15；《洞悉圣经》“哈薛”）；摩1:3、4把他的王室和这座城联系起来。
 - type: holds_office
   office: king
   place: siria
@@ -60,6 +72,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上19:15：耶和华吩咐膏他作叙利亚王。《洞悉圣经》“哈薛”第1-3段：他从未受油膏，但便哈达二世之后，他在叙利亚作了王。
 - type: succeeds
   person: ben-hadad-ii
   office: king
@@ -73,6 +87,8 @@ relations:
   inferred: false
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下8:15：他闷死了便哈达二世，取而代之作王，正如王上19:15所预告的；《洞悉圣经》“便哈达”第2条最后一段。
 - type: tie
   person: ben-hadad-ii
   word: master
@@ -84,6 +100,8 @@ relations:
     un alto oficial suyo.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下8:7-9、14：便哈达派他去见以利沙，哈薛回来见他的主人。《洞悉圣经》“哈薛”第1段：他是便哈达的一位高级官员。
 - type: tie
   person: jehu-de-israel
   word: enemy
@@ -96,5 +114,14 @@ relations:
     18, dice que le dio problemas todo su reinado.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下10:32、33：耶户在位时，哈薛攻打以色列，夺取基列和巴珊；《洞悉圣经》“耶户”第3条第18段说，他在耶户整个统治期间都给耶户找麻烦。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 哈薛
+  reason: 《洞悉圣经》“哈薛”第1、3、6、7段；王下8:7-15；10:32、33；12:17、18。他在以色列王约兰（约自公元前917年起）到约阿施（统治约在公元前844年结束，据A6-A表）之间作王。摩1:4预告有火临到他的王室。
+  summary: 叙利亚王便哈达二世的高级官员。他闷死了便哈达，自己作了王；夺取了以色列的基列和巴珊，攻取迦特，又收了贿赂，离开耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

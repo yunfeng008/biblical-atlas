@@ -3,6 +3,8 @@ id: eliab-musico
 name: Eliab
 names:
 - name: Eliab
+  zh:
+    name: 以利押
 perspicacia: 1200001292#6
 disambiguation: El músico levita de David; no Eliab hijo de Jesé, ni el hijo de Helón, ni el de Palú, ni el antepasado de
   Samuel (Perspicacia «Eliab», núm. 1 a 4).
@@ -23,5 +25,16 @@ links:
 - title: 'Perspicacia: «Eliab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利押”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E6%8A%BC/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 大卫的利未乐师以利押；不是耶西的儿子以利押，也不是希伦的儿子、法路的儿子，或撒母耳的先祖（《洞悉圣经》“以利押”第1到4条）。
+  name: 以利押
+  reason: 《洞悉圣经》“以利押”第6条；代上15:18、20；16:5。
+  summary: 第二班的利未乐师，在约柜抬上大卫的城途中演奏，到了城里又在约柜前演奏。
+  checked_on: '2026-11-27'
+  status: pending

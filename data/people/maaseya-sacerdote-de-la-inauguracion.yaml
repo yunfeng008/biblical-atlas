@@ -3,6 +3,8 @@ id: maaseya-sacerdote-de-la-inauguracion
 name: Maaseya
 names:
 - name: Maaseya
+  zh:
+    name: 玛西雅
 perspicacia: 1200002811#20
 summary: Sacerdote del grupo que se detuvo ante el templo al dedicarse la muralla; distinto del trompetista Maaseya.
 reason: Perspicacia «Maaseya», núm. 20; Ne 12:42.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Maaseya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maaseya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛西雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E8%A5%BF%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: Perspicacia «Maaseya», núm. 20, lo llama sacerdote (Ne 12:42).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“玛西雅”第20条称他为祭司（尼12:42）。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -46,3 +53,11 @@ distinct_from:
 - maaseya-padre-de-sofonias
 - maaseya-trompetista-de-la-inauguracion
 disambiguation: 'Maaseya núm. 20 de Perspicacia: el de Ne 12:42; no los demás Maaseya que registra Perspicacia «Maaseya».'
+
+zh:
+  disambiguation: 《洞悉圣经》第20条的玛西雅，即尼12:42的那位；不是《洞悉圣经》“玛西雅”所记载的其他玛西雅。
+  name: 玛西雅
+  reason: 《洞悉圣经》“玛西雅”第20条；尼12:42。
+  summary: 城墙奉献时站在圣殿前的一组祭司中的一位；不同于吹号的玛西雅。
+  checked_on: '2026-11-27'
+  status: pending

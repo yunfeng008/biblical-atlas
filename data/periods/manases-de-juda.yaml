@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 716-661 a.e.c.
+  zh:
+    text: '公元前716–661年'
 places:
 - jerusalen
 summary: Cincuenta y cinco años en Jerusalén, el reinado más largo de Judá.
@@ -24,3 +26,10 @@ sources:
 search: Manasés rey
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '玛拿西在犹大作王'
+  summary: '在耶路撒冷作王五十五年，是犹大在位最久的王。'
+  reason: '日期出自附表A6-B；本王在位到继任者登基为止。在位年数见王下21章。'
+  search: '玛拿西 王'
+  checked_on: '2026-11-27'
+  status: pending

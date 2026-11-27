@@ -4,6 +4,9 @@ name: Sebarim
 names:
 - name: Sebarim
   note: La nota de Jos 7:5 dice que significa «canteras».
+  zh:
+    name: '西巴琳'
+    note: '约书亚记7:5的注释说，它的意思是“采石场”。'
 type: region
 lat: 31.907274
 lon: 35.310588
@@ -23,8 +26,21 @@ links:
 - title: 'Perspicacia: «Sebarim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sebarim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“示巴琳”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%B7%B4%E7%90%B3/'
 - title: Josué 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/7/
   type: bible
+  zh:
+    title: '约书亚记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/7/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '西巴琳'
+  summary: '靠近艾城的地方，该城的人第一次进攻时追赶以色列人直到那里，那次进攻因亚干的罪而失败。'
+  reason: '《洞悉圣经》“示巴琳”；书7:5及其注释。OpenBible坐标：仅取该点。'
+  coord_note: '瓦迪马库克西侧峭壁的点，OpenBible的第一个认定。jw.org只说它在艾城附近。'
+  checked_on: '2026-11-27'
+  status: pending

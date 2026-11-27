@@ -3,6 +3,8 @@ id: ziletai-hijo-de-simei
 name: Ziletái
 names:
 - name: Ziletái
+  zh:
+    name: 洗勒太
 perspicacia: 1200004733#1
 disambiguation: Ziletái hijo de Simeí; no el manasita que se unió a David en Ziclag.
 summary: Benjamita, hijo de Simeí, cabeza de una familia de Jerusalén.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Ziletai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ziletai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“洗勒太”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E5%8B%92%E5%A4%AA/
 relations:
 - type: kin
   person: simei-padre-de-jaquim
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 8:21 lo cuenta entre los hijos de Simeí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:21把他列在示每的儿子们当中。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -32,7 +39,17 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单中的族长都住在耶路撒冷。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - ziletai-de-manases
+
+zh:
+  disambiguation: 示每的儿子洗勒太，不是投奔大卫的玛拿西人洗勒太（洗革拉）。
+  name: 洗勒太
+  reason: 《洞悉圣经》“洗勒太”第1条；代上8:20、21、28。
+  summary: 便雅悯人，示每的儿子，是耶路撒冷一个家族的首领。
+  checked_on: '2026-11-27'
+  status: pending

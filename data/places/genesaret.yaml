@@ -3,6 +3,8 @@ id: genesaret
 name: Genesaret
 names:
 - name: Genesaret
+  zh:
+    name: '革尼撒勒'
 type: plain
 lat: 32.860556
 lon: 35.507222
@@ -22,6 +24,9 @@ shape:
   reason: 'Perspicacia «Genesaret», núm. 1: llanura pequeña y casi triangular junto al lado noroeste del lago, de unos 5 por 2,5 km.'
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '我们定的三角形：湖西北岸5公里，一个顶点在内陆2.5公里，在经过 OpenBible 那个点的垂线上。'
+    reason: '《洞悉圣经》“革尼撒勒”第1条：小而近乎三角形的平原，在湖西北一侧，约5公里乘2.5公里。'
 summary: Llanura pequeña y casi triangular, de unos 5 por 2,5 km, junto a la costa noroeste del lago; era fértil y bien regada.
   Allí Jesús curó a muchos tras caminar sobre el agua.
 reason: Perspicacia «Genesaret» (núm. 1) describe la llanura; el núm. 2 recuerda que «lago de Genesaret» es otro nombre del
@@ -35,8 +40,21 @@ links:
 - title: 'Perspicacia: «Genesaret»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Genesaret/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“革尼撒勒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9D%A9%E5%B0%BC%E6%92%92%E5%8B%92/'
 - title: Mateo 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/14/
   type: bible
+  zh:
+    title: '马太福音 14（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/14/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '革尼撒勒'
+  summary: '小而近乎三角形的平原，约5公里乘2.5公里，在湖西北岸；土地肥沃，水源充足。耶稣在水面上行走后，在那里治好了许多人。'
+  reason: '《洞悉圣经》“革尼撒勒”（第1条）描述这片平原；第2条提醒我们，“革尼撒勒湖”是加利利海的另一个名字，它有自己的条目。'
+  coord_note: '这片平原的代表点。'
+  checked_on: '2026-11-25'
+  status: pending

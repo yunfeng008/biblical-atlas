@@ -3,6 +3,8 @@ id: hadad-el-edomita
 name: Hadad
 names:
 - name: Hadad
+  zh:
+    name: 哈达
 perspicacia: 1200001797#4
 disambiguation: El edomita de sangre real que se opuso a Salomón (núm. 4 de Perspicacia); no el hijo de Ismael ni los reyes
   Hadad de Edom.
@@ -20,9 +22,15 @@ links:
 - title: 'Perspicacia: «Hadad»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hadad/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈达德”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%BE%BE%E5%BE%B7/
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: 列王纪上 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/11/
 relations:
 - type: lived_in
   place: egipto
@@ -33,6 +41,8 @@ relations:
   reason: '1Re 11:17-22: llegó de niño a Egipto, donde el faraón le dio casa y tierras, y vivió allí hasta la muerte de David.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上11:17-22：他还是孩子时到了埃及，法老给他房屋和田地，他一直住在那里，直到大卫去世。
 - type: lived_in
   place: edom
   inferred: true
@@ -43,5 +53,15 @@ relations:
   reason: 'Perspicacia «Hadad», núm. 4: regresó a Edom cuando supo de la muerte de David y de Joab (1Re 11:21, 22, 25).'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“哈达”第4条：他听到大卫和约押去世的消息后回到了以东（王上11:21、22、25）。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 和所罗门作对的王室血统的以东人（《洞悉圣经》第4条）；不是以实玛利的儿子，也不是以东的哈达王。
+  name: 哈达
+  reason: 《洞悉圣经》“哈达”第4条；王上11:14-22、25。
+  summary: 以东的王子。还是孩子时，他逃离约押在以东的屠杀，到了埃及；法老给他房屋、田地，还把自己的小姨子嫁给他。大卫和约押死后，他回到自己的土地，骚扰所罗门。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: bera
 name: Bera
 names:
 - name: Bera
+  zh:
+    name: 比拉
 perspicacia: '1200000647'
 summary: Rey de Sodoma vencido por Kedorlaomer en el valle de Sidim. Cuando Abrán volvió con lo recuperado, Bera le ofreció
   los bienes, y Abrán los rechazó para que nadie dijera que él lo había enriquecido.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Bera»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bera/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“贝拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%B4%9D%E6%8B%89/
 relations:
 - type: lived_in
   place: sodoma
@@ -23,5 +28,14 @@ relations:
   reason: Gé 14:2 lo llama rey de Sodoma.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:2称他为所多玛王。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 比拉
+  reason: 《洞悉圣经》“比拉”；创14:2、8—11、17、21—24。
+  summary: 所多玛王，在西订谷被基大老玛打败。亚伯兰带着夺回的东西回来时，比拉提出把财物给他，亚伯兰拒绝了，免得有人说他使亚伯兰发财。
+  checked_on: '2026-11-27'
+  status: pending

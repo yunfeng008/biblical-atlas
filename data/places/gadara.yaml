@@ -3,10 +3,18 @@ id: gadara
 name: Gadara
 names:
 - name: Gadara
+  zh:
+    name: '加大拉'
 - name: Región de los gadarenos
   note: Así la llama Mateo (Mt 8:28).
+  zh:
+    name: '加大拉人的地方'
+    note: '马太这样称呼它（太8:28）。'
 - name: Región de los gerasenos
   note: Así la llaman Marcos y Lucas; quizá las dos regiones compartían una zona (nota de estudio de Mt 8:28).
+  zh:
+    name: '格拉森人的地方'
+    note: '马可和路加这样称呼它；或许这两个地区共用一片区域（太8:28的学习注释）。'
 type: region
 lat: 32.655998
 lon: 35.679352
@@ -30,16 +38,34 @@ links:
 - title: 'Perspicacia: «Gadarenos»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gadarenos/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“加大拉人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8A%A0%E5%A4%A7%E6%8B%89%E4%BA%BA/'
 - title: Mateo 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/8/
   type: bible
+  zh:
+    title: '马太福音 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/8/'
 - title: 'Perspicacia: «Gerasenos»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gerasenos/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“格拉森人”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%A0%BC%E6%8B%89%E6%A3%AE%E4%BA%BA/'
 history:
 - date: '2026-09-29'
   change: La razón cita ahora la nota de Mr 5:1, que pone la región de los gerasenos en esta misma zona, y Perspicacia «Gerasenos»,
     que deja sus límites sin fijar.
   source: marcos-5
+  zh:
+    change: '理由现在引用可5:1的学习注释，它把格拉森人的地区放在同一区域，并引用《洞悉圣经》“格拉森人”，它没有定出边界。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '加大拉'
+  summary: '加利利海东南的地区，中心是加大拉城，离湖约10公里。在那边的岸上，耶稣让鬼进入一群猪里。'
+  reason: '《洞悉圣经》“加大拉人”（第2和第3段）和太8:28的学习注释描述这个地区；图版B10把加大拉放在低加波利。可5:1的学习注释把格拉森人放在几乎相同的区域；《洞悉圣经》“格拉森人”没有定出边界。'
+  coord_note: '加大拉城（乌姆盖斯）的点，是这个地区的中心，一直延伸到湖边。'
+  checked_on: '2026-11-25'
+  status: pending

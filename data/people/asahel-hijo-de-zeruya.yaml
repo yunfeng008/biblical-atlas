@@ -3,6 +3,8 @@ id: asahel-hijo-de-zeruya
 name: Asahel
 names:
 - name: Asahel
+  zh:
+    name: 亚撒黑
 perspicacia: 1200000398#1
 disambiguation: Asahel hijo de Zeruyá, sobrino de David; no el levita que enseñó la Ley en días de Jehosafat, ni el comisionado
   de Ezequías, ni el padre de Jonatán en tiempos de Esdras.
@@ -21,12 +23,21 @@ links:
 - title: 'Perspicacia: «Asahel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asahel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚撒黑”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%92%92%E9%BB%91/
 - title: 2 Samuel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/2/
   type: bible
+  zh:
+    title: 撒母耳记下 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/2/
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: 撒母耳记下 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/3/
 relations:
 - type: kin
   person: zeruya
@@ -39,6 +50,8 @@ relations:
   reason: 2Sa 2:18 lo cuenta entre los tres hijos de Zeruyá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下2:18把他列在洗鲁雅的三个儿子当中。
 - type: kin
   person: david
   word: uncle
@@ -50,6 +63,8 @@ relations:
   reason: '1Cr 2:15, 16: su madre, Zeruyá, era hermana de David; Perspicacia «Asahel», núm. 1, lo llama sobrino de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:15、16：他母亲洗鲁雅是大卫的姐妹；《洞悉圣经》“亚撒黑”第1条称他为大卫的外甥。
 - type: tie
   person: david
   word: master
@@ -63,6 +78,8 @@ relations:
   reason: '2Sa 2:30: al contar a los siervos de David que faltaban tras la batalla, el texto nombra a Asahel con ellos.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下2:30：数点战后大卫仆人中缺少的人时，经文把亚撒黑和他们一起提到。
 - type: died_in
   place: gabaon
   inferred: true
@@ -75,9 +92,19 @@ relations:
     aquel combate en Gabaón y sus alrededores.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下2:18-23：他追赶押尼珥时，押尼珥杀了他。《洞悉圣经》“基遍”把他列在基遍及其周边那场战斗的伤亡当中。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - asahel-levita-de-jehosafat
 - asahel-comisionado-de-ezequias
 - asahel-padre-de-jonatan
+
+zh:
+  disambiguation: 洗鲁雅的儿子亚撒黑，大卫的外甥；不是约沙法派去教导律法的利未人、不是希西家任命的官员，也不是以斯拉时代约拿单的父亲。
+  name: 亚撒黑
+  reason: 《洞悉圣经》“亚撒黑”第1条；撒下2:18-23、32；23:24。
+  summary: 洗鲁雅的儿子，约押和亚比筛的兄弟，大卫的外甥、大卫手下三十位勇士之一。他跑得很快：基遍之战后他追赶押尼珥，押尼珥用枪尾刺死了他。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: berekias-hijo-de-simea
 name: Berekías
 names:
 - name: Berekías
+  zh:
+    name: 比利家
 perspicacia: 1200000650#1
 disambiguation: Berekías hijo de Simeá (1Cr 6:39); no es ninguno de los otros Berekías que numera Perspicacia «Berekías».
 distinct_from:
@@ -22,6 +24,9 @@ links:
 - title: 'Perspicacia: «Berekías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Berek%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比利基雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%88%A9%E5%9F%BA%E9%9B%85/
 relations:
 - type: kin
   person: simea-hijo-de-miguel
@@ -32,6 +37,8 @@ relations:
   reason: '1Cr 6:39: Berekías, «hijo de Simeá».'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:39：比利家是“示米亚的儿子”。
 - type: same_as
   person: berekias-portero
   certainty: possible
@@ -42,5 +49,15 @@ relations:
   reason: Perspicacia «Berekías», núm. 1 y 2, ve posible que el padre de Asaf (1Cr 15:17) sea el portero del Arca de 1Cr 15:23.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“比利家”第1、2条认为亚萨的父亲（代上15:17）可能是代上15:23抬约柜的守门人。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 示米亚的儿子比利家（代上6:39）；不是《洞悉圣经》“比利家”编号的其他比利家。
+  name: 比利家
+  reason: 《洞悉圣经》“比利家”第1条；代上6:39；15:17。
+  summary: 革顺的利未人，示米亚的儿子，亚萨的父亲；亚萨是大卫的歌唱班长之一。他的后代出了许多代圣殿歌唱者。
+  checked_on: '2026-11-27'
+  status: pending

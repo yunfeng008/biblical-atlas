@@ -3,6 +3,8 @@ id: jahdai
 name: Jahdái
 names:
 - name: Jahdái
+  zh:
+    name: 雅代
 perspicacia: '1200002292'
 summary: Padre de seis hijos contados entre los descendientes de Caleb, nieto de Judá. El texto no dice qué parentesco lo
   unía a Caleb.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jahdai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jahdai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅代”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E4%BB%A3/
 relations:
 - type: kin
   person: caleb-hijo-de-hezron
@@ -24,5 +29,14 @@ relations:
   reason: 1Cr 2:47 lo pone entre los descendientes de Caleb sin decir el parentesco, como nota Perspicacia «Jahdai».
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上2:47把他列在迦勒的后裔之中，没有说明亲属关系，《洞悉圣经》“雅代”也这样记。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 雅代
+  reason: 《洞悉圣经》“雅代”；代上2:47。
+  summary: 六个儿子的父亲，他们被算在犹大的孙子迦勒的后裔之中。经文没有说明他和迦勒是什么亲属关系。
+  checked_on: '2026-11-27'
+  status: pending

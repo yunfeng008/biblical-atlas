@@ -3,6 +3,8 @@ id: seharias
 name: Seharías
 names:
 - name: Seharías
+  zh:
+    name: 西哈利亚
 perspicacia: '1200003985'
 summary: Benjamita, hijo o descendiente de Jeroham, cabeza de familia en Jerusalén.
 reason: Perspicacia «Seharías»; 1Cr 8:26, 27, 28.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Seharías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sehar%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示哈利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E5%93%88%E5%88%A9%E9%9B%85/
 relations:
 - type: kin
   person: jeroham-padre-de-samserai
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 8:27 lo pone entre los hijos de Jeroham; Perspicacia «Seharías» no precisa si era hijo o descendiente.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:27把他列在耶罗罕的儿子当中；《洞悉圣经》“西哈利亚”没有说明他是儿子还是后代。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -32,5 +39,14 @@ relations:
   reason: '1Cr 8:28: los jefes de casas paternas de esta lista vivían en Jerusalén.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:28：这份名单里的各父家族长都住在耶路撒冷。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 西哈利亚
+  reason: 《洞悉圣经》“西哈利亚”；代上8:26、27、28。
+  summary: 便雅悯人，是耶罗罕的儿子或后代，住在耶路撒冷的族长。
+  checked_on: '2026-11-27'
+  status: pending

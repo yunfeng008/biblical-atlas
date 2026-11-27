@@ -3,6 +3,8 @@ id: hulda
 name: Huldá
 names:
 - name: Huldá
+  zh:
+    name: 户勒大
 perspicacia: '1200002101'
 summary: Profetisa que vivía en el Segundo Barrio de Jerusalén, esposa de Salum. Anunció a los enviados de Josías la calamidad
   sobre Judá y que el rey moriría antes de verla.
@@ -15,9 +17,15 @@ links:
 - title: 'Perspicacia: «Huldá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Huld%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“户勒大”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%88%B7%E5%8B%92%E5%A4%A7/
 - title: 2 Reyes 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/22/
   type: bible
+  zh:
+    title: 列王纪下 22（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/22/
 relations:
 - type: holds_office
   office: prophetess
@@ -29,6 +37,8 @@ relations:
   reason: 2Re 22:14 la llama profetisa.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下22:14称她为女先知。
 - type: lived_in
   place: jerusalen
   inferred: false
@@ -39,5 +49,14 @@ relations:
   reason: '2Re 22:14: vivía en el Segundo Barrio de Jerusalén.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王下22:14：她住在耶路撒冷第二区。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 户勒大
+  reason: 《洞悉圣经》“户勒大”；王下22:14-20。
+  summary: 住在耶路撒冷第二区的女先知，是沙龙的妻子。她向约西亚派来的人预告灾祸要临到犹大，王会在灾祸来到之前死去。
+  checked_on: '2026-11-27'
+  status: pending

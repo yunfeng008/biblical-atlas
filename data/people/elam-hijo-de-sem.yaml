@@ -3,6 +3,8 @@ id: elam-hijo-de-sem
 name: Elam
 names:
 - name: Elam
+  zh:
+    name: 以拦
 perspicacia: 1200001274#1
 disambiguation: El hijo de Sem; no el país de Elam ni los otros Elam de Crónicas, Esdras y Nehemías.
 summary: Hijo de Sem, el primero de los cinco de la lista. De él salieron familias con su lengua y su tierra, y su nombre
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Elam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“埃兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%83%E5%85%B0/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: sem
@@ -30,6 +38,8 @@ relations:
   reason: Gé 10:22 lo nombra el primero de los hijos de Sem.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:22说他是闪的儿子当中第一个。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -38,3 +48,11 @@ distinct_from:
 - elam-cabeza-de-familia
 - elam-el-otro
 - elam-levita-de-la-inauguracion
+
+zh:
+  disambiguation: 闪的儿子以拦；不是以拦国，也不是历代志、以斯拉记和尼希米记里的其他以拦。
+  name: 以拦
+  reason: 《洞悉圣经》“以拦”第1条，第1、2段；创10:22、31。
+  summary: 闪的儿子，是名单上的五个儿子之首。他的后代形成各有自己语言和土地的家族，他的名字也指美索不达米亚东南的一个民族和国家。
+  checked_on: '2026-11-27'
+  status: pending

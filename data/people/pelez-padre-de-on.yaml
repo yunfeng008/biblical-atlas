@@ -3,6 +3,8 @@ id: pelez-padre-de-on
 name: Pélez
 names:
 - name: Pélez
+  zh:
+    name: '比勒'
 perspicacia: 1200003423#1
 disambiguation: El rubenita padre de On; no el descendiente de Judá por medio de Jerahmeel, que es el núm. 2 de Perspicacia
   «Pélez».
@@ -17,13 +19,29 @@ links:
 - title: 'Perspicacia: «Pélez»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/P%C3%A9lez/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比勒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E7%83%88/'
 - title: 'Perspicacia: «Palú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pal%C3%BA/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“法路”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%95%E8%B7%AF/'
 - title: Números 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/16/
   type: bible
+  zh:
+    title: '民数记 16（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/民数记/16/'
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - pelez-hijo-de-jonatan
+zh:
+  name: '比勒'
+  disambiguation: '流便人，安的父亲；不是犹大人耶拉篾的后代，即《洞悉圣经》“法勒斯”第2条所述的那位。'
+  summary: '流便人，安的父亲，参与了可拉带头的叛乱。《洞悉圣经》认为他可能是流便的儿子法路。'
+  reason: '《洞悉圣经》“比勒”第1条和“法路”；民16:1。'
+  checked_on: '2026-11-27'
+  status: pending

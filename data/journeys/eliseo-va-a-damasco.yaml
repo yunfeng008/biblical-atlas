@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 917 y 905 a.e.c. (tiempo narrativo: en el reinado de Jehoram de Israel)'
+  zh:
+    text: '公元前917年到905年之间（叙事时间：以色列王约兰统治时期）'
 narrative_order:
   series: eliseo
   order: 4
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 917 y 905 a.e.c. (tiempo narrativo: en el reinado de Jehoram de Israel)'
+    zh:
+      text: '公元前917年到905年之间（叙事时间：以色列王约兰统治时期）'
   note: Salida deducida. Allí acaba el viaje anterior y allí sigue en su casa durante el sitio de la ciudad.
   reason: 'Deducida: 2Re 8:7 no dice de dónde sale. El último lugar en que lo pone el relato es su casa durante el sitio de
     Samaria (2Re 6:24, 32). Fecha del suceso hazael-mata-a-ben-hadad-y-reina-en-siria.'
@@ -49,6 +53,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '推断的出发地。上一次行程结束于此，围城期间他一直住在自己的家里。'
+    reason: '推断：王下8:7没有说他从哪里出发。经文最后一次提到他的地方，是撒玛利亚围城期间他自己的家（王下6:24、32）。日期见“哈薛杀死便哈达，在亚兰作王”事件。'
 - order: 2
   place: damasco
   reference: 2Re 8:7-15
@@ -60,6 +67,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 917 y 905 a.e.c. (tiempo narrativo: en el reinado de Jehoram de Israel)'
+    zh:
+      text: '公元前917年到905年之间（叙事时间：以色列王约兰统治时期）'
   note: Al día siguiente de la visita, Hazael mata al rey y reina en su lugar.
   reason: '2Re 8:7: Eliseo llega a Damasco y avisan al rey enfermo. Suceso hazael-mata-a-ben-hadad-y-reina-en-siria.'
   sources:
@@ -69,3 +78,12 @@ stops:
   - it-damasco
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '来访的第二天，哈薛杀死王，自己作王。'
+    reason: '王下8:7：以利沙来到大马士革，有人告诉生病的王。事件见“哈薛杀死便哈达，在亚兰作王”。'
+zh:
+  name: '以利沙去大马士革'
+  summary: '先知来到大马士革，那时便哈达病了。哈薛带着四十匹骆驼驮的礼物来，请他求问耶和华；以利沙为他将要加给以色列人的伤害而哭泣，告诉他将要作王。'
+  reason: '王下8:7提到到达大马士革；出发地没有提到，我们从撒玛利亚推断，那是6:19-23和6:32留下他的地方。日期见“哈薛杀死便哈达，在亚兰作王”事件。'
+  checked_on: '2026-11-25'
+  status: pending

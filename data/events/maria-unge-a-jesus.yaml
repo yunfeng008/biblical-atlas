@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 9
+  zh:
+    text: '公元33年尼散月9日'
 places:
 - betania
 people:
@@ -43,3 +45,11 @@ narrative_order:
 search: María derrama aceite perfumado sobre Jesús
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '马利亚把香膏倒在耶稣身上'
+  summary: '安息日一过，他们在长大麻风的西门家里吃饭，马利亚在那里用极贵的哪哒香膏膏耶稣。犹大表示反对，耶稣为她辩护。许多犹太人来看拉撒路。'
+  reason: '附录A7-G的表格给出了日期和地点。太26:6和约12:1的学习注释解释说，晚餐是在尼散月9日开始的时候；附录B12-A。'
+  search: '马利亚用香膏膏耶稣'
+  checked_on: '2026-11-25'
+  status: pending

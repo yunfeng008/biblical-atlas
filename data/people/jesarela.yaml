@@ -3,6 +3,8 @@ id: jesarela
 name: Jesarela
 names:
 - name: Jesarela
+  zh:
+    name: 亚萨利拉
 perspicacia: '1200002440'
 summary: Músico levita de días de David, cabeza del séptimo de los 24 grupos de cantores. Perspicacia lo cuenta entre los
   hijos de Asaf.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jesarela»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jesarela/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶萨利拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E8%90%A8%E5%88%A9%E6%8B%89/
 relations:
 - type: kin
   person: asaf-hijo-de-berekias
@@ -25,5 +30,14 @@ relations:
   reason: Perspicacia «Jesarela» lo llama hijo de Asaf; 1Cr 25:14 solo da su suerte.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“亚萨利拉”称他为亚萨的儿子；代上25:14只记载他抽的签。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚萨利拉
+  summary: 大卫时代的利未人乐师，二十四个歌唱班次中第七班的首领。《洞悉圣经》把他算在亚萨的儿子当中。
+  reason: 《洞悉圣经》“亚萨利拉”；代上25:14。
+  checked_on: '2026-11-27'
+  status: pending

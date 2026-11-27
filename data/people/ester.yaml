@@ -3,8 +3,13 @@ id: ester
 name: Ester
 names:
 - name: Ester
+  zh:
+    name: 以斯帖
 - name: Hadassá
   note: Su nombre hebreo, que significa «mirto» (nota de Est 2:7).
+  zh:
+    name: 哈大沙
+    note: 她的希伯来名字，意思是“桃金娘”（斯2:7注释）。
 date:
   from: -492
   to: -474
@@ -13,6 +18,8 @@ date:
   type: anchored
   chronology: tnm
   text: de 493 a c. 475 a.e.c.
+  zh:
+    text: 公元前493至约475年
 summary: Judía huérfana de la tribu de Benjamín, criada por su primo Mardoqueo. Asuero la hizo reina en su séptimo año;
   arriesgó su vida para desenmascarar el plan de Hamán contra los judíos.
 reason: 'Perspicacia «Ester» y «Ester, Libro de»: el libro abarca de 493 a c. 475 y se escribió en Susa; Est 2:7, 17.'
@@ -30,9 +37,15 @@ links:
 - title: 'Perspicacia: «Ester»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ester/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以斯帖”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E6%96%AF%E5%B8%96/
 - title: Ester 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/2/
   type: bible
+  zh:
+    title: 以斯帖记 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/2/
 relations:
 - type: kin
   person: mardoqueo
@@ -45,6 +58,8 @@ relations:
   checked_on: '2026-10-14'
   word: cousin
   status: verified
+  zh:
+    reason: 斯2:7、15：她是亚比孩的女儿，亚比孩是末底改的叔叔。
 - type: lived_in
   place: susa
   date:
@@ -55,6 +70,8 @@ relations:
     type: anchored
     chronology: tnm
     text: de 493 a c. 475 a.e.c.
+    zh:
+      text: 公元前493至约475年
   inferred: false
   sources:
   - it-ester-libro
@@ -64,6 +81,8 @@ relations:
     rey en aquel castillo.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“书珊”：以斯帖记的故事发生在书珊，斯2:8说她被带到王宫所在的城堡。
 - type: kin
   person: mardoqueo
   word: adoptive_father
@@ -74,6 +93,8 @@ relations:
   reason: 'Est 2:7, 15: cuando Ester quedó huérfana, Mardoqueo la tomó como hija y era su tutor.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 斯2:7、15：以斯帖成了孤儿后，末底改收她做女儿、做她的监护人。
 - type: kin
   person: abihail-padre-de-ester
   word: father
@@ -86,6 +107,8 @@ relations:
   reason: 'Est 2:15: Abihail era el padre de Ester.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯2:15：亚比孩是以斯帖的父亲。
 - type: kin
   person: benjamin-hijo-de-jacob
   word: ancestor
@@ -96,6 +119,8 @@ relations:
   reason: 'Perspicacia «Ester»: de la tribu de Benjamín, como su primo Mardoqueo (Est 2:5-7).'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“以斯帖”：她属于便雅悯支派，和堂兄末底改一样（斯2:5-7）。
 - type: tie
   person: hegai
   word: custodian
@@ -106,6 +131,8 @@ relations:
   reason: 'Est 2:8, 15: llevada a la casa del rey, quedó bajo el cuidado de Hegái, guardián de las mujeres.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯2:8、15：她被带进王宫，交给掌管女子的太监希该看管。
 - type: holds_office
   office: queen
   inferred: false
@@ -119,6 +146,8 @@ relations:
     Asuero.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯2:17：王把王冠戴在她头上，立她做王后；《洞悉圣经》“以斯帖”：这是亚哈随鲁第七年。
 - type: succeeds
   person: vasti
   office: queen
@@ -129,6 +158,8 @@ relations:
   reason: 'Est 2:4, 17: Asuero la hizo reina en lugar de Vasti.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯2:4、17：亚哈随鲁立她做王后，取代瓦实提。
 - type: tie
   person: haman
   word: enemy
@@ -140,10 +171,21 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯7:4-6：以斯帖在王面前指控哈曼，说他是把她和她全族卖给死亡的敌人和仇敌。
 perspicacia: '1200001430'
 history:
 - date: '2026-10-14'
   change: 'Hadassá lleva la nota que da la TNM en Est 2:7: es el nombre hebreo de Ester.'
   source: ester-2
+  zh:
+    change: 哈大沙加上《新世界译本》在斯2:7的注释：这是以斯帖的希伯来名字。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 以斯帖
+  reason: 《洞悉圣经》“以斯帖”和“以斯帖记”：这卷书涵盖公元前493到约475年，写于书珊；斯2:7、17。
+  summary: 便雅悯支派的犹大孤女，由堂兄末底改抚养成人。亚哈随鲁在第七年立她做王后；她冒着生命危险揭露了哈曼灭绝犹大人的阴谋。
+  checked_on: '2026-11-27'
+  status: pending

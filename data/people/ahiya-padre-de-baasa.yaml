@@ -3,6 +3,8 @@ id: ahiya-padre-de-baasa
 name: Ahíya
 names:
 - name: Ahíya
+  zh:
+    name: 亚希雅
 perspicacia: 1200000153#8
 disambiguation: El padre del rey Baasá; no el profeta Ahíya de Siló ni el sacerdote hijo de Ahitub.
 distinct_from:
@@ -24,8 +26,22 @@ links:
 - title: 'Perspicacia: «Ahíya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ah%C3%ADya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E9%9B%85/
 - title: 1 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/15/
   type: bible
+  zh:
+    title: 列王纪上 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/15/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 巴沙王的父亲；不是示罗的先知亚希雅，也不是亚希突的儿子祭司亚希雅。
+  name: 亚希雅
+  reason: 《洞悉圣经》“亚希雅”第8条；王上15:27、33。
+  summary: 以萨迦支派的人，巴沙的父亲；巴沙杀了拿答王，夺取了以色列的王位。
+  checked_on: '2026-11-27'
+  status: pending

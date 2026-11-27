@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 951-940 a.e.c.
+  zh:
+    text: '约公元前951–940年'
 places:
 - tirza
 - samaria
@@ -23,3 +25,10 @@ sources:
 search: Omrí rey
 checked_on: '2026-09-28'
 status: verified
+zh:
+  name: '暗利在以色列作王'
+  summary: '十二年：四年与提比尼相争，八年独自作王，先在得撒，后在撒玛利亚。'
+  reason: '附表A6-A：“暗利与提比尼，四年”自约公元前951年起，“暗利独自，八年”自约公元前947年起；王上16:23给他十二年。'
+  search: '暗利 王'
+  checked_on: '2026-11-27'
+  status: pending

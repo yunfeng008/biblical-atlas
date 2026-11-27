@@ -3,8 +3,13 @@ id: toi
 name: Toi
 names:
 - name: Toi
+  zh:
+    name: 陀以
 - name: Tou
   note: Así lo llama el relato paralelo de 1Cr 18:9, 10.
+  zh:
+    name: 陀乌
+    note: 代上18:9、10的平行记载这样称呼他。
 perspicacia: '1200004443'
 summary: Rey de Hamat cuando aún era un reino independiente. Hadadézer de Zobá había guerreado muchas veces contra él; cuando
   David lo venció, Toi le envió a su hijo Joram con felicitaciones y regalos.
@@ -18,9 +23,15 @@ links:
 - title: 'Perspicacia: «Toi, Tou»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Toi-Tou/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“陀以”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%99%80%E4%BB%A5/
 - title: 2 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/8/
   type: bible
+  zh:
+    title: 撒母耳记下 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/8/
 relations:
 - type: holds_office
   place: hamat
@@ -33,6 +44,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下8:9：哈马王陀以。
 - type: tie
   person: hadadezer
   word: enemy
@@ -45,5 +58,14 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下8:10：陀以和哈大底谢常常交战。《洞悉圣经》“哈马”认为哈大底谢是陀以和大卫共同的敌人。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 陀以
+  reason: 《洞悉圣经》“陀以、陀乌”和“哈马、哈马人”，“和以色列的关系”一节；代上18:9-11；撒下8:9-12。
+  summary: 哈马王，当时哈马还是一个独立王国。琐巴的哈大底谢多次和他交战；大卫打败哈大底谢后，陀以派儿子约兰带着祝贺和礼物去见大卫。
+  checked_on: '2026-11-27'
+  status: pending

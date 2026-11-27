@@ -3,6 +3,8 @@ id: acab-hijo-de-colaya
 name: Acab
 names:
 - name: Acab
+  zh:
+    name: 亚哈
 perspicacia: 1200000138#2
 disambiguation: Falso profeta desterrado en Babilonia, hijo de Colaya; no es Acab, el rey de Israel hijo de Omrí.
 distinct_from:
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Acab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Acab/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%93%88/
 - title: Jeremías 29 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/29/
   type: bible
+  zh:
+    title: 耶利米书 29（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/29/
 relations:
 - type: kin
   person: colaya-padre-de-acab
@@ -32,6 +40,8 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶29:21称他为哥赖雅的儿子亚哈。
 - type: lived_in
   place: babilonia
   sources:
@@ -42,5 +52,15 @@ relations:
   inferred: false
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶29:20-22：他在巴比伦的犹大流亡者当中说预言；《洞悉圣经》“亚哈”第2条称他为流亡在那里的人。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 流亡巴比伦的假先知，哥赖雅的儿子；不是以色列王亚哈，暗利的儿子。
+  name: 亚哈
+  reason: 《洞悉圣经》“亚哈”第2条和“哥赖雅”第1条；耶29:20-23。
+  summary: 流亡巴比伦的假先知，哥赖雅的儿子。他假借耶和华的名说谎，又犯奸淫；耶利米预告尼布甲尼撒要把他和玛西雅的儿子西底家一起烤死。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,9 +3,14 @@ id: zior
 name: Zior
 names:
 - name: Zior
+  zh:
+    name: '洗珥'
 - name: Siʽir
   modern: true
   note: Pueblo con el que Perspicacia identifica la ciudad, unos 7 km al nornoreste de Hebrón.
+  zh:
+    name: '西伊尔'
+    note: '《洞悉圣经》认定这座城的村庄，在希伯仑北东北约7公里。'
 type: city
 lat: 31.584444
 lon: 35.145278
@@ -24,5 +29,15 @@ links:
 - title: 'Perspicacia: «Zior»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zior/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“洗珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E7%8F%A5/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '洗珥'
+  summary: '犹大山区的一座城，认定为西伊尔，在希伯仑北东北约7公里。'
+  reason: '《洞悉圣经》“洗珥”；书15:54。OpenBible：只取这个点。'
+  coord_note: '西伊尔（萨伊尔），OpenBible 的第二个认定：就是《洞悉圣经》给的那个。第一个只把它放在希伯仑不到10公里的地方。'
+  checked_on: '2026-11-25'
+  status: pending

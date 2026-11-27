@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+  zh:
+    text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
 companions:
 - aner
 - escol
@@ -47,6 +49,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Un fugitivo le trae la noticia; reúne a sus siervos entrenados.
   reason: Gé 14:13 dice que Abrán vivía entonces junto a los árboles de Mamré. Fecha narrativa del suceso «Abrán rescata a
     Lot».
@@ -56,6 +60,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '一个逃出来的人给他报信；他集合家里训练过的仆人。'
+    reason: '创14:13说那时亚伯兰住在幔利的橡树旁。“亚伯兰救出罗得”事件的叙事日期。'
 - order: 2
   place: dan
   reference: Gé 14:14, 15
@@ -67,6 +74,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Divide a sus hombres y ataca de noche.
   reason: Gé 14:14, 15 lo lleva tras los invasores hasta Dan. Misma fecha narrativa.
   sources:
@@ -75,6 +84,9 @@ stops:
   - it-kedorlaomer
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他把人分开，夜间进攻。'
+    reason: '创14:14、15说他追赶入侵者，一直追到但。叙事日期相同。'
 - order: 3
   place: hoba
   reference: Gé 14:15, 16
@@ -86,6 +98,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: Recupera a Lot, sus bienes y los demás cautivos. Hobá no tiene punto en el mapa.
   reason: Gé 14:15, 16 dice que los persiguió hasta Hobá, al norte de Damasco, y lo recobró todo. Misma fecha narrativa.
   sources:
@@ -93,6 +107,9 @@ stops:
   - it-hoba
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他救回罗得、他的财物和其他俘虏。何巴在地图上没有点。'
+    reason: '创14:15、16说他把他们追到大马士革北边的何巴，夺回一切。叙事日期相同。'
 - order: 4
   place: valle-de-save
   reference: Gé 14:17-24; Heb 7:1
@@ -104,6 +121,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1943 y 1933 a.e.c. (tiempo narrativo: en los primeros diez años de Abrán en Canaán)'
+    zh:
+      text: '公元前1943年到1933年之间（叙事时间：亚伯兰在迦南的头十年）'
   note: También llamado valle del Rey. Melquisedec, rey de Salem, le saca pan y vino; Abrán no acepta nada del rey de Sodoma.
     Sin punto en el mapa.
   reason: Gé 14:17-20 pone el encuentro en el valle de Savé, y Heb 7:1 lo recuerda. Fecha narrativa del suceso «Melquisedec
@@ -115,3 +134,12 @@ stops:
   - it-melquisedec
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '也叫王谷。撒冷王麦基洗德拿出饼和酒迎接他；亚伯兰不接受所多玛王的任何东西。地图上没有这个点。'
+    reason: '创14:17-20说相见在沙微谷，来7:1也提到这事。“麦基洗德祝福亚伯兰”事件的叙事日期。'
+zh:
+  name: '亚伯兰追赶众王，救出罗得'
+  summary: '听说罗得被掳，亚伯兰从幔利带着家里318个人和盟友出发，在但出其不意地打败众王，一直追到何巴；回来时，麦基洗德祝福他。'
+  reason: '创14:13-17按次序给出出发、追赶和返回，创14:24说亚乃、以实各和幔利和他同去。没有自己的年份：在迦南的头十年里。'
+  checked_on: '2026-11-27'
+  status: pending

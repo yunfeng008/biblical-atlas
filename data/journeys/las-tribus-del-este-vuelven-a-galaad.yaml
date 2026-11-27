@@ -12,6 +12,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: acabado el reparto desde Siló y en vida de Josué)'
+  zh:
+    text: '公元前1467年到1450年之间（叙事时间：从示罗分地完毕、约书亚在世时）'
 companions: []
 summary: Acabada la conquista, Josué despide en Siló a los guerreros de Rubén, Gad y media Manasés. Junto al Jordán levantan
   un gran altar y siguen a Galaad, adonde Finehás va a pedirles cuentas.
@@ -39,6 +41,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: acabado el reparto desde Siló y en vida de Josué)'
+    zh:
+      text: '公元前1467年到1450年之间（叙事时间：从示罗分地完毕、约书亚在世时）'
   note: Salida. Josué los bendice y los despide con mucho ganado, metal y ropa del botín.
   reason: 'Jos 22:9: salen de Siló, en Canaán. Suceso josue-despide-a-las-tribus-del-este.'
   sources:
@@ -46,6 +50,9 @@ stops:
   - it-silo
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '出发。约书亚祝福他们，打发他们带着许多牲畜、金属和战利品中的衣服回去。'
+    reason: '书22:9：他们从示罗（在迦南）出发。“约书亚打发东部支派回去”事件。'
 - order: 2
   place: rio-jordan
   reference: Jos 22:10, 11
@@ -57,6 +64,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: acabado el reparto desde Siló y en vida de Josué)'
+    zh:
+      text: '公元前1467年到1450年之间（叙事时间：从示罗分地完毕、约书亚在世时）'
   note: En la orilla de Canaán levantan un altar enorme como testigo, no para sacrificios (Jos 22:26-28).
   reason: Jos 22:10, 11. Suceso las-tribus-del-este-levantan-un-altar-junto-al-jordan; Perspicacia «Galaad», núm. 4.
   sources:
@@ -65,6 +74,9 @@ stops:
   - it-altar
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们在迦南一边的河岸筑了一座巨大的坛，作为见证，不是用来献祭的（书22:26-28）。'
+    reason: '书22:10、11。“东部支派在约旦河边筑坛”事件；《洞悉圣经》“基列”条第4条。'
 - order: 3
   place: galaad
   reference: Jos 22:9, 13-34
@@ -76,6 +88,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1467 y 1450 a.e.c. (tiempo narrativo: acabado el reparto desde Siló y en vida de Josué)'
+    zh:
+      text: '公元前1467年到1450年之间（叙事时间：从示罗分地完毕、约书亚在世时）'
   note: Llegada, a la tierra que recibieron al este del Jordán. Allí explican el altar a Finehás.
   reason: Jos 22:9 y 22:15-34. Suceso finehas-pide-cuentas-a-las-tribus-del-este; Perspicacia «Galaad», núm. 4.
   sources:
@@ -83,3 +97,13 @@ stops:
   - it-galaad
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '到达，他们分得的约旦河东之地。他们在那里向非尼哈解释筑坛的事。'
+    reason: '书22:9和22:15-34。“非尼哈向东部支派问个明白”事件；《洞悉圣经》“基列”条第4条。'
+zh:
+  name: '东部支派回基列'
+  group: '东部支派的战士：流便、迦得和半个玛拿西'
+  summary: '征服完毕，约书亚在示罗打发流便、迦得和半个玛拿西的战士回去。他们在约旦河边筑了一座大坛，继续回基列，非尼哈去向他们问个明白。'
+  reason: '书22章给出各站。《洞悉圣经》“基列”条第4条把那座坛算在回程的路上。没有自己的年份：在分地之后、约书亚在世时，和他们的事件一样（研究3）。'
+  checked_on: '2026-11-27'
+  status: pending

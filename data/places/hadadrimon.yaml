@@ -3,9 +3,14 @@ id: hadadrimon
 name: Hadadrimón
 names:
 - name: Hadadrimón
+  zh:
+    name: '哈达德琳门'
 - name: Rummana
   modern: true
   note: Población con la que Perspicacia suele identificar el lugar, unos 7 km al sur-sudeste de Meguidó.
+  zh:
+    name: '鲁马拿'
+    note: '《洞悉圣经》一般认为这个地方就是这个村子，在米吉多东南偏南约7公里。'
 type: city
 lat: 32.52439
 lon: 35.20408
@@ -30,8 +35,24 @@ links:
 - title: 'Perspicacia: «Hadadrimón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hadadrim%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“哈达德琳门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E8%BE%BE%E5%BE%B7%E7%90%B3%E9%97%A8/'
 - title: Zacarías 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Zacar%C3%ADas/12/
   type: bible
+  zh:
+    title: '撒迦利亚书 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E8%BF%A6%E5%88%A9%E4%BA%9A%E4%B9%A6/12/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '哈达德琳门'
+  summary: '米吉多平原上的地方，那里的大哀号被用作亚12:11的比喻。一般认为就是鲁马拿，在米吉多东南偏南约7公里。'
+  reason: '《洞悉圣经》“哈达德琳门”第1、2段；亚12:11。2007年的《守望台》认为那场哀悼可能是为约西亚。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 首先说它可能是神的名字，没有给点；我们取它的第二认定，鲁曼纳，就是《洞悉圣经》提到的鲁马拿。'
+  not_claimed:
+  - '那场哀悼是为约西亚：《洞悉圣经》和2007年的《守望台》只说可能。'
+  - '它是神的名字：《洞悉圣经》认为，在弥赛亚预言里不太可能。'
+  checked_on: '2026-11-25'
+  status: pending

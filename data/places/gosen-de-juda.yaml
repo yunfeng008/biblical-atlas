@@ -3,8 +3,13 @@ id: gosen-de-juda
 name: Gosén
 names:
 - name: Gosén
+  zh:
+    name: '歌珊'
 - name: Tierra de Gosén
   note: Así la llaman Jos 10:41 y 11:16; Perspicacia la ve como el distrito de la ciudad de Gosén.
+  zh:
+    name: '歌珊地'
+    note: '书10:41和11:16这样称呼它；《洞悉圣经》认为它是歌珊城所在的地区。'
 type: region
 lat: 31.407622
 lon: 34.9723
@@ -26,11 +31,27 @@ links:
 - title: 'Perspicacia: «Gosén»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gos%C3%A9n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“歌珊”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AD%8C%E7%8F%8A/'
 - title: Josué 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/10/
   type: bible
+  zh:
+    title: '约书亚记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/10/'
 - title: Josué 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/11/
   type: bible
+  zh:
+    title: '约书亚记 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/11/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '歌珊'
+  summary: '犹大山区南部的地区，在希伯仑和尼革夫之间，可能是歌珊城所在的地区。约书亚征服了它。这不是埃及的歌珊。'
+  reason: '《洞悉圣经》“歌珊”第2条；书10:41；15:51。这座城暂定为埃德·达希里耶，在希伯仑西南约18公里。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 在埃德·达希里耶的点，《洞悉圣经》有所保留地把歌珊城放在那里；那个地区环绕着这座城。'
+  checked_on: '2026-11-25'
+  status: pending

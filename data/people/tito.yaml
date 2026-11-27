@@ -3,6 +3,8 @@ id: tito
 name: Tito
 names:
 - name: Tito
+  zh:
+    name: '提多'
 date:
   from: 49
   to: 65
@@ -30,22 +32,34 @@ links:
 - title: 'Perspicacia: «Tito»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tito/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“提多”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8F%90%E5%A4%9A/'
 - title: Tito 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/tito/1/
   type: bible
+  zh:
+    title: '提多书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/提多书/1/'
 perspicacia: '1200004431'
 history:
 - date: '2026-09-29'
   change: La relación con Pablo de c. 55 cita también 2Co 2:13, 8:6-23 y 12:18, y lleva relacion compañero (2Co 8:23). Un
     anadir se habría fundido en la de 49.
+  zh:
+    change: '约55年和保罗的关系现在也引用林后2:13、8:6-23和12:18，并按林后8:23写同伴。新增的一条会合并到49年的关系里。'
   source: 2-corintios-8
 - date: '2026-10-14'
   change: El resumen pasaba de Creta a Dalmacia sin la llamada a Nicópolis (Tit 3:12), por la que Perspicacia «Tito» ve probable
     que la tarea de Creta fuera pasajera.
+  zh:
+    change: '摘要原来从革哩底直接跳到达马太，漏了叫他去尼哥波立（多3:12），《洞悉圣经》“提多”据此认为革哩底的任务可能是暂时的。'
   source: tito-3
 - date: '2026-10-14'
   change: La razón cita también Tit 3:12, que sostiene la llamada a Nicópolis del resumen, y señala el párr. 3 de Perspicacia
     «Tito», el que ve pasajera la tarea de Creta.
+  zh:
+    change: 'reason 也引用多3:12，支持摘要里叫他去尼哥波立的内容，并指出《洞悉圣经》“提多”第3段，认为革哩底的任务是暂时的。'
   source: tito-3
 checked_on: '2026-10-14'
 status: verified
@@ -67,6 +81,8 @@ relations:
   reason: Sube con Pablo y Bernabé a Jerusalén cuando se discute si los gentiles deben circuncidarse (Gál 2:1-3).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '犹太人是否必须受割礼的问题讨论时，他和保罗、巴拿巴一起上耶路撒冷（加2:1-3）。'
 - type: accompanies
   person: pablo
   word: companion
@@ -89,6 +105,8 @@ relations:
     y lo envía otra vez (2Co 2:13; 7:6, 7; 8:6, 16, 17, 23; 12:18).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '保罗派他去哥林多收捐款，在特罗亚等他，在马其顿迎接他；保罗称他为同伴和同工，又派他去（林后2:13；7:6、7；8:6、16、17、23；12:18）。'
 - type: accompanies
   person: pablo
   date:
@@ -107,6 +125,8 @@ relations:
   reason: Pablo lo deja en Creta tras su liberación y le pide reunirse con él en Nicópolis (Tit 1:5; 3:12).
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '保罗获释后把他留在革哩底，请他到尼哥波立和自己会合（多1:5；3:12）。'
 - type: lived_in
   place: creta
   date:
@@ -117,6 +137,8 @@ relations:
     type: anchored
     chronology: tnm
     text: c. 61-64 e.c. (encargado por Pablo de las congregaciones de la isla)
+    zh:
+      text: '约公元61–64年（保罗委派他管理岛上的会众）'
   inferred: false
   sources:
   - it-tito-persona
@@ -127,3 +149,12 @@ relations:
     y censurar con autoridad. Perspicacia «Tito» lo fecha hacia 61-64 y cree que el encargo fue pasajero.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: '多1:5：保罗把他留在革哩底，补足欠缺的事，任命长老；多2:15：他在那里要劝勉、责备，有权柄。《洞悉圣经》“提多”把这事定在约61–64年，认为这项委派是暂时的。'
+zh:
+  name: '提多'
+  disambiguation: '保罗的同伴，提多书的收信人。'
+  summary: '希腊基督徒，保罗的同工。他在49年和保罗一起去耶路撒冷，约55年帮助哥林多，留在革哩底任命长老，看来是暂时的任务：保罗叫他到尼哥波立去。后来他去了达马太。'
+  reason: '《洞悉圣经》“提多”（第1–4段；第3段认为革哩底的任务是暂时的）；加2:1-3；林后7:6、7；多1:5；3:12；提后4:10。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 59-61 e.c. (primer encierro en Roma)
+  zh:
+    text: '约公元59–61年（第一次在罗马坐监）'
 companions: []
 summary: Epafras, que había llevado las buenas nuevas a Colosas, viaja a Roma para contar a Pablo el amor y la firmeza de
   aquella congregación. Se queda con él al menos un tiempo.
@@ -35,6 +37,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 59-61 e.c. (primer encierro en Roma)
+    zh:
+      text: '约公元59–61年（第一次在罗马坐监）'
   note: También se esforzaba por los hermanos de Laodicea y Hierápolis.
   reason: 'Col 1:7 y 4:12: les enseñó y es uno de ellos. Que saliera de Colosas es deducción (regla 2b). Fecha del suceso
     epafras-informa-a-pablo-en-roma.'
@@ -44,6 +48,9 @@ stops:
   - it-epafras
   checked_on: '2026-09-30'
   status: pending
+  zh:
+    note: '他也为老底嘉和希拉波立的弟兄竭力。'
+    reason: '西1:7和4:12：他教导过他们，是他们中间的一位。他从歌罗西出发是推断（规则2b）。日期见“以巴弗在罗马向保罗汇报”事件。'
 - order: 2
   place: roma
   reference: Col 1:8; 4:12; Flm 23
@@ -55,6 +62,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 59-61 e.c. (primer encierro en Roma)
+    zh:
+      text: '约公元59–61年（第一次在罗马坐监）'
   note: Pablo lo llama su compañero de cautiverio.
   reason: 'Col 1:8: informa a Pablo del amor de los colosenses. Perspicacia dice que fue a Roma durante el primer encierro.
     Suceso epafras-informa-a-pablo-en-roma.'
@@ -64,3 +73,12 @@ stops:
   - it-epafras
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '保罗称他为一同坐监的。'
+    reason: '西1:8：他向保罗讲述歌罗西人的爱心。《洞悉圣经》说他在第一次坐监期间去了罗马。见“以巴弗在罗马向保罗汇报”事件。'
+zh:
+  name: '以巴弗从歌罗西带来消息'
+  summary: '以巴弗曾把好消息带到歌罗西，他去罗马向保罗讲述那里会众的爱心和坚定。他至少在那里住了一段时间。'
+  reason: '《洞悉圣经》“以巴弗”把这次旅程定在保罗第一次在罗马坐监期间；见“以巴弗在罗马向保罗汇报”事件，约59–61年。'
+  checked_on: '2026-11-25'
+  status: pending

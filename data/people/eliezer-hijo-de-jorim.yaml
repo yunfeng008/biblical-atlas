@@ -3,6 +3,8 @@ id: eliezer-hijo-de-jorim
 name: Eliezer
 names:
 - name: Eliezer
+  zh:
+    name: '以利以谢'
 perspicacia: 1200001304#11
 disambiguation: Eliezer hijo de Jorim (Lu 3:29); no Eliezer de Damasco, el siervo de Abrahán, ni Eliezer, el hijo menor de
   Moisés.
@@ -26,9 +28,15 @@ links:
 - title: 'Perspicacia: «Eliezer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eliezer/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以利以谢”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E4%BB%A5%E8%B0%A2/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: kin
   person: jorim
@@ -39,5 +47,14 @@ relations:
   reason: 'Lu 3:29: Eliezer, hijo de Jorim.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:29：以利以谢是约令的儿子。'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '以利以谢'
+  disambiguation: '约令的儿子以利以谢（路3:29）；不是大马士革的以利以谢（亚伯拉罕的仆人），也不是摩西的小儿子以利以谢。'
+  summary: '马利亚（耶稣的母亲）的先祖。路加的名单说他是约令的儿子、耶稣的父亲。'
+  reason: '《洞悉圣经》“以利以谢”第11条；路3:29。'
+  checked_on: '2026-11-25'
+  status: pending

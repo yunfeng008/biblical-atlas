@@ -3,12 +3,20 @@ id: plaza-del-mercado-de-apio
 name: Plaza del Mercado de Apio
 names:
 - name: Plaza del Mercado de Apio
+  zh:
+    name: '亚比乌市'
 - name: Foro de Apio
   note: Otra traducción que da la nota de estudio de Hch 28:15 (en latín, Appii Forum).
+  zh:
+    name: '亚比乌论坛'
+    note: '徒28:15学习注释给出的另一种译法（拉丁语 Appii Forum）。'
 - name: Borgo Faiti
   modern: true
   note: Pueblo que hoy ocupa el lugar del Foro de Apio, según la nota de estudio de Hch 28:15; Perspicacia cita además el
     paraje Foro Appio.
+  zh:
+    name: '博尔戈法伊蒂'
+    note: '据徒28:15的学习注释，今天占据亚比乌市集旧址的村庄；《洞悉圣经》还提到亚比乌市集这个地方。'
 type: city
 lat: 41.46639
 lon: 12.9975
@@ -26,8 +34,20 @@ links:
 - title: 'Perspicacia: «Apio, Plaza del Mercado de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Apio-Plaza-del-Mercado-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚比乌、亚比乌市场”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E4%B9%8C%E4%BA%9A%E6%AF%94%E4%B9%8C%E5%B8%82%E5%9C%BA/'
 - title: Hechos 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/28/
   type: bible
+  zh:
+    title: '使徒行传 28（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/28/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '亚比乌市'
+  summary: '亚壁古道上的集市和驿站，离罗马约64公里；罗马的弟兄在那里出来迎接保罗。'
+  reason: '《洞悉圣经》“亚比乌、亚比乌市场”描述此地；见徒28:15。坐标来自 OpenBible：我们只取这个点。'
+  checked_on: '2026-11-25'
+  status: pending

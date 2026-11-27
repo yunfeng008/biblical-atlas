@@ -3,6 +3,8 @@ id: jonatan-hijo-de-carea
 name: Jonatán
 names:
 - name: Jonatán
+  zh:
+    name: 约拿单
 perspicacia: 1200002506#8
 disambiguation: Jonatán hijo de Caréah y hermano de Johanán, jefe militar en Judá tras 607 a.e.c.; no es el hijo de Saúl ni
   ninguno de los demás Jonatán que numera Perspicacia.
@@ -28,6 +30,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c.
+  zh:
+    text: 公元前607年
 summary: Jefe militar, hijo de Caréah y hermano de Johanán. Caída Jerusalén, fue con sus hombres a Mizpá, donde Guedalías
   les juró que les iría bien si servían a Babilonia.
 reason: Perspicacia «Jonatán», núm. 8; Jer 40:8, 9. Según Perspicacia, parece que también avisó a Guedalías del peligro que
@@ -40,9 +44,15 @@ links:
 - title: 'Perspicacia: «Jonatán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jonat%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约拿单”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%8B%BF%E5%8D%95/
 - title: Jeremías 40 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/40/
   type: bible
+  zh:
+    title: 耶利米书 40（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/40/
 relations:
 - type: kin
   person: carea
@@ -54,5 +64,15 @@ relations:
   reason: 'Jer 40:8: Johanán y Jonatán, los hijos de Caréah.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶40:8：约哈难和约拿单，都是加利亚的儿子。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约拿单
+  disambiguation: 加利亚的儿子约拿单，约哈难的兄弟，公元前607年之后犹大的军长；不是扫罗的儿子，也不是《洞悉圣经》编号的其他约拿单。
+  summary: 军长，加利亚的儿子，约哈难的兄弟。耶路撒冷陷落后，他带着部下到米斯巴，基大利向他们起誓，说服侍巴比伦对他们有好处。
+  reason: 《洞悉圣经》“约拿单”第8条；耶40:8、9。按《洞悉圣经》的说法，他看来也向基大利告发了危险（耶40:13-16）。
+  checked_on: '2026-11-27'
+  status: pending

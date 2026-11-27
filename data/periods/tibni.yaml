@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 951-947 a.e.c.
+  zh:
+    text: '约公元前951–947年'
 places: []
 summary: Rey rival de Omrí durante cuatro años; los dos periodos se solapan.
 reason: 'A6-A cuenta «Omrí y Tibní: 4 años» desde c. 951; Perspicacia «Omrí» sitúa la muerte de Tibní hacia 947, año 31 de
@@ -24,8 +26,19 @@ history:
 - date: '2026-09-30'
   change: Tirzá era la sede de Omrí (1Re 16:23); ni el texto ni Perspicacia «Tibní» dicen dónde estaba Tibní.
   source: 1-reyes-16
+  zh:
+    change: '得撒是暗利的京城（王上16:23）；经文和《洞悉圣经》“提比尼”条都没有说提比尼在哪里。'
 - date: '2026-09-30'
   change: La razón dice por qué el periodo no lleva lugar.
   source: 1-reyes-16
+  zh:
+    change: '理由说明这个时期为什么没有地点。'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '提比尼在以色列作王'
+  summary: '与暗利争王四年的敌对王；两段时期重叠。'
+  reason: '附表A6-A记“暗利与提比尼：四年”自约公元前951年起；《洞悉圣经》“暗利”条把提比尼的去世放在约公元前947年，即亚撒第31年。经文和《洞悉圣经》都没有说明提比尼在哪里：这个时期没有地点。'
+  search: '提比尼 王'
+  checked_on: '2026-11-27'
+  status: pending

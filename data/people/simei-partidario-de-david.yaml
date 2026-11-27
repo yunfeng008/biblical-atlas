@@ -3,6 +3,8 @@ id: simei-partidario-de-david
 name: Simeí
 names:
 - name: Simeí
+  zh:
+    name: 示每
 perspicacia: 1200004047#11
 disambiguation: El Simeí leal a David que no se unió a Adonías (1Re 1:8); no Simeí hijo de Guerá, el benjaminita que maldijo
   a David, ni los demás Simeí que numera Perspicacia.
@@ -35,8 +37,22 @@ links:
 - title: 'Perspicacia: «Simeí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示每”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%AF%8F/
 - title: 1 Reyes 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/1/
   type: bible
+  zh:
+    title: 列王纪上 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/1/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 忠于大卫、没有加入亚多尼雅的示每（王上1:8），不是基拉的儿子示每（咒骂大卫的便雅悯人），也不是《洞悉圣经》列出的其他示每。
+  name: 示每
+  reason: 《洞悉圣经》“示每”第11条；王上1:8。
+  summary: 忠于大卫王的支持者，亚多尼雅想夺取王位时没有支持他。《洞悉圣经》认为他很可能就是以拉的儿子示每，所罗门派他负责便雅悯地的给养。
+  checked_on: '2026-11-27'
+  status: pending

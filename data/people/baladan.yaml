@@ -3,6 +3,8 @@ id: baladan
 name: Baladán
 names:
 - name: Baladán
+  zh:
+    name: 巴拉但
 perspicacia: '1200000544'
 summary: Padre de Merodac-Baladán, el rey de Babilonia que mandó mensajeros a Ezequías. La Biblia solo lo nombra para identificar
   a su hijo; su nombre significa «Dios ha dado un hijo».
@@ -15,8 +17,21 @@ links:
 - title: 'Perspicacia: «Baladán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Balad%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴拉但”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E6%8B%89%E4%BD%86/
 - title: 2 Reyes 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/20/
   type: bible
+  zh:
+    title: 列王纪下 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/20/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  name: 巴拉但
+  reason: 《洞悉圣经》“巴拉但”；赛39:1和王下20:12。
+  summary: 米罗达巴拉但的父亲；米罗达巴拉但就是派使者去见希西家的巴比伦王。圣经提到他只是为了说明他儿子的身份；他的名字意思是“神赐了一个儿子”。
+  checked_on: '2026-11-27'
+  status: pending

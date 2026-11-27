@@ -3,6 +3,8 @@ id: requem-hijo-de-hebron
 name: Réquem
 names:
 - name: Réquem
+  zh:
+    name: '利金'
 perspicacia: 1200003686#3
 summary: Descendiente de Judá por Caleb hijo de Hezrón; hijo de Hebrón y padre de Samái.
 reason: Perspicacia «Réquem», núm. 3, y «Samai», núm. 2; 1Cr 2:43, 44.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Réquem»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/R%C3%A9quem/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利金”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E9%87%91/'
 relations:
 - type: kin
   person: hebron-hijo-de-maresa
@@ -23,9 +28,18 @@ relations:
   reason: '1Cr 2:43: hijo de Hebrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上2:43：希伯仑的儿子。'
 disambiguation: Réquem hijo de Hebrón, de Judá; no Réquem, el rey de Madián muerto en la guerra contra Madián.
 distinct_from:
 - requem-rey-de-madian
 - requem-de-manases
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '利金'
+  disambiguation: '犹大的希伯仑的儿子利金；不是在以色列与米甸战争中阵亡的米甸王利金。'
+  summary: '犹大人，出自希斯仑的儿子迦勒的后代；希伯仑的儿子，沙买的父亲。'
+  reason: '《洞悉圣经》“利金”第3项和“沙买”第2项；代上2:43、44。'
+  checked_on: '2026-11-27'
+  status: pending

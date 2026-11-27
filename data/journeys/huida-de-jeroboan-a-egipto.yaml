@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: al final del reinado de Salomón)'
+  zh:
+    text: '公元前1014年到998年之间（叙事时间：所罗门统治末期）'
 narrative_order:
   series: jeroboan-i
   order: 1
@@ -38,6 +40,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: al final del reinado de Salomón, ya construido el Montículo)'
+    zh:
+      text: '公元前1014年到998年之间（叙事时间：所罗门统治末期，米罗已经建成）'
   note: Ahíya lo encuentra en el camino, fuera de la ciudad.
   reason: '1Re 11:29: Jeroboán sale de Jerusalén. Fecha del suceso ahiya-rasga-su-manto-en-doce-pedazos.'
   sources:
@@ -46,6 +50,9 @@ stops:
   - it-ahiya
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '亚希雅在路上、城外遇见他。'
+    reason: '王上11:29：耶罗波安离开耶路撒冷。日期见“亚希雅在耶罗波安面前把外袍撕成十二片”事件。'
 - order: 2
   place: egipto
   reference: 1Re 11:40; 12:2
@@ -57,6 +64,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1014 y 998 a.e.c. (tiempo narrativo: después de la profecía de Ahíya y antes de morir Salomón)'
+    zh:
+      text: '公元前1014年到998年之间（叙事时间：亚希雅发预言之后、所罗门去世之前）'
   note: Vive allí, con Sisac, hasta la muerte de Salomón.
   reason: 1Re 11:40 lo lleva a Egipto. Fecha del suceso jeroboan-huye-a-egipto.
   sources:
@@ -65,3 +74,12 @@ stops:
   - it-sisaq
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他住在那里，和示撒在一起，直到所罗门去世。'
+    reason: '王上11:40说他来到埃及。日期见“耶罗波安逃往埃及，投奔示撒”事件。'
+zh:
+  name: '耶罗波安逃往埃及'
+  summary: '耶罗波安离开耶路撒冷，遇见先知亚希雅，亚希雅把一件新外袍撕成十二片，给他十片。所罗门想杀他，他逃往埃及，投奔示撒王。'
+  reason: '王上11:29-40记载出发、相遇和逃亡。日期见“亚希雅在耶罗波安面前把外袍撕成十二片”和“耶罗波安逃往埃及，投奔示撒”事件。'
+  checked_on: '2026-11-25'
+  status: pending

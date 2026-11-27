@@ -3,6 +3,8 @@ id: refaya-hijo-de-isi
 name: Refayá
 names:
 - name: Refayá
+  zh:
+    name: '利法雅'
 perspicacia: 1200003694#3
 disambiguation: Refayá hijo de Isí, simeonita (núm. 3 de Perspicacia); no el descendiente de Zorobabel ni el hijo de Hur.
 summary: Simeonita, hijo de Isí. Con sus tres hermanos guio, probablemente en el reinado de Ezequías, a 500 hombres contra
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Refayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Refay%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利法雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%B3%95%E9%9B%85/'
 relations:
 - type: kin
   person: isi-simeonita
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 4:42: uno de los hijos de Isí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上4:42：以实的儿子之一。'
 - type: lived_in
   place: seir
   inferred: false
@@ -34,6 +41,8 @@ relations:
   reason: '1Cr 4:42, 43: los simeonitas que guiaba se quedaron a vivir en el monte Seír.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上4:42、43：他所率领的西缅人留在西珥山居住。'
 distinct_from:
 - refaya-hijo-de-jesaya
 - rafa-hijo-de-binea
@@ -41,3 +50,10 @@ distinct_from:
 - refaya-hijo-de-hur
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '利法雅'
+  disambiguation: '西缅人以实的儿子利法雅（《洞悉圣经》第3号）；不是所罗巴伯的后裔，也不是户珥的儿子。'
+  summary: '西缅人，以实的儿子。他可能与三个兄弟一起，大概在希西家统治期间，率领500人攻打逃到西珥山的亚玛力人。'
+  reason: '《洞悉圣经》“利法雅”；代上4:42、43。'
+  checked_on: '2026-11-27'
+  status: pending

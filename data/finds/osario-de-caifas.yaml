@@ -13,6 +13,8 @@ object_date:
   type: anchored
   chronology: tnm
   text: Siglo I, antes de la destrucción de Jerusalén
+  zh:
+    text: '公元1世纪，耶路撒冷被毁之前'
 summary: Cofre de piedra caliza para huesos, hallado en 1990 en una cueva funeraria de Jerusalén con el nombre de
   la familia de Caifás. Se piensa que guardaba sus restos.
 reason: La Atalaya de 1997 (párr. 28) describe el hallazgo y el uso de osarios antes de 70; la de 2013 (párr. 3)
@@ -22,3 +24,10 @@ sources:
 - w13-osario-caifas
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  name: '该亚法骨罐'
+  summary: '1990年在耶路撒冷一座墓穴里发现的石灰岩骨罐，上面刻着该亚法家族的名字。人们认为里面放着他的遗骨。'
+  reason: '1997年《守望台》（第28段）描述了这次发现和公元70年之前骨罐的用法；2013年《守望台》（第3段）把它和该亚法的一位亲戚米利暗的骨罐一起提到。'
+  checked_on: '2026-11-27'
+  status: pending

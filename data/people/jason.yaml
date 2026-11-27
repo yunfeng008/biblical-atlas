@@ -3,6 +3,8 @@ id: jason
 name: Jasón
 names:
 - name: Jasón
+  zh:
+    name: '耶孙'
 date:
   from: 50
   to: 50
@@ -23,18 +25,28 @@ links:
 - title: 'Perspicacia: «Jasón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jas%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶孙”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%AD%99/'
 - title: Hechos 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/17/
   type: bible
+  zh:
+    title: '使徒行传 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/使徒行传/17/'
 perspicacia: '1200002340'
 history:
 - date: '2026-09-29'
   change: El resumen no decía que Ro 16:21 lo nombra; ahora lo cuenta como posibilidad, porque Perspicacia «Jasón» no afirma
     que sea el mismo.
+  zh:
+    change: '摘要原来没说罗16:21提到他；现在作为可能性写上，因为《洞悉圣经》“耶孙”没有断定是同一个人。'
   source: romanos-16
 - date: '2026-09-29'
   change: La relación con Pablo repetía el tipo en «relacion» y daba por segura la identidad con el Jasón de Ro 16:21. Queda
     sin grado y pendiente, porque Perspicacia solo la plantea como posibilidad.
+  zh:
+    change: '与保罗的关系在“关系”一栏重复了类型，并断定他就是罗16:21的耶孙。现在去掉等级，列为待定，因为《洞悉圣经》只把它作为可能性提出。'
   source: romanos-16
 checked_on: '2026-09-29'
 status: verified
@@ -48,6 +60,8 @@ relations:
   reason: La turba va a su casa de Tesalónica a buscar a Pablo (Hch 17:5).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '暴民到他在帖撒罗尼迦的家去找保罗（徒17:5）。'
 - type: kin
   person: pablo
   word: relative
@@ -58,4 +72,12 @@ relations:
   reason: Ro 16:21 llama pariente de Pablo a un Jasón. Perspicacia no afirma que sea el de Tesalónica; la palabra puede ser
     paisano, pero su sentido principal es familiar de sangre.
   checked_on: '2026-10-03'
+  status: pending
+  zh:
+    reason: '罗16:21称一位耶孙为保罗的亲属。《洞悉圣经》没有断定他就是帖撒罗尼迦的那一位；这个词可以指同乡，但主要意思是血缘亲属。'
+zh:
+  name: '耶孙'
+  summary: '帖撒罗尼迦的基督徒，接待保罗和西拉；暴民把他带到官长面前，他不得不交保获释。《洞悉圣经》没有断定他就是从哥林多问候的亲属（罗16:21）。'
+  reason: '《洞悉圣经》“耶孙”（第1、2段）；徒17:5-9和罗16:21。保罗在50年于帖撒罗尼迦传道（研究3，第24段）。'
+  checked_on: '2026-11-25'
   status: pending

@@ -3,8 +3,13 @@ id: baana-hijo-de-rimon
 name: Baaná
 names:
 - name: Baaná
+  zh:
+    name: 巴拿
 - name: Baanah
   note: Otra forma que da la nota de 2 Samuel 4:2; es la de Perspicacia.
+  zh:
+    name: 巴拿
+    note: 撒母耳记下4:2的注释给出的另一种写法；也是《洞悉圣经》的写法。
 perspicacia: 1200000525#1
 disambiguation: El asesino de Is-Bóset, hijo de Rimón; no el netofatita padre de Héleb ni los Baaná de los tiempos de Salomón
   y del regreso.
@@ -18,9 +23,15 @@ links:
 - title: 'Perspicacia: «Baanah»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baanah/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴阿拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E9%98%BF%E6%8B%BF/
 - title: 2 Samuel 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/4/
   type: bible
+  zh:
+    title: 撒母耳记下 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/4/
 relations:
 - type: kin
   person: rimon-de-beerot
@@ -32,6 +43,8 @@ relations:
   reason: '2Sa 4:2: hijo de Rimón el beerotita.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下4:2：比录人临门的儿子。
 - type: kin
   person: recab-hijo-de-rimon
   word: brother
@@ -42,6 +55,8 @@ relations:
   reason: '2Sa 4:2, 6: Baaná y su hermano Recab.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下4:2、6：巴拿和他的兄弟利甲。
 - type: tie
   person: is-boset
   word: master
@@ -52,6 +67,8 @@ relations:
   reason: '2Sa 4:2: mandaba una de las bandas de saqueadores del hijo de Saúl.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下4:2：他率领扫罗的儿子手下一支劫掠队。
 - type: died_in
   place: hebron
   inferred: false
@@ -61,6 +78,8 @@ relations:
   reason: '2Sa 4:12: los hombres de David lo matan y lo cuelgan junto al estanque de Hebrón.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下4:12：大卫的人杀了他，把他挂在希伯仑的池塘边。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -70,3 +89,11 @@ distinct_from:
 - baana-repatriado
 - baana-padre-de-sadoc
 - baana-cabeza-del-pueblo
+
+zh:
+  disambiguation: 杀死伊施波设的人，临门的儿子；不是尼陀法人希立的父亲，也不是所罗门时代和归回时代的巴拿。
+  name: 巴拿
+  reason: 《洞悉圣经》“巴拿”第1条；撒下4:2—12。
+  summary: 便雅悯人，临门（比录人）的儿子，伊施波设手下一支劫掠队的首领。他和兄弟利甲杀了正在睡觉的王，把头送给大卫；大卫下令处决他们。
+  checked_on: '2026-11-27'
+  status: pending

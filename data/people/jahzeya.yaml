@@ -3,6 +3,8 @@ id: jahzeya
 name: Jahzeya
 names:
 - name: Jahzeya
+  zh:
+    name: 雅西雅
 perspicacia: '1200002300'
 summary: 'Hijo de Ticvá. Con Jonatán se opuso a lo acordado en la asamblea de Jerusalén. Perspicacia recoge otra lectura:
   que ambos actuaron en nombre del pueblo en ese asunto.'
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jahzeya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jahzeya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅谢亚”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E8%B0%A2%E4%BA%9A/
 relations:
 - type: kin
   person: ticva-padre-de-jahzeya
@@ -25,6 +30,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:15称他为迪瓦的儿子雅西雅。
 - type: tie
   person: mesulam-levita-de-tiempos-de-esdras
   word: ally
@@ -35,6 +42,8 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:15：利未人米书兰站在他一边。
 - type: tie
   person: sabetai
   word: ally
@@ -45,5 +54,14 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 拉10:15：利未人沙比太站在他一边。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 雅西雅
+  reason: 《洞悉圣经》“雅西雅”；拉10:15。
+  summary: 迪瓦的儿子。他和约拿单一起反对耶路撒冷大会上达成的决定。《洞悉圣经》还收录了另一种解读：两人在这件事上是代表百姓行事。
+  checked_on: '2026-11-27'
+  status: pending

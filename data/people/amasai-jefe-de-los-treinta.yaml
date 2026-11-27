@@ -3,7 +3,11 @@ id: amasai-jefe-de-los-treinta
 name: Amasái
 names:
 - name: Amasái
+  zh:
+    name: 亚玛赛
 - name: Amasai
+  zh:
+    name: 亚玛赛
 perspicacia: 1200000221#2
 disambiguation: Amasái, jefe de los treinta que se unió a David (1Cr 12:18); no el levita antepasado de Samuel ni el sacerdote
   trompetista.
@@ -21,6 +25,9 @@ links:
 - title: 'Perspicacia: «Amasai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Amasai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛赛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B%E8%B5%9B/
 relations:
 - type: tie
   person: david
@@ -31,5 +38,15 @@ relations:
   reason: '1Cr 12:18: David lo recibe con los suyos y los nombra jefes de las tropas.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上12:18：大卫接纳他和他的人，任命他们为军队的首领。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 亚玛赛，投奔大卫的三十人首领（代上12:18）；不是撒母耳的先祖利未人，也不是吹号的祭司。
+  name: 亚玛赛
+  reason: 《洞悉圣经》“亚玛赛”第2条；代上12:16-18。
+  summary: 三十人的首领。便雅悯和犹大人来到大卫那里时，灵降在他身上，他应许支持大卫，因为上帝帮助大卫。
+  checked_on: '2026-11-27'
+  status: pending

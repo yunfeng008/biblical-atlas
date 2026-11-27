@@ -3,8 +3,13 @@ id: naaman-el-sirio
 name: Naamán
 names:
 - name: Naamán
+  zh:
+    name: 乃缦
 - name: Naamán el sirio
   note: Así lo llama Jesús en Lu 4:27.
+  zh:
+    name: 叙利亚人乃缦
+    note: 耶稣在路4:27这样称呼他。
 perspicacia: 1200003149#2
 disambiguation: Jefe del ejército de Siria al que Eliseo curó de lepra; no es Naamán, el nieto de Benjamín.
 distinct_from:
@@ -17,6 +22,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 917 y 905 a.e.c. (tiempo narrativo: en el reinado de Jehoram de Israel)'
+  zh:
+    text: 公元前917年到公元前905年之间（叙事时间：以色列王约兰在位期间）
 summary: General sirio del siglo X a.e.c. Enfermo de lepra, acudió a Eliseo por consejo de una joven israelita; tras bañarse
   siete veces en el Jordán sanó y prometió no adorar a otro dios que Jehová.
 reason: Perspicacia «Naamán», núm. 2, lo sitúa bajo Jehoram de Israel y Ben-hadad II (2Re 5). A6-A da a Jehoram c. 917-905.
@@ -31,9 +38,15 @@ links:
 - title: 'Perspicacia: «Naamán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Naam%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乃缦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%83%E7%BC%A6/
 - title: Lucas 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/4/
   type: bible
+  zh:
+    title: 路加福音 4（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/4/
 relations:
 - type: lived_in
   place: siria
@@ -45,6 +58,8 @@ relations:
   reason: Lu 4:27 lo llama el sirio; Perspicacia «Naamán», núm. 2, lo hace jefe del ejército de Siria.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 路4:27称他为叙利亚人；《洞悉圣经》“乃缦”第2条说他是叙利亚的军长。
 - type: tie
   person: ben-hadad-ii
   word: master
@@ -57,5 +72,15 @@ relations:
     era Ben-Hadad II.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王下5:1、6、18：叙利亚王是他的主人，称他为仆人。《洞悉圣经》“乃缦”第2条说，那位王是便哈达二世。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 以利沙治好麻风病的叙利亚军长；不是便雅悯的孙子乃缦。
+  name: 乃缦
+  reason: 《洞悉圣经》“乃缦”第2条说他活在以色列王约兰和便哈达二世时代（王下5章）。A6-A表说约兰约在公元前917—905年。耶稣提到他是以利沙洁净的唯一麻风病人（路4:27）。
+  summary: 公元前十世纪的叙利亚将军。他患了麻风病，听从一位以色列小女孩的建议去找以利沙；在约旦河沐浴七次后痊愈，并承诺除耶和华以外不敬拜别的神。
+  checked_on: '2026-11-27'
+  status: pending

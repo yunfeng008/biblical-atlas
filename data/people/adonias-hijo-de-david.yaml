@@ -3,6 +3,8 @@ id: adonias-hijo-de-david
 name: Adonías
 names:
 - name: Adonías
+  zh:
+    name: 亚多尼雅
 perspicacia: 1200000110#1
 disambiguation: El hijo de David que quiso ser rey; no el levita enviado por Jehosafat ni el cabeza del pueblo de Nehemías.
 summary: Cuarto hijo de David, nacido en Hebrón de Haguit. En la vejez de su padre intentó hacerse rey; Salomón lo perdonó,
@@ -19,9 +21,15 @@ links:
 - title: 'Perspicacia: «Adonías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adon%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚多尼雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A4%9A%E5%B0%BC%E9%9B%85/
 - title: 2 Samuel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/3/
   type: bible
+  zh:
+    title: 撒母耳记下 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/3/
 relations:
 - type: kin
   person: david
@@ -35,6 +43,8 @@ relations:
   reason: '2Sa 3:4: el cuarto hijo de David.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:4：大卫的第四个儿子。
 - type: kin
   person: haguit
   word: mother
@@ -48,6 +58,8 @@ relations:
   reason: '2Sa 3:4: hijo de Haguit.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:4：哈及的儿子。
 - type: born_in
   place: hebron
   inferred: false
@@ -58,6 +70,8 @@ relations:
   reason: '2Sa 3:4, 5: nacido en Hebrón.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒下3:4、5：生在希伯仑。
 - type: kin
   person: absalon
   word: half_brother
@@ -69,6 +83,8 @@ relations:
     madre.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上1:6：他生在押沙龙之后，押沙龙是大卫的另一个儿子；《洞悉圣经》“亚多尼雅”第1条提醒，他们是不同的母亲所生。
 - type: kin
   person: salomon
   word: half_brother
@@ -81,6 +97,8 @@ relations:
   reason: 1Re 1:10 llama a Salomón su hermano; Perspicacia «Salomón» y «Bat-seba» lo llaman su medio hermano mayor.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上1:10称所罗门为他的兄弟；《洞悉圣经》“所罗门”和“拔示巴”称所罗门为他年长的同父异母兄弟。
 - type: tie
   person: joab-hijo-de-zeruya
   word: ally
@@ -92,6 +110,8 @@ relations:
   reason: '1Re 1:7: Joab hijo de Zeruyá le ofrece su ayuda y su apoyo.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上1:7：洗鲁雅的儿子约押向他提供帮助和支持。
 - type: tie
   person: abiatar
   word: ally
@@ -103,8 +123,18 @@ relations:
   reason: '1Re 1:7: el sacerdote Abiatar le ofrece su ayuda y su apoyo.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上1:7：祭司亚比亚他向他提供帮助和支持。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - adonias-levita-de-jehosafat
 - adonias-cabeza-del-pueblo
+
+zh:
+  disambiguation: 想要作王的大卫之子；不是约沙法派出的利未人，也不是尼希米时代的百姓首领。
+  name: 亚多尼雅
+  reason: 《洞悉圣经》“亚多尼雅”第1条；撒下3:4。
+  summary: 大卫的第四个儿子，在希伯仑由哈及所生。父亲年老时他企图自立为王；所罗门饶了他，但他求娶亚比煞为妻时，所罗门下令处死他。
+  checked_on: '2026-11-27'
+  status: pending

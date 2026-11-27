@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1514 y 1513 a.e.c. (tiempo narrativo: tras la vuelta de Moisés a Egipto y antes de la Pascua)'
+  zh:
+    text: '公元前1514至1513年（叙事时间：摩西回到埃及之后、逾越节之前）'
 narrative_order:
   series: exodo
   order: 9008
@@ -31,5 +33,15 @@ links:
 - title: Éxodo 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/9/
   type: bible
+  zh:
+    title: '出埃及记 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/9/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '第六灾：毒疮'
+  summary: '摩西在法老面前把炉灰撒向空中，毒疮脓包就长在全埃及的人和牲畜身上。术士也生了病，不能站在摩西面前。'
+  reason: '研究3把荆棘丛定在约公元前1514年，把出埃及和逾越节定在公元前1513年。《洞悉圣经》“摩西”第12段：毒疮使术士不能与摩西对抗。'
+  checked_on: '2026-11-25'
+  status: pending

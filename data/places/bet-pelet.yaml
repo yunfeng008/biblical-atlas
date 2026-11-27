@@ -4,6 +4,9 @@ name: Bet-Pélet
 names:
 - name: Bet-Pélet
   note: Significa «casa de escapatoria» (Perspicacia).
+  zh:
+    name: '伯帕列'
+    note: '意为“逃脱之家”（《洞悉圣经》）。'
 type: city
 lat: 31.30992
 lon: 34.9078
@@ -25,5 +28,15 @@ links:
 - title: 'Perspicacia: «Bet-pélet»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Bet-p%C3%A9let/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“伯帕列”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%AF%E6%AF%94%E5%88%97/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '伯帕列'
+  summary: '犹大南部城市，从名单中周围的城镇判断，靠近别是巴。巴比伦被掳之后重新有人居住。'
+  reason: '《洞悉圣经》“伯帕列”；书15:27；尼11:26。OpenBible：仅取这些点。'
+  coord_note: '特尔萨卡提，OpenBible的第一个认定；《洞悉圣经》未认定。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 778 y 716 a.e.c. (tiempo narrativo: durante la obra de Isaías)'
+  zh:
+    text: 公元前778–716年（叙事时间：以赛亚传道期间）
 narrative_order:
   series: isaias
   order: 18001
@@ -36,8 +38,21 @@ links:
 - title: Isaías 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/18/
   type: bible
+  zh:
+    title: 以赛亚书 18（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/18/
 - title: 'Perspicacia: «Cus»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Cus/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“古实”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%A4%E5%AE%9E/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 以赛亚预言攻击古实
+  summary: 以赛亚向古实宣告：这地有河流，派使者乘纸莎草船而来，耶和华要在收割之前修剪她，像修剪葡萄园一样。之后这个令人畏惧的民族要把礼物带到锡安山。
+  reason: 赛18章没有给日期。以赛亚约在公元前778年开始传道（研究3），在希西家作王期间继续传道（《洞悉圣经》“以赛亚书”第6段），希西家的统治在公元前716年结束（附表A6-B）；716年只是上限。
+  checked_on: '2026-11-25'
+  status: pending

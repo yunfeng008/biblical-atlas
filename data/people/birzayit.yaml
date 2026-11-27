@@ -3,6 +3,8 @@ id: birzayit
 name: Birzayit
 names:
 - name: Birzayit
+  zh:
+    name: 比撒未
 perspicacia: '1200000751'
 summary: Aserita de la familia de Malkiel, de quien 1 Crónicas dice que fue padre. Algunos creen que es un lugar, pero Perspicacia
   no ve base para el sitio que proponen.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Birzayit»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Birzayit/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“比撒威”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%92%92%E5%A8%81/
 relations:
 - type: kin
   person: malkiel
@@ -24,5 +29,14 @@ relations:
   reason: '1Cr 7:31: Malkiel fue el padre de Birzayit.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:31：玛结是比撒未的父亲。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 比撒未
+  reason: 《洞悉圣经》“比撒未”；代上7:30、31。
+  summary: 玛结家族的亚设人，代上说他是玛结的父亲。有人认为这是一个地方，但《洞悉圣经》认为所提议的地点没有根据。
+  checked_on: '2026-11-27'
+  status: pending

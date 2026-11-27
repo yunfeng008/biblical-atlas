@@ -3,6 +3,8 @@ id: hacoz
 name: Hacoz
 names:
 - name: Hacoz
+  zh:
+    name: 哈哥斯
 perspicacia: '1200001823'
 summary: Sacerdote de la línea de Aarón, cabeza de la casa paterna que recibió el séptimo de los 24 turnos de tiempos de David.
 reason: Perspicacia «Haqoz»; 1Cr 24:10.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Haqoz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Haqoz/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈歌斯”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%AD%8C%E6%96%AF/
 relations:
 - type: kin
   person: aaron
@@ -26,6 +31,8 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:10 da a esta casa el séptimo.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:1开始列出亚伦的后代分班轮值，24:10把第七班给了这个家族。
 - type: holds_office
   office: priest
   inferred: false
@@ -35,5 +42,14 @@ relations:
   reason: '1Cr 24:10: encabeza una de las casas sacerdotales de 24:4-6; Perspicacia «Haqoz» lo trata como sacerdote.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:10：他领着24:4-6里的一个祭司家族；《洞悉圣经》“哈哥斯”把他当作祭司。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 哈哥斯
+  reason: 《洞悉圣经》“哈哥斯”；代上24:10。
+  summary: 亚伦后代的祭司，所领的父家在大卫时代得了二十四班中的第七班。
+  checked_on: '2026-11-27'
+  status: pending

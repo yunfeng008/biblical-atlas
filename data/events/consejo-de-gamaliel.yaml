@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 33 y 34 e.c. (tiempo narrativo: después de Pentecostés y antes de la conversión de Saulo)'
+  zh:
+    text: '公元33至34年之间（叙事时间：五旬节之后、扫罗归信之前）'
 narrative_order:
   series: hechos
   order: 527
@@ -42,3 +44,12 @@ note: 'Las fuentes no dan año: el tramo sale del orden del relato entre dos suc
 search: Gamaliel
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '在公会面前：“要顺从上帝”，以及迦玛列的劝告'
+  summary: '彼得和众使徒对公会说，顺从上帝不顺从人是应当的。迦玛列劝他们放了这些人；他们挨了打，被释放后仍天天传讲。'
+  reason: '《洞悉圣经》“彼得”（第18段）、“约翰”（第29段）和“迦玛列”（第3段）；徒5:40的学习注释解释了那顿打。'
+  search: '迦玛列'
+  checked_on: '2026-11-25'
+  status: pending
+  note: '资料没有给出年份：这个时间段是按叙事顺序推定的，夹在研究3定过年份的两件事之间（33年五旬节和34年扫罗归信）。'

@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 917 y 905 a.e.c. (tiempo narrativo: en el reinado de Jehoram de Israel)'
+  zh:
+    text: '公元前917年到905年之间（叙事时间：以色列王约兰统治时期）'
 narrative_order:
   series: eliseo
   order: 3
@@ -37,6 +39,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 917 y 905 a.e.c. (tiempo narrativo: en el reinado de Jehoram de Israel)'
+    zh:
+      text: '公元前917年到905年之间（叙事时间：以色列王约兰统治时期）'
   note: El ejército sirio rodea la ciudad de noche.
   reason: '2Re 6:13, 14: Eliseo está en Dotán cuando lo rodean. Fecha del suceso jehova-ciega-al-ejercito-sirio-en-dotan.'
   sources:
@@ -45,6 +49,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '叙利亚军队夜间包围这座城。'
+    reason: '王下6:13、14：以利沙在多坍时被包围。日期见“耶和华使围困多坍的亚兰军队眼瞎”事件。'
 - order: 2
   place: samaria
   reference: 2Re 6:19-23
@@ -56,6 +63,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 917 y 905 a.e.c. (tiempo narrativo: en el reinado de Jehoram de Israel)'
+    zh:
+      text: '公元前917年到905年之间（叙事时间：以色列王约兰统治时期）'
   note: null
   reason: 2Re 6:19, 20 lleva a los sirios a Samaria. Fecha del suceso eliseo-lleva-a-samaria-a-los-sirios-cegados.
   sources:
@@ -64,3 +73,11 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '王下6:19、20把叙利亚人带到撒玛利亚。日期见“以利沙把叙利亚人带到撒玛利亚，王放他们回去”事件。'
+zh:
+  name: '以利沙把叙利亚人带到撒玛利亚'
+  summary: '叙利亚王派军队到多坍去捉拿以利沙。耶和华使他们眼瞎，以利沙把他们领到撒玛利亚；他们在那里复明，以色列王给他们吃的，打发他们回去。'
+  reason: '王下6:13-23给出两个阶段。日期见“耶和华使围困多坍的亚兰军队眼瞎”和“以利沙把叙利亚人带到撒玛利亚，王放他们回去”事件。'
+  checked_on: '2026-11-25'
+  status: pending

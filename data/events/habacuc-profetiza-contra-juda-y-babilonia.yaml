@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 628 a.e.c. (?)
+  zh:
+    text: 约公元前628年（？）
 narrative_order:
   series: habacuc
   order: 1001
@@ -42,14 +44,33 @@ links:
 - title: Habacuc 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/habacuc/1/
   type: bible
+  zh:
+    title: 哈巴谷书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%88%E5%B7%B4%E8%B0%B7%E4%B9%A6/1/
 - title: 'Perspicacia: «Habacuc, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Habacuc-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈巴谷书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E5%B7%B4%E8%B0%B7%E4%B9%A6/
 - title: Habacuc 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/habacuc/2/
   type: bible
+  zh:
+    title: 哈巴谷书 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%88%E5%B7%B4%E8%B0%B7%E4%B9%A6/2/
 - title: Habacuc 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/habacuc/3/
   type: bible
+  zh:
+    title: 哈巴谷书 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%93%88%E5%B7%B4%E8%B0%B7%E4%B9%A6/3/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 哈巴谷宣告犹大和巴比伦要受惩罚
+  summary: 哈巴谷问耶和华还要容忍犹大的强暴到几时。耶和华回答说，要借迦勒底人惩罚犹大，然后五祸要临到迦勒底人。这卷书以先知的一篇祷告作结。
+  reason: 研究3和圣经卷目把时间定在约公元前628年，但不确定。《洞悉圣经》和《圣经全部是受上帝感示的，都是有益的》把它放在约雅敬登基之初、迦基米施战役（公元前625年）之前。按《圣经全部是受上帝感示的，都是有益的》的说法，这卷书写于犹大。
+  checked_on: '2026-11-25'
+  status: pending

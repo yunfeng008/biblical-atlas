@@ -3,13 +3,24 @@ id: jerico
 name: Jericó
 names:
 - name: Jericó
+  zh:
+    name: '耶利哥'
 - name: Tell es-Sultan (Tel Yeriho)
   modern: true
   note: Montículo de la ciudad antigua, unos 22 km al ENE de Jerusalén.
+  zh:
+    name: '特尔苏丹（特尔耶利哥）'
+    note: '古城的土丘，在耶路撒冷东北偏东约22公里。'
 - name: Tulul Abu el-ʽAlayiq
   note: Sitio donde se sitúa la Jericó del siglo I, la ciudad nueva.
+  zh:
+    name: '图卢勒阿布阿拉伊克'
+    note: '公元1世纪的耶利哥，即新城所在的地方。'
 - name: Ciudad de las palmeras
   note: Así la llama Dt 34:3. Perspicacia recuerda que las palmeras siguen creciendo en la zona.
+  zh:
+    name: '棕树城'
+    note: '申34:3这样称呼它。《洞悉圣经》提醒我们，棕树至今仍在这一带生长。'
 type: city
 lat: 31.871719
 lon: 35.444564
@@ -50,21 +61,41 @@ links:
 - title: 'Perspicacia: «Jericó»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeric%C3%B3/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶利哥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E5%93%A5/'
 - title: Lucas 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/19/
   type: bible
+  zh:
+    title: '路加福音 19（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/19/'
 search: Jericó
 history:
 - date: '2026-09-29'
   change: El resumen ponía la curación de Bartimeo dentro de la ciudad nueva. La nota de Lu 18:35 y Perspicacia «Jericó» la
     ponen cerca, quizá camino de la judía a la romana.
   source: lucas-18
+  zh:
+    change: '摘要原来把治好巴底买的事放在新城里面。路18:35的学习注释和《洞悉圣经》“耶利哥”把它放在附近，或许是在从犹太人的城去罗马人的城的路上。'
 - date: '2026-09-29'
   change: El resumen no nombraba la toma de la ciudad por Josué, su hecho principal en la Biblia. Se añade con la fecha de
     Perspicacia «Jericó»; Bartimeo queda en su suceso.
   source: josue-6
+  zh:
+    change: '摘要没有提到约书亚夺取这座城，这是它在圣经中的主要事迹。按《洞悉圣经》“耶利哥”的日期补上；巴底买留在他的事迹里。'
 - date: '2026-09-29'
   change: La razón cita ahora de dónde sale la fecha de la toma, que entra en el resumen.
   source: josue-6
+  zh:
+    change: '理由现在引用夺城日期的出处，它进入了摘要。'
 checked_on: '2026-10-15'
 status: verified
+zh:
+  name: '耶利哥'
+  summary: '约旦河谷的城市，比海平面低约250米。公元前1473年，它是以色列人在河西夺取的第一座城。耶稣时代，南面另有一座城；耶稣在那里和撒该住在一起。'
+  reason: '《洞悉圣经》“耶利哥”（第2和第13段）和太20:29的学习注释解释这两座城；路19:1-7。同一篇文章按约书亚记6章把夺城定在公元前1473年。OpenBible：只取这个点。'
+  coord_note: '古城的点；公元1世纪的城在它以南约2公里。'
+  search: '耶利哥'
+  checked_on: '2026-11-25'
+  status: pending

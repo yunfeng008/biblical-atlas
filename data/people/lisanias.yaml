@@ -3,6 +3,8 @@ id: lisanias
 name: Lisanias
 names:
 - name: Lisanias
+  zh:
+    name: '吕撒聂'
 perspicacia: '1200002800'
 date:
   from: 29
@@ -12,6 +14,8 @@ date:
   type: anchored
   chronology: tnm
   text: 29 e.c.
+  zh:
+    text: '公元29年'
 disambiguation: El tetrarca de Abilene de Lu 3:1; no el Lisanias de Calcis, ejecutado hacia 34 a.e.c., del que habla Josefo.
 summary: Tetrarca, o gobernante de distrito, de Abilene en 29 e.c., el año en que Juan el Bautista comenzó a predicar. Una
   inscripción de Abila del tiempo de Tiberio lo nombra.
@@ -23,9 +27,15 @@ links:
 - title: 'Perspicacia: «Lisanias»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Lisanias/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“吕撒聂”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%90%95%E6%92%92%E8%81%82/'
 - title: Lucas 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/lucas/3/
   type: bible
+  zh:
+    title: '路加福音 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%B7%AF%E5%8A%A0%E7%A6%8F%E9%9F%B3/3/'
 relations:
 - type: lived_in
   place: abilene
@@ -36,5 +46,14 @@ relations:
   reason: Lu 3:1 le da el distrito de Abilene; Perspicacia «Lisanias» dice que esa tetrarquía tenía su capital en Abila.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '路3:1把亚比利尼地区归给他；《洞悉圣经》“吕撒聂”说这个分封国的首府在亚比拉。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '吕撒聂'
+  disambiguation: '路3:1的亚比利尼分封王；不是约瑟夫提到的迦勒底的吕撒聂，他约在公元前34年被处死。'
+  summary: '公元29年亚比利尼的分封王，也就是地区统治者，那年施洗约翰开始传道。亚比拉一块提比略时代的碑文提到了他。'
+  reason: '《洞悉圣经》“吕撒聂”和路3:1的学习注释。'
+  checked_on: '2026-11-25'
+  status: pending

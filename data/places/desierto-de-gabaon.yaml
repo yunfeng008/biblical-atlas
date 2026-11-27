@@ -3,6 +3,8 @@ id: desierto-de-gabaon
 name: Desierto de Gabaón
 names:
 - name: Desierto de Gabaón
+  zh:
+    name: 基遍旷野
 type: desert
 lat: 31.847451
 lon: 35.183351
@@ -22,8 +24,22 @@ links:
 - title: 'Perspicacia: «Amá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Am%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚玛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%8E%9B/
 - title: 2 Samuel 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/2/
   type: bible
+  zh:
+    title: 撒母耳记下 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/2/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 基遍旷野
+  summary: 靠近基遍的一片干旱之地。亚玛山在通往它的路上，押尼珥的人战败后退向旷野。
+  reason: 撒下2:24；《洞悉圣经》“亚玛”和“押尼珥”第4段。OpenBible 的城点：我们只取这个点。
+  coord_note: OpenBible 的基遍点，和那座城的条目同一个；旷野没有自己的点。
+  checked_on: '2026-11-25'
+  status: pending

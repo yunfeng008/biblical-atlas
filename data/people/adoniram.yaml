@@ -4,10 +4,19 @@ name: Adoniram
 names:
 - name: Adoniram
   note: Forma de 1Re 4:6 y 5:14.
+  zh:
+    name: 亚多尼兰
+    note: 王上4:6和5:14用的形式。
 - name: Adoram
   note: Forma de 2Sa 20:24 y 1Re 12:18.
+  zh:
+    name: 亚多兰
+    note: 撒下20:24和王上12:18用的形式。
 - name: Hadoram
   note: Forma de 2Cr 10:18; Perspicacia tiene otro artículo «Hadoram» para otras personas.
+  zh:
+    name: 哈多兰
+    note: 代下10:18用的形式；《洞悉圣经》另有“哈多兰”一文，讲的是其他人。
 disambiguation: Adoniram hijo de Abdá, jefe de los trabajos forzados, llamado también Hadoram; no Hadoram hijo de Joctán ni
   Joram hijo de Toi, al que Crónicas llama Hadoram.
 perspicacia: '1200000112'
@@ -26,9 +35,15 @@ links:
 - title: 'Perspicacia: «Adoniram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adoniram/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚多尼兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A4%9A%E5%B0%BC%E5%85%B0/
 - title: 2 Samuel 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/20/
   type: bible
+  zh:
+    title: 撒母耳记下 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/20/
 relations:
 - type: tie
   person: david
@@ -40,6 +55,8 @@ relations:
   reason: '2Sa 20:24: Adoram estaba al frente de los reclutados para el trabajo obligatorio.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下20:24：亚多兰负责征召劳役。
 - type: kin
   person: abda-padre-de-adoniram
   word: father
@@ -50,6 +67,8 @@ relations:
   reason: '1Re 4:6: Adoniram hijo de Abdá.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:6：亚多尼兰是押大的儿子。
 - type: tie
   person: salomon
   word: master
@@ -61,6 +80,8 @@ relations:
   reason: '1Re 4:6: dirigía a los reclutados de Salomón para el trabajo obligatorio.'
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:6：他管理所罗门征召的劳役。
 - type: tie
   person: rehoboam
   word: master
@@ -72,8 +93,18 @@ relations:
   reason: '1Re 12:18: el rey Rehoboam lo envió a las tribus sublevadas como jefe de los reclutados para el trabajo obligatorio.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上12:18：罗波安王派他以劳役总管的身份去见反叛的支派。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - hadoram-hijo-de-joctan
 - joram-hijo-de-toi
+
+zh:
+  disambiguation: 押大的儿子亚多尼兰，劳役总管，也叫哈多兰；不是约坍的儿子哈多兰，也不是陀以的儿子约兰，历代志称他为哈多兰。
+  name: 亚多尼兰
+  reason: 《洞悉圣经》“亚多尼兰”；撒下20:24；王上4:6；12:18；代下10:18。
+  summary: 押大的儿子，在大卫、所罗门和罗波安手下负责征召劳役。公元前997年，罗波安派他去见反叛的支派，他们用石头打死了他。
+  checked_on: '2026-11-27'
+  status: pending

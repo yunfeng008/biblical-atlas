@@ -34,15 +34,32 @@ links:
 - title: 'Perspicacia: «Atalía»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Atal%C3%ADa/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚他利雅”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E4%BB%96%E5%88%A9%E9%9B%85/'
 - title: 'Perspicacia: «Jehoás»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeho%C3%A1s/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“约阿施”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E9%98%BF%E6%96%BD/'
 - title: 2 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/11/
   type: bible
+  zh:
+    title: '列王纪下 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/11/'
 search: Atalía usurpa el trono
 narrative_order:
   series: 2-reyes
   order: 11001
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '亚他利雅夺取犹大的王位'
+  summary: '得知儿子亚哈谢死了，亚他利雅杀了王室的人，自立为女王。只有小约阿施得救，藏在圣殿里。'
+  reason: '研究3把篡位定在约公元前905年；《洞悉圣经》“亚他利雅”第1条第2段和“约阿施”第1条第2段。'
+  search: '亚他利雅 篡位 王位'
+  checked_on: '2026-11-25'
+  status: pending

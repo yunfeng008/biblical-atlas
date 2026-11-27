@@ -41,13 +41,28 @@ links:
 - title: Isaías 37 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/37/
   type: bible
+  zh:
+    title: 以赛亚书 37（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/37/
 - title: 2 Reyes 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/19/
   type: bible
+  zh:
+    title: 列王纪下 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/19/
 history:
 - date: '2026-09-30'
   change: 'Se funde con el suceso de 2 Reyes, dueño del relato: toma su título, su resumen y su orden. Isaías sigue fuera
     de los presentes: el texto dice que envió el mensaje, no dónde estaba.'
   source: 2-reyes-19
+  zh:
+    change: 这件事与列王纪下的那件事合并，由列王纪下那件事主导：采用它的标题、摘要和顺序。以赛亚仍不在在场者中：经文说他派人送去了信息，没有说他在哪里。
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 以赛亚宣告亚述王进不了耶路撒冷
+  summary: 耶和华借以赛亚回应说：狂傲的亚述王曾亵渎以色列的圣者，他要原路回去，不攻打这城。犹大得了一个预兆，余民要重新扎根。
+  reason: 这是对赛37:14-20的祷告的回应，时间是公元前732年（研究3）。经文说以赛亚派人送去了信息，没有说他当时在哪里；希西家仍在耶路撒冷。
+  checked_on: '2026-11-25'
+  status: pending

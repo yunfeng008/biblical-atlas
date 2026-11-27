@@ -3,6 +3,8 @@ id: gueder
 name: Guéder
 names:
 - name: Guéder
+  zh:
+    name: '基德'
 type: city
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   note: 'Centro: punto representativo de la Sefelá en OpenBible. Radio nuestro.'
   coord_source: openbible:af084cf
   coord_url: https://www.openbible.info/geo/ancient/af084cf/shephelah
+  zh:
+    name: '示非拉'
+    reason: '《洞悉圣经》有所保留地推断它在示非拉，因为那份名单把它放在约旦河西、底璧附近。'
+    note: '中心：OpenBible 的示非拉代表点。我们划的半径。'
 summary: Ciudad cananea cuyo rey está entre los 31 que venció Josué. Quizá sea Bet-Gader (1Cr 2:51); no se sabe dónde estaba.
 reason: Perspicacia «Guéder»; Jos 12:13. Sin sitio conocido, damos solo la zona que sugiere Perspicacia.
 sources:
@@ -35,8 +41,20 @@ links:
 - title: 'Perspicacia: «Guéder»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gu%C3%A9der/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“基德”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%9F%BA%E5%BE%B7/'
 - title: Josué 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/12/
   type: bible
+  zh:
+    title: '约书亚记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/12/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '基德'
+  summary: '迦南城市，约书亚打败的三十一个王当中有它的王。可能是伯·迦得（代上2:51）；不知道它在哪里。'
+  reason: '《洞悉圣经》“基德”；书12:13。没有已知位置，只给《洞悉圣经》提示的区域。'
+  checked_on: '2026-11-25'
+  status: pending

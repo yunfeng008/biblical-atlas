@@ -3,6 +3,8 @@ id: jehova-yire
 name: Jehová-Yiré
 names:
 - name: Jehová-Yiré
+  zh:
+    name: '耶和华以勒'
 type: mountain
 lat: null
 lon: null
@@ -25,6 +27,9 @@ candidates:
     donde luego estuvo el templo.
   coord_source: openbible:a559399
   coord_url: https://www.openbible.info/geo/ancient/a559399/the-lord-will-provide
+  zh:
+    name: '耶路撒冷的摩利亚山'
+    reason: '《洞悉圣经》“亚伯拉罕”第17段把亚伯拉罕带到摩利亚山，而“摩利亚”条目认为献祭发生在后来圣殿所在之处是合理的。'
 - name: Otra montaña de la tierra de Moria
   geometry:
     type: zone
@@ -41,6 +46,10 @@ candidates:
   note: 'Centro: el mismo punto de OpenBible. Radio nuestro, para las montañas que rodean Jerusalén.'
   coord_source: openbible:a559399
   coord_url: https://www.openbible.info/geo/ancient/a559399/the-lord-will-provide
+  zh:
+    name: '摩利亚地的另一座山'
+    reason: '经文只说它是摩利亚地的一座山，《洞悉圣经》“耶和华以勒”认为传统将其与圣殿联系起来。'
+    note: '中心：与OpenBible同一点。半径是我们定的，用于环绕耶路撒冷的山地。'
 summary: Nombre que Abrahán dio al sitio de una montaña de Moria donde ofreció un carnero en lugar de Isaac. Significa que
   Jehová proveerá o verá; la tradición lo une al lugar del templo.
 reason: 'Perspicacia «Jehová-yiré» y «Moria», párr. 2 y 3; Gé 22:13, 14 y su nota al pie. Punto de OpenBible: solo tomamos
@@ -54,8 +63,20 @@ links:
 - title: 'Perspicacia: «Jehová-yiré»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehov%C3%A1-yir%C3%A9/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“耶和华以勒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%92%8C%E5%8D%8E%E4%BB%A5%E5%8B%92/'
 - title: Génesis 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/22/
   type: bible
+  zh:
+    title: '创世记 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/22/'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '耶和华以勒'
+  summary: '亚伯拉罕在摩利亚一座山上献公羊代替以撒之地所起的名称。意为耶和华必预备或必看顾；传统将其与圣殿所在地联系起来。'
+  reason: '《洞悉圣经》“耶和华以勒”和“摩利亚”，第2、3段；创22:13、14及其脚注。OpenBible坐标：仅取该点。'
+  checked_on: '2026-11-27'
+  status: pending

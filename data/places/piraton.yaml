@@ -3,6 +3,8 @@ id: piraton
 name: Piratón
 names:
 - name: Piratón
+  zh:
+    name: '比拉顿'
 type: city
 lat: 32.190556
 lon: 35.165833
@@ -26,8 +28,21 @@ links:
 - title: 'Perspicacia: «Piratón, piratonita»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pirat%C3%B3n-piratonita/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比拉顿”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E6%8B%89%E9%A1%BF/'
 - title: Jueces 12 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/12/
   type: bible
+  zh:
+    title: '士师记 12（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/12/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '比拉顿'
+  summary: '以法莲的一座城，位于士12:15称为亚玛力人山地的地方。希勒尔和他的儿子、士师押顿都出自那里，押顿也葬在那里；大卫的勇士比拿雅也出自那里。'
+  reason: '《洞悉圣经》“比拉顿、比拉顿人”；士12:13,15；撒下23:30。《洞悉圣经》“亚玛力”认为亚玛力人可能到过那片山地。OpenBible：仅取该点。'
+  coord_note: 'OpenBible在法尔阿塔的地点，在示剑以西约10公里，《洞悉圣经》只将其标为可能的认定。'
+  checked_on: '2026-11-27'
+  status: pending

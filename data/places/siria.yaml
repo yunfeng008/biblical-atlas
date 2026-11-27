@@ -3,8 +3,13 @@ id: siria
 name: Siria
 names:
 - name: Siria
+  zh:
+    name: '叙利亚'
 - name: Aram
   note: Nombre que le dan las Escrituras Hebreas, según Perspicacia «Siria».
+  zh:
+    name: '亚兰'
+    note: '按《洞悉圣经》“叙利亚”，这是希伯来文圣经给它的名字。'
 type: region
 lat: 33.511112
 lon: 36.30639
@@ -39,8 +44,21 @@ links:
 - title: 'Perspicacia: «Siria»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Siria/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“叙利亚”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%99%E5%88%A9%E4%BA%9A/'
 - title: Mateo 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/mateo/4/
   type: bible
+  zh:
+    title: '马太福音 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%A4%AA%E7%A6%8F%E9%9F%B3/4/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '叙利亚'
+  summary: '美索不达米亚、黎巴嫩、托罗斯山与巴勒斯坦之间的土地，在希伯来文圣经中称亚兰。一世纪时是罗马行省，首府安提阿，也包括巴勒斯坦。耶稣的名声传遍了全地。'
+  reason: '《洞悉圣经》“叙利亚”第1段和“一世纪”一节；太4:24 学习注释。坐标来自 OpenBible：只取该点。'
+  coord_note: 'OpenBible 给罗马行省的代表点，与大马士革相同；地区要大得多。'
+  checked_on: '2026-11-25'
+  status: pending

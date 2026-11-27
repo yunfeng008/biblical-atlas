@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 940 y 920 a.e.c. (tiempo narrativo: tercer año de la sequía, en el reinado de Acab)'
+  zh:
+    text: '公元前940年到920年之间（叙事时间：旱灾第三年，亚哈统治时期）'
 narrative_order:
   series: elias-profeta
   order: 2
@@ -41,6 +43,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 940 y 920 a.e.c. (tiempo narrativo: tercer año de la sequía, en el reinado de Acab)'
+    zh:
+      text: '公元前940年到920年之间（叙事时间：旱灾第三年，亚哈统治时期）'
   note: Salida. Allí acaba el viaje anterior, en casa de la viuda.
   reason: 1Re 17:9-24 lo deja en Sarepta y 18:1, 2 lo manda desde allí a presentarse ante Acab, sin nombrar otro sitio. Fecha
     del suceso elias-se-presenta-ante-abdias-y-acab.
@@ -51,6 +55,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发地。上一次行程结束时，他住在寡妇家里。'
+    reason: '王上17:9-24说他留在撒勒法，王上18:1、2叫他从那里去见亚哈，没有提到别的地方。日期见“以利亚遇见俄巴底亚，去见亚哈”事件。'
 - order: 2
   place: monte-carmelo
   reference: 1Re 18:19-39
@@ -62,6 +69,8 @@ stops:
     type: narrative
     chronology: tnm
     text: c. 940-920 a.e.c. (reinado de Acab)
+    zh:
+      text: '约公元前940–920年（亚哈统治时期）'
   note: El primer encuentro con Abdías y con Acab es en un sitio que no se nombra.
   reason: 1Re 18:19, 20 reúne a Israel y a los profetas en el Carmelo. Fecha del suceso elias-en-el-carmelo.
   sources:
@@ -70,6 +79,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他第一次遇见俄巴底亚和亚哈的地方没有提到。'
+    reason: '王上18:19、20把以色列人和先知聚集在迦密山。日期见“以利亚在迦密山面对巴力的先知”事件。'
 - order: 3
   place: cison
   reference: 1Re 18:40
@@ -81,6 +93,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 940 y 920 a.e.c. (tiempo narrativo: durante el reinado de Acab)'
+    zh:
+      text: '公元前940年到920年之间（叙事时间：亚哈统治时期）'
   note: Baja allí a los profetas de Baal.
   reason: '1Re 18:40: los mata junto al arroyo de Cisón. Fecha del suceso elias-mata-a-los-profetas-de-baal-en-el-cison.'
   sources:
@@ -89,6 +103,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他把巴力的先知带到那里。'
+    reason: '王上18:40：他在基顺溪边杀死他们。日期见“以利亚在基顺河边处死巴力的先知”事件。'
 - order: 4
   place: monte-carmelo
   reference: 1Re 18:41-44
@@ -100,6 +117,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 940 y 920 a.e.c. (tiempo narrativo: durante el reinado de Acab)'
+    zh:
+      text: '公元前940年到920年之间（叙事时间：亚哈统治时期）'
   note: Sube a la cima a orar; su ayudante ve la nube.
   reason: '1Re 18:42: vuelve a subir a la cima del Carmelo. Fecha del suceso elias-ora-y-jehova-envia-la-lluvia.'
   sources:
@@ -108,6 +127,9 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他上到山顶祷告；他的仆人看见云。'
+    reason: '王上18:42：他再次上到迦密山顶。日期见“以利亚在迦密山祷告，下雨了，他跑在亚哈前面到耶斯列”事件。'
 - order: 5
   place: jezreel
   reference: 1Re 18:45, 46
@@ -119,6 +141,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 940 y 920 a.e.c. (tiempo narrativo: durante el reinado de Acab)'
+    zh:
+      text: '公元前940年到920年之间（叙事时间：亚哈统治时期）'
   note: Llega corriendo por delante del carro de Acab.
   reason: '1Re 18:46: corre hasta Jezreel. Fecha del suceso elias-ora-y-jehova-envia-la-lluvia.'
   sources:
@@ -126,3 +150,12 @@ stops:
   - tnm-a6-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他跑在亚哈的车前来到这里。'
+    reason: '王上18:46：他跑到耶斯列。日期见“以利亚在迦密山祷告，下雨了，他跑在亚哈前面到耶斯列”事件。'
+zh:
+  name: '以利亚回到亚哈面前'
+  summary: '旱灾第三年，耶和华叫以利亚去见亚哈。他在迦密山挑战巴力的先知，在基顺河边杀死他们；然后祷告求雨，跑在王的车前，一直跑到耶斯列。'
+  reason: '他从撒勒法出发（王上18:1、2）；18:19-46给出次序：迦密山、基顺河、迦密山顶和耶斯列。日期见“以利亚在迦密山面对巴力的先知”“以利亚在基顺河边处死巴力的先知”和“以利亚在迦密山祷告，下雨了，他跑在亚哈前面到耶斯列”事件。'
+  checked_on: '2026-11-25'
+  status: pending

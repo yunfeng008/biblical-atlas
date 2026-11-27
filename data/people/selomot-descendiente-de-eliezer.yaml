@@ -3,8 +3,13 @@ id: selomot-descendiente-de-eliezer
 name: Selomot
 names:
 - name: Selomot
+  zh:
+    name: 示罗摩
 - name: Selomit
   note: Así se le llama en 1Cr 26:28; Perspicacia «Selomot», núm. 3, y «Selomit», núm. 3, lo dan por el mismo.
+  zh:
+    name: 示罗密
+    note: 代上26:28这样称呼他；《洞悉圣经》“示罗摩”第3条和“示罗密”第3条认为那就是同一个人。
 perspicacia: 1200003995#3
 disambiguation: El tesorero de la línea de Eliezer (1Cr 26:25-28); no Selomit la danita, ni el izharita Selomit, ni Selomot
   hijo de Simeí (Perspicacia «Selomot» y «Selomit»).
@@ -19,9 +24,15 @@ links:
 - title: 'Perspicacia: «Selomot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Selomot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示罗摩”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%BD%97%E6%91%A9/
 - title: 'Perspicacia: «Selomit»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Selomit/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示罗密”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%BD%97%E5%AF%86/
 relations:
 - type: kin
   person: zicri-descendiente-de-eliezer
@@ -33,6 +44,8 @@ relations:
   reason: '1Cr 26:25 lo da como hijo de Zicrí; Perspicacia «Zicrí», núm. 6: su padre o antepasado.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:25说他是细基利的儿子；《洞悉圣经》“细基利”第6条：细基利是他父亲或先祖。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
@@ -42,3 +55,11 @@ distinct_from:
 - selomot-hijo-de-simei
 - selomit-hijo-de-rehoboam
 - selomit-hijo-de-josifias
+
+zh:
+  disambiguation: 以利以谢一脉的司库（代上26:25-28）；不是但支派的示罗密，也不是以斯哈人示罗密，也不是示每的儿子示罗摩（《洞悉圣经》“示罗摩”和“示罗密”）。
+  name: 示罗摩
+  reason: 《洞悉圣经》“示罗摩”第3条和“示罗密”第3条；代上26:25-28。
+  summary: 摩西的儿子以利以谢一脉的利未人。他和兄弟们看管分别为圣的财宝：战利品和大卫、撒母耳、扫罗、押尼珥、约押及众首领的捐献。
+  checked_on: '2026-11-27'
+  status: pending

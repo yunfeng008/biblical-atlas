@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: quizás 36 e.c.
+  zh:
+    text: '可能是公元36年'
 narrative_order:
   series: hechos
   order: 929
@@ -34,6 +36,16 @@ links:
 - title: Hechos 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/22/
   type: bible
+  zh:
+    title: '使徒行传 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/22/'
 search: Pablo trance templo Jerusalén
 checked_on: '2026-09-29'
 status: verified
+zh:
+  title: '在圣殿里恍惚之中，耶稣吩咐保罗离开耶路撒冷'
+  summary: '归信后回到耶路撒冷，保罗在圣殿里祷告，恍惚之中看见耶稣，耶稣告诉他赶快离开，因为那里的人不会听他，还说要差他到远方的列国去。'
+  reason: '保罗在徒22:17-21讲述了这事；第17节的学习注释把它归到他成为基督徒后第一次访问耶路撒冷，《洞悉圣经》“保罗”（第8段）把那次访问定在约36年。顺序按那次访问调整。'
+  search: '保罗 恍惚 圣殿 耶路撒冷'
+  checked_on: '2026-11-25'
+  status: pending

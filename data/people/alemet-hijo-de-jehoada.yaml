@@ -3,6 +3,8 @@ id: alemet-hijo-de-jehoada
 name: Alémet
 names:
 - name: Alémet
+  zh:
+    name: 亚利米
 perspicacia: 1200000190#2
 disambiguation: Alémet hijo de Jehoadá, de la casa de Saúl; no Alémet hijo de Béker ni la ciudad de ese nombre.
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Alémet»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Al%C3%A9met/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“阿勒篾”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E5%8B%92%E7%AF%BE/
 relations:
 - type: kin
   person: jehoada
@@ -28,6 +33,8 @@ relations:
   reason: 1Cr 8:36 lo da como hijo de Jehoadá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:36说他是耶何阿大的儿子。
 - type: kin
   person: azmavet-hijo-de-jehoada
   word: brother
@@ -37,6 +44,8 @@ relations:
   reason: '1Cr 8:36: los dos eran hijos de Jehoadá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:36：两人都是耶何阿大的儿子。
 - type: kin
   person: zimri-hijo-de-jehoada
   word: brother
@@ -46,5 +55,15 @@ relations:
   reason: '1Cr 8:36: los dos eran hijos de Jehoadá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:36：两人都是耶何阿大的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 耶何阿大的儿子亚利米，属扫罗家族；不是比结的儿子亚利米，也不是同名的城市。
+  name: 亚利米
+  reason: 《洞悉圣经》“亚利米”第2条；代上8:33-36。
+  summary: 耶何阿大的儿子，扫罗王的直系后代；兄弟是押斯马威和心利。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: netanias-hijo-de-selemias
 name: Netanías
 names:
 - name: Netanías
+  zh:
+    name: 尼探雅
 perspicacia: 1200003237#3
 disambiguation: El padre de Jehudí; no Netanías hijo de Elisamá, el padre de Ismael.
 distinct_from:
@@ -18,9 +20,15 @@ links:
 - title: 'Perspicacia: «Netanías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Netan%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼探雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E6%8E%A2%E9%9B%85/
 - title: Jeremías 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/36/
   type: bible
+  zh:
+    title: 耶利米书 36（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/36/
 relations:
 - type: kin
   person: selemias-hijo-de-cusi
@@ -33,5 +41,15 @@ relations:
   reason: Jer 36:14 da la línea Jehudí, Netanías, Selemías y Cusí.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 耶36:14给出耶胡底、尼探雅、示利米雅和古示的家谱。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 耶胡底的父亲；不是以利沙玛的儿子尼探雅——以实玛利的父亲。
+  name: 尼探雅
+  reason: 《洞悉圣经》“尼探雅”第3条；耶36:14。
+  summary: 示利米雅的儿子、耶胡底的父亲，耶胡底就是那位给约雅敬王宣读耶利米书卷的官员。
+  checked_on: '2026-11-27'
+  status: pending

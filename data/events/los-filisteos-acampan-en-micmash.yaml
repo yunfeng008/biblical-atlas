@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: al comienzo del reinado de Saúl)'
+  zh:
+    text: '公元前1117年至公元前1078年之间（叙事时间：扫罗统治初期）'
 narrative_order:
   series: 1-samuel
   order: 13005
@@ -35,5 +37,15 @@ links:
 - title: 1 Samuel 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/13/
   type: bible
+  zh:
+    title: '撒母耳记上 13（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/13/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '非利士人在密抹安营'
+  summary: '非利士人带着战车、骑兵和大军上来，在密抹安营，在伯亚文东边。许多以色列人躲藏起来或渡过约旦河，扫罗在吉甲等候，身边的人都很害怕。'
+  reason: '撒上13:5-7；《洞悉圣经》“密抹”第2、6段（30000辆战车，也许是抄写错误）。不能确定任何人的位置。日期：扫罗受膏（1117年，研究3）之后、他去世（1078年，《洞悉圣经》“约拿单”第2条）之前。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: simri-hijo-de-hosa
 name: Simrí
 names:
 - name: Simrí
+  zh:
+    name: 心利
 perspicacia: 1200004052#3
 disambiguation: El hijo de Hosá, portero (1Cr 26:10); no los demás Simrí de Perspicacia «Simrí».
 summary: Hijo de Hosá, merarita. Sin ser el primogénito, su padre lo hizo jefe; sirvió de portero al oeste del santuario.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Simrí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Simr%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“申利”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%94%B3%E5%88%A9/
 relations:
 - type: kin
   person: hosa
@@ -25,9 +30,19 @@ relations:
   reason: '1Cr 26:10: Hosá lo nombró jefe aunque no era el primogénito.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:10：何萨立他为首领，虽然他不是长子。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - simri-padre-de-jediael
 - simri-hijo-de-semaya
 - simri-levita-de-ezequias
+
+zh:
+  disambiguation: 何萨的儿子心利，守门人（代上26:10），不是《洞悉圣经》“心利”列出的其他心利。
+  name: 心利
+  reason: 《洞悉圣经》“心利”第3条；代上26:10。
+  summary: 何萨的儿子，米拉利人。虽然不是长子，父亲却立他为首领；他在圣所西边当守门人。
+  checked_on: '2026-11-27'
+  status: pending

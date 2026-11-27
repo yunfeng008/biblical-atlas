@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元33年尼散月14日'
 places:
 - jerusalen
 people:
@@ -46,3 +48,11 @@ narrative_order:
 search: Ante Pilato, ante Herodes y otra vez ante Pilato
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: '先到彼拉多面前，又到希律面前，再回彼拉多面前'
+  summary: '他们把耶稣带到彼拉多面前，彼拉多查不出他有罪，因为他是加利利人，就把他送到希律那里。希律戏弄他一番，又把他送回彼拉多。'
+  reason: '附录A7-H的表格给出了日期和地点。《洞悉圣经》“彼拉多”（第8段）和“希律”（第2节）；太27:27的学习注释说明了总督的住处。'
+  search: '彼拉多 希律 耶稣受审'
+  checked_on: '2026-11-25'
+  status: pending

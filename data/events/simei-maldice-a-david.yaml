@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: la rebelión de Absalón, en el reinado de David en Jerusalén)'
+  zh:
+    text: 公元前1070–约公元前1040年之间（叙事时间：押沙龙叛乱时，大卫在耶路撒冷作王）
 narrative_order:
   series: 2-samuel
   order: 16005
@@ -39,8 +41,21 @@ links:
 - title: 'Perspicacia: «Simeí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sime%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示每”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E6%AF%8F/
 - title: 2 Samuel 16 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/16/
   type: bible
+  zh:
+    title: 撒母耳记下 16（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/16/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 示每在巴户琳咒骂大卫
+  summary: 在巴户琳，扫罗家的示每向大卫扔石头，骂他是杀人犯。亚比筛想杀他，大卫却加以阻止，把这事交给耶和华。他们疲惫不堪地到达目的地。
+  reason: 撒下16:5-14；《洞悉圣经》“示每”第12条和“巴户琳”。年代：在与大卫立约之后（约1070年），撒母耳记下结束之前（约1040年，各卷书年表）；附表B7。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,9 +3,14 @@ id: zereda
 name: Zeredá
 names:
 - name: Zeredá
+  zh:
+    name: '洗利达'
 - name: Deir Ghassana
   modern: true
   note: Pueblo con el que Perspicacia suele identificar Zeredá; un manantial cercano, ʽAin Seridah, conserva el nombre antiguo.
+  zh:
+    name: '代尔加萨纳'
+    note: '《洞悉圣经》通常认定洗利达的村庄；附近的一处泉水，因塞里达泉，保留着古名。'
 type: city
 lat: 32.04638
 lon: 35.09719
@@ -25,8 +30,21 @@ links:
 - title: 'Perspicacia: «Zeredá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zered%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“洗利达”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E5%88%A9%E8%BE%BE/'
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: '列王纪上 11（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/11/'
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: '洗利达'
+  summary: '以法莲的一个村庄，耶罗波安就是那里的人。通常把它放在代尔加萨纳，在示剑西南偏西约25公里，附近的一处泉水还保留着古名。'
+  reason: '《洞悉圣经》“洗利达”第1条；王上11:26。OpenBible：只取这个点。'
+  coord_note: '代尔加萨内，OpenBible 的第一个认定，也是《洞悉圣经》给的地方；附近有塞里达泉。'
+  checked_on: '2026-11-25'
+  status: pending

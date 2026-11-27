@@ -3,6 +3,8 @@ id: tarsis-hijo-de-javan
 name: Tarsis
 names:
 - name: Tarsis
+  zh:
+    name: 他施
 perspicacia: 1200004325#1
 disambiguation: El hijo de Javán; no el benjamita hijo de Bilhán, ni el consejero de Asuero, ni la región de Tarsis.
 summary: 'Hijo de Javán nacido tras el Diluvio. Como el de sus hermanos, su nombre pasó luego a un pueblo y a su región: la
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Tarsis»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Tarsis/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“他施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E6%96%BD/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: javan
@@ -30,8 +38,18 @@ relations:
   reason: Gé 10:4 lo nombra entre los hijos de Javán.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:4把他列在雅完的儿子们当中。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - tarsis-hijo-de-bilhan
 - tarsis-principe-de-asuero
+
+zh:
+  disambiguation: 雅完的儿子他施，不是比勒汉的便雅悯儿子他施、亚哈随鲁的谋臣他施或他施地区。
+  name: 他施
+  reason: 《洞悉圣经》“他施”第1和第4条；创10:4。
+  summary: 雅完的儿子，生在洪水之后。像他的兄弟们一样，他的名字后来成了一个民族和一个地区的名字，就是地中海的他施，约拿想逃往那里。
+  checked_on: '2026-11-27'
+  status: pending

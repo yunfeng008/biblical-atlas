@@ -12,6 +12,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: antes de que Saúl fuera ungido rey)'
+  zh:
+    text: '约公元前1173年到1117年之间（叙事时间：扫罗受膏为王之前）'
 companions:
 - person: hofni
   from: 1
@@ -46,6 +48,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: poco antes de morir Elí)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：以利去世前不久）'
   note: Salida. Tras una derrota, los ancianos mandan traerla para que los salve; Hofní y Finehás van con ella.
   reason: 1Sa 4:3, 4 la trae de Siló y 4:5 la hace llegar al campamento. Suceso israel-lleva-el-arca-al-campamento; Perspicacia
     «Siló», núm. 2.
@@ -55,6 +59,9 @@ stops:
   - it-arca-del-pacto
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '出发地。打了一场败仗后，长老们叫人把约柜抬来，好拯救他们；何弗尼和非尼哈一起去。'
+    reason: '撒上4:3、4说约柜从示罗被抬来，4:5说它到达营地。事件见“以色列人把约柜从示罗带到营地”；《洞悉圣经》“示罗”第2条。'
 - order: 2
   place: ebenezer
   reference: 1Sa 4:5, 10, 11; 5:1
@@ -66,6 +73,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: poco antes de morir Elí)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：以利去世前不久）'
   note: Llega al campamento de Israel. Cae en manos filisteas en la segunda batalla, y de allí se la llevan.
   reason: 1Sa 4:1 pone el campamento junto a Ebenézer y 5:1 dice que la llevan desde allí. Sucesos israel-lleva-el-arca-al-campamento
     y los-filisteos-capturan-el-arca.
@@ -75,6 +84,9 @@ stops:
   - it-ebenezer
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '约柜到达以色列人的营地。在第二场战斗中落入非利士人手中，他们把它从那里带走。'
+    reason: '撒上4:1说营地在以便以谢附近，5:1说约柜从那里被带走。事件见“以色列人把约柜从示罗带到营地”和“非利士人夺走约柜，何弗尼和非尼哈死了”。'
 - order: 3
   place: asdod
   reference: 1Sa 5:1-8
@@ -86,6 +98,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: antes de que Saúl fuera ungido rey)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：扫罗受膏为王之前）'
   note: En el templo de Dagón, cuya imagen amanece caída dos veces; la ciudad sufre hemorroides.
   reason: Sucesos dagon-cae-ante-el-arca-en-asdod y jehova-castiga-a-asdod-con-hemorroides.
   sources:
@@ -94,6 +108,9 @@ stops:
   - it-dagon
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '在大衮庙里，大衮的像两次在早晨仆倒；全城的人长痔疮。'
+    reason: '事件见“大衮在约柜面前仆倒在亚实突”和“耶和华用痔疮惩罚亚实突”。'
 - order: 4
   place: gat
   reference: 1Sa 5:8, 9
@@ -105,6 +122,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: antes de que Saúl fuera ungido rey)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：扫罗受膏为王之前）'
   note: Los gobernantes filisteos deciden mandarla aquí, y la plaga alcanza a toda la ciudad.
   reason: Suceso jehova-castiga-a-gat-con-hemorroides.
   sources:
@@ -112,6 +131,9 @@ stops:
   - it-gat
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '非利士人的首领决定把它送到这里，瘟疫蔓延到全城。'
+    reason: '事件见“约柜在迦特：耶和华惩罚那城”。'
 - order: 5
   place: ecron
   reference: 1Sa 5:10–6:12
@@ -123,6 +145,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: antes de que Saúl fuera ungido rey)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：扫罗受膏为王之前）'
   note: Los de Ecrón piden que la devuelvan. La cargan en una carreta nueva con dos vacas y una ofrenda de oro.
   reason: 1Sa 6:16 cuenta que los gobernantes vuelven a Ecrón. Sucesos ecron-pide-que-se-devuelva-el-arca y
     los-filisteos-deciden-devolver-el-arca.
@@ -132,6 +156,9 @@ stops:
   - it-eqron
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '以革伦人请求把它送回去。他们把它装在新车上，用两头母牛拉着，附上一份金子作赎愆祭。'
+    reason: '撒上6:16说首领们回到以革伦。事件见“以革伦人请求送回约柜”和“非利士人决定送回约柜和赎愆祭”。'
 - order: 6
   place: bet-semes
   reference: 1Sa 6:12-21
@@ -143,6 +170,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: antes de que Saúl fuera ungido rey)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：扫罗受膏为王之前）'
   note: Las vacas paran en el campo de Josué el betsemita; mueren muchos por mirar el Arca.
   reason: Sucesos las-vacas-llevan-el-arca-a-bet-semes y jehova-castiga-a-los-de-bet-semes-por-mirar-el-arca.
   sources:
@@ -151,6 +180,9 @@ stops:
   - it-arca-del-pacto
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '母牛停在伯示麦人约书亚的田里；许多人因窥看约柜而死。'
+    reason: '事件见“母牛把约柜带到伯示麦”和“耶和华因伯示麦人窥看约柜而惩罚他们”。'
 - order: 7
   place: quiryat-jearim
   reference: 1Sa 6:21–7:2
@@ -162,6 +194,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: tras la pérdida del Arca y antes de reinar Saúl)'
+    zh:
+      text: '约公元前1173年到1117年之间（叙事时间：约柜丢失之后、扫罗作王之前）'
   note: Llegada. La suben a la casa de Abinadab, en la colina; Perspicacia dice que siguió en la ciudad unos setenta años.
   reason: Suceso el-arca-queda-en-casa-de-abinadab. Perspicacia «Arca del pacto», párr. 16.
   sources:
@@ -171,3 +205,13 @@ stops:
   - it-arca-del-pacto
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '到达。他们把它抬到山上亚比拿达的家里；《洞悉圣经》说它在那城里留了约七十年。'
+    reason: '事件见“约柜留在基列耶琳亚比拿达的家里”。《洞悉圣经》“约柜”第16段。'
+zh:
+  name: '约柜从示罗到基列耶琳'
+  group: '约柜'
+  summary: '以色列人把约柜从示罗带到营地，非利士人在以便以谢附近夺走它。七个月里，他们把它从一座城搬到另一座城，同时遭受瘟疫；最后把它送回伯示麦，约柜又上到基列耶琳。'
+  reason: '撒上4:3–7:2给出地点的次序，《洞悉圣经》“约柜”条作了总结。何弗尼和非尼哈陪着约柜，直到在以便以谢死去（4:4、11）。日期见相关事件，在耶弗他和扫罗受膏为王之间（研究3）。'
+  checked_on: '2026-11-25'
+  status: pending

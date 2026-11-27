@@ -3,6 +3,8 @@ id: mahat-levita-de-ezequias
 name: Máhat
 names:
 - name: Máhat
+  zh:
+    name: 玛哈
 perspicacia: 1200002845#2
 summary: Levita cohatita, hijo de Amasái, que limpió el templo en el primer año de Ezequías. Perspicacia lo identifica con
   el Máhat que luego cuidó las contribuciones bajo Conanías.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Máhat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/M%C3%A1hat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%93%88/
 disambiguation: El cohatita de los días de Ezequías (Perspicacia «Máhat», núm. 2); no el antepasado de Samuel y de Hemán (núm.
   1), aunque los dos son hijos de un Amasái.
 distinct_from:
@@ -29,6 +34,8 @@ relations:
   reason: '2Cr 29:12: «Máhat hijo de Amasái», entre los cohatitas.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下29:12：“亚玛赛的儿子玛哈”，在哥辖人中间。
 - inferred: false
   type: accompanies
   person: conanias-de-tiempos-de-ezequias
@@ -38,6 +45,8 @@ relations:
   reason: '2Cr 31:13: uno de los diez levitas que ayudaban a Conanías con las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:13：在王的命令下，十名利未人之一，帮助哥楠管理奉献物。
 - inferred: false
   type: accompanies
   person: simei-hermano-de-conanias
@@ -47,5 +56,15 @@ relations:
   reason: '2Cr 31:12, 13: ayudante de Simeí, el segundo encargado de las contribuciones, por orden del rey.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下31:12、13：示每的助手，示每是奉献物的第二位负责人，受王的命令。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 希西家时代的哥辖人（《洞悉圣经》“玛哈”第2条）；不是撒母耳和希幔的先祖（第1条），虽然两人都是某位亚玛赛的儿子。
+  name: 玛哈
+  reason: 《洞悉圣经》“玛哈”第2条；代下29:12、15、16；31:13。
+  summary: 哥辖族的利未人，亚玛赛的儿子，在希西家第一年洁净圣殿。《洞悉圣经》认为他就是后来在哥楠手下管理奉献物的那位玛哈。
+  checked_on: '2026-11-27'
+  status: pending

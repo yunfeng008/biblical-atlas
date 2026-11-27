@@ -3,6 +3,8 @@ id: uziel-hijo-de-harhaya
 name: Uziel
 names:
 - name: Uziel
+  zh:
+    name: 乌薛
 perspicacia: 1200004536#6
 disambiguation: El orfebre hijo de Harhaya (Ne 3:8), núm. 6 de Perspicacia «Uziel»; no los otros Uziel que numera.
 distinct_from:
@@ -21,6 +23,9 @@ links:
 - title: 'Perspicacia: «Uziel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Uziel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“乌薛”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%B9%8C%E8%96%9B/
 relations:
 - type: kin
   person: harhaya
@@ -32,6 +37,8 @@ relations:
   reason: 'Ne 3:8: Uziel hijo de Harhaya.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:8：哈海雅的儿子乌薛。
 - type: accompanies
   person: hananias-fabricante-de-unguentos
   word: fellow_worker
@@ -43,11 +50,23 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   inferred: false
   sources:
   - nehemias-3
   reason: 'Ne 3:8: Uziel y Hananías reparan uno al lado del otro y los dos pavimentan Jerusalén hasta el Muro Ancho.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼3:8：乌薛和哈拿尼雅并排修墙，两人都铺砌耶路撒冷的城墙，直到宽墙。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 金匠哈海雅的儿子乌薛（尼3:8），《洞悉圣经》“乌薛”第6条，不是《洞悉圣经》列出的其他乌薛。
+  name: 乌薛
+  reason: 《洞悉圣经》“乌薛”第6条；尼3:8。
+  summary: 金匠，哈海雅的儿子。尼希米主持工程时，他修了一段耶路撒冷的城墙；他和哈拿尼雅一起铺砌城墙，直到宽墙。
+  checked_on: '2026-11-27'
+  status: pending

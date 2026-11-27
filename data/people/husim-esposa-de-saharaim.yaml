@@ -3,6 +3,8 @@ id: husim-esposa-de-saharaim
 name: Husim
 names:
 - name: Husim
+  zh:
+    name: 户伸
 perspicacia: 1200002117#3
 disambiguation: Husim, esposa de Saharaim; no Husim hijo de Dan, también llamado Suham.
 distinct_from:
@@ -16,5 +18,16 @@ links:
 - title: 'Perspicacia: «Husim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Husim/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“户伸”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%88%B7%E4%BC%B8/
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 沙哈连的妻子户伸；不是但的儿子户伸（也叫书含）。
+  name: 户伸
+  reason: 《洞悉圣经》“户伸”第3条；代上8:1、8、11。
+  summary: 便雅悯人，是沙哈连的妻子，亚比突和以利巴力的母亲。
+  checked_on: '2026-11-27'
+  status: pending

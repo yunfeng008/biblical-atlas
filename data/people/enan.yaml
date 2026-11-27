@@ -3,6 +3,8 @@ id: enan
 name: Enán
 names:
 - name: Enán
+  zh:
+    name: 以南
 perspicacia: '1200001356'
 summary: Neftalita, padre de Ahirá, jefe de Neftalí en tiempos de Moisés.
 reason: Perspicacia «Enán»; Nú 1:15; 2:29.
@@ -16,5 +18,15 @@ links:
 - title: 'Perspicacia: «Enán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/En%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%8D%97/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 以南
+  reason: 《洞悉圣经》“以南”；民1:15；2:29。
+  summary: 拿弗他利人，亚希拉的父亲；亚希拉是摩西时代拿弗他利的首领。
+  checked_on: '2026-11-27'
+  status: pending

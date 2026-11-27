@@ -3,6 +3,8 @@ id: pura
 name: Purá
 names:
 - name: Purá
+  zh:
+    name: '普拉'
 perspicacia: '1200003585'
 summary: Ayudante de Gedeón, probablemente su escudero. La noche antes del ataque bajó con él hasta el borde del campamento
   madianita y oyó el sueño del pan de cebada.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Purá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pur%C3%A1/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“普拉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%99%AE%E6%8B%89/'
 - title: Jueces 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/7/
   type: bible
+  zh:
+    title: '士师记 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/士师记/7/'
 relations:
 - type: tie
   person: gedeon
@@ -28,5 +36,13 @@ relations:
   reason: 'Jue 7:10, 11: Jehová lo llama ayudante de Gedeón. Perspicacia «Purá» cree que era su escudero.'
   checked_on: '2026-10-03'
   status: verified
+  zh:
+    reason: '士7:10、11：耶和华称他为基甸的助手。《洞悉圣经》“普拉”认为他是基甸的拿兵器的人。'
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '普拉'
+  summary: '基甸的助手，很可能是他的拿兵器的人。进攻前的那一夜，他随基甸下到米甸营的边缘，听见了那大麦饼的梦。'
+  reason: '《洞悉圣经》“普拉”；士7:9-15。'
+  checked_on: '2026-11-27'
+  status: pending

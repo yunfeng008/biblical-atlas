@@ -3,6 +3,8 @@ id: nearias-hijo-de-isi
 name: Nearías
 names:
 - name: Nearías
+  zh:
+    name: 尼利雅
 perspicacia: 1200003194#1
 disambiguation: Nearías hijo de Isí, simeonita (núm. 1 de Perspicacia); no el descendiente de David hijo de Semaya.
 summary: Simeonita, hijo de Isí. Con sus tres hermanos guió a 500 hombres que vencieron a los amalequitas del monte Seír y
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Nearías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Near%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼利雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%88%A9%E9%9B%85/
 relations:
 - type: kin
   person: isi-simeonita
@@ -26,6 +31,8 @@ relations:
   reason: '1Cr 4:42: uno de los hijos de Isí.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:42：以示的儿子之一。
 - type: lived_in
   place: seir
   inferred: false
@@ -34,7 +41,17 @@ relations:
   reason: '1Cr 4:42, 43: los simeonitas que guiaba se quedaron a vivir en el monte Seír.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:42、43：他带领的西缅人住在西珥山。
 distinct_from:
 - nearias-hijo-de-semaya
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 以示的儿子尼利雅，西缅人（《洞悉圣经》第1条）；不是大卫的后代、示玛雅的儿子。
+  name: 尼利雅
+  reason: 《洞悉圣经》“尼利雅”；代上4:42、43。
+  summary: 西缅人，是以示的儿子。他和三个兄弟带领五百人，击败西珥山的亚玛力人，住在那里。
+  checked_on: '2026-11-27'
+  status: pending

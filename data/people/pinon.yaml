@@ -3,6 +3,8 @@ id: pinon
 name: Pinón
 names:
 - name: Pinón
+  zh:
+    name: '比嫩'
 perspicacia: '1200003493'
 summary: Uno de los jeques de Esaú. Hay quien piensa que estos nombres designan lugares o las regiones donde gobernaban.
 reason: Perspicacia «Pinón»; Gé 36:41.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Pinón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Pin%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“比嫩”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%AF%94%E5%AB%A9/'
 - title: Génesis 36 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/36/
   type: bible
+  zh:
+    title: '创世记 36（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/创世记/36/'
 relations:
 - type: kin
   person: esau
@@ -28,6 +36,8 @@ relations:
   reason: 'Gé 36:40, 43: jeque de los que descendieron de Esaú.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '创36:40、43：以扫后裔中的族长。'
 - type: lived_in
   place: edom
   inferred: false
@@ -38,6 +48,8 @@ relations:
   reason: 'Gé 36:43: jeques de Edom, según las regiones que ocuparon.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '创36:43：以东的族长，按他们所占据的地区。'
 - type: holds_office
   place: edom
   office: sheikh
@@ -47,5 +59,13 @@ relations:
   reason: 1Cr 1:51-54 lo cuenta entre los jeques de Edom.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: '代上1:51-54把他列在以东的族长中。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '比嫩'
+  summary: '以扫的族长之一。有人认为这些名字指地方或他们统治的地区。'
+  reason: '《洞悉圣经》“比嫩”；创36:41。'
+  checked_on: '2026-11-27'
+  status: pending

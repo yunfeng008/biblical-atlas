@@ -28,8 +28,8 @@ function fichaCarta(id) {
   const extremo = (etiqueta, ids, ctx, vacio, varios) => `<div class="be-end">
       <div class="be-end__label">${etiqueta}</div>
       <div class="be-end__place">${!ids.length ? esc(vacio) : varios && ids.length > 1
-        ? `<ul class="posibles">${ids.map((x, i) => `<li>${lugarBoton(x)} <span class="posible posible--${i ? 'alt' : 'pref'}">${i ? 'alternativa' : 'la preferida'}</span></li>`).join('')}</ul>`
-        : ids.map(lugarBoton).join(' <span class="be-muted">o</span> ')}</div>
+        ? `<ul class="posibles">${ids.map((x, i) => `<li>${lugarBoton(x)} <span class="posible posible--${i ? 'alt' : 'pref'}">${BE.t(i ? 'alternativa' : 'la preferida')}</span></li>`).join('')}</ul>`
+        : ids.map(lugarBoton).join(` <span class="be-muted">${BE.t('o')}</span> `)}</div>
       ${ctx?.resumen ? `<p class="be-end__text">${esc(ctx.resumen)}</p>` : ''}
       ${ctx?.fuentes?.length ? `<div class="fuentes-mini">${ctx.fuentes.map((f) => BE.D.fuentes[f]).filter(Boolean).map((f) => `<a href="${esc(f.url)}" ${EXTERNO}>${esc(f.titulo)}</a>`).join('')}</div>` : ''}
     </div>`;
@@ -38,24 +38,24 @@ function fichaCarta(id) {
   const enLugar = (p, ids) => (p.relaciones || []).some((r) => r.lugar && ids.includes(r.lugar));
   const unen = Object.values(BE.PERS).filter((p) => os.length && ds.length && enLugar(p, os) && enLugar(p, ds));
   const noSabemos = [...(c.no_afirmamos || [])];
-  if (os.length > 1) noSabemos.unshift(`No sabemos con seguridad desde qué ciudad se escribió ${c.libro}: la fuente da ${os.length === 2 ? 'dos lugares' : `${os.length} lugares`}.`);
-  if (!ds.length) noSabemos.unshift(`El texto no indica a qué lugar se envió ${c.libro}.`);
+  if (os.length > 1) noSabemos.unshift(BE.t('No sabemos con seguridad desde qué ciudad se escribió {libro}: la fuente da {lugares}.', { libro: c.libro, lugares: BE.t(os.length === 2 ? 'dos lugares' : '{n} lugares', { n: os.length }) }));
+  if (!ds.length) noSabemos.unshift(BE.t('El texto no indica a qué lugar se envió {libro}.', { libro: c.libro }));
   const destPersonas = c.destinatarios?.personas || [];
   const varios = new Set(BE.D.cartas.map(escritor)).size > 1;
   return `${BE.migas(persona(e), 'Cartas', c.libro)}${BE.cerrarHtml()}
     <section class="be-card"><div class="be-card__pad">
       <div class="cabecera-carta"><span class="be-node be-node--texto be-node--lg" aria-hidden="true" style="${color ? `background:${color}` : ''}"><span class="icono-carta"></span></span>
-        <div><h2 class="be-card__title">${esc(c.libro)}</h2><p class="be-card__sub">${orden}.ª de ${suyas.length}${varios ? ` de ${esc(persona(e))}` : ''} por fecha · ${c.destinatarios?.texto ? `Destinatarios: ${esc(c.destinatarios.texto)}` : 'Destinatarios no indicados'}</p></div>
+        <div><h2 class="be-card__title">${esc(c.libro)}</h2><p class="be-card__sub">${BE.t('{orden}.ª de {total}{de} por fecha', { orden, total: suyas.length, de: varios ? BE.t(' de {persona}', { persona: persona(e) }) : '' })} · ${c.destinatarios?.texto ? BE.t('Destinatarios: {texto}', { texto: esc(c.destinatarios.texto) }) : BE.t('Destinatarios no indicados')}</p></div>
         <span class="be-chrono be-chrono--tnm">${esc(fechaCorta(c.fecha))}</span></div>
-      <h3 class="be-card__eyebrow extremos-titulo">Qué pasaba en cada extremo en esta fecha</h3>
-      <div class="be-ends">${extremo(os.length > 1 ? 'Desde · lugares posibles' : 'Desde · escrita en', os, c.contexto_origen, 'sin lugar', true)}<div class="be-ends__arrow" aria-hidden="true">→</div>${extremo('Para · destino', ds, c.contexto_destino, 'destino no indicado', false)}</div>
-      ${c.portadores?.length ? `<p class="portadores"><span class="be-caps">La lleva${c.portadores.length > 1 ? 'n' : ''}</span> ${c.portadores.map(botonPersona).join(' y ')}</p>` : ''}
-      ${destPersonas.length ? `<p class="portadores"><span class="be-caps">Dirigida a</span> ${destPersonas.map(botonPersona).join(', ')}</p>` : ''}
-      ${unen.length ? `<p class="portadores"><span class="be-caps">Une los dos extremos</span> ${unen.map((p) => botonPersona(p.id)).join(', ')}</p>` : ''}
+      <h3 class="be-card__eyebrow extremos-titulo">${BE.t('Qué pasaba en cada extremo en esta fecha')}</h3>
+      <div class="be-ends">${extremo(BE.t(os.length > 1 ? 'Desde · lugares posibles' : 'Desde · escrita en'), os, c.contexto_origen, BE.t('sin lugar'), true)}<div class="be-ends__arrow" aria-hidden="true">→</div>${extremo(BE.t('Para · destino'), ds, c.contexto_destino, BE.t('destino no indicado'), false)}</div>
+      ${c.portadores?.length ? `<p class="portadores"><span class="be-caps">${BE.t(c.portadores.length > 1 ? 'La llevan' : 'La lleva')}</span> ${c.portadores.map(botonPersona).join(BE.t(' y '))}</p>` : ''}
+      ${destPersonas.length ? `<p class="portadores"><span class="be-caps">${BE.t('Dirigida a')}</span> ${destPersonas.map(botonPersona).join(', ')}</p>` : ''}
+      ${unen.length ? `<p class="portadores"><span class="be-caps">${BE.t('Une los dos extremos')}</span> ${unen.map((p) => botonPersona(p.id)).join(', ')}</p>` : ''}
       ${c.nota ? `<p class="be-card__body be-muted nota-carta">${esc(c.nota)}</p>` : ''}
       <div class="fila-chips">${BE.chipsCitas(c.referencia)}${c.fecha?.texto && c.fecha.texto !== fechaCorta(c.fecha) ? `<span class="be-chrono be-chrono--approx">${esc(c.fecha.texto)}</span>` : ''}</div>
       ${BE.enlacesHtml(c.enlaces)}
-    </div><div class="be-card__foot">${BE.estadoHtml(c.estado)}<span class="be-spacer"></span>${cita ? `<a class="be-wol" href="${BE.urlCapitulo(cita.libro, 1)}" ${EXTERNO}>Leer ${esc(c.libro)} en jw.org</a>` : ''}</div></section>
+    </div><div class="be-card__foot">${BE.estadoHtml(c.estado)}<span class="be-spacer"></span>${cita ? `<a class="be-wol" href="${BE.urlCapitulo(cita.libro, 1)}" ${EXTERNO}>${BE.t('Leer {libro} en jw.org', { libro: esc(c.libro) })}</a>` : ''}</div></section>
     ${BE.noSabemosHtml(noSabemos)}
     ${BE.porQueHtml(c)}`;
 }
@@ -78,7 +78,7 @@ BE.tipo('carta', {
     for (const c of BE.D.cartas) {
       const cita = citas(c.referencia)[0];
       const pp = puntuar([c.libro, cita?.libro.abr, ...(cita?.libro.formas || [])]);
-      if (pp) out.push({ grupo: 'Cartas', sel: { tipo: 'carta', id: c.id }, titulo: c.libro, meta: `${escritor(c) === 'pablo' ? '' : `${persona(escritor(c))} · `}${origenesCarta(c).map((x) => BE.L[x].nombre).join(' o ')} → ${destinosCarta(c).map((x) => BE.L[x].nombre).join(', ') || 'destino no indicado'} · ${fechaCorta(c.fecha)}`, puntos: pp });
+      if (pp) out.push({ grupo: 'Cartas', sel: { tipo: 'carta', id: c.id }, titulo: c.libro, meta: `${escritor(c) === 'pablo' ? '' : `${persona(escritor(c))} · `}${origenesCarta(c).map((x) => BE.L[x].nombre).join(` ${BE.t('o')} `)} → ${destinosCarta(c).map((x) => BE.L[x].nombre).join(', ') || BE.t('destino no indicado')} · ${fechaCorta(c.fecha)}`, puntos: pp });
     }
     return out;
   },

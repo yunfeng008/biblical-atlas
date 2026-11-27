@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元33年尼散月14日'
 places:
 - jerusalen
 people:
@@ -49,3 +51,11 @@ narrative_order:
 search: Ante Anás y Caifás
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '在亚那和该亚法面前；公会定他的罪；彼得否认他'
+  summary: '亚那先审问他，又把他送到该亚法那里。夜间，公会以亵渎的罪名定他的罪，同时彼得三次否认认识他。天亮后，他们再次审问他。'
+  reason: '附录A7-H的表格给出了日期和地点。附录B12-B把审判定在该亚法家里（带问号），第二次开庭在黎明。'
+  search: '亚那 该亚法'
+  checked_on: '2026-11-25'
+  status: pending

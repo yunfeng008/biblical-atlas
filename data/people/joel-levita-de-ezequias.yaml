@@ -3,6 +3,8 @@ id: joel-levita-de-ezequias
 name: Joel
 names:
 - name: Joel
+  zh:
+    name: 约珥
 perspicacia: 1200002481#10
 summary: Levita cohatita cuyo padre fue Azarías. Al empezar a reinar Ezequías, se santificó y ayudó a llevar al valle de Cedrón
   lo impuro sacado del templo.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Joel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E7%8F%A5/
 disambiguation: El cohatita hijo de Azarías de los días de Ezequías (Perspicacia «Joel», núm. 10); no el antepasado de Samuel
   del mismo nombre (núm. 2) ni el profeta.
 distinct_from:
@@ -39,5 +44,15 @@ relations:
   reason: '2Cr 29:12: «Joel hijo de Azarías», entre los cohatitas.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 代下29:12：“哥辖人中亚撒利雅的儿子约珥”。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 约珥
+  disambiguation: 希西家时代哥辖人亚撒利雅的儿子约珥（《洞悉圣经》“约珥”第10条）；不是同名的撒母耳先祖（第2条），也不是先知。
+  summary: 哥辖的利未人，父亲是亚撒利雅。希西家登基之初，他洁净自己，帮助把从圣殿里搬出来的污秽东西带到汲沦谷。
+  reason: 《洞悉圣经》“约珥”第10条；代下29:12、15、16。
+  checked_on: '2026-11-27'
+  status: pending

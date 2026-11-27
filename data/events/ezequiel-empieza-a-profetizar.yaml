@@ -12,6 +12,8 @@ date:
   detail:
     month: tamuz
     day: 5
+  zh:
+    text: '公元前613年搭模斯月5日'
 places:
 - rio-kebar
 - tel-abib
@@ -41,28 +43,50 @@ links:
 - title: 'Perspicacia: «Ezequiel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ezequiel/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“以西结”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E8%A5%BF%E7%BB%93/'
 - title: Ezequiel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/1/
   type: bible
+  zh:
+    title: '以西结书 1（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/1/'
 search: Ezequiel río Kebar visión
 history:
 - date: '2026-10-13'
   change: El suceso estaba en la ciudad de Babilonia. Eze 1:1-3 lo pone junto al Kebar, en Caldea, y Perspicacia «Kebar»,
     párr. 3, en Tel-abib.
   source: it-kebar
+  zh:
+    change: '这件事原来在巴比伦城。结1:1-3把它放在迦勒底的迦巴鲁河边，《洞悉圣经》“迦巴鲁河”第3段放在提勒亚毕。'
 - date: '2026-10-13'
   change: La fecha ya llevaba mes y día (Eze 1:1, 2) con precisión de año; pasa a precisión de día, como los demás sucesos
     con día.
   source: ezequiel-1
+  zh:
+    change: '日期原来已有月份和日子（结1:1、2），精确到年；改为精确到日，和其他有日期的事件一样。'
 - date: '2026-10-13'
   change: 'El resumen pasa a contar la visión y el encargo de Eze 1 y 2. Sigue llamando sacerdote a Ezequiel: «Toda Escritura»,
     libro 26, párr. 2, dice que fue sacerdote y profeta.'
   source: ezequiel-1
+  zh:
+    change: '概述改为讲述结1和2章的异象和使命。仍称以西结为祭司：《全部圣经都是受上帝感示而有益的》第26册第2段说他既是祭司又是先知。'
 - date: '2026-10-13'
   change: La razón añade la edad de Ezequiel y de dónde sale el lugar.
   source: it-ezequiel
+  zh:
+    change: '原因加上以西结的年龄和地点的出处。'
 narrative_order:
   series: ezequiel
   order: 1001
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '以西结在迦巴鲁河边开始说预言'
+  summary: '在迦巴鲁河边，三十岁的祭司以西结在异象中看见耶和华的荣耀在宝座上，有四个带轮子的活物，领受了向悖逆的百姓说预言的使命。'
+  reason: '研究3：从公元前613年开始。结1:1、2：第四个月（搭模斯月）五日，约雅斤被掳第五年。《洞悉圣经》“以西结”第1段：三十岁是他的年龄。地点：《洞悉圣经》“迦巴鲁河”。'
+  search: '以西结 迦巴鲁河 异象'
+  checked_on: '2026-11-25'
+  status: pending

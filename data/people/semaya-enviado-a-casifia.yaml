@@ -3,6 +3,8 @@ id: semaya-enviado-a-casifia
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: null
 disambiguation: El jefe que Esdras envió a Casifía (Esd 8:16); Perspicacia no lo numera aparte y ve posible que sea el núm.
   17, el de Adonicam.
@@ -42,6 +44,9 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 relations:
 - type: accompanies
   person: esdras
@@ -53,6 +58,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 468 a.e.c.
+    zh:
+      text: 公元前468年
   inferred: true
   sources:
   - esdras-8
@@ -60,5 +67,15 @@ relations:
   reason: 'Esd 8:15, 16: Esdras lo llamó en el campamento del Ahavá y lo envió a Casifía; iba con él camino de Jerusalén.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 拉8:15、16：以斯拉在亚哈瓦营里召见他，派他去迦西斐雅；他和以斯拉一起前往耶路撒冷。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以斯拉派往迦西斐雅的首领（拉8:16）；《洞悉圣经》没有给他单独编号，认为他可能是第17条亚多尼干的那位。
+  name: 示玛雅
+  reason: 拉8:15-17；《洞悉圣经》“示玛雅”第17条没有给他单独的条目。
+  summary: 以斯拉从亚哈瓦河派去见易多、索取利未人和圣殿仆役的首领之一。他也许就是亚多尼干子孙中的示玛雅。
+  checked_on: '2026-11-27'
+  status: pending

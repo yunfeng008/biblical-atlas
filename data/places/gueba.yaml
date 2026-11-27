@@ -3,9 +3,14 @@ id: gueba
 name: Gueba
 names:
 - name: Gueba
+  zh:
+    name: '迦巴'
 - name: Jabaʽ
   modern: true
   note: Pueblo actual con el que suele identificarse la ciudad, según Perspicacia «Gueba».
+  zh:
+    name: '贾巴'
+    note: '现在一般认为迦巴就是这个村子，见《洞悉圣经》“迦巴”。'
 type: city
 lat: 31.8575
 lon: 35.261111
@@ -39,11 +44,27 @@ links:
 - title: 'Perspicacia: «Gueba»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gueba/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“迦巴”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BF%A6%E5%B7%B4/'
 - title: Josué 18 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/18/
   type: bible
+  zh:
+    title: '约书亚记 18（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/18/'
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: '约书亚记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/'
 checked_on: '2026-10-14'
 status: verified
+zh:
+  name: '迦巴'
+  summary: '便雅悯分给祭司的城市，在耶路撒冷东北偏北近9公里，与密抹相对。它标志着犹大王国的北界：“从迦巴直到别是巴”。'
+  reason: '《洞悉圣经》“迦巴”第1、2段；书18:24；王下23:8。OpenBible：只有一个点。'
+  coord_note: 'OpenBible 在贾巴的点。'
+  checked_on: '2026-11-25'
+  status: pending

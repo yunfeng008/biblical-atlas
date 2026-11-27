@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 16
+  zh:
+    text: '公元33年尼散月16日'
 places:
 - jerusalen
 people:
@@ -45,8 +47,18 @@ history:
 - date: '2026-09-29'
   change: Solo llevaba a Jesús en personas; se añaden Cleopas y los diez apóstoles presentes, y la razón lo explica.
   source: lucas-24
+  zh:
+    change: '人物原来只有耶稣；加上革流巴和在场的十位使徒，原因里有说明。'
 narrative_order:
   series: a7
   order: 129
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '向聚集的门徒显现，多马不在场'
+  summary: '那天晚上，门紧闭着，耶稣向聚集的门徒显现。他给他们看手和肋旁，在他们面前吃饭，向他们讲解圣经。多马不在场。'
+  reason: '附录A7-H算出尼散月16日有五次显现，附录A7-G给出33年。路24:33-36说，和十一位门徒在一起的还有革流巴和他的同伴；约20:24说多马不在，所以在场的是十位使徒。'
+  search: '耶稣显现 门徒 多马不在'
+  checked_on: '2026-11-25'
+  status: pending

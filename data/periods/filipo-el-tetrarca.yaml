@@ -11,6 +11,9 @@ date:
   type: derived
   chronology: tnm
   text: c. 1 a.e.c.-antes de 37 e.c.
+  zh:
+    text: '约公元前1年–37年之前'
+    note: '《洞悉圣经》说他统治了三十多年，卡利古拉在37年按《为上帝的王国作彻底的见证》的说法把他的土地给了亚基帕一世时，他已经去世。没有出版物给出他去世的年份。'
   note: Perspicacia dice que gobernó más de treinta años y que ya había muerto cuando Calígula dio sus tierras a Agripa I,
     en 37 según «Testimonio completo». Ninguna publicación da el año de su muerte.
 places:
@@ -29,3 +32,10 @@ sources:
 search: Filipo el tetrarca de Iturea y Traconítide
 checked_on: '2026-10-19'
 status: pending
+zh:
+  name: '腓力，以土利亚和特拉可尼的分封王'
+  summary: '父亲的王国分封时，奥古斯都把以土利亚和特拉可尼连同附近几个地区分给他。路3:1在提比略第15年提到他。他没有儿子，统治三十多年后去世。'
+  reason: '《洞悉圣经》“希律”（第3和6条）和“腓力”（第2条）。《为上帝的王国作彻底的见证》第10章的附框把他的地区转归亚基帕一世定在37年。'
+  search: '腓力 以土利亚和特拉可尼的分封王'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+  zh:
+    text: '约公元前1450年至约公元前1173年之间（叙事时间：约书亚死后、耶弗他开始作士师之前）'
 narrative_order:
   series: jueces
   order: 4004
@@ -37,5 +39,15 @@ links:
 - title: Jueces 4 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/4/
   type: bible
+  zh:
+    title: '士师记 4（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/4/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '底波拉派人召巴拉来'
+  summary: '女先知、士师底波拉叫巴拉来，传达耶和华的命令：带一万人上他泊山。他说她不去他就不去；底波拉答应同去，但预言西西拉要落在女人手里。'
+  reason: '《洞悉圣经》“底波拉”第2条和“巴拉”：她在拉玛和伯特利之间的棕树下审判。界限：约书亚去世，约公元前1450年（研究3），耶弗他，约公元前1173年（《洞悉圣经》“耶弗他”）。'
+  checked_on: '2026-11-25'
+  status: 'pending'

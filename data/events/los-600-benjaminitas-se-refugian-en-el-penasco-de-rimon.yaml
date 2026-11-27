@@ -9,12 +9,16 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: pocos años después de morir Josué, con Finehás de sumo sacerdote)'
+  zh:
+    text: '约公元前1450年至约公元前1400年之间（叙事时间：约书亚去世几年之后，非尼哈任大祭司时）'
 narrative_order:
   series: jueces-apendice
   order: 20047
   elapsed:
     days: 0
     reason: 'Jue 20:45-47: huyen ese día al peñasco de Rimón, donde se quedan cuatro meses.'
+    zh:
+      reason: '士20:45-47：他们当天逃到临门磐石，在那里住了四个月。'
 places:
 - penasco-de-rimon
 people: []
@@ -34,10 +38,22 @@ links:
 - title: Jueces 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/20/
   type: bible
+  zh:
+    title: '士师记 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/20/'
 history:
 - date: '2026-09-29'
   change: 'Pasa de la serie jueces a jueces-apendice. Perspicacia «Jueces, Libro de», «Orden del libro», pone los capítulos
     19 a 21 poco después de morir Josué, aparte de los jueces; en su serie adelantaban Jue 1:8-11:3.'
   source: it-jueces
+  zh:
+    change: '从士师系列移到士师附录系列。《洞悉圣经》“士师记”，“本书的次序”一节，把19至21章放在约书亚去世后不久，与士师分开；在该系列里，它们排在士1:8-11:3之前。'
 checked_on: '2026-10-02'
 status: verified
+
+zh:
+  title: '600个便雅悯人逃到临门磐石'
+  summary: '只有600个便雅悯人逃到旷野，到了临门磐石，在那里住了四个月。'
+  reason: '《洞悉圣经》“临门”第4条：他们一直留在那里，直到讲和的提议（士21:13）。日期：《洞悉圣经》“士师记”，“本书的次序”：约书亚去世后不久（约公元前1450年）；最后的界限，即一代人的时间：非尼哈仍任大祭司（《洞悉圣经》“非尼哈”）。'
+  checked_on: '2026-11-25'
+  status: pending

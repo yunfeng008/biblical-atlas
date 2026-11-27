@@ -3,6 +3,8 @@ id: heldai-el-netofatita
 name: Heldái
 names:
 - name: Heldái
+  zh:
+    name: 希勒代
 perspicacia: 1200001967#1
 disambiguation: Heldái el netofatita, descendiente de Otniel y jefe del duodécimo turno de David; no el Heldái que volvió
   de Babilonia con plata y oro.
@@ -19,9 +21,15 @@ links:
 - title: 'Perspicacia: «Heldai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Heldai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希玳”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E7%8E%B3/
 - title: 'Perspicacia: «Otniel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Otniel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“俄陀聂”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BF%84%E9%99%80%E8%81%82/
 relations:
 - type: same_as
   person: heleb
@@ -33,6 +41,8 @@ relations:
   reason: 'Perspicacia «Heldai», núm. 1: por ser netofatita, bien puede ser Héleb, el hijo de Baaná el netofatita (1Cr 27:15).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“希勒代”第1条：因为他是尼陀法人，很可能就是希勒，即尼陀法人巴拿的儿子（代上27:15）。
 - type: kin
   person: otniel
   word: ancestor
@@ -45,6 +55,8 @@ relations:
     turno.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:15说他出自俄陀聂；《洞悉圣经》“俄陀聂”说，这个班次的首领出自他儿子哈塔的家族。
 - type: lived_in
   place: netofa
   inferred: false
@@ -54,6 +66,8 @@ relations:
   reason: '1Cr 27:15: Heldái el netofatita.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:15：尼陀法人希勒代。
 - type: tie
   person: david
   word: master
@@ -63,5 +77,15 @@ relations:
   reason: '1Cr 27:15: mandaba la división del duodécimo mes.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上27:15：他统领第十二月的班次。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 尼陀法人希勒代，俄陀聂的后裔，大卫第十二班次的首领；不是带着金银从巴比伦回来的希勒代。
+  name: 希勒代
+  reason: 《洞悉圣经》“希勒代”第1条和“俄陀聂”；代上27:15。
+  summary: 俄陀聂家族的尼陀法人，统领大卫王第十二月的班次。《洞悉圣经》认为他很可能就是三十勇士之一的希勒。
+  checked_on: '2026-11-27'
+  status: pending

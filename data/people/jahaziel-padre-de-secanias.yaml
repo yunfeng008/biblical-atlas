@@ -3,6 +3,8 @@ id: jahaziel-padre-de-secanias
 name: Jahaziel
 names:
 - name: Jahaziel
+  zh:
+    name: 雅哈悉
 perspicacia: 1200002291#5
 disambiguation: El padre de Secanías (Esd 8:5), núm. 5 de Perspicacia; no los otros Jahaziel que numera.
 distinct_from:
@@ -19,5 +21,16 @@ links:
 - title: 'Perspicacia: «Jahaziel»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jahaziel/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅哈悉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E5%93%88%E6%82%89/
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  disambiguation: 示迦尼的父亲（拉8:5），《洞悉圣经》第5条；不是它编号的其他雅哈悉。
+  name: 雅哈悉
+  reason: 《洞悉圣经》“雅哈悉”第5条；拉8:5。
+  summary: 示迦尼的父亲；示迦尼在公元前468年以斯拉的旅途中带领撒土的子孙。
+  checked_on: '2026-11-27'
+  status: pending

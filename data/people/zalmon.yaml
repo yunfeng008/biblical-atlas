@@ -3,6 +3,8 @@ id: zalmon
 name: Zalmón
 names:
 - name: Zalmón
+  zh:
+    name: 撒门
 perspicacia: 1200004656#1
 summary: Ahohíta, uno de los treinta guerreros de David. Perspicacia cree que es el Ilai de 1Cr 11:29.
 reason: Perspicacia «Zalmón», núm. 1; 2Sa 23:28.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Zalmón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Zalm%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“撒们”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%92%92%E4%BB%AC/
 relations:
 - type: kin
   person: ahoah
@@ -24,6 +29,8 @@ relations:
   reason: 2Sa 23:28 lo llama ahohíta; Perspicacia «Ahoah» cuenta a los ahohítas entre sus descendientes.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下23:28称他为亚何人；《洞悉圣经》“亚何”把亚何人列在亚何的后代当中。
 - type: tie
   person: david
   word: master
@@ -33,5 +40,14 @@ relations:
   reason: '2Sa 23:28: uno de los treinta guerreros de David.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒下23:28：大卫的三十勇士之一。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 撒门
+  reason: 《洞悉圣经》“撒门”第1条；撒下23:28。
+  summary: 亚何人，大卫的三十勇士之一。《洞悉圣经》认为他就是代上11:29的以莱。
+  checked_on: '2026-11-27'
+  status: pending

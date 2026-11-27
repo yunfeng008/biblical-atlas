@@ -3,10 +3,18 @@ id: dario-ii
 name: Darío II
 names:
 - name: Darío II
+  zh:
+    name: 大利乌二世
 - name: Darío el persa
   note: Así lo llama Ne 12:22; Perspicacia «Darío», núm. 3, ve probable que sea Darío II.
+  zh:
+    name: 波斯人大利乌
+    note: 尼12:22这样称呼他；《洞悉圣经》“大流士”第3条认为他很可能就是大利乌二世。
 - name: Darío Ocos
   note: Perspicacia «Darío», núm. 3; también lo llama Notos.
+  zh:
+    name: 大利乌·俄库斯
+    note: 《洞悉圣经》“大流士”第3条；也称他为诺图斯。
 perspicacia: 1200001124#3
 summary: Rey de Persia de 423 a 405 a.e.c., llamado también Ocos. Perspicacia ve probable que sea el Darío el persa hasta
   cuyo reinado llegan los registros de sacerdotes y levitas de Ne 12:22.
@@ -18,8 +26,20 @@ links:
 - title: 'Perspicacia: «Darío»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dar%C3%ADo/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“大流士”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%A7%E6%B5%81%E5%A3%AB/
 not_claimed:
 - 'Que el Darío el persa de Ne 12:22 sea con seguridad Darío II: Perspicacia solo lo ve probable.'
 relations: []
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 大利乌二世
+  not_claimed:
+  - 尼12:22的波斯人大利乌肯定就是大利乌二世：《洞悉圣经》只认为很可能。
+  reason: 《洞悉圣经》“大流士”第3条；尼12:22。
+  summary: 波斯王，公元前423—405年在位，也叫俄库斯。《洞悉圣经》认为他很可能就是尼12:22中祭司和利未人记录所到的那位波斯人大利乌。
+  checked_on: '2026-11-27'
+  status: pending

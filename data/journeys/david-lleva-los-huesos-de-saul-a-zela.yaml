@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: últimos sucesos del reinado de David)'
+  zh:
+    text: '公元前1070年到约1040年之间（叙事时间：大卫在位最后的事件）'
 companions: []
 summary: Tras la ejecución de siete descendientes de Saúl, David va por los huesos de Saúl y de Jonatán, que guardaban los
   de Jabés-Galaad, y los entierra en la tumba de Quis, en Zelá de Benjamín.
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: últimos sucesos del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位最后的事件）'
   note: Los líderes de la ciudad los habían sacado de Bet-San.
   reason: '2Sa 21:12, 13: los huesos estaban en manos de los líderes de Jabés-Galaad, y David se los trae de allí. Fecha:
     la del suceso david-entierra-en-zela-los-huesos-de-saul-y-jonatan.'
@@ -51,6 +55,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '城里的领袖把骸骨从伯珊取了出来。'
+    reason: '撒下21:12、13：骸骨在基列雅比领袖的手里，大卫从那里把它们取回来。日期见“大卫把扫罗和约拿单的骸骨葬在洗拉”事件。'
 - order: 2
   place: zela
   reference: 2Sa 21:14
@@ -62,6 +69,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: últimos sucesos del reinado de David)'
+    zh:
+      text: '公元前1070年到约1040年之间（叙事时间：大卫在位最后的事件）'
   note: En Benjamín, en la tumba de Quis, padre de Saúl.
   reason: '2Sa 21:14: los entierran en Zelá; Perspicacia «Zelá, Zelah». Fecha: la del suceso david-entierra-en-zela-los-huesos-de-saul-y-jonatan.'
   sources:
@@ -72,3 +81,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在便雅悯，扫罗的父亲基士的墓里。'
+    reason: '撒下21:14：他们把骸骨葬在洗拉；《洞悉圣经》“洗拉”条和“约拿单”条第2条。日期见“大卫把扫罗和约拿单的骸骨葬在洗拉”事件。'
+zh:
+  name: '大卫把扫罗和约拿单的骸骨带到洗拉'
+  summary: '扫罗的七个后代被处死后，大卫去取扫罗和约拿单的骸骨，基列雅比人一直保存着它们，把它们葬在便雅悯洗拉基士的墓里。'
+  reason: '撒下21:12-14：大卫去取骸骨，从那里带回来。《洞悉圣经》“洗拉”条和“约拿单”条第2条。没有年份：大卫在位的最后几年，约公元前1070–1040年。'
+  checked_on: '2026-11-25'
+  status: pending

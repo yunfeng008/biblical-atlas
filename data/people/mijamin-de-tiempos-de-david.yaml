@@ -3,6 +3,8 @@ id: mijamin-de-tiempos-de-david
 name: Mijamín
 names:
 - name: Mijamín
+  zh:
+    name: 米雅民
 perspicacia: 1200003047#1
 summary: Descendiente de Aarón al que la suerte dio el sexto turno sacerdotal en tiempos de David.
 reason: Perspicacia «Mijamín», núm. 1; 1Cr 24:9.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Mijamín»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mijam%C3%ADn/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米雅敏”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E9%9B%85%E6%95%8F/
 relations:
 - type: kin
   person: aaron
@@ -24,6 +29,8 @@ relations:
   reason: 1Cr 24:1 abre la lista de los descendientes de Aarón repartidos en turnos, y 24:9 da a esta casa el sexto.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:1开始列出亚伦的子孙分班，24:9把第六班给了这个家族。
 - type: holds_office
   office: priest
   inferred: false
@@ -33,6 +40,8 @@ relations:
   reason: '1Cr 24:9: encabeza una de las casas sacerdotales de 24:4-6; Perspicacia «Mijamín» lo trata como sacerdote.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上24:9：他是24:4-6所列祭司家族之一的首领；《洞悉圣经》“米雅民”把他当作祭司。
 disambiguation: El cabeza del sexto turno sacerdotal (1Cr 24:9); no el Mijamín de los hijos de Parós de los días de Esdras.
 checked_on: '2026-10-14'
 status: verified
@@ -40,3 +49,11 @@ distinct_from:
 - mijamin-descendiente-de-paros
 - mijamin-sacerdote-firmante
 - mijamin-sacerdote-de-zorobabel
+
+zh:
+  disambiguation: 第六班祭司的首领（代上24:9）；不是以斯拉时代法勒斯子孙中的米雅民。
+  name: 米雅民
+  reason: 《洞悉圣经》“米雅民”第1条；代上24:9。
+  summary: 亚伦的后代，抽签得了大卫时代第六班祭司。
+  checked_on: '2026-11-27'
+  status: pending

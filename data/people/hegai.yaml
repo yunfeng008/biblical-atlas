@@ -3,8 +3,13 @@ id: hegai
 name: Hegái
 names:
 - name: Hegái
+  zh:
+    name: 希该
 - name: Hegai
   note: Grafía de Perspicacia.
+  zh:
+    name: 希该
+    note: 《洞悉圣经》的拼写。
 perspicacia: '1200001960'
 summary: Eunuco de Asuero y guardián de las mujeres reunidas en Susa. Tomó a Ester bajo su cuidado, le dio tratamientos de
   belleza, comida y siete sirvientas, y ella solo pidió lo que él le aconsejó.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Hegai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hegai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希该”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E8%AF%A5/
 relations:
 - type: tie
   person: jerjes-i
@@ -27,5 +35,14 @@ relations:
   reason: 'Est 2:3, 15: el eunuco del rey Asuero que guardaba a las mujeres.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯2:3、15：亚哈随鲁王的太监，负责看管众女子。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 希该
+  reason: 《洞悉圣经》“希该”；斯2:3、8、9、15。
+  summary: 亚哈随鲁王的太监，看管聚集在书珊的女子。他照顾以斯帖，给她美容用品、食物和七个侍女；以斯帖只求他建议的东西。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,8 +3,13 @@ id: misal
 name: Misal
 names:
 - name: Misal
+  zh:
+    name: 米沙勒
 - name: Masal
   note: Al parecer, otro nombre de la ciudad (1Cr 6:74).
+  zh:
+    name: 玛萨勒
+    note: 看来是这座城的另一个名字（代上6:74）。
 type: city
 lat: 32.872761
 lon: 35.15133
@@ -25,11 +30,27 @@ links:
 - title: 'Perspicacia: «Misal»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Misal/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米沙勒”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E6%B2%99%E5%8B%92/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: 约书亚记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/
 checked_on: '2026-10-12'
 status: verified
+zh:
+  coord_note: OpenBible 在特尔·基珊的点。《洞悉圣经》不知道它在哪里。
+  name: 米沙勒
+  reason: 《洞悉圣经》“米沙勒”；书19:26；代上6:74。OpenBible：只取这个点。
+  summary: 亚设边界上的城，分给革顺人，也叫玛萨勒。可能离迦密不远，但不知道在哪里。
+  checked_on: '2026-11-25'
+  status: pending

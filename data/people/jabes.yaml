@@ -3,6 +3,8 @@ id: jabes
 name: Jabés
 names:
 - name: Jabés
+  zh:
+    name: 雅比
 perspicacia: 1200002269#2
 disambiguation: Padre del rey Salum de Israel; no es la ciudad de Jabés de Galaad, que Perspicacia trata en el mismo artículo.
 summary: Padre de Salum, el hombre que mató al rey Zacarías y reinó un mes en Samaria.
@@ -14,8 +16,22 @@ links:
 - title: 'Perspicacia: «Jabés»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jab%C3%A9s/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“雅比”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%AF%94/
 - title: 2 Reyes 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/15/
   type: bible
+  zh:
+    title: 列王纪下 15（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/15/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  disambiguation: 以色列王沙龙的父亲；不是基列的雅比城，《洞悉圣经》在同一条目里讲到那座城。
+  name: 雅比
+  reason: 《洞悉圣经》“雅比”第2条；王下15:10、13、14。
+  summary: 沙龙的父亲；沙龙杀了撒迦利亚王，在撒玛利亚作王一个月。
+  checked_on: '2026-11-27'
+  status: pending

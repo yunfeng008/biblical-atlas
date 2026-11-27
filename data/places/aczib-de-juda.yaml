@@ -3,8 +3,13 @@ id: aczib-de-juda
 name: Aczib
 names:
 - name: Aczib
+  zh:
+    name: '亚革悉'
 - name: Cozebá
   note: Nombre que le da 1Cr 4:22; Perspicacia «Aczib», núm. 1, y «Cozebá» dicen que por lo general se cree que es Aczib.
+  zh:
+    name: '哥西巴'
+    note: '代上4:22如此称呼；《洞悉圣经》“亚革悉”第1条和“哥西巴”说通常认为就是亚革悉。'
 type: city
 lat: 31.642074
 lon: 34.953019
@@ -27,5 +32,15 @@ links:
 - title: 'Perspicacia: «Aczib»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aczib/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚革悉”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E9%9D%A9%E6%82%89/'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '亚革悉'
+  summary: '犹大示非拉的城，犹大的儿子示拉出生于此。不是亚设沿海的亚革悉。'
+  reason: '《洞悉圣经》“亚革悉”第1条：将其视为创38:5的地点，并不确定地将其与亚杜兰西南偏西5公里的特尔贝达相关联。OpenBible坐标：仅取该点。'
+  coord_note: '暂定认定。OpenBible把创38:5的哥西巴也放在同一点。'
+  checked_on: '2026-11-25'
+  status: pending

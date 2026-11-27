@@ -3,9 +3,14 @@ id: adoraim
 name: Adoraim
 names:
 - name: Adoraim
+  zh:
+    name: '亚多莱音'
 - name: Dura
   modern: true
   note: Pueblo actual con el que Perspicacia identifica la ciudad, unos 8 km al oeste de Hebrón.
+  zh:
+    name: '杜拉'
+    note: '《洞悉圣经》用来认定该城的现今村庄，位于希伯仑以西约8公里。'
 type: city
 lat: 31.50506
 lon: 35.0275
@@ -24,5 +29,15 @@ links:
 - title: 'Perspicacia: «Adoraim»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adoraim/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚多莱音”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A4%9A%E8%8E%B1%E9%9F%B3/'
 checked_on: '2026-10-13'
 status: verified
+zh:
+  name: '亚多莱音'
+  summary: '犹大的一座城，罗波安重建并使之成为堡垒。有人认为它是杜拉，位于希伯仑以西约8公里的山坡村庄。'
+  reason: '《洞悉圣经》“亚多莱音”；代下11:9。OpenBible坐标：仅取该点。'
+  coord_note: '杜拉，《洞悉圣经》用来认定该城的村庄；这是OpenBible唯一的认定。'
+  checked_on: '2026-11-25'
+  status: pending

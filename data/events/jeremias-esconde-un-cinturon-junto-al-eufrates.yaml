@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 647 y 607 a.e.c. (tiempo narrativo: durante la obra de Jeremías en Judá, antes de caer Jerusalén)'
+  zh:
+    text: 公元前647–607年（叙事时间：耶利米在犹大传道期间，耶路撒冷陷落之前）
 places:
 - rio-eufrates
 - jerusalen
@@ -33,13 +35,28 @@ links:
 - title: Jeremías 13 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/13/
   type: bible
+  zh:
+    title: 耶利米书 13（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/13/
 - title: 'Perspicacia: «Jeremías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jerem%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶利米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%88%A9%E7%B1%B3/
 history:
 - date: '2026-10-13'
   change: 'Sale de la serie jeremias (orden 13001): el capítulo no nombra rey ni da año, y el libro va por temas, así que
     nada lo sitúa antes o después de los demás.'
   source: it-jeremias-libro
+  zh:
+    change: 从耶利米系列中去掉（顺序13001）：这一章没有提到王，也没有给出年份，耶利米书又是按主题编排的，所以没有什么能把它放在其他事件之前或之后。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 耶利米把麻布腰带藏在幼发拉底河边，作为预兆
+  summary: 耶利米束上一条麻布腰带，把它藏在幼发拉底河边岩石的裂缝里，过了很久回去取出来：已经腐烂了。耶和华要这样打碎犹大和耶路撒冷的骄傲。
+  reason: 耶13:4-7把地点放在幼发拉底河。《洞悉圣经》“耶利米”第6条把它算在他的预言性表演之中；《上帝通过耶利米对我们说话》第4章第17和18段讲了两次旅程。没有日期：在公元前647–607年之间（研究3）。
+  checked_on: '2026-11-25'
+  status: pending

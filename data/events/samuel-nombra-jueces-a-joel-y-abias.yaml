@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1173 y 1117 a.e.c. (tiempo narrativo: ya anciano Samuel, antes de reinar Saúl)'
+  zh:
+    text: 约公元前1173–公元前1117年之间（叙事时间：撒母耳年老时，扫罗作王之前）
 narrative_order:
   series: 1-samuel
   order: 8001
@@ -38,5 +40,15 @@ links:
 - title: 1 Samuel 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/8/
   type: bible
+  zh:
+    title: 撒母耳记上 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/8/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 撒母耳立儿子约珥和亚比雅作士师
+  summary: 撒母耳年纪老迈，立儿子约珥和亚比雅作士师，在别是巴审断。他们不效法父亲：接受贿赂，谋取不义之财。
+  reason: 《洞悉圣经》“约珥”第5条和“亚比雅”第3条。只有儿子们在别是巴。年代：耶弗他约从1173年起作士师，那时撒母耳还是孩子（“耶弗他”）；扫罗在1117年受膏（研究3）。
+  checked_on: '2026-11-25'
+  status: pending

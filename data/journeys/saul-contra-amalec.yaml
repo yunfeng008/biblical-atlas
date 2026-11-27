@@ -11,6 +11,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: en el reinado de Saúl, antes de la unción de David)'
+  zh:
+    text: '公元前1117年到1078年之间（叙事时间：扫罗在位期间，大卫受膏之前）'
 companions: []
 summary: Saúl cuenta su ejército en Telaim, ataca la ciudad de Amalec y derrota a los amalequitas de Havilá a Sur, pero perdona
   a Agag. Pasa por Carmelo y en Guilgal Samuel le anuncia su rechazo; vuelve a Guibeá.
@@ -46,6 +48,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: en el reinado de Saúl, antes de la unción de David)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位期间，大卫受膏之前）'
   note: Salida. Telaim; cuenta 200.000 soldados y 10.000 de Judá.
   reason: '1Sa 15:4 dice que reúne y cuenta al ejército en Telaim; la ficha telem lleva ese nombre. Suceso ancla: saul-pasa-revista-al-ejercito-en-telaim
     (reinado de Saúl, 1117-1078, estudio 3).'
@@ -56,6 +60,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '出发。提拉因；他数点二十万步兵和一万犹大人。'
+    reason: '撒上15:4说他在提拉因集合并数点军队；档案提拉因就是这个名字。锚定事件：“扫罗在提拉因检阅军队”（扫罗在位期间，1117-1078年，研究3）。'
 - order: 2
   place: amalec
   reference: 1Sa 15:5, 6
@@ -67,6 +74,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: en el reinado de Saúl, antes de la unción de David)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位期间，大卫受膏之前）'
   note: La ciudad de Amalec, sin nombre; avisa antes a los quenitas.
   reason: '1Sa 15:5 dice que llega hasta la ciudad de Amalec y pone una emboscada junto al valle. Suceso ancla: saul-derrota-a-los-amalequitas
     (reinado de Saúl, 1117-1078, estudio 3).'
@@ -77,6 +86,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '亚玛力人的城，没有名字；他先警告基尼人。'
+    reason: '撒上15:5说他到了亚玛力人的城，在山谷旁设下埋伏。锚定事件：“扫罗击败亚玛力人”（扫罗在位期间，1117-1078年，研究3）。'
 - order: 3
   place: havila-cerca-de-sur
   reference: 1Sa 15:7
@@ -88,6 +100,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: en el reinado de Saúl, antes de la unción de David)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位期间，大卫受膏之前）'
   note: Punto de partida de la derrota de los amalequitas.
   reason: '1Sa 15:7: los va derrotando desde Havilá. Suceso ancla: saul-derrota-a-los-amalequitas (reinado de Saúl, 1117-1078,
     estudio 3).'
@@ -97,6 +111,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '击败亚玛力人的起点。'
+    reason: '撒上15:7：他从哈腓拉一路打过去。锚定事件：“扫罗击败亚玛力人”（扫罗在位期间，1117-1078年，研究3）。'
 - order: 4
   place: sur
   reference: 1Sa 15:7
@@ -108,6 +125,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: en el reinado de Saúl, antes de la unción de David)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位期间，大卫受膏之前）'
   note: Junto a Egipto. Captura vivo a Agag.
   reason: '1Sa 15:7, 8 lleva la persecución hasta Sur, cerca de Egipto. Suceso ancla: saul-derrota-a-los-amalequitas (reinado
     de Saúl, 1117-1078, estudio 3).'
@@ -118,6 +137,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '靠近埃及。他活捉了亚甲。'
+    reason: '撒上15:7、8说追赶一直到了靠近埃及的书珥。锚定事件：“扫罗击败亚玛力人”（扫罗在位期间，1117-1078年，研究3）。'
 - order: 5
   place: carmelo-de-juda
   reference: 1Sa 15:12
@@ -129,6 +151,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: en el reinado de Saúl, antes de la unción de David)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位期间，大卫受膏之前）'
   note: Se levanta un monumento en su propio honor.
   reason: '1Sa 15:12: a Samuel le dicen que Saúl ha pasado por Carmelo. Suceso ancla: saul-levanta-un-monumento-en-carmelo
     (reinado de Saúl, 1117-1078, estudio 3).'
@@ -138,6 +162,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他为自己立了一座纪念碑。'
+    reason: '撒上15:12：有人告诉撒母耳，扫罗经过了迦密。锚定事件：“扫罗在迦密立纪念碑”（扫罗在位期间，1117-1078年，研究3）。'
 - order: 6
   place: guilgal
   reference: 1Sa 15:12-33
@@ -149,6 +176,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: en el reinado de Saúl, antes de la unción de David)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位期间，大卫受膏之前）'
   note: Samuel le dice que Jehová ya no lo quiere por rey, y luego mata a Agag.
   reason: '1Sa 15:12, 21, 33 lo sitúan en Guilgal, el del Jordán según Perspicacia «Guilgal». Suceso ancla: jehova-rechaza-a-saul-como-rey
     (reinado de Saúl, 1117-1078, estudio 3).'
@@ -159,6 +188,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '撒母耳告诉他，耶和华不再要他作王，后来杀了亚甲。'
+    reason: '撒上15:12、21、33说他在吉甲，就是《洞悉圣经》“吉甲”条说的约旦河边的吉甲。锚定事件：“耶和华弃绝扫罗，不让他作王”（扫罗在位期间，1117-1078年，研究3）。'
 - order: 7
   place: guibea-de-benjamin
   reference: 1Sa 15:34
@@ -170,6 +202,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre 1117 y 1078 a.e.c. (tiempo narrativo: en el reinado de Saúl, antes de la unción de David)'
+    zh:
+      text: '公元前1117年到1078年之间（叙事时间：扫罗在位期间，大卫受膏之前）'
   note: Llegada. Guibeá de Saúl, su casa.
   reason: '1Sa 15:34 dice que Saúl sube a su casa en Guibeá de Saúl. Suceso ancla: samuel-se-separa-de-saul (reinado de Saúl,
     1117-1078, estudio 3).'
@@ -179,3 +213,12 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '到达。扫罗的基比亚，他的家。'
+    reason: '撒上15:34说扫罗上到扫罗的基比亚自己的家。锚定事件：“撒母耳离开扫罗”（扫罗在位期间，1117-1078年，研究3）。'
+zh:
+  name: '扫罗攻打亚玛力人'
+  summary: '扫罗在提拉因数点军队，攻打亚玛力人的城，从哈腓拉到书珥击败亚玛力人，却饶了亚甲。他经过迦密，在吉甲撒母耳宣布弃绝他；他回到基比亚。'
+  reason: '撒上15章按次序给出各站。jw.org 上没有年份：在扫罗在位期间（1117-1078年，研究3），在撒母耳膏大卫之前。'
+  checked_on: '2026-11-27'
+  status: pending

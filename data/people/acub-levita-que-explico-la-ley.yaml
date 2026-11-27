@@ -3,6 +3,8 @@ id: acub-levita-que-explico-la-ley
 name: Acub
 names:
 - name: Acub
+  zh:
+    name: 亚谷
 perspicacia: 1200000186#3
 disambiguation: El levita Acub de los días de Esdras (Ne 8:7); no el portero, el padre de netineos ni el descendiente de David
   hijo de Elioenái.
@@ -20,6 +22,9 @@ links:
 - title: 'Perspicacia: «Aqub»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aqub/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“阿谷”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%98%BF%E8%B0%B7/
 relations:
 - type: accompanies
   person: esdras
@@ -31,6 +36,8 @@ relations:
     type: anchored
     chronology: tnm
     text: 455 a.e.c.
+    zh:
+      text: 公元前455年
   sources:
   - nehemias-8
   - it-aqub
@@ -38,5 +45,15 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼8:7-9：他在公元前455年七月向百姓解释以斯拉宣读的律法。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 以斯拉时代的利未人亚谷（尼8:7）；不是守门人、不是尼提宁人的父亲，也不是以利约乃的儿子、大卫的后代。
+  name: 亚谷
+  reason: 《洞悉圣经》“亚谷”第3条；尼8:7。
+  summary: 利未人，和另外十二个人一起，在以斯拉宣读律法时向百姓解释律法的意思。《洞悉圣经》把他的名字写作亚谷。
+  checked_on: '2026-11-27'
+  status: pending

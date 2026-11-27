@@ -12,6 +12,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y 1117 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes del primer rey)'
+  zh:
+    text: '约公元前1450年到1117年之间（叙事时间：约书亚死后、第一位王之前）'
 companions: []
 summary: Judá sube primero, con Simeón. Vencen a Adoni-Bézec en Bézec y lo llevan a Jerusalén. Después destruyen Zefat, que
   pasa a llamarse Hormá, y Judá toma Gaza, Asquelón y Ecrón.
@@ -42,6 +44,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: poco después de la muerte de Josué)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚死后不久）'
   note: Vencen a 10.000 cananeos y perizitas. El texto no dice desde dónde subían.
   reason: Jue 1:4-7. Suceso juda-y-simeon-vencen-a-adoni-bezec; Perspicacia «Bézeq», núm. 1, y «Adoni-bézeq».
   sources:
@@ -50,6 +54,9 @@ stops:
   - it-adoni-bezeq
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '他们击败一万迦南人和比利洗人。经文没有说他们从哪里上去。'
+    reason: '士1:4-7。“犹大和西缅击败亚多尼·比色”事件；《洞悉圣经》“比色”条第1条和“亚多尼·比色”条。'
 - order: 2
   place: jerusalen
   reference: Jue 1:7, 8
@@ -61,6 +68,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y c. 1400 a.e.c. (tiempo narrativo: poco después de la muerte de Josué)'
+    zh:
+      text: '约公元前1450年到约1400年之间（叙事时间：约书亚死后不久）'
   note: Adoni-Bézec muere aquí. La toma y el incendio de la ciudad (Jue 1:8) quizá fueron antes, en la conquista.
   reason: 'Jue 1:7: llevan allí a Adoni-Bézec. Suceso juda-y-simeon-vencen-a-adoni-bezec; Perspicacia «Adoni-bézeq».'
   sources:
@@ -70,6 +79,9 @@ stops:
   - it-jebus
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '亚多尼·比色死在这里。攻取和焚烧这座城（士1:8）也许更早，在征服时期。'
+    reason: '士1:7：他们把亚多尼·比色带到那里。“犹大和西缅击败亚多尼·比色”事件；《洞悉圣经》“亚多尼·比色”条。'
 - order: 3
   place: horma
   reference: Jue 1:17
@@ -81,6 +93,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y 1117 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes del primer rey)'
+    zh:
+      text: '约公元前1450年到1117年之间（叙事时间：约书亚死后、第一位王之前）'
   note: 'Zefat, en la parte de Simeón: Judá cumple lo que prometió en Jue 1:3. La destruyen y la llaman Hormá.'
   reason: Jue 1:17. Suceso juda-y-simeon-destruyen-zefat; Perspicacia «Hormá». Empieza en c. 1450 y no en 1467, como su
     suceso, porque sigue a Bézec, tras morir Josué (Jue 1:1, 3).
@@ -90,6 +104,9 @@ stops:
   - it-simeon
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '西缅地界里的洗法：犹大兑现了士1:3的承诺。他们毁灭那城，改名叫何珥玛。'
+    reason: '士1:17。“犹大和西缅毁灭洗法”事件；《洞悉圣经》“何珥玛”条。从约1450年开始，不是像它的事件那样从1467年开始，因为它跟在比色之后，是在约书亚死后（士1:1、3）。'
 - order: 4
   place: gaza
   reference: Jue 1:18
@@ -101,6 +118,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y 1117 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes del primer rey)'
+    zh:
+      text: '约公元前1450年到1117年之间（叙事时间：约书亚死后、第一位王之前）'
   note: Desde aquí el texto solo nombra a Judá.
   reason: Jue 1:18 nombra Gaza la primera de tres ciudades, pero no dice en qué orden las tomó. Suceso
     juda-toma-gaza-asquelon-y-ecron. Empieza en c. 1450 y no en 1467, como su suceso, porque sigue a Bézec, tras morir
@@ -110,6 +129,9 @@ stops:
   - it-gaza
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '从这里起经文只提到犹大。'
+    reason: '士1:18先提到加沙，是三座城中的第一座，但没有说他按什么次序攻取它们。“犹大攻取加沙、亚实基伦和以革伦”事件。从约1450年开始，不是像它的事件那样从1467年开始，因为它跟在比色之后，是在约书亚死后（士1:1、3）。'
 - order: 5
   place: asquelon
   reference: Jue 1:18
@@ -121,6 +143,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y 1117 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes del primer rey)'
+    zh:
+      text: '约公元前1450年到1117年之间（叙事时间：约书亚死后、第一位王之前）'
   note: Puerto filisteo de la costa, al norte de Gaza.
   reason: Jue 1:18 la nombra en segundo lugar; el orden de las tres es el de la lista. Suceso
     juda-toma-gaza-asquelon-y-ecron. Empieza en c. 1450 y no en 1467, como su suceso, porque sigue a Bézec, tras morir
@@ -130,6 +154,9 @@ stops:
   - it-asquelon
   checked_on: '2026-10-02'
   status: pending
+  zh:
+    note: '海岸上非利士人的港口，在加沙以北。'
+    reason: '士1:18第二个提到它；三座城的次序就是经文列出的次序。“犹大攻取加沙、亚实基伦和以革伦”事件。从约1450年开始，不是像它的事件那样从1467年开始，因为它跟在比色之后，是在约书亚死后（士1:1、3）。'
 - order: 6
   place: ecron
   reference: Jue 1:18, 19
@@ -141,6 +168,8 @@ stops:
     type: narrative
     chronology: tnm
     text: 'entre c. 1450 y 1117 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes del primer rey)'
+    zh:
+      text: '约公元前1450年到1117年之间（叙事时间：约书亚死后、第一位王之前）'
   note: Llegada. Toman la montaña, pero no echan a los de la llanura, que tenían carros de hierro.
   reason: Jue 1:18 la nombra en tercer lugar; el orden de las tres es el de la lista. Suceso
     juda-toma-gaza-asquelon-y-ecron. Empieza en c. 1450 y no en 1467, como su suceso, porque sigue a Bézec, tras morir
@@ -149,4 +178,14 @@ stops:
   - jueces-1
   - it-eqron
   checked_on: '2026-10-02'
+  status: pending
+  zh:
+    note: '到达。他们攻取山区，却没有赶出平原的人，因为他们有铁车。'
+    reason: '士1:18第三个提到它；三座城的次序就是经文列出的次序。“犹大攻取加沙、亚实基伦和以革伦”事件。从约1450年开始，不是像它的事件那样从1467年开始，因为它跟在比色之后，是在约书亚死后（士1:1、3）。'
+zh:
+  name: '犹大和西缅攻打迦南人'
+  group: '犹大和西缅支派'
+  summary: '犹大先上去，西缅同去。他们在比色击败亚多尼·比色，把他带到耶路撒冷。之后他们毁灭洗法，改名叫何珥玛，犹大又攻取加沙、亚实基伦和以革伦。'
+  reason: '士师记1章给出次序；《洞悉圣经》“亚多尼·比色”条把比色放在约书亚死后。我们推断希伯仑和底璧（士1:9-15）不在其中，因为那是迦勒的行程，他的事件（书15:13-19）在更早的1467年到1450年之间。'
+  checked_on: '2026-11-27'
   status: pending

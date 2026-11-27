@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: septiembre u octubre de 32 e.c.
+  zh:
+    text: '公元32年9月或10月'
 narrative_order:
   series: a7
   order: 62
@@ -34,5 +36,15 @@ links:
 - title: Juan 7 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/juan/7/
   type: bible
+  zh:
+    title: '约翰福音 7（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E7%BF%B0%E7%A6%8F%E9%9F%B3/7/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '他的弟弟们催他去犹太显露自己'
+  summary: '住棚节快到了，他的同母异父的弟弟们还不信他，催他去犹太显露自己。耶稣回答说，自己的时候还没有到，就留在加利利。'
+  reason: '附录A7-E把约7:2-10定在32年住棚节之前的加利利；《耶稣》第65章给出了月份，点名了四位弟弟。次序62：排在 dejarlo-todo-por-el-reino 之前，那才是出发。'
+  checked_on: '2026-11-25'
+  status: pending

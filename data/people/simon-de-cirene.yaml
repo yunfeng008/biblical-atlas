@@ -3,8 +3,13 @@ id: simon-de-cirene
 name: Simón de Cirene
 names:
 - name: Simón
+  zh:
+    name: '西门'
 - name: Simón de Cirene
   note: Cirene era una ciudad del norte de África.
+  zh:
+    name: '古利奈人西门'
+    note: '古利奈是北非的一座城。'
 disambiguation: El de Cirene; no es Simón Pedro, ni Simón el leproso, ni los demás Simón que numera Perspicacia.
 summary: Hombre de Cirene, padre de Alejandro y Rufo. Volvía del campo cuando los soldados lo obligaron a llevar
   el madero de tormento de Jesús.
@@ -18,13 +23,27 @@ links:
 - title: 'Perspicacia: «Simón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sim%C3%B3n/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“西门”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E9%97%A8/'
 - title: Marcos 15 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/marcos/15/
   type: bible
+  zh:
+    title: '马可福音 15（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%A9%AC%E5%8F%AF%E7%A6%8F%E9%9F%B3/15/'
 search: Simón de Cirene
 perspicacia: 1200004131#7
 checked_on: '2026-10-02'
 status: verified
+zh:
+  name: '古利奈人西门'
+  search: '古利奈人西门'
+  disambiguation: '古利奈人西门；不是西门彼得，不是长大麻风的西门，也不是《洞悉圣经》列举的其他西门。'
+  summary: '古利奈人，亚历山大和鲁弗的父亲。他从田间回来，士兵强迫他背耶稣的苦刑柱。'
+  reason: '《洞悉圣经》“西门”第7部分；可15:21和太27:32、可15:21的注释。'
+  checked_on: '2026-11-25'
+  status: pending
 relations:
 - type: born_in
   place: cirene
@@ -38,6 +57,8 @@ relations:
   reason: Mt 27:32 lo llama hombre de Cirene; Perspicacia «Simón», núm. 7, dice que era natural de allí.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '太27:32称他为古利奈人；《洞悉圣经》“西门”第7条说他是那里的人。'
 distinct_from:
 - simon-hijo-de-jose
 - pedro

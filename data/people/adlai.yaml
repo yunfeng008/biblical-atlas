@@ -3,6 +3,8 @@ id: adlai
 name: Adlái
 names:
 - name: Adlái
+  zh:
+    name: 亚莱
 perspicacia: '1200000103'
 summary: Padre de Safat, el que cuidaba las vacas de David en las llanuras.
 reason: Perspicacia «Adlai»; 1Cr 27:29.
@@ -13,6 +15,16 @@ links:
 - title: 'Perspicacia: «Adlai»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Adlai/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚第来”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E7%AC%AC%E6%9D%A5/
 relations: []
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚莱
+  reason: 《洞悉圣经》“亚莱”；代上27:29。
+  summary: 沙法的父亲，沙法负责看管大卫在平原上的牛群。
+  checked_on: '2026-11-27'
+  status: pending

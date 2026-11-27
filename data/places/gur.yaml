@@ -3,6 +3,8 @@ id: gur
 name: Gur
 names:
 - name: Gur
+  zh:
+    name: '古珥'
 type: city
 lat: null
 lon: null
@@ -23,6 +25,10 @@ candidates:
   reason: El texto la pone cerca de Ibleam (2Re 9:27) y Perspicacia «Gur» dice que su ubicación es incierta.
   note: Centro nuestro en el punto de Ibleam. Radio nuestro.
   coord_source: calculation
+  zh:
+    name: '在以伯莲附近'
+    reason: '经文把它放在以伯莲附近（王下9:27），《洞悉圣经》“古珥”说它的位置不确定。'
+    note: '我们以以伯莲点为中心。我们划的半径。'
 coord_note: 'Sin punto: jw.org no da sitio y la da por incierta; solo se sabe que estaba cerca de Ibleam.'
 summary: Lugar próximo a Ibleam. Subiendo hacia Gur, los hombres de Jehú hirieron en su carro al rey Ocozías de Judá, que
   aún logró huir hasta Meguidó.
@@ -37,9 +43,15 @@ links:
 - title: 'Perspicacia: «Gur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Gur/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“古珥”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8F%A4%E7%8F%A5/'
 - title: 2 Reyes 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-reyes/9/
   type: bible
+  zh:
+    title: '列王纪下 9（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8B/9/'
 checked_on: '2026-10-02'
 status: verified
 history:
@@ -47,3 +59,12 @@ history:
   change: 'Pierde el punto de OpenBible (32.44411, 35.2966): jw.org dice que no se sabe dónde estaba y no nombra ese sitio.
     Queda como candidato lo que sí dice jw.org.'
   source: it-gur
+  zh:
+    change: '去掉 OpenBible 的点（32.44411, 35.2966）：jw.org 说不知道它在哪里，也没有提到那个地点。只保留 jw.org 说的候选地点。'
+zh:
+  name: '古珥'
+  summary: '靠近以伯莲的地方。耶户的人在上古珥的路上，在车上刺伤了犹大王亚哈谢，他好不容易逃到米吉多。'
+  reason: '《洞悉圣经》“古珥”和“亚哈谢”第2条第2段；王下9:27。OpenBible：只有一个点，但因为 jw.org 没有给位置，精确度是不确定的。'
+  coord_note: '没有点：jw.org 没有给位置，说它的位置不确定；只知道它在以伯莲附近。'
+  checked_on: '2026-11-25'
+  status: pending

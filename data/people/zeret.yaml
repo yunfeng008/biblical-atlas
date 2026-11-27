@@ -3,6 +3,8 @@ id: zeret
 name: Zéret
 names:
 - name: Zéret
+  zh:
+    name: 洗列
 perspicacia: '1200004711'
 summary: Judaíta, el primero de los hijos que Helá le dio a Asjur.
 reason: Perspicacia «Zéret»; 1Cr 4:7.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Zéret»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Z%C3%A9ret/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“洗列”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%B4%97%E5%88%97/
 relations:
 - type: kin
   person: asjur
@@ -24,6 +29,8 @@ relations:
   reason: '1Cr 4:7: hijo de Asjur.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:7：亚施户的儿子。
 - type: kin
   person: hela
   word: mother
@@ -34,5 +41,14 @@ relations:
   reason: '1Cr 4:7: uno de los hijos de Helá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上4:7：希拉的儿子之一。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 洗列
+  reason: 《洞悉圣经》“洗列”；代上4:7。
+  summary: 犹大人，希拉给亚施户生的儿子中排第一。
+  checked_on: '2026-11-27'
+  status: pending

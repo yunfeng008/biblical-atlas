@@ -3,8 +3,13 @@ id: elteque
 name: Eltequé
 names:
 - name: Eltequé
+  zh:
+    name: 伊利提基
 - name: Eltequeh
   note: Grafía de la nota de Jos 19:44.
+  zh:
+    name: 伊利提基
+    note: 书19:44注释的拼法。
 type: city
 lat: 31.8925
 lon: 34.767778
@@ -24,11 +29,28 @@ links:
 - title: 'Perspicacia: «Eltequé, Eltequeh»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eltequ%C3%A9-Eltequeh/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“伊利提基”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BC%8A%E5%88%A9%E6%8F%90%E5%9F%BA/
 - title: Josué 19 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/19/
   type: bible
+  zh:
+    title: 约书亚记 19（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/19/
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: 约书亚记 21（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 伊利提基
+  summary: 但给哥辖利未人的一座城。西拿基立说他围攻并夺取了它。不能确定它的位置；有人提议沙拉夫丘，在亚实突东北约18公里。
+  reason: 《洞悉圣经》“伊利提基”；书19:44。OpenBible：只取这个点。
+  coord_note: OpenBible 在沙拉夫丘（沙拉夫丘）的点，有些人提议它。
+  checked_on: '2026-11-25'
+  status: pending

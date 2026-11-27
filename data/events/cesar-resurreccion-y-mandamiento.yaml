@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 11
+  zh:
+    text: '公元33年尼散月11日'
 places:
 - monte-moria
 - jerusalen
@@ -38,3 +40,11 @@ narrative_order:
 search: Preguntas sobre César, la resurrección y el mandamiento más importante
 checked_on: '2026-09-28'
 status: verified
+
+zh:
+  title: '关于凯撒、复活和最大诫命的问题'
+  summary: '法利赛人、希律党人和撒都该人想用关于纳税给凯撒和复活的问题抓住他的把柄。一位文士问他哪一条诫命最大。'
+  reason: '附录A7-G的表格给出了日期和地点。《洞悉圣经》“希律”（第2节）解释了希律党人是谁。'
+  search: '凯撒 复活 最大诫命'
+  checked_on: '2026-11-25'
+  status: pending

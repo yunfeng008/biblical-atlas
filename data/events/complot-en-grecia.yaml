@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: principios de 56 e.c., tras tres meses de invierno
+  zh:
+    text: '公元56年年初，过了三个月的冬天之后'
 narrative_order:
   series: hechos
   order: 2003
@@ -33,8 +35,20 @@ history:
   change: 'Decía que volvió «a pie»: Hch 20:3 solo dice que regresó por Macedonia, y «Testimonio completo» (cap. 21, párr.
     10) habla de ir por tierra.'
   source: bt-21
+  zh:
+    change: '原来写他“步行”返回：徒20:3只说他经马其顿返回，《为上帝的王国作彻底的见证》（第21章，第10段）说他是走陆路。'
 - date: '2026-09-29'
   change: 'Era narrativa, pero el estudio 3 (párr. 26), que ya citaba, da el año: es anclada.'
   source: si-3
+  zh:
+    change: '原来是叙事时间，但研究3（第26段）本来就引用了年份：这是锚定年份的事件。'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '希腊的阴谋使他改道经马其顿返回'
+  summary: '在希腊住了三个月后，他正要乘船前往叙利亚，得知犹太人要谋害他，就决定经陆路、穿过马其顿返回。'
+  reason: '研究3（第26段）把在哥林多过的三个月冬天放在56年逾越节之前。'
+  search: '阴谋 希腊 保罗 马其顿'
+  checked_on: '2026-11-25'
+  status: pending

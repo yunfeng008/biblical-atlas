@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: entre 1 a.e.c. y 1 e.c.
+  zh:
+    text: '公元前1年到公元1年之间'
 narrative_order:
   series: jose-esposo-de-maria
   order: 3
@@ -42,6 +44,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 1 a.e.c. y 1 e.c.
+    zh:
+      text: '公元前1年到公元1年之间'
   note: null
   reason: 'Mt 2:19, 20: el ángel se aparece a José, que sigue en Egipto, cuando ya ha muerto Herodes. Fecha del suceso regreso-a-nazaret.'
   sources:
@@ -49,6 +53,8 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '太2:19、20：希律死了以后，天使向还在埃及的约瑟显现。日期见“回拿撒勒”事件。'
 - order: 2
   place: israel
   reference: Mt 2:21
@@ -60,6 +66,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 1 a.e.c. y 1 e.c.
+    zh:
+      text: '公元前1年到公元1年之间'
   note: El texto dice «la tierra de Israel», sin ciudad. El lugar no tiene punto en el mapa.
   reason: Mt 2:21 dice que regresa a la tierra de Israel. Fecha del suceso regreso-a-nazaret.
   sources:
@@ -67,6 +75,9 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '经文说“以色列地”，没有写城市。那个地点在地图上没有点。'
+    reason: '太2:21说他回以色列地去。日期见“回拿撒勒”事件。'
 - order: 3
   place: galilea
   reference: Mt 2:22
@@ -78,6 +89,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 1 a.e.c. y 1 e.c.
+    zh:
+      text: '公元前1年到公元1年之间'
   note: Evita Judea, donde gobierna Arquelao, hijo de Herodes.
   reason: 'Mt 2:22: por miedo a Arquelao y avisado en un sueño, se retira al territorio de Galilea. Fecha del suceso regreso-a-nazaret.'
   sources:
@@ -85,6 +98,9 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他避开犹太，因为亚基老，希律的儿子，在那里作王。'
+    reason: '太2:22：他怕亚基老，又在梦中得到指示，退到加利利境内。日期见“回拿撒勒”事件。'
 - order: 4
   place: nazaret
   reference: Mt 2:23; Lu 2:39
@@ -96,6 +112,8 @@ stops:
     type: anchored
     chronology: tnm
     text: entre 1 a.e.c. y 1 e.c.
+    zh:
+      text: '公元前1年到公元1年之间'
   note: null
   reason: Mt 2:23 y Lu 2:39 lo dejan viviendo en Nazaret. Fecha del suceso regreso-a-nazaret.
   sources:
@@ -104,3 +122,11 @@ stops:
   - tnm-a7-a
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '太2:23和路2:39让他住在拿撒勒。日期见“回拿撒勒”事件。'
+zh:
+  name: '从埃及到拿撒勒'
+  summary: '希律死了，另一个梦吩咐约瑟回以色列地。因为亚基老在犹太作王，他避开那里，到了加利利，一家人在拿撒勒定居。'
+  reason: '太2:19-23按顺序给出各段，路2:39确认到达拿撒勒。日期见“回拿撒勒”事件。太2:15的注释把希律之死定在大概公元前1年。'
+  checked_on: '2026-11-25'
+  status: pending

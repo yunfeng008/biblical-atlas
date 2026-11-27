@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元33年尼散月14日'
 places:
 - getsemani
 - valle-de-cedron
@@ -55,8 +57,20 @@ history:
   change: 'El resumen añade dos hechos que solo cuenta Lucas: el ángel que lo fortalece (Lu 22:43) y la curación del esclavo
     herido (Lu 22:51).'
   source: lucas-22
+  zh:
+    change: '概述加上了只有路加才记载的两件事：天使加添他力量（路22:43）和医治受伤的仆人（路22:51）。'
 - date: '2026-09-29'
   change: La razón cita ahora de dónde salen el ángel y la curación que el resumen añade.
   source: lucas-22
+  zh:
+    change: '原因现在注明概述里加上的天使和医治出自哪里。'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '在客西马尼园极其伤痛；出卖与逮捕'
+  summary: '耶稣过了汲沦溪，在客西马尼园极其伤痛地祷告，有天使加添他力量。犹大带着武装的人来，亲吻耶稣；彼得打伤了马勒古，耶稣医治了他。耶稣任由他们逮捕，使徒都逃走了。'
+  reason: '附录A7-H的表格给出了日期和地点。约18:1提到汲沦溪；太26:36的学习注释说确切地点不详；附录B12-B。天使和医治：路22:43、51。'
+  search: '客西马尼 逮捕'
+  checked_on: '2026-11-25'
+  status: pending

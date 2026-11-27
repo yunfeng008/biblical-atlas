@@ -3,6 +3,8 @@ id: negueb
 name: Négueb
 names:
 - name: Négueb
+  zh:
+    name: 南地
 type: region
 lat: 31.244722
 lon: 34.840833
@@ -36,11 +38,27 @@ links:
 - title: 'Perspicacia: «Négueb»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%A9gueb/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“南地”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%8D%97%E5%9C%B0/
 - title: Génesis 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/20/
   type: bible
+  zh:
+    title: 创世记 20（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/20/
 - title: Génesis 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/24/
   type: bible
+  zh:
+    title: 创世记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/24/
 checked_on: '2026-10-13'
 status: verified
+zh:
+  coord_note: OpenBible 的代表点，落在别是巴，在这个地区的北部。
+  name: 南地
+  reason: 《洞悉圣经》“南地”“地形”和“历史”各部分；创12:9；13:1、3。OpenBible 的坐标：我们只取这个点。
+  summary: 犹大山区以南的半干旱地区，从别是巴一带到加低斯。亚伯兰下埃及和带着羊群回伯特利时，都穿过这里。
+  checked_on: '2026-11-25'
+  status: pending

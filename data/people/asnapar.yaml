@@ -3,6 +3,8 @@ id: asnapar
 name: Asnapar
 names:
 - name: Asnapar
+  zh:
+    name: 亚斯那巴
 perspicacia: '1200000404'
 summary: Rey asirio que, según la carta de Rehúm, desterró a gentes de Erec, Babilonia y Susa y las asentó en las ciudades
   de Samaria. Perspicacia lo identifica muy probablemente con Asurbanipal.
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Asnapar»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Asnapar/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚斯那巴”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%96%AF%E9%82%A3%E5%B7%B4/
 relations:
 - type: same_as
   person: asurbanipal
@@ -27,5 +32,14 @@ relations:
   reason: 'Perspicacia «Asnapar» lo ve muy probable: el arameo cambia la l final por r, y solo Asurbanipal pudo llevarse a
     los de Susa. Pendiente hasta que una publicación lo afirme.'
   checked_on: '2026-10-13'
+  zh:
+    reason: 《洞悉圣经》“亚斯那巴”认为很可能：亚兰语把末尾的 l 换成 r，只有亚述巴尼拔能掳走书珊的人。等有出版物肯定了再说。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 亚斯那巴
+  reason: 《洞悉圣经》“亚斯那巴”第1、3段和“书珊”；拉4:9、10。
+  summary: 亚述王，据利宏的信，他把以力、巴比伦和书珊的人掳走，安置在撒玛利亚的城里。《洞悉圣经》认为他很可能就是亚述巴尼拔。
+  checked_on: '2026-11-27'
+  status: pending

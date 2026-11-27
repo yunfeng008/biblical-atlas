@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: de finales de 29 e.c. a 30 e.c.
+  zh:
+    text: '公元29年底到30年'
 narrative_order:
   series: jesus
   order: 2
@@ -40,6 +42,8 @@ stops:
     type: narrative
     chronology: tnm
     text: entre el otoño de 29 y la Pascua de 30 e.c. (tiempo narrativo)
+    zh:
+      text: '公元29年秋天到30年逾越节之间（叙事时间）'
   note: null
   reason: 'Jn 2:12 lo deja en Capernaúm, y Jn 2:13 lo hace subir a la Pascua. El texto no dice cuándo sale: tiempo narrativo
     entre los sucesos boda-en-cana y primera-limpieza-del-templo.'
@@ -48,6 +52,8 @@ stops:
   - tnm-a7-b
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: '约2:12让他留在迦百农，约2:13让他上去过逾越节。经文没有说他什么时候出发：叙事时间在“迦拿婚宴”和“第一次洁净圣殿”两个事件之间。'
 - order: 2
   place: jerusalen
   reference: Jn 2:13–3:21
@@ -59,6 +65,8 @@ stops:
     type: anchored
     chronology: tnm
     text: Pascua de 30 e.c.
+    zh:
+      text: '公元30年逾越节'
     detail:
       month: nisan
   note: Limpia el templo y recibe de noche a Nicodemo.
@@ -70,6 +78,9 @@ stops:
   - tnm-a7-b
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他洁净圣殿，夜里接待尼哥底母。'
+    reason: '约2:13让他临近逾越节上耶路撒冷；学习注释确认那是30年的逾越节。日期见“第一次洁净圣殿”和“与尼哥底母谈话”事件。'
 - order: 3
   place: judea
   reference: Jn 3:22-36
@@ -81,6 +92,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 30 e.c., tras la Pascua
+    zh:
+      text: '公元30年，逾越节之后'
   note: La zona rural de Judea. Según Jn 4:2, bautizaban sus discípulos.
   reason: 'Jn 3:22: después de esto va con sus discípulos al campo de Judea. Fecha del suceso ultimo-testimonio-de-juan.'
   sources:
@@ -89,3 +102,12 @@ stops:
   - jy-cap-18
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '犹太的乡村地区。约4:2说施浸的是他的门徒。'
+    reason: '约3:22：此后他带着门徒去犹太的乡下。日期见“约翰最后的见证”事件。'
+zh:
+  name: '去过30年逾越节，再到犹太乡村'
+  summary: '他从迦百农上去耶路撒冷过30年的逾越节，把商人赶出圣殿，夜里和尼哥底母谈话。后来他在犹太的乡下住了一段时间，他的门徒在那里施浸。'
+  reason: '约2:12、13和3:22给出次序。日期见“第一次洁净圣殿”“与尼哥底母谈话”和“约翰最后的见证”事件（表A7-B）。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 762 y 758 a.e.c. (tiempo narrativo: tras la tablilla y antes del fin de Pécah)'
+  zh:
+    text: '公元前762–758年之间（叙事时间：在写了牌子之后、比加结束之前）'
 narrative_order:
   series: isaias
   order: 8003
@@ -35,8 +37,21 @@ links:
 - title: Isaías 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Isa%C3%ADas/8/
   type: bible
+  zh:
+    title: '以赛亚书 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%B5%9B%E4%BA%9A%E4%B9%A6/8/'
 - title: 'Perspicacia: «Maher-salal-has-baz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Maher-salal-has-baz/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“玛黑珥沙拉勒哈施巴斯”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E9%BB%91%E7%8F%A5%E6%B2%99%E6%8B%89%E5%8B%92%E5%93%88%E6%96%BD%E5%B7%B4%E6%96%AF/'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '玛黑珥沙拉勒哈施巴斯出生，以赛亚的儿子'
+  summary: '先知的妻子、女先知生了一个儿子。耶和华吩咐给他起名叫玛黑珥沙拉勒哈施巴斯：孩子还不会叫“爸爸”“妈妈”，亚述就会掳掠大马士革和撒玛利亚。'
+  reason: '《洞悉圣经》“玛黑珥沙拉勒哈施巴斯”：提革拉比列色三世在比加作王期间掳掠了以色列，比加约在公元前758年结束（附录A6-B），牌子是在围攻期间写的（《以赛亚的预言》第一册第9章第23段）。经文没有说他出生在哪里。'
+  checked_on: '2026-11-25'
+  status: pending

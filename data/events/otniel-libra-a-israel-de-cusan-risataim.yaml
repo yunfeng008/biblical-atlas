@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre c. 1450 y c. 1173 a.e.c. (tiempo narrativo: tras la muerte de Josué y antes de que Jefté empiece a juzgar)'
+  zh:
+    text: 约公元前1450–约公元前1173年之间（叙事时间：约书亚死后，耶弗他开始作士师之前）
 narrative_order:
   series: jueces
   order: 3007
@@ -34,5 +36,15 @@ links:
 - title: Jueces 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/3/
   type: bible
+  zh:
+    title: 士师记 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/3/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 俄陀聂救以色列脱离古珊利萨田
+  summary: 以色列人敬拜巴力，耶和华让古珊利萨田辖制他们八年。他们呼求时，耶和华的灵临到俄陀聂，他打败仇敌，作士师治理百姓。之后有四十年太平。
+  reason: 《洞悉圣经》“俄陀聂”第3段和“士师记”：从士3:7起，记载是按顺序的。经文没有说战场在哪里。起止：约书亚去世，约公元前1450年（研究3），和耶弗他，约公元前1173年（《洞悉圣经》“耶弗他”）。
+  checked_on: '2026-11-25'
+  status: pending

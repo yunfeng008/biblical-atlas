@@ -3,6 +3,8 @@ id: imer-padre-de-pasjur
 name: Imer
 names:
 - name: Imer
+  zh:
+    name: 音麦
 perspicacia: 1200002153#3
 disambiguation: Padre del sacerdote Pasjur de tiempos de Jeremías; Perspicacia registra a otros Imer y ve posible que sea
   el cabeza de la decimosexta división sacerdotal.
@@ -16,9 +18,20 @@ links:
 - title: 'Perspicacia: «Imer»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Imer/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“音麦”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9F%B3%E9%BA%A6/
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - imer-de-tiempos-de-david
 - imer-padre-de-mesilemit
 - imer-padre-de-sadoc
+
+zh:
+  disambiguation: 耶利米时代祭司巴施户的父亲；《洞悉圣经》还记载其他音麦，并认为他有可能是第十六祭司班次的首领。
+  name: 音麦
+  reason: 《洞悉圣经》“音麦”第3条；耶20:1。
+  summary: 祭司巴施户的父亲；巴施户把耶利米关进枷里。如果“音麦的儿子”指的是一位后裔，《洞悉圣经》认为他有可能是大卫时代一个祭司班次的首领音麦。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,7 +3,11 @@ id: ciro
 name: Ciro
 names:
 - name: Ciro
+  zh:
+    name: 居鲁士
 - name: Ciro el Grande
+  zh:
+    name: 居鲁士大帝
 disambiguation: Ciro II el Grande, fundador del Imperio persa; no su abuelo Ciro I.
 date:
   from: -538
@@ -13,6 +17,8 @@ date:
   type: anchored
   chronology: tnm
   text: 539-530 a.e.c.
+  zh:
+    text: 公元前539-530年
 summary: Rey persa que unió a medos y persas, tomó Babilonia en 539 a.e.c. y permitió volver a los judíos. Isaías lo había
   nombrado más de siglo y medio antes.
 reason: Perspicacia «Ciro», apartados «Conquista de Babilonia», «El decreto de Ciro…» y «Muerte e importancia profética»;
@@ -38,9 +44,15 @@ links:
 - title: 'Perspicacia: «Ciro»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ciro/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“居鲁士”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B1%85%E9%B2%81%E5%A3%AB/
 - title: Esdras 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/esdras/1/
   type: bible
+  zh:
+    title: 以斯拉记 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E6%8B%89%E8%AE%B0/1/
 not_claimed:
 - 'Que Ciro se hiciera adorador de Jehová: Perspicacia dice que reconoció los hechos, no que se convirtiera.'
 relations:
@@ -56,6 +68,8 @@ relations:
     llamado desde Persia, donde levantó Pasargada, su capital preferida.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 赛46:11：耶和华从东方、从远方召来一只鸷鸟。《洞悉圣经》“居鲁士”认定那就是居鲁士，他是从波斯被召来的，在那里建立了他最喜爱的都城帕萨尔加德。
 - type: born_in
   place: persia
   inferred: true
@@ -66,6 +80,18 @@ relations:
     de un pueblo extranjero.
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 但6:28称他为波斯人居鲁士；《洞悉圣经》“大流士”第1条补充说他的父亲是波斯人冈比西斯一世。这是外国民族的称呼。
 perspicacia: '1200001102'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 居鲁士二世大帝，波斯帝国的建立者；不是他的祖父居鲁士一世。
+  name: 居鲁士
+  not_claimed:
+  - 居鲁士成了耶和华的崇拜者：《洞悉圣经》说他承认了事实，不是说他归信了。
+  reason: 《洞悉圣经》“居鲁士”中“攻取巴比伦”、“居鲁士的谕令……”和“死亡与预言意义”各节；赛45:1和拉1:1—4。据信他死于公元前530年出征途中。
+  summary: 波斯王，统一了米底亚人和波斯人，公元前539年攻取巴比伦，准许犹大人归回。以赛亚在一个半世纪以前就提到了他的名字。
+  checked_on: '2026-11-27'
+  status: pending

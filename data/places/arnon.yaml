@@ -3,13 +3,24 @@ id: arnon
 name: Arnón
 names:
 - name: Arnón
+  zh:
+    name: '亚嫩'
 - name: Valle torrencial de Arnón
   note: Así lo titula Perspicacia. Hoy se llama Wadi Mujib.
+  zh:
+    name: '亚嫩河谷'
+    note: '《洞悉圣经》如此命名。今称穆吉布干河。'
 - name: Valles de Arnón
   note: Así los nombra la cita de Nú 21:14; la nota al pie da «wadis».
+  zh:
+    name: '亚嫩的众谷'
+    note: '民21:14引文如此称呼；脚注给出“干河”。'
 - name: Wadi Mujib (Nahal Arnon)
   modern: true
   note: Nombre actual del torrente y de su desfiladero, según Perspicacia «Arnón, Valle torrencial de».
+  zh:
+    name: '穆吉布干河（亚嫩溪）'
+    note: '据《洞悉圣经》“亚嫩、亚嫩谷”，溪流及其峡谷的现今名称。'
 type: valley
 lat: 31.465833
 lon: 35.573333
@@ -38,11 +49,27 @@ links:
 - title: 'Perspicacia: «Arnón, Valle torrencial de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Arn%C3%B3n-Valle-torrencial-de/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚嫩、亚嫩谷”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%AB%A9%E6%BA%AA%E8%B0%B7/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 - title: Números 22 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/22/
   type: bible
+  zh:
+    title: '民数记 22（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/22/'
 checked_on: '2026-10-15'
 status: verified
+zh:
+  name: '亚嫩'
+  summary: '深谷，切断死海以东的高原并流入死海。以色列到达时，它是南面摩押与北面亚摩利人之间的边界。巴勒在岸边迎接巴兰。'
+  reason: '《洞悉圣经》“亚嫩、亚嫩谷”第1、3段，及“巴勒”；民21:13、24、26；22:36。OpenBible：仅取该点。'
+  coord_note: 'OpenBible的点于穆吉布干河，靠近入死海处。峡谷横贯整个高原。'
+  checked_on: '2026-11-25'
+  status: pending

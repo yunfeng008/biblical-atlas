@@ -3,6 +3,8 @@ id: parmasta
 name: Parmastá
 names:
 - name: Parmastá
+  zh:
+    name: 帕玛斯他
 perspicacia: '1200003384'
 summary: Hijo de Hamán, uno de los diez que los judíos mataron en el castillo de Susa el 13 de adar. Al día siguiente, a petición
   de Ester, su cuerpo fue colgado en un madero.
@@ -14,9 +16,15 @@ links:
 - title: 'Perspicacia: «Parmastá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Parmast%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“帕玛斯他”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%95%E7%8E%9B%E6%96%AF%E4%BB%96/
 - title: Ester 9 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ester/9/
   type: bible
+  zh:
+    title: 以斯帖记 9（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E6%96%AF%E5%B8%96%E8%AE%B0/9/
 relations:
 - type: kin
   person: haman
@@ -28,6 +36,8 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯9:9、10：他被列在哈曼（哈米大他之子）的十个儿子当中。
 - type: died_in
   place: susa
   sources:
@@ -36,5 +46,14 @@ relations:
   inferred: false
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 斯9:6-12：犹大人在书珊城堡里杀了他，当天王就把这事告诉了以斯帖。
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 帕玛斯他
+  reason: 《洞悉圣经》“帕玛斯他”：哈曼的儿子之一。斯9:9、10、12-14。
+  summary: 哈曼的儿子之一，是犹大人在亚达月十三日在书珊城堡杀死的十个人之一。第二天，应以斯帖的请求，他的尸首被挂在木架上。
+  checked_on: '2026-11-27'
+  status: pending

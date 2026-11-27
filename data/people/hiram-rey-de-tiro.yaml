@@ -3,6 +3,8 @@ id: hiram-rey-de-tiro
 name: Hiram
 names:
 - name: Hiram
+  zh:
+    name: 希兰
 perspicacia: 1200002035#1
 disambiguation: Hiram rey de Tiro (núm. 1 de Perspicacia); no el artesano del mismo nombre que trabajó en el templo de Salomón.
 summary: Rey de Tiro en el siglo XI a.e.c. Tras la toma de Sion mandó a David cedro y artesanos para su casa; después ayudó
@@ -22,6 +24,9 @@ links:
 - title: 'Perspicacia: «Hiram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hiram/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“希兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B8%8C%E5%85%B0/
 relations:
 - type: lived_in
   place: tiro
@@ -36,6 +41,8 @@ relations:
   reason: 2Sa 5:11 lo llama rey de Tiro.
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 撒下5:11称他为推罗王希兰。
 - type: holds_office
   place: tiro
   office: king
@@ -50,6 +57,8 @@ relations:
   reason: '2Sa 5:11: el rey Hiram de Tiro.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 撒下5:11：推罗王希兰。
 - type: tie
   person: david
   word: friend
@@ -63,6 +72,8 @@ relations:
   reason: '2Sa 5:11: envía a David mensajeros, cedro y artesanos; 1Re 5:1 dice que siempre fue amigo de David.'
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 撒下5:11：他派使者、香柏木和工匠给大卫；王上5:1说他一直是大卫的朋友。
 - type: tie
   person: salomon
   word: ally
@@ -79,7 +90,17 @@ relations:
   inferred: false
   checked_on: '2026-10-13'
   status: verified
+  zh:
+    reason: 王上5:12：希兰和所罗门立约，两人之间有和平；《洞悉圣经》称之为两国之间的友好盟约。
 checked_on: '2026-10-13'
 status: verified
 distinct_from:
 - hiram-artesano
+
+zh:
+  disambiguation: 推罗王希兰（《洞悉圣经》第1条）；不是在所罗门圣殿做工的同名工匠。
+  name: 希兰
+  reason: 《洞悉圣经》“希兰”第1条；撒下5:11；王上5:1-12。
+  summary: 公元前11世纪的推罗王。攻取锡安后，他派香柏木和工匠给大卫盖王宫；后来又帮助所罗门，提供圣殿的材料。
+  checked_on: '2026-11-27'
+  status: pending

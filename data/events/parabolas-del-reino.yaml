@@ -9,6 +9,8 @@ date:
   type: anchored
   chronology: tnm
   text: 31 o 32 e.c.
+  zh:
+    text: '公元31或32年'
 narrative_order:
   series: a7
   order: 42
@@ -39,9 +41,20 @@ history:
   change: El resumen ponía todas las comparaciones en la barca; Mt 13:36-52 cuenta que la explicación y las tres últimas fueron
     ya en la casa.
   source: mateo-13
+  zh:
+    change: '概述原来把所有比喻都放在船上；太13:36-52说，讲解和最后三个比喻已经是在家里了。'
 - date: '2026-09-29'
   change: El resumen no nombraba la comparación de la semilla que crece sola, que solo cuenta Marcos (nota de Mr 4:26), ni
     la explicación a solas de Mr 4:10.
   source: marcos-4
+  zh:
+    change: '概述原来没有提到只有马可才记载的种子自行生长的比喻（可4:26的学习注释），也没有提到可4:10私下的讲解。'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '从船上讲王国的比喻'
+  summary: '在迦百农附近，耶稣从船上向众人讲王国的比喻：撒种的人、种子自行生长、芥菜种、杂草和酵母。他私下向门徒讲解，又在家里讲了宝贝、珍珠和网。'
+  reason: '附录A7-D第1行：31或32年，迦百农一带。《耶稣》一书（第43章）说他从迦百农的一所房子出来，往湖边去。'
+  checked_on: '2026-11-25'
+  status: pending

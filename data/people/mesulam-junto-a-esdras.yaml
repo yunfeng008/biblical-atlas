@@ -3,6 +3,8 @@ id: mesulam-junto-a-esdras
 name: Mesulam
 names:
 - name: Mesulam
+  zh:
+    name: 米书兰
 perspicacia: 1200003014#18
 disambiguation: El Mesulam que acompañó a Esdras en la lectura de la Ley (Ne 8:4); no los demás Mesulam, más de veinte, que
   registra Perspicacia.
@@ -35,5 +37,16 @@ links:
 - title: 'Perspicacia: «Mesulam»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Mesulam/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“米书兰”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%B1%B3%E4%B9%A6%E5%85%B0/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 陪同以斯拉宣读律法的米书兰（尼8:4）；不是《洞悉圣经》记载的二十多位其他米书兰。
+  name: 米书兰
+  reason: 《洞悉圣经》“米书兰”第18条；尼8:4。
+  summary: 在公元前455年七月宣读律法时站在以斯拉左边的人之一。《洞悉圣经》认为他很可能是祭司。
+  checked_on: '2026-11-27'
+  status: pending

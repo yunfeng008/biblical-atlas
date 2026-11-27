@@ -3,6 +3,8 @@ id: monte-sefer
 name: Monte Séfer
 names:
 - name: Monte Séfer
+  zh:
+    name: 设斐山
 type: mountain
 lat: null
 lon: null
@@ -25,6 +27,10 @@ candidates:
   coord_source: calculation
   note: 'Centro: punto medio de las tres flechas con que el mapa B3 señala ese tramo, calculado ajustando la imagen a dieciséis
     lugares con punto de OpenBible. Radio nuestro.'
+  zh:
+    name: 在利撒到加低斯的路上，按地图 B3
+    note: 中心：地图 B3 用三个箭头标出这一段的中点，用 OpenBible 有点的十六个地点校准图像算出。半径是我们定的。
+    reason: 地图 B3 用疑问标记把九个营地归在一起，从基希拉他到摩西罗，在利撒到加低斯的路上。
 summary: Monte donde acampó Israel, entre Quehelatá y Haradá; Perspicacia lo sitúa en la península del Sinaí. No se sabe cuál
   es.
 reason: Perspicacia «Séfer, Monte»; Nú 33:23, 24.
@@ -36,8 +42,20 @@ links:
 - title: 'Perspicacia: «Séfer, Monte»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/S%C3%A9fer-Monte/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“设斐山”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%AE%BE%E6%96%90%E5%B1%B1/
 - title: Números 33 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/33/
   type: bible
+  zh:
+    title: 民数记 33（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/33/
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: 设斐山
+  reason: 《洞悉圣经》“设斐山”；民33:23、24。
+  summary: 以色列扎营的山，在基希拉他和哈拉大之间；《洞悉圣经》把它放在西奈半岛。不知道是哪一座。
+  checked_on: '2026-11-25'
+  status: pending

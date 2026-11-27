@@ -3,6 +3,8 @@ id: magog
 name: Magog
 names:
 - name: Magog
+  zh:
+    name: 玛各
 perspicacia: '1200002836'
 disambiguation: El hijo de Jafet; no la «tierra de Magog» de Ezequiel ni el Gog y Magog de Revelación.
 summary: Hijo de Jafet y nieto de Noé, cabeza de una de las familias de las que salieron las naciones tras el Diluvio. Ezequiel
@@ -16,9 +18,15 @@ links:
 - title: 'Perspicacia: «Magog»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Magog/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛歌革”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%AD%8C%E9%9D%A9/
 - title: Génesis 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/10/
   type: bible
+  zh:
+    title: 创世记 10（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/10/
 relations:
 - type: kin
   person: jafet
@@ -30,5 +38,15 @@ relations:
   reason: 'Gé 10:2: segundo de los hijos de Jafet.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 创10:2：雅弗的第二个儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 雅弗的儿子；不是以西结所说的“玛各之地”，也不是启示录中的歌革和玛各。
+  name: 玛各
+  reason: 《洞悉圣经》“玛各”第1、2条；创10:2、5。
+  summary: 雅弗的儿子，挪亚的孙子，是洪水之后各国所出的家族之一的首领。以西结后来用他的名字指北方的地。
+  checked_on: '2026-11-27'
+  status: pending

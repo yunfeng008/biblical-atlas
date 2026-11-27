@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y 998 a.e.c. (tiempo narrativo: después de que David venciera a Zobá, y enemigo de Salomón toda su vida)'
+  zh:
+    text: 公元前1070–998年之间（叙事时间：大卫打败琐巴之后，所罗门一生之敌）
 narrative_order:
   series: 1-reyes
   order: 11023
@@ -38,8 +40,21 @@ links:
 - title: 1 Reyes 11 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/11/
   type: bible
+  zh:
+    title: 列王纪上 11（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/11/
 - title: 'Perspicacia: «Rezón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Rez%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“利逊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E9%80%8A/
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: 利逊在大马士革作王
+  summary: 利逊离开他的主人琐巴王哈大底谢。大卫打败琐巴之后，他聚集一伙强盗，定居大马士革，统治亚兰，作以色列的敌人。
+  reason: 王上11:23-25；《洞悉圣经》“利逊”和“琐巴”。《洞悉圣经》没有说他何时开始作王：大卫与琐巴交战之后（公元前1070年至约公元前1040年之间），所罗门去世（998年）之前。
+  checked_on: '2026-11-25'
+  status: pending

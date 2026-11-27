@@ -3,6 +3,8 @@ id: tahat-hijo-de-eleada
 name: Táhat
 names:
 - name: Táhat
+  zh:
+    name: 他哈
 perspicacia: 1200004303#2
 disambiguation: Táhat hijo de Eleadá; no Táhat hijo de Bered, su antepasado, el levita ni el campamento del desierto.
 distinct_from:
@@ -17,6 +19,9 @@ links:
 - title: 'Perspicacia: «Táhat»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/T%C3%A1hat/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“他哈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%96%E5%93%88/
 relations:
 - type: kin
   person: eleada
@@ -27,5 +32,15 @@ relations:
   reason: '1Cr 7:20: este Táhat era hijo de Eleadá.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上7:20：这个他哈是以利大的儿子。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  disambiguation: 以利大的儿子他哈，不是比列的儿子他哈（他的先祖），也不是利未人他哈或旷野的营地他哈。
+  name: 他哈
+  reason: 《洞悉圣经》“他哈”第2条；代上7:20。
+  summary: 以法莲人，以利大的儿子，和同一系的另一个他哈是亲属。
+  checked_on: '2026-11-27'
+  status: pending

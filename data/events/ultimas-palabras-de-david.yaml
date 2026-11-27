@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1070 y c. 1040 a.e.c. (tiempo narrativo: lo último que dijo David como rey)'
+  zh:
+    text: 公元前1070–约公元前1040年之间（叙事时间：大卫作王时最后的话）
 narrative_order:
   series: 2-samuel
   order: 23001
@@ -33,5 +35,15 @@ links:
 - title: 2 Samuel 23 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-samuel/23/
   type: bible
+  zh:
+    title: 撒母耳记下 23（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8B/23/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: 大卫的遗言
+  summary: 耶西的儿子大卫留下最后受感示的话：以公义和敬畏上帝的心治理人的，就像日出的晨光；上帝与他的家立了永远的约。
+  reason: 撒下23:1-7。经文没有说他在哪里说这些话，所以不定位任何人。年代：大卫作全以色列的王时（1070年），撒母耳记下结束之前（约1040年），研究3。
+  checked_on: '2026-11-25'
+  status: pending

@@ -3,6 +3,8 @@ id: malki-sua
 name: Malki-Súa
 names:
 - name: Malki-Súa
+  zh:
+    name: 玛基舒亚
 perspicacia: '1200002868'
 summary: Hijo del rey Saúl. Murió en Guilboa el mismo día que su padre y sus hermanos Jonatán y Abinadab, peleando con los
   filisteos.
@@ -18,12 +20,21 @@ links:
 - title: 'Perspicacia: «Malki-súa»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Malki-s%C3%BAa/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛基书雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E5%9F%BA%E4%B9%A6%E9%9B%85/
 - title: 1 Samuel 14 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/14/
   type: bible
+  zh:
+    title: 撒母耳记上 14（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/14/
 - title: 1 Samuel 31 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/31/
   type: bible
+  zh:
+    title: 撒母耳记上 31（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/31/
 relations:
 - type: kin
   person: saul
@@ -39,6 +50,8 @@ relations:
   reason: 1Sa 14:49 lo cuenta entre los hijos de Saúl.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上14:49把他列在扫罗的儿子中。
 - type: died_in
   place: monte-guilboa
   inferred: false
@@ -51,5 +64,14 @@ relations:
     2).'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 撒上31:1、2、8：非利士人在基利波山的战役中杀了他，那场战役在公元前1078年（《洞悉圣经》“约拿单”第2条）。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 玛基舒亚
+  reason: 《洞悉圣经》“玛基舒亚”；撒上14:49。
+  summary: 扫罗王的儿子。他和父亲、兄弟约拿单、亚比拿达同一天死在基利波山，与非利士人作战时阵亡。
+  checked_on: '2026-11-27'
+  status: pending

@@ -3,6 +3,8 @@ id: sofonias-profeta
 name: Sofonías
 names:
 - name: Sofonías
+  zh:
+    name: 西番雅
 disambiguation: 'El profeta, hijo de Cusí. Perspicacia registra otros tres: un levita de la línea de Qohat, el sacerdote hijo
   de Maaseya en días de Sedequías y el padre de Josías o Hen.'
 date:
@@ -13,6 +15,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 659 y 648 a.e.c. (tiempo narrativo: al principio del reinado de Josías, antes de sus reformas)'
+  zh:
+    text: 公元前659–648年间（叙事时间：约西亚统治初期，在他推行改革之前）
 summary: Profeta de Judá, hijo de Cusí; su nombre significa «Jehová ha ocultado». Profetizó al principio del reinado de Josías,
   antes de 648 a.e.c. Al parecer era tataranieto del rey Ezequías.
 reason: Perspicacia «Sofonías», núm. 2, y «Sofonías, Libro de»; «Toda Escritura», libro 36, párr. 1 y 3; Sof 1:1 y su nota.
@@ -31,28 +35,45 @@ links:
 - title: 'Perspicacia: «Sofonías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sofon%C3%ADas/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西番雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%95%AA%E9%9B%85/
 - title: Sofonías 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Sofon%C3%ADas/1/
   type: bible
+  zh:
+    title: 西番雅书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%A5%BF%E7%95%AA%E9%9B%85%E4%B9%A6/1/
 - title: 'Perspicacia: «Sofonías, Libro de»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Sofon%C3%ADas-Libro-de/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“西番雅书”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%A5%BF%E7%95%AA%E9%9B%85%E4%B9%A6/
 perspicacia: 1200004696#2
 history:
 - date: '2026-09-29'
   change: El resumen añade su padre, el sentido de su nombre (nota al pie de Sof 1:1) y que el libro es anterior a 648 a.e.c.
   source: sofonias-1
+  zh:
+    change: 摘要补充了他的父亲、他名字的含义（番1:1脚注）和这卷书早于公元前648年写成。
 - date: '2026-09-29'
   change: Solo nombraba al sacerdote; Perspicacia «Sofonías» registra cuatro hombres con este nombre, y se nombran los otros
     tres.
   source: it-sofonias
+  zh:
+    change: 起初只提到祭司西番雅；《洞悉圣经》“西番雅”记载了四个同名的人，这里列出另外三个。
 - date: '2026-09-29'
   change: La razón cita también «Sofonías, Libro de», «Toda Escritura» y el estudio 3, de donde salen el resumen y la fecha.
   source: it-sofonias-libro
+  zh:
+    change: 缘由也引用了“西番雅书”、《全部圣经》和研究3，摘要和日期都出自这些资料。
 - date: '2026-09-29'
   change: 'La fecha pasa de anclada a narrativa: nadie da ese rango; queda entre dos años anclados, 659 (Josías, A6-B) y 648
     (estudio 3), como el evento del libro.'
   source: sofonias-1
+  zh:
+    change: 日期从锚定改为叙事：没有资料直接给出这个范围；它落在两个锚定年份之间，659年（约西亚，A6-B）和648年（研究3），和这卷书的事件一致。
 checked_on: '2026-10-12'
 status: verified
 relations:
@@ -66,6 +87,8 @@ relations:
   reason: Sof 1:1 lo presenta como hijo de Cusí.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 番1:1介绍他是古示的儿子。
 - type: lived_in
   place: juda
   inferred: true
@@ -78,7 +101,17 @@ relations:
     conoce Jerusalén.
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》称他为犹大的先知，《全部圣经》第36卷第3段推断他住在那里，因为他非常熟悉耶路撒冷。
 distinct_from:
 - sofonias-hijo-de-maaseya
 - sofonias-padre-de-josias
 - sofonias-hijo-de-tahat
+
+zh:
+  disambiguation: 先知西番雅，古示的儿子。《洞悉圣经》还记载了另外三个：哥辖一系的利未人、西底家时代祭司玛西雅的儿子西番雅，以及约西亚的父亲西番雅（或亨）。
+  name: 西番雅
+  reason: 《洞悉圣经》“西番雅”第2条和“西番雅书”；《全部圣经》第36卷第1和第3段；番1:1及脚注。约西亚从659年开始统治（A6-B）；书卷表和研究3把这卷书的结束时间定在648年之前。
+  summary: 犹大先知，古示的儿子；他的名字意思是“耶和华已隐藏”。他在约西亚统治初期、公元前648年之前说预言。他似乎是希西家王的玄孙。
+  checked_on: '2026-11-27'
+  status: pending

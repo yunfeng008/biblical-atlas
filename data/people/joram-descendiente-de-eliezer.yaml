@@ -3,6 +3,8 @@ id: joram-descendiente-de-eliezer
 name: Joram
 names:
 - name: Joram
+  zh:
+    name: 约兰
 perspicacia: 1200002510#2
 disambiguation: El levita de la línea de Eliezer (1Cr 26:25); no Joram hijo de Toi, ni los reyes Jehoram de Judá e Israel
   (Perspicacia «Joram»).
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Joram»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Joram/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“约澜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%BA%A6%E6%BE%9C/
 relations:
 - type: kin
   person: jesaya-descendiente-de-eliezer
@@ -26,9 +31,19 @@ relations:
   reason: 1Cr 26:25 lo da como hijo de Jesayá; Perspicacia «Joram», núm. 2, lo llama descendiente de Eliezer.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上26:25说他是耶筛亚的儿子；《洞悉圣经》“约兰”第2条称他为以利以谢的后代。
 checked_on: '2026-10-12'
 status: verified
 distinct_from:
 - jehoram-de-israel
 - jehoram-de-juda
 - joram-hijo-de-toi
+
+zh:
+  name: 约兰
+  disambiguation: 利未人，属以利以谢一系（代上26:25）；不是陀以的儿子约兰，也不是犹大和以色列的约兰王（《洞悉圣经》“约兰”）。
+  summary: 利未人，属摩西的儿子以利以谢一系。看来他生活在大卫王时代。
+  reason: 《洞悉圣经》“约兰”第2条；代上26:25。
+  checked_on: '2026-11-27'
+  status: pending

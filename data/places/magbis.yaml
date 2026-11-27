@@ -3,6 +3,8 @@ id: magbis
 name: Magbís
 names:
 - name: Magbís
+  zh:
+    name: 玛比
 type: city
 lat: 31.63816
 lon: 34.95317
@@ -22,5 +24,15 @@ links:
 - title: 'Perspicacia: «Magbís»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Magb%C3%ADs/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“玛比”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%8E%9B%E6%AF%94/
 checked_on: '2026-10-13'
 status: verified
+zh:
+  coord_note: 基尔贝特·马赫比耶，OpenBible 的第一个定点，《洞悉圣经》收录为暂定的提议。《洞悉圣经》不知道玛比是一个地方还是一个人。
+  name: 玛比
+  reason: 《洞悉圣经》“玛比”；拉2:30。OpenBible：只取这个点。
+  summary: 回来的被掳者中，玛比子孙156人的名字。《洞悉圣经》不确定它是一个地方还是一个人；有人把它放在亚杜兰西南约5公里。
+  checked_on: '2026-11-25'
+  status: pending

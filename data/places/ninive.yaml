@@ -3,9 +3,14 @@ id: ninive
 name: Nínive
 names:
 - name: Nínive
+  zh:
+    name: 尼尼微
 - name: Quyunjiq y Nebi Yunus
   modern: true
   note: Los dos montículos que, según Perspicacia, marcan el sitio de Nínive, en la orilla este del Tigris, frente a Mosul.
+  zh:
+    name: 库云吉克和尼比·尤努斯
+    note: 按《洞悉圣经》，这两座土丘标明尼尼微的地点，在底格里斯河东岸，面对摩苏尔。
 type: city
 lat: 36.3594
 lon: 43.1528
@@ -36,17 +41,38 @@ links:
 - title: 'Perspicacia: «Nínive»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/N%C3%ADnive/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“尼尼微”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B0%BC%E5%BE%AE/
 - title: Jonás 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jon%C3%A1s/3/
   type: bible
+  zh:
+    title: 约拿书 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E6%8B%BF%E4%B9%A6/3/
 - title: Nahúm 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nah%C3%BAm/1/
   type: bible
+  zh:
+    title: 那鸿书 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%82%A3%E9%B8%BF%E4%B9%A6/1/
 - title: Nahúm 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nah%C3%BAm/2/
   type: bible
+  zh:
+    title: 那鸿书 2（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%82%A3%E9%B8%BF%E4%B9%A6/2/
 - title: Nahúm 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nah%C3%BAm/3/
   type: bible
+  zh:
+    title: 那鸿书 3（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E9%82%A3%E9%B8%BF%E4%B9%A6/3/
 checked_on: '2026-09-30'
 status: verified
+zh:
+  name: 尼尼微
+  reason: 《洞悉圣经》“尼尼微”第1、2、6和第9段：它的废墟就是库云吉克和尼比·尤努斯两座土丘，面对摩苏尔。OpenBible：只取这个点。
+  summary: 宁录建立的城，后来成了亚述的首都。约拿传道后，它悔改了，但那鸿和西番雅预言了它的毁灭，毁灭在公元前632年来到。
+  checked_on: '2026-11-25'
+  status: pending

@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: tras el reparto de la tierra en Siló y antes de la muerte de Josué)'
+  zh:
+    text: '公元前1467年至约公元前1450年之间（叙事时间：在示罗分完地之后、约书亚去世之前）'
 narrative_order:
   series: josue
   order: 21001
@@ -94,11 +96,27 @@ links:
 - title: Josué 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Josu%C3%A9/21/
   type: bible
+  zh:
+    title: '约书亚记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E7%BA%A6%E4%B9%A6%E4%BA%9A%E8%AE%B0/21/'
 - title: 'Perspicacia: «Ciudades levitas»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ciudades-levitas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“利未人的城”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%88%A9%E6%9C%AA%E4%BA%BA%E7%9A%84%E5%9F%8E/'
 - title: 'Perspicacia: «Ciudades de los sacerdotes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ciudades-de-los-sacerdotes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“祭司城”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A5%AD%E5%8F%B8%E5%9F%8E/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '利未人抽签得到48座城'
+  summary: '在示罗，利未人的首领向以利亚撒和约书亚求耶和华藉摩西应许给他们的城。抽签分得48座城和它们的牧场；13座给祭司，就是亚伦的子孙。'
+  reason: '书21:2把它放在示罗，会幕是在公元前1467年全面征服之后搬到那里的（研究3）；约书亚大约死于1450年。代上6:54-81给出了平行的名单。'
+  checked_on: '2026-11-25'
+  status: pending

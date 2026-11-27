@@ -3,6 +3,8 @@ id: jahaz
 name: Jáhaz
 names:
 - name: Jáhaz
+  zh:
+    name: '雅杂'
 type: city
 lat: null
 lon: null
@@ -27,6 +29,10 @@ candidates:
   coord_source: openbible:ad9b1cd
   coord_url: https://www.openbible.info/geo/ancient/ad9b1cd/jahaz
   note: Centro en el punto de OpenBible; el radio de 20 km es nuestro, para no fijar un sitio dudoso.
+  zh:
+    name: '凯尔贝特·米代因'
+    reason: '《洞悉圣经》说不知道它的位置。OpenBible 把它放在凯尔贝特·米代因，《洞悉圣经》认为那里更像是玛他拿。'
+    note: '中心在 OpenBible 的点；20公里半径是我们划的，为的是不把一个存疑的地点定死。'
 summary: Ciudad al este del Jordán, al parecer al norte del Arnón, donde Sehón salió a pelear contra Israel y fue vencido.
   Pasó a Rubén y después a los levitas de Merarí. Más tarde volvió a Moab.
 reason: Perspicacia «Jáhaz» y «Amorreo»; Nú 21:23, 24.
@@ -46,12 +52,26 @@ links:
 - title: 'Perspicacia: «Jáhaz»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/J%C3%A1haz/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“雅杂”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E9%9B%85%E6%9D%82/'
 - title: Números 21 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/21/
   type: bible
+  zh:
+    title: '民数记 21（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/21/'
 history:
 - date: '2026-09-30'
   change: 'Añade que volvió a dominio moabita: Mesá dice haberla tomado e Isaías la nombra contra Moab (Perspicacia «Jáhaz»).'
   source: isaias-15
+  zh:
+    change: '加上它后来又回到摩押人手里：米沙说他夺取了它，以赛亚也提到它来攻击摩押（《洞悉圣经》“雅杂”）。'
 checked_on: '2026-10-12'
 status: verified
+zh:
+  name: '雅杂'
+  summary: '约旦河东的一座城，看来在亚嫩河北面，西宏出来迎战以色列，在那里被打败。它归了吕便，后来归了米拉利的利未人。再后来又回到了摩押手里。'
+  reason: '《洞悉圣经》“雅杂”和“亚摩利人”；民21:23、24。'
+  checked_on: '2026-11-25'
+  status: pending

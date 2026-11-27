@@ -3,6 +3,8 @@ id: elcana-padre-de-asa
 name: Elcaná
 names:
 - name: Elcaná
+  zh:
+    name: 以利加拿
 perspicacia: 1200001326#5
 summary: Levita, padre de Asá y antepasado de Berekías, que vivió en Jerusalén después del destierro.
 reason: Perspicacia «Elqaná», núm. 5; 1Cr 9:16.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Elqaná»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Elqan%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以利加拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E5%88%A9%E5%8A%A0%E6%8B%BF/
 relations: []
 checked_on: '2026-10-13'
 status: verified
@@ -26,3 +31,11 @@ distinct_from:
 - elcana-portero
 - elcana-funcionario-de-acaz
 disambiguation: 'Elcaná núm. 5 de Perspicacia: levita, antepasado de Berekías. No el hijo de Coré ni el padre de Samuel.'
+
+zh:
+  disambiguation: 《洞悉圣经》“以利加拿”第5条：利未人，比利家的先祖。不是可拉的儿子，也不是撒母耳的父亲。
+  name: 以利加拿
+  reason: 《洞悉圣经》“以利加拿”第5条；代上9:16。
+  summary: 利未人，亚撒的父亲，比利家的先祖；比利家在流亡后住在耶路撒冷。
+  checked_on: '2026-11-27'
+  status: pending

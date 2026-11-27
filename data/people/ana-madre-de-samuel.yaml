@@ -3,6 +3,8 @@ id: ana-madre-de-samuel
 name: Ana
 names:
 - name: Ana
+  zh:
+    name: 亚拿
 perspicacia: 1200001861#1
 disambiguation: Ana, esposa de Elcaná y madre de Samuel; no Ana la profetisa, hija de Fanuel, ni Aná hijo de Zibeón.
 distinct_from:
@@ -19,9 +21,15 @@ links:
 - title: 'Perspicacia: «Ana»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ana/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“哈拿”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%93%88%E6%8B%BF/
 - title: 1 Samuel 1 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-samuel/1/
   type: bible
+  zh:
+    title: 撒母耳记上 1（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%92%92%E6%AF%8D%E8%80%B3%E8%AE%B0%E4%B8%8A/1/
 relations:
 - type: lived_in
   place: ramataim-zofim
@@ -32,5 +40,15 @@ relations:
   reason: '1Sa 1:19: volvió con su familia a su casa de Ramá. Perspicacia «Ana», núm. 1, la sitúa en Ramataim-Zofim.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 撒上1:19：她和家人回到拉玛的家。《洞悉圣经》“亚拿”第1条把她放在拉玛琐非。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 以利加拿的妻子、撒母耳的母亲亚拿；不是法内力的女儿、女先知亚拿，也不是洗扁的儿子亚拿。
+  name: 亚拿
+  reason: 《洞悉圣经》“亚拿”第1条；撒上1:2-28；2:1-11、19-21。
+  summary: 以利加拿的妻子，多年不生育，受毗尼拿羞辱。她在示罗向耶和华求一个儿子，并许愿把儿子献给耶和华。她生了撒母耳，断奶后把他带到会幕，后来又生了五个孩子。
+  checked_on: '2026-11-27'
+  status: pending

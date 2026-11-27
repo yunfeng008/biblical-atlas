@@ -3,6 +3,8 @@ id: jehohanan-padre-de-azarias
 name: Jehohanán
 names:
 - name: Jehohanán
+  zh:
+    name: 耶何哈南
 perspicacia: 1200002374#4
 disambiguation: Efraimita, padre del Azarías de 2Cr 28:12; no el jefe del ejército de Jehosafat, ni el padre de Ismael, ni
   los demás Jehohanán.
@@ -24,8 +26,22 @@ links:
 - title: 'Perspicacia: «Jehohanán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jehohan%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶何哈南”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%BD%95%E5%93%88%E5%8D%97/
 - title: 2 Crónicas 28 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/2-Cr%C3%B3nicas/28/
   type: bible
+  zh:
+    title: 历代志下 28（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%8E%86%E4%BB%A3%E5%BF%97%E4%B8%8B/28/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 耶何哈南
+  disambiguation: 以法莲人，代下28:12亚撒利雅的父亲；不是约沙法的军长，也不是以实玛利的父亲，也不是其他耶何哈南。
+  summary: 以法莲人；他的儿子亚撒利雅在约公元前760年，即亚哈斯和比加在位期间，是支派的首领之一。
+  reason: 《洞悉圣经》“耶何哈南”第4条；代下28:12。
+  checked_on: '2026-11-27'
+  status: pending

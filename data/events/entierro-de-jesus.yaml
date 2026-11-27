@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 14
+  zh:
+    text: '公元33年尼散月14日，日落之前'
 places:
 - golgota
 - jerusalen
@@ -51,3 +53,11 @@ narrative_order:
 search: Ponen su cuerpo en una tumba
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '把他的身体放在坟墓里'
+  summary: '亚利马太的约瑟向彼拉多要了耶稣的身体，和尼哥底母一起用香料裹好，放在附近园子里的一座新坟墓里，那时安息日快开始了。'
+  reason: '附录A7-H的表格给出了日期和地点。约19:41说坟墓在行刑地点旁边的园子里；《洞悉圣经》“约瑟”（第10节）。'
+  search: '安葬耶稣'
+  checked_on: '2026-11-25'
+  status: pending

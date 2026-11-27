@@ -3,6 +3,8 @@ id: aner
 name: Aner
 names:
 - name: Aner
+  zh:
+    name: 亚乃
 perspicacia: '1200000276'
 disambiguation: Aner, aliado de Abrán; no la ciudad de Manasés que se dio a los levitas.
 summary: Hermano de Mamré y de Escol y aliado de Abrán. Fue con él desde Mamré hasta Dan y más allá de Damasco para rescatar
@@ -15,6 +17,9 @@ links:
 - title: 'Perspicacia: «Aner»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Aner/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚奈”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%A5%88/
 relations:
 - type: tie
   person: abrahan
@@ -25,5 +30,15 @@ relations:
   reason: 'Gé 14:13, 24: aliado de Abrán, fue con él a rescatar a Lot.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 创14:13、24：亚伯兰的盟友，他和亚伯兰一起去搭救罗得。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  disambiguation: 亚伯兰的盟友亚乃；不是分给利未人的玛拿西城。
+  name: 亚乃
+  reason: 《洞悉圣经》“亚乃”第1条；创14:13、24。
+  summary: 幔利和以实各的兄弟，亚伯兰的盟友。他和亚伯兰一起从幔利出发，经过但、直到大马士革以外去搭救罗得；亚伯兰要求分给他应得的一份。
+  checked_on: '2026-11-27'
+  status: pending

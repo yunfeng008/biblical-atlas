@@ -3,7 +3,11 @@ id: bacbuc
 name: Bacbuc
 names:
 - name: Bacbuc
+  zh:
+    name: 巴卜
 - name: Baqbuq
+  zh:
+    name: 巴卜
 perspicacia: '1200000540'
 summary: Sus descendientes, siervos del templo o netineos, se cuentan entre los que volvieron de Babilonia en 537 a.e.c.
 reason: Perspicacia «Baqbuq»; Esd 2:51.
@@ -15,5 +19,15 @@ links:
 - title: 'Perspicacia: «Baqbuq»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Baqbuq/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“巴卜”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B7%B4%E5%8D%9C/
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  name: 巴卜
+  reason: 《洞悉圣经》“巴卜”；拉2:51。
+  summary: 他的后代是圣殿的仆人（尼提宁人），算在公元前537年从巴比伦归回的人当中。
+  checked_on: '2026-11-27'
+  status: pending

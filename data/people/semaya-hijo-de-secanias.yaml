@@ -3,6 +3,8 @@ id: semaya-hijo-de-secanias
 name: Semaya
 names:
 - name: Semaya
+  zh:
+    name: 示玛雅
 perspicacia: 1200004000#26
 disambiguation: Semaya de la línea de David (núm. 26 de Perspicacia); no el profeta de los días de Rehoboam ni el simeonita.
 summary: Descendiente de David. Con sus cinco hijos suma los seis que 1Cr 3:22 da a Secanías, como explica Perspicacia.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Semaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Semaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示玛雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%8E%9B%E9%9B%85/
 relations:
 - type: kin
   person: secanias-hijo-de-abdias
@@ -25,6 +30,8 @@ relations:
   reason: '1Cr 3:22: Semaya va entre los hijos de Secanías.'
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上3:22：示玛雅被列在西迦尼的儿子当中。
 distinct_from:
 - semaya-profeta
 - semaya-simeonita
@@ -54,3 +61,11 @@ distinct_from:
 - semaya-sacerdote-de-la-inauguracion
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  disambiguation: 大卫一脉的示玛雅（《洞悉圣经》第26条）；不是罗波安时代的先知，也不是西缅人示玛雅。
+  name: 示玛雅
+  reason: 《洞悉圣经》“示玛雅”；代上3:22。
+  summary: 大卫的后代。他和五个儿子合起来，正好是代上3:22记在西迦尼名下的六个人，如《洞悉圣经》所解释。
+  checked_on: '2026-11-27'
+  status: pending

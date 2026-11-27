@@ -3,6 +3,8 @@ id: hosaya-padre-de-jezanias
 name: Hosaya
 names:
 - name: Hosaya
+  zh:
+    name: 何沙雅
 perspicacia: 1200002088#1
 summary: Padre de Jezanías, también llamado Azarías, el jefe militar que con Johanán pidió a Jeremías que consultara a Jehová
   tras la muerte de Guedalías.
@@ -15,12 +17,26 @@ links:
 - title: 'Perspicacia: «Hosaya»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hosaya/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“何沙雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BD%95%E6%B2%99%E9%9B%85/
 - title: Jeremías 42 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Jerem%C3%ADas/42/
   type: bible
+  zh:
+    title: 耶利米书 42（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E8%80%B6%E5%88%A9%E7%B1%B3%E4%B9%A6/42/
 disambiguation: 'Hosaya núm. 1 de Perspicacia: el padre de Jezanías (Jer 42:1); no el príncipe de Judá que marchó en la inauguración
   del muro.'
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - hosaya-principe-de-juda
+
+zh:
+  disambiguation: 《洞悉圣经》“何沙雅”第1条：耶撒尼亚的父亲（耶42:1）；不是在城墙落成典礼上行进的犹大首领。
+  name: 何沙雅
+  reason: 《洞悉圣经》“何沙雅”第1条和“耶撒尼亚”；耶42:1。
+  summary: 耶撒尼亚（也叫亚撒利雅）的父亲；耶撒尼亚是军长，基大利死后，他和约哈难一起请耶利米求问耶和华。
+  checked_on: '2026-11-27'
+  status: pending

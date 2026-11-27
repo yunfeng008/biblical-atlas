@@ -2,6 +2,8 @@
 id: nehemias-pide-permiso-a-artajerjes
 title: Nehemías pide a Artajerjes permiso para reconstruir Jerusalén
 date:
+  zh:
+    text: '公元前455年尼散月'
   from: -454
   to: -454
   precision: month
@@ -39,11 +41,27 @@ links:
 - title: 'Perspicacia: «Nehemías»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nehem%C3%ADas/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼希米”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%8C%E7%B1%B3/'
 - title: 'Perspicacia: «Artajerjes»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Artajerjes/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚达薛西”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E8%BE%BE%E8%96%9B%E8%A5%BF/'
 - title: Nehemías 2 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Nehem%C3%ADas/2/
   type: bible
+  zh:
+    title: '尼希米记 2（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%B0%BC%E5%B8%8C%E7%B1%B3%E8%AE%B0/2/'
 checked_on: '2026-10-14'
 status: verified
+
+zh:
+  title: '尼希米求亚达薛西准许重建耶路撒冷'
+  summary: '尼散月，尼希米在亚达薛西面前奉酒时面带愁容。他默默祷告，请求王准许他去犹大重建城邑；王定了期限，并赐给他诏书和木料。'
+  reason: '尼2:1给出第二十年的尼散月。《洞悉圣经》「亚达薛西」第2条和研究3（第18、19段）将其定在公元前455年；「书珊」条指出他在那里担任酒政。接续系列中基斯流月的消息。'
+  checked_on: '2026-11-25'
+  status: pending

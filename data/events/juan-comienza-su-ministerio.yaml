@@ -11,6 +11,8 @@ date:
   text: c. abril de 29 e.c.
   detail:
     season: spring
+  zh:
+    text: '约公元29年4月'
 narrative_order:
   series: a7
   order: 10
@@ -58,5 +60,14 @@ history:
 - date: '2026-09-29'
   change: 'Se añade presentes: sin ellos el sitio ponía también a Tiberio en Judea. Solo Juan estaba allí.'
   source: lucas-3
+  zh:
+    change: '加上在场者：没有他们，地点会把提比略也放在犹太。只有约翰在那里。'
 checked_on: '2026-09-30'
 status: verified
+
+zh:
+  title: '施洗约翰开始传道'
+  summary: '在提比略第15年，约翰开始在犹太旷野传讲王国临近了，给悔改的犹太人在约旦河施洗。'
+  reason: '附录A7-A第10行：约公元29年4月，旷野和约旦河。路3:1的学习注释算出提比略第15年，把开始定在29年春天。'
+  checked_on: '2026-11-25'
+  status: pending

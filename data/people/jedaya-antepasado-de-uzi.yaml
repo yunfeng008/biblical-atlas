@@ -3,6 +3,8 @@ id: jedaya-antepasado-de-uzi
 name: Jedayá
 names:
 - name: Jedayá
+  zh:
+    name: 耶大雅
 perspicacia: 1200002356#6
 summary: El primero de los dos sacerdotes llamados Jedayá en la lista del regreso con Zorobabel y Jesúa (537 a.e.c.). En días
   de Joiaquim su casa paterna la representaba Uzí.
@@ -14,6 +16,9 @@ links:
 - title: 'Perspicacia: «Jedayá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Jeday%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶大雅”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E5%A4%A7%E9%9B%85/
 relations:
 - type: holds_office
   office: priest
@@ -23,6 +28,8 @@ relations:
   reason: 'Ne 12:1, 7: va entre los jefes de los sacerdotes que subieron con Zorobabel y Jesúa.'
   checked_on: '2026-10-14'
   status: verified
+  zh:
+    reason: 尼12:1、7：他列在和所罗巴伯、耶书亚一起上来的祭司首领之中。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
@@ -35,3 +42,11 @@ distinct_from:
 - jedaya-sacerdote-repatriado
 disambiguation: 'Jedayá núm. 6 de Perspicacia: el primer Jedayá de Ne 12:6, 7, cuya casa representaba Uzí; no los demás Jedayá
   que registra Perspicacia «Jedayá».'
+
+zh:
+  disambiguation: 《洞悉圣经》“耶大雅”第6条：尼12:6、7第一位耶大雅，他的父家由乌西代表；不是它记载的其他耶大雅。
+  name: 耶大雅
+  reason: 《洞悉圣经》“耶大雅”第6条；尼12:1、6、19。
+  summary: 和所罗巴伯、耶书亚一起回来的名单里第一位名叫耶大雅的祭司（公元前537年）。在约雅金时代，他的父家由乌西代表。
+  checked_on: '2026-11-27'
+  status: pending

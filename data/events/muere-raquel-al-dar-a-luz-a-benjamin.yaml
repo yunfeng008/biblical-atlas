@@ -10,6 +10,8 @@ date:
   chronology: tnm
   text: 'entre 1761 y 1751 a.e.c. (tiempo narrativo: tras la vuelta de Jacob a Canaán; Benjamín tenía de 40 a 50 años al
     morir Jacob)'
+  zh:
+    text: '公元前1761至1751年（叙事时间：雅各回到迦南之后；便雅悯在雅各去世时四五十岁）'
 narrative_order:
   series: genesis
   order: 35016
@@ -39,5 +41,15 @@ links:
 - title: Génesis 35 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/G%C3%A9nesis/35/
   type: bible
+  zh:
+    title: '创世记 35（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%9B%E4%B8%96%E8%AE%B0/35/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '拉结生便雅悯时去世'
+  summary: '在去以法他的路上，拉结生产十分艰难。临死前她给孩子起名叫便·俄尼；雅各给他起名叫便雅悯。他们把她葬在路边，雅各立了一根柱子。'
+  reason: '雅各于公元前1761年回到迦南（研究3）；便雅悯在雅各于公元前1711年去世时四五十岁（《洞悉圣经》“便雅悯”）。事情发生在去以法他的路上，离城还远；地点没有点名。'
+  checked_on: '2026-11-25'
+  status: pending

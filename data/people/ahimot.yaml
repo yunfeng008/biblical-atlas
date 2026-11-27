@@ -3,6 +3,8 @@ id: ahimot
 name: Ahimot
 names:
 - name: Ahimot
+  zh:
+    name: 亚希摩
 perspicacia: '1200000159'
 summary: Levita cohatita, hijo de Elcaná y hermano de Amasái.
 reason: Perspicacia «Ahimot»; 1Cr 6:25.
@@ -13,6 +15,9 @@ links:
 - title: 'Perspicacia: «Ahimot»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Ahimot/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“亚希摩”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E5%B8%8C%E6%91%A9/
 relations:
 - type: kin
   person: elcana-padre-de-amasai
@@ -23,5 +28,14 @@ relations:
   reason: 1Cr 6:25.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上6:25。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 亚希摩
+  reason: 《洞悉圣经》“亚希摩”；代上6:25。
+  summary: 哥辖的利未人，以利加拿的儿子、亚玛赛的兄弟。
+  checked_on: '2026-11-27'
+  status: pending

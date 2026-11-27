@@ -13,6 +13,8 @@ date:
   detail:
     month: ab
     day: 10
+  zh:
+    text: '公元前611年阿布月10日'
 narrative_order:
   series: ezequiel
   order: 20001
@@ -42,5 +44,15 @@ links:
 - title: Ezequiel 20 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/ezequiel/20/
   type: bible
+  zh:
+    title: '以西结书 20（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BB%A5%E8%A5%BF%E7%BB%93%E4%B9%A6/20/'
 checked_on: '2026-10-28'
 status: verified
+
+zh:
+  title: '以西结在长老面前回顾以色列的悖逆'
+  summary: '以色列的长老来见以西结求问耶和华，耶和华不回答他们。先知提醒他们，他们的祖先从在埃及时起就悖逆，宣布审判和回归，又预言火要临到南边的树林。'
+  reason: '结20:1给出第七年第五个月十日；《全部圣经都是受上帝感示而有益的》第26册第19段和2007年《守望台》把它放在公元前611年。地点是推断的：《洞悉圣经》“以西结”把它放在迦巴鲁河边的被掳之人那里。'
+  checked_on: '2026-11-25'
+  status: pending

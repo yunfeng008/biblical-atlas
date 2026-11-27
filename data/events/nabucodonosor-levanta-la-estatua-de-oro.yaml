@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 606 y 582 a.e.c. (tiempo narrativo: después del sueño de la imagen y en vida de Nabucodonosor)'
+  zh:
+    text: '公元前606–582年之间（叙事时间：在异象之梦之后、尼布甲尼撒在世时）'
 narrative_order:
   series: daniel
   order: 3001
@@ -35,12 +37,27 @@ links:
 - title: Daniel 3 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/daniel/3/
   type: bible
+  zh:
+    title: '但以理书 3（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%86%E4%BB%A5%E7%90%86%E4%B9%A6/3/'
 - title: 'Perspicacia: «Nabucodonosor, Nabucodorosor»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nabucodonosor-Nabucodorosor/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“尼布甲尼撒”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%B0%BC%E5%B8%83%E7%94%B2%E5%B0%BC%E6%92%92/'
 history:
 - date: '2026-10-29'
   change: 'Empezaba en 605, el año que Perspicacia da al sueño de la imagen; «Tu palabra es la verdad» (2026) pone la estatua de oro en 606 o algo después, y el rango empieza ahora en 606.'
   source: gwt-daniel
+  zh:
+    change: '原来从605年开始，那是《洞悉圣经》给异象之梦的年份；《你的话就是真理》（2026年）把金像定在606年或稍后，范围现在从606年开始。'
 checked_on: '2026-10-29'
 status: verified
+
+zh:
+  title: '尼布甲尼撒在杜拉立起金像'
+  summary: '尼布甲尼撒在杜拉平原立起一座约27米高的金像，召集各省的高官。音乐一响，所有人都要向金像俯伏，否则就被扔进火窑。'
+  reason: '但3:1-7。《你的话就是真理》（2026年）把金像定在606年或稍后；《洞悉圣经》“尼布甲尼撒”给出他的统治到582年结束，《要留意但以理的预言！》第5章第16段把这个记载放在做梦之后。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -11,6 +11,8 @@ date:
   type: anchored
   chronology: tnm
   text: 607 a.e.c.
+  zh:
+    text: '公元前607年'
 companions: []
 summary: Nebuzaradán, jefe de la guardia, llega a Jerusalén en el quinto mes, quema el templo y la ciudad y destierra al resto
   del pueblo. En Ramá libera a Jeremías y en Riblá entrega a los principales a Nabucodonosor.
@@ -31,6 +33,8 @@ history:
   change: 'La referencia deja Jer 52:28 y 52:30: son el destierro de 617 y el de 602, no el de 607 (Perspicacia «Nabucodonosor»
     y «Nebuzaradán»).'
   source: jeremias-52
+  zh:
+    change: '出处去掉耶52:28和52:30：那是617年和602年的被掳，不是607年那次（《洞悉圣经》“尼布甲尼撒”条和“尼布撒拉旦”条）。'
 checked_on: '2026-10-12'
 status: verified
 stops:
@@ -45,6 +49,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: '公元前607年'
     detail:
       month: ab
       day: 7
@@ -58,6 +64,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他在五月初七到达（王下25:8）；《洞悉圣经》说他按耶52:12、13在初十那天进入圣殿并焚烧它。'
+    reason: '王下25:8-11：他来到耶路撒冷，焚烧全城，把其余的人掳去。《洞悉圣经》“尼布撒拉旦”条解释初七和初十。“耶路撒冷在607年被毁”事件。'
 - order: 2
   place: rama-de-benjamin
   reference: Jer 40:1-5
@@ -69,6 +78,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: '公元前607年'
   note: Suelta a Jeremías, que iba esposado entre los desterrados (jeremias-liberado-en-rama).
   reason: 'Jer 40:1: deja libre a Jeremías en Ramá; Perspicacia «Ramá», núm. 1, dice que allí se juntó a los cautivos. Fecha
     del suceso nabucodonosor-pone-a-guedalias-al-mando.'
@@ -79,6 +90,9 @@ stops:
   - si-3
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他释放耶利米，耶利米当时戴着锁链走在被掳的人当中（耶利米在拉玛获释）。'
+    reason: '耶40:1：他在拉玛释放耶利米；《洞悉圣经》“拉玛”条第1条说被掳者就是在那里集合的。“尼布甲尼撒立基大利掌管”事件的日期。'
 - order: 3
   place: ribla
   reference: 2Re 25:18-21; Jer 52:24-27
@@ -90,6 +104,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: '公元前607年'
   note: Lleva a Seraya, a Sofonías y a otros principales. El texto no dice si pasó antes por Ramá o por Riblá.
   reason: '2Re 25:20: los lleva ante el rey de Babilonia en Riblá, que los mata. Suceso nabucodonosor-ejecuta-en-ribla-a-los-principales-de-jerusalen.'
   sources:
@@ -98,6 +114,9 @@ stops:
   - it-ribla
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他带着西莱雅、西番雅和其他首领。经文没有说他先经过拉玛还是利比拉。'
+    reason: '王下25:20：他把他们带到利比拉的巴比伦王面前，王杀了他们。“尼布甲尼撒在利比拉处死耶路撒冷的首领”事件。'
 - order: 4
   place: babilonia
   reference: 2Re 25:11; 2Cr 36:20; Jer 39:9
@@ -109,6 +128,8 @@ stops:
     type: anchored
     chronology: tnm
     text: 607 a.e.c.
+    zh:
+      text: '公元前607年'
   note: Destino de los desterrados.
   reason: '2Re 25:11 y Jer 39:9: lleva al destierro en Babilonia al resto del pueblo; que él llegara con ellos se deduce (Jer
     40:4). Fecha de 607.'
@@ -118,4 +139,13 @@ stops:
   - jeremias-39
   - jeremias-40
   checked_on: '2026-09-30'
+  status: pending
+  zh:
+    note: '被掳者的目的地。'
+    reason: '王下25:11和耶39:9：他把其余的百姓掳到巴比伦去；他本人是不是到了那里，是从耶40:4推断的。607年的日期。'
+zh:
+  name: '尼布撒拉旦把犹大人带去流亡'
+  summary: '护卫长尼布撒拉旦在五月来到耶路撒冷，焚烧圣殿和全城，把其余的百姓掳去。他在拉玛释放耶利米，在利比拉把首领们交给尼布甲尼撒。'
+  reason: '王下25:8-21和耶39章、40章、52章给出各站。“耶路撒冷在607年被毁”和“尼布甲尼撒在利比拉处死耶路撒冷的首领”事件的日期，公元前607年。'
+  checked_on: '2026-11-27'
   status: pending

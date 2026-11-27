@@ -4,6 +4,9 @@ name: El funcionario etíope
 names:
 - name: eunuco etíope
   note: La Biblia no da su nombre.
+  zh:
+    name: '埃塞俄比亚的太监'
+    note: '圣经没有提到他的名字。'
 disambiguation: 'Sin nombre en la Biblia: el funcionario de la reina Candace (Hch 8:27). No es Ébed-mélec, el etíope
   que rescató a Jeremías.'
 summary: Funcionario de la corte de Candace, reina de los etíopes, encargado de su tesoro. Prosélito judío, volvía
@@ -27,13 +30,30 @@ relations:
   reason: 'Hch 8:27, 28: servía a la reina de los etíopes y volvía a su tierra.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: '徒8:27、28：他服侍埃塞俄比亚女王，正在回自己的国家。'
 links:
 - title: 'Perspicacia: «Eunuco»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Eunuco/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“太监”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E5%A4%AA%E7%9B%91/'
 - title: Hechos 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/hechos/8/
   type: bible
+  zh:
+    title: '使徒行传 8（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E4%BD%BF%E5%BE%92%E8%A1%8C%E4%BC%A0/8/'
 perspicacia: null
 checked_on: '2026-09-29'
 status: verified
+zh:
+  name: '埃塞俄比亚的官员'
+  disambiguation: '圣经没有提到他的名字：甘大基女王的官员（徒8:27）。不是救了耶利米的埃塞俄比亚人以伯米勒。'
+  summary: '甘大基女王（埃塞俄比亚女王）宫廷的官员，负责管理她的财宝。他是犹太教的归信者，在耶路撒冷敬拜后返回，路上读着以赛亚书，腓力向他讲解了那段经文，并给他施洗。'
+  reason: '《洞悉圣经》“埃塞俄比亚”（第5段）和“太监”（第3段）：他是受过割礼的归信者，这里的“太监”指宫廷官员（徒8:26-39）。'
+  not_claimed:
+  - '他是第一个归信的外邦人：《洞悉圣经》认为他是受过割礼的归信者；第一个是哥尼流。'
+  checked_on: '2026-11-25'
+  status: pending

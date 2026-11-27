@@ -3,6 +3,8 @@ id: jeus-hijo-de-eshec
 name: Jeús
 names:
 - name: Jeús
+  zh:
+    name: 耶乌斯
 perspicacia: 1200002457#5
 disambiguation: Jeús hijo de Éshec, de la casa de Saúl; no el hijo de Esaú, el hijo de Bilhán, el levita ni el hijo de Rehoboam.
 distinct_from:
@@ -19,6 +21,9 @@ links:
 - title: 'Perspicacia: «Jeús»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Je%C3%BAs/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“耶乌施”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%80%B6%E4%B9%8C%E6%96%BD/
 relations:
 - type: kin
   person: eshec
@@ -29,5 +34,15 @@ relations:
   reason: 1Cr 8:39 lo cuenta entre los hijos de Éshec.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 代上8:39把他算在以实的儿子当中。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  name: 耶乌斯
+  disambiguation: 以实的儿子耶乌斯，扫罗家的人；不是以扫的儿子、比勒汉的儿子、利未人和罗波安的儿子。
+  summary: 便雅悯人，以实的次子，扫罗王的后代。
+  reason: 《洞悉圣经》“耶乌斯”第5条；代上8:33、39、40。
+  checked_on: '2026-11-27'
+  status: pending

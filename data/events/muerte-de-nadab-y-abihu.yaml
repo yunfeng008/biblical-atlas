@@ -10,6 +10,8 @@ date:
   type: anchored
   chronology: tnm
   text: 8 de abib (nisán) de 1512 a.e.c.
+  zh:
+    text: '公元前1512年亚笔月（尼散月）8日'
   detail:
     month: nisan
     day: 8
@@ -54,11 +56,27 @@ links:
 - title: Levítico 10 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/Lev%C3%ADtico/10/
   type: bible
+  zh:
+    title: '利未记 10（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%A9%E6%9C%AA%E8%AE%B0/10/'
 - title: 'Perspicacia: «Abihú»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Abih%C3%BA/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“亚比户”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BA%9A%E6%AF%94%E6%88%B7/'
 - title: 'Perspicacia: «Nadab»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Nadab/
   type: perspicacia
+  zh:
+    title: '《洞悉圣经》“拿答”'
+    url: 'https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%8B%BF%E7%AD%94/'
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  title: '拿答和亚比户因献未经吩咐的火而死'
+  summary: '拿答和亚比户用耶和华没有吩咐的火献香，耶和华的火出来烧死了他们。米沙利和以利撒反把尸体抬出去；亚伦和其他儿子不守丧。耶和华禁止供职的人喝酒。'
+  reason: '《洞悉圣经》“拿答”第1条和“亚比户”：这事大概发生在第八天结束之前，“祭司”把第八天定在公元前1512年尼散月8日，酒的律法紧接着颁布。“利未记”把利10:1-11归在一起。'
+  checked_on: '2026-11-25'
+  status: pending

@@ -10,28 +10,28 @@ const TIPOS = { emperador: 'Emperador', gobernador: 'Gobernador', potencia: 'Imp
 const solapa = (f, tr) => { const x = f && tramo(f); return !!x && x[1] > tr[0] && x[0] < tr[1]; };
 function fichaPeriodo(id) {
   const p = BE.D.periodos.find((x) => x.id === id);
-  const tipo = TIPOS[p.tipo] || p.tipo;
+  const tipo = BE.t(TIPOS[p.tipo] || p.tipo);
   const tr = BE.tramoPeriodo(p);   // una potencia con un extremo sin fecha llega hasta la vecina
   const amplio = p.tipo === 'era' || p.tipo === 'potencia';
   const secciones = [];
   if (amplio && tr) {
     const gob = BE.D.periodos.filter((x) => (x.tipo === 'rey' || x.tipo === 'emperador') && solapa(x.fecha, tr)).sort((a, b) => tramo(a.fecha)[0] - tramo(b.fecha)[0]);
-    if (gob.length) secciones.push(`<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Gobernantes en orden <b class="cuenta">${gob.length}</b></h3>
+    if (gob.length) secciones.push(`<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Gobernantes en orden')} <b class="cuenta">${gob.length}</b></h3>
       <div class="be-list">${gob.slice(0, 30).map((x) => BE.botonSel(`periodo:${x.id}`, x.nombre, esc(x.fecha.texto || fechaCorta(x.fecha)))).join('')}</div></div></section>`);
     const personas = Object.values(BE.PERS).filter((x) => solapa(x.fecha, tr) || BE.estancias(x.id).some((s) => s.b > tr[0] && s.a < tr[1]))
       .sort((a, b) => (tramo(a.fecha)?.[0] ?? 1e9) - (tramo(b.fecha)?.[0] ?? 1e9));
-    if (personas.length) secciones.push(`<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Personas de este tiempo <b class="cuenta">${personas.length}</b></h3>
+    if (personas.length) secciones.push(`<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Personas de este tiempo')} <b class="cuenta">${personas.length}</b></h3>
       <div class="fila-chips">${personas.slice(0, 40).map((x) => `<button type="button" class="be-chip" data-sel="persona:${esc(x.id)}"><span class="be-chip__dot" style="background:${BE.colorPersona(x.id)}"></span>${esc(x.nombre)}</button>`).join('')}</div></div></section>`);
     const sucesos = (BE.D.eventos || []).map((e) => ({ e, m: BE.momentoEvento(e) })).filter((x) => x.m != null && x.m >= tr[0] && x.m < tr[1]).sort((a, b) => a.m - b.m);
-    if (sucesos.length) secciones.push(`<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Sucesos <b class="cuenta">${sucesos.length}</b></h3>
+    if (sucesos.length) secciones.push(`<section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Sucesos')} <b class="cuenta">${sucesos.length}</b></h3>
       <div class="be-list">${sucesos.slice(0, 12).map(({ e }) => BE.botonSel(`evento:${e.id}`, e.titulo, esc(e.fecha?.texto || ''))).join('')}</div>
-      ${sucesos.length > 12 ? `<p class="be-muted">Y ${sucesos.length - 12} más en la línea de tiempo.</p>` : ''}</div></section>`);
+      ${sucesos.length > 12 ? `<p class="be-muted">${BE.t('Y {n} más en la línea de tiempo.', { n: sucesos.length - 12 })}</p>` : ''}</div></section>`);
   }
   // Para un rey o un gobernador, la sincronía se abre en el imperio que lo contiene.
   const contiene = (x) => { const tx = x.tipo === 'potencia' && tr && BE.tramoPeriodo(x); return !!tx && tx[1] > tr[0] && tx[0] < tr[0] + 0.5; };
   const epoca = amplio ? p : BE.D.periodos.filter(contiene).sort((a, b) => !!BE.tramoPeriodo(a).abierto - !!BE.tramoPeriodo(b).abierto)[0];
   const persona = p.persona && BE.PERS[p.persona];
-  return `${BE.migas('Periodos', tipo, p.nombre)}${BE.cerrarHtml()}
+  return `${BE.migas(BE.t('Periodos'), tipo, p.nombre)}${BE.cerrarHtml()}
     <section class="be-card"><div class="be-card__pad">
       <div class="be-card__eyebrow">${esc(tipo)}</div>
       <h2 class="be-card__title">${esc(p.nombre)}</h2>
@@ -39,11 +39,11 @@ function fichaPeriodo(id) {
       ${p.resumen ? `<p class="be-card__body">${esc(p.resumen)}</p>` : ''}
       <div class="fila-chips">${(p.lugares || []).map((x) => BE.L[x] ? `<button type="button" class="be-chip" data-sel="lugar:${esc(x)}">${esc(BE.L[x].nombre)}</button>` : '').join('')}</div>
       <div class="fila-chips">
-        ${tr ? `<button type="button" class="be-btn be-btn--sm" data-encuadrar="${tr[0]}~${tr[1]}">Ver este tramo en la línea</button>` : ''}
-        ${epoca && BE.sincronia ? `<button type="button" class="be-btn be-btn--sm" data-sinc-abrir="${esc(epoca.id)}">¿Quién había? Sincronía</button>` : ''}
+        ${tr ? `<button type="button" class="be-btn be-btn--sm" data-encuadrar="${tr[0]}~${tr[1]}">${BE.t('Ver este tramo en la línea')}</button>` : ''}
+        ${epoca && BE.sincronia ? `<button type="button" class="be-btn be-btn--sm" data-sinc-abrir="${esc(epoca.id)}">${BE.t('¿Quién había? Sincronía')}</button>` : ''}
       </div>
     </div><div class="be-card__foot">${BE.estadoHtml(p.estado)}</div></section>
-    <section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">Cuándo</h3>${BE.fechasHtml(p, tr ? BE.inicioPeriodo(p) + 0.01 : null)}</div></section>
+    <section class="be-card ficha-sec"><div class="be-card__pad"><h3 class="be-card__eyebrow">${BE.t('Cuándo')}</h3>${BE.fechasHtml(p, tr ? BE.inicioPeriodo(p) + 0.01 : null)}</div></section>
     ${secciones.join('')}
     ${BE.porQueHtml(p, BE.notaHtml(p.nota))}`;
 }
@@ -84,8 +84,8 @@ BE.tipo('periodo', {
       // Quien busca «Babilonia» suele querer también la potencia: va justo debajo del lugar que fue su sede (be-64b.7).
       const sede = p.tipo === 'potencia' && BE.L[p.lugares?.[0]];
       const ps = sede && puntuar([sede.nombre]);
-      if (ps) out.push({ grupo: 'Lugares', sel: { tipo: 'periodo', id: p.id }, titulo: p.nombre, meta: `potencia mundial con sede en ${sede.nombre}`, puntos: ps - 0.5 });
-      else if (pp) out.push({ grupo: 'Periodos', sel: { tipo: 'periodo', id: p.id }, titulo: p.nombre, meta: `${TIPOS[p.tipo] || p.tipo} · ${p.fecha?.texto || ''}`, puntos: pp });
+      if (ps) out.push({ grupo: 'Lugares', sel: { tipo: 'periodo', id: p.id }, titulo: p.nombre, meta: BE.t('potencia mundial con sede en {sede}', { sede: sede.nombre }), puntos: ps - 0.5 });
+      else if (pp) out.push({ grupo: 'Periodos', sel: { tipo: 'periodo', id: p.id }, titulo: p.nombre, meta: `${BE.t(TIPOS[p.tipo] || p.tipo)} · ${p.fecha?.texto || ''}`, puntos: pp });
     }
     return out;
   },

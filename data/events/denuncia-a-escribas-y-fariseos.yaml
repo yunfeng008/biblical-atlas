@@ -12,6 +12,8 @@ date:
   detail:
     month: nisan
     day: 11
+  zh:
+    text: '公元33年尼散月11日'
 places:
 - monte-moria
 - jerusalen
@@ -40,3 +42,11 @@ narrative_order:
 search: Denuncia a los escribas y fariseos
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '谴责文士和法利赛人'
+  summary: '耶稣公开谴责文士和法利赛人虚伪，又为耶路撒冷哀哭，这城杀害先知。'
+  reason: '附录A7-G的表格给出了日期和地点。太23:1-39。'
+  search: '谴责文士 法利赛人'
+  checked_on: '2026-11-25'
+  status: pending

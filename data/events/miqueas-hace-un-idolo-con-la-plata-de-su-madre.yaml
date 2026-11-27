@@ -9,6 +9,8 @@ date:
   type: narrative
   chronology: tnm
   text: 'entre 1467 y c. 1450 a.e.c. (tiempo narrativo: poco antes de que los danitas tomaran Lais, en vida de Josué)'
+  zh:
+    text: '公元前1467年至约公元前1450年之间（叙事时间：但人攻取拉亿之前不久，约书亚还在世时）'
 narrative_order:
   series: josue
   order: 19041
@@ -31,5 +33,15 @@ links:
 - title: Jueces 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/jueces/17/
   type: bible
+  zh:
+    title: '士师记 17（新世界译本）'
+    url: 'https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%A3%AB%E5%B8%88%E8%AE%B0/17/'
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  title: '米迦用母亲的银子做了一个偶像'
+  summary: '米迦承认是他偷了母亲的银子，1100块，又还给她。银匠用其中的200块做了两个像，米迦把像放在他的神堂里，还有以弗得、神像和一个作祭司的儿子。'
+  reason: '士18把它放在攻取拉亿之前不久，《洞悉圣经》“士师记”，“本书的次序”，把攻取拉亿放在约书亚去世之前，约公元前1450年；全面征服在1467年结束（研究3）。列在约书亚系列中，排在但人攻取利善之前。'
+  checked_on: '2026-11-25'
+  status: pending

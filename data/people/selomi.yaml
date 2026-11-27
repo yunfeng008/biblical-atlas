@@ -3,6 +3,8 @@ id: selomi
 name: Selomí
 names:
 - name: Selomí
+  zh:
+    name: 示罗米
 perspicacia: '1200003993'
 summary: Aserita, padre de Ahihud, el jefe de Aser en el reparto de la tierra de Canaán.
 reason: Perspicacia «Selomí»; Nú 34:27.
@@ -13,9 +15,15 @@ links:
 - title: 'Perspicacia: «Selomí»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Selom%C3%AD/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“示罗米”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E7%A4%BA%E7%BD%97%E7%B1%B3/
 - title: Números 34 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/N%C3%BAmeros/34/
   type: bible
+  zh:
+    title: 民数记 34（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E6%B0%91%E6%95%B0%E8%AE%B0/34/
 relations:
 - type: kin
   person: aser-hijo-de-jacob
@@ -27,5 +35,14 @@ relations:
   reason: Perspicacia «Selomí» lo llama aserita; su hijo era el jefe de esa tribu (Nú 34:27).
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“示罗米”称他为亚设人；他儿子是那个支派的首领（民34:27）。
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 示罗米
+  reason: 《洞悉圣经》“示罗米”；民34:27。
+  summary: 亚设人，亚希忽的父亲，亚希忽是分迦南地时亚设的首领。
+  checked_on: '2026-11-27'
+  status: pending

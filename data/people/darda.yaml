@@ -3,8 +3,13 @@ id: darda
 name: Dardá
 names:
 - name: Dardá
+  zh:
+    name: 达大
 - name: Dará
   note: Forma de 1Cr 2:6; Perspicacia trata los dos nombres como el mismo hombre.
+  zh:
+    name: 大拉
+    note: 代上2:6的形式；《洞悉圣经》把这两个名字看作同一个人。
 perspicacia: '1200001122'
 summary: Sabio de Judá, descendiente de Zérah y uno de los hijos de Mahol. Tuvo mucha sabiduría, pero no igualó la de Salomón.
 reason: Perspicacia «Dará, Dardá»; 1Re 4:31; 1Cr 2:6.
@@ -16,6 +21,9 @@ links:
 - title: 'Perspicacia: «Dará, Dardá»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Dar%C3%A1-Dard%C3%A1/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“达拉”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E8%BE%BE%E6%8B%89/
 relations:
 - type: kin
   person: mahol
@@ -27,6 +35,8 @@ relations:
   reason: 1Re 4:31 llama a Hemán, Calcol y Dardá hijos de Mahol.
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    reason: 王上4:31称希幔、迦勒和达大为玛曷的儿子。
 - type: kin
   person: zerah-hijo-de-juda
   word: ancestor
@@ -37,5 +47,14 @@ relations:
   reason: Perspicacia «Dará, Dardá» lo da por el Dará hijo de Zérah de 1Cr 2:6, de la tribu de Judá.
   checked_on: '2026-10-12'
   status: verified
+  zh:
+    reason: 《洞悉圣经》“大拉、达大”认定他就是代上2:6犹大支派谢拉的儿子大拉。
 checked_on: '2026-10-12'
 status: verified
+
+zh:
+  name: 达大
+  reason: 《洞悉圣经》“大拉、达大”；王上4:31；代上2:6。
+  summary: 犹大的智者，谢拉的后代，玛曷的儿子之一。他很有智慧，但比不上所罗门。
+  checked_on: '2026-11-27'
+  status: pending

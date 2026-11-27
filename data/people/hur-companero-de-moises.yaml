@@ -3,6 +3,8 @@ id: hur-companero-de-moises
 name: Hur
 names:
 - name: Hur
+  zh:
+    name: 户珥
 perspicacia: 1200002108#2
 disambiguation: Hur, compañero de Moisés y Aarón; no Hur, rey de Madián. Perspicacia cree probable que sea el Hur abuelo de
   Bezalel.
@@ -17,12 +19,21 @@ links:
 - title: 'Perspicacia: «Hur»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Hur/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“户珥”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%88%B7%E7%8F%A5/
 - title: Éxodo 17 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/17/
   type: bible
+  zh:
+    title: 出埃及记 17（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/17/
 - title: Éxodo 24 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/%C3%89xodo/24/
   type: bible
+  zh:
+    title: 出埃及记 24（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%87%BA%E5%9F%83%E5%8F%8A%E8%AE%B0/24/
 relations:
 - type: accompanies
   person: moises
@@ -35,6 +46,8 @@ relations:
   reason: 'Éx 17:10, 12: subió con Moisés a la cima de la colina y le sostuvo las manos.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出17:10、12：他跟着摩西上了山顶，扶着摩西的手。
 - type: accompanies
   person: aaron
   word: companion
@@ -46,6 +59,8 @@ relations:
   reason: 'Éx 17:10, 12: con Aarón, uno a cada lado, sostuvo las manos de Moisés.'
   checked_on: '2026-09-29'
   status: verified
+  zh:
+    reason: 出17:10、12：他和亚伦一左一右扶着摩西的手。
 - type: same_as
   person: hur-hijo-de-caleb
   inferred: true
@@ -57,9 +72,19 @@ relations:
   checked_on: '2026-09-29'
   certainty: probable
   status: verified
+  zh:
+    reason: 《洞悉圣经》“户珥”第1、2条：摩西的同伴很可能是迦勒的儿子、比撒列的祖父户珥（代上2:19、20），但没有肯定。
 checked_on: '2026-10-14'
 status: verified
 distinct_from:
 - hur-rey-de-madian
 - hur-padre-del-comisario-de-efrain
 - hur-padre-de-refaya
+
+zh:
+  disambiguation: 摩西和亚伦的同伴户珥；不是米甸王户珥。《洞悉圣经》认为他很可能就是比撒列的祖父户珥。
+  name: 户珥
+  reason: 《洞悉圣经》“户珥”第2条；出17:10-12；24:14。
+  summary: 杰出的以色列人。在利非订之战中，他和亚伦扶着摩西的手，直到日落；摩西上西奈山时，他和亚伦一起带领百姓。
+  checked_on: '2026-11-27'
+  status: pending

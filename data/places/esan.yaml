@@ -3,6 +3,8 @@ id: esan
 name: Esán
 names:
 - name: Esán
+  zh:
+    name: 以珊
 type: city
 lat: 31.43329
 lon: 34.977712
@@ -22,5 +24,16 @@ links:
 - title: 'Perspicacia: «Esán»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Es%C3%A1n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“以珊”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E4%BB%A5%E7%8F%8A/
 checked_on: '2026-09-29'
 status: verified
+
+zh:
+  name: 以珊
+  summary: 犹大山区的一座城。不知道它在哪里；因为七十士译本称它为梭玛，有些人想到萨姆阿废墟。
+  reason: 《洞悉圣经》“以珊”；书15:52。OpenBible：只取这个点。
+  coord_note: 萨姆阿洼地废墟，OpenBible 的第二个定点：就是《洞悉圣经》提到的萨姆阿废墟。《洞悉圣经》给出离耶路撒冷的距离，但这个点在希伯仑西南约15公里。
+  checked_on: '2026-11-25'
+  status: pending

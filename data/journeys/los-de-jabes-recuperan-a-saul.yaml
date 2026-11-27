@@ -12,6 +12,8 @@ date:
   type: anchored
   chronology: tnm
   text: c. 1078 a.e.c.
+  zh:
+    text: '约公元前1078年'
 companions: []
 summary: Al saber que los filisteos colgaron a Saúl y a sus hijos en la muralla de Bet-Seán, los guerreros de Jabés marchan
   de noche, se llevan los cuerpos y los entierran en su ciudad.
@@ -38,6 +40,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1078 a.e.c.
+    zh:
+      text: '约公元前1078年'
   note: Salida. Perspicacia no sabe con seguridad dónde estaba la ciudad.
   reason: 1Sa 31:11, 12. Suceso los-de-jabes-galaad-entierran-a-saul-y-a-sus-hijos; Perspicacia «Jabés-galaad».
   sources:
@@ -45,6 +49,9 @@ stops:
   - it-jabes-galaad
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '出发。《洞悉圣经》不能肯定那座城在哪里。'
+    reason: '撒上31:11、12。“基列·雅比人埋葬扫罗和他的儿子们”事件；《洞悉圣经》“基列·雅比”条。'
 - order: 2
   place: bet-sean
   reference: 1Sa 31:12
@@ -56,6 +63,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1078 a.e.c.
+    zh:
+      text: '约公元前1078年'
   note: Tras andar toda la noche, bajan los cuerpos de la muralla.
   reason: 1Sa 31:10, 12. Suceso los-de-jabes-galaad-entierran-a-saul-y-a-sus-hijos; Perspicacia «Bet-seán, Bet-san».
   sources:
@@ -63,6 +72,9 @@ stops:
   - it-bet-sean
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '走了一整夜后，他们把尸体从城墙上取下来。'
+    reason: '撒上31:10、12。“基列·雅比人埋葬扫罗和他的儿子们”事件；《洞悉圣经》“伯·善”条。'
 - order: 3
   place: jabes-galaad
   reference: 1Sa 31:12, 13
@@ -74,6 +86,8 @@ stops:
     type: anchored
     chronology: tnm
     text: c. 1078 a.e.c.
+    zh:
+      text: '约公元前1078年'
   note: Llegada. Queman los cuerpos, entierran los huesos bajo el tamarisco y ayunan siete días.
   reason: 1Sa 31:12, 13. Suceso los-de-jabes-galaad-entierran-a-saul-y-a-sus-hijos; Perspicacia «Tamarisco».
   sources:
@@ -82,3 +96,13 @@ stops:
   - it-tamarisco
   checked_on: '2026-10-02'
   status: verified
+  zh:
+    note: '到达。他们焚烧尸体，把骸骨葬在垂丝柳树下，禁食七天。'
+    reason: '撒上31:12、13。“基列·雅比人埋葬扫罗和他的儿子们”事件；《洞悉圣经》“垂丝柳树”条。'
+zh:
+  name: '基列·雅比人取回扫罗的尸体'
+  group: '基列·雅比的勇士'
+  summary: '听说非利士人把扫罗和他儿子的尸体挂在伯·善的城墙上，雅比的勇士连夜出发，取下尸体，带回自己的城埋葬。'
+  reason: '撒上31:11-13；《洞悉圣经》“基列·雅比”条第3段。“基列·雅比人埋葬扫罗和他的儿子们”事件的日期，是公元前1078年那场战役之后几天。那是扫罗曾经拯救的城（撒上11章）。'
+  checked_on: '2026-11-27'
+  status: pending

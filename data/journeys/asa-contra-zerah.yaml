@@ -44,6 +44,9 @@ stops:
   - it-maresa
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '在玛利沙附近，列阵迎战的地方。'
+    reason: '代下14:10提到玛利沙附近的洗法谷。《洞悉圣经》“洗法”条把胜利定在967年。'
 - order: 2
   place: guerar
   reference: 2Cr 14:13, 14
@@ -63,6 +66,9 @@ stops:
   - it-zerah
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们攻打、洗劫周围的城市。'
+    reason: '代下14:13说他们一直追到基拉耳。《洞悉圣经》“谢拉”条第6条给出的年份。'
 - order: 3
   place: jerusalen
   reference: 2Cr 14:15
@@ -81,3 +87,12 @@ stops:
   - it-zerah
   checked_on: '2026-09-30'
   status: verified
+  zh:
+    note: '他们带着羊群和骆驼回来。'
+    reason: '代下14:15：之后他们回到耶路撒冷。《洞悉圣经》“谢拉”条第6条给出的年份。'
+zh:
+  name: '亚撒迎战古实人谢拉'
+  summary: '古实人谢拉率领大军入侵犹大。亚撒在玛利沙附近迎战，祷告耶和华，得了胜利；追赶古实人直到基拉耳，洗劫了周围的地方，回到耶路撒冷。'
+  reason: '代下14:9-15给出次序：洗法、基拉耳和回程。《洞悉圣经》“谢拉”条第6条和“洗法”条给出967年。'
+  checked_on: '2026-11-25'
+  status: pending

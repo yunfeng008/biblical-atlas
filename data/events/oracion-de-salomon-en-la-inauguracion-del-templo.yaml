@@ -37,13 +37,28 @@ links:
 - title: 'Perspicacia: «Salomón»'
   url: https://www.jw.org/es/biblioteca/libros/Perspicacia-para-comprender-las-Escrituras/Salom%C3%B3n/
   type: perspicacia
+  zh:
+    title: 《洞悉圣经》“所罗门”
+    url: https://www.jw.org/cmn-hans/%E5%A4%9A%E5%AA%92%E4%BD%93%E5%9B%BE%E4%B9%A6%E9%A6%86/%E4%B9%A6%E7%B1%8D/%E6%B4%9E%E6%82%89%E5%9C%A3%E7%BB%8F/%E6%89%80%E7%BD%97%E9%97%A8/
 - title: 1 Reyes 8 (TNM)
   url: https://www.jw.org/es/biblioteca/biblia/biblia-estudio/libros/1-reyes/8/
   type: bible
+  zh:
+    title: 列王纪上 8（新世界译本）
+    url: https://www.jw.org/cmn-hans/多媒体图书馆/圣经/精读本圣经/圣经卷目/%E5%88%97%E7%8E%8B%E7%BA%AA%E4%B8%8A/8/
 history:
 - date: '2026-10-13'
   change: El resumen decía que oró de pie. 2Cr 6:13 y 1Re 8:54 dicen que lo hizo de rodillas; Crónicas añade la plataforma
     de cobre del patio.
   source: 2-cronicas-6
+  zh:
+    change: 摘要原来写他站着祷告。代下6:13和王上8:54说他是跪着祷告的；历代志还提到院子里的铜台。
 checked_on: '2026-10-13'
 status: verified
+
+zh:
+  title: 所罗门在圣殿落成典礼上的祷告
+  summary: 所罗门祝福百姓，回顾耶和华给大卫的应许；然后跪在祭坛前的铜台上，求耶和华从天上垂听向这殿祷告的人，无论是以色列人还是外邦人。
+  reason: 《洞悉圣经》“所罗门”中“圣殿落成”和“所罗门的祷告”两节：那是在以他念月（王上8:2），公元前1026年，工程完工（布勒月，1027年）十一个月后。
+  checked_on: '2026-11-25'
+  status: pending
