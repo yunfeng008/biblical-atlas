@@ -1,3 +1,18 @@
+# 圣经地图中文版
+
+这是 [GeiserX/biblical-atlas](https://github.com/GeiserX/biblical-atlas) 的中文翻译版（fork）：把全站数据与界面翻成中文，内容与上游保持一致。
+
+在线访问：<https://yunfeng008.github.io/biblical-atlas/?lang=zh>
+
+- 数据全量中文：1028 个地点、3062 个人物、1779 个事件、239 段旅程、22 封书信、96 个时期、66 卷书、4445 条来源
+- 人名、地名按和合本译名；年代按原作者年表（新世界译本口径），未改动
+- 来源链接优先指向 jw.org 中文站（cmn-hans），已逐条核对，3336 个中文链接全部有效
+- 界面、搜索（支持中文日期与书卷章节）、日历页均为中文
+
+许可证 GPL-3.0 不变，原作者版权声明保留；上游西班牙语原文未动。以下是上游原 README（西班牙语）。
+
+---
+
 <p align="center">
   <img src="docs/images/banner.svg" alt="biblical-atlas, la Biblia en el mapa y en el tiempo" width="900">
 </p>
